@@ -7,6 +7,9 @@ on:
       - master
   pull_request:
 
+env:
+  ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+
 jobs:
   verify:
     name: Typecheck, Test, Content Audit & Build
