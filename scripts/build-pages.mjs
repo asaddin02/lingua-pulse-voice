@@ -7,9 +7,9 @@ import {execFileSync} from 'node:child_process';
 const require = createRequire(import.meta.url);
 const out = 'dist-pages';
 const alias = Object.fromEntries(Object.entries({
-  '@':'src', 'next/server':'pages/next-server.js', 'next/link':'pages/navigation.jsx',
-  'next/navigation':'pages/navigation.jsx', '@/lib/content-files':'pages/content.js',
-  '@/db/connection':'pages/database.js',
+  '@':'src', 'next/server':'browser-app/next-server.js', 'next/link':'browser-app/navigation.jsx',
+  'next/navigation':'browser-app/navigation.jsx', '@/lib/content-files':'browser-app/content.js',
+  '@/db/connection':'browser-app/database.js',
 }).map(([key,target]) => [key,path.resolve(target)]));
 alias['sql.js'] = require.resolve('sql.js');
 const base = process.env.APP_BASE_PATH ?? '/lingua-pulse-voice';
@@ -34,7 +34,7 @@ const adapters = {name:'pages-runtime',setup(ctx) {
   ctx.onLoad({filter:/.*/,namespace:'unused'}, () => ({contents:'export default class { constructor() {throw Error("Use the browser database connection")} }'}));
   ctx.onResolve({filter:/^@huggingface\/transformers$/}, () => ({path:'./whisper/transformers.min.js',external:true}));
 }};
-await build({entryPoints:['pages/main.jsx'],outdir:out,bundle:true,format:'esm',splitting:true,
+await build({entryPoints:['browser-app/main.jsx'],outdir:out,bundle:true,format:'esm',splitting:true,
   external:['fs','path','crypto'],minify:true,jsx:'automatic',target:'es2022',alias,plugins:[adapters],
   define:{'process.env.NODE_ENV':'"production"','process.env.NEXT_PUBLIC_APP_BASE_PATH':JSON.stringify(base),'process.env':'{}'},
   logLevel:'warning'});
@@ -47,7 +47,7 @@ for (const file of await files('content')) {
 await fs.writeFile(out+'/curriculum.json',JSON.stringify(curriculum));
 await fs.copyFile(require.resolve('sql.js/dist/sql-wasm.wasm'), out+'/sql-wasm.wasm');
 await fs.cp('public',out,{recursive:true});
-await fs.copyFile('pages/index.html',out+'/index.html');
+await fs.copyFile('browser-app/index.html',out+'/index.html');
 await fs.mkdir(out+'/whisper',{recursive:true});
 const dist = path.dirname(require.resolve('@huggingface/transformers'));
 for (const file of await fs.readdir(dist)) {
