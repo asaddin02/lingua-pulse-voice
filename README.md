@@ -1,6 +1,8 @@
 # LinguaPulse Voice
 
-[Buka latihan bicara](https://asaddin02.github.io/lingua-pulse-voice/) untuk berlatih dengan 1.000 kalimat dari kurikulum. Klik **Lihat arti**, dengarkan contoh normal atau pelan, lalu rekam dan putar ulang suaramu. Koreksi kata mengikuti transkrip. Petunjuk volume dan jeda menggunakan audio rekaman. Pada GitHub Pages, transkripsi memerlukan pengenal suara browser dan dapat memakai layanan penyedia browser. Jika tidak tersedia, perekaman dan pemutaran ulang tetap tersedia.
+[Buka aplikasi lengkap](https://asaddin02.github.io/lingua-pulse-voice/) langsung di browser. Versi publik memakai halaman latihan dan logika penilaian yang sama dengan aplikasi Next.js. SQLite berjalan di browser dan IndexedDB menyimpan progres per browser. Gunakan menu Profile & Backup untuk memindahkan progres ke perangkat lain. Tutor Gemini menggunakan kunci pribadi jika diaktifkan.
+
+[Buka latihan bicara](https://asaddin02.github.io/lingua-pulse-voice/practice/index.html) untuk berlatih dengan 1.000 kalimat dari kurikulum. Klik **Lihat arti**, dengarkan contoh normal atau pelan, lalu rekam dan putar ulang suaramu. Koreksi kata mengikuti transkrip. Petunjuk volume dan jeda menggunakan audio rekaman. Pada GitHub Pages, transkripsi memerlukan pengenal suara browser dan dapat memakai layanan penyedia browser. Jika tidak tersedia, perekaman dan pemutaran ulang tetap tersedia.
 
 GitHub Actions menyiapkan audio MP3 dengan Piper memakai suara [LJ Speech](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/medium) dan terjemahan mesin dari [paket Argos Inggris–Indonesia](https://github.com/argosopentech/argospm-index). Browser mengambil audio ketika diperlukan. Rekaman pengguna tidak dipublikasikan ke repositori.
 

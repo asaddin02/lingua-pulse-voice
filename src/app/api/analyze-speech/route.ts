@@ -138,7 +138,7 @@ export async function POST(req: NextRequest) {
 
     if (localSpeechUrl && audioBase64) {
       try {
-        const audioBuffer = Buffer.from(audioBase64, 'base64');
+        const audioBuffer = Uint8Array.from(atob(audioBase64), char => char.charCodeAt(0));
         const formData = new FormData();
         const blob = new Blob([audioBuffer], { type: audioMimeType });
         formData.append('file', blob, `recording${extensionFromMime(audioMimeType)}`);

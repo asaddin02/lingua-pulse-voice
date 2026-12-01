@@ -20,7 +20,7 @@ async function loadManifest(): Promise<AudioManifest | null> {
   if (typeof window === 'undefined') return null;
   if (cachedManifest) return cachedManifest;
   if (!manifestLoading) {
-    manifestLoading = fetch('/audio/manifest.json')
+    manifestLoading = fetch((process.env.NEXT_PUBLIC_APP_BASE_PATH || '')+'/audio/manifest.json')
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         cachedManifest = data && typeof data === 'object' ? (data as AudioManifest) : null;

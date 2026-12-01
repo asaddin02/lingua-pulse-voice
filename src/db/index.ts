@@ -1,6 +1,5 @@
-import Database from 'better-sqlite3';
+import { sqlite } from '@/db/connection';
 import { drizzle } from 'drizzle-orm/better-sqlite3';
-import path from 'path';
 import type { NextRequest } from 'next/server';
 import * as schema from './schema';
 import { generate500Stages } from './seed-curriculum';
@@ -17,10 +16,6 @@ import {
 } from '@/lib/gamification';
 import { loadAchievements } from '@/lib/content-loader';
 import { accuracyToQuality, DEFAULT_SRS_STATE, sm2Review } from '@/lib/srs';
-
-const dbPath = path.join(process.cwd(), 'local.db');
-const sqlite = new Database(dbPath);
-sqlite.pragma('journal_mode = WAL');
 
 export const db = drizzle(sqlite, { schema });
 export { sqlite };

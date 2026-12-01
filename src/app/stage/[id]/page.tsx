@@ -857,7 +857,7 @@ export default function StagePage() {
             <details key={currentEx.id} className="rounded-2xl border p-3">
               <summary className="cursor-pointer font-bold">Latihan dengan terjemahan, suara contoh, dan koreksi</summary>
               <iframe ref={practiceFrame} title="Latihan bicara" loading="lazy" allow="microphone"
-                src={'/practice/index.html?embed=1#'+encodeURIComponent(currentEx.id)}
+                src={(process.env.NEXT_PUBLIC_APP_BASE_PATH || '')+'/practice/index.html?embed=1#'+encodeURIComponent(currentEx.id)}
                 className="w-full h-[560px] border-0 mt-3" />
             </details>
           )}

@@ -1,4 +1,4 @@
-name: Publish speaking practice
+name: Publish LinguaPulse
 on:
   push:
     branches: [main]
@@ -38,10 +38,25 @@ jobs:
               assert item["meaning"] and (path.parent / "audio" / (item["id"] + ".mp3")).stat().st_size > 0
           path.write_text(json.dumps(phrases, ensure_ascii=False))
           PYTHON
-      - run: cp -r public/practice/. dist-voice/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Build full public application
+        env:
+          ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+        run: |
+          npm ci
+          node scripts/build-pages.mjs
+          cp dist-voice/phrases.json dist-pages/
+          cp -r dist-voice/audio/. dist-pages/audio/
+      - name: Exercise public build in Chromium
+        run: |
+          python -m http.server 8431 --bind 127.0.0.1 --directory dist-pages &
+          node scripts/check-pages.mjs http://127.0.0.1:8431/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist-voice
+          path: dist-pages
   deploy:
     needs: build
     runs-on: ubuntu-latest

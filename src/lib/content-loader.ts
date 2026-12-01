@@ -1,5 +1,4 @@
-import fs from 'fs';
-import path from 'path';
+import { readContentFile, countStageFiles } from '@/lib/content-files';
 import {
   AchievementDef,
   ExamBankFile,
@@ -10,7 +9,6 @@ import {
 import speakingGlosses from '../../content/speaking-translations.json';
 
 const speakingTranslations: Record<string, string> = speakingGlosses;
-const CONTENT_DIR = path.join(process.cwd(), 'content');
 
 const stageCache = new Map<number, StageContentFile>();
 const testCache = new Map<number, ExamBankFile>();
@@ -30,10 +28,10 @@ export function loadStageContent(stageId: number): StageContentFile | null {
   if (stageCache.has(stageId)) {
     return stageCache.get(stageId)!;
   }
-  const filePath = path.join(CONTENT_DIR, 'stages', `${padStageId(stageId)}.json`);
-  if (!fs.existsSync(filePath)) return null;
+  const raw = readContentFile(`stages/${padStageId(stageId)}.json`);
+  if (raw === null) return null;
   try {
-    const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as StageContentFile;
+    const parsed = JSON.parse(raw) as StageContentFile;
     for (const exercise of parsed.exercises) {
       if (exercise.type === 'speak_phrase') exercise.indonesianGloss ??= speakingTranslations[exercise.targetSentence];
     }
@@ -45,19 +43,17 @@ export function loadStageContent(stageId: number): StageContentFile | null {
 }
 
 export function countAvailableStageFiles(): number {
-  const dir = path.join(CONTENT_DIR, 'stages');
-  if (!fs.existsSync(dir)) return 0;
-  return fs.readdirSync(dir).filter((f) => /^\d{4}\.json$/.test(f)).length;
+  return countStageFiles();
 }
 
 export function loadExamBank(testId: number): ExamBankFile | null {
   if (testCache.has(testId)) {
     return testCache.get(testId)!;
   }
-  const filePath = path.join(CONTENT_DIR, 'tests', `${padTestId(testId)}.json`);
-  if (!fs.existsSync(filePath)) return null;
+  const raw = readContentFile(`tests/${padTestId(testId)}.json`);
+  if (raw === null) return null;
   try {
-    const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as ExamBankFile;
+    const parsed = JSON.parse(raw) as ExamBankFile;
     testCache.set(testId, parsed);
     return parsed;
   } catch {
@@ -67,25 +63,25 @@ export function loadExamBank(testId: number): ExamBankFile | null {
 
 export function loadAchievements(): AchievementDef[] {
   if (achievementsCache) return achievementsCache;
-  const filePath = path.join(CONTENT_DIR, 'achievements.json');
-  if (!fs.existsSync(filePath)) return [];
-  achievementsCache = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as AchievementDef[];
+  const raw = readContentFile('achievements.json');
+  if (raw === null) return [];
+  achievementsCache = JSON.parse(raw) as AchievementDef[];
   return achievementsCache;
 }
 
 export function loadPlacementBank(): PlacementQuestion[] {
   if (placementCache) return placementCache;
-  const filePath = path.join(CONTENT_DIR, 'placement-bank.json');
-  if (!fs.existsSync(filePath)) return [];
-  placementCache = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as PlacementQuestion[];
+  const raw = readContentFile('placement-bank.json');
+  if (raw === null) return [];
+  placementCache = JSON.parse(raw) as PlacementQuestion[];
   return placementCache;
 }
 
 export function loadExamRubrics(): Record<string, unknown> {
   if (rubricsCache) return rubricsCache;
-  const filePath = path.join(CONTENT_DIR, 'exam-rubrics.json');
-  if (!fs.existsSync(filePath)) return {};
-  rubricsCache = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Record<string, unknown>;
+  const raw = readContentFile('exam-rubrics.json');
+  if (raw === null) return {};
+  rubricsCache = JSON.parse(raw) as Record<string, unknown>;
   return rubricsCache;
 }
 
@@ -116,8 +112,8 @@ let blueprintsCache: ExamBlueprintsFile | null = null;
 
 export function loadExamBlueprints(): ExamBlueprintsFile | null {
   if (blueprintsCache) return blueprintsCache;
-  const filePath = path.join(CONTENT_DIR, 'tests', 'blueprints.json');
-  if (!fs.existsSync(filePath)) return null;
-  blueprintsCache = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as ExamBlueprintsFile;
+  const raw = readContentFile('tests/blueprints.json');
+  if (raw === null) return null;
+  blueprintsCache = JSON.parse(raw) as ExamBlueprintsFile;
   return blueprintsCache;
 }
