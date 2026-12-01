@@ -13,7 +13,7 @@ import {
 import type { AppSettings } from '@/lib/types';
 import { playPhraseAudio } from '@/lib/audio-player';
 import { stopVoice } from '../../public/practice/voice.mjs';
-import { buildApiHeaders } from '@/lib/settings';
+import { buildApiHeaders, DEFAULT_SETTINGS } from '@/lib/settings';
 import {
   isWhisperModelLoaded,
   preloadWhisperModel,
@@ -78,6 +78,16 @@ export default function SettingsModal({
     draft.localSpeechUrl.trim() ||
     process.env.NEXT_PUBLIC_LOCAL_SPEECH_ENGINE_URL ||
     'http://127.0.0.1:8100';
+  const naturalDefaults = {
+    ttsEngine: DEFAULT_SETTINGS.ttsEngine,
+    tutorAccent: DEFAULT_SETTINGS.tutorAccent,
+    speechRate: DEFAULT_SETTINGS.speechRate,
+    ttsVoice: '',
+  };
+  const usesNaturalDefaults =
+    draft.ttsEngine === naturalDefaults.ttsEngine &&
+    draft.tutorAccent === naturalDefaults.tutorAccent &&
+    draft.speechRate === naturalDefaults.speechRate;
   async function save() {
     if (local) {
       try {
@@ -153,8 +163,7 @@ export default function SettingsModal({
     >
       <div className="settings-head">
         <div>
-          <p className="eyebrow">PREFERENSI</p>
-          <h2 id="settings-title">Pengaturan studio</h2>
+          <h2 id="settings-title">Pengaturan</h2>
         </div>
         <button
           className="icon-button"
@@ -183,6 +192,13 @@ export default function SettingsModal({
       <div className="settings-scroll">
         {section === 'voice' && (
           <>
+            <div>
+              <h3 className="settings-subtitle">Suara yang kamu dengar</h3>
+              <p className="setting-help">
+                Untuk mulai, pilih rekaman studio beraksen Amerika dengan tempo
+                0,95×. Kamu bisa langsung mendengarkannya tanpa mengunduh model.
+              </p>
+            </div>
             <label className="setting-field">
               Suara contoh
               <select
@@ -194,8 +210,10 @@ export default function SettingsModal({
                   })
                 }
               >
-                <option value="studio">Rekaman studio · pilihan awal</option>
-                <option value="browser">Suara perangkat</option>
+                <option value="studio">Rekaman studio · disarankan</option>
+                <option value="browser">
+                  Suara perangkat · pilih nama suara
+                </option>
                 <option value="local_server">
                   Server lokal · Kokoro / Piper
                 </option>
@@ -205,9 +223,38 @@ export default function SettingsModal({
               {draft.ttsEngine === 'studio'
                 ? 'Memakai rekaman Piper untuk kalimat yang tersedia dalam aksen AS. Kalimat lain dan aksen Inggris menggunakan suara perangkat.'
                 : draft.ttsEngine === 'browser'
-                  ? 'Daftar suara mengikuti perangkatmu. Pilihan otomatis mengutamakan suara natural yang sesuai aksen.'
+                  ? 'Pilih nama suara di bawah, lalu dengarkan contohnya. Nama seperti Natural, Neural, atau Premium bergantung pada perangkat.'
                   : 'Memakai mesin suara di komputermu. Jika server belum siap, aplikasi mencoba rekaman atau suara perangkat.'}
             </p>
+            {draft.ttsEngine === 'browser' && (
+              <label className="setting-field">
+                Nama suara
+                <select
+                  aria-label="Nama suara"
+                  value={draft.ttsVoice}
+                  onChange={(e) => patch({ ttsVoice: e.target.value })}
+                >
+                  <option value="">Otomatis sesuai aksen</option>
+                  {draft.ttsVoice &&
+                    !voices.some((v) => v.name === draft.ttsVoice) && (
+                      <option value={draft.ttsVoice}>
+                        {draft.ttsVoice} · tidak tersedia di sini
+                      </option>
+                    )}
+                  {voices.map((v) => (
+                    <option key={v.voiceURI} value={v.name}>
+                      {v.name} ({v.lang})
+                    </option>
+                  ))}
+                </select>
+                {voices.length === 0 && (
+                  <small>
+                    Browser belum menampilkan suara Inggris. Rekaman studio
+                    tetap bisa diputar.
+                  </small>
+                )}
+              </label>
+            )}
             <div className="setting-pair">
               <label className="setting-field">
                 Aksen
@@ -247,23 +294,6 @@ export default function SettingsModal({
                 </select>
               </label>
             </div>
-            {draft.ttsEngine === 'browser' && (
-              <label className="setting-field">
-                Nama suara
-                <select
-                  aria-label="Nama suara"
-                  value={draft.ttsVoice}
-                  onChange={(e) => patch({ ttsVoice: e.target.value })}
-                >
-                  <option value="">Otomatis sesuai aksen</option>
-                  {voices.map((v) => (
-                    <option key={v.voiceURI} value={v.name}>
-                      {v.name} ({v.lang})
-                    </option>
-                  ))}
-                </select>
-              </label>
-            )}
             <div className="sound-sample">
               <Volume2 size={22} />
               <div>
@@ -275,43 +305,67 @@ export default function SettingsModal({
                 <small role="status">{preview}</small>
               </div>
             </div>
-            <label className="setting-field">
-              Transkripsi di pelajaran & tutor
-              <select
-                aria-label="Transkripsi di pelajaran & tutor"
-                value={draft.sttEngine}
-                onChange={(e) =>
-                  patch({
-                    sttEngine: e.target.value as AppSettings['sttEngine'],
-                  })
-                }
-              >
-                <option value="web_speech">Pengenal suara browser</option>
-                <option value="whisper_browser">Whisper di perangkat</option>
-                <option value="local_server">Whisper di server lokal</option>
-              </select>
-            </label>
-            <p className="setting-help">
-              {draft.sttEngine === 'web_speech'
-                ? 'Izinkan mikrofon saat mulai berbicara. Browser dapat menggunakan layanan pengenal suara daring.'
-                : draft.sttEngine === 'whisper_browser'
-                  ? 'Unduh model sekali saat terhubung ke internet agar transkripsi berikutnya berjalan di perangkat.'
-                  : 'Rekaman dikirim ke alamat server suara milikmu untuk ditranskripsikan.'}
-            </p>
-            {draft.sttEngine === 'whisper_browser' && (
-              <>
+            <div className="voice-defaults">
+              {usesNaturalDefaults ? (
+                <span>Setelan natural sudah terpilih.</span>
+              ) : (
                 <button
-                  className="quiet-button"
-                  disabled={downloading || isWhisperModelLoaded()}
-                  onClick={preload}
+                  className="text-link"
+                  onClick={() => {
+                    stopVoice();
+                    setPreview('');
+                    patch(naturalDefaults);
+                  }}
                 >
-                  {isWhisperModelLoaded()
-                    ? 'Model siap'
-                    : 'Unduh model Whisper'}
+                  Gunakan setelan natural
                 </button>
-                <small role="status">{download}</small>
-              </>
-            )}
+              )}
+            </div>
+            <details className="recognition-settings">
+              <summary>Mikrofon &amp; transkripsi (opsional)</summary>
+              <p className="setting-help">
+                Whisper mengubah ucapanmu menjadi tulisan. Pilih Whisper di
+                perangkat hanya jika ingin transkripsi offline di pelajaran atau
+                tutor.
+              </p>
+              <label className="setting-field">
+                Transkripsi di pelajaran & tutor
+                <select
+                  aria-label="Transkripsi di pelajaran & tutor"
+                  value={draft.sttEngine}
+                  onChange={(e) =>
+                    patch({
+                      sttEngine: e.target.value as AppSettings['sttEngine'],
+                    })
+                  }
+                >
+                  <option value="web_speech">Pengenal suara browser</option>
+                  <option value="whisper_browser">Whisper di perangkat</option>
+                  <option value="local_server">Whisper di server lokal</option>
+                </select>
+              </label>
+              <p className="setting-help">
+                {draft.sttEngine === 'web_speech'
+                  ? 'Izinkan mikrofon saat mulai berbicara. Browser dapat menggunakan layanan pengenal suara daring.'
+                  : draft.sttEngine === 'whisper_browser'
+                    ? 'Unduh model sekali saat terhubung ke internet agar transkripsi berikutnya berjalan di perangkat.'
+                    : 'Rekaman dikirim ke alamat server suara milikmu untuk ditranskripsikan.'}
+              </p>
+              {draft.sttEngine === 'whisper_browser' && (
+                <>
+                  <button
+                    className="quiet-button"
+                    disabled={downloading || isWhisperModelLoaded()}
+                    onClick={preload}
+                  >
+                    {isWhisperModelLoaded()
+                      ? 'Model siap'
+                      : 'Unduh model Whisper'}
+                  </button>
+                  <small role="status">{download}</small>
+                </>
+              )}
+            </details>
             {local && (
               <label className="setting-field">
                 Alamat server suara

@@ -559,8 +559,18 @@ export default function StagePage() {
             )}
           </div>
 
-          <div className="space-y-2">
-            <h3 className="text-xs font-black uppercase tracking-wider text-slate-500">Kosakata untuk latihan ({stage.tips.vocab.length})</h3>
+          <div className="flex justify-end pt-2">
+            <button
+              type="button"
+              data-testid="start-lesson-btn"
+              onClick={() => setPhase('playing')}
+              className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-0.5 transition"
+            >
+              Mulai {exercises.length} soal
+            </button>
+          </div>
+          <details className="lesson-vocab">
+            <summary>Lihat kosakata ({stage.tips.vocab.length} kata)</summary>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {stage.tips.vocab.map((v) => (
                 <div
@@ -579,18 +589,9 @@ export default function StagePage() {
                 </div>
               ))}
             </div>
-          </div>
+          </details>
 
-          <div className="flex justify-end pt-2">
-            <button
-              type="button"
-              data-testid="start-lesson-btn"
-              onClick={() => setPhase('playing')}
-              className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-0.5 transition"
-            >
-              Mulai {exercises.length} soal
-            </button>
-          </div>
+
         </div>
       )}
 
@@ -1027,7 +1028,7 @@ export default function StagePage() {
                 onClick={handleCheckAnswer}
                 className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-0.5 transition"
               >
-                Check Answer
+                Periksa jawaban
               </button>
             ) : !settings.unlimitedHearts && (stats?.hearts ?? 5) <= 0 ? (
                 <div
@@ -1046,7 +1047,7 @@ export default function StagePage() {
                   onClick={handleNext}
                   className="px-6 py-3 rounded-2xl bg-brand-blue text-white font-black text-sm"
                 >
-                  {idx + 1 < exercises.length ? 'Continue' : 'Finish Stage'}
+                  {idx + 1 < exercises.length ? 'Lanjut' : 'Selesaikan pelajaran'}
                 </button>
               )}
           </div>

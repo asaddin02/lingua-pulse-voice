@@ -93,14 +93,27 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         >
           <X size={20} />
         </button>
-        <div className="nav-caption">RUANG PERSONAL</div>
+        <div className="nav-caption">MENU BELAJAR</div>
         <nav aria-label="Navigasi utama" className="studio-nav">
-          {navigation.map(({ href, label, icon: Icon }, index) => (
+          <Link
+            href="/"
+            aria-current={active('/') ? 'page' : undefined}
+            className={`studio-nav-link ${active('/') ? 'active' : ''}`}
+            onClick={() => setMenuOpen(false)}
+          >
+            <BookOpen size={19} />
+            <span>Ruang belajar</span>
+          </Link>
+          <a className="studio-nav-link" href={practiceUrl}>
+            <Headphones size={19} />
+            <span>Latihan bicara</span>
+          </a>
+          {navigation.slice(1).map(({ href, label, icon: Icon }, index) => (
             <Link
               key={href}
               href={href}
               aria-current={active(href) ? 'page' : undefined}
-              className={`studio-nav-link ${active(href) ? 'active' : ''} ${index === 4 ? 'nav-separator' : ''}`}
+              className={`studio-nav-link ${active(href) ? 'active' : ''} ${index === 3 ? 'nav-separator' : ''}`}
               onClick={() => setMenuOpen(false)}
             >
               <Icon size={19} strokeWidth={1.7} />
@@ -110,12 +123,6 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <div className="sidebar-note">
-            <Headphones size={23} strokeWidth={1.5} />
-            <p>Latihan bicara</p>
-            <span>Dengar contoh, lalu rekam dan bandingkan suaramu.</span>
-            <a href={practiceUrl}>Buka studio suara</a>
-          </div>
           <button
             className="studio-nav-link"
             onClick={() => {
@@ -209,19 +216,22 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         </main>
       </div>
       <nav className="mobile-bottom" aria-label="Navigasi seluler">
-        {[navigation[0], navigation[2], navigation[3], navigation[6]].map(
-          ({ href, label, icon: Icon }) => (
-            <Link
-              key={href}
-              href={href}
-              className={active(href) ? 'active' : ''}
-              aria-current={active(href) ? 'page' : undefined}
-            >
-              <Icon size={20} />
-              <span>{label.split(' &')[0]}</span>
-            </Link>
-          ),
-        )}
+        <Link href="/" className={active('/') ? 'active' : ''}>
+          <BookOpen size={20} />
+          <span>Belajar</span>
+        </Link>
+        <a href={practiceUrl}>
+          <Mic size={20} />
+          <span>Bicara</span>
+        </a>
+        <Link href="/review" className={active('/review') ? 'active' : ''}>
+          <BookMarked size={20} />
+          <span>Ulangi</span>
+        </Link>
+        <Link href="/profile" className={active('/profile') ? 'active' : ''}>
+          <ChartNoAxesCombined size={20} />
+          <span>Progres</span>
+        </Link>
       </nav>
     </div>
   );
