@@ -20,7 +20,7 @@ jobs:
           key: voice-assets-${{ hashFiles('content/stages/*.json', 'scripts/prepare-voice.py') }}
       - if: steps.assets.outputs.cache-hit != 'true'
         run: |
-          pip install ctranslate2 sentencepiece piper-tts==1.3.0 lameenc
+          pip install ctranslate2 sacremoses subword-nmt piper-tts==1.3.0 lameenc
           curl -fsSL --retry 3 https://argos-net.com/v1/translate-en_id-1_9.argosmodel -o "$RUNNER_TEMP/translation.zip"
           base=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ljspeech/medium/en_US-ljspeech-medium.onnx
           curl -fsSL --retry 3 "$base" -o "$RUNNER_TEMP/voice.onnx"

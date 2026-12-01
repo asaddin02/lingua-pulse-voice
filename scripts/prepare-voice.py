@@ -9,7 +9,8 @@ import zipfile
 import ctranslate2
 import lameenc
 import onnxruntime
-import sentencepiece
+from sacremoses import MosesTokenizer, MosesDetokenizer, MosesPunctNormalizer
+from subword_nmt.apply_bpe import BPE
 from piper import PiperVoice
 
 out = pathlib.Path("dist-voice")
@@ -18,8 +19,12 @@ audio.mkdir(parents=True, exist_ok=True)
 models = pathlib.Path(os.environ["RUNNER_TEMP"])
 with zipfile.ZipFile(models / "translation.zip") as archive:
     archive.extractall(models / "translation")
-root = next((models / "translation").rglob("sentencepiece.model")).parent
-tokenizer = sentencepiece.SentencePieceProcessor(model_file=str(root / "sentencepiece.model"))
+root = next((models / "translation").rglob("bpe.model")).parent
+normalizer = MosesPunctNormalizer(lang="en")
+tokenizer = MosesTokenizer(lang="en")
+detokenizer = MosesDetokenizer(lang="id")
+with (root / "bpe.model").open() as codes:
+    bpe = BPE(codes)
 translator = ctranslate2.Translator(str(root / "model"), device="cpu", compute_type="int8", intra_threads=3)
 items = []
 for path in sorted(pathlib.Path("content/stages").glob("*.json")):
@@ -29,9 +34,9 @@ for path in sorted(pathlib.Path("content/stages").glob("*.json")):
             items.append(dict(id=ex["id"], stage=stage["stageId"], level=stage["cefrPlus"], text=ex["targetSentence"]))
 for start in range(0, len(items), 32):
     batch = items[start:start+32]
-    inputs = [tokenizer.encode(item["text"], out_type=str) for item in batch]
+    inputs = [bpe.segment_tokens(tokenizer.tokenize(normalizer.normalize(item["text"]))) for item in batch]
     for item, result in zip(batch, translator.translate_batch(inputs, beam_size=4)):
-        item["meaning"] = tokenizer.decode(result.hypotheses[0]).strip()
+        item["meaning"] = detokenizer.detokenize(" ".join(result.hypotheses[0]).replace("@@ ", "").split()).strip()
         if not item["meaning"]:
             raise ValueError(item["id"])
 assert len(items) == len({item["id"] for item in items}) == 1000
