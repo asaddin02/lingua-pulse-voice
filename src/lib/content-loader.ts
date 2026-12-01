@@ -7,6 +7,9 @@ import {
   StageContentFile,
 } from './types';
 
+import speakingGlosses from '../../content/speaking-translations.json';
+
+const speakingTranslations: Record<string, string> = speakingGlosses;
 const CONTENT_DIR = path.join(process.cwd(), 'content');
 
 const stageCache = new Map<number, StageContentFile>();
@@ -31,6 +34,9 @@ export function loadStageContent(stageId: number): StageContentFile | null {
   if (!fs.existsSync(filePath)) return null;
   try {
     const parsed = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as StageContentFile;
+    for (const exercise of parsed.exercises) {
+      if (exercise.type === 'speak_phrase') exercise.indonesianGloss ??= speakingTranslations[exercise.targetSentence];
+    }
     stageCache.set(stageId, parsed);
     return parsed;
   } catch {

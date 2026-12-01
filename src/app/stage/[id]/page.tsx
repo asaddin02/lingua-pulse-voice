@@ -866,6 +866,11 @@ export default function StagePage() {
             <div className="space-y-3">
               <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2">
                 <p className="text-base font-black">&ldquo;{currentEx.targetSentence}&rdquo;</p>
+                {currentEx.indonesianGloss && showIndonesian && !isLegendaryMode && (
+                  <details><summary className="cursor-pointer text-xs font-bold">Lihat arti bahasa Indonesia</summary>
+                    <p className="pt-1 text-sm">{currentEx.indonesianGloss}</p>
+                  </details>
+                )}
                 {currentEx.phoneticTip && !isLegendaryMode && (
                   <p className="text-xs text-slate-500 font-semibold">{currentEx.phoneticTip}</p>
                 )}
