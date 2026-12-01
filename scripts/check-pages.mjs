@@ -10,7 +10,7 @@ try {
   const errors = [];
   page.on('pageerror',err => errors.push(err.message));
   await page.goto(base);
-  await page.getByRole('link',{name:'Resume Stage 1',exact:true}).click();
+  await page.getByRole('link',{name:'Mulai pelajaran pertama',exact:true}).click();
   await page.getByTestId('start-lesson-btn').click();
   const results = await page.evaluate(async () => {
     const call = async (path,body) => {
@@ -32,7 +32,7 @@ try {
   await page.goto(base+'#/tests/2');
   await page.getByRole('heading',{name:'Quick 5-Minute Spoken Fluency Practice'}).waitFor();
   await page.reload();
-  await page.getByRole('link',{name:'500-Stage Path',exact:true}).first().waitFor();
+  await page.getByRole('link',{name:'Ruang belajar',exact:true}).first().waitFor();
   const persisted = await page.evaluate(async () => {
     const stages = await (await fetch('/api/stages')).json();
     const exams = await (await fetch('/api/tests')).json();

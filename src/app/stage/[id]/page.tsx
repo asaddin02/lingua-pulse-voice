@@ -26,10 +26,10 @@ import { playPhraseAudio } from '@/lib/audio-player';
 import { blobToBase64 } from '@/lib/audio';
 import {
   startWhisperRecording,
-  transcribeAudioBlobWithWhisper,
   WhisperRecordingSession,
 } from '@/lib/whisper-browser';
 import { buildApiHeaders } from '@/lib/settings';
+import { transcribeRecording } from '@/lib/transcribe';
 import { useApp } from '@/components/AppContext';
 
 interface StageDetail {
@@ -218,7 +218,7 @@ export default function StagePage() {
   const startLocalSpeechCheck = async () => {
     if (typeof window === 'undefined') return;
 
-    if (settings.sttEngine === 'whisper_browser') {
+    if (settings.sttEngine !== 'web_speech') {
       // Toggle stop & transcribe if already recording
       if (listening && whisperSessionRef.current) {
         const session = whisperSessionRef.current;
@@ -226,13 +226,13 @@ export default function StagePage() {
         setListening(false);
         setWhisperTranscribing(true);
         setAiCoachError(null);
-        setWhisperStatus('Preparing Offline Whisper...');
+        setWhisperStatus('Menyiapkan transkripsi…');
         try {
           const blob = await session.stop();
           const b64 = await blobToBase64(blob).catch(() => null);
           if (b64) setAudioBase64(b64);
 
-          const result = await transcribeAudioBlobWithWhisper(blob, (ev) => {
+          const result = await transcribeRecording(blob, settings, (ev) => {
             if (ev.message) setWhisperStatus(ev.message);
           });
           if (result.text) {
@@ -473,7 +473,7 @@ export default function StagePage() {
   const progressPct = exercises.length > 0 ? Math.round(((idx + (gradeResult ? 1 : 0)) / exercises.length) * 100) : 0;
 
   return (
-    <div className="max-w-3xl mx-auto px-4 py-6 space-y-6">
+    <div className="lesson-workbook max-w-3xl mx-auto px-4 py-6 space-y-6">
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
@@ -533,14 +533,14 @@ export default function StagePage() {
         <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-5 shadow-sm">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2 text-brand-blue font-black text-sm uppercase tracking-wider">
-              <BookOpen className="w-4 h-4" /> Stage Tips Card
+              <BookOpen className="w-4 h-4" /> Bekal sebelum latihan
             </div>
             <button
               type="button"
               onClick={() => setShowIndonesian((v) => !v)}
               className="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold"
             >
-              Indonesian Gloss: {showIndonesian ? 'ON' : 'OFF'}
+              Arti Indonesia · {showIndonesian ? 'ON' : 'OFF'}
             </button>
           </div>
 
@@ -549,7 +549,7 @@ export default function StagePage() {
             <p className="text-sm text-slate-600 dark:text-slate-300">{stage.tips.grammarSummary}</p>
             {stage.tips.grammarFormula && (
               <div className="px-3.5 py-2 rounded-xl bg-brand-blue/10 text-brand-blue text-xs font-mono font-bold">
-                Pattern: {stage.tips.grammarFormula}
+                Pola · {stage.tips.grammarFormula}
               </div>
             )}
             {showIndonesian && stage.tips.indonesianNote && (
@@ -560,7 +560,7 @@ export default function StagePage() {
           </div>
 
           <div className="space-y-2">
-            <h3 className="text-xs font-black uppercase tracking-wider text-slate-500">Key Vocabulary ({stage.tips.vocab.length} words)</h3>
+            <h3 className="text-xs font-black uppercase tracking-wider text-slate-500">Kosakata untuk latihan ({stage.tips.vocab.length})</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               {stage.tips.vocab.map((v) => (
                 <div
@@ -588,7 +588,7 @@ export default function StagePage() {
               onClick={() => setPhase('playing')}
               className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-0.5 transition"
             >
-              Start {exercises.length} Exercises
+              Mulai {exercises.length} soal
             </button>
           </div>
         </div>
@@ -887,7 +887,7 @@ export default function StagePage() {
                     disabled={Boolean(gradeResult) || whisperTranscribing}
                     onClick={startLocalSpeechCheck}
                     className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-white text-xs font-black disabled:opacity-50 ${
-                      listening && settings.sttEngine === 'whisper_browser'
+                      listening && settings.sttEngine !== 'web_speech'
                         ? 'bg-rose-500 animate-pulse'
                         : 'bg-brand-green'
                     }`}
@@ -900,13 +900,13 @@ export default function StagePage() {
                     ) : listening ? (
                       <>
                         <Square className="w-3.5 h-3.5" />
-                        {settings.sttEngine === 'whisper_browser' ? 'Stop & Transcribe' : 'Listening...'}
+                        {settings.sttEngine !== 'web_speech' ? 'Stop & Transcribe' : 'Listening...'}
                       </>
                     ) : (
                       <>
                         <Mic className="w-3.5 h-3.5" />
-                        {settings.sttEngine === 'whisper_browser'
-                          ? 'Speak (Offline Whisper)'
+                        {settings.sttEngine !== 'web_speech'
+                          ? 'Rekam dengan Whisper'
                           : 'Speak (Free Local Match Check)'}
                       </>
                     )}

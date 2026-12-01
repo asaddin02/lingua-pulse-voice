@@ -11,17 +11,17 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          green: '#58CC02',
-          greenDark: '#46A302',
-          blue: '#1CB0F6',
-          blueDark: '#1899D6',
-          purple: '#CE82FF',
-          purpleDark: '#A55EEA',
+          green: '#276446',
+          greenDark: '#17432e',
+          blue: '#246772',
+          blueDark: '#164950',
+          purple: '#80658d',
+          purpleDark: '#695174',
           gold: '#FFC800',
           goldDark: '#E5B400',
           red: '#FF4B4B',
           redDark: '#EA2B2B',
-          orange: '#FF9600',
+          orange: '#af6324',
         },
       },
       keyframes: {

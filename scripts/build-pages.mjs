@@ -47,6 +47,16 @@ for (const file of await files('content')) {
 await fs.writeFile(out+'/curriculum.json',JSON.stringify(curriculum));
 await fs.copyFile(require.resolve('sql.js/dist/sql-wasm.wasm'), out+'/sql-wasm.wasm');
 await fs.cp('public',out,{recursive:true});
+// The Pages workflow prepares the Piper library before bundling the public app.
+try {
+  const phrases = JSON.parse(await fs.readFile('dist-voice/phrases.json', 'utf8'));
+  const manifest = JSON.parse(await fs.readFile(out+'/audio/manifest.json', 'utf8'));
+  for (const phrase of phrases) {
+    const key = phrase.text.toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
+    manifest.entries[key] = '/audio/'+phrase.id+'.mp3';
+  }
+  await fs.writeFile(out+'/audio/manifest.json', JSON.stringify(manifest));
+} catch (error) { if (error.code !== 'ENOENT') throw error; }
 await fs.copyFile('browser-app/index.html',out+'/index.html');
 await fs.mkdir(out+'/whisper',{recursive:true});
 const dist = path.dirname(require.resolve('@huggingface/transformers'));

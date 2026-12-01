@@ -1,504 +1,440 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
+  Headphones,
+  BookOpen,
+  KeyRound,
   X,
-  Key,
-  Volume2,
-  Gauge,
-  Target,
-  Globe,
-  Eye,
-  EyeOff,
+  Play,
   Check,
-  Heart,
-  Music,
-  Mic,
-  Server,
-  Download,
-  Loader2,
+  Volume2,
 } from 'lucide-react';
-import { AppSettings, SttEngine, TtsEngine } from '@/lib/types';
-import { isWhisperModelLoaded, preloadWhisperModel } from '@/lib/whisper-browser';
+import type { AppSettings } from '@/lib/types';
+import { playPhraseAudio } from '@/lib/audio-player';
+import { stopVoice } from '../../public/practice/voice.mjs';
+import { buildApiHeaders } from '@/lib/settings';
+import {
+  isWhisperModelLoaded,
+  preloadWhisperModel,
+} from '@/lib/whisper-browser';
 
-interface SettingsModalProps {
+type Props = {
   isOpen: boolean;
-  onClose: () => void;
   settings: AppSettings;
-  onSave: (newSettings: AppSettings) => void;
-}
-
-const STT_OPTIONS: Array<{
-  id: SttEngine;
-  title: string;
-  badge: string;
-  description: string;
-}> = [
-  {
-    id: 'web_speech',
-    title: 'Web Speech API',
-    badge: 'Default',
-    description: 'Instant built-in browser speech recognition. Zero download required.',
-  },
-  {
-    id: 'whisper_browser',
-    title: 'Offline Whisper (Browser)',
-    badge: '~40–75MB',
-    description:
-      'One-time download of whisper-tiny.en (q8 WASM/WebGPU). Works 100% offline in your browser after caching.',
-  },
-  {
-    id: 'local_server',
-    title: 'Local Neural Server',
-    badge: 'Optional',
-    description:
-      'Connects to optional services/speech-engine/ for local neural STT, Kokoro TTS & Acoustic Phoneme GOP scoring.',
-  },
-];
-
-const TTS_OPTIONS: Array<{
-  id: TtsEngine;
-  title: string;
-  description: string;
-}> = [
-  {
-    id: 'browser',
-    title: 'Browser TTS',
-    description: 'Instant built-in speech synthesis voices.',
-  },
-  {
-    id: 'local_server',
-    title: 'Local Neural Server (Kokoro)',
-    description: 'Uses optional services/speech-engine/ for Kokoro neural TTS.',
-  },
-];
+  hasServerKey: boolean;
+  onSave: (value: AppSettings) => void;
+  onClose: () => void;
+};
+const sections = [
+  { id: 'voice', label: 'Suara', icon: Headphones },
+  { id: 'study', label: 'Belajar', icon: BookOpen },
+  { id: 'ai', label: 'Tutor AI', icon: KeyRound },
+] as const;
 
 export default function SettingsModal({
   isOpen,
-  onClose,
   settings,
+  hasServerKey,
   onSave,
-}: SettingsModalProps) {
-  const [draft, setDraft] = useState<AppSettings>(settings);
+  onClose,
+}: Props) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [draft, setDraft] = useState(settings);
+  const [section, setSection] = useState<'voice' | 'study' | 'ai'>('voice');
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const [preview, setPreview] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [download, setDownload] = useState('');
+  const [downloading, setDownloading] = useState(false);
   const [showKey, setShowKey] = useState(false);
-  const [savedToast, setSavedToast] = useState(false);
-
-  // Explicit on-demand Whisper preload state (never triggers automatically)
-  const [whisperLoading, setWhisperLoading] = useState(false);
-  const [whisperReady, setWhisperReady] = useState(false);
-  const [whisperStatus, setWhisperStatus] = useState<string | null>(null);
-  const [whisperProgress, setWhisperProgress] = useState<number | null>(null);
-  const [whisperError, setWhisperError] = useState<string | null>(null);
-
+  const [saveError, setSaveError] = useState('');
+  const patch = (values: Partial<AppSettings>) =>
+    setDraft((previous) => ({ ...previous, ...values }));
   useEffect(() => {
+    if (!isOpen) return;
     setDraft(settings);
-    setWhisperReady(isWhisperModelLoaded());
-  }, [settings, isOpen]);
-
-  useEffect(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    const loadVoices = () => {
-      const all = window.speechSynthesis
-        .getVoices()
-        .filter((v) => v.lang.startsWith('en'));
-      setVoices(all);
-    };
+    setSection('voice');
+    setPreview('');
+    setSaveError('');
+    setShowKey(false);
+    const element = dialog.current;
+    element?.showModal();
+    const synth = window.speechSynthesis;
+    const loadVoices = () =>
+      setVoices(synth?.getVoices().filter((v) => /^en/i.test(v.lang)) || []);
     loadVoices();
-    window.speechSynthesis.onvoiceschanged = loadVoices;
-  }, []);
-
+    synth?.addEventListener('voiceschanged', loadVoices);
+    return () => {
+      element?.close();
+      synth?.removeEventListener('voiceschanged', loadVoices);
+      stopVoice();
+    };
+  }, [isOpen, settings]);
   if (!isOpen) return null;
-
-  const handlePreloadWhisper = async () => {
-    setWhisperLoading(true);
-    setWhisperError(null);
-    setWhisperProgress(0);
-    setWhisperStatus('Initializing Offline Whisper...');
-    try {
-      await preloadWhisperModel((ev) => {
-        if (ev.message) setWhisperStatus(ev.message);
-        if (typeof ev.progress === 'number') setWhisperProgress(ev.progress);
-      });
-      setWhisperReady(true);
-      setWhisperProgress(100);
-      setWhisperStatus('Offline Whisper cached & ready!');
-    } catch (err) {
-      setWhisperError(
-        err instanceof Error ? err.message : 'Could not download Offline Whisper model.'
-      );
-      setWhisperStatus(null);
-    } finally {
-      setWhisperLoading(false);
+  const local =
+    draft.sttEngine === 'local_server' || draft.ttsEngine === 'local_server';
+  const serverUrl =
+    draft.localSpeechUrl.trim() ||
+    process.env.NEXT_PUBLIC_LOCAL_SPEECH_ENGINE_URL ||
+    'http://127.0.0.1:8100';
+  async function save() {
+    if (local) {
+      try {
+        if (!['http:', 'https:'].includes(new URL(serverUrl).protocol))
+          throw new Error();
+      } catch {
+        setSection('voice');
+        setSaveError(
+          'Gunakan alamat server yang dimulai dengan http:// atau https://.',
+        );
+        return;
+      }
     }
-  };
-
-  const handleSave = async () => {
+    if (draft.dailyXpGoal !== settings.dailyXpGoal) {
+      try {
+        const res = await fetch('/api/stats', {
+          method: 'PATCH',
+          headers: buildApiHeaders(),
+          body: JSON.stringify({ dailyXpGoal: draft.dailyXpGoal }),
+        });
+        if (!res.ok) throw new Error();
+      } catch {
+        setSaveError('Target harian belum tersimpan. Coba lagi.');
+        return;
+      }
+    }
     onSave({
       ...draft,
-      localSpeechUrl: draft.localSpeechUrl.trim(),
+      localSpeechUrl: local ? serverUrl : draft.localSpeechUrl.trim(),
     });
+    onClose();
+  }
+  async function sample() {
+    setBusy(true);
+    setPreview('Memutar contoh…');
+    const source = await playPhraseAudio('Hello, I am ready to start today.', {
+      draft,
+      onError: setPreview,
+    });
+    if (source)
+      setPreview(
+        {
+          local_neural: 'Diputar melalui server lokal.',
+          prerendered: 'Diputar dari rekaman studio (AS).',
+          tts: 'Diputar dengan suara perangkat.',
+        }[source],
+      );
+    setBusy(false);
+  }
+  async function preload() {
+    setDownloading(true);
+    setDownload('Menyiapkan unduhan…');
     try {
-      await fetch('/api/stats', {
-        method: 'PATCH',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ dailyXpGoal: draft.dailyXpGoal }),
+      await preloadWhisperModel((ev) => {
+        if (ev.message) setDownload(ev.message);
       });
+      setDownload('Whisper siap digunakan.');
     } catch {
-      // ignore
+      setDownload('Unduhan belum berhasil. Periksa koneksi lalu coba kembali.');
+    } finally {
+      setDownloading(false);
     }
-    setSavedToast(true);
-    setTimeout(() => {
-      setSavedToast(false);
-      onClose();
-    }, 500);
-  };
-
-  const needsLocalServerUrl =
-    draft.sttEngine === 'local_server' || draft.ttsEngine === 'local_server';
-
+  }
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-      <div className="w-full max-w-lg rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
-        <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800">
-          <h2 className="text-xl font-extrabold tracking-tight">Settings & BYOK</h2>
-          <button
-            onClick={onClose}
-            className="p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
-          >
-            <X className="w-5 h-5" />
-          </button>
+    <dialog
+      ref={dialog}
+      className="settings-dialog"
+      aria-labelledby="settings-title"
+      onCancel={(e) => {
+        e.preventDefault();
+        onClose();
+      }}
+    >
+      <div className="settings-head">
+        <div>
+          <p className="eyebrow">PREFERENSI</p>
+          <h2 id="settings-title">Pengaturan studio</h2>
         </div>
-
-        <div className="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
-          <div>
-            <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200 mb-1.5">
-              <Key className="w-4 h-4 text-brand-blue" />
-              Gemini API Key Override (Optional)
+        <button
+          className="icon-button"
+          onClick={onClose}
+          aria-label="Tutup pengaturan"
+        >
+          <X size={20} />
+        </button>
+      </div>
+      <div
+        className="settings-tabs"
+        role="group"
+        aria-label="Kategori pengaturan"
+      >
+        {sections.map(({ id, label, icon: Icon }) => (
+          <button
+            key={id}
+            aria-pressed={section === id}
+            onClick={() => setSection(id)}
+          >
+            <Icon size={16} />
+            {label}
+          </button>
+        ))}
+      </div>
+      <div className="settings-scroll">
+        {section === 'voice' && (
+          <>
+            <label className="setting-field">
+              Suara contoh
+              <select
+                aria-label="Suara contoh"
+                value={draft.ttsEngine}
+                onChange={(e) =>
+                  patch({
+                    ttsEngine: e.target.value as AppSettings['ttsEngine'],
+                  })
+                }
+              >
+                <option value="studio">Rekaman studio · pilihan awal</option>
+                <option value="browser">Suara perangkat</option>
+                <option value="local_server">
+                  Server lokal · Kokoro / Piper
+                </option>
+              </select>
             </label>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mb-2">
-              Stored locally in your browser. Powers Multimodal Audio listening, lessons, and 36 exam simulators.
+            <p className="setting-help">
+              {draft.ttsEngine === 'studio'
+                ? 'Memakai rekaman Piper untuk kalimat yang tersedia dalam aksen AS. Kalimat lain dan aksen Inggris menggunakan suara perangkat.'
+                : draft.ttsEngine === 'browser'
+                  ? 'Daftar suara mengikuti perangkatmu. Pilihan otomatis mengutamakan suara natural yang sesuai aksen.'
+                  : 'Memakai mesin suara di komputermu. Jika server belum siap, aplikasi mencoba rekaman atau suara perangkat.'}
             </p>
-            <div className="relative">
+            <div className="setting-pair">
+              <label className="setting-field">
+                Aksen
+                <select
+                  aria-label="Aksen"
+                  value={draft.tutorAccent}
+                  onChange={(e) =>
+                    patch({
+                      tutorAccent: e.target.value as AppSettings['tutorAccent'],
+                      ttsVoice: '',
+                    })
+                  }
+                >
+                  <option value="US English">Amerika Serikat</option>
+                  <option value="UK English">Inggris Raya</option>
+                </select>
+              </label>
+              <label className="setting-field">
+                Tempo
+                <select
+                  aria-label="Tempo"
+                  value={draft.speechRate}
+                  onChange={(e) =>
+                    patch({ speechRate: Number(e.target.value) })
+                  }
+                >
+                  {[0.8, 0.95, 1, 1.2].map((rate) => (
+                    <option key={rate} value={rate}>
+                      {rate.toLocaleString('id-ID')}×{' '}
+                      {rate === 0.95
+                        ? '· Natural'
+                        : rate === 0.8
+                          ? '· Pelan'
+                          : ''}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+            {draft.ttsEngine === 'browser' && (
+              <label className="setting-field">
+                Nama suara
+                <select
+                  aria-label="Nama suara"
+                  value={draft.ttsVoice}
+                  onChange={(e) => patch({ ttsVoice: e.target.value })}
+                >
+                  <option value="">Otomatis sesuai aksen</option>
+                  {voices.map((v) => (
+                    <option key={v.voiceURI} value={v.name}>
+                      {v.name} ({v.lang})
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
+            <div className="sound-sample">
+              <Volume2 size={22} />
+              <div>
+                <strong lang="en">“Hello, I am ready to start today.”</strong>
+                <button className="text-link" onClick={sample} disabled={busy}>
+                  <Play size={14} />
+                  {busy ? 'Sedang memutar…' : 'Dengarkan contoh'}
+                </button>
+                <small role="status">{preview}</small>
+              </div>
+            </div>
+            <label className="setting-field">
+              Transkripsi di pelajaran & tutor
+              <select
+                aria-label="Transkripsi di pelajaran & tutor"
+                value={draft.sttEngine}
+                onChange={(e) =>
+                  patch({
+                    sttEngine: e.target.value as AppSettings['sttEngine'],
+                  })
+                }
+              >
+                <option value="web_speech">Pengenal suara browser</option>
+                <option value="whisper_browser">Whisper di perangkat</option>
+                <option value="local_server">Whisper di server lokal</option>
+              </select>
+            </label>
+            <p className="setting-help">
+              {draft.sttEngine === 'web_speech'
+                ? 'Izinkan mikrofon saat mulai berbicara. Browser dapat menggunakan layanan pengenal suara daring.'
+                : draft.sttEngine === 'whisper_browser'
+                  ? 'Unduh model sekali saat terhubung ke internet agar transkripsi berikutnya berjalan di perangkat.'
+                  : 'Rekaman dikirim ke alamat server suara milikmu untuk ditranskripsikan.'}
+            </p>
+            {draft.sttEngine === 'whisper_browser' && (
+              <>
+                <button
+                  className="quiet-button"
+                  disabled={downloading || isWhisperModelLoaded()}
+                  onClick={preload}
+                >
+                  {isWhisperModelLoaded()
+                    ? 'Model siap'
+                    : 'Unduh model Whisper'}
+                </button>
+                <small role="status">{download}</small>
+              </>
+            )}
+            {local && (
+              <label className="setting-field">
+                Alamat server suara
+                <input
+                  type="url"
+                  value={draft.localSpeechUrl}
+                  placeholder={serverUrl}
+                  onChange={(e) => patch({ localSpeechUrl: e.target.value })}
+                />
+                <small>
+                  Jalankan layanan speech-engine terlebih dahulu. Untuk situs
+                  publik, server perlu mengizinkan asal situs pada CORS.
+                </small>
+              </label>
+            )}
+          </>
+        )}
+        {section === 'study' && (
+          <>
+            <label className="check-setting">
+              <input
+                type="checkbox"
+                checked={draft.openLearning}
+                onChange={(e) => patch({ openLearning: e.target.checked })}
+              />
+              <span>
+                <strong>Buka semua materi</strong>
+                <small>
+                  Pilih langsung salah satu dari 500 pelajaran tanpa mengubah
+                  nilai atau progres.
+                </small>
+              </span>
+            </label>
+            <label className="check-setting">
+              <input
+                type="checkbox"
+                checked={draft.unlimitedHearts}
+                onChange={(e) => patch({ unlimitedHearts: e.target.checked })}
+              />
+              <span>
+                <strong>Nyawa tak terbatas</strong>
+                <small>Teruskan latihan meskipun jawabanmu keliru.</small>
+              </span>
+            </label>
+            <label className="setting-field">
+              Target poin harian
+              <select
+                aria-label="Target poin harian"
+                value={draft.dailyXpGoal}
+                onChange={(e) => patch({ dailyXpGoal: Number(e.target.value) })}
+              >
+                {[30, 50, 100].map((x) => (
+                  <option key={x} value={x}>
+                    {x} XP per hari
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="check-setting">
+              <input
+                type="checkbox"
+                checked={draft.soundEffects}
+                onChange={(e) => patch({ soundEffects: e.target.checked })}
+              />
+              <span>
+                <strong>Efek suara latihan</strong>
+              </span>
+            </label>
+          </>
+        )}
+        {section === 'ai' && (
+          <>
+            <h3 className="settings-subtitle">Sambungkan tutor Gemini</h3>
+            <p className="setting-help">
+              Kunci Gemini mengaktifkan percakapan AI, ulasan pengucapan,
+              penilaian jawaban terbuka, dan latihan tambahan. Materi utama dan
+              36 bank ujian bisa dibuka langsung.
+            </p>
+            <label className="setting-field">
+              Kunci API Gemini
               <input
                 type={showKey ? 'text' : 'password'}
+                autoComplete="off"
+                spellCheck={false}
                 value={draft.geminiApiKey}
-                onChange={(e) => setDraft({ ...draft, geminiApiKey: e.target.value })}
-                placeholder="AIzaSy... (leave blank to use .env.local)"
-                className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2.5 pr-10 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue"
+                onChange={(e) => patch({ geminiApiKey: e.target.value.trim() })}
+                placeholder="Masukkan kunci pribadi"
               />
-              <button
-                type="button"
-                onClick={() => setShowKey(!showKey)}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
-              >
-                {showKey ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
-              </button>
-            </div>
-          </div>
-
-          {/* Speech Recognition (STT Engine) */}
-          <div className="space-y-2">
-            <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200">
-              <Mic className="w-4 h-4 text-brand-green" />
-              Speech Recognition (STT Engine)
             </label>
-            <div className="space-y-2">
-              {STT_OPTIONS.map((opt) => {
-                const selected = draft.sttEngine === opt.id;
-                return (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    onClick={() => setDraft({ ...draft, sttEngine: opt.id })}
-                    className={`w-full text-left p-3 rounded-2xl border-2 transition ${
-                      selected
-                        ? 'border-brand-blue bg-brand-blue/10'
-                        : 'border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600'
-                    }`}
-                  >
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-extrabold text-slate-800 dark:text-slate-100">
-                        {opt.title}
-                      </span>
-                      <span
-                        className={`px-2 py-0.5 rounded-md text-[10px] font-black ${
-                          selected
-                            ? 'bg-brand-blue text-white'
-                            : 'bg-slate-100 dark:bg-slate-800 text-slate-500'
-                        }`}
-                      >
-                        {opt.badge}
-                      </span>
-                    </div>
-                    <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-snug">
-                      {opt.description}
-                    </p>
-                  </button>
-                );
-              })}
-            </div>
-
-            {draft.sttEngine === 'whisper_browser' && (
-              <div className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-2">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300">
-                    {whisperReady
-                      ? 'whisper-tiny.en (q8) is cached & ready offline.'
-                      : 'Optional: preload model now while online.'}
-                  </span>
-                  <button
-                    type="button"
-                    disabled={whisperLoading || whisperReady}
-                    onClick={handlePreloadWhisper}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-blue text-white text-[11px] font-extrabold disabled:opacity-50 shrink-0"
-                  >
-                    {whisperLoading ? (
-                      <>
-                        <Loader2 className="w-3.5 h-3.5 animate-spin" /> Downloading...
-                      </>
-                    ) : whisperReady ? (
-                      <>
-                        <Check className="w-3.5 h-3.5" /> Ready
-                      </>
-                    ) : (
-                      <>
-                        <Download className="w-3.5 h-3.5" /> Preload Model
-                      </>
-                    )}
-                  </button>
-                </div>
-
-                {whisperStatus && (
-                  <div className="space-y-1">
-                    <p className="text-[11px] font-semibold text-brand-blue">{whisperStatus}</p>
-                    {whisperProgress !== null && (
-                      <div className="h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
-                        <div
-                          className="h-full bg-brand-blue transition-all duration-200"
-                          style={{ width: `${Math.min(100, Math.max(0, whisperProgress))}%` }}
-                        />
-                      </div>
-                    )}
-                  </div>
-                )}
-
-                {whisperError && (
-                  <p className="text-[11px] font-semibold text-amber-600 dark:text-amber-400">
-                    {whisperError}
-                  </p>
-                )}
-              </div>
-            )}
-          </div>
-
-          {/* Text-to-Speech (TTS Engine) */}
-          <div className="space-y-2">
-            <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200">
-              <Volume2 className="w-4 h-4 text-brand-green" />
-              Text-to-Speech (TTS Engine)
-            </label>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-              {TTS_OPTIONS.map((opt) => {
-                const selected = draft.ttsEngine === opt.id;
-                return (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    onClick={() => setDraft({ ...draft, ttsEngine: opt.id })}
-                    className={`p-3 rounded-2xl border-2 text-left transition ${
-                      selected
-                        ? 'border-brand-green bg-brand-green/10'
-                        : 'border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600'
-                    }`}
-                  >
-                    <p className="text-xs font-extrabold text-slate-800 dark:text-slate-100">
-                      {opt.title}
-                    </p>
-                    <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 leading-snug">
-                      {opt.description}
-                    </p>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Local Neural Speech Server URL */}
-          {needsLocalServerUrl && (
-            <div>
-              <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200 mb-1.5">
-                <Server className="w-4 h-4 text-brand-purple" />
-                Local Speech Server URL
-              </label>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mb-2">
-                Endpoint for optional <code className="px-1 rounded bg-slate-100 dark:bg-slate-800">services/speech-engine/</code> (Kokoro TTS + Acoustic Phoneme GOP scoring).
-              </p>
+            <label className="check-setting">
               <input
-                type="url"
-                value={draft.localSpeechUrl}
-                onChange={(e) => setDraft({ ...draft, localSpeechUrl: e.target.value })}
-                placeholder="http://127.0.0.1:8100"
-                className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue"
+                type="checkbox"
+                checked={showKey}
+                onChange={(e) => setShowKey(e.target.checked)}
               />
-            </div>
-          )}
-
-          <div>
-            <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">
-              <Globe className="w-4 h-4 text-brand-purple" />
-              Tutor Accent & Style
+              Tampilkan kunci
             </label>
-            <div className="grid grid-cols-2 gap-3">
-              {(['US English', 'UK English'] as const).map((accent) => (
-                <button
-                  key={accent}
-                  type="button"
-                  onClick={() => setDraft({ ...draft, tutorAccent: accent })}
-                  className={`py-2.5 px-4 rounded-xl font-bold text-sm border-2 transition ${
-                    draft.tutorAccent === accent
-                      ? 'border-brand-blue bg-brand-blue/10 text-brand-blue'
-                      : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
-                  }`}
-                >
-                  {accent === 'US English' ? '🇺🇸 US English' : '🇬🇧 UK English'}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          <div>
-            <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200 mb-1.5">
-              <Volume2 className="w-4 h-4 text-brand-green" />
-              Browser TTS Voice
-            </label>
-            <select
-              value={draft.ttsVoice}
-              onChange={(e) => setDraft({ ...draft, ttsVoice: e.target.value })}
-              className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue"
+            <p className="setting-help">
+              {hasServerKey ? 'Kunci server sudah terpasang. ' : ''}Di situs
+              publik, kunci pribadi tersimpan di browser ini. Saat fitur AI
+              digunakan, permintaan dikirim ke Google. Koneksi internet dan
+              kuota Gemini diperlukan.
+            </p>
+            <a
+              className="text-link"
+              href="https://aistudio.google.com/apikey"
+              target="_blank"
+              rel="noreferrer"
             >
-              <option value="">Auto (Match Tutor Accent)</option>
-              {voices.map((v) => (
-                <option key={v.name} value={v.name}>
-                  {v.name} ({v.lang})
-                </option>
-              ))}
-            </select>
-          </div>
-
-          <div className="grid grid-cols-2 gap-4">
-            <div>
-              <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">
-                <Gauge className="w-4 h-4 text-brand-orange" />
-                Speech Rate
-              </label>
-              <div className="grid grid-cols-3 gap-1.5">
-                {[0.8, 1.0, 1.2].map((rate) => (
-                  <button
-                    key={rate}
-                    type="button"
-                    onClick={() => setDraft({ ...draft, speechRate: rate })}
-                    className={`py-2 rounded-xl font-bold text-xs border-2 transition ${
-                      draft.speechRate === rate
-                        ? 'border-brand-green bg-brand-green/10 text-brand-green'
-                        : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
-                    }`}
-                  >
-                    {rate.toFixed(1)}x
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <label className="flex items-center gap-2 text-sm font-bold text-slate-700 dark:text-slate-200 mb-2">
-                <Target className="w-4 h-4 text-brand-gold" />
-                Daily XP Goal
-              </label>
-              <div className="grid grid-cols-3 gap-1.5">
-                {[30, 50, 100].map((goal) => (
-                  <button
-                    key={goal}
-                    type="button"
-                    onClick={() => setDraft({ ...draft, dailyXpGoal: goal })}
-                    className={`py-2 rounded-xl font-bold text-xs border-2 transition ${
-                      draft.dailyXpGoal === goal
-                        ? 'border-brand-gold bg-brand-gold/10 text-amber-600 dark:text-brand-gold'
-                        : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
-                    }`}
-                  >
-                    {goal}
-                  </button>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          {/* Toggles: Unlimited Hearts & SFX */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-            <button
-              type="button"
-              onClick={() => setDraft({ ...draft, unlimitedHearts: !draft.unlimitedHearts })}
-              className={`flex items-center justify-between p-3 rounded-2xl border-2 text-left transition ${
-                draft.unlimitedHearts
-                  ? 'border-rose-500 bg-rose-500/10'
-                  : 'border-slate-200 dark:border-slate-700'
-              }`}
-            >
-              <div className="flex items-center gap-2">
-                <Heart className="w-4 h-4 text-rose-500 fill-rose-500" />
-                <div>
-                  <p className="text-xs font-extrabold">Unlimited Hearts</p>
-                  <p className="text-[10px] text-slate-500">Zero-stress practice</p>
-                </div>
-              </div>
-              <span className="text-xs font-black">{draft.unlimitedHearts ? 'ON' : 'OFF'}</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setDraft({ ...draft, soundEffects: !draft.soundEffects })}
-              className={`flex items-center justify-between p-3 rounded-2xl border-2 text-left transition ${
-                draft.soundEffects
-                  ? 'border-brand-green bg-brand-green/10'
-                  : 'border-slate-200 dark:border-slate-700'
-              }`}
-            >
-              <div className="flex items-center gap-2">
-                <Music className="w-4 h-4 text-brand-green" />
-                <div>
-                  <p className="text-xs font-extrabold">Sound Effects</p>
-                  <p className="text-[10px] text-slate-500">Chimes & fanfare</p>
-                </div>
-              </div>
-              <span className="text-xs font-black">{draft.soundEffects ? 'ON' : 'OFF'}</span>
-            </button>
-          </div>
-        </div>
-
-        <div className="px-6 py-4 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex justify-end gap-3">
-          <button
-            type="button"
-            onClick={onClose}
-            className="px-4 py-2.5 rounded-xl font-bold text-sm text-slate-600 dark:text-slate-300 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition"
-          >
-            Cancel
-          </button>
-          <button
-            type="button"
-            onClick={handleSave}
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-extrabold text-sm bg-brand-green text-white border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-1 transition"
-          >
-            {savedToast ? (
-              <>
-                <Check className="w-4 h-4" /> Saved!
-              </>
-            ) : (
-              'Save Settings'
-            )}
-          </button>
-        </div>
+              Kelola kunci di Google AI Studio
+            </a>
+          </>
+        )}
       </div>
-    </div>
+      <div className="settings-foot">
+        {saveError && <span role="alert">{saveError}</span>}
+        <button className="quiet-button" onClick={onClose}>
+          Batal
+        </button>
+        <button className="button button-primary" onClick={save}>
+          <Check size={16} /> Simpan pengaturan
+        </button>
+      </div>
+    </dialog>
   );
 }

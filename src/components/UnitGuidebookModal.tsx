@@ -3,7 +3,7 @@
 import React from 'react';
 import { X, BookOpen, Volume2, CheckCircle2, Lightbulb } from 'lucide-react';
 import { UnitGuidebook } from '@/db/seed-curriculum';
-import { speakText } from '@/lib/speech';
+import { playPhraseAudio } from '@/lib/audio-player';
 import { useApp } from './AppContext';
 
 interface UnitGuidebookModalProps {
@@ -77,7 +77,7 @@ export default function UnitGuidebookModal({ guidebook, onClose }: UnitGuidebook
                   <button
                     type="button"
                     onClick={() =>
-                      speakText(kp.phrase, {
+                      playPhraseAudio(kp.phrase, {
                         rate: settings.speechRate,
                         voiceName: settings.ttsVoice,
                         accent: settings.tutorAccent,

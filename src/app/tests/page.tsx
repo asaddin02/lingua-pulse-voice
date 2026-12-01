@@ -84,20 +84,20 @@ export default function StandardizedTestsPage() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-6 space-y-6">
       {/* Hero Banner */}
-      <div className="rounded-3xl bg-gradient-to-r from-brand-purple to-indigo-600 p-6 text-white shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="exam-masthead rounded-2xl bg-[#31463c] p-6 text-white shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-white/20 text-xs font-black">
-            <Sparkles className="w-3.5 h-3.5" /> 36 INTERNATIONAL EXAM SIMULATORS
+            <Sparkles className="w-3.5 h-3.5" /> 36 BANK LATIHAN
           </div>
           <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
-            CEFR Plus Level Detector & Exam Hub
+            Persiapan ujian bahasa Inggris
           </h1>
           <p className="text-sm opacity-90 max-w-2xl">
-            Simulated IELTS, TOEFL iBT, TOEIC, Cambridge (PET/FCE/CAE/CPE), PTE Academic & Duolingo English Tests graded with Multimodal Audio AI.
+            Pilih jenis ujian, kerjakan soal, dan lihat perkiraan levelmu. Penilaian pilihan ganda tersedia tanpa kunci API.
           </p>
         </div>
         <div className="p-4 rounded-2xl bg-black/20 backdrop-blur-sm border border-white/20 shrink-0 text-center min-w-[190px]">
-          <p className="text-[11px] font-bold uppercase opacity-80">Your Detected Level</p>
+          <p className="text-[11px] font-bold uppercase opacity-80">Perkiraan levelmu</p>
           <p className="text-3xl font-black">{stats?.detectedCefr ?? 'A1'}</p>
           <p className="text-xs opacity-90">
             IELTS ~{(stats?.estimatedIeltsBand ?? 4.0).toFixed(1)} • TOEFL ~{stats?.estimatedToeflScore ?? 35}

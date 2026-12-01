@@ -48,7 +48,7 @@ LinguaPulse stays 100% functional offline with zero configuration. To enable the
    NEXT_PUBLIC_LOCAL_SPEECH_ENGINE_URL=http://localhost:8100
    ```
 2. Restart `npm run dev`.
-   - `playPhraseAudio()` in `src/lib/audio-player.ts` automatically tries `POST ${localSpeechUrl}/tts` when `localSpeechUrl` is passed, playing the returned WAV blob and seamlessly falling back to `/audio/...` and browser `speechSynthesis` if unavailable.
+3. In **Pengaturan → Suara**, select **Server lokal · Kokoro / Piper** and press **Dengarkan contoh**. To transcribe recordings on the same server, select **Whisper di server lokal**. Save the settings. The client sends requests directly to the selected server. For a public Pages client, add its origin to the service’s `CORS_ORIGINS` and use a URL reachable from that browser.
    - `POST /api/analyze-speech` automatically proxies recorded audio to `${LOCAL_SPEECH_ENGINE_URL}/pronunciation-score` (or the per-request `x-local-speech-url` header) and returns the acoustic phoneme-level breakdown. When unset, it preserves the existing Gemini behavior (`503 Needs API key` if no Gemini key is configured).
 
 ## API Examples

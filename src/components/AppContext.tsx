@@ -185,6 +185,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       {children}
       <SettingsModal
         isOpen={settingsOpen}
+        hasServerKey={hasServerAiKey}
         onClose={() => setSettingsOpen(false)}
         settings={settings}
         onSave={updateSettings}

@@ -6,15 +6,16 @@ const PROFILE_STORAGE_KEY = 'lingua_pulse_active_profile_id';
 export const DEFAULT_SETTINGS: AppSettings = {
   geminiApiKey: '',
   ttsVoice: '',
-  speechRate: 1.0,
+  speechRate: 0.95,
   dailyXpGoal: 50,
   tutorAccent: 'US English',
   theme: 'light',
+  openLearning: true,
   unlimitedHearts: false,
   soundEffects: true,
   showIndonesianGloss: true,
   sttEngine: 'web_speech',
-  ttsEngine: 'browser',
+  ttsEngine: 'studio',
   localSpeechUrl: '',
   timezone:
     typeof Intl !== 'undefined'

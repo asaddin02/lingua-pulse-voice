@@ -31,7 +31,7 @@ test.describe('LinguaPulse Hybrid — Honest Answer-Key & Hearts E2E Suite', () 
     });
 
     await page.goto('/stage/1', { waitUntil: 'networkidle' });
-    await expect(page.getByText('Stage Tips Card')).toBeVisible();
+    await expect(page.getByText('Bekal sebelum latihan')).toBeVisible();
     await page.getByTestId('start-lesson-btn').click();
 
     for (const ex of stage1.exercises) {
@@ -146,10 +146,10 @@ test.describe('LinguaPulse Hybrid — Honest Answer-Key & Hearts E2E Suite', () 
 
     // Verify all 500 stages (including Stage 81 and Grand Finale Stage 500) are authored with no draft banner
     await page.goto('/stage/81', { waitUntil: 'networkidle' });
-    await expect(page.getByText('Stage Tips Card')).toBeVisible();
+    await expect(page.getByText('Bekal sebelum latihan')).toBeVisible();
     await expect(page.getByTestId('draft-stage-warning')).toHaveCount(0);
     await page.goto('/stage/500', { waitUntil: 'networkidle' });
-    await expect(page.getByText('Stage Tips Card')).toBeVisible();
+    await expect(page.getByText('Bekal sebelum latihan')).toBeVisible();
     await expect(page.getByTestId('draft-stage-warning')).toHaveCount(0);
   });
 

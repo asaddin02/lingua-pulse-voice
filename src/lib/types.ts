@@ -284,7 +284,7 @@ export interface LeagueEntry {
 }
 
 export type SttEngine = 'web_speech' | 'whisper_browser' | 'local_server';
-export type TtsEngine = 'browser' | 'local_server';
+export type TtsEngine = 'studio' | 'browser' | 'local_server';
 
 export interface AppSettings {
   geminiApiKey: string;
@@ -293,6 +293,7 @@ export interface AppSettings {
   dailyXpGoal: number;
   tutorAccent: 'US English' | 'UK English';
   theme: 'light' | 'dark';
+  openLearning: boolean;
   unlimitedHearts: boolean;
   soundEffects: boolean;
   showIndonesianGloss: boolean;

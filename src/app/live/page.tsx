@@ -16,10 +16,11 @@ import {
   AudioWaveform,
 } from 'lucide-react';
 import { AudioSpeechAnalysis, LiveMessage } from '@/lib/types';
-import { speakText } from '@/lib/speech';
+import { playPhraseAudio } from '@/lib/audio-player';
 import { VoiceRecorder } from '@/lib/audio';
-import { transcribeAudioBlobWithWhisper } from '@/lib/whisper-browser';
+
 import { getApiHeaders } from '@/lib/settings';
+import { transcribeRecording } from '@/lib/transcribe';
 import { useApp } from '@/components/AppContext';
 
 const MODES = [
@@ -193,7 +194,7 @@ export default function LiveCoachPage() {
       setMessages([...updatedWithFeedback, aiMsg]);
       await refreshStats();
 
-      speakText(data.feedback.ai_reply, {
+      playPhraseAudio(data.feedback.ai_reply, {
         rate: settings.speechRate,
         voiceName: settings.ttsVoice,
         accent: settings.tutorAccent,
@@ -223,7 +224,7 @@ export default function LiveCoachPage() {
       attachVisualizer(stream);
     } catch (err) {
       recorderRef.current = null;
-      if (settings.sttEngine === 'whisper_browser') {
+      if (settings.sttEngine !== 'web_speech') {
         setIsListening(false);
         setError(
           err instanceof Error
@@ -235,8 +236,8 @@ export default function LiveCoachPage() {
     }
 
     // 2. When Offline Whisper is selected, skip Web Speech API and transcribe locally on stop
-    if (settings.sttEngine === 'whisper_browser') {
-      setInterimText('Recording audio for Offline Whisper...');
+    if (settings.sttEngine !== 'web_speech') {
+      setInterimText('Sedang merekam untuk transkripsi…');
       return;
     }
 
@@ -273,7 +274,7 @@ export default function LiveCoachPage() {
     recognitionRef.current?.stop();
     const audio = await recorderRef.current?.stop();
 
-    if (settings.sttEngine === 'whisper_browser') {
+    if (settings.sttEngine !== 'web_speech') {
       if (!audio?.blob) {
         setInterimText('');
         setError('Recording was too short. Hold and speak for at least a second.');
@@ -282,7 +283,7 @@ export default function LiveCoachPage() {
       setAnalyzing(true);
       setWhisperStatus('Transcribing locally with Offline Whisper...');
       try {
-        const result = await transcribeAudioBlobWithWhisper(audio.blob, (ev) => {
+        const result = await transcribeRecording(audio.blob, settings, (ev) => {
           if (ev.message) setWhisperStatus(ev.message);
         });
         setWhisperStatus(null);
@@ -435,7 +436,7 @@ export default function LiveCoachPage() {
                 <button
                   type="button"
                   onClick={() =>
-                    speakText(SHADOW_PHRASES[shadowPhraseIdx], {
+                    playPhraseAudio(SHADOW_PHRASES[shadowPhraseIdx], {
                       rate: settings.speechRate,
                       voiceName: settings.ttsVoice,
                       accent: settings.tutorAccent,
@@ -490,7 +491,7 @@ export default function LiveCoachPage() {
                       <button
                         type="button"
                         onClick={() =>
-                          speakText(msg.text, {
+                          playPhraseAudio(msg.text, {
                             rate: settings.speechRate,
                             voiceName: settings.ttsVoice,
                             accent: settings.tutorAccent,
@@ -607,7 +608,7 @@ export default function LiveCoachPage() {
                         <button
                           type="button"
                           onClick={() =>
-                            speakText(msg.feedback!.native_upgrade.natural_phrase, {
+                            playPhraseAudio(msg.feedback!.native_upgrade.natural_phrase, {
                               rate: settings.speechRate,
                               voiceName: settings.ttsVoice,
                               accent: settings.tutorAccent,

@@ -1,3 +1,4 @@
+import {playVoice, stopVoice} from './voice.mjs';
 import {coaching, differences} from './compare.mjs';
 
 import {recordingHint} from './recording.mjs';
@@ -10,7 +11,14 @@ const embedded = window.parent !== window && new URLSearchParams(location.search
 document.body.classList.toggle('embedded', embedded);
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 let phrases = [], index = 0, session = null, replayUrl = '', focusWord = '', serverAsr = false;
-const example = new Audio();
+function voiceSettings() {
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem('lingua_pulse_settings_v2') || '{}') || {}; } catch {}
+  return { ttsEngine:'studio', tutorAccent:'US English', ttsVoice:'', speechRate:0.95, ...saved,
+    localSpeechUrl:saved.localSpeechUrl || 'http://127.0.0.1:8100' };
+}
+const settings = voiceSettings();
+ui.tempo.textContent = 'Tempo ' + settings.speechRate.toLocaleString('id-ID') + '×';
 const item = () => phrases[index];
 const say = message => { ui.status.textContent = message; };
 
@@ -24,7 +32,7 @@ function buttons() {
   ui.record.textContent = session?.recorder?.state === 'recording' ? 'Selesai merekam' : 'Rekam suara saya';
 }
 function stopPlayback() {
-  example.pause();
+  stopVoice();
   ui.mine.pause();
   window.speechSynthesis?.cancel();
 }
@@ -47,7 +55,7 @@ function choose(position) {
   ui.translation.open = false;
   ui.count.textContent = (index+1)+' / '+phrases.length;
   ui.phrase.selectedIndex = index;
-  example.src = new URL('audio/'+encodeURIComponent(phrase.id)+'.mp3', base).href;
+
   history.replaceState(null, '', '#'+phrase.id);
   ui.result.hidden = true;
   say('');
@@ -56,9 +64,9 @@ function choose(position) {
 }
 async function play(rate) {
   stopPlayback();
-  example.currentTime = 0;
-  example.playbackRate = rate;
-  try { await example.play(); } catch { say('Contoh suara belum bisa diputar. Periksa koneksi dan coba lagi.'); }
+  const clip = new URL('audio/'+encodeURIComponent(item().id)+'.mp3', base).href;
+  try { await playVoice(item().text, {...settings, speechRate:rate}, clip); }
+  catch (error) { if (error.name !== 'AbortError') say('Contoh belum dapat diputar. Periksa pengaturan suara.'); }
 }
 function feedback(text) {
   if (!text.trim()) { say('Ucapan belum terdeteksi. Dekatkan mikrofon, lalu coba lagi.'); return; }
@@ -129,7 +137,7 @@ async function record() {
     };
     if (!serverAsr && Recognition) {
       s.recognition = new Recognition();
-      s.recognition.lang = 'en-US';
+      s.recognition.lang = settings.tutorAccent === 'UK English' ? 'en-GB' : 'en-US';
       s.recognition.continuous = true;
       s.done = new Promise(resolve => { s.recognition.onend = resolve; });
       s.recognition.onresult = e => { s.text = Array.from(e.results, r => r[0].transcript).join(' '); };
@@ -160,15 +168,13 @@ window.addEventListener('pagehide', () => {
   clearReplay();
   if (phrases.length) buttons();
 });
-ui.normal.onclick = () => play(1);
-ui.slow.onclick = () => play(0.75);
-ui.mine.onplay = () => { example.pause(); window.speechSynthesis?.cancel(); };
+ui.normal.onclick = () => play(settings.speechRate);
+ui.slow.onclick = () => play(settings.speechRate * 0.78);
+ui.mine.onplay = stopVoice;
 ui.word.onclick = () => {
   stopPlayback();
-  const utterance = new SpeechSynthesisUtterance(focusWord);
-  utterance.lang = 'en-US';
-  utterance.rate = 0.75;
-  speechSynthesis.speak(utterance);
+  playVoice(focusWord, {...settings, speechRate:0.78}, null)
+    .catch(error => { if (error.name !== 'AbortError') say('Suara perangkat belum tersedia.'); });
 };
 ui.record.onclick = record;
 ui.prev.onclick = () => choose(index-1);
