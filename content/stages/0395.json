@@ -1,0 +1,198 @@
+{
+  "stageId": 395,
+  "stageNumber": 395,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Live Fireside Chat & Impromptu Q&A",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Synthesis, humor & spontaneous precision",
+  "vocabTheme": "Leadership lessons, market outlook",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Synthesis, humor & spontaneous precision",
+    "grammarSummary": "Great fireside chats blend warmth, self-deprecating humor, and sharp executive synthesis. Use C1 inversion (\"Little did we realize...\", \"Seldom have I...\"), inverted conditionals, and subjunctives to keep live Q&A effortless yet authoritative.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Little did we realize in year one that our smallest compliance feature would anchor the business.",
+      "Were I to give my younger self one warning, it would be to hire seasoned operators earlier.",
+      "It is imperative that founders stay close to unhappy customers even after crossing a thousand accounts."
+    ],
+    "indonesianNote": "Dalam sesi fireside chat di depan audiens, hindari gaya membaca skrip yang kaku. Gunakan inversi bercerita seperti \"Little did we know...\" atau humor ringan berbasis pengalaman nyata agar Anda terdengar hangat, spontan, namun tetap tajam.",
+    "vocab": [
+      {
+        "word": "fireside chat",
+        "pos": "noun",
+        "ipa": "/ˈfaɪərsaɪd tʃæt/",
+        "meaningEn": "An informal, conversational onstage interview before a live audience",
+        "glossId": "bincang santai di panggung",
+        "example": "A candid fireside chat builds stronger rapport than a rehearsed slide deck."
+      },
+      {
+        "word": "self-deprecating",
+        "pos": "adjective",
+        "ipa": "/ˌsɛlf ˈdɛprəkeɪtɪŋ/",
+        "meaningEn": "Lightly poking fun at one's own early mistakes to build warmth",
+        "glossId": "merendah secara jenaka",
+        "example": "A touch of self-deprecating humor immediately relaxes a formal conference room."
+      },
+      {
+        "word": "hindsight",
+        "pos": "noun",
+        "ipa": "/ˈhaɪndsaɪt/",
+        "meaningEn": "Clear understanding of a past decision only after seeing its outcome",
+        "glossId": "pemahaman setelah kejadian",
+        "example": "In hindsight, pausing international expansion for six months saved our culture."
+      },
+      {
+        "word": "outlook",
+        "pos": "noun",
+        "ipa": "/ˈaʊtlʊk/",
+        "meaningEn": "An executive's forward-looking view of market trends and opportunities",
+        "glossId": "prospek pasar ke depan",
+        "example": "Investors appreciated her balanced, data-grounded outlook for Southeast Asia."
+      },
+      {
+        "word": "inflection point",
+        "pos": "noun",
+        "ipa": "/ɪnˈflɛkʃən pɔɪnt/",
+        "meaningEn": "A decisive turning moment where a company's trajectory changes fundamentally",
+        "glossId": "titik balik strategis",
+        "example": "Signing our first regulated banking client marked a true inflection point."
+      },
+      {
+        "word": "candid",
+        "pos": "adjective",
+        "ipa": "/ˈkændɪd/",
+        "meaningEn": "Refreshingly honest and unguarded without sounding reckless",
+        "glossId": "jujur dan apa adanya",
+        "example": "Audiences remember one candid story of failure longer than ten victory slides."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s395-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are onstage at a packed fintech summit in Singapore. The interviewer opens the fireside chat with a warm question about your company's early pivot.",
+      "npcLine": "Take us back to 2022—when you launched the audit ledger, did you expect it to become your flagship product?",
+      "prompt": "Answer with engaging storytelling and light humor using negative inversion.",
+      "targetSentence": "Little did we realize in 2022 that our weekend side tool would outgrow the original platform.",
+      "options": [
+        "Little we realized in 2022 that our weekend side tool would outgrow the original platform.",
+        "I prefer focusing on our current flagship trajectory rather than revisiting our earliest product iterations onstage.",
+        "Little did we realize in 2022 that our weekend side tool would outgrow the original platform.",
+        "From day one in 2022, our strategic roadmap clearly anticipated that the audit ledger would anchor our growth."
+      ],
+      "correctOption": "Little did we realize in 2022 that our weekend side tool would outgrow the original platform.",
+      "explanation": "\"Little did we realize...\" pairs narrative warmth with polished C1 negative inversion."
+    },
+    {
+      "id": "s395-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The interviewer laughs and asks about the toughest leadership lesson you learned while scaling from 30 to 300 employees.",
+      "npcLine": "What is one mistake you made during hypergrowth that you wouldn't repeat today?",
+      "prompt": "Share a candid reflection using an inverted third conditional.",
+      "targetSentence": "Had I hired a seasoned operations lead a year earlier, I would have spared everyone countless late nights.",
+      "options": [
+        "During hypergrowth, some early team members naturally found it difficult to keep pace with our enterprise tempo.",
+        "Scaling from thirty to three hundred moved quickly, though our early operational systems absorbed the growth smoothly.",
+        "Had I hire a seasoned operations lead a year earlier, I would have spared everyone countless late nights.",
+        "Had I hired a seasoned operations lead a year earlier, I would have spared everyone countless late nights."
+      ],
+      "correctOption": "Had I hired a seasoned operations lead a year earlier, I would have spared everyone countless late nights.",
+      "explanation": "\"Had I hired...\" models humble, self-aware leadership that wins over live audiences."
+    },
+    {
+      "id": "s395-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host pivots to the regional market outlook as enterprise buyers tighten software scrutiny.",
+      "npcLine": "Everyone onstage today sounds gloomy about enterprise budgets—are you still optimistic about next year?",
+      "prompt": "Deliver a grounded, conditional outlook rather than empty cheerleading.",
+      "targetSentence": "Provided that vendors prove measurable payback within two quarters, regional demand remains remarkably healthy.",
+      "options": [
+        "Provided that vendors prove measurable payback within two quarters, regional demand remains remarkably healthy.",
+        "Provided that we stayed optimistic through earlier cycles, regional software demand will remain healthy regardless of ROI.",
+        "Provided that enterprise buyers ease procurement scrutiny soon, regional SaaS demand should rebound across every tier.",
+        "Macro budgets remain too volatile to call right now, so we avoid offering any outlook beyond the current quarter."
+      ],
+      "correctOption": "Provided that vendors prove measurable payback within two quarters, regional demand remains remarkably healthy.",
+      "explanation": "\"Provided that\" balances optimism with commercial realism."
+    },
+    {
+      "id": "s395-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "An audience member steps up to the aisle microphone during impromptu Q&A and asks how you stay grounded as CEO.",
+      "npcLine": "Once a company scales past five offices, how do you stop executives from living in an echo chamber?",
+      "prompt": "Offer a concrete leadership habit using the mandative subjunctive.",
+      "targetSentence": "It is imperative that every executive join at least two unfiltered customer support calls each month.",
+      "options": [
+        "It is imperative that every executive joins at least two unfiltered customer support calls each month.",
+        "Structured quarterly executive summaries from regional managers keep leadership well informed without overloading calendars.",
+        "Some distance from frontline tickets is inevitable once a global company scales beyond five regional offices.",
+        "It is imperative that every executive join at least two unfiltered customer support calls each month."
+      ],
+      "correctOption": "It is imperative that every executive join at least two unfiltered customer support calls each month.",
+      "explanation": "A specific, actionable habit in mandative subjunctive lands memorably in live Q&A."
+    },
+    {
+      "id": "s395-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "With two minutes left, a young founder in the front row asks what advice you would give yourself before signing your first enterprise deal.",
+      "npcLine": "If you could send a one-sentence memo back to your first-year founder self, what would it say?",
+      "prompt": "Respond with crisp hypothetical inversion and warmth.",
+      "targetSentence": "Were I starting over tomorrow, I would obsess over customer retention long before chasing press headlines.",
+      "options": [
+        "Were I starting over tomorrow, I would obsess over customer retention long before chasing press headlines.",
+        "I would keep our early strategy unchanged, since high-profile press coverage opened crucial enterprise doors.",
+        "Were I started over tomorrow, I would obsess over customer retention long before chasing press headlines.",
+        "Early founders should trust their own instincts above all, as outside advice rarely fits a unique market."
+      ],
+      "correctOption": "Were I starting over tomorrow, I would obsess over customer retention long before chasing press headlines.",
+      "explanation": "\"Were I starting over...\" delivers a quotable, high-craft fireside insight."
+    },
+    {
+      "id": "s395-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing fireside takeaway aloud with genuine warmth and crisp rhythm.",
+      "targetSentence": "Not only does candor earn trust in tough markets, it also attracts the exact teammates you want beside you.",
+      "phoneticTip": "Smile lightly on \"exact teammates\" and let your pitch drop cleanly on \"beside you\".",
+      "explanation": "Closing with \"Not only does...\" leaves the audience with an authentic, quotable line."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s395-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 394,
+      "prompt": "[Review from Stage 394] Complete the leadership priority: \"It is imperative that the team ___ down on core retention before adding side bets.\"",
+      "targetSentence": "It is imperative that the team double down on core retention before adding side bets.",
+      "options": [
+        "doubling",
+        "doubled",
+        "double",
+        "doubles"
+      ],
+      "correctOption": "double",
+      "explanation": "Reviews mandative subjunctive + leadership phrasal verb from Stage 394."
+    },
+    {
+      "id": "s395-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 387,
+      "prompt": "[Review from Stage 387] Complete the impromptu speaking tip: \"Seldom ___ an unprepared ramble earn credibility during a rapid-fire Q&A.\"",
+      "targetSentence": "Seldom does an unprepared ramble earn credibility during a rapid-fire Q&A.",
+      "options": [
+        "had",
+        "does",
+        "is",
+        "do"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews negative inversion from Stage 387."
+    }
+  ],
+  "contentStatus": "authored"
+}

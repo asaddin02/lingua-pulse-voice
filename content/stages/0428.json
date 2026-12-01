@@ -1,0 +1,258 @@
+{
+  "stageId": 428,
+  "stageNumber": 428,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Connected Speech: Wanna, Gonna & Elision",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "When natural reductions elevate vs. clash",
+  "vocabTheme": "Casual native cadence",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "When natural reductions elevate vs. clash",
+    "grammarSummary": "In casual native speech, reductions like \"gonna\", \"wanna\", \"kinda\", and consonant elision (\"next day\" -> /nɛks deɪ/) create relaxed warmth. Yet C2 mastery means knowing when to dial reductions back—keeping articulation crisp in formal testimony or keynotes.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Do you wanna grab a quick cup of coffee before they leave? ↗",
+      "We're gonna wrap up the last draft right after lunch today. ↘",
+      "Knowing when to drop a sound keeps your rhythm effortless without sounding sloppy. ↘"
+    ],
+    "indonesianNote": "Reduksi bunyi seperti \"wanna\", \"gonna\", dan pelesapan konsonan (elision) membuat percakapan santai terdengar sangat alami. Kunci level C2 adalah peka situasi: pakai saat santai bersama rekan, lalu kembalikan artikulasi penuh saat presentasi formal.",
+    "vocab": [
+      {
+        "word": "elision",
+        "pos": "noun",
+        "ipa": "/ɪˈlɪʒən/",
+        "meaningEn": "Dropping a weak sound or syllable naturally in rapid speech",
+        "glossId": "pelesapan bunyi dalam tutur cepat",
+        "example": "Natural elision often drops the middle /t/ in \"facts\" or \"next week\"."
+      },
+      {
+        "word": "reduction",
+        "pos": "noun",
+        "ipa": "/rɪˈdʌkʃən/",
+        "meaningEn": "Shortening an unstressed function word toward a relaxed schwa",
+        "glossId": "pemendekan bunyi kata tak bertekanan",
+        "example": "Vowel reduction turns \"going to\" into a quick, unstressed \"gonna\"."
+      },
+      {
+        "word": "schwa",
+        "pos": "noun",
+        "ipa": "/ʃwɑː/",
+        "meaningEn": "The relaxed, central unstressed vowel /ə/ at the heart of English rhythm",
+        "glossId": "bunyi vokal netral tak bertekanan",
+        "example": "Almost every casual reduction relies on a relaxed schwa sound."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The natural rise, fall, and rhythmic flow of spoken phrases",
+        "glossId": "alunan tempo dan irama bicara",
+        "example": "Her relaxed cadence instantly put nervous podcast guests at ease."
+      },
+      {
+        "word": "enunciate",
+        "pos": "verb",
+        "ipa": "/ɪˈnʌnsieɪt/",
+        "meaningEn": "To pronounce every word clearly and distinctly when clarity matters",
+        "glossId": "melafalkan setiap bunyi dengan tegas",
+        "example": "Enunciate numbers and legal terms cleanly instead of slurring them."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s428-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this relaxed friendly invitation with natural \"wanna\" reduction and rising pitch.",
+      "targetSentence": "Hey, do you wanna share a cab back to the ferry terminal? ↗",
+      "phoneticTip": "Compress \"do you wanna\" smoothly into /dʒə ˈwɑːnə/ and keep /ʃ/ soft in \"share\".",
+      "explanation": "Models casual conversational reduction where full \"want to\" would sound stiff."
+    },
+    {
+      "id": "s428-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice \"gonna\" with elision of the final /t/ in \"next\" during casual banter.",
+      "targetSentence": "I'm gonna think about it over the weekend and call you next day. ↘",
+      "phoneticTip": "Glide \"I'm gonna\" lightly, keep /θ/ crisp in \"think\", and drop /t/ between \"next\" and \"day\".",
+      "explanation": "Combines \"gonna\" with natural /t/ elision inside a consonant cluster."
+    },
+    {
+      "id": "s428-ex03",
+      "type": "speak_phrase",
+      "prompt": "Use relaxed \"kinda\" and \"sorta\" while preserving clear content-word stress.",
+      "targetSentence": "That soundtrack feels kinda quiet at first, though the rhythm picks up fast. ↘",
+      "phoneticTip": "Reduce \"kinda\" to /ˈkaɪndə/ while stressing \"quiet\" and \"rhythm\" cleanly.",
+      "explanation": "Shows how unstressed reductions spotlight the key stressed beats."
+    },
+    {
+      "id": "s428-ex04",
+      "type": "speak_phrase",
+      "prompt": "Switch upward in register: enunciate full \"going to\" cleanly for a boardroom promise.",
+      "targetSentence": "We are going to protect every client seat and ship the patch on schedule. ↘",
+      "phoneticTip": "Keep \"going to\" clearly articulated here—avoid \"gonna\" in formal executive commitments.",
+      "explanation": "Contrasts casual cadence with intentional formal enunciation."
+    },
+    {
+      "id": "s428-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice natural /d/ elision in \"old friend\" and \"hand me\" at casual speed.",
+      "targetSentence": "Could you hand me that back pack before our old friend leaves the gate? ↗",
+      "phoneticTip": "Soften the /d/ in \"hand me\" and \"old friend\" while keeping \"pack\" vs \"back\" crisp.",
+      "explanation": "Demonstrates consonant cluster simplification in everyday native flow."
+    },
+    {
+      "id": "s428-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing rule with smooth stress-timed rhythm and falling pitch.",
+      "targetSentence": "Smart speakers match their syllable reduction to the room instead of mumbling blindly. ↘",
+      "phoneticTip": "Stress \"match\", \"room\", and \"blindly\", letting the final pitch settle steadily.",
+      "explanation": "Summarizes C2 register awareness in connected speech."
+    },
+    {
+      "id": "s428-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/p/ vs /b/).",
+      "targetSentence": "pack",
+      "options": [
+        "back",
+        "pack"
+      ],
+      "correctOption": "pack",
+      "minimalPair": {
+        "targetWord": "pack",
+        "contrastWord": "back",
+        "targetIpa": "/pæk/",
+        "contrastIpa": "/bæk/",
+        "phonemeContrast": "/p/ vs /b/"
+      },
+      "phoneticTip": "Listen for the crisp puff of air on voiceless /p/ in \"pack\" versus voiced /b/ in \"back\".",
+      "explanation": "Even in rapid casual speech, stressed initial stops stay clearly aspirated."
+    },
+    {
+      "id": "s428-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "full",
+        "fool"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Notice the shorter, relaxed /ʊ/ in \"full\" compared with rounded, longer /uː/ in \"fool\".",
+      "explanation": "Clean vowel contrast prevents misunderstandings during fast casual banter."
+    },
+    {
+      "id": "s428-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this guideline on natural elision.",
+      "targetSentence": "Casual elision softens heavy consonant clusters while preserving clear primary stress.",
+      "hint": "Listen for \"elision\" and \"primary stress\".",
+      "explanation": "Explains why native reductions sound fluid rather than garbled."
+    },
+    {
+      "id": "s428-ex10",
+      "type": "listen_type",
+      "prompt": "Listen closely and transcribe this note on register and enunciation.",
+      "targetSentence": "Always enunciate key figures clearly even when the rest of your speech stays relaxed.",
+      "hint": "Notice \"enunciate\" and \"key figures\".",
+      "explanation": "Protects accuracy whenever numbers or commitments are spoken aloud."
+    },
+    {
+      "id": "s428-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this coaching conversation about \"gonna\" in interviews.",
+      "targetSentence": "Dina: Should I avoid saying \"gonna\" completely during a panel interview? Coach: Not necessarily—a light reduction sounds warm in casual small talk, though full \"going to\" fits formal answers better. Dina: That makes total sense; I will adjust my cadence and pitch to match each moment.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "That makes total sense; I will adjust my cadence and pitch to match each moment."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Should I avoid saying \"gonna\" completely during a panel interview?"
+        },
+        {
+          "speaker": "Coach",
+          "text": "Not necessarily—a light reduction sounds warm in casual small talk, though full \"going to\" fits formal answers better."
+        }
+      ],
+      "correctOrder": [
+        "Dina: Should I avoid saying \"gonna\" completely during a panel interview?",
+        "Coach: Not necessarily—a light reduction sounds warm in casual small talk, though full \"going to\" fits formal answers better.",
+        "Dina: That makes total sense; I will adjust my cadence and pitch to match each moment."
+      ],
+      "explanation": "Practical concern -> situational nuance -> confident adjustment."
+    },
+    {
+      "id": "s428-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this exchange about hearing elision in movies.",
+      "targetSentence": "Tariq: Why did the actor barely pronounce the T in \"most people\" during that scene? Coach: When a T sits between two other consonants, rapid speech drops that sound through elision. Tariq: Hearing that pattern explains why native dialogue felt twice as fast before.",
+      "dialogueLines": [
+        {
+          "speaker": "Tariq",
+          "text": "Hearing that pattern explains why native dialogue felt twice as fast before."
+        },
+        {
+          "speaker": "Coach",
+          "text": "When a T sits between two other consonants, rapid speech drops that sound through elision."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Why did the actor barely pronounce the T in \"most people\" during that scene?"
+        }
+      ],
+      "correctOrder": [
+        "Tariq: Why did the actor barely pronounce the T in \"most people\" during that scene?",
+        "Coach: When a T sits between two other consonants, rapid speech drops that sound through elision.",
+        "Tariq: Hearing that pattern explains why native dialogue felt twice as fast before."
+      ],
+      "explanation": "Listening question -> elision rule -> comprehension insight."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s428-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 423,
+      "prompt": "[Review from Stage 423] Complete the phonetics term: \"An intervocalic T softens into an alveolar ___ in American English.\"",
+      "targetSentence": "An intervocalic T softens into an alveolar flap in American English.",
+      "options": [
+        "glide",
+        "flap",
+        "pitch",
+        "pause"
+      ],
+      "correctOption": "flap",
+      "explanation": "Reviews \"alveolar flap\" from Stage 423."
+    },
+    {
+      "id": "s428-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 427,
+      "prompt": "[Review from Stage 427] Complete the understatement: \"Her applause was polite yet unmistakably ___.\"",
+      "targetSentence": "Her applause was polite yet unmistakably tepid.",
+      "options": [
+        "tepid",
+        "ardent",
+        "staunch",
+        "crisp"
+      ],
+      "correctOption": "tepid",
+      "explanation": "Reviews \"tepid\" for lukewarm reception from Stage 427."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,198 @@
+{
+  "stageId": 280,
+  "stageNumber": 280,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Executive Feature Review Demo",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Problem, demo, metrics & Q&A combined",
+  "vocabTheme": "Roadmap, launch readiness, KPIs",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Integrating problem, demo, metrics & executive Q&A",
+    "grammarSummary": "Synthesize every product demo skill—cleft emphasis for priorities, concessive \"Despite + -ing\" for constraints, hedged deductions for metrics, and diplomatic next-step framing—under live executive scrutiny.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is verifying launch readiness across all regional payment rails before Monday.",
+      "Despite tightening our QA window, zero critical bugs appeared in load testing.",
+      "We might want to gate the rollout at twenty percent of traffic during week one."
+    ],
+    "indonesianNote": "Dalam sesi tinjauan fitur bersama eksekutif, hubungkan masalah, demo, dan KPI dalam alur yang ringkas, lalu tanggapi pertanyaan tajam dengan nada tenang, berbasis data, dan fokus pada kesiapan peluncuran.",
+    "vocab": [
+      {
+        "word": "roadmap",
+        "pos": "noun",
+        "ipa": "/ˈroʊdmæp/",
+        "meaningEn": "A strategic timeline outlining upcoming product releases",
+        "glossId": "peta jalan produk",
+        "example": "This release anchors the second half of our enterprise roadmap."
+      },
+      {
+        "word": "launch readiness",
+        "pos": "noun",
+        "ipa": "/lɔːntʃ ˈrɛdinəs/",
+        "meaningEn": "Full operational, technical, and support preparation before release",
+        "glossId": "kesiapan peluncuran",
+        "example": "Every squad signed off on the launch readiness checklist yesterday."
+      },
+      {
+        "word": "KPI",
+        "pos": "noun",
+        "ipa": "/ˌkeɪ piː ˈaɪ/",
+        "meaningEn": "A key performance indicator tracking progress toward a goal",
+        "glossId": "indikator kinerja utama",
+        "example": "Activation speed is our primary KPI for the new onboarding flow."
+      },
+      {
+        "word": "rollout",
+        "pos": "noun",
+        "ipa": "/ˈroʊlaʊt/",
+        "meaningEn": "The staged release of a new product or feature to users",
+        "glossId": "peluncuran bertahap",
+        "example": "A phased rollout limits risk while real traffic warms the servers."
+      },
+      {
+        "word": "sign-off",
+        "pos": "noun",
+        "ipa": "/ˈsaɪn ɔːf/",
+        "meaningEn": "Formal approval from leadership to proceed with launch",
+        "glossId": "persetujuan resmi",
+        "example": "We need security sign-off before enabling external API access."
+      },
+      {
+        "word": "guardrail",
+        "pos": "noun",
+        "ipa": "/ˈɡɑːrdreɪl/",
+        "meaningEn": "A protective metric threshold that prevents regressions",
+        "glossId": "batas pengaman metrik",
+        "example": "Error rate serves as our main guardrail during the phased rollout."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s280-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are presenting the Q3 billing overhaul to the COO and VP of Engineering for final launch sign-off.",
+      "npcLine": "We have fifteen minutes. Before you share your screen, frame the core problem and KPI.",
+      "prompt": "Open concisely by spotlighting the top business priority.",
+      "targetSentence": "What matters most is trimming invoice setup from twelve minutes to two, our core activation KPI.",
+      "options": [
+        "We redesigned the entire billing interface to modernize the visual layout and align it with our updated design system.",
+        "What matter most is cutting invoice setup from twelve minutes down to two across our onboarding flow.",
+        "What matters most is trimming invoice setup from twelve minutes to two, our core activation KPI.",
+        "Let me walk through the new billing settings screens first, and then I will summarize the target KPIs at the end."
+      ],
+      "correctOption": "What matters most is trimming invoice setup from twelve minutes to two, our core activation KPI.",
+      "explanation": "Executive openings lead immediately with the headline problem and measurable KPI."
+    },
+    {
+      "id": "s280-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "During the live walkthrough, the COO notices an unfamiliar spike in last week's beta error logs.",
+      "npcLine": "Wait—why did checkout retries jump last Thursday in your beta chart?",
+      "prompt": "Offer a calm, data-grounded diagnosis without guessing wildly.",
+      "targetSentence": "A partner gateway update must have triggered those retries, because our own API logs stayed clean.",
+      "options": [
+        "A partner gateway update must has triggered those Thursday retries, since our own API logs stayed clean.",
+        "Those retries were most likely caused by beta testers clicking submit repeatedly while learning the new layout.",
+        "We are still reviewing the Thursday beta logs, so let's move through the demo and follow up by email later.",
+        "A partner gateway update must have triggered those retries, because our own API logs stayed clean."
+      ],
+      "correctOption": "A partner gateway update must have triggered those retries, because our own API logs stayed clean.",
+      "explanation": "\"Must have + past participle\" paired with concrete evidence shows technical command."
+    },
+    {
+      "id": "s280-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP of Engineering asks whether support and documentation are truly ready for Monday.",
+      "npcLine": "Engineering looks solid, yet I am worried support might get overwhelmed on launch day.",
+      "prompt": "Reassure leadership about launch readiness despite a compressed schedule.",
+      "targetSentence": "Despite working on a tight timeline, support completed runbook training and verified every help article.",
+      "options": [
+        "Support teams generally handle billing updates smoothly, so they can finalize the remaining help docs on Tuesday.",
+        "Despite working on a tight timeline, support completed runbook training and verified every help article.",
+        "In spite of the compressed timeline, we plan to run a live training session for support right after Monday's release.",
+        "Despite we worked on a tight schedule, support finished runbook training and reviewed the main help articles."
+      ],
+      "correctOption": "Despite working on a tight timeline, support completed runbook training and verified every help article.",
+      "explanation": "\"Despite + -ing\" acknowledges time pressure while proving operational readiness."
+    },
+    {
+      "id": "s280-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The COO wants to know how you will protect existing enterprise accounts during launch week.",
+      "npcLine": "If we grant sign-off today, how do we keep our top fifty clients safe from regressions?",
+      "prompt": "Propose a disciplined staged rollout with clear guardrails.",
+      "targetSentence": "We might want to start with a ten-percent rollout and watch our latency guardrail for forty-eight hours.",
+      "options": [
+        "We might want to start with a ten-percent rollout and watch our latency guardrail for forty-eight hours.",
+        "Our top fifty enterprise clients run predictable billing cycles, so standard monitoring should catch any minor regressions.",
+        "Enabling the release for all clients Monday morning avoids maintaining two parallel billing paths during launch week.",
+        "We might wanting to enable the billing overhaul for ten percent of clients and check latency over two days."
+      ],
+      "correctOption": "We might want to start with a ten-percent rollout and watch our latency guardrail for forty-eight hours.",
+      "explanation": "Proposing a gated rollout with explicit guardrails builds executive trust."
+    },
+    {
+      "id": "s280-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP asks whether to bundle an extra analytics widget into Monday's release.",
+      "npcLine": "Should we squeeze the new revenue chart into Monday's push as well?",
+      "prompt": "Politely defend release stability and roadmap discipline.",
+      "targetSentence": "I'd rather you held the revenue chart for sprint two so Monday's launch readiness stays airtight.",
+      "options": [
+        "I'd rather you held the revenue chart for sprint two so Monday's launch readiness stays airtight.",
+        "If engineering feels comfortable with the risk, we can bundle the revenue chart into Monday's push as a quick win.",
+        "We cannot accept any additional scope requests during an executive review once the release branch has been cut.",
+        "I'd rather you holding the revenue chart for sprint two so Monday's launch checklist stays focused."
+      ],
+      "correctOption": "I'd rather you held the revenue chart for sprint two so Monday's launch readiness stays airtight.",
+      "explanation": "\"I'd rather you + past simple\" pushes back tactfully to protect release quality."
+    },
+    {
+      "id": "s280-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your crisp closing line to request formal launch sign-off.",
+      "targetSentence": "In spite of our ambitious roadmap, every guardrail is green and we are ready for sign-off.",
+      "phoneticTip": "Pause lightly after \"roadmap\" and land firmly on \"ready for sign-off\".",
+      "explanation": "A concise, confident close invites a clear executive decision."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s280-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 279,
+      "prompt": "[Review from Stage 279] Complete the plain-English framing: \"Despite ___ complex encryption behind the scenes, login takes one tap.\"",
+      "targetSentence": "Despite running complex encryption behind the scenes, login takes one tap.",
+      "options": [
+        "ran",
+        "to run",
+        "run",
+        "running"
+      ],
+      "correctOption": "running",
+      "explanation": "Reviews Stage 279 \"Despite + -ing\" for translating technical work into simple UX."
+    },
+    {
+      "id": "s280-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 250,
+      "prompt": "[Review from Stage 250] Complete the balanced conclusion: \"___ the tight deadline, every stakeholder aligned on the Q3 plan.\"",
+      "targetSentence": "Despite the tight deadline, every stakeholder aligned on the Q3 plan.",
+      "options": [
+        "Because",
+        "Whereas",
+        "Despite",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite\" introduces a noun phrase (\"the tight deadline\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

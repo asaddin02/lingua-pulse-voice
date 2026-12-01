@@ -1,0 +1,198 @@
+{
+  "stageId": 310,
+  "stageNumber": 310,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Async Crisis Comms & Stakeholder Digest",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Executive summary + action plan",
+  "vocabTheme": "Outage, customer impact, ETA",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Executive summary + action plan",
+    "grammarSummary": "Lead calm, high-trust incident communication by opening with customer impact and status, committing to a clear update cadence, and using measured B2+ deduction and hedging while root cause is still under verification.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most right now is restoring checkout availability before dissecting every log line.",
+      "The regional cache eviction might have triggered the spike in database timeouts.",
+      "Despite elevated latency in EU-West, zero customer transactions were lost during the window."
+    ],
+    "indonesianNote": "Saat terjadi gangguan sistem (outage), eksekutif dan pelanggan butuh kepastian yang tenang, bukan spekulasi teknis yang berbelit. Sampaikan dampak pelanggan, langkah pemulihan saat ini, dan jadwal pembaruan berikutnya (next update ETA).",
+    "vocab": [
+      {
+        "word": "outage",
+        "pos": "noun",
+        "ipa": "/ˈaʊtɪdʒ/",
+        "meaningEn": "Unplanned period when a critical service becomes unavailable",
+        "glossId": "gangguan layanan total",
+        "example": "Our status page posted an initial notice within four minutes of the outage."
+      },
+      {
+        "word": "degraded",
+        "pos": "adjective",
+        "ipa": "/dɪˈɡreɪdɪd/",
+        "meaningEn": "Operating noticeably slower or with partial errors rather than full failure",
+        "glossId": "kinerja menurun",
+        "example": "Search remained accessible in a degraded state while replicas rebuilt."
+      },
+      {
+        "word": "incident commander",
+        "pos": "noun",
+        "ipa": "/ˈɪnsɪdənt kəˈmændər/",
+        "meaningEn": "Single designated leader coordinating triage and communications during a crisis",
+        "glossId": "komandan penanganan insiden",
+        "example": "The incident commander assigned one owner solely to stakeholder updates."
+      },
+      {
+        "word": "blast radius",
+        "pos": "noun",
+        "ipa": "/blæst ˈreɪdiəs/",
+        "meaningEn": "Total scope of customers, regions, or features affected by a failure",
+        "glossId": "jangkauan dampak gangguan",
+        "example": "Feature flags limited the blast radius to three percent of enterprise tenants."
+      },
+      {
+        "word": "stabilize",
+        "pos": "verb",
+        "ipa": "/ˈsteɪbəlaɪz/",
+        "meaningEn": "Bring an erratic system back to steady, predictable operation",
+        "glossId": "menstabilkan sistem",
+        "example": "Rolling back the edge config stabilized error rates within six minutes."
+      },
+      {
+        "word": "digest",
+        "pos": "noun",
+        "ipa": "/ˈdaɪdʒɛst/",
+        "meaningEn": "Structured summary compiling key facts and next steps for busy leaders",
+        "glossId": "ringkasan berkala",
+        "example": "Send a clean stakeholder digest every thirty minutes until full recovery."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s310-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Checkout errors spiked to 18% in EU-West five minutes ago. The VP of Customer Success pings you on Slack asking what to tell enterprise accounts.",
+      "npcLine": "Three enterprise accounts just emailed about checkout errors! Should I tell them we are down everywhere?",
+      "prompt": "Give a calm, precise executive summary defining the blast radius and next update time.",
+      "targetSentence": "What matters most is keeping our message accurate: checkout is degraded in EU-West only, rollback is underway, and our next update is in fifteen minutes.",
+      "options": [
+        "Let's notify all global enterprise accounts that checkout is experiencing widespread instability until engineering confirms a full recovery window.",
+        "Tell affected accounts that an upstream regional infrastructure issue is impacting checkout and that we will follow up once metrics fully stabilize.",
+        "We should probably hold off on replying to enterprise accounts for an hour until engineering completes the root-cause analysis and post-mortem.",
+        "What matters most is keeping our message accurate: checkout is degraded in EU-West only, rollback is underway, and our next update is in fifteen minutes."
+      ],
+      "correctOption": "What matters most is keeping our message accurate: checkout is degraded in EU-West only, rollback is underway, and our next update is in fifteen minutes.",
+      "explanation": "Accurate scope, active mitigation, and a timed next update immediately lower executive panic."
+    },
+    {
+      "id": "s310-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CTO joins the incident channel and asks whether the root cause is confirmed yet.",
+      "npcLine": "Do we know for certain what triggered the EU-West database saturation?",
+      "prompt": "Share a disciplined working hypothesis without overclaiming certainty.",
+      "targetSentence": "Our morning config push might have disabled connection pooling, though we are verifying metrics right now.",
+      "options": [
+        "The morning config push must has disabled connection pooling, because EU-West latency jumped right after deployment.",
+        "Based on the sudden saturation pattern, we are confident a regional traffic spike exhausted the pool, even before checking traces.",
+        "Our morning config push might have disabled connection pooling, though we are verifying metrics right now.",
+        "Engineering is still pulling the EU-West database dashboards, so it is too early to share even a preliminary working hypothesis."
+      ],
+      "correctOption": "Our morning config push might have disabled connection pooling, though we are verifying metrics right now.",
+      "explanation": "Hedged past modals (\"might have disabled\") separate working hypotheses from verified facts."
+    },
+    {
+      "id": "s310-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Error rates have dropped back below 1% after the rollback, and Support asks if they can promise zero data loss.",
+      "npcLine": "Customers are asking whether any paid orders vanished during the twenty-minute window. Can we reassure them?",
+      "prompt": "Communicate verified data integrity clearly using concessive framing.",
+      "targetSentence": "Despite the twenty-minute checkout slowdown, our ledger audit confirms zero paid orders were lost.",
+      "options": [
+        "Despite the brief checkout slowdown, we should advise clients to reconcile their payment records manually just in case.",
+        "Despite the twenty-minute checkout slowdown, our ledger audit confirms zero paid orders were lost.",
+        "Despite we had a twenty-minute checkout slowdown, our ledger audit confirms zero paid orders were lost.",
+        "We are still waiting on the finance reconciliation batch, so let's tell customers no order loss has been reported so far."
+      ],
+      "correctOption": "Despite the twenty-minute checkout slowdown, our ledger audit confirms zero paid orders were lost.",
+      "explanation": "Leading with verified data integrity directly addresses the customer's biggest fear."
+    },
+    {
+      "id": "s310-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The service has been stable for forty minutes. The CEO asks whether to send a long technical apology email to all users right away.",
+      "npcLine": "Should we blast a three-page technical explanation to our entire mailing list tonight?",
+      "prompt": "Recommend a targeted, scannable stakeholder digest using polite hedging.",
+      "targetSentence": "We might want to notify only affected EU-West tenants tonight and share the full post-mortem digest within forty-eight hours.",
+      "options": [
+        "We might want to notify only affected EU-West tenants tonight and share the full post-mortem digest within forty-eight hours.",
+        "We might wanting to notify affected EU-West tenants tonight and close the incident without publishing a formal post-mortem.",
+        "Sending a detailed technical explanation to our full mailing list tonight demonstrates transparency even for unaffected regions.",
+        "Since checkout stabilized within forty minutes, we might want to skip a written digest unless enterprise clients ask directly."
+      ],
+      "correctOption": "We might want to notify only affected EU-West tenants tonight and share the full post-mortem digest within forty-eight hours.",
+      "explanation": "Targeting impacted accounts avoids alarming unaffected users while committing to transparent follow-through."
+    },
+    {
+      "id": "s310-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "During the next morning's executive debrief, the COO asks what prevented an even larger global outage.",
+      "npcLine": "Why didn't this config change take down North America and APAC at the same time?",
+      "prompt": "Highlight the value of staged rollouts using an inverted conditional.",
+      "targetSentence": "Had we deployed the config globally at once, we would have tripled the blast radius across all regions.",
+      "options": [
+        "Had we deployed globally, North America's lower traffic volume at that hour would have masked the pool exhaustion.",
+        "APAC and North America were running slightly older connection-pool defaults, which probably insulated them from the push.",
+        "Staged rollouts mainly delay incident detection, whereas simultaneous global deploys surface configuration bugs much faster.",
+        "Had we deployed the config globally at once, we would have tripled the blast radius across all regions."
+      ],
+      "correctOption": "Had we deployed the config globally at once, we would have tripled the blast radius across all regions.",
+      "explanation": "Explaining how regional blast-radius containment worked builds executive confidence in engineering safeguards."
+    },
+    {
+      "id": "s310-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final recovery digest summary aloud with calm leadership.",
+      "targetSentence": "In spite of yesterday's brief outage, service is fully stabilized and our automated config safeguard is already live.",
+      "phoneticTip": "Stress \"fully stabilized\" and \"already live\" with steady downward pitch.",
+      "explanation": "Closing a crisis digest on verified recovery plus immediate prevention restores full trust."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s310-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 309,
+      "prompt": "[Review from Stage 309] Choose the right launch phrasal verb: \"We will ___ the new billing dashboard to ten percent of users first.\"",
+      "targetSentence": "We will roll out the new billing dashboard to ten percent of users first.",
+      "options": [
+        "roll out",
+        "touch base",
+        "phase out",
+        "scale back"
+      ],
+      "correctOption": "roll out",
+      "explanation": "Reviews Stage 309 high-frequency workplace phrasal verbs."
+    },
+    {
+      "id": "s310-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 294,
+      "prompt": "[Review from Stage 294] Complete the incident safety term: \"We added a canary ___ so bad releases halt automatically.\"",
+      "targetSentence": "We added a canary safeguard so bad releases halt automatically.",
+      "options": [
+        "rubric",
+        "safeguard",
+        "benchmark",
+        "shoutout"
+      ],
+      "correctOption": "safeguard",
+      "explanation": "Reviews Stage 294 post-mortem and prevention vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

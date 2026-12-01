@@ -1,0 +1,313 @@
+{
+  "stageId": 102,
+  "stageNumber": 102,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Checking In at the Airport",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Can/Could for seat & luggage requests",
+  "vocabTheme": "Window seat, carry-on, boarding pass",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Can/Could for seat & luggage requests",
+    "grammarSummary": "At the check-in desk, use \"Could I...\" or \"Can I...\" with \"please\" to ask for a preferred seat or extra luggage help politely.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, could I have a window seat near the front, please?",
+      "Can I take this small backpack as my carry-on bag?",
+      "Could you print a paper boarding pass for me, please?"
+    ],
+    "indonesianNote": "Di konter bandara, gunakan \"Could I...\" atau \"Could you...\" daripada \"I want...\" agar permintaan kursi atau bagasi terdengar lebih sopan dan ramah bagi petugas.",
+    "vocab": [
+      {
+        "word": "window seat",
+        "pos": "noun",
+        "ipa": "/ˈwɪndoʊ siːt/",
+        "meaningEn": "An airplane seat right next to the window",
+        "glossId": "kursi dekat jendela",
+        "example": "Could I switch to a window seat if one is open?"
+      },
+      {
+        "word": "carry-on",
+        "pos": "noun",
+        "ipa": "/ˈkæri ɑːn/",
+        "meaningEn": "A small bag you bring inside the airplane cabin",
+        "glossId": "tas kabin",
+        "example": "My carry-on fits easily inside the overhead bin."
+      },
+      {
+        "word": "boarding pass",
+        "pos": "noun",
+        "ipa": "/ˈbɔːrdɪŋ pæs/",
+        "meaningEn": "A ticket that lets you get on the airplane",
+        "glossId": "tiket naik pesawat",
+        "example": "Keep your boarding pass ready at the security gate."
+      },
+      {
+        "word": "aisle",
+        "pos": "noun",
+        "ipa": "/aɪl/",
+        "meaningEn": "The narrow walking path between rows of seats",
+        "glossId": "lorong pesawat",
+        "example": "She prefers an aisle seat on long flights."
+      },
+      {
+        "word": "scale",
+        "pos": "noun",
+        "ipa": "/skeɪl/",
+        "meaningEn": "A machine that measures how heavy your luggage is",
+        "glossId": "timbangan",
+        "example": "Please lift your suitcase onto the baggage scale."
+      },
+      {
+        "word": "fragile",
+        "pos": "adjective",
+        "ipa": "/ˈfrædʒəl/",
+        "meaningEn": "Easily broken and needing careful handling",
+        "glossId": "mudah pecah",
+        "example": "Could you put a fragile sticker on this box?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s102-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to politely ask for a window seat.",
+      "targetSentence": "Could I have a window seat, please?",
+      "wordTiles": [
+        "could",
+        "i",
+        "have",
+        "a",
+        "window",
+        "seat",
+        "please",
+        "has",
+        "your"
+      ],
+      "hint": "Begin with \"Could I have\".",
+      "explanation": "\"Could I have..., please?\" is the standard polite request at check-in."
+    },
+    {
+      "id": "s102-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request about your cabin bag.",
+      "targetSentence": "Can I keep this carry-on bag with me?",
+      "wordTiles": [
+        "can",
+        "i",
+        "keep",
+        "this",
+        "carry",
+        "on",
+        "bag",
+        "with",
+        "me",
+        "kept",
+        "my"
+      ],
+      "hint": "Use the base verb \"keep\" after \"Can I\".",
+      "explanation": "Modal verbs like \"can\" are always followed by the base verb."
+    },
+    {
+      "id": "s102-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask the clerk to check your suitcase.",
+      "targetSentence": "Excuse me, could you tag my suitcase for Bali?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "could",
+        "you",
+        "tag",
+        "my",
+        "suitcase",
+        "for",
+        "bali",
+        "tagged",
+        "she"
+      ],
+      "hint": "Start with \"Excuse me, could you\".",
+      "explanation": "\"Excuse me\" politely gets the agent's attention before a request."
+    },
+    {
+      "id": "s102-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the desk request: \"___ you print my boarding pass, please?\"",
+      "targetSentence": "Could you print my boarding pass, please?",
+      "options": [
+        "Could",
+        "Did",
+        "Are",
+        "Have"
+      ],
+      "correctOption": "Could",
+      "explanation": "Use \"Could you + base verb\" to ask someone to do something politely."
+    },
+    {
+      "id": "s102-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the luggage question: \"Can I ___ this box on the scale now?\"",
+      "targetSentence": "Can I put this box on the scale now?",
+      "options": [
+        "puts",
+        "putting",
+        "to put",
+        "put"
+      ],
+      "correctOption": "put",
+      "explanation": "Always use the bare infinitive \"put\" after \"Can I\"."
+    },
+    {
+      "id": "s102-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the modal verb mistake.",
+      "flawedSentence": "Could I to sit near the aisle, please?",
+      "targetSentence": "Could I sit near the aisle, please?",
+      "options": [
+        "Could I sitting near the aisle, please?",
+        "Could me sit near the aisle, please?",
+        "Could I sit near the aisle, please?",
+        "Could I sat near the aisle, please?"
+      ],
+      "correctOption": "Could I sit near the aisle, please?",
+      "explanation": "Do not add \"to\" after \"could\"; use \"Could I sit\"."
+    },
+    {
+      "id": "s102-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact luggage request.",
+      "targetSentence": "Could you place a fragile sticker on my bag, please?",
+      "hint": "Listen for \"fragile sticker\".",
+      "explanation": "Asking for a fragile sticker protects delicate items in checked luggage."
+    },
+    {
+      "id": "s102-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this seat request aloud with a polite rising tone.",
+      "targetSentence": "Excuse me, can I change to an aisle seat, please?",
+      "phoneticTip": "Remember the \"s\" in \"aisle\" is silent (/aɪl/).",
+      "explanation": "Pronouncing \"aisle\" clearly helps check-in staff understand your preference."
+    },
+    {
+      "id": "s102-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bolehkah saya meminta kursi dekat jendela?",
+      "prompt": "Translate into English: \"Permisi, bolehkah saya meminta kursi dekat jendela?\"",
+      "targetSentence": "Excuse me, could I have a window seat?",
+      "options": [
+        "Thank you, my suitcase is very heavy.",
+        "Excuse me, could I have a window seat?",
+        "Sorry, I lost my boarding pass yesterday.",
+        "Excuse me, did I buy an aisle seat?"
+      ],
+      "correctOption": "Excuse me, could I have a window seat?",
+      "explanation": "\"Permisi, bolehkah saya meminta...\" translates naturally to \"Excuse me, could I have...\"."
+    },
+    {
+      "id": "s102-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Thank you, here is your boarding pass.\"",
+      "targetSentence": "Terima kasih, ini tiket naik pesawat Anda.",
+      "options": [
+        "Terima kasih, ini tiket naik pesawat Anda.",
+        "Maaf, koper saya terlalu berat hari ini.",
+        "Tolong letakkan tas kabin Anda di atas.",
+        "Permisi, di mana timbangan bagasi saya?"
+      ],
+      "correctOption": "Terima kasih, ini tiket naik pesawat Anda.",
+      "explanation": "\"Here is your boarding pass\" artinya \"ini tiket naik pesawat Anda\"."
+    },
+    {
+      "id": "s102-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each airport check-in term with its Indonesian meaning.",
+      "targetSentence": "Matched four airport check-in words.",
+      "pairs": [
+        {
+          "left": "window seat",
+          "right": "kursi dekat jendela"
+        },
+        {
+          "left": "carry-on",
+          "right": "tas kabin"
+        },
+        {
+          "left": "boarding pass",
+          "right": "tiket naik pesawat"
+        },
+        {
+          "left": "fragile",
+          "right": "mudah pecah"
+        }
+      ],
+      "explanation": "Essential vocabulary for smooth airport check-in."
+    },
+    {
+      "id": "s102-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this airport check-in conversation in the right order.",
+      "targetSentence": "Agent: May I see your passport, please? Traveler: Sure, here it is. Could I get a window seat? Agent: Of course, you are in seat 14A.",
+      "dialogueLines": [
+        {
+          "speaker": "Agent",
+          "text": "Of course, you are in seat 14A."
+        },
+        {
+          "speaker": "Agent",
+          "text": "May I see your passport, please?"
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Sure, here it is. Could I get a window seat?"
+        }
+      ],
+      "correctOrder": [
+        "Agent: May I see your passport, please?",
+        "Traveler: Sure, here it is. Could I get a window seat?",
+        "Agent: Of course, you are in seat 14A."
+      ],
+      "explanation": "Passport check -> seat request -> seat confirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s102-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 75,
+      "prompt": "[Review from Stage 75] Complete the arrival answer: \"I am staying ___ five nights.\"",
+      "targetSentence": "I am staying for five nights.",
+      "options": [
+        "on",
+        "by",
+        "at",
+        "for"
+      ],
+      "correctOption": "for",
+      "explanation": "Use \"for\" before a length of time like \"five nights\"."
+    },
+    {
+      "id": "s102-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 10,
+      "prompt": "[Review from Stage 10] Choose the correct Yes/No check-in question.",
+      "flawedSentence": "Is you flying to Singapore today?",
+      "targetSentence": "Are you flying to Singapore today?",
+      "options": [
+        "Are you flying to Singapore today?",
+        "Be you flying to Singapore today?",
+        "Am you flying to Singapore today?",
+        "Does you flying to Singapore today?"
+      ],
+      "correctOption": "Are you flying to Singapore today?",
+      "explanation": "Always pair \"you\" with \"Are\" in Yes/No questions."
+    }
+  ],
+  "contentStatus": "authored"
+}

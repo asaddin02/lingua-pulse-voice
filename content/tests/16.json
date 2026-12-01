@@ -1,0 +1,490 @@
+{
+  "testId": 16,
+  "code": "TOEFL-SPK-INT",
+  "title": "TOEFL-Style Speaking Integrated Summary",
+  "category": "TOEFL-Style Practice",
+  "scoringScale": "Estimated 0-30 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t16-list-1",
+      "section": "listening",
+      "partLabel": "Task 2 Conversation Check 1",
+      "prompt": "Why does the female student oppose closing the North Campus Shuttle on weekends?",
+      "scriptOrPassage": "Man: Did you see the transit notice? They're pausing the North Campus Shuttle on Saturdays and Sundays to save fuel.\nWoman: Honestly, that's a terrible move. First, plenty of science majors have weekend lab shifts up on North Hill, and walking forty minutes uphill in winter isn't realistic. Second, the city bus they suggested only runs once an hour and drops you six blocks from the dorms.",
+      "options": [
+        "She wants to drive her own car on the shuttle lane.",
+        "Science majors need it for weekend lab shifts, and the alternative city bus is infrequent and drops riders far from dorms.",
+        "The shuttle drivers are asking for longer weekend hours.",
+        "North Hill labs are permanently closed on Saturdays."
+      ],
+      "correctOption": "Science majors need it for weekend lab shifts, and the alternative city bus is infrequent and drops riders far from dorms.",
+      "explanation": "She gives two concrete objections: weekend lab shifts on North Hill and the infrequent, inconvenient city bus stop."
+    },
+    {
+      "id": "t16-list-2",
+      "section": "listening",
+      "partLabel": "Task 2 Conversation Check 2",
+      "prompt": "Why does the male student support converting the old bookstore lounge into a 24-hour quiet study hall?",
+      "scriptOrPassage": "Woman: I can't believe they're turning the second-floor bookstore café into a silent 24-hour study hall.\nMan: Actually, I'm thrilled. During midterms, the main library fills up by 9 a.m. and people end up studying on hallway floors. Plus, the student union right across the courtyard already has two coffee shops, so we're not really losing a place to grab espresso.",
+      "options": [
+        "It relieves overcrowding in the main library, and nearby coffee shops already cover café demand.",
+        "He dislikes drinking coffee anywhere on campus.",
+        "The bookstore is moving off campus to a downtown mall.",
+        "The student union is closing permanently next semester."
+      ],
+      "correctOption": "It relieves overcrowding in the main library, and nearby coffee shops already cover café demand.",
+      "explanation": "He points out library overcrowding during midterms and notes two coffee shops already exist across the courtyard."
+    },
+    {
+      "id": "t16-list-3",
+      "section": "listening",
+      "partLabel": "Task 2 Conversation Check 3",
+      "prompt": "What is the woman's second objection to mandatory print-quota reductions?",
+      "scriptOrPassage": "Man: The IT office is cutting free student printing from 400 pages to 150 pages per semester to cut paper waste.\nWoman: I get the environmental goal, but 150 pages is way too low. Literature and law students have to bring printed course packets to open-book seminars where laptops aren't allowed. And if we run out, paying fifteen cents a page at the copy center adds up fast for students on tight budgets.",
+      "options": [
+        "The IT office refuses to recycle used paper.",
+        "Campus printers frequently run out of colored ink.",
+        "Professors prefer receiving essays by postal mail.",
+        "Paying fifteen cents per extra page at the copy center creates a financial burden for budget-conscious students."
+      ],
+      "correctOption": "Paying fifteen cents per extra page at the copy center creates a financial burden for budget-conscious students.",
+      "explanation": "Her first objection is open-book seminars requiring paper; her second is the 15-cent per-page copy center cost."
+    },
+    {
+      "id": "t16-list-4",
+      "section": "listening",
+      "partLabel": "Task 2 Conversation Check 4",
+      "prompt": "Why does the student favor moving the annual student art fair outdoors to the main quad?",
+      "scriptOrPassage": "Woman: Moving the student art fair from the basement gallery to the main quad sounds risky if it rains.\nMan: They're setting up weatherproof canopies, so rain won't ruin anything. Better yet, hundreds of students walk across the quad between classes every hour, whereas hardly anyone ever finds that basement gallery. Artists will actually sell their work this year.",
+      "options": [
+        "Outdoor booths do not require student registration.",
+        "Weatherproof canopies handle rain, and high foot traffic across the quad will give student artists far more visibility and sales.",
+        "The basement gallery is too bright for oil paintings.",
+        "The university banned indoor exhibitions."
+      ],
+      "correctOption": "Weatherproof canopies handle rain, and high foot traffic across the quad will give student artists far more visibility and sales.",
+      "explanation": "He addresses the rain concern (canopies) and highlights much higher foot traffic and sales potential."
+    },
+    {
+      "id": "t16-list-5",
+      "section": "listening",
+      "partLabel": "Task 3 Lecture Example 1",
+      "prompt": "How does the professor's example of the cleaner wrasse fish illustrate mutualism?",
+      "scriptOrPassage": "Let's look at coral reefs to see how mutualism works in action. Tiny fish called cleaner wrasses set up 'cleaning stations' where larger reef fish—even predators like groupers—pause and open their gills. The wrasse eats parasites and dead scales right off the grouper. The wrasse gets an easy meal, and the grouper stays healthy and parasite-free without eating its helper.",
+      "options": [
+        "Both species benefit directly: the wrasse obtains food while the larger fish is cleared of harmful parasites.",
+        "Both fish compete for the same scarce reef territory.",
+        "The grouper tricks the wrasse in order to ambush it.",
+        "The wrasse harms the grouper by removing healthy scales."
+      ],
+      "correctOption": "Both species benefit directly: the wrasse obtains food while the larger fish is cleared of harmful parasites.",
+      "explanation": "Mutualism is defined by reciprocal benefit; here, food for the wrasse and parasite removal for the grouper."
+    },
+    {
+      "id": "t16-list-6",
+      "section": "listening",
+      "partLabel": "Task 3 Lecture Example 2",
+      "prompt": "In the psychology lecture, how does the gym membership scenario illustrate the sunk-cost fallacy?",
+      "scriptOrPassage": "Picture a student who pays $300 upfront for a non-refundable annual gym pass near his old apartment. Two months later, he moves across town, so getting to that gym now takes a 50-minute bus ride each way. Even though a cheaper gym sits two minutes from his new place, he keeps enduring the miserable commute just because he 'already paid for the year.'",
+      "options": [
+        "The student stops exercising altogether after moving apartments.",
+        "The student buys two memberships to compare their equipment.",
+        "The student negotiates a partial refund and switches gyms immediately.",
+        "The student continues enduring an inefficient commute because he cannot let go of money already spent and unrecoverable."
+      ],
+      "correctOption": "The student continues enduring an inefficient commute because he cannot let go of money already spent and unrecoverable.",
+      "explanation": "He lets an unrecoverable past cost ($300) dictate a worse present decision instead of evaluating future costs and benefits."
+    },
+    {
+      "id": "t16-list-7",
+      "section": "listening",
+      "partLabel": "Task 3 Lecture Example 3",
+      "prompt": "How does the bookstore pricing experiment demonstrate the decoy effect?",
+      "scriptOrPassage": "Researchers tested subscription offers for a digital magazine. Option A was online-only for $40; Option B was print-plus-online for $95. Most readers chose the $40 plan. Then researchers added Option C: print-only for $95. Almost nobody bought print-only, yet suddenly 70% of buyers picked the $95 print-plus-online bundle because it looked like a bargain next to Option C.",
+      "options": [
+        "Lowering the online-only price to $20 doubled magazine readership.",
+        "Removing all pricing labels caused consumers to buy randomly.",
+        "Adding an unattractive print-only option at $95 made the $95 bundle look far more valuable, shifting buyer preference.",
+        "Readers preferred print-only subscriptions once online access was removed."
+      ],
+      "correctOption": "Adding an unattractive print-only option at $95 made the $95 bundle look far more valuable, shifting buyer preference.",
+      "explanation": "Option C served as an asymmetrically dominated decoy that nudged buyers toward the higher-priced bundle."
+    },
+    {
+      "id": "t16-list-8",
+      "section": "listening",
+      "partLabel": "Task 3 Lecture Example 4",
+      "prompt": "Why does the professor mention the monarch butterfly and the viceroy butterfly?",
+      "scriptOrPassage": "Consider two North American butterflies: the toxic monarch and the viceroy. Both display nearly identical bright orange-and-black wing patterns. When a young bird eats a monarch and gets sick, it learns to avoid that vivid color pattern. Because the viceroy shares the same warning coloration—and is also mildly distasteful—predators learn the lesson twice as fast, benefiting both species.",
+      "options": [
+        "To illustrate Müllerian mimicry, where two unpalatable species share a warning signal to accelerate predator avoidance.",
+        "To show how butterflies camouflage themselves against tree bark.",
+        "To explain why birds migrate south before winter.",
+        "To prove that viceroy butterflies are completely edible to birds."
+      ],
+      "correctOption": "To illustrate Müllerian mimicry, where two unpalatable species share a warning signal to accelerate predator avoidance.",
+      "explanation": "Both species are distasteful and share the same warning coloration, reinforcing predator learning for mutual protection."
+    },
+    {
+      "id": "t16-list-9",
+      "section": "listening",
+      "partLabel": "Task 4 Lecture Summary Check 1",
+      "prompt": "What two adaptations do desert plants use to survive extreme drought according to the lecture?",
+      "scriptOrPassage": "Desert plants rely on two major water-conservation strategies. First, succulents like barrel cacti store water internally in spongy, pleated stems that expand after rare cloudbursts and shrink slowly during dry months. Second, deep-rooted shrubs like mesquite send taproots more than twenty meters underground to tap permanent groundwater reserves far beneath the dry surface sand.",
+      "options": [
+        "Growing wide, thin leaves to catch morning fog and shedding their roots in winter.",
+        "Storing rainwater in expandable spongy stems and sending deep taproots down to groundwater.",
+        "Blooming only at midnight and absorbing salt from desert soil.",
+        "Floating on seasonal ponds and storing nectar in hollow flowers."
+      ],
+      "correctOption": "Storing rainwater in expandable spongy stems and sending deep taproots down to groundwater.",
+      "explanation": "The lecture cleanly contrasts internal stem storage (barrel cacti) with deep groundwater taproots (mesquite)."
+    },
+    {
+      "id": "t16-list-10",
+      "section": "listening",
+      "partLabel": "Task 4 Lecture Summary Check 2",
+      "prompt": "What two ways did ancient Roman builders make harbor concrete unusually durable?",
+      "scriptOrPassage": "Modern marine concrete often cracks within decades, yet Roman piers have survived two millennia of saltwater waves. Engineers found two key reasons. First, Romans mixed volcanic ash with lime, triggering a chemical reaction with seawater that grows interlocking mineral crystals that actually strengthen the concrete over time. Second, they left tiny undissolved lime clasts inside the mortar; when hairline cracks let seawater in, those clasts dissolve and recrystallize to self-heal the fracture.",
+      "options": [
+        "Coating piers in molten bronze and reinforcing them with steel rods.",
+        "Replacing mortar with carved wooden beams soaked in olive oil.",
+        "Combining volcanic ash with seawater to grow strengthening crystals, and retaining lime clasts that self-heal micro-cracks.",
+        "Building harbors exclusively in freshwater lakes away from ocean tides."
+      ],
+      "correctOption": "Combining volcanic ash with seawater to grow strengthening crystals, and retaining lime clasts that self-heal micro-cracks.",
+      "explanation": "The professor highlights volcanic-ash mineral growth and self-healing lime clasts."
+    },
+    {
+      "id": "t16-list-11",
+      "section": "listening",
+      "partLabel": "Task 4 Lecture Summary Check 3",
+      "prompt": "Which two psychological mechanisms explain why background music influences restaurant spending?",
+      "scriptOrPassage": "Hospitality researchers have identified two distinct ways background music shapes diner behavior. First, tempo regulates pace: slow instrumental ballads encourage guests to linger longer at the table, which reliably boosts orders of desserts and second drinks. Second, genre cues perceived quality: classical string quartets subtly prime diners to view the venue as upscale, making them more willing to choose premium entrées over budget items.",
+      "options": [
+        "Fast tempo forces chefs to cook faster, while jazz reduces dishwashing time.",
+        "Live musicians replace printed menus, lowering labor expenses.",
+        "Loud rock music makes food taste sweeter, while silence doubles tipping.",
+        "Slow tempo lengthens dining time (increasing extra orders), while classical genre cues upscale value (lifting entrée choices)."
+      ],
+      "correctOption": "Slow tempo lengthens dining time (increasing extra orders), while classical genre cues upscale value (lifting entrée choices).",
+      "explanation": "The lecture pairs tempo (lingering/extra orders) with genre priming (upscale perception/premium entrées)."
+    }
+  ],
+  "readingItems": [
+    {
+      "id": "t16-read-1",
+      "section": "reading",
+      "partLabel": "Task 2 Reading Notice 1",
+      "prompt": "What are the two reasons given in the university announcement for pausing the weekend shuttle?",
+      "scriptOrPassage": "Campus Transit Notice: Beginning November 1, the North Campus Shuttle will no longer operate on Saturdays or Sundays. Recent ridership counts showed fewer than eight passengers per loop on weekends, making the route difficult to justify amid rising diesel costs. Students needing weekend transit to North Hill may use Municipal Bus Route 14.",
+      "options": [
+        "Severe winter snowstorms and expiring vehicle registrations.",
+        "Road construction on North Hill and a shortage of licensed drivers.",
+        "Low weekend ridership (fewer than eight riders per loop) and rising diesel costs.",
+        "A merger with Municipal Bus Route 14 and free student bicycles."
+      ],
+      "correctOption": "Low weekend ridership (fewer than eight riders per loop) and rising diesel costs.",
+      "explanation": "The notice explicitly cites fewer than eight passengers per loop and rising diesel costs."
+    },
+    {
+      "id": "t16-read-2",
+      "section": "reading",
+      "partLabel": "Task 2 Reading Notice 2",
+      "prompt": "What change is the university proposing for the second floor of the campus bookstore?",
+      "scriptOrPassage": "Campus Facilities Update: Next semester, the university will convert the second-floor bookstore café into a 24-hour silent study hall equipped with power outlets and individual study carrels. Administrators noted that daytime café revenue has declined steadily while student surveys consistently request more quiet, late-night study seating.",
+      "options": [
+        "Replacing the underperforming café with a 24-hour silent study hall.",
+        "Charging an hourly fee to use individual study carrels.",
+        "Closing the entire bookstore to build faculty offices.",
+        "Expanding the café to serve hot dinners until midnight."
+      ],
+      "correctOption": "Replacing the underperforming café with a 24-hour silent study hall.",
+      "explanation": "The notice announces converting the café into a 24-hour silent study hall due to declining café revenue and demand for quiet seating."
+    },
+    {
+      "id": "t16-read-3",
+      "section": "reading",
+      "partLabel": "Task 2 Reading Notice 3",
+      "prompt": "According to the IT memo, how will the new student printing policy work?",
+      "scriptOrPassage": "Sustainability Initiative — Printing Quota Revision: Starting this fall, each student's complimentary printing allowance will be reduced from 400 to 150 pages per semester. The IT department expects the change to cut campus paper waste by nearly half. Students who exceed 150 pages may purchase additional pages at the Student Copy Center.",
+      "options": [
+        "Students must bring their own reams of recycled paper to the library.",
+        "Free printing drops from 400 to 150 pages per semester, with extra pages available for purchase at the Copy Center.",
+        "All campus printers will be removed in favor of digital-only submissions.",
+        "Only graduate students will retain a 400-page free quota."
+      ],
+      "correctOption": "Free printing drops from 400 to 150 pages per semester, with extra pages available for purchase at the Copy Center.",
+      "explanation": "The memo states the free quota drops to 150 pages, with paid overflow at the Student Copy Center."
+    },
+    {
+      "id": "t16-read-4",
+      "section": "reading",
+      "partLabel": "Task 2 Reading Notice 4",
+      "prompt": "Why is the Arts Council relocating the Annual Student Art Fair?",
+      "scriptOrPassage": "Student Arts Council Announcement: This spring's Annual Student Art Fair will move from the Fine Arts Basement Gallery to the Central Campus Quad. The open-air venue allows twice as many student exhibitors to set up display tables and eliminates the crowded bottlenecks reported in previous years.",
+      "options": [
+        "To charge outside visitors an admission ticket at the quad entrance.",
+        "Because the basement gallery suffered flood damage over winter break.",
+        "Because sculpture students refused to display work indoors.",
+        "To accommodate twice as many student exhibitors and eliminate indoor crowding."
+      ],
+      "correctOption": "To accommodate twice as many student exhibitors and eliminate indoor crowding.",
+      "explanation": "The notice highlights doubled exhibitor capacity and eliminating crowded bottlenecks."
+    },
+    {
+      "id": "t16-read-5",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 1",
+      "prompt": "How does the reading define 'mutualism' in ecology?",
+      "scriptOrPassage": "Mutualism: In community ecology, mutualism refers to an ongoing biological interaction between two distinct species in which both organisms derive a measurable fitness benefit, such as nutrition, shelter, or protection from predators. Unlike parasitism, neither partner is exploited at the other's expense.",
+      "options": [
+        "A temporary migration shared by two unrelated animal herds.",
+        "A competitive struggle between members of the same species for food.",
+        "A sustained interaction between two different species that provides measurable benefits to both partners.",
+        "A relationship in which one organism benefits while harming its host."
+      ],
+      "correctOption": "A sustained interaction between two different species that provides measurable benefits to both partners.",
+      "explanation": "The passage defines mutualism as a reciprocal benefit between two distinct species."
+    },
+    {
+      "id": "t16-read-6",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 2",
+      "prompt": "What is the core mechanism of the sunk-cost fallacy described in the passage?",
+      "scriptOrPassage": "The Sunk-Cost Fallacy: Behavioral economists use the term sunk-cost fallacy to describe the tendency to continue investing time, money, or effort into an unfavorable endeavor solely because significant resources have already been spent on it—even when abandoning the path would clearly yield a better future outcome.",
+      "options": [
+        "Saving too much money in low-interest accounts instead of investing.",
+        "Persisting with a poor choice because past unrecoverable investments distort current judgment.",
+        "Underestimating the upfront cost of a brand-new construction project.",
+        "Refusing to pay for an item unless it comes with a money-back guarantee."
+      ],
+      "correctOption": "Persisting with a poor choice because past unrecoverable investments distort current judgment.",
+      "explanation": "Sunk-cost fallacy occurs when already-spent resources drive continued commitment to a worse option."
+    },
+    {
+      "id": "t16-read-7",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 3",
+      "prompt": "What role does a 'decoy option' play in consumer decision-making?",
+      "scriptOrPassage": "The Decoy Effect: In marketing psychology, the decoy effect occurs when introducing a third, clearly inferior option alters a consumer's preference between two original choices. Although few buyers select the decoy itself, its presence makes a targeted higher-priced option appear comparatively more attractive.",
+      "options": [
+        "It tricks shoppers into buying the cheapest item on the shelf.",
+        "It lowers the average price of all products in a store.",
+        "It confuses consumers until they leave without purchasing anything.",
+        "It makes a targeted option look like a superior value by comparison, even though few people pick the decoy itself."
+      ],
+      "correctOption": "It makes a targeted option look like a superior value by comparison, even though few people pick the decoy itself.",
+      "explanation": "The decoy is not meant to sell; it shifts perceived value toward the targeted option."
+    },
+    {
+      "id": "t16-read-8",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 4",
+      "prompt": "How does Müllerian mimicry differ from Batesian mimicry according to the text?",
+      "scriptOrPassage": "Müllerian Mimicry: Whereas Batesian mimicry involves a harmless species imitating a dangerous one, Müllerian mimicry occurs when two or more genuinely toxic or unpalatable species evolve nearly identical warning colors. By sharing a single recognizable signal, both species reduce the number of individuals lost while local predators learn to avoid that pattern.",
+      "options": [
+        "In Müllerian mimicry, both look-alike species are genuinely toxic or unpalatable rather than one being harmless.",
+        "In Müllerian mimicry, both species rely on dull camouflage to hide from birds.",
+        "In Müllerian mimicry, only one species benefits while the other suffers higher predation.",
+        "In Müllerian mimicry, predators imitate the coloration of their prey."
+      ],
+      "correctOption": "In Müllerian mimicry, both look-alike species are genuinely toxic or unpalatable rather than one being harmless.",
+      "explanation": "The opening contrast explicitly distinguishes harmless mimics (Batesian) from mutually unpalatable mimics (Müllerian)."
+    },
+    {
+      "id": "t16-read-9",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 5",
+      "prompt": "What defines 'thermal mass' in passive architectural design?",
+      "scriptOrPassage": "Thermal Mass: In passive solar architecture, thermal mass refers to dense building materials—such as stone, brick, or concrete—that absorb excess solar heat during the day and release it slowly after sunset. Properly placed thermal mass moderates indoor temperature swings and reduces reliance on mechanical heating and cooling.",
+      "options": [
+        "Reflective roof paint designed to freeze interior walls.",
+        "Dense materials that store daytime heat and release it gradually at night to stabilize indoor temperatures.",
+        "Lightweight foam insulation that blocks all sunlight from entering windows.",
+        "Automated rooftop fans that vent hot air every hour."
+      ],
+      "correctOption": "Dense materials that store daytime heat and release it gradually at night to stabilize indoor temperatures.",
+      "explanation": "Thermal mass absorbs heat during peak sun and releases it gradually when ambient temperatures drop."
+    },
+    {
+      "id": "t16-read-10",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 6",
+      "prompt": "According to the excerpt, what characterizes 'keystone species' in an ecosystem?",
+      "scriptOrPassage": "Keystone Species: A keystone species exerts an outsized influence on the structure and biodiversity of its ecosystem relative to its modest population size. If a keystone species is removed, cascading ecological shifts can destabilize food webs and trigger rapid habitat decline.",
+      "options": [
+        "A disproportionately large ecological impact despite a relatively small population.",
+        "An invasive predator introduced by human shipping.",
+        "A plant species that grows exclusively on mountain peaks.",
+        "The highest population count of any organism in a habitat."
+      ],
+      "correctOption": "A disproportionately large ecological impact despite a relatively small population.",
+      "explanation": "Keystone species are defined by outsized ecosystem influence relative to their abundance."
+    },
+    {
+      "id": "t16-read-11",
+      "section": "reading",
+      "partLabel": "Task 3 Academic Concept 7",
+      "prompt": "What is the main purpose of 'scaffolding' in educational psychology?",
+      "scriptOrPassage": "Instructional Scaffolding: In educational psychology, scaffolding describes temporary, structured support that an instructor provides while a learner masters a new skill. As the student gains competence, the teacher gradually removes those prompts and hints until the learner can execute the task independently.",
+      "options": [
+        "Providing permanent answer templates for every exam throughout the year.",
+        "Grouping students strictly by age regardless of skill level.",
+        "Testing students before any instruction is given to rank their aptitude.",
+        "Offering temporary structured guidance that is gradually withdrawn as the learner becomes independent."
+      ],
+      "correctOption": "Offering temporary structured guidance that is gradually withdrawn as the learner becomes independent.",
+      "explanation": "Scaffolding is temporary and faded progressively as competence grows."
+    }
+  ],
+  "grammarVocabItems": [],
+  "speakingPrompts": [
+    {
+      "id": "t16-spk-1",
+      "partLabel": "TOEFL Task 2: Campus Announcement + Conversation (Weekend Shuttle)",
+      "prompt": "READING (45s): Campus Transit Notice — Starting November 1, the North Campus Shuttle will stop running on weekends due to low ridership (under 8 riders per loop) and rising fuel costs. Students may use Municipal Bus Route 14 instead.\n\nCONVERSATION: A female student strongly disagrees. She says (1) many science majors have weekend lab shifts on North Hill and cannot walk 40 minutes uphill in winter, and (2) City Bus Route 14 only comes once an hour and stops six blocks from the dorms.\n\nQUESTION: State the woman's opinion about the transit announcement and explain the reasons she gives for holding that opinion.",
+      "bulletPoints": [
+        "Briefly summarize the shuttle policy change (10s)",
+        "State the woman's opposition clearly",
+        "Detail both reasons: weekend science lab shifts + infrequent/distant city bus"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-2",
+      "partLabel": "TOEFL Task 2: Campus Announcement + Conversation (24-Hour Study Hall)",
+      "prompt": "READING (45s): Facilities Update — Next semester, the university will convert the second-floor bookstore café into a 24-hour silent study hall with individual carrels because café revenue dropped while demand for late-night quiet seating rose.\n\nCONVERSATION: A male student supports the plan enthusiastically. He notes (1) during midterms the main library fills up by 9 a.m., forcing students onto hallway floors, and (2) the student union across the courtyard already has two coffee shops, so students won't miss the café.\n\nQUESTION: Summarize the university's plan and explain why the man supports it.",
+      "bulletPoints": [
+        "State the proposed conversion of the bookstore café",
+        "Report the man's positive stance",
+        "Explain both reasons: library overcrowding + existing coffee shops nearby"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-3",
+      "partLabel": "TOEFL Task 2: Campus Announcement + Conversation (Printing Quota)",
+      "prompt": "READING (45s): IT Sustainability Memo — This fall, free student printing will drop from 400 to 150 pages per semester to cut paper waste by nearly half. Extra pages can be purchased at the Student Copy Center.\n\nCONVERSATION: A female student objects to the cut. She explains (1) literature and law seminars prohibit laptops and require printed course packets, so 150 pages runs out quickly, and (2) paying 15 cents per extra page at the copy center is an unfair financial strain on tight student budgets.\n\nQUESTION: State the woman's opinion of the new printing policy and explain the reasons she gives.",
+      "bulletPoints": [
+        "Summarize the quota reduction (400 to 150 pages)",
+        "State her disagreement",
+        "Cover both reasons: no-laptop seminar packets + 15-cent copy center expense"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-4",
+      "partLabel": "TOEFL Task 2: Campus Announcement + Conversation (Outdoor Art Fair)",
+      "prompt": "READING (45s): Student Arts Council Notice — The Annual Student Art Fair will relocate from the Fine Arts Basement Gallery to the Central Campus Quad to double exhibitor space and prevent indoor crowding.\n\nCONVERSATION: A male student welcomes the relocation. He points out (1) weatherproof canopies will protect artworks if it rains, and (2) hundreds of students cross the quad between classes every hour, giving artists far greater visibility and sales than the hidden basement gallery ever did.\n\nQUESTION: Explain the man's attitude toward relocating the art fair and the reasons he provides.",
+      "bulletPoints": [
+        "Briefly note the move from basement gallery to Central Quad",
+        "State the man's supportive attitude",
+        "Explain both points: weatherproof canopies + high foot traffic and sales"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-5",
+      "partLabel": "TOEFL Task 3: Academic Concept + Lecture (Mutualism)",
+      "prompt": "READING (45s): Mutualism — An ongoing ecological interaction between two distinct species in which both organisms gain measurable fitness benefits (such as food, shelter, or parasite removal) without exploiting one another.\n\nLECTURE: The biology professor illustrates mutualism using coral-reef cleaner wrasses and larger predatory fish like groupers. Groupers visit 'cleaning stations' and open their gills so wrasses can eat parasites and dead scales. The wrasse gets an easy meal, and the grouper stays healthy without eating the wrasse.\n\nQUESTION: Using the professor's example of the cleaner wrasse and grouper, explain the concept of mutualism.",
+      "bulletPoints": [
+        "Define mutualism concisely from the reading (10–15s)",
+        "Describe the cleaner wrasse and grouper interaction",
+        "Explicitly connect how each species benefits"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-6",
+      "partLabel": "TOEFL Task 3: Academic Concept + Lecture (Sunk-Cost Fallacy)",
+      "prompt": "READING (45s): Sunk-Cost Fallacy — The behavioral tendency to keep investing time, money, or effort into an unfavorable option simply because unrecoverable resources have already been spent on it, even when switching yields a better future outcome.\n\nLECTURE: The professor describes a student who paid $300 for a non-refundable annual gym pass near his old apartment. After moving across town, he rides a bus 50 minutes each way just because he already paid—ignoring a cheaper, closer gym two minutes from his new home.\n\nQUESTION: Explain how the professor's gym membership example illustrates the sunk-cost fallacy.",
+      "bulletPoints": [
+        "Define the sunk-cost fallacy from the reading",
+        "Recount the student's move and $300 pass",
+        "Show why keeping the 50-minute commute instead of switching is irrational"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-7",
+      "partLabel": "TOEFL Task 3: Academic Concept + Lecture (Decoy Effect)",
+      "prompt": "READING (45s): Decoy Effect — A pricing bias in which adding a clearly inferior third option shifts consumer preference between two original choices, making a targeted higher-priced option appear much more attractive.\n\nLECTURE: A marketing professor cites a magazine study. When offered online-only ($40) vs. print-plus-online ($95), most chose $40. When a third print-only option ($95) was added, almost nobody picked print-only, yet 70% switched to the $95 print-plus-online bundle because it looked like a free bonus.\n\nQUESTION: Using the magazine subscription experiment, explain how the decoy effect works.",
+      "bulletPoints": [
+        "Define the decoy effect briefly",
+        "Contrast the two-option vs. three-option results",
+        "Explain why the $95 print-only decoy shifted 70% of buyers to the bundle"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-8",
+      "partLabel": "TOEFL Task 3: Academic Concept + Lecture (Müllerian Mimicry)",
+      "prompt": "READING (45s): Müllerian Mimicry — An evolutionary strategy in which two or more genuinely toxic or distasteful species evolve nearly identical warning colors, sharing the cost of teaching predators to avoid that pattern.\n\nLECTURE: The professor discusses North American monarch and viceroy butterflies. Both share vivid orange-and-black wings and both taste unpleasant to birds. Once a bird samples either butterfly and gets sick, it avoids both species, doubling the speed of predator learning.\n\nQUESTION: Explain Müllerian mimicry using the professor's example of monarch and viceroy butterflies.",
+      "bulletPoints": [
+        "Define Müllerian mimicry (both species unpalatable)",
+        "Describe the shared orange-and-black wing pattern",
+        "Explain how shared avoidance protects both species"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-9",
+      "partLabel": "TOEFL Task 4: Academic Lecture Summary (Desert Plant Adaptations)",
+      "prompt": "LECTURE: In a botany lecture, the professor explains two ways desert plants survive prolonged droughts. First, succulents such as barrel cacti store rainwater inside spongy, pleated stems that expand after rare storms and slowly contract during dry months. Second, deep-rooted shrubs like mesquite grow taproots over 20 meters straight down to tap permanent underground aquifers far below the parched surface.\n\nQUESTION: Using points and examples from the lecture, explain two adaptations desert plants use to survive drought.",
+      "bulletPoints": [
+        "State the lecture topic: two drought-survival adaptations",
+        "Explain internal stem storage with the barrel cactus example",
+        "Explain deep taproots with the mesquite shrub example"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-10",
+      "partLabel": "TOEFL Task 4: Academic Lecture Summary (Roman Marine Concrete)",
+      "prompt": "LECTURE: In a civil engineering lecture, the professor explains two reasons ancient Roman harbor concrete has lasted 2,000 years in seawater. First, Romans blended volcanic ash with lime; seawater reacts with this mix to grow interlocking mineral crystals that strengthen the pier over time. Second, Romans left tiny undissolved lime clasts in the mortar—when micro-cracks form, incoming seawater dissolves those clasts so they recrystallize and self-heal the crack.\n\nQUESTION: Using details from the lecture, explain two features that make Roman marine concrete unusually durable.",
+      "bulletPoints": [
+        "Introduce the topic: durability of Roman marine concrete",
+        "Explain volcanic ash + seawater mineral crystal growth",
+        "Explain lime clasts enabling self-healing micro-cracks"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-11",
+      "partLabel": "TOEFL Task 4: Academic Lecture Summary (Restaurant Music Psychology)",
+      "prompt": "LECTURE: In a consumer behavior lecture, the professor describes two ways background music increases restaurant revenue. First, tempo controls dining speed: slow instrumental music encourages guests to linger longer, leading to more dessert and second-drink orders. Second, genre signals perceived prestige: playing classical string music subtly frames the venue as upscale, nudging diners toward higher-priced entrées.\n\nQUESTION: Using points from the lecture, explain two ways background music influences customer spending in restaurants.",
+      "bulletPoints": [
+        "State the lecture's main topic",
+        "Explain tempo's effect on lingering and add-on orders",
+        "Explain classical genre priming upscale perception and entrée choice"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t16-spk-12",
+      "partLabel": "TOEFL Task 4: Academic Lecture Summary (Bioluminescence in Deep Sea)",
+      "prompt": "LECTURE: In a marine biology lecture, the professor outlines two survival functions of bioluminescence in deep-sea organisms. First, hunting: deep-sea anglerfish dangle a glowing, bacteria-filled lure in front of their jaws to attract curious prey in pitch-black water. Second, defense: certain deep-sea squid eject a cloud of glowing mucus when threatened, blinding and distracting predators long enough for the squid to dart away into the dark.\n\nQUESTION: Using examples from the lecture, explain two functions of bioluminescence in deep-sea animals.",
+      "bulletPoints": [
+        "Introduce the lecture focus: two functions of deep-sea bioluminescence",
+        "Explain hunting via the anglerfish's glowing lure",
+        "Explain defense via the deep-sea squid's glowing mucus cloud"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    }
+  ],
+  "writingPrompts": []
+}

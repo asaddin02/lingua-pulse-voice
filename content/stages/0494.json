@@ -1,0 +1,320 @@
+{
+  "stageId": 494,
+  "stageNumber": 494,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Debating the Future of Humanity & AI",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "High-level synthesis & ethical depth",
+  "vocabTheme": "Progress, wisdom, stewardship",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "High-level synthesis & ethical depth",
+    "grammarSummary": "Debating frontier AI and human stewardship at C2+ requires holding competing truths in tension—pairing concessive clauses (\"Notwithstanding\", \"Be that as it may\") with measured skepticism and precise ethical vocabulary.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the breathtaking gains in diagnostic speed, algorithmic stewardship still hinges on human accountability.",
+      "I'm not entirely convinced unchecked scale alone will pan out as genuine wisdom.",
+      "Be that as it may, we can't afford to cut corners on provenance when synthetic media floods civic life."
+    ],
+    "indonesianNote": "Dalam debat etika kecerdasan buatan (AI) tingkat C2+, hindari sikap ekstrem hitam-putih. Gunakan struktur konsesif (\"Notwithstanding...\", \"Be that as it may...\") dan penekanan terukur (\"hardly\", \"not entirely convinced\") untuk menimbang inovasi sekaligus tanggung jawab moral.",
+    "vocab": [
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstuːərdʃɪp/",
+        "meaningEn": "Responsible, long-term care for shared institutions or technology",
+        "glossId": "penjagaan bertanggung jawab",
+        "example": "Deploying frontier models demands intergenerational stewardship, not just quarterly speed."
+      },
+      {
+        "word": "hubris",
+        "pos": "noun",
+        "ipa": "/ˈhjuːbrɪs/",
+        "meaningEn": "Excessive pride or overconfidence that invites serious error",
+        "glossId": "keangkuhan berlebihan",
+        "example": "Assuming software alone can resolve civic trust is pure technological hubris."
+      },
+      {
+        "word": "provenance",
+        "pos": "noun",
+        "ipa": "/ˈprɑːvənəns/",
+        "meaningEn": "The verified origin and history of a work or dataset",
+        "glossId": "asal-usul terverifikasi",
+        "example": "Cryptographic provenance helps journalists distinguish authentic footage from synthetic clones."
+      },
+      {
+        "word": "guardrails",
+        "pos": "noun",
+        "ipa": "/ˈɡɑːrdreɪlz/",
+        "meaningEn": "Safety boundaries built to prevent foreseeable harm",
+        "glossId": "pagar pengaman kebijakan",
+        "example": "Thoughtful guardrails protect public trust without suffocating open research."
+      },
+      {
+        "word": "double-edged sword",
+        "pos": "idiom",
+        "ipa": "/ˌdʌbəl ɛdʒd ˈsɔːrd/",
+        "meaningEn": "Something that offers major benefits alongside equal risks",
+        "glossId": "pedang bermata dua",
+        "example": "Autonomous translation is a double-edged sword when nuance carries legal weight."
+      },
+      {
+        "word": "agency",
+        "pos": "noun",
+        "ipa": "/ˈeɪdʒənsi/",
+        "meaningEn": "The capacity of individuals to make independent moral choices",
+        "glossId": "kedaulatan bertindak manusia",
+        "example": "Designers should build tools that amplify human agency rather than quietly erode it."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s494-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to voice principled skepticism about raw model scale.",
+      "targetSentence": "I'm not entirely convinced bigger models alone will pan out ethically.",
+      "wordTiles": [
+        "i'm",
+        "not",
+        "entirely",
+        "convinced",
+        "bigger",
+        "models",
+        "alone",
+        "will",
+        "pan",
+        "out",
+        "ethically",
+        "smaller",
+        "in"
+      ],
+      "hint": "Combine \"not entirely convinced\" with \"pan out\".",
+      "explanation": "Uses measured litotes to challenge techno-optimism without dismissing progress."
+    },
+    {
+      "id": "s494-ex02",
+      "type": "word_bank",
+      "prompt": "Build a C2 warning against rushing AI safety checks.",
+      "targetSentence": "Be that as it may, labs cannot cut corners on safety guardrails.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "labs",
+        "cannot",
+        "cut",
+        "corners",
+        "on",
+        "safety",
+        "guardrails",
+        "edges",
+        "in"
+      ],
+      "hint": "Pair \"Be that as it may\" with the idiom \"cut corners\".",
+      "explanation": "Balances acknowledgment of competitive pressure with a firm ethical line."
+    },
+    {
+      "id": "s494-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble an inverted concession on automating moral judgment.",
+      "targetSentence": "Try as engineers might, code hardly replaces human moral agency.",
+      "wordTiles": [
+        "try",
+        "as",
+        "engineers",
+        "might",
+        "code",
+        "hardly",
+        "replaces",
+        "human",
+        "moral",
+        "agency",
+        "replace",
+        "always"
+      ],
+      "hint": "Open with \"Try as engineers might\" and use \"hardly replaces\".",
+      "explanation": "Contrasts technical ambition with enduring human ethical responsibility."
+    },
+    {
+      "id": "s494-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the ethical synthesis: \"___ the remarkable medical breakthroughs, unchecked hubris still threatens public confidence.\"",
+      "targetSentence": "Notwithstanding the remarkable medical breakthroughs, unchecked hubris still threatens public confidence.",
+      "options": [
+        "Lest",
+        "Notwithstanding",
+        "Whereas",
+        "Provided"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "\"Notwithstanding\" cleanly balances genuine achievements against lingering ethical risk."
+    },
+    {
+      "id": "s494-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the crisp summary: \"___, deploying unverified synthetic footage into an election cycle invites chaos.\"",
+      "targetSentence": "Suffice it to say, deploying unverified synthetic footage into an election cycle invites chaos.",
+      "options": [
+        "Sufficiently to say",
+        "Suffice it to say",
+        "Suffice it saying",
+        "Suffices to say"
+      ],
+      "correctOption": "Suffice it to say",
+      "explanation": "Signals grave understatement before a concrete civic consequence."
+    },
+    {
+      "id": "s494-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the flawed concessive construction.",
+      "flawedSentence": "Automation remains a double-edged sword, albeit it accelerates discovery dramatically.",
+      "targetSentence": "Automation remains a double-edged sword, albeit a catalytic one for discovery.",
+      "options": [
+        "Automation remains a double-edged sword, albeit it accelerates discovery dramatically.",
+        "Automation remains a double-edged sword, notwithstanding it accelerates discovery.",
+        "Automation remains a double-edged sword, albeit a catalytic one for discovery.",
+        "Automation remains a double-edged sword, albeit accelerating does it discovery."
+      ],
+      "correctOption": "Automation remains a double-edged sword, albeit a catalytic one for discovery.",
+      "explanation": "\"Albeit\" modifies a noun phrase (\"a catalytic one\") rather than a full subject-verb clause."
+    },
+    {
+      "id": "s494-ex07",
+      "type": "listen_type",
+      "prompt": "Listen closely and transcribe this debate remark on digital stewardship.",
+      "targetSentence": "Verified provenance is hardly optional when synthetic media reshapes civic memory.",
+      "hint": "Listen for \"provenance\" and \"hardly optional\".",
+      "explanation": "Uses understated negation (\"hardly optional\") to convey urgent necessity."
+    },
+    {
+      "id": "s494-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing debate thesis aloud with calm intellectual gravity.",
+      "targetSentence": "True stewardship means building intelligent systems that widen human agency rather than narrow it.",
+      "phoneticTip": "Give measured emphasis to \"stewardship\" and contrast \"widen\" cleanly against \"narrow\".",
+      "explanation": "Antithesis (\"widen... rather than narrow\") creates memorable rhetorical symmetry."
+    },
+    {
+      "id": "s494-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Teknologi cerdas adalah pedang bermata dua: ia mempercepat riset, namun keangkuhan tanpa pagar pengaman bisa mengikis kepercayaan publik.",
+      "prompt": "Translate into incisive C2 English: \"Teknologi cerdas adalah pedang bermata dua: ia mempercepat riset, namun keangkuhan tanpa pagar pengaman bisa mengikis kepercayaan publik.\"",
+      "targetSentence": "Intelligent technology is a double-edged sword: it accelerates research, yet hubris without guardrails can erode public trust.",
+      "options": [
+        "Intelligent technology is a double-edged sword: it accelerates research, yet hubris without guardrails can erode public trust.",
+        "Smart software has no risks because public trust grows automatically with speed.",
+        "Guardrails slow down science without ever improving civic confidence.",
+        "Researchers should stop using computers completely so nobody makes mistakes."
+      ],
+      "correctOption": "Intelligent technology is a double-edged sword: it accelerates research, yet hubris without guardrails can erode public trust.",
+      "explanation": "Captures \"pedang bermata dua\", \"keangkuhan\", and \"pagar pengaman\" with exact C2 diction."
+    },
+    {
+      "id": "s494-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Notwithstanding rapid automation, wise stewardship still depends on human judgment.\"",
+      "targetSentence": "Terlepas dari otomatisasi yang melaju cepat, penjagaan yang bijaksana tetap bergantung pada pertimbangan manusia.",
+      "options": [
+        "Semua keputusan etis sebaiknya diserahkan sepenuhnya kepada algoritma terbaru.",
+        "Karena otomatisasi berjalan cepat, pertimbangan manusia tidak lagi diperlukan.",
+        "Otomatisasi hanya berguna jika seluruh regulasi teknologi dihapuskan.",
+        "Terlepas dari otomatisasi yang melaju cepat, penjagaan yang bijaksana tetap bergantung pada pertimbangan manusia."
+      ],
+      "correctOption": "Terlepas dari otomatisasi yang melaju cepat, penjagaan yang bijaksana tetap bergantung pada pertimbangan manusia.",
+      "explanation": "Translates \"Notwithstanding\" smoothly as \"Terlepas dari\" in formal Indonesian."
+    },
+    {
+      "id": "s494-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each AI ethics and stewardship term with its Indonesian gloss.",
+      "targetSentence": "Matched four AI stewardship terms.",
+      "pairs": [
+        {
+          "left": "stewardship",
+          "right": "penjagaan bertanggung jawab"
+        },
+        {
+          "left": "hubris",
+          "right": "keangkuhan berlebihan"
+        },
+        {
+          "left": "provenance",
+          "right": "asal-usul terverifikasi"
+        },
+        {
+          "left": "double-edged sword",
+          "right": "pedang bermata dua"
+        }
+      ],
+      "explanation": "Grounds high-level philosophical and policy vocabulary in natural Indonesian."
+    },
+    {
+      "id": "s494-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this symposium exchange on balancing AI innovation with ethical depth.",
+      "targetSentence": "Panelist A: Won't strict provenance standards slow down smaller research labs? Panelist B: Be that as it may, cutting corners on verification erodes the very trust those labs need to survive. Panelist A: Fair point—guardrails work best when they protect credibility rather than stifle curiosity.",
+      "dialogueLines": [
+        {
+          "speaker": "Panelist A",
+          "text": "Fair point—guardrails work best when they protect credibility rather than stifle curiosity."
+        },
+        {
+          "speaker": "Panelist A",
+          "text": "Won't strict provenance standards slow down smaller research labs?"
+        },
+        {
+          "speaker": "Panelist B",
+          "text": "Be that as it may, cutting corners on verification erodes the very trust those labs need to survive."
+        }
+      ],
+      "correctOrder": [
+        "Panelist A: Won't strict provenance standards slow down smaller research labs?",
+        "Panelist B: Be that as it may, cutting corners on verification erodes the very trust those labs need to survive.",
+        "Panelist A: Fair point—guardrails work best when they protect credibility rather than stifle curiosity."
+      ],
+      "explanation": "Pragmatic objection -> principled concessive rebuttal -> synthesized consensus."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s494-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 492,
+      "prompt": "[Review from Stage 492] Complete the diplomacy principle: \"Lasting international frameworks rely on transparent ___.\"",
+      "targetSentence": "Lasting international frameworks rely on transparent reciprocity.",
+      "options": [
+        "affectation",
+        "reciprocity",
+        "staccato",
+        "hindsight"
+      ],
+      "correctOption": "reciprocity",
+      "explanation": "\"Reciprocity\" describes fair, mutual exchange between partners."
+    },
+    {
+      "id": "s494-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 487,
+      "prompt": "[Review from Stage 487] Complete the formal literary phrase: \"Our findings challenge assumptions ___ accepted without question.\"",
+      "targetSentence": "Our findings challenge assumptions hitherto accepted without question.",
+      "options": [
+        "unilateral",
+        "deadpan",
+        "reductive",
+        "hitherto"
+      ],
+      "correctOption": "hitherto",
+      "explanation": "\"Hitherto\" means \"until now\" in formal or scholarly prose."
+    }
+  ],
+  "contentStatus": "authored"
+}

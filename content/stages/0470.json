@@ -1,0 +1,198 @@
+{
+  "stageId": 470,
+  "stageNumber": 470,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Regulatory Hearing & Policy Defense",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Full C2 legal-policy fluency",
+  "vocabTheme": "Compliance, standards, public interest",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full C2 legal-policy fluency",
+    "grammarSummary": "In a public regulatory hearing, synthesize formal concession (\"notwithstanding\", \"be that as it may\"), measured understatement (\"hardly\", \"not entirely convinced\"), and concrete compliance safeguards so your testimony serves the public interest with poise.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the rapid pace of AI deployment, public safety standards must remain non-negotiable.",
+      "Be that as it may, self-certification alone hardly satisfies public-interest oversight.",
+      "Suffice it to say, we welcome independent third-party audits across every high-risk tier."
+    ],
+    "indonesianNote": "Dalam sidang regulasi publik, gabungkan ketenangan diplomatis dengan ketegasan kepatuhan: akui kekhawatiran panel secara elegan, lalu tunjukkan standar audit yang terukur demi kepentingan publik.",
+    "vocab": [
+      {
+        "word": "public interest",
+        "pos": "noun",
+        "ipa": "/ˈpʌblɪk ˈɪntrəst/",
+        "meaningEn": "The collective welfare and rights of society as a whole",
+        "glossId": "kepentingan publik",
+        "example": "Every algorithmic transparency rule must ultimately protect the public interest."
+      },
+      {
+        "word": "oversight",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərsaɪt/",
+        "meaningEn": "Formal supervision ensuring institutions follow legal and ethical standards",
+        "glossId": "pengawasan resmi",
+        "example": "Meaningful regulatory oversight pairs technical benchmarks with clear enforcement."
+      },
+      {
+        "word": "proportionate",
+        "pos": "adjective",
+        "ipa": "/prəˈpɔːrʃənət/",
+        "meaningEn": "Appropriately balanced in scale relative to actual risk or impact",
+        "glossId": "proporsional terhadap risiko",
+        "example": "We advocate proportionate compliance tiers so small research labs are not crushed."
+      },
+      {
+        "word": "provenance",
+        "pos": "noun",
+        "ipa": "/ˈprɑːvənəns/",
+        "meaningEn": "Verifiable record of a digital asset's origin and edit history",
+        "glossId": "jejak asal-usul",
+        "example": "Cryptographic provenance metadata lets audiences verify synthetic media instantly."
+      },
+      {
+        "word": "statutory",
+        "pos": "adjective",
+        "ipa": "/ˈstætʃətɔːri/",
+        "meaningEn": "Established and mandated directly by written law or legislation",
+        "glossId": "diatur undang-undang",
+        "example": "Voluntary pledges complement, rather than replace, clear statutory obligations."
+      },
+      {
+        "word": "safeguard",
+        "pos": "noun",
+        "ipa": "/ˈseɪfɡɑːrd/",
+        "meaningEn": "A concrete technical or legal measure preventing foreseeable harm",
+        "glossId": "mekanisme pengaman",
+        "example": "Independent red-teaming operates as an essential pre-release safeguard."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s470-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are testifying before a parliamentary digital-policy committee reviewing mandatory AI provenance standards. The chair opens with a pointed challenge.",
+      "npcLine": "Industry witnesses often warn that statutory disclosure rules will stifle innovation overnight. Are you asking this committee to delay enforcement?",
+      "prompt": "Answer directly with poised C2 concession and a public-interest commitment.",
+      "targetSentence": "Notwithstanding commercial launch pressures, we are not asking for a delay—clear statutory safeguards protect the public interest.",
+      "options": [
+        "Our coalition prefers to remain neutral on statutory enforcement timelines today and defer those policy trade-offs to the committee's discretion.",
+        "Notwithstanding commercial launch pressures, we are not asking for a delay—clear statutory safeguards protect the public interest.",
+        "Premature disclosure mandates reflect a fundamental disconnect between legislative drafting cycles and how modern engineering teams actually ship.",
+        "Given how rapidly generative architectures evolve, we urge the committee to pause statutory enforcement until technical standards mature further."
+      ],
+      "correctOption": "Notwithstanding commercial launch pressures, we are not asking for a delay—clear statutory safeguards protect the public interest.",
+      "explanation": "Opens with \"Notwithstanding\" to separate commercial impatience from principled support for safeguards."
+    },
+    {
+      "id": "s470-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A skeptical committee member questions whether voluntary industry pledges are already enough to curb synthetic disinformation.",
+      "npcLine": "Several major labs signed a voluntary transparency charter last spring. Why shouldn't we rely on self-regulation?",
+      "prompt": "Critique self-regulation with sharp, diplomatic understatement.",
+      "targetSentence": "Be that as it may, voluntary charters hardly substitute for verifiable third-party oversight.",
+      "options": [
+        "Be that as it may, voluntary charters hardly substitute for verifiable third-party oversight.",
+        "Those voluntary industry charters are largely public-relations exercises designed to preempt binding law and deserve no regulatory deference.",
+        "Since our own organization co-signed last spring's charter, we believe existing voluntary commitments provide a solid starting baseline.",
+        "Where leading research labs have already signed rigorous transparency charters, self-regulation can often move faster than formal legislation."
+      ],
+      "correctOption": "Be that as it may, voluntary charters hardly substitute for verifiable third-party oversight.",
+      "explanation": "\"Be that as it may\" + \"hardly substitute\" critiques voluntary pledges without attacking peers."
+    },
+    {
+      "id": "s470-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another lawmaker worries that uniform audit fees could burden early-stage open-source developers.",
+      "npcLine": "If we mandate cryptographic provenance across the board, won't small academic teams get priced out of compliance?",
+      "prompt": "Propose a balanced, proportionate framework with crisp C2 nuance.",
+      "targetSentence": "I am not entirely convinced a flat mandate is wise; proportionate tiers can uphold core standards, albeit with streamlined filings for small labs.",
+      "options": [
+        "Any team deploying generative models into public channels must absorb the same baseline audit obligations regardless of institutional size.",
+        "To protect open research ecosystems, academic labs and early-stage developers should be permanently exempted from statutory provenance mandates.",
+        "I am not entirely convinced a flat mandate is wise; proportionate tiers can uphold core standards, albeit with streamlined filings for small labs.",
+        "Modern cryptographic signing libraries are largely open source, so compliance fees rarely create a material barrier for small academic groups."
+      ],
+      "correctOption": "I am not entirely convinced a flat mandate is wise; proportionate tiers can uphold core standards, albeit with streamlined filings for small labs.",
+      "explanation": "Pairs litotes (\"not entirely convinced\") with \"albeit\" to advocate risk-proportionate regulation."
+    },
+    {
+      "id": "s470-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The committee counsel asks about edge cases where provenance metadata gets stripped by legacy social platforms.",
+      "npcLine": "What happens when older platforms strip provenance headers on upload—doesn't that defeat the entire standard?",
+      "prompt": "Address the technical limitation candidly without undermining the policy.",
+      "targetSentence": "Try as bad actors might to strip headers, combining cryptographic provenance with durable watermarks keeps verification resilient.",
+      "options": [
+        "Because legacy social platforms routinely strip file headers on upload, mandating cryptographic metadata alone cannot achieve the bill's objective.",
+        "Major social platforms are already upgrading their media ingestion pipelines, so header stripping is unlikely to pose a meaningful problem.",
+        "While header stripping remains an acknowledged technical gap today, we expect legacy platforms to adopt provenance standards voluntarily over time.",
+        "Try as bad actors might to strip headers, combining cryptographic provenance with durable watermarks keeps verification resilient."
+      ],
+      "correctOption": "Try as bad actors might to strip headers, combining cryptographic provenance with durable watermarks keeps verification resilient.",
+      "explanation": "\"Try as... might\" acknowledges adversarial friction while demonstrating layered defense."
+    },
+    {
+      "id": "s470-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The chair asks for your single clearest recommendation before the committee votes on the final bill.",
+      "npcLine": "Before we adjourn, what is the one non-negotiable element you urge us to keep in the final statute?",
+      "prompt": "Deliver a decisive, memorable closing recommendation.",
+      "targetSentence": "Suffice it to say, unambiguous enforcement timelines matter more than sweeping slogans—we cannot afford to cut corners on public trust.",
+      "options": [
+        "Suffice it to say, unambiguous enforcement timelines matter more than sweeping slogans—we cannot afford to cut corners on public trust.",
+        "Leave enforcement specifics broadly worded in the primary statute so regulatory agencies retain maximum flexibility to interpret rules later.",
+        "Above all, keep the statutory text as concise as possible so the committee can clear the bill before the parliamentary session adjourns.",
+        "Give industry flexible, non-binding compliance windows rather than fixed dates so engineering teams can adopt standards at a natural pace."
+      ],
+      "correctOption": "Suffice it to say, unambiguous enforcement timelines matter more than sweeping slogans—we cannot afford to cut corners on public trust.",
+      "explanation": "Combines \"Suffice it to say\" with \"cut corners\" for a poised legislative finish."
+    },
+    {
+      "id": "s470-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final closing courtesy to the committee aloud with calm gravitas.",
+      "targetSentence": "Thank you, Madam Chair—we will submit our written technical appendix to the committee by Friday.",
+      "phoneticTip": "Pause cleanly after \"Madam Chair\" and end on a firm falling pitch on \"Friday\".",
+      "explanation": "Polished hearing etiquette closes with a concrete, verifiable follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s470-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 293,
+      "prompt": "[Review from Stage 293] Choose the high-impact verb for a leadership brief: \"She ___ the cross-border compliance initiative across twelve markets.\"",
+      "targetSentence": "She architected the cross-border compliance initiative across twelve markets.",
+      "options": [
+        "waited",
+        "talked",
+        "architected",
+        "watched"
+      ],
+      "correctOption": "architected",
+      "explanation": "Reviews Stage 293 high-impact leadership verbs and clear syllable stress."
+    },
+    {
+      "id": "s470-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 469,
+      "prompt": "[Review from Stage 469] Select the unambiguous modal for a statutory duty: \"High-risk operators ___ publish annual audit summaries.\"",
+      "targetSentence": "High-risk operators must publish annual audit summaries.",
+      "options": [
+        "may",
+        "must",
+        "might",
+        "could"
+      ],
+      "correctOption": "must",
+      "explanation": "Reviews Stage 469 mandatory \"must\" versus discretionary \"may\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,312 @@
+{
+  "stageId": 84,
+  "stageNumber": 84,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Top 20 Irregular Past Verbs",
+  "focusTag": "past_simple",
+  "grammarFocus": "Went, saw, ate, had, bought, took",
+  "vocabTheme": "Weekend trips, meals, errands",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Went, saw, ate, had, bought, took",
+    "grammarSummary": "Many of the most common English verbs do not take -ed in the past simple. Memorize high-frequency irregular forms like go -> went, see -> saw, eat -> ate, have -> had, buy -> bought, and take -> took.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "We went to the mountain village early on Saturday.",
+      "She bought fresh mangoes and ate two on the train.",
+      "I took the express bus because I had an early meeting."
+    ],
+    "indonesianNote": "Kata kerja tidak beraturan (irregular verbs) seperti \"went\", \"saw\", \"ate\", dan \"bought\" tidak boleh diberi akhiran -ed. Hindari bentuk salah seperti \"goed\" atau \"buyed\".",
+    "vocab": [
+      {
+        "word": "went",
+        "pos": "verb",
+        "ipa": "/wɛnt/",
+        "meaningEn": "Past tense of go; traveled to a place",
+        "glossId": "pergi",
+        "example": "My cousins went to Lombok for a short holiday."
+      },
+      {
+        "word": "saw",
+        "pos": "verb",
+        "ipa": "/sɔː/",
+        "meaningEn": "Past tense of see; noticed with your eyes",
+        "glossId": "melihat",
+        "example": "We saw dolphins near the boat at sunrise."
+      },
+      {
+        "word": "ate",
+        "pos": "verb",
+        "ipa": "/eɪt/",
+        "meaningEn": "Past tense of eat; consumed food",
+        "glossId": "makan",
+        "example": "He ate warm soup at a roadside stall."
+      },
+      {
+        "word": "bought",
+        "pos": "verb",
+        "ipa": "/bɔːt/",
+        "meaningEn": "Past tense of buy; paid money for something",
+        "glossId": "membeli",
+        "example": "Nadia bought a leather notebook at the craft fair."
+      },
+      {
+        "word": "took",
+        "pos": "verb",
+        "ipa": "/tʊk/",
+        "meaningEn": "Past tense of take; used transport or carried",
+        "glossId": "mengambil",
+        "example": "I took the subway to avoid downtown traffic."
+      },
+      {
+        "word": "found",
+        "pos": "verb",
+        "ipa": "/faʊnd/",
+        "meaningEn": "Past tense of find; discovered something lost or new",
+        "glossId": "menemukan",
+        "example": "She found a cozy bookshop behind the station."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s84-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about a weekend outing.",
+      "targetSentence": "We went to the botanical garden on Sunday.",
+      "wordTiles": [
+        "we",
+        "went",
+        "to",
+        "the",
+        "botanical",
+        "garden",
+        "on",
+        "sunday",
+        "go",
+        "goed"
+      ],
+      "hint": "The past tense of \"go\" is \"went\".",
+      "explanation": "Never write \"goed\"; the irregular past of \"go\" is \"went\"."
+    },
+    {
+      "id": "s84-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about shopping for groceries.",
+      "targetSentence": "She bought fresh strawberries at the corner stall.",
+      "wordTiles": [
+        "she",
+        "bought",
+        "fresh",
+        "strawberries",
+        "at",
+        "the",
+        "corner",
+        "stall",
+        "buy",
+        "buyed"
+      ],
+      "hint": "Use the irregular past of \"buy\".",
+      "explanation": "\"Bought\" is the irregular past simple form of \"buy\"."
+    },
+    {
+      "id": "s84-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to describe your commute.",
+      "targetSentence": "I took the morning ferry across the bay.",
+      "wordTiles": [
+        "i",
+        "took",
+        "the",
+        "morning",
+        "ferry",
+        "across",
+        "the",
+        "bay",
+        "take",
+        "taked"
+      ],
+      "hint": "The past form of \"take\" is \"took\".",
+      "explanation": "Use \"took\" with transportation like ferries, trains, or taxis."
+    },
+    {
+      "id": "s84-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"During our hike, we ___ three colorful birds near the trail.\"",
+      "targetSentence": "During our hike, we saw three colorful birds near the trail.",
+      "options": [
+        "seed",
+        "saw",
+        "seen",
+        "see"
+      ],
+      "correctOption": "saw",
+      "explanation": "\"Saw\" is the past simple of \"see\" (use \"seen\" only with have/has)."
+    },
+    {
+      "id": "s84-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"After the concert, everyone ___ spicy noodles at a tiny shop.\"",
+      "targetSentence": "After the concert, everyone ate spicy noodles at a tiny shop.",
+      "options": [
+        "eaten",
+        "eated",
+        "ate",
+        "eat"
+      ],
+      "correctOption": "ate",
+      "explanation": "The past simple of \"eat\" is \"ate\"."
+    },
+    {
+      "id": "s84-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence with the correct irregular verb.",
+      "flawedSentence": "He haved a flat tire on his way to the airport.",
+      "targetSentence": "He had a flat tire on his way to the airport.",
+      "options": [
+        "He haved a flat tire on his way to the airport.",
+        "He had a flat tire on his way to the airport.",
+        "He having a flat tire on his way to the airport.",
+        "He has a flat tire yesterday on his way."
+      ],
+      "correctOption": "He had a flat tire on his way to the airport.",
+      "explanation": "\"Have\" becomes \"had\" in the past simple."
+    },
+    {
+      "id": "s84-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "We met our old teacher and had lunch together.",
+      "hint": "Listen for two irregular past verbs: met and had.",
+      "explanation": "\"Meet -> met\" and \"have -> had\" are both irregular past verbs."
+    },
+    {
+      "id": "s84-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this errand summary aloud smoothly.",
+      "targetSentence": "I left early, bought coffee, and found a good seat.",
+      "phoneticTip": "Pronounce \"bought\" (/bɔːt/) with an open /ɔː/ and no /g/ sound.",
+      "explanation": "The \"gh\" in \"bought\" is silent."
+    },
+    {
+      "id": "s84-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia membeli tiket kereta dan pergi ke stasiun lebih awal.",
+      "prompt": "Translate into English: \"Dia membeli tiket kereta dan pergi ke stasiun lebih awal.\"",
+      "targetSentence": "She bought a train ticket and went to the station early.",
+      "options": [
+        "She bought a train ticket and went to the station early.",
+        "She buyed a train ticket and goed to the station early.",
+        "He ate at the train station and left early.",
+        "She took a bus ticket and saw the station late."
+      ],
+      "correctOption": "She bought a train ticket and went to the station early.",
+      "explanation": "\"Membeli\" = bought; \"pergi\" = went; \"lebih awal\" = early."
+    },
+    {
+      "id": "s84-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I found my missing keys under the sofa.\"",
+      "targetSentence": "Saya menemukan kunci saya yang hilang di bawah sofa.",
+      "options": [
+        "Saya meletakkan kunci saya yang baru di atas sofa.",
+        "Kami kehilangan kunci rumah di dekat sofa.",
+        "Dia membawa kunci mobil dari bawah sofa.",
+        "Saya menemukan kunci saya yang hilang di bawah sofa."
+      ],
+      "correctOption": "Saya menemukan kunci saya yang hilang di bawah sofa.",
+      "explanation": "\"Found\" = menemukan; \"missing keys\" = kunci yang hilang."
+    },
+    {
+      "id": "s84-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each irregular past verb with its Indonesian meaning.",
+      "targetSentence": "Matched four irregular past verbs.",
+      "pairs": [
+        {
+          "left": "went",
+          "right": "pergi"
+        },
+        {
+          "left": "saw",
+          "right": "melihat"
+        },
+        {
+          "left": "bought",
+          "right": "membeli"
+        },
+        {
+          "left": "found",
+          "right": "menemukan"
+        }
+      ],
+      "explanation": "Essential irregular past verbs for everyday stories."
+    },
+    {
+      "id": "s84-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short Monday morning chat into order.",
+      "targetSentence": "Hana: How was your Saturday trip? Arif: Great! We took the coastal train and ate grilled seafood. Hana: Sounds delicious—I bet you saw an amazing sunset too.",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "Great! We took the coastal train and ate grilled seafood."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Sounds delicious—I bet you saw an amazing sunset too."
+        },
+        {
+          "speaker": "Hana",
+          "text": "How was your Saturday trip?"
+        }
+      ],
+      "correctOrder": [
+        "Hana: How was your Saturday trip?",
+        "Arif: Great! We took the coastal train and ate grilled seafood.",
+        "Hana: Sounds delicious—I bet you saw an amazing sunset too."
+      ],
+      "explanation": "Ask about the trip -> share highlights using irregular past verbs -> respond warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s84-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 82,
+      "prompt": "[Review from Stage 82] Complete: \"We ___ our cousins in Yogyakarta last weekend.\"",
+      "targetSentence": "We visited our cousins in Yogyakarta last weekend.",
+      "options": [
+        "visits",
+        "visit",
+        "visited",
+        "visiting"
+      ],
+      "correctOption": "visited",
+      "explanation": "Reviews regular past simple -ed verbs from Stage 82."
+    },
+    {
+      "id": "s84-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 83,
+      "translationDirection": "en_to_id",
+      "prompt": "[Review from Stage 83] Translate: \"The rain stopped before noon.\"",
+      "targetSentence": "Hujannya berhenti sebelum siang.",
+      "options": [
+        "Anginnya bertiup kencang sepanjang siang.",
+        "Hujannya berhenti sebelum siang.",
+        "Hujannya turun lagi setelah malam.",
+        "Hujannya mulai turun pada siang hari."
+      ],
+      "correctOption": "Hujannya berhenti sebelum siang.",
+      "explanation": "Reviews Stage 83 verb \"stopped\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

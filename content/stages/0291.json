@@ -1,0 +1,322 @@
+{
+  "stageId": 291,
+  "stageNumber": 291,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Mastering the STAR Behavioral Framework",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Past perfect for Situation + crisp Past Simple",
+  "vocabTheme": "Situation, task, action, measurable result",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "STAR behavioral storytelling with Past Perfect & crisp Past Simple",
+    "grammarSummary": "Set the Situation briefly using Past Perfect for earlier background, switch to crisp Past Simple for your Action and measurable Result, and highlight impact using \"What matters most is...\", \"Despite + -ing\", and \"Had we...\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Before I joined, onboarding drop-off had climbed to forty percent, so I redesigned the setup wizard.",
+      "Despite inheriting a fragmented codebase, I cut build failures by sixty percent in eight weeks.",
+      "What impressed leadership most was that our measurable result held steady across three quarters."
+    ],
+    "indonesianNote": "Dalam wawancara perilaku (STAR), gunakan Past Perfect (had + V3) untuk latar belakang masalah sebelum Anda turun tangan, lalu beralih ke Past Simple yang tegas untuk aksi nyata Anda dan hasil terukurnya.",
+    "vocab": [
+      {
+        "word": "situation",
+        "pos": "noun",
+        "ipa": "/ˌsɪtʃuˈeɪʃən/",
+        "meaningEn": "The brief opening context explaining a workplace challenge",
+        "glossId": "konteks situasi awal",
+        "example": "Keep the situation under twenty seconds so you reach your actions quickly."
+      },
+      {
+        "word": "measurable result",
+        "pos": "noun",
+        "ipa": "/ˈmɛʒərəbəl rɪˈzʌlt/",
+        "meaningEn": "A concrete numeric outcome proving the impact of your work",
+        "glossId": "hasil nyata terukur",
+        "example": "Every STAR story should close with a clear measurable result."
+      },
+      {
+        "word": "ownership",
+        "pos": "noun",
+        "ipa": "/ˈoʊnərʃɪp/",
+        "meaningEn": "Taking full personal accountability for solving a hard problem",
+        "glossId": "tanggung jawab penuh",
+        "example": "Interviewers look for strong ownership when projects run into ambiguity."
+      },
+      {
+        "word": "turnaround",
+        "pos": "noun",
+        "ipa": "/ˈtɜːrnəraʊnd/",
+        "meaningEn": "A decisive recovery from poor performance to strong outcomes",
+        "glossId": "pemulihan kinerja cepat",
+        "example": "Her support-queue turnaround reduced average wait times from two days to two hours."
+      },
+      {
+        "word": "retrospective",
+        "pos": "noun",
+        "ipa": "/ˌrɛtrəˈspɛktɪv/",
+        "meaningEn": "A structured post-project review capturing lessons learned",
+        "glossId": "evaluasi pascaproyek",
+        "example": "Our sprint retrospective surfaced two recurring deployment risks."
+      },
+      {
+        "word": "benchmark",
+        "pos": "noun",
+        "ipa": "/ˈbɛntʃmɑːrk/",
+        "meaningEn": "A standard reference point used to measure improvement",
+        "glossId": "standar acuan kinerja",
+        "example": "Our revised checkout speed beat the regional retail benchmark by thirty percent."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s291-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight what interviewers value in a STAR answer.",
+      "targetSentence": "What matters most is quantifying your measurable result at the end.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "quantifying",
+        "your",
+        "measurable",
+        "result",
+        "at",
+        "the",
+        "end",
+        "hiding",
+        "start"
+      ],
+      "hint": "Start with \"What matters most is quantifying\".",
+      "explanation": "Ending on concrete numbers turns an anecdote into undeniable proof of impact."
+    },
+    {
+      "id": "s291-ex02",
+      "type": "word_bank",
+      "prompt": "Build a STAR action-and-result sentence showing resilience.",
+      "targetSentence": "Despite inheriting a three-week backlog, I cut ticket turnaround in half.",
+      "wordTiles": [
+        "despite",
+        "inheriting",
+        "a",
+        "three",
+        "week",
+        "backlog",
+        "i",
+        "cut",
+        "ticket",
+        "turnaround",
+        "in",
+        "half",
+        "doubled",
+        "although"
+      ],
+      "hint": "Begin with \"Despite inheriting a three-week backlog\" (split \"three-week\").",
+      "explanation": "Concise \"Despite + -ing\" frames the Situation while highlighting decisive personal Action."
+    },
+    {
+      "id": "s291-ex03",
+      "type": "word_bank",
+      "prompt": "Put this interview prep suggestion in natural order.",
+      "targetSentence": "We might want to tighten the situation setup to two crisp sentences.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "tighten",
+        "the",
+        "situation",
+        "setup",
+        "to",
+        "two",
+        "crisp",
+        "sentences",
+        "stretch",
+        "ten"
+      ],
+      "hint": "Start with \"We might want to tighten\".",
+      "explanation": "Shortening the Situation leaves more time for your individual Action and Result."
+    },
+    {
+      "id": "s291-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the STAR reflection: \"That billing overhaul ___ impressed the hiring panel because you paired clear ownership with hard metrics.\"",
+      "targetSentence": "That billing overhaul must have impressed the hiring panel because you paired clear ownership with hard metrics.",
+      "options": [
+        "might has",
+        "should had",
+        "must has",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" expresses strong deduction about interview impact."
+    },
+    {
+      "id": "s291-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the outcome contrast: \"___ facing a hiring freeze, our squad still beat the annual latency benchmark.\"",
+      "targetSentence": "In spite of facing a hiring freeze, our squad still beat the annual latency benchmark.",
+      "options": [
+        "Unless",
+        "Because",
+        "In spite of",
+        "Although"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + -ing\" highlights high ownership under real constraints."
+    },
+    {
+      "id": "s291-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the inverted conditional in a STAR lesson learned.",
+      "flawedSentence": "Had we skipped the user retrospective, we would missed the root cause of checkout churn.",
+      "targetSentence": "Had we skipped the user retrospective, we would have missed the root cause of checkout churn.",
+      "options": [
+        "Had we skipped the user retrospective, we would have missed the root cause of checkout churn.",
+        "Had we skipped the user retrospective, we will have missed the root cause of checkout churn.",
+        "Had we skip the user retrospective, we would have missed the root cause of checkout churn.",
+        "Had we skipping the user retrospective, we would missed the root cause of checkout churn."
+      ],
+      "correctOption": "Had we skipped the user retrospective, we would have missed the root cause of checkout churn.",
+      "explanation": "Inverted third conditionals pair \"Had + subject + past participle\" with \"would have + past participle\"."
+    },
+    {
+      "id": "s291-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact STAR coaching insight.",
+      "targetSentence": "Saying we too often could have blurred your personal ownership in that turnaround.",
+      "hint": "Listen for \"could have blurred\" and \"personal ownership\".",
+      "explanation": "Interviewers need to hear what \"I\" specifically led, not only what \"we\" did."
+    },
+    {
+      "id": "s291-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this interview prep coaching line aloud with crisp rhythm.",
+      "targetSentence": "What stood out most was how you connected past-perfect background directly to a twenty-percent revenue gain.",
+      "phoneticTip": "Stress \"stood out most\" and \"twenty-percent revenue gain\".",
+      "explanation": "Linking brief context directly to quantified outcomes makes STAR answers unforgettable."
+    },
+    {
+      "id": "s291-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun mewarisi proyek yang tertunda, saya berhasil menyelesaikan pemulihan dalam enam minggu.",
+      "prompt": "Translate into English: \"Meskipun mewarisi proyek yang tertunda, saya berhasil menyelesaikan pemulihan dalam enam minggu.\"",
+      "targetSentence": "Despite inheriting a delayed project, I delivered a full turnaround within six weeks.",
+      "options": [
+        "Although inheriting a delayed project, I avoided taking ownership of it.",
+        "Because inheriting a delayed project, I paused the turnaround for six months.",
+        "Despite I inherited a delayed project, I delivered a turnaround after six years.",
+        "Despite inheriting a delayed project, I delivered a full turnaround within six weeks."
+      ],
+      "correctOption": "Despite inheriting a delayed project, I delivered a full turnaround within six weeks.",
+      "explanation": "Crisply maps \"Meskipun mewarisi\" to \"Despite inheriting\" followed by active Past Simple."
+    },
+    {
+      "id": "s291-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to add one concrete benchmark to strengthen your STAR result.\"",
+      "targetSentence": "Kita mungkin perlu menambahkan satu standar acuan konkret untuk memperkuat hasil STAR Anda.",
+      "options": [
+        "Kita sebaiknya menghapus semua angka hasil agar cerita wawancara lebih singkat.",
+        "Kita mungkin perlu menambahkan satu standar acuan konkret untuk memperkuat hasil STAR Anda.",
+        "Pewawancara tidak perlu mengetahui peran pribadi Anda dalam proyek tersebut.",
+        "Evaluasi pascaproyek belum pernah digunakan oleh tim produk kami."
+      ],
+      "correctOption": "Kita mungkin perlu menambahkan satu standar acuan konkret untuk memperkuat hasil STAR Anda.",
+      "explanation": "Natural Indonesian phrasing for interview coaching advice."
+    },
+    {
+      "id": "s291-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each behavioral interview term with its Indonesian meaning.",
+      "targetSentence": "Matched four STAR interview terms.",
+      "pairs": [
+        {
+          "left": "measurable result",
+          "right": "hasil nyata terukur"
+        },
+        {
+          "left": "ownership",
+          "right": "tanggung jawab penuh"
+        },
+        {
+          "left": "turnaround",
+          "right": "pemulihan kinerja cepat"
+        },
+        {
+          "left": "benchmark",
+          "right": "standar acuan kinerja"
+        }
+      ],
+      "explanation": "Core vocabulary for high-impact B2 behavioral interviews."
+    },
+    {
+      "id": "s291-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this STAR behavioral interview exchange into logical order.",
+      "targetSentence": "Interviewer: Tell me about a time you rescued a struggling product launch. Candidate: Two weeks before release, crash rates had spiked to eight percent, so I built an automated smoke suite and triaged every blocker. Interviewer: That turnaround must have taken real ownership—what measurable result did you hit after launch?",
+      "dialogueLines": [
+        {
+          "speaker": "Candidate",
+          "text": "Two weeks before release, crash rates had spiked to eight percent, so I built an automated smoke suite and triaged every blocker."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "That turnaround must have taken real ownership—what measurable result did you hit after launch?"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Tell me about a time you rescued a struggling product launch."
+        }
+      ],
+      "correctOrder": [
+        "Interviewer: Tell me about a time you rescued a struggling product launch.",
+        "Candidate: Two weeks before release, crash rates had spiked to eight percent, so I built an automated smoke suite and triaged every blocker.",
+        "Interviewer: That turnaround must have taken real ownership—what measurable result did you hit after launch?"
+      ],
+      "explanation": "Behavioral prompt -> Past Perfect situation + Past Simple action -> follow-up on measurable result."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s291-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 186,
+      "prompt": "[Review from Stage 186] Complete the project timeline statement: \"Our platform team ___ improving checkout reliability since January.\"",
+      "targetSentence": "Our platform team has been improving checkout reliability since January.",
+      "options": [
+        "has been",
+        "is been",
+        "was been",
+        "have been"
+      ],
+      "correctOption": "has been",
+      "explanation": "Singular collective subject \"team\" pairs with \"has been + -ing\" + \"since\"."
+    },
+    {
+      "id": "s291-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Complete the incident review line: \"Had we spotted the ___ earlier, our launch date would have held firm.\"",
+      "targetSentence": "Had we spotted the root cause earlier, our launch date would have held firm.",
+      "options": [
+        "rooted cause",
+        "roots cause",
+        "root cause",
+        "root causing"
+      ],
+      "correctOption": "root cause",
+      "explanation": "Reviews Stage 289 term \"root cause\" in a retrospective sentence."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,260 @@
+{
+  "stageId": 363,
+  "stageNumber": 363,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Eliminating Filler Words Under Pressure",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Replacing \"um/like\" with silent micro-pauses",
+  "vocabTheme": "Composure, clarity, authority",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Replacing \"um/like\" with silent micro-pauses",
+    "grammarSummary": "Under high-stakes questioning, replace vocal fillers like \"um\", \"uh\", and \"basically\" with a clean silent breath, crisp word-final consonants, and deliberate falling pitch.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Take a silent half-second pause before answering so your pitch stays steady ↘.",
+      "Close each clause cleanly instead of trailing off with fillers.",
+      "Keep rhythm unhurried so listeners perceive composure and authority."
+    ],
+    "indonesianNote": "Saat tertekan menjawab pertanyaan sulit, otak cenderung mengisi jeda dengan \"um\" atau \"like\". Gantilah bunyi pengisi tersebut dengan jeda hening setengah detik sambil menarik napas singkat—jeda hening justru memancarkan ketenangan dan wibawa.",
+    "vocab": [
+      {
+        "word": "composure",
+        "pos": "noun",
+        "ipa": "/kəmˈpoʊʒər/",
+        "meaningEn": "Calm self-control maintained during intense scrutiny or pressure",
+        "glossId": "ketenangan di bawah tekanan",
+        "example": "Her composure during rapid-fire Q&A reassured the entire board."
+      },
+      {
+        "word": "clarity",
+        "pos": "noun",
+        "ipa": "/ˈklærəti/",
+        "meaningEn": "Direct, unambiguous expression free of verbal clutter",
+        "glossId": "kejelasan penyampaian",
+        "example": "Trimming filler phrases immediately sharpened the clarity of his argument."
+      },
+      {
+        "word": "authority",
+        "pos": "noun",
+        "ipa": "/əˈθɔːrəti/",
+        "meaningEn": "Commanding credibility conveyed through steady tone and precision",
+        "glossId": "wibawa komunikasi",
+        "example": "Ending statements on a falling pitch projects quiet executive authority."
+      },
+      {
+        "word": "micro-pause",
+        "pos": "noun",
+        "ipa": "/ˈmaɪkroʊ pɔːz/",
+        "meaningEn": "A brief intentional silence replacing an unconscious vocal filler",
+        "glossId": "jeda hening singkat",
+        "example": "A clean micro-pause gives you time to select the exact verb."
+      },
+      {
+        "word": "deliberate",
+        "pos": "adjective",
+        "ipa": "/dɪˈlɪbərət/",
+        "meaningEn": "Measured, intentional, and unhurried in speech delivery",
+        "glossId": "terukur dan penuh kendali",
+        "example": "Maintain a deliberate tempo when addressing skeptical board members."
+      },
+      {
+        "word": "concise",
+        "pos": "adjective",
+        "ipa": "/kənˈsaɪs/",
+        "meaningEn": "Expressing complex ideas clearly in few wasted words",
+        "glossId": "ringkas dan padat makna",
+        "example": "Concise answers leave no room for nervous rambling."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s363-ex01",
+      "type": "speak_phrase",
+      "prompt": "Pause silently before speaking, then deliver this composed opening cleanly.",
+      "targetSentence": "Let me think for a moment before sharing the exact breakdown ↘.",
+      "phoneticTip": "Pronounce voiceless /θ/ in \"think\" cleanly and drop pitch on \"breakdown\".",
+      "explanation": "Naming a brief pause cleanly beats filling silence with \"um\"."
+    },
+    {
+      "id": "s363-ex02",
+      "type": "speak_phrase",
+      "prompt": "Speak with zero fillers and crisp stress on the key numbers.",
+      "targetSentence": "We worked through three audit cycles and cut defects by forty percent.",
+      "phoneticTip": "Keep \"worked\" one syllable ending in /t/ and articulate /θ/ in \"three\".",
+      "explanation": "Crisp consonant endings reinforce executive clarity under scrutiny."
+    },
+    {
+      "id": "s363-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice holding a calm falling contour at the end of a tough answer.",
+      "targetSentence": "Right now, our liquidity buffer keeps quarterly operations completely safe ↘.",
+      "phoneticTip": "Distinguish /r/ in \"Right\" and voiceless /f/ in \"safe\" with a firm downward finish.",
+      "explanation": "A decisive downward finish signals authority instead of hesitation."
+    },
+    {
+      "id": "s363-ex04",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise pivot without saying \"like\" or \"basically\".",
+      "targetSentence": "Here is the very core reason enterprise teams back our platform.",
+      "phoneticTip": "Vibrate /v/ in \"very\" and keep steady rhythm across \"core reason\".",
+      "explanation": "Direct openings eliminate nervous hedging before key claims."
+    },
+    {
+      "id": "s363-ex05",
+      "type": "speak_phrase",
+      "prompt": "Keep an unhurried rhythm as you bridge to a concrete fact.",
+      "targetSentence": "They wanted full transparency, so we published live uptime logs every day.",
+      "phoneticTip": "Voice /ð/ smoothly in \"They\" and articulate the second syllable in \"wanted\".",
+      "explanation": "Measured syllable timing prevents speeding up when challenged."
+    },
+    {
+      "id": "s363-ex06",
+      "type": "speak_phrase",
+      "prompt": "Close your answer cleanly with steady breath and zero trailing fillers.",
+      "targetSentence": "That gives our leadership team the right clarity to execute on schedule ↘.",
+      "phoneticTip": "Stress \"right\", \"clarity\", and \"schedule\", then stop cleanly in silence.",
+      "explanation": "Stopping in confident silence shows composure and self-control."
+    },
+    {
+      "id": "s363-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /s, t/).",
+      "targetSentence": "think",
+      "options": [
+        "think",
+        "sink"
+      ],
+      "correctOption": "think",
+      "minimalPair": {
+        "targetWord": "think",
+        "contrastWord": "sink",
+        "targetIpa": "/θɪŋk/",
+        "contrastIpa": "/sɪŋk/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place the tongue tip lightly between your teeth for /θ/ in \"think\".",
+      "explanation": "\"Think\" starts with interdental /θ/, whereas \"sink\" begins with alveolar /s/."
+    },
+    {
+      "id": "s363-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "safe",
+      "options": [
+        "safe",
+        "save"
+      ],
+      "correctOption": "safe",
+      "minimalPair": {
+        "targetWord": "safe",
+        "contrastWord": "save",
+        "targetIpa": "/seɪf/",
+        "contrastIpa": "/seɪv/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Notice the shorter vowel and voiceless final /f/ in \"safe\".",
+      "explanation": "\"Safe\" ends in voiceless /f/, while \"save\" ends in voiced /v/ with a slightly longer vowel."
+    },
+    {
+      "id": "s363-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type this composure drill sentence verbatim.",
+      "targetSentence": "Pause silently to steady your pitch and rhythm under pressure.",
+      "hint": "Listen for \"pitch\" and \"rhythm\".",
+      "explanation": "Silent pauses reset both breathing and vocal pitch."
+    },
+    {
+      "id": "s363-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact pronunciation guidance.",
+      "targetSentence": "Clear stress on every final word makes answers sound authoritative.",
+      "hint": "Notice \"stress\" and \"sound\".",
+      "explanation": "Clear final-word articulation prevents mumbling at sentence endings."
+    },
+    {
+      "id": "s363-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this executive media-prep coaching dialogue.",
+      "targetSentence": "Coach: Notice how you said \"um\" twice right before citing our cash balance? Executive: Yes, I felt rushed whenever the panel interrupted mid-sentence. Coach: Next round, close your lips for one silent beat, then state the figure cleanly.",
+      "dialogueLines": [
+        {
+          "speaker": "Executive",
+          "text": "Yes, I felt rushed whenever the panel interrupted mid-sentence."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Next round, close your lips for one silent beat, then state the figure cleanly."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Notice how you said \"um\" twice right before citing our cash balance?"
+        }
+      ],
+      "correctOrder": [
+        "Coach: Notice how you said \"um\" twice right before citing our cash balance?",
+        "Executive: Yes, I felt rushed whenever the panel interrupted mid-sentence.",
+        "Coach: Next round, close your lips for one silent beat, then state the figure cleanly."
+      ],
+      "explanation": "Identify filler trigger -> acknowledge pressure -> prescribe silent micro-pause."
+    },
+    {
+      "id": "s363-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this mock board Q&A composure check.",
+      "targetSentence": "Mentor: That second answer had far stronger authority once you dropped the filler words. Founder: Holding a micro-pause felt awkward at first, yet my sentences came out much sharper. Mentor: To the room, that half-second of silence sounds completely natural and composed.",
+      "dialogueLines": [
+        {
+          "speaker": "Mentor",
+          "text": "To the room, that half-second of silence sounds completely natural and composed."
+        },
+        {
+          "speaker": "Mentor",
+          "text": "That second answer had far stronger authority once you dropped the filler words."
+        },
+        {
+          "speaker": "Founder",
+          "text": "Holding a micro-pause felt awkward at first, yet my sentences came out much sharper."
+        }
+      ],
+      "correctOrder": [
+        "Mentor: That second answer had far stronger authority once you dropped the filler words.",
+        "Founder: Holding a micro-pause felt awkward at first, yet my sentences came out much sharper.",
+        "Mentor: To the room, that half-second of silence sounds completely natural and composed."
+      ],
+      "explanation": "Positive feedback -> speaker reflection -> reassurance about listener perception."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s363-rev1",
+      "type": "speak_phrase",
+      "isReview": true,
+      "reviewFromStage": 358,
+      "prompt": "[Review from Stage 358] Contrast problem and traction with clear pitch energy.",
+      "targetSentence": "Manual billing drained margins, yet automated workflows doubled our quarterly traction ↗.",
+      "phoneticTip": "Keep \"drained margins\" low and lift energy cleanly on \"doubled our quarterly traction\".",
+      "explanation": "Reviews Stage 358 dynamic vocal range between problem and proof."
+    },
+    {
+      "id": "s363-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 277,
+      "prompt": "[Review from Stage 277] Choose the calmest recovery line if a slide freezes: \"While our screen reconnects, let me ___ the core metric directly.\"",
+      "targetSentence": "While our screen reconnects, let me walk through the core metric directly.",
+      "options": [
+        "panic over",
+        "skip past",
+        "guess at",
+        "walk through"
+      ],
+      "correctOption": "walk through",
+      "explanation": "Reviews Stage 277 calm pivot phrases when live tech glitches."
+    }
+  ],
+  "contentStatus": "authored"
+}

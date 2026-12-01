@@ -1,0 +1,308 @@
+{
+  "stageId": 31,
+  "stageNumber": 31,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Breakfast Foods & Drinks",
+  "focusTag": "present_simple",
+  "grammarFocus": "Like / love / don't like + nouns",
+  "vocabTheme": "Eggs, toast, oatmeal, juice, tea",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Like / love / don't like + nouns",
+    "grammarSummary": "Use \"like\", \"love\", and \"don't like\" (or \"likes\", \"loves\", \"doesn't like\" for he/she) followed by food or drink nouns to talk about breakfast preferences.",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "I love warm toast and soft eggs every morning.",
+      "She likes oatmeal with honey, but she doesn't like cold milk.",
+      "We usually drink fresh orange juice or hot tea with breakfast."
+    ],
+    "indonesianNote": "Saat menyebut makanan secara umum yang kamu suka atau tidak suka, gunakan kata benda jamak untuk benda yang bisa dihitung (\"I like eggs\") dan bentuk tunggal tanpa \"a\" untuk benda yang tidak bisa dihitung (\"I love toast and juice\").",
+    "vocab": [
+      {
+        "word": "toast",
+        "pos": "noun",
+        "ipa": "/toʊst/",
+        "meaningEn": "Sliced bread heated until brown and crisp",
+        "glossId": "roti panggang",
+        "example": "I always eat buttered toast with jam."
+      },
+      {
+        "word": "oatmeal",
+        "pos": "noun",
+        "ipa": "/ˈoʊtmiːl/",
+        "meaningEn": "Warm soft cereal cooked from rolled oats",
+        "glossId": "bubur gandum",
+        "example": "She loves warm oatmeal with sliced bananas."
+      },
+      {
+        "word": "juice",
+        "pos": "noun",
+        "ipa": "/dʒuːs/",
+        "meaningEn": "A sweet drink pressed from fresh fruit",
+        "glossId": "jus buah",
+        "example": "Do you drink orange juice in the morning?"
+      },
+      {
+        "word": "tea",
+        "pos": "noun",
+        "ipa": "/tiː/",
+        "meaningEn": "A hot drink made by steeping dried leaves",
+        "glossId": "teh",
+        "example": "My mother drinks jasmine tea every morning."
+      },
+      {
+        "word": "eggs",
+        "pos": "noun",
+        "ipa": "/ɛɡz/",
+        "meaningEn": "Common breakfast food cooked boiled or fried",
+        "glossId": "telur",
+        "example": "He usually eats two boiled eggs for breakfast."
+      },
+      {
+        "word": "honey",
+        "pos": "noun",
+        "ipa": "/ˈhʌni/",
+        "meaningEn": "A sweet golden syrup made by bees",
+        "glossId": "madu",
+        "example": "We add a little honey to our green tea."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s31-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to share your favorite morning meal.",
+      "targetSentence": "I love warm toast and eggs every morning.",
+      "wordTiles": [
+        "i",
+        "love",
+        "warm",
+        "toast",
+        "and",
+        "eggs",
+        "every",
+        "morning",
+        "loves",
+        "a"
+      ],
+      "hint": "Use \"love\" with \"I\" and plural \"eggs\".",
+      "explanation": "Uncountable \"toast\" needs no \"a\", and countable \"eggs\" is plural for general tastes."
+    },
+    {
+      "id": "s31-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a morning drink you dislike.",
+      "targetSentence": "I don't like bitter black tea.",
+      "wordTiles": [
+        "i",
+        "don't",
+        "like",
+        "bitter",
+        "black",
+        "tea",
+        "doesn't",
+        "likes"
+      ],
+      "hint": "Pair \"I\" with \"don't like\".",
+      "explanation": "Use \"don't like\" + noun to express a food or drink preference."
+    },
+    {
+      "id": "s31-ex03",
+      "type": "word_bank",
+      "prompt": "Put this sentence about a friend's breakfast taste in order.",
+      "targetSentence": "She usually eats oatmeal with fresh honey.",
+      "wordTiles": [
+        "she",
+        "usually",
+        "eats",
+        "oatmeal",
+        "with",
+        "fresh",
+        "honey",
+        "eat",
+        "on"
+      ],
+      "hint": "Put \"usually\" before \"eats\".",
+      "explanation": "Third-person \"She\" takes \"eats\" with -s."
+    },
+    {
+      "id": "s31-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My brother ___ like sweet oatmeal.\"",
+      "targetSentence": "My brother doesn't like sweet oatmeal.",
+      "options": [
+        "don't",
+        "isn't",
+        "doesn't",
+        "not"
+      ],
+      "correctOption": "doesn't",
+      "explanation": "Singular \"My brother\" uses \"doesn't\" before \"like\"."
+    },
+    {
+      "id": "s31-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"We always ___ fresh orange juice on Sundays.\"",
+      "targetSentence": "We always drink fresh orange juice on Sundays.",
+      "options": [
+        "drinking",
+        "drank",
+        "drinks",
+        "drink"
+      ],
+      "correctOption": "drink",
+      "explanation": "Plural subject \"We\" uses the base verb \"drink\"."
+    },
+    {
+      "id": "s31-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the verb agreement mistake.",
+      "flawedSentence": "Anna love hot tea and buttered toast.",
+      "targetSentence": "Anna loves hot tea and buttered toast.",
+      "options": [
+        "Anna love hot tea and buttered toast.",
+        "Anna doesn't loves hot tea and toast.",
+        "Anna loves hot tea and buttered toast.",
+        "Anna is love hot tea and buttered toast."
+      ],
+      "correctOption": "Anna loves hot tea and buttered toast.",
+      "explanation": "Add -s to \"love\" for third-person singular \"Anna\": \"Anna loves\"."
+    },
+    {
+      "id": "s31-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact breakfast preference.",
+      "targetSentence": "Do you like boiled eggs or warm oatmeal?",
+      "hint": "Listen for \"Do you like\" and \"warm oatmeal\".",
+      "explanation": "Use \"Do you like A or B?\" to offer breakfast choices."
+    },
+    {
+      "id": "s31-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say your breakfast preference aloud with friendly contrast.",
+      "targetSentence": "I love green tea, but I don't drink sweet juice.",
+      "phoneticTip": "Stress \"love\" and \"don't\" so the contrast sounds natural.",
+      "explanation": "Using \"but\" connects what you like with what you avoid."
+    },
+    {
+      "id": "s31-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya suka roti panggang, tetapi saya tidak suka bubur gandum.",
+      "prompt": "Translate into English: \"Saya suka roti panggang, tetapi saya tidak suka bubur gandum.\"",
+      "targetSentence": "I like toast, but I don't like oatmeal.",
+      "options": [
+        "I like toast, but I don't like oatmeal.",
+        "I don't eat toast, but I like eggs.",
+        "I likes toast, but I doesn't like oatmeal.",
+        "I love juice, and I drink hot tea."
+      ],
+      "correctOption": "I like toast, but I don't like oatmeal.",
+      "explanation": "\"Roti panggang\" = toast, \"bubur gandum\" = oatmeal, \"tidak suka\" = don't like."
+    },
+    {
+      "id": "s31-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He always drinks warm tea with a spoon of honey.\"",
+      "targetSentence": "Dia selalu minum teh hangat dengan sesendok madu.",
+      "options": [
+        "Ibu saya memasak bubur gandum setiap hari Minggu.",
+        "Dia selalu minum teh hangat dengan sesendok madu.",
+        "Dia tidak suka minum jus jeruk dingin saat pagi.",
+        "Kami biasanya makan telur rebus dan roti panggang."
+      ],
+      "correctOption": "Dia selalu minum teh hangat dengan sesendok madu.",
+      "explanation": "\"Warm tea with a spoon of honey\" = teh hangat dengan sesendok madu."
+    },
+    {
+      "id": "s31-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each breakfast food or drink with its Indonesian meaning.",
+      "targetSentence": "Matched four common breakfast foods and drinks.",
+      "pairs": [
+        {
+          "left": "toast",
+          "right": "roti panggang"
+        },
+        {
+          "left": "oatmeal",
+          "right": "bubur gandum"
+        },
+        {
+          "left": "juice",
+          "right": "jus buah"
+        },
+        {
+          "left": "honey",
+          "right": "madu"
+        }
+      ],
+      "explanation": "Core breakfast vocabulary for everyday mornings."
+    },
+    {
+      "id": "s31-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hotel breakfast chat into natural order.",
+      "targetSentence": "Server: Would you like coffee or tea? Guest: I don't drink coffee, so hot tea please. Server: Sure, and we have fresh toast and eggs too!",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "I don't drink coffee, so hot tea please."
+        },
+        {
+          "speaker": "Server",
+          "text": "Sure, and we have fresh toast and eggs too!"
+        },
+        {
+          "speaker": "Server",
+          "text": "Would you like coffee or tea?"
+        }
+      ],
+      "correctOrder": [
+        "Server: Would you like coffee or tea?",
+        "Guest: I don't drink coffee, so hot tea please.",
+        "Server: Sure, and we have fresh toast and eggs too!"
+      ],
+      "explanation": "Offer drink choices -> state preference politely -> confirm and mention food."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s31-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 29,
+      "prompt": "[Review from Stage 29] Complete: \"I ___ skip breakfast on busy mornings.\"",
+      "targetSentence": "I don't skip breakfast on busy mornings.",
+      "options": [
+        "am not",
+        "no",
+        "doesn't",
+        "don't"
+      ],
+      "correctOption": "don't",
+      "explanation": "Reviews Stage 29 present simple negative with \"I don't\"."
+    },
+    {
+      "id": "s31-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 27,
+      "prompt": "[Review from Stage 27] Complete: \"She ___ drinks herbal tea after dinner.\"",
+      "targetSentence": "She always drinks herbal tea after dinner.",
+      "options": [
+        "always",
+        "alway",
+        "ever",
+        "is always"
+      ],
+      "correctOption": "always",
+      "explanation": "Reviews Stage 27: place frequency adverb \"always\" before the main verb."
+    }
+  ],
+  "contentStatus": "authored"
+}

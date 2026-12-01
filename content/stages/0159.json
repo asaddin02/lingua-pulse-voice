@@ -1,0 +1,314 @@
+{
+  "stageId": 159,
+  "stageNumber": 159,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Everyday Problem-Solving Phrases",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Modals (can, should, have to, might)",
+  "vocabTheme": "Backup plans, fixes, compromises",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Modals (can, should, have to, might)",
+    "grammarSummary": "Solve everyday snags smoothly by matching each modal to its role: \"have to\" / \"must\" for necessity, \"should\" for helpful advice, \"can\" for options, and \"might\" for backup ideas.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "The projector broke, so we have to share the slides on laptops.",
+      "We should leave ten minutes earlier to avoid the bridge repair.",
+      "You don't have to buy a new charger—we can borrow a spare one."
+    ],
+    "indonesianNote": "Bedakan tingkat keharusannya: \"have to / must\" berarti wajib atau perlu sekali, \"don't have to\" berarti tidak wajib (boleh saja kalau mau), sedangkan \"should\" adalah saran yang baik.",
+    "vocab": [
+      {
+        "word": "backup plan",
+        "pos": "noun",
+        "ipa": "/ˈbækʌp plæn/",
+        "meaningEn": "An extra plan ready if the first choice fails",
+        "glossId": "rencana cadangan",
+        "example": "Let's prepare a backup plan in case the park closes."
+      },
+      {
+        "word": "compromise",
+        "pos": "noun",
+        "ipa": "/ˈkɑːmprəmaɪz/",
+        "meaningEn": "An agreement where both sides adjust slightly",
+        "glossId": "kompromi",
+        "example": "Meeting halfway was a fair compromise for both teams."
+      },
+      {
+        "word": "spare",
+        "pos": "adjective",
+        "ipa": "/spɛər/",
+        "meaningEn": "Extra and kept available when needed",
+        "glossId": "cadangan",
+        "example": "Always keep a spare house key with a trusted neighbor."
+      },
+      {
+        "word": "fix",
+        "pos": "verb",
+        "ipa": "/fɪks/",
+        "meaningEn": "To repair something broken or solve a problem",
+        "glossId": "memperbaiki",
+        "example": "We should call a technician to fix the leaking pipe."
+      },
+      {
+        "word": "reschedule",
+        "pos": "verb",
+        "ipa": "/ˌriːˈskɛdʒuːl/",
+        "meaningEn": "To move an event or meeting to another time",
+        "glossId": "menjadwalkan ulang",
+        "example": "We might have to reschedule our picnic if rain continues."
+      },
+      {
+        "word": "option",
+        "pos": "noun",
+        "ipa": "/ˈɑːpʃən/",
+        "meaningEn": "One possible choice among several alternatives",
+        "glossId": "pilihan",
+        "example": "Taking the commuter train is our fastest option today."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s159-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to give practical troubleshooting advice.",
+      "targetSentence": "We should prepare a backup plan before Friday.",
+      "wordTiles": [
+        "we",
+        "should",
+        "prepare",
+        "a",
+        "backup",
+        "plan",
+        "before",
+        "friday",
+        "to",
+        "prepared"
+      ],
+      "hint": "Follow \"should\" directly with base verb \"prepare\".",
+      "explanation": "\"Should + base verb\" offers clear, constructive advice."
+    },
+    {
+      "id": "s159-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence stating an urgent necessity.",
+      "targetSentence": "I have to fix this flat tire right away.",
+      "wordTiles": [
+        "i",
+        "have",
+        "to",
+        "fix",
+        "this",
+        "flat",
+        "tire",
+        "right",
+        "away",
+        "has",
+        "fixing"
+      ],
+      "hint": "Use \"have to\" + base verb \"fix\".",
+      "explanation": "\"Have to\" expresses an external necessity you cannot skip."
+    },
+    {
+      "id": "s159-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to reassure someone that an action isn't required.",
+      "targetSentence": "You don't have to rush because the shop stays open.",
+      "wordTiles": [
+        "you",
+        "don't",
+        "have",
+        "to",
+        "rush",
+        "because",
+        "the",
+        "shop",
+        "stays",
+        "open",
+        "mustn't",
+        "rushing"
+      ],
+      "hint": "Use \"don't have to\" for lack of necessity.",
+      "explanation": "\"Don't have to\" means something is optional, not forbidden."
+    },
+    {
+      "id": "s159-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the advice: \"You ___ forget to save a copy on your drive.\"",
+      "targetSentence": "You shouldn't forget to save a copy on your drive.",
+      "options": [
+        "shouldn't",
+        "haven't",
+        "aren't",
+        "doesn't"
+      ],
+      "correctOption": "shouldn't",
+      "explanation": "\"Shouldn't + base verb\" gives a helpful warning."
+    },
+    {
+      "id": "s159-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the rule: \"Everyone ___ wear a helmet when riding the scooter.\"",
+      "targetSentence": "Everyone must wear a helmet when riding the scooter.",
+      "options": [
+        "must to",
+        "must",
+        "having to",
+        "musts"
+      ],
+      "correctOption": "must",
+      "explanation": "Modal \"must\" takes the base verb \"wear\" directly without \"to\"."
+    },
+    {
+      "id": "s159-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the modal verb error.",
+      "flawedSentence": "She has to reschedules the dentist appointment for Thursday.",
+      "targetSentence": "She has to reschedule the dentist appointment for Thursday.",
+      "options": [
+        "She has to rescheduling the dentist appointment for Thursday.",
+        "She must to reschedule the dentist appointment for Thursday.",
+        "She have to reschedule the dentist appointment for Thursday.",
+        "She has to reschedule the dentist appointment for Thursday."
+      ],
+      "correctOption": "She has to reschedule the dentist appointment for Thursday.",
+      "explanation": "After \"has to\", always use the base verb \"reschedule\"."
+    },
+    {
+      "id": "s159-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact problem-solving phrase.",
+      "targetSentence": "We need to find a fair compromise before noon.",
+      "hint": "Listen for \"need to find\" and \"fair compromise\".",
+      "explanation": "\"Need to + base verb\" expresses a practical requirement."
+    },
+    {
+      "id": "s159-ex08",
+      "type": "speak_phrase",
+      "prompt": "Offer this calm backup idea aloud.",
+      "targetSentence": "If the cafe is full, we should try the quiet bakery next door.",
+      "phoneticTip": "Stress \"full\" and \"bakery\" to contrast the problem and backup option.",
+      "explanation": "Combining \"if\" with \"should\" proposes an easy backup plan."
+    },
+    {
+      "id": "s159-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kita harus menjadwalkan ulang rapat karena proyektor rusak.",
+      "prompt": "Translate into English: \"Kita harus menjadwalkan ulang rapat karena proyektor rusak.\"",
+      "targetSentence": "We have to reschedule the meeting because the projector broke.",
+      "options": [
+        "We don't have to attend the meeting because it is early.",
+        "They fixed the projector after the meeting ended.",
+        "We should buy a new projector before next summer.",
+        "We have to reschedule the meeting because the projector broke."
+      ],
+      "correctOption": "We have to reschedule the meeting because the projector broke.",
+      "explanation": "\"Harus menjadwalkan ulang\" = have to reschedule."
+    },
+    {
+      "id": "s159-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"You don't have to buy a spare cable—I can lend you mine.\"",
+      "targetSentence": "Kamu tidak perlu membeli kabel cadangan—saya bisa meminjamkan milik saya.",
+      "options": [
+        "Saya lupa membawa kabel cadangan, jadi kita harus mencari toko.",
+        "Kamu wajib membeli kabel baru sebelum rapat dimulai sore ini.",
+        "Kamu tidak perlu membeli kabel cadangan—saya bisa meminjamkan milik saya.",
+        "Kabel lama sudah diperbaiki, tetapi kita tetap butuh rencana cadangan."
+      ],
+      "correctOption": "Kamu tidak perlu membeli kabel cadangan—saya bisa meminjamkan milik saya.",
+      "explanation": "\"Don't have to\" = tidak perlu; \"spare cable\" = kabel cadangan."
+    },
+    {
+      "id": "s159-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each problem-solving word with its Indonesian meaning.",
+      "targetSentence": "Matched four problem-solving words.",
+      "pairs": [
+        {
+          "left": "backup plan",
+          "right": "rencana cadangan"
+        },
+        {
+          "left": "compromise",
+          "right": "kompromi"
+        },
+        {
+          "left": "reschedule",
+          "right": "menjadwalkan ulang"
+        },
+        {
+          "left": "option",
+          "right": "pilihan"
+        }
+      ],
+      "explanation": "Key vocabulary for negotiating fixes and compromises."
+    },
+    {
+      "id": "s159-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this calm problem-solving chat into natural order.",
+      "targetSentence": "Farhan: Oh no, my laptop battery died before the demo! Maya: Don't worry—you don't have to panic, we can use my spare charger. Farhan: Lifesaver! We should still save the slides online just in case.",
+      "dialogueLines": [
+        {
+          "speaker": "Farhan",
+          "text": "Lifesaver! We should still save the slides online just in case."
+        },
+        {
+          "speaker": "Farhan",
+          "text": "Oh no, my laptop battery died before the demo!"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Don't worry—you don't have to panic, we can use my spare charger."
+        }
+      ],
+      "correctOrder": [
+        "Farhan: Oh no, my laptop battery died before the demo!",
+        "Maya: Don't worry—you don't have to panic, we can use my spare charger.",
+        "Farhan: Lifesaver! We should still save the slides online just in case."
+      ],
+      "explanation": "State the snag -> offer a calm fix -> add a backup step with \"should\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s159-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 157,
+      "prompt": "[Review from Stage 157] Complete: \"Our team has ___ solved the login issue.\"",
+      "targetSentence": "Our team has just solved the login issue.",
+      "options": [
+        "yesterday",
+        "just",
+        "ago",
+        "tomorrow"
+      ],
+      "correctOption": "just",
+      "explanation": "Use \"just\" with present perfect for something completed moments ago."
+    },
+    {
+      "id": "s159-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 154,
+      "prompt": "[Review from Stage 154] Complete: \"The repair shop ___ finish by five, so let's call first.\"",
+      "targetSentence": "The repair shop might finish by five, so let's call first.",
+      "options": [
+        "might",
+        "mights",
+        "mighting",
+        "might to"
+      ],
+      "correctOption": "might",
+      "explanation": "Use \"might + base verb\" for an uncertain possibility."
+    }
+  ],
+  "contentStatus": "authored"
+}

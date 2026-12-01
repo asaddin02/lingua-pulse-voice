@@ -1,0 +1,191 @@
+{
+  "stageId": 205,
+  "stageNumber": 205,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Mock 5-Minute Job Interview",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Combining resume, strengths & questions",
+  "vocabTheme": "Hiring manager Q&A",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Combining resume, strengths & questions",
+    "grammarSummary": "In a hiring manager interview, weave together all your B1 career skills: summarize your current role in present perfect, narrate a past challenge in past simple, frame strengths with adjective + preposition, and close with polite probing questions.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I have led our operations reporting for two years, and I would love to bring that focus here.",
+      "If a release hit a snag, I would coordinate early with engineering to isolate the cause.",
+      "Could you tell me what goals the team wants to hit by the end of this quarter?"
+    ],
+    "indonesianNote": "Dalam simulasi wawancara dengan manajer perekrutan, jaga jawaban tetap terstruktur dan ringkas (sekitar 30–60 detik per jawaban): hubungkan pengalaman nyata Anda langsung dengan kebutuhan posisi yang dilamar.",
+    "vocab": [
+      {
+        "word": "hiring manager",
+        "pos": "noun",
+        "ipa": "/ˈhaɪərɪŋ ˈmænɪdʒər/",
+        "meaningEn": "The team lead who decides whom to hire for a role",
+        "glossId": "manajer perekrutan",
+        "example": "The hiring manager asked how I prioritize competing requests."
+      },
+      {
+        "word": "candid",
+        "pos": "adjective",
+        "ipa": "/ˈkændɪd/",
+        "meaningEn": "Honest, direct, and open in sharing your thoughts",
+        "glossId": "jujur dan terbuka",
+        "example": "She gave a candid answer about her biggest growth area."
+      },
+      {
+        "word": "ownership",
+        "pos": "noun",
+        "ipa": "/ˈoʊnərʃɪp/",
+        "meaningEn": "Taking full responsibility for seeing a task through",
+        "glossId": "rasa kepemilikan tugas",
+        "example": "Hiring managers look for candidates who show clear ownership."
+      },
+      {
+        "word": "cross-functional",
+        "pos": "adjective",
+        "ipa": "/krɔːs ˈfʌŋkʃənəl/",
+        "meaningEn": "Involving people from different departments working together",
+        "glossId": "lintas fungsi tim",
+        "example": "I enjoy leading cross-functional projects with design and sales."
+      },
+      {
+        "word": "roadmap",
+        "pos": "noun",
+        "ipa": "/ˈroʊdmæp/",
+        "meaningEn": "A strategic plan showing upcoming product milestones",
+        "glossId": "peta jalan produk",
+        "example": "Could you share which roadmap goal excites the team most?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s205-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You join a video interview with Marcus, the hiring manager for a Product Operations Specialist role.",
+      "npcLine": "Welcome! To kick things off, could you give me a quick summary of your recent experience?",
+      "prompt": "Deliver a focused resume summary linking past results to your current interest.",
+      "targetSentence": "I have coordinated product workflows for two years, and I would love to bring that ownership to your team.",
+      "options": [
+        "I coordinated product workflows before, and you can find the full timeline listed on my resume.",
+        "I have been coordinating several projects lately, though I am still figuring out which role fits best.",
+        "I am coordinating product workflows since two years, and I would love to bring that to your team.",
+        "I have coordinated product workflows for two years, and I would love to bring that ownership to your team."
+      ],
+      "correctOption": "I have coordinated product workflows for two years, and I would love to bring that ownership to your team.",
+      "explanation": "Combines present perfect duration with enthusiastic role alignment."
+    },
+    {
+      "id": "s205-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Marcus nods and digs into how you handle unexpected cross-functional setbacks.",
+      "npcLine": "What would you do if two departments disagreed on a launch priority right before a deadline?",
+      "prompt": "Respond with a structured, collaborative approach using the second conditional.",
+      "targetSentence": "If two teams disagreed, I would review the user impact data together so that we align on one clear plan.",
+      "options": [
+        "If two teams would disagree, I reviewed the user impact data so that we align on one plan.",
+        "If two teams disagreed, I will review the user impact data together so we can align quickly.",
+        "If two teams disagreed, I would review the user impact data together so that we align on one clear plan.",
+        "If two teams disagreed, I would ask senior leadership to decide immediately without a joint meeting."
+      ],
+      "correctOption": "If two teams disagreed, I would review the user impact data together so that we align on one clear plan.",
+      "explanation": "Uses second conditional + purpose clause to show calm cross-functional leadership."
+    },
+    {
+      "id": "s205-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Marcus asks for a candid reflection on your strengths and what you are actively improving.",
+      "npcLine": "How would your current teammates describe your main strength—and one area you are still growing?",
+      "prompt": "Balance a clear strength with an honest, constructive growth area.",
+      "targetSentence": "They would say I am good at spotting bottlenecks early, and I am keen on delegating faster as projects scale.",
+      "options": [
+        "They would say I am good at spotting bottlenecks early, though I rarely run into areas that need improvement.",
+        "They would say I am good at spotting bottlenecks early, and I am keen on delegating faster as projects scale.",
+        "They would say I am good in spotting bottlenecks early, and I am keen to delegating faster.",
+        "They would say I am good at spotting bottlenecks, and I am still learning how to meet project deadlines."
+      ],
+      "correctOption": "They would say I am good at spotting bottlenecks early, and I am keen on delegating faster as projects scale.",
+      "explanation": "Uses \"good at + -ing\" and \"keen on + -ing\" for a candid, balanced reply."
+    },
+    {
+      "id": "s205-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Marcus asks why you want to join his specific company rather than a larger competitor.",
+      "npcLine": "What makes our team and roadmap stand out to you right now?",
+      "prompt": "Connect your motivation directly to the team's mission and cross-functional impact.",
+      "targetSentence": "I applied in order to work closely with users so that my operations improvements create visible impact.",
+      "options": [
+        "I applied in order to work closely with users so that my operations improvements create visible impact.",
+        "I applied mainly because your company is growing quickly and offers strong long-term career benefits.",
+        "I applied so that to work closely with users and make my operations improvements more visible.",
+        "I applied in order to working closely with users so that my improvements create visible impact."
+      ],
+      "correctOption": "I applied in order to work closely with users so that my operations improvements create visible impact.",
+      "explanation": "Pairs \"in order to\" and \"so that\" to express genuine, specific motivation."
+    },
+    {
+      "id": "s205-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Marcus smiles and checks the clock, opening the floor for your questions.",
+      "npcLine": "We have a couple of minutes left—what would you like to ask me about the team?",
+      "prompt": "Ask a sharp, polite probing question about upcoming roadmap priorities.",
+      "targetSentence": "Could you tell me which cross-functional roadmap goal would be my top focus during the first ninety days?",
+      "options": [
+        "Could you tell me why did the previous operations specialist decide to leave this position?",
+        "Could you tell me which cross-functional roadmap goal will be my top focus and how does it work?",
+        "Could you tell me how quickly new hires usually become eligible for a promotion and bonus?",
+        "Could you tell me which cross-functional roadmap goal would be my top focus during the first ninety days?"
+      ],
+      "correctOption": "Could you tell me which cross-functional roadmap goal would be my top focus during the first ninety days?",
+      "explanation": "Demonstrates ownership and forward thinking using polite indirect grammar."
+    },
+    {
+      "id": "s205-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your confident closing thank-you aloud as the mock interview wraps up.",
+      "targetSentence": "Thank you for such a candid conversation—if we moved forward, I would be excited to help deliver this roadmap.",
+      "phoneticTip": "Keep a warm, steady pace; stress \"candid\", \"excited\", and \"roadmap\".",
+      "explanation": "Ends the five-minute mock interview with poised gratitude and clear enthusiasm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s205-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 204,
+      "prompt": "[Review from Stage 204] Complete: \"Thank you for your time—I truly ___ your candid feedback.\"",
+      "targetSentence": "Thank you for your time—I truly appreciate your candid feedback.",
+      "options": [
+        "appreciating",
+        "am appreciate",
+        "appreciate",
+        "appreciated to"
+      ],
+      "correctOption": "appreciate",
+      "explanation": "Reviews Stage 204 polite follow-up phrasing."
+    },
+    {
+      "id": "s205-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 202,
+      "prompt": "[Review from Stage 202] Pick the sentence with correct indirect question word order.",
+      "flawedSentence": "Could you tell me how does onboarding work for new hires?",
+      "targetSentence": "Could you tell me how onboarding works for new hires?",
+      "options": [
+        "Could you tell me how works onboarding for new hires?",
+        "Could you tell me how did onboarding works for new hires?",
+        "Could you tell me how is onboarding work for new hires?",
+        "Could you tell me how onboarding works for new hires?"
+      ],
+      "correctOption": "Could you tell me how onboarding works for new hires?",
+      "explanation": "Reviews Stage 202 indirect probing question order."
+    }
+  ],
+  "contentStatus": "authored"
+}

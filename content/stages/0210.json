@@ -1,0 +1,198 @@
+{
+  "stageId": 210,
+  "stageNumber": 210,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Escalating an Unresolved Ticket",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Summarizing timeline & requesting action",
+  "vocabTheme": "Case number, follow-up, deadline",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Summarizing timeline & requesting action",
+    "grammarSummary": "When escalating a support ticket, summarize the dates clearly using past simple and past perfect, then request a concrete deadline politely with \"would\" or indirect questions.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I opened case number 48219 on Monday, and your team had promised a callback by Wednesday.",
+      "Could you tell me when a senior specialist will review my follow-up?",
+      "If we cannot resolve the billing error today, I would like to speak with a supervisor."
+    ],
+    "indonesianNote": "Saat meminta eskalasi keluhan, tetaplah tenang dan faktual. Sebutkan nomor kasus, tanggal kejadian, serta tenggat waktu yang Anda harapkan menggunakan bentuk sopan seperti \"I would appreciate...\" atau \"Could you tell me...\".",
+    "vocab": [
+      {
+        "word": "case number",
+        "pos": "noun",
+        "ipa": "/keɪs ˈnʌmbər/",
+        "meaningEn": "A unique reference code assigned to a support request",
+        "glossId": "nomor kasus",
+        "example": "Please keep your case number handy whenever you call back."
+      },
+      {
+        "word": "follow-up",
+        "pos": "noun",
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "meaningEn": "A later message or call checking on previous progress",
+        "glossId": "tindak lanjut",
+        "example": "She sent a polite follow-up after waiting three business days."
+      },
+      {
+        "word": "deadline",
+        "pos": "noun",
+        "ipa": "/ˈdɛdlaɪn/",
+        "meaningEn": "The latest time or date by which something must happen",
+        "glossId": "tenggat waktu",
+        "example": "We need the account restored before Friday's payroll deadline."
+      },
+      {
+        "word": "escalate",
+        "pos": "verb",
+        "ipa": "/ˈɛskəleɪt/",
+        "meaningEn": "To pass an unresolved problem to a higher authority",
+        "glossId": "mengeskalasi",
+        "example": "The agent agreed to escalate the outage to tier-two engineering."
+      },
+      {
+        "word": "supervisor",
+        "pos": "noun",
+        "ipa": "/ˈsuːpərvaɪzər/",
+        "meaningEn": "A manager who oversees front-line support staff",
+        "glossId": "penyelia",
+        "example": "A floor supervisor reviewed the call notes within twenty minutes."
+      },
+      {
+        "word": "timeline",
+        "pos": "noun",
+        "ipa": "/ˈtaɪmlaɪn/",
+        "meaningEn": "A chronological summary of events and expected dates",
+        "glossId": "linimasa",
+        "example": "Sharing a clear timeline helped the billing desk spot the delay."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s210-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your business internet has been down for four days. You call support to escalate your open ticket.",
+      "npcLine": "Thank you for calling support. How can I assist you today?",
+      "prompt": "State your case number and summarize the unresolved timeline calmly.",
+      "targetSentence": "I opened case number 48219 on Monday, and your team had promised a fix by Wednesday.",
+      "options": [
+        "I opened case number 48219 on Monday, and your team had promised a fix by Wednesday.",
+        "I have opened case number 48219 on Monday, and your team promised a fix since Wednesday.",
+        "Our internet has been down all week, and I really need someone to fix this issue immediately.",
+        "I opened a ticket earlier this week, though I do not have the reference number handy right now."
+      ],
+      "correctOption": "I opened case number 48219 on Monday, and your team had promised a fix by Wednesday.",
+      "explanation": "Giving the exact case number and promised date establishes credibility immediately."
+    },
+    {
+      "id": "s210-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent checks your file and says the technician note only reads 'pending review'.",
+      "npcLine": "I see the ticket is still in the queue. Would you like to wait another two days?",
+      "prompt": "Politely decline waiting and request escalation to a supervisor.",
+      "targetSentence": "If this stays unresolved past today, I would appreciate speaking with a supervisor.",
+      "options": [
+        "I cannot wait another two days, so transfer me directly to your supervisor right now.",
+        "Two more days is quite a while, so I guess I can check back again on Friday if needed.",
+        "If this stays unresolved past today, I would appreciate speaking with a supervisor.",
+        "If this will stay unresolved past today, I would appreciate speaking with a supervisor."
+      ],
+      "correctOption": "If this stays unresolved past today, I would appreciate speaking with a supervisor.",
+      "explanation": "\"If..., I would appreciate...\" is firm, professional, and clear about escalation."
+    },
+    {
+      "id": "s210-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A floor supervisor joins the line and asks how the outage affects your work.",
+      "npcLine": "I'm sorry for the delay. What deadline are you working against right now?",
+      "prompt": "Explain your urgent deadline clearly and concisely.",
+      "targetSentence": "If our connection is not restored by five p.m., we would miss our client submission deadline.",
+      "options": [
+        "If our connection is not restored by five p.m., we would miss our client submission deadline.",
+        "If our connection will not be restored by five p.m., we would miss our client submission deadline.",
+        "We have a busy week ahead, so restoring the connection sometime in the next day or two would help.",
+        "I already explained our schedule to the first agent on Monday, so it should be in your ticket notes."
+      ],
+      "correctOption": "If our connection is not restored by five p.m., we would miss our client submission deadline.",
+      "explanation": "Explaining the concrete business impact helps the supervisor prioritize your ticket."
+    },
+    {
+      "id": "s210-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The supervisor says they will assign a senior engineer to inspect the line remotely.",
+      "npcLine": "I've flagged your account as urgent and notified our senior network team.",
+      "prompt": "Ask politely when you can expect a concrete follow-up.",
+      "targetSentence": "Could you tell me when I should expect a written follow-up by email?",
+      "options": [
+        "Could you tell me why did it take four full days to notify your senior network team?",
+        "That sounds helpful, so I will just wait to hear from the network team whenever they finish.",
+        "Could you tell me when should I expect a written follow-up by email?",
+        "Could you tell me when I should expect a written follow-up by email?"
+      ],
+      "correctOption": "Could you tell me when I should expect a written follow-up by email?",
+      "explanation": "Indirect questions like \"Could you tell me when...\" secure a clear commitment politely."
+    },
+    {
+      "id": "s210-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The supervisor commits to emailing an update within two hours and offers a service credit.",
+      "npcLine": "You'll receive an email by three p.m., and I've added a four-day billing credit.",
+      "prompt": "Confirm the summary and ask for the escalation reference.",
+      "targetSentence": "Thank you—would you mind sending the updated timeline under the same case number?",
+      "options": [
+        "Thank you—a phone call later tonight would be fine, so you do not need to send an email.",
+        "Thank you—would you mind sending the updated timeline under the same case number?",
+        "Thank you—could you open a separate case number for the billing credit so nothing overlaps?",
+        "Thank you—would you mind to send the updated timeline under the same case number?"
+      ],
+      "correctOption": "Thank you—would you mind sending the updated timeline under the same case number?",
+      "explanation": "Keeping all correspondence under one case number prevents details from getting lost."
+    },
+    {
+      "id": "s210-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your polite closing confirmation aloud to wrap up the escalation call.",
+      "targetSentence": "If I do not see the follow-up by three, I would appreciate a direct callback.",
+      "phoneticTip": "Keep your tone steady and calm; stress \"follow-up\" and \"direct callback\".",
+      "explanation": "A calm closing restates the agreed deadline without sounding aggressive."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s210-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 209,
+      "prompt": "[Review from Stage 209] Complete the diagnostic rule: \"If the router loses power, the status light ___ off.\"",
+      "targetSentence": "If the router loses power, the status light turns off.",
+      "options": [
+        "will turning",
+        "turned",
+        "turning",
+        "turns"
+      ],
+      "correctOption": "turns",
+      "explanation": "Reviews Stage 209 zero conditional with present simple in both clauses."
+    },
+    {
+      "id": "s210-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 105,
+      "prompt": "[Review from Stage 105] Complete the polite complaint: \"There ___ to be a problem with our invoice.\"",
+      "targetSentence": "There seems to be a problem with our invoice.",
+      "options": [
+        "seeming",
+        "seems",
+        "seemed to",
+        "seem"
+      ],
+      "correctOption": "seems",
+      "explanation": "Reviews Stage 105 polite phrasing \"There seems to be a problem with...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

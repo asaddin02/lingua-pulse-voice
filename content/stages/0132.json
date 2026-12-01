@@ -1,0 +1,320 @@
+{
+  "stageId": 132,
+  "stageNumber": 132,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Monthly Budgets",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Too much / too many / not enough",
+  "vocabTheme": "Rent, savings, bills, subscriptions",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Too much / too many / not enough",
+    "grammarSummary": "Use \"too much\" with uncountable nouns (money, rent), \"too many\" with plural countable nouns (bills, subscriptions), and \"not enough\" for both.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I spend too much money on takeout, so I am cooking more this month.",
+      "We had too many streaming subscriptions and canceled three of them.",
+      "She doesn't have enough savings yet because her rent went up."
+    ],
+    "indonesianNote": "Gunakan \"too much\" untuk benda yang tidak dapat dihitung (money, time, coffee) dan \"too many\" untuk benda jamak yang dapat dihitung (bills, subscriptions, apps). \"Not enough\" bisa dipakai untuk keduanya.",
+    "vocab": [
+      {
+        "word": "rent",
+        "pos": "noun",
+        "ipa": "/rɛnt/",
+        "meaningEn": "The monthly payment you make to live in an apartment",
+        "glossId": "uang sewa",
+        "example": "Rent takes up almost a third of my monthly salary."
+      },
+      {
+        "word": "savings",
+        "pos": "noun",
+        "ipa": "/ˈseɪvɪŋz/",
+        "meaningEn": "Money you set aside for emergencies or future goals",
+        "glossId": "tabungan",
+        "example": "I move a fixed amount into my savings every payday."
+      },
+      {
+        "word": "bills",
+        "pos": "noun",
+        "ipa": "/bɪlz/",
+        "meaningEn": "Regular charges for electricity, water, internet, or phone",
+        "glossId": "tagihan",
+        "example": "We pay our electricity and internet bills on the fifth."
+      },
+      {
+        "word": "subscription",
+        "pos": "noun",
+        "ipa": "/səbˈskrɪpʃən/",
+        "meaningEn": "A recurring monthly fee for a service or app",
+        "glossId": "langganan",
+        "example": "Check your bank app to spot any unused subscription."
+      },
+      {
+        "word": "expense",
+        "pos": "noun",
+        "ipa": "/ɪkˈspɛns/",
+        "meaningEn": "An amount of money spent on a specific item or cost",
+        "glossId": "pengeluaran",
+        "example": "Groceries are our biggest weekly expense after housing."
+      },
+      {
+        "word": "afford",
+        "pos": "verb",
+        "ipa": "/əˈfɔːrd/",
+        "meaningEn": "To have enough money to buy or pay for something",
+        "glossId": "mampu membeli",
+        "example": "By cooking at home, we can afford a short holiday."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s132-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about spending on coffee.",
+      "targetSentence": "I spend too much money on coffee, so I brew it at home.",
+      "wordTiles": [
+        "i",
+        "spend",
+        "too",
+        "much",
+        "money",
+        "on",
+        "coffee",
+        "so",
+        "i",
+        "brew",
+        "it",
+        "at",
+        "home",
+        "many",
+        "them"
+      ],
+      "hint": "Use \"too much\" before uncountable \"money\".",
+      "explanation": "\"Money\" is uncountable, so it pairs with \"too much\", and \"it\" refers to \"coffee\"."
+    },
+    {
+      "id": "s132-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about cutting back on monthly subscriptions.",
+      "targetSentence": "We paid for too many subscriptions and paused half of them.",
+      "wordTiles": [
+        "we",
+        "paid",
+        "for",
+        "too",
+        "many",
+        "subscriptions",
+        "and",
+        "paused",
+        "half",
+        "of",
+        "them",
+        "much",
+        "it"
+      ],
+      "hint": "Use \"too many\" before plural \"subscriptions\".",
+      "explanation": "\"Subscriptions\" is plural countable, so use \"too many\" and \"them\"."
+    },
+    {
+      "id": "s132-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to explain a tight monthly budget.",
+      "targetSentence": "He doesn't have enough savings because rent is high.",
+      "wordTiles": [
+        "he",
+        "doesn't",
+        "have",
+        "enough",
+        "savings",
+        "because",
+        "rent",
+        "is",
+        "high",
+        "don't",
+        "many"
+      ],
+      "hint": "Place \"enough\" directly before the noun \"savings\".",
+      "explanation": "\"Enough\" comes before nouns (\"enough savings\") and \"because\" gives the reason."
+    },
+    {
+      "id": "s132-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"This apartment costs ___ rent, so I am looking for a roommate.\"",
+      "targetSentence": "This apartment costs too much rent, so I am looking for a roommate.",
+      "options": [
+        "too much",
+        "many",
+        "too many",
+        "enough many"
+      ],
+      "correctOption": "too much",
+      "explanation": "\"Rent\" is uncountable, so pair it with \"too much\"."
+    },
+    {
+      "id": "s132-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I received ___ unexpected bills this month, and they hurt my budget.\"",
+      "targetSentence": "I received too many unexpected bills this month, and they hurt my budget.",
+      "options": [
+        "too much",
+        "much",
+        "not much",
+        "too many"
+      ],
+      "correctOption": "too many",
+      "explanation": "\"Bills\" is plural countable, so use \"too many\"."
+    },
+    {
+      "id": "s132-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the quantifier error.",
+      "flawedSentence": "She spends too many money on snacks, but she tracks her bills.",
+      "targetSentence": "She spends too much money on snacks, but she tracks her bills.",
+      "options": [
+        "She spends too much money on snacks, but she tracks her bills.",
+        "She spends too much bills on snacks, but she tracks her money.",
+        "She spends too many moneys on snacks, but she tracks her bills.",
+        "She spends enough much money on snacks, but she tracks her bills."
+      ],
+      "correctOption": "She spends too much money on snacks, but she tracks her bills.",
+      "explanation": "Use \"too much\" with uncountable \"money\", never \"too many\"."
+    },
+    {
+      "id": "s132-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the budgeting habit you hear.",
+      "targetSentence": "We list every small expense and review it on Sunday night.",
+      "hint": "Listen for \"expense\" and \"review it\".",
+      "explanation": "Tracking expenses regularly makes monthly budgeting easier."
+    },
+    {
+      "id": "s132-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this realistic budget update aloud.",
+      "targetSentence": "I don't earn enough yet to travel abroad, but my savings are growing.",
+      "phoneticTip": "Stress \"enough\", \"abroad\", and \"growing\" naturally.",
+      "explanation": "Balances a realistic limit with positive progress using \"but\"."
+    },
+    {
+      "id": "s132-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami memiliki terlalu banyak langganan bulanan sehingga biaya membengkak.",
+      "prompt": "Translate into English: \"Kami memiliki terlalu banyak langganan bulanan sehingga biaya membengkak.\"",
+      "targetSentence": "We have too many monthly subscriptions, so our costs keep rising.",
+      "options": [
+        "We have too much monthly rent, so we bought a new car.",
+        "We canceled all our savings accounts last Tuesday.",
+        "We don't have enough bills to pay this Friday.",
+        "We have too many monthly subscriptions, so our costs keep rising."
+      ],
+      "correctOption": "We have too many monthly subscriptions, so our costs keep rising.",
+      "explanation": "\"Terlalu banyak langganan\" = too many subscriptions."
+    },
+    {
+      "id": "s132-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I saved enough money for rent and all my monthly bills.\"",
+      "targetSentence": "Saya menabung cukup uang untuk sewa dan semua tagihan bulanan saya.",
+      "options": [
+        "Saya menghabiskan terlalu banyak uang untuk sewa kamar bulan lalu.",
+        "Saya tidak punya cukup waktu untuk membayar tagihan listrik.",
+        "Saya menabung cukup uang untuk sewa dan semua tagihan bulanan saya.",
+        "Saya meminjam uang dari teman untuk membayar langganan internet."
+      ],
+      "correctOption": "Saya menabung cukup uang untuk sewa dan semua tagihan bulanan saya.",
+      "explanation": "\"Enough money\" = cukup uang; \"monthly bills\" = tagihan bulanan."
+    },
+    {
+      "id": "s132-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each budgeting word with its Indonesian meaning.",
+      "targetSentence": "Matched four personal finance words.",
+      "pairs": [
+        {
+          "left": "rent",
+          "right": "uang sewa"
+        },
+        {
+          "left": "savings",
+          "right": "tabungan"
+        },
+        {
+          "left": "bills",
+          "right": "tagihan"
+        },
+        {
+          "left": "expense",
+          "right": "pengeluaran"
+        }
+      ],
+      "explanation": "Essential terms for discussing a monthly personal budget."
+    },
+    {
+      "id": "s132-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation between roommates about monthly bills.",
+      "targetSentence": "Raka: Did our electricity bill go up this month? Dewi: Yes, because we ran the air conditioner too much. Raka: Good catch, let's set a timer so it costs less.",
+      "dialogueLines": [
+        {
+          "speaker": "Dewi",
+          "text": "Yes, because we ran the air conditioner too much."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Good catch, let's set a timer so it costs less."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Did our electricity bill go up this month?"
+        }
+      ],
+      "correctOrder": [
+        "Raka: Did our electricity bill go up this month?",
+        "Dewi: Yes, because we ran the air conditioner too much.",
+        "Raka: Good catch, let's set a timer so it costs less."
+      ],
+      "explanation": "Ask about the bill -> explain cause -> agree on a practical fix."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s132-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 131,
+      "prompt": "[Review from Stage 131] Choose the right modal: \"You ___ pay your rent before the fifth.\"",
+      "targetSentence": "You have to pay your rent before the fifth.",
+      "options": [
+        "must to",
+        "have to",
+        "should to",
+        "has to"
+      ],
+      "correctOption": "have to",
+      "explanation": "Reviews \"have to + base verb\" for obligations."
+    },
+    {
+      "id": "s132-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 129,
+      "prompt": "[Review from Stage 129] Complete the purpose phrase: \"I use a budget sheet ___ track my expenses.\"",
+      "targetSentence": "I use a budget sheet to track my expenses.",
+      "options": [
+        "to",
+        "for",
+        "at",
+        "so"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews infinitive of purpose (\"to track\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

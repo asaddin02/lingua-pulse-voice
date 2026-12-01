@@ -1,0 +1,200 @@
+{
+  "stageId": 240,
+  "stageNumber": 240,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Negotiating Group Travel Plans",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Compromise, preferences & conditionals",
+  "vocabTheme": "Budget, itinerary, pacing",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Compromise, preferences & conditionals",
+    "grammarSummary": "Balance competing group preferences tactfully using second conditionals (\"If we stayed..., we would save...\"), \"would rather\", and collaborative compromise phrases.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If we booked a guesthouse near the rail line, we would stay under budget and skip taxis.",
+      "I would rather keep Wednesday afternoon open than rush through three museums.",
+      "Could you tell me which day trip matters most to everyone?"
+    ],
+    "indonesianNote": "Saat bernegosiasi rencana liburan kelompok, gunakan \"If we..., we would...\" dan \"I'd rather... than...\" agar usulan kompromi terdengar terbuka, bukan memaksa.",
+    "vocab": [
+      {
+        "word": "itinerary",
+        "pos": "noun",
+        "ipa": "/aɪˈtɪnərɛri/",
+        "meaningEn": "A detailed day-by-day plan for a trip",
+        "glossId": "rencana perjalanan",
+        "example": "Let's trim our Kyoto itinerary so nobody feels exhausted."
+      },
+      {
+        "word": "compromise",
+        "pos": "noun",
+        "ipa": "/ˈkɑːmprəmaɪz/",
+        "meaningEn": "An agreement where each side gives up a small preference",
+        "glossId": "kompromi",
+        "example": "Splitting one morning for hiking and one for museums is a fair compromise."
+      },
+      {
+        "word": "pacing",
+        "pos": "noun",
+        "ipa": "/ˈpeɪsɪŋ/",
+        "meaningEn": "How fast or relaxed a trip schedule feels",
+        "glossId": "pengaturan tempo",
+        "example": "Comfortable pacing leaves room for spontaneous coffee stops."
+      },
+      {
+        "word": "split",
+        "pos": "verb",
+        "ipa": "/splɪt/",
+        "meaningEn": "To divide costs or time fairly among a group",
+        "glossId": "membagi rata",
+        "example": "If we split a four-seat minivan, the airport transfer becomes much cheaper."
+      },
+      {
+        "word": "overnight",
+        "pos": "adjective",
+        "ipa": "/ˌoʊvərˈnaɪt/",
+        "meaningEn": "Lasting through the night, such as a train or stay",
+        "glossId": "bermalam",
+        "example": "Taking an overnight train would save us one hotel charge."
+      },
+      {
+        "word": "flexible",
+        "pos": "adjective",
+        "ipa": "/ˈflɛksəbəl/",
+        "meaningEn": "Easy to adjust when plans or weather change",
+        "glossId": "fleksibel",
+        "example": "A flexible pass lets us swap departure times without a fee."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s240-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You and three friends are planning a five-day trip to Japan. One friend wants a luxury downtown hotel that stretches everyone's budget.",
+      "npcLine": "Why don't we stay at that boutique hotel right in the center? It's only two hundred dollars a night!",
+      "prompt": "Propose a budget-friendly compromise using a conditional.",
+      "targetSentence": "If we stayed two stops out, we would cut lodging costs in half and still reach downtown fast.",
+      "options": [
+        "If we stayed two stops out, we will cut lodging costs in half and still reach downtown fast.",
+        "If we stayed two stops out, we would cut lodging costs in half and still reach downtown fast.",
+        "If we would stay two stops out, we would cut lodging costs in half and reach downtown fast.",
+        "Two hundred dollars a night is far too high, so we should just cancel the hotel search for now."
+      ],
+      "correctOption": "If we stayed two stops out, we would cut lodging costs in half and still reach downtown fast.",
+      "explanation": "Second conditional frames the alternative constructively around shared benefits."
+    },
+    {
+      "id": "s240-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another friend packed six attractions into Tuesday's itinerary, starting at 6:30 AM.",
+      "npcLine": "If we wake up at six, we can hit three temples, a market, a castle, and a boat ride before dinner!",
+      "prompt": "Gently push back on the rushed pacing using \"would rather\".",
+      "targetSentence": "I would rather enjoy two spots slowly than rush through six places exhausted.",
+      "options": [
+        "I would rather enjoy two spots slowly than rush through six places exhausted.",
+        "I would rather to enjoy two spots slowly than rush through six places exhausted.",
+        "I would rather enjoying two spots slowly than rushing through six places exhausted.",
+        "Six places sounds fine to me, as long as we skip lunch and take taxis between every stop."
+      ],
+      "correctOption": "I would rather enjoy two spots slowly than rush through six places exhausted.",
+      "explanation": "\"Would rather + base verb ... than + base verb\" expresses a clear personal preference politely."
+    },
+    {
+      "id": "s240-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Half the group wants a mountain hike on Thursday, while the other half prefers an art district and street-food tour.",
+      "npcLine": "We're completely split on Thursday—how can we keep everyone happy?",
+      "prompt": "Suggest splitting up for the afternoon and reuniting for dinner.",
+      "targetSentence": "If we split up after lunch, everyone would get their top pick and we could meet for dinner.",
+      "options": [
+        "If we would split up after lunch, everyone would get their top pick and meet for dinner.",
+        "If we split up after lunch, everyone will got their top pick and we can meet for dinner.",
+        "We should vote on one activity and stay together all day, even if half the group misses their pick.",
+        "If we split up after lunch, everyone would get their top pick and we could meet for dinner."
+      ],
+      "correctOption": "If we split up after lunch, everyone would get their top pick and we could meet for dinner.",
+      "explanation": "Offering a structured split-and-reunite plan solves conflicting group tastes smoothly."
+    },
+    {
+      "id": "s240-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend is unsure whether to buy individual train tickets or a regional rail pass.",
+      "npcLine": "Should we buy the regional rail pass in advance, or just pay per ride?",
+      "prompt": "Ask politely for the exact fare comparison before deciding.",
+      "targetSentence": "Could you tell me how much we would save if we bought the regional pass?",
+      "options": [
+        "Could you tell me how much we would save if we bought the regional pass?",
+        "Tell me did the rail pass save any money last summer?",
+        "Could you tell me how many money we saved on the rail pass?",
+        "Could you tell me how much would we save if we buy the pass?"
+      ],
+      "correctOption": "Could you tell me how much we would save if we bought the regional pass?",
+      "explanation": "Combines indirect question word order (\"how much we would save\") with a conditional clause."
+    },
+    {
+      "id": "s240-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Everyone agrees on the updated itinerary and lodging. Now you need to lock in the shared budget.",
+      "npcLine": "Does seventy dollars a day for food and local transit work for everyone?",
+      "prompt": "Confirm agreement while proposing a small shared buffer for surprises.",
+      "targetSentence": "That works for me—if we added a small buffer, we wouldn't stress over unexpected tickets.",
+      "options": [
+        "That works for me—if we would add a small buffer, we wouldn't stress over unexpected tickets.",
+        "That works for me—if we added a small buffer, we wouldn't stress over unexpected tickets.",
+        "That works for me—if we added a small buffer, we won't stress over unexpected tickets.",
+        "Seventy dollars a day sounds too tight for transit and food, so we should double the daily budget."
+      ],
+      "correctOption": "That works for me—if we added a small buffer, we wouldn't stress over unexpected tickets.",
+      "explanation": "Accepting the baseline before suggesting a practical safeguard keeps negotiation collaborative."
+    },
+    {
+      "id": "s240-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your closing agreement aloud with upbeat, collaborative energy.",
+      "targetSentence": "If we keep this balanced pacing, everyone would come home energized instead of drained.",
+      "phoneticTip": "Stress \"balanced pacing\", \"energized\", and \"drained\" for clear contrast.",
+      "explanation": "Contrasting \"energized\" and \"drained\" reinforces why the compromise benefits the whole group."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s240-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 239,
+      "prompt": "[Review from Stage 239] Complete the third conditional: \"If we had reserved seats earlier, we ___ have paid less.\"",
+      "targetSentence": "If we had reserved seats earlier, we would have paid less.",
+      "options": [
+        "did",
+        "will",
+        "had",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "Reviews Stage 239 third conditional result clause (\"would have + V3\")."
+    },
+    {
+      "id": "s240-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 165,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bisakah saya memesan kamar yang tenang dekat lift?",
+      "prompt": "[Review from Stage 165] Translate: \"Bisakah saya memesan kamar yang tenang dekat lift?\"",
+      "targetSentence": "Could I reserve a quiet room near the elevator?",
+      "options": [
+        "Can I building a quiet room inside the elevator?",
+        "May I canceling the quiet room near the lobby?",
+        "Could I reserve a quiet room near the elevator?",
+        "Would I reserved a noisy room far from the elevator?"
+      ],
+      "correctOption": "Could I reserve a quiet room near the elevator?",
+      "explanation": "Reviews Stage 165 polite travel reservation requests."
+    }
+  ],
+  "contentStatus": "authored"
+}

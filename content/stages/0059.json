@@ -1,0 +1,305 @@
+{
+  "stageId": 59,
+  "stageNumber": 59,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Shopping for Clothes & Sizes",
+  "focusTag": "do_does_questions",
+  "grammarFocus": "\"Do you have this in medium?\"",
+  "vocabTheme": "Fitting room, tight, loose, price",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Do you have this in medium?\"",
+    "grammarSummary": "In a clothing store, ask polite questions with \"Do you have...?\", \"Does this come in...?\", or \"Where do I...?\" to check sizes, colors, and prices.",
+    "grammarFormula": "(WH-word) + Do / Does + subject + base verb?",
+    "grammarExamples": [
+      "Do you have this blue jacket in medium?",
+      "Does this store have a fitting room upstairs?",
+      "How much does this cotton shirt cost?"
+    ],
+    "indonesianNote": "Gunakan \"Do you have this in [ukuran/warna]?\" saat menanyakan stok ukuran di toko baju. Untuk benda tunggal seperti \"this shirt\", pakai \"Does\" diikuti kata kerja dasar tanpa -s (\"Does it fit?\").",
+    "vocab": [
+      {
+        "word": "fitting room",
+        "pos": "noun",
+        "ipa": "/ˈfɪtɪŋ ruːm/",
+        "meaningEn": "A private booth in a store to try clothes",
+        "glossId": "ruang pas",
+        "example": "Where is the fitting room so I can try these?"
+      },
+      {
+        "word": "tight",
+        "pos": "adjective",
+        "ipa": "/taɪt/",
+        "meaningEn": "Fitting too closely and feeling uncomfortable",
+        "glossId": "sempit",
+        "example": "These jeans feel a little tight around the waist."
+      },
+      {
+        "word": "loose",
+        "pos": "adjective",
+        "ipa": "/luːs/",
+        "meaningEn": "Big and roomy rather than close-fitting",
+        "glossId": "longgar",
+        "example": "I prefer a loose hoodie for weekend travel."
+      },
+      {
+        "word": "price",
+        "pos": "noun",
+        "ipa": "/praɪs/",
+        "meaningEn": "The amount of money an item costs",
+        "glossId": "harga",
+        "example": "Does the price tag include tax?"
+      },
+      {
+        "word": "medium",
+        "pos": "noun",
+        "ipa": "/ˈmiːdiəm/",
+        "meaningEn": "A middle clothing size between small and large",
+        "glossId": "ukuran sedang",
+        "example": "Do you have this sweater in medium?"
+      },
+      {
+        "word": "size",
+        "pos": "noun",
+        "ipa": "/saɪz/",
+        "meaningEn": "How large or small a piece of clothing is",
+        "glossId": "ukuran",
+        "example": "What size do you usually wear in sneakers?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s59-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for a medium size.",
+      "targetSentence": "Do you have this in medium?",
+      "wordTiles": [
+        "do",
+        "you",
+        "have",
+        "this",
+        "in",
+        "medium",
+        "does",
+        "are"
+      ],
+      "hint": "Start with \"Do you have\".",
+      "explanation": "\"Do you have this in [size]?\" is the go-to clothing store question."
+    },
+    {
+      "id": "s59-ex02",
+      "type": "word_bank",
+      "prompt": "Build a question asking if the shirt comes in black.",
+      "targetSentence": "Does this shirt come in black?",
+      "wordTiles": [
+        "does",
+        "this",
+        "shirt",
+        "come",
+        "in",
+        "black",
+        "do",
+        "comes"
+      ],
+      "hint": "Use \"Does\" + base verb \"come\" for singular \"this shirt\".",
+      "explanation": "After \"Does\", keep the main verb in base form (\"come\")."
+    },
+    {
+      "id": "s59-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about payment.",
+      "targetSentence": "Do you take card payments here?",
+      "wordTiles": [
+        "do",
+        "you",
+        "take",
+        "card",
+        "payments",
+        "here",
+        "does",
+        "takes"
+      ],
+      "hint": "Pair \"Do you\" with \"take\".",
+      "explanation": "\"Do you take...?\" checks accepted payment methods."
+    },
+    {
+      "id": "s59-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"___ you have a larger size in these jeans?\"",
+      "targetSentence": "Do you have a larger size in these jeans?",
+      "options": [
+        "Does",
+        "Do",
+        "Are",
+        "Is"
+      ],
+      "correctOption": "Do",
+      "explanation": "Use \"Do\" with \"you\" in present simple questions."
+    },
+    {
+      "id": "s59-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"How much ___ this warm jacket cost?\"",
+      "targetSentence": "How much does this warm jacket cost?",
+      "options": [
+        "does",
+        "are",
+        "do",
+        "is"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular \"this warm jacket\" takes \"does\" + base verb \"cost\"."
+    },
+    {
+      "id": "s59-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the question that fixes the verb form after \"Does\".",
+      "flawedSentence": "Does this shop sells loose cotton pants?",
+      "targetSentence": "Does this shop sell loose cotton pants?",
+      "options": [
+        "Does this shop selling loose cotton pants?",
+        "Do this shop sell loose cotton pants?",
+        "Is this shop sell loose cotton pants?",
+        "Does this shop sell loose cotton pants?"
+      ],
+      "correctOption": "Does this shop sell loose cotton pants?",
+      "explanation": "Never add -s to the main verb after \"Does\" (\"sell\", not \"sells\")."
+    },
+    {
+      "id": "s59-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact customer question.",
+      "targetSentence": "Excuse me, where do I find the fitting room?",
+      "hint": "Listen for \"where do I find\" and \"fitting room\".",
+      "explanation": "Polite way to ask where to try on clothes."
+    },
+    {
+      "id": "s59-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask this store question aloud with polite rising pitch.",
+      "targetSentence": "This hoodie feels tight—do you have a loose medium?",
+      "phoneticTip": "Stress \"tight\" and \"loose medium\" clearly.",
+      "explanation": "Explains the fit issue and asks for a better size."
+    },
+    {
+      "id": "s59-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Apakah Anda punya jaket ini dalam ukuran sedang?",
+      "prompt": "Translate into English: \"Apakah Anda punya jaket ini dalam ukuran sedang?\"",
+      "targetSentence": "Do you have this jacket in medium?",
+      "options": [
+        "Where do you keep the small bags?",
+        "Does she wear blue boots in winter?",
+        "Do you have this jacket in medium?",
+        "Do they sell red sneakers online?"
+      ],
+      "correctOption": "Do you have this jacket in medium?",
+      "explanation": "\"Dalam ukuran sedang\" = \"in medium\"."
+    },
+    {
+      "id": "s59-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"These shoes feel too tight, so I need a bigger size.\"",
+      "targetSentence": "Sepatu ini terasa terlalu sempit, jadi saya perlu ukuran lebih besar.",
+      "options": [
+        "Sepatu ini terasa terlalu sempit, jadi saya perlu ukuran lebih besar.",
+        "Jaket ini terlalu longgar, jadi saya memilih warna lain.",
+        "Harga kemeja katun itu sudah termasuk potongan.",
+        "Ruang pas di toko ini sangat bersih dan luas."
+      ],
+      "correctOption": "Sepatu ini terasa terlalu sempit, jadi saya perlu ukuran lebih besar.",
+      "explanation": "\"Too tight\" = \"terlalu sempit\"; \"a bigger size\" = \"ukuran lebih besar\"."
+    },
+    {
+      "id": "s59-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each clothing shopping word with its Indonesian meaning.",
+      "targetSentence": "Matched four clothing size and shopping words.",
+      "pairs": [
+        {
+          "left": "fitting room",
+          "right": "ruang pas"
+        },
+        {
+          "left": "tight",
+          "right": "sempit"
+        },
+        {
+          "left": "loose",
+          "right": "longgar"
+        },
+        {
+          "left": "price",
+          "right": "harga"
+        }
+      ],
+      "explanation": "Core vocabulary for shopping in clothing stores."
+    },
+    {
+      "id": "s59-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this fitting room exchange in natural order.",
+      "targetSentence": "Shopper: Do you have these jeans in medium? Staff: Let me check—yes, here is one pair. Shopper: Thanks, where is the fitting room?",
+      "dialogueLines": [
+        {
+          "speaker": "Staff",
+          "text": "Let me check—yes, here is one pair."
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Thanks, where is the fitting room?"
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Do you have these jeans in medium?"
+        }
+      ],
+      "correctOrder": [
+        "Shopper: Do you have these jeans in medium?",
+        "Staff: Let me check—yes, here is one pair.",
+        "Shopper: Thanks, where is the fitting room?"
+      ],
+      "explanation": "Ask for the size -> staff hands it over -> ask for the fitting room."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s59-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 58,
+      "prompt": "[Review from Stage 58] Complete: \"They ___ sitting near the window right now.\"",
+      "targetSentence": "They are sitting near the window right now.",
+      "options": [
+        "do",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 58 plural \"are + verb-ing\"."
+    },
+    {
+      "id": "s59-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete: \"How much ___ these cotton socks?\"",
+      "targetSentence": "How much are these cotton socks?",
+      "options": [
+        "does",
+        "am",
+        "are",
+        "is"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 7 plural price question \"How much are...?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

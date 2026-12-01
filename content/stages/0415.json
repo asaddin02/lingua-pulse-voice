@@ -1,0 +1,191 @@
+{
+  "stageId": 415,
+  "stageNumber": 415,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Reviewing Negotiation & Hedging Nuance",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Calibrating directness to context",
+  "vocabTheme": "Deals, boards, peers",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Reviewing Negotiation & Hedging Nuance",
+    "grammarSummary": "Seasoned negotiators calibrate directness to the room—softening peer disagreements with measured hedging, holding firm boundaries with procurement through conditional bargaining, and addressing board directors with crisp inversion and subjunctive rigor.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that your procurement team signs a twenty-four-month floor, we can waive migration fees.",
+      "Were we to discount enterprise support without volume commitments, service quality would erode.",
+      "It is essential that product and finance agree on margin floors before counteroffering."
+    ],
+    "indonesianNote": "Negosiator ulung menyesuaikan kadar ketegasan dengan audiensnya: lebih kolaboratif bersama rekan sejawat, namun tegas dan berbasis syarat terukur saat menghadapi tim pengadaan atau dewan komisaris.",
+    "vocab": [
+      {
+        "word": "calibrate",
+        "pos": "verb",
+        "ipa": "/ˈkælɪbreɪt/",
+        "meaningEn": "To fine-tune tone, directness, or terms to fit a specific room",
+        "glossId": "menyelaraskan takaran",
+        "example": "Experienced leaders calibrate their directness between internal peers and external buyers."
+      },
+      {
+        "word": "leverage",
+        "pos": "noun",
+        "ipa": "/ˈlɛvərɪdʒ/",
+        "meaningEn": "Strategic bargaining advantage that strengthens your negotiation position",
+        "glossId": "daya tawar strategis",
+        "example": "Having two qualified suppliers gave procurement genuine leverage on pricing."
+      },
+      {
+        "word": "hedging",
+        "pos": "noun",
+        "ipa": "/ˈhɛdʒɪŋ/",
+        "meaningEn": "Tactful language that softens critique or qualifies a projection",
+        "glossId": "pelunakan pernyataan",
+        "example": "Measured hedging keeps peer design reviews constructive without hiding risks."
+      },
+      {
+        "word": "counteroffer",
+        "pos": "noun",
+        "ipa": "/ˈkaʊntərˌɔːfər/",
+        "meaningEn": "A structured alternative proposal made in response to an initial bid",
+        "glossId": "penawaran balasan",
+        "example": "Our counteroffer traded a modest price reduction for upfront annual billing."
+      },
+      {
+        "word": "floor",
+        "pos": "noun",
+        "ipa": "/flɔːr/",
+        "meaningEn": "The minimum acceptable price, margin, or volume threshold in a deal",
+        "glossId": "batas bawah minimum",
+        "example": "Sales directors cannot approve discounts below our seventy-percent gross margin floor."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s415-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are reviewing an enterprise deal with a peer VP of Sales who wants to slash licensing fees by thirty percent to close before quarter-end.",
+      "npcLine": "If I drop the price thirty percent today, we lock in a logo that will look fantastic in the board deck.",
+      "prompt": "Push back collaboratively with your peer while protecting the margin floor.",
+      "targetSentence": "Were we to discount thirty percent without multi-year volume guarantees, we would breach our margin floor and weaken renewal leverage.",
+      "options": [
+        "If that logo strengthens our board narrative ahead of Q4, let's approve the thirty-percent cut now and rebuild margin at renewal.",
+        "Cutting price by thirty percent just to add a marquee logo to the board deck shows short-term commission thinking over company health.",
+        "Were we to discount thirty percent without multi-year volume guarantees, we would breach our margin floor and weaken renewal leverage.",
+        "Were we discounting thirty percent without multi-year volume guarantees, we will breach our margin floor and weaken renewal leverage."
+      ],
+      "correctOption": "Were we to discount thirty percent without multi-year volume guarantees, we would breach our margin floor and weaken renewal leverage.",
+      "explanation": "Inverted conditional ('Were we to discount...') keeps peer pushback objective and focused on shared financial guardrails."
+    },
+    {
+      "id": "s415-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are now on the call with the buyer's procurement lead, who demands both a twenty-percent discount and quarterly termination rights.",
+      "npcLine": "We need twenty percent off list price plus a ninety-day termination-for-convenience clause.",
+      "prompt": "Deliver a calm, reciprocal counteroffer using conditional bargaining.",
+      "targetSentence": "We can move ten percent off list price provided that you commit to a two-year non-cancelable term with annual upfront billing.",
+      "options": [
+        "We can move ten percent off list price provided that you commit to a two-year non-cancelable term with annual upfront billing.",
+        "We could perhaps explore a modest introductory reduction if procurement is willing to soften its ninety-day termination language slightly.",
+        "Our enterprise schedule is fixed at list price on annual terms, so we cannot discuss discounts or early termination provisions today.",
+        "Provided that your team commits to a strong implementation kickoff, we can grant the twenty-percent discount and ninety-day exit clause."
+      ],
+      "correctOption": "We can move ten percent off list price provided that you commit to a two-year non-cancelable term with annual upfront billing.",
+      "explanation": "'Provided that...' converts a unilateral demand into a balanced give-and-get counteroffer."
+    },
+    {
+      "id": "s415-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "During a board audit committee review, a director asks whether aggressive quarter-end discounting is eroding average contract value.",
+      "npcLine": "Are field reps giving away too much margin just to pull deals into December?",
+      "prompt": "Answer the board transparently using negative inversion and concrete governance.",
+      "targetSentence": "Not only did average contract value rise eleven percent this year, but it is also imperative that every exception above ten percent clear finance review.",
+      "options": [
+        "Not only average contract value rose eleven percent this year, it is also imperative that every exception above ten percent clears finance.",
+        "Quarter-end pressure has pushed discount levels higher than planned, though tightening controls now could stall our December close rate.",
+        "Our enterprise reps adhere closely to published rate cards, so quarter-end discounting has not required formal finance escalation this year.",
+        "Not only did average contract value rise eleven percent this year, but it is also imperative that every exception above ten percent clear finance review."
+      ],
+      "correctOption": "Not only did average contract value rise eleven percent this year, but it is also imperative that every exception above ten percent clear finance review.",
+      "explanation": "Pairs inverted evidence ('Not only did...') with a formal subjunctive control ('imperative that... clear')."
+    },
+    {
+      "id": "s415-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A strategic partner's COO hesitates over your proposed co-marketing spend split, worried that ROI might lag in the first quarter.",
+      "npcLine": "Splitting campaign costs fifty-fifty feels steep when enterprise leads take four months to convert.",
+      "prompt": "Acknowledge the timing lag and offer a milestone-tied structure.",
+      "targetSentence": "Seldom do enterprise campaigns pay back in ninety days, so we can fund sixty percent upfront provided that Q2 pipeline targets trigger equal matching.",
+      "options": [
+        "Seldom enterprise campaigns pays back in ninety days, so we can fund sixty percent upfront provided that Q2 targets trigger matching.",
+        "To keep the partnership moving smoothly, we can fund the full campaign upfront and revisit cost sharing once pipeline materializes.",
+        "Seldom do enterprise campaigns pay back in ninety days, so we can fund sixty percent upfront provided that Q2 pipeline targets trigger equal matching.",
+        "A four-month enterprise conversion cycle is completely standard in this segment, so an equal fifty-fifty split remains fair from day one."
+      ],
+      "correctOption": "Seldom do enterprise campaigns pay back in ninety days, so we can fund sixty percent upfront provided that Q2 pipeline targets trigger equal matching.",
+      "explanation": "Validates the partner's cash-flow concern with 'Seldom do...' and bridges the gap with 'provided that...'."
+    },
+    {
+      "id": "s415-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before signing, the buyer's legal team slips in a last-minute clause removing your standard limitation of liability.",
+      "npcLine": "Our internal template always removes liability caps on data breaches—can we just sign as redlined?",
+      "prompt": "Hold a firm yet diplomatic non-negotiable boundary.",
+      "targetSentence": "Had we accepted uncapped liability on earlier deals, our cyber insurer would have voided coverage; it is essential that a mutually agreed super-cap remain in place.",
+      "options": [
+        "Removing limitation of liability on data breaches is an unreasonable redline, so we cannot continue contract negotiations under your template.",
+        "Had we accepted uncapped liability on earlier deals, our cyber insurer would have voided coverage; it is essential that a mutually agreed super-cap remain in place.",
+        "Had we accepting uncapped liability on earlier deals, our cyber insurer voided coverage; it is essential that a super-cap remains in place.",
+        "If removing the breach liability cap is required to clear legal by five o'clock, we can accept the redline as a one-time exception."
+      ],
+      "correctOption": "Had we accepted uncapped liability on earlier deals, our cyber insurer would have voided coverage; it is essential that a mutually agreed super-cap remain in place.",
+      "explanation": "Grounds the boundary in an objective insurance constraint ('Had we accepted...') and offers a constructive 'super-cap' solution via subjunctive 'essential that... remain'."
+    },
+    {
+      "id": "s415-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this poised deal-closing alignment aloud with warm, firm conviction.",
+      "targetSentence": "Rarely does a complex enterprise negotiation close smoothly without mutual candor, yet provided that both sides honor these guardrails, we are ready to execute.",
+      "phoneticTip": "Pause cleanly before 'yet provided that' and land firmly on 'execute'.",
+      "explanation": "Synthesizes negative inversion and conditional bargaining to close a high-stakes deal."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s415-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 414,
+      "prompt": "[Review from Stage 414] Choose the high-register adjective: \"Fronting the most ___ risk saved twenty minutes of circular debate.\"",
+      "targetSentence": "Fronting the most salient risk saved twenty minutes of circular debate.",
+      "options": [
+        "salient",
+        "impromptu",
+        "myopic",
+        "marginally"
+      ],
+      "correctOption": "salient",
+      "explanation": "Reviews 'salient' from Stage 414."
+    },
+    {
+      "id": "s415-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 411,
+      "prompt": "[Review from Stage 411] Select the sentence that fixes the inversion error.",
+      "flawedSentence": "Seldom does analysts reward over-optimistic annual guidance.",
+      "targetSentence": "Seldom do analysts reward over-optimistic annual guidance.",
+      "options": [
+        "Seldom are analysts reward over-optimistic annual guidance.",
+        "Seldom analysts do reward over-optimistic annual guidance.",
+        "Seldom did analysts rewarded over-optimistic annual guidance.",
+        "Seldom do analysts reward over-optimistic annual guidance."
+      ],
+      "correctOption": "Seldom do analysts reward over-optimistic annual guidance.",
+      "explanation": "Reviews Stage 411 plural subject agreement in negative inversion."
+    }
+  ],
+  "contentStatus": "authored"
+}

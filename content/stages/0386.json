@@ -1,0 +1,321 @@
+{
+  "stageId": 386,
+  "stageNumber": 386,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Synthesizing Conflicting Research Reports",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Fronting & cleft clauses for analytical contrast",
+  "vocabTheme": "Corroborate, diverge, caveat, methodology",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Fronting & cleft clauses for analytical contrast",
+    "grammarSummary": "When two market or technical studies clash, synthesize them with analytical rigor—combining negative inversion, formal subjunctives, and inverted conditionals to isolate methodology gaps and qualify conclusions.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom do two longitudinal studies diverge so sharply unless their sampling frames differ.",
+      "It is essential that analysts flag every methodology caveat before briefing investors.",
+      "Had the second survey weighted rural clinics equally, its conclusions would have corroborated ours."
+    ],
+    "indonesianNote": "Saat merangkum dua laporan riset yang bertentangan, jangan sekadar memilih salah satu. Jelaskan di mana datanya selaras (corroborate) dan di mana metodologinya bercabang (diverge) dengan struktur C1 seperti \"Seldom do...\" dan \"Had the study...\".",
+    "vocab": [
+      {
+        "word": "corroborate",
+        "pos": "verb",
+        "ipa": "/kəˈrɒbəreɪt/",
+        "meaningEn": "To confirm or strengthen a finding with independent evidence",
+        "glossId": "menguatkan dengan bukti",
+        "example": "Field interviews corroborate the survey's warning about enterprise onboarding friction."
+      },
+      {
+        "word": "diverge",
+        "pos": "verb",
+        "ipa": "/daɪˈvɜːrdʒ/",
+        "meaningEn": "To separate or reach noticeably different analytical conclusions",
+        "glossId": "berbeda arah kesimpulan",
+        "example": "The two forecasts diverge sharply once interest rates cross five percent."
+      },
+      {
+        "word": "caveat",
+        "pos": "noun",
+        "ipa": "/ˈkæviæt/",
+        "meaningEn": "An important qualification or limitation attached to a finding",
+        "glossId": "catatan batasan penting",
+        "example": "Present the growth forecast with a clear caveat regarding seasonal demand."
+      },
+      {
+        "word": "methodology",
+        "pos": "noun",
+        "ipa": "/ˌmɛθəˈdɒlədʒi/",
+        "meaningEn": "The systematic design and rules used to gather and analyze data",
+        "glossId": "metodologi penelitian",
+        "example": "Auditing the underlying methodology explains why the churn estimates clashed."
+      },
+      {
+        "word": "outlier",
+        "pos": "noun",
+        "ipa": "/ˈaʊtlaɪər/",
+        "meaningEn": "An extreme data point far outside the normal pattern",
+        "glossId": "nilai pencilan data",
+        "example": "One enterprise contract acted as an outlier that skewed the average deal size."
+      },
+      {
+        "word": "triangulate",
+        "pos": "verb",
+        "ipa": "/traɪˈæŋɡjʊleɪt/",
+        "meaningEn": "To cross-check findings using multiple independent data sources",
+        "glossId": "memverifikasi silang data",
+        "example": "Provided that we triangulate billing logs with interviews, our forecast gains credibility."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s386-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain why two research reports reached opposite results.",
+      "targetSentence": "Seldom do independent studies diverge sharply unless their sampling methodology differs.",
+      "wordTiles": [
+        "seldom",
+        "do",
+        "independent",
+        "studies",
+        "diverge",
+        "sharply",
+        "unless",
+        "their",
+        "sampling",
+        "methodology",
+        "differs",
+        "does",
+        "diverging"
+      ],
+      "hint": "Invert \"do\" after \"Seldom\" before the plural noun \"independent studies\".",
+      "explanation": "Negative inversion spotlights the analytical rule behind conflicting research."
+    },
+    {
+      "id": "s386-ex02",
+      "type": "word_bank",
+      "prompt": "Build a formal research governance rule using the mandative subjunctive.",
+      "targetSentence": "It is essential that every brief disclose sample size caveats upfront.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "every",
+        "brief",
+        "disclose",
+        "sample",
+        "size",
+        "caveats",
+        "upfront",
+        "discloses",
+        "disclosed"
+      ],
+      "hint": "Use the bare infinitive \"disclose\" after \"every brief\".",
+      "explanation": "Mandative subjunctive establishes strict analytical transparency standards."
+    },
+    {
+      "id": "s386-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional research validation statement.",
+      "targetSentence": "Provided that we triangulate survey scores with retention logs, the signal holds.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "triangulate",
+        "survey",
+        "scores",
+        "with",
+        "retention",
+        "logs",
+        "the",
+        "signal",
+        "holds",
+        "triangulated",
+        "providing"
+      ],
+      "hint": "Start with \"Provided that we triangulate...\".",
+      "explanation": "\"Provided that\" specifies the exact evidence condition required for confidence."
+    },
+    {
+      "id": "s386-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the analytical synthesis: \"Not only ___ the field audit corroborate our telemetry, it also exposed two hidden outliers.\"",
+      "targetSentence": "Not only did the field audit corroborate our telemetry, it also exposed two hidden outliers.",
+      "options": [
+        "has",
+        "was",
+        "does",
+        "did"
+      ],
+      "correctOption": "did",
+      "explanation": "Past-tense negative inversion uses \"did\" + base verb \"corroborate\" to align with \"exposed\"."
+    },
+    {
+      "id": "s386-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the counterfactual critique: \"___ the agency excluded enterprise outliers, its median forecast would have matched ours.\"",
+      "targetSentence": "Had the agency excluded enterprise outliers, its median forecast would have matched ours.",
+      "options": [
+        "Had",
+        "Were",
+        "Should",
+        "Did"
+      ],
+      "correctOption": "Had",
+      "explanation": "Inverted third conditional \"Had + subject + past participle\" explains a methodological discrepancy."
+    },
+    {
+      "id": "s386-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is imperative that the research lead reconciles both datasets before Friday's briefing.",
+      "targetSentence": "It is imperative that the research lead reconcile both datasets before Friday's briefing.",
+      "options": [
+        "It is imperative that the research lead reconciled both datasets before Friday's briefing.",
+        "It is imperative that the research lead reconcile both datasets before Friday's briefing.",
+        "It is imperative that the research lead reconciling both datasets before Friday's briefing.",
+        "It is imperative for the research lead reconciles both datasets before Friday's briefing."
+      ],
+      "correctOption": "It is imperative that the research lead reconcile both datasets before Friday's briefing.",
+      "explanation": "Drop third-person -s after \"It is imperative that\": \"reconcile\"."
+    },
+    {
+      "id": "s386-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact analytical caution.",
+      "targetSentence": "Were we to rely on a single panel survey, our pricing model would misread demand.",
+      "hint": "Listen for \"Were we to rely\" and \"misread demand\".",
+      "explanation": "Inverted hypotheticals clearly articulate the risk of uncorroborated data."
+    },
+    {
+      "id": "s386-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this analytical caveat aloud with crisp, objective clarity.",
+      "targetSentence": "Rarely does raw headline growth tell the full story without a closer methodology check.",
+      "phoneticTip": "Stress \"Rarely\", \"headline\", and \"methodology\" evenly without sounding dismissive.",
+      "explanation": "Calm skepticism signals rigor when presenting conflicting reports to executives."
+    },
+    {
+      "id": "s386-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya laporan kedua menyertakan pengguna regional, hasilnya pasti menguatkan temuan kami.",
+      "prompt": "Translate into formal C1 English: \"Seandainya laporan kedua menyertakan pengguna regional, hasilnya pasti menguatkan temuan kami.\"",
+      "targetSentence": "Had the second report included regional users, its results would have corroborated our findings.",
+      "options": [
+        "Provided that the second report ignored regional users, its results corroborated our findings.",
+        "Were the second report included regional users, its results would corroborate our findings.",
+        "Had the second report included regional users, its results would have corroborated our findings.",
+        "Not only did the second report exclude regional users, it also rejected our findings."
+      ],
+      "correctOption": "Had the second report included regional users, its results would have corroborated our findings.",
+      "explanation": "\"Menguatkan temuan kami\" maps precisely to \"corroborated our findings\"."
+    },
+    {
+      "id": "s386-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"What separates the two studies is not the raw data, but how each defines active churn.\"",
+      "targetSentence": "Yang membedakan kedua studi tersebut bukanlah data mentahnya, melainkan cara masing-masing mendefinisikan churn aktif.",
+      "options": [
+        "Yang membedakan kedua studi tersebut bukanlah data mentahnya, melainkan cara masing-masing mendefinisikan churn aktif.",
+        "Data mentah dari kedua studi itu bertentangan karena sampelnya tidak pernah dikumpulkan.",
+        "Kedua studi tersebut menggunakan definisi yang persis sama sehingga data mentahnya keliru.",
+        "Perbedaan utama kedua laporan itu terletak pada panjang halaman dan jumlah grafik warnanya."
+      ],
+      "correctOption": "Yang membedakan kedua studi tersebut bukanlah data mentahnya, melainkan cara masing-masing mendefinisikan churn aktif.",
+      "explanation": "Cleft contrast \"What separates... is not X, but Y\" translates cleanly as \"Yang membedakan... bukanlah X, melainkan Y\"."
+    },
+    {
+      "id": "s386-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each research synthesis term with its Indonesian meaning.",
+      "targetSentence": "Matched four analytical synthesis terms.",
+      "pairs": [
+        {
+          "left": "corroborate",
+          "right": "menguatkan dengan bukti"
+        },
+        {
+          "left": "diverge",
+          "right": "berbeda arah kesimpulan"
+        },
+        {
+          "left": "caveat",
+          "right": "catatan batasan penting"
+        },
+        {
+          "left": "triangulate",
+          "right": "memverifikasi silang data"
+        }
+      ],
+      "explanation": "Core vocabulary for reconciling conflicting research findings."
+    },
+    {
+      "id": "s386-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this research review between a Strategy VP and Lead Analyst in logical order.",
+      "targetSentence": "VP: Why does the Gartner forecast diverge so sharply from our internal retention study? Analyst: What explains the gap is their methodology—they polled legacy buyers while we tracked cloud adopters. VP: Good catch; it is imperative that we note that caveat before tomorrow's board deck.",
+      "dialogueLines": [
+        {
+          "speaker": "Analyst",
+          "text": "What explains the gap is their methodology—they polled legacy buyers while we tracked cloud adopters."
+        },
+        {
+          "speaker": "VP",
+          "text": "Good catch; it is imperative that we note that caveat before tomorrow's board deck."
+        },
+        {
+          "speaker": "VP",
+          "text": "Why does the Gartner forecast diverge so sharply from our internal retention study?"
+        }
+      ],
+      "correctOrder": [
+        "VP: Why does the Gartner forecast diverge so sharply from our internal retention study?",
+        "Analyst: What explains the gap is their methodology—they polled legacy buyers while we tracked cloud adopters.",
+        "VP: Good catch; it is imperative that we note that caveat before tomorrow's board deck."
+      ],
+      "explanation": "Surface the contradiction, isolate the methodological root cause, and mandate transparent disclosure."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s386-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 385,
+      "prompt": "[Review from Stage 385] Complete the turnaround commitment: \"Not only ___ we publish weekly handoff metrics, we will also review misses jointly.\"",
+      "targetSentence": "Not only will we publish weekly handoff metrics, we will also review misses jointly.",
+      "options": [
+        "did",
+        "are",
+        "will",
+        "have"
+      ],
+      "correctOption": "will",
+      "explanation": "Reviews future-tense negative inversion from Stage 385."
+    },
+    {
+      "id": "s386-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 291,
+      "prompt": "[Review from Stage 291] Complete the STAR situation setup: \"Before I joined the squad, latency ___ already climbed past four seconds.\"",
+      "targetSentence": "Before I joined the squad, latency had already climbed past four seconds.",
+      "options": [
+        "was",
+        "did",
+        "has",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews past perfect situation framing from Stage 291."
+    }
+  ],
+  "contentStatus": "authored"
+}

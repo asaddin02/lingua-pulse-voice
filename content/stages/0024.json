@@ -1,0 +1,307 @@
+{
+  "stageId": 24,
+  "stageNumber": 24,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Morning Routine Actions",
+  "focusTag": "present_simple",
+  "grammarFocus": "Present simple (I/you/we/they)",
+  "vocabTheme": "Wake up, brush teeth, shower, coffee",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present simple (I/you/we/they)",
+    "grammarSummary": "Use the base form of the verb after I, you, we, and they to describe daily habits and morning routines.",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "I wake up at six and stretch for five minutes.",
+      "We brush our teeth and take a quick shower.",
+      "They drink hot coffee before leaving for work."
+    ],
+    "indonesianNote": "Untuk subjek I, you, we, dan they, kata kerja dalam present simple tetap memakai bentuk dasar tanpa akhiran -s (I wake up, we drink coffee, they take a shower).",
+    "vocab": [
+      {
+        "word": "wake up",
+        "pos": "verb",
+        "ipa": "/weɪk ʌp/",
+        "meaningEn": "To stop sleeping and open your eyes",
+        "glossId": "bangun tidur",
+        "example": "I wake up early when my alarm rings."
+      },
+      {
+        "word": "brush",
+        "pos": "verb",
+        "ipa": "/brʌʃ/",
+        "meaningEn": "To clean your teeth or hair with a brush",
+        "glossId": "menyikat",
+        "example": "We brush our teeth right after breakfast."
+      },
+      {
+        "word": "shower",
+        "pos": "noun",
+        "ipa": "/ˈʃaʊər/",
+        "meaningEn": "A wash under a standing spray of water",
+        "glossId": "mandi pancuran",
+        "example": "I take a cool shower every morning."
+      },
+      {
+        "word": "coffee",
+        "pos": "noun",
+        "ipa": "/ˈkɔːfi/",
+        "meaningEn": "A warm dark drink made from roasted beans",
+        "glossId": "kopi",
+        "example": "They brew fresh coffee in the kitchen."
+      },
+      {
+        "word": "breakfast",
+        "pos": "noun",
+        "ipa": "/ˈbrɛkfəst/",
+        "meaningEn": "The first meal eaten in the morning",
+        "glossId": "sarapan",
+        "example": "We eat a simple breakfast together at seven."
+      },
+      {
+        "word": "alarm",
+        "pos": "noun",
+        "ipa": "/əˈlɑːrm/",
+        "meaningEn": "A clock sound that wakes you up",
+        "glossId": "jam beker",
+        "example": "You set your alarm for six every night."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s24-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your first morning habit.",
+      "targetSentence": "I wake up at six every day.",
+      "wordTiles": [
+        "i",
+        "wake",
+        "up",
+        "at",
+        "six",
+        "every",
+        "day",
+        "wakes",
+        "in"
+      ],
+      "hint": "Use the base verb \"wake\" with \"I\".",
+      "explanation": "\"I\" takes the base verb \"wake up\" with no -s."
+    },
+    {
+      "id": "s24-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a shared morning habit.",
+      "targetSentence": "We drink warm coffee before work.",
+      "wordTiles": [
+        "we",
+        "drink",
+        "warm",
+        "coffee",
+        "before",
+        "work",
+        "drinks",
+        "after"
+      ],
+      "hint": "Pair \"we\" with the base verb \"drink\".",
+      "explanation": "Plural subject \"we\" uses the base verb \"drink\"."
+    },
+    {
+      "id": "s24-ex03",
+      "type": "word_bank",
+      "prompt": "Put this daily bathroom routine in order.",
+      "targetSentence": "They brush their teeth and wash up.",
+      "wordTiles": [
+        "they",
+        "brush",
+        "their",
+        "teeth",
+        "and",
+        "wash",
+        "up",
+        "brushes",
+        "his"
+      ],
+      "hint": "Use \"brush\" and \"their\" with \"they\".",
+      "explanation": "\"They\" takes base verbs \"brush\" and \"wash\"."
+    },
+    {
+      "id": "s24-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the routine: \"I ___ a quick shower before breakfast.\"",
+      "targetSentence": "I take a quick shower before breakfast.",
+      "options": [
+        "take",
+        "took",
+        "takes",
+        "taking"
+      ],
+      "correctOption": "take",
+      "explanation": "In English we say \"take a shower\" with the base verb \"take\" after \"I\"."
+    },
+    {
+      "id": "s24-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"You ___ your messages while drinking tea.\"",
+      "targetSentence": "You check your messages while drinking tea.",
+      "options": [
+        "checked",
+        "checking",
+        "check",
+        "checks"
+      ],
+      "correctOption": "check",
+      "explanation": "Use the base verb \"check\" with \"you\" for present simple habits."
+    },
+    {
+      "id": "s24-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the verb form error.",
+      "flawedSentence": "We walks to the bus stop every morning.",
+      "targetSentence": "We walk to the bus stop every morning.",
+      "options": [
+        "We is walk to the bus stop every morning.",
+        "We walk to the bus stop every morning.",
+        "We walks to the bus stop every morning.",
+        "We walking to the bus stop every morning."
+      ],
+      "correctOption": "We walk to the bus stop every morning.",
+      "explanation": "Remove -s after \"we\": use \"We walk\"."
+    },
+    {
+      "id": "s24-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact morning routine.",
+      "targetSentence": "I make my bed and open the window.",
+      "hint": "Listen for \"make my bed\" and \"open the window\".",
+      "explanation": "Two base verbs joined by \"and\" describe sequential morning steps."
+    },
+    {
+      "id": "s24-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say your morning sequence aloud at a steady pace.",
+      "targetSentence": "We eat breakfast early and leave home by seven.",
+      "phoneticTip": "Link \"eat_breakfast\" and \"leave_home\" smoothly without choppy pauses.",
+      "explanation": "Present simple describes regular weekday schedules clearly."
+    },
+    {
+      "id": "s24-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya mandi dan minum kopi setiap pagi.",
+      "prompt": "Translate into English: \"Saya mandi dan minum kopi setiap pagi.\"",
+      "targetSentence": "I take a shower and drink coffee every morning.",
+      "options": [
+        "I take a shower and drink coffee every morning.",
+        "I am shower and coffee every night.",
+        "I takes a shower and drinks coffee every morning.",
+        "We take a shower and eat dinner every morning."
+      ],
+      "correctOption": "I take a shower and drink coffee every morning.",
+      "explanation": "\"Mandi\" = take a shower, \"minum kopi\" = drink coffee, keduanya memakai bentuk dasar untuk \"I\"."
+    },
+    {
+      "id": "s24-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"They wake up early and cook warm noodles.\"",
+      "targetSentence": "Mereka bangun pagi dan memasak mi hangat.",
+      "options": [
+        "Kami menyikat gigi sebelum tidur malam.",
+        "Dia bangun siang setiap hari Minggu.",
+        "Mereka bangun pagi dan memasak mi hangat.",
+        "Mereka tidur larut dan membeli kopi dingin."
+      ],
+      "correctOption": "Mereka bangun pagi dan memasak mi hangat.",
+      "explanation": "\"Wake up early\" = bangun pagi, \"cook warm noodles\" = memasak mi hangat."
+    },
+    {
+      "id": "s24-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each morning routine word with its Indonesian meaning.",
+      "targetSentence": "Matched four core morning routine words.",
+      "pairs": [
+        {
+          "left": "wake up",
+          "right": "bangun tidur"
+        },
+        {
+          "left": "brush",
+          "right": "menyikat"
+        },
+        {
+          "left": "coffee",
+          "right": "kopi"
+        },
+        {
+          "left": "breakfast",
+          "right": "sarapan"
+        }
+      ],
+      "explanation": "Essential A1 vocabulary for describing mornings."
+    },
+    {
+      "id": "s24-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this roommate morning chat into natural order.",
+      "targetSentence": "Arif: Good morning, you wake up early! Noah: Yes, I take a shower at six. Arif: Nice, I make fresh coffee right after.",
+      "dialogueLines": [
+        {
+          "speaker": "Noah",
+          "text": "Yes, I take a shower at six."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Nice, I make fresh coffee right after."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Good morning, you wake up early!"
+        }
+      ],
+      "correctOrder": [
+        "Arif: Good morning, you wake up early!",
+        "Noah: Yes, I take a shower at six.",
+        "Arif: Nice, I make fresh coffee right after."
+      ],
+      "explanation": "Greet and comment -> explain routine -> share your own routine."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s24-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 22,
+      "prompt": "[Review from Stage 22] Complete: \"I sleep late ___ weekends.\"",
+      "targetSentence": "I sleep late on weekends.",
+      "options": [
+        "to",
+        "in",
+        "at",
+        "on"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews Stage 22: use \"on\" with \"weekends\"."
+    },
+    {
+      "id": "s24-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 21,
+      "prompt": "[Review from Stage 21] Complete: \"My alarm rings at a ___ six.\"",
+      "targetSentence": "My alarm rings at a quarter to six.",
+      "options": [
+        "o'clock",
+        "quarter to",
+        "midnight",
+        "noon"
+      ],
+      "correctOption": "quarter to",
+      "explanation": "Reviews Stage 21 clock time phrase \"a quarter to\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

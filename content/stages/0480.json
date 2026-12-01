@@ -1,0 +1,198 @@
+{
+  "stageId": 480,
+  "stageNumber": 480,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Global Summit Keynote Delivery",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Full C2 rhetoric, story & Q&A",
+  "vocabTheme": "Future of work, creativity, ethics",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full C2 rhetoric, story & Q&A",
+    "grammarSummary": "On a global summit stage, unite everything in Unit 6: open with a human vignette, wield classical antithesis and C2 concessives (\"notwithstanding\", \"be that as it may\", \"try as... might\"), and handle sharp press Q&As with dry poise and ethical depth.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the speed of automation, human judgment and creative craft remain irreplaceable.",
+      "Be that as it may, deploying powerful models without ethical guardrails hardly counts as progress.",
+      "Suffice it to say, the future of work belongs to builders who pair technical fluency with moral stewardship."
+    ],
+    "indonesianNote": "Di panggung puncak konferensi global, satukan kisah manusiawi, antitesis klasik, konsesif C2 (\"notwithstanding\", \"be that as it may\"), dan ketenangan elegan saat menjawab kritik jurnalis mengenai masa depan kerja dan etika teknologi.",
+    "vocab": [
+      {
+        "word": "augmentation",
+        "pos": "noun",
+        "ipa": "/ˌɔːɡmɛnˈteɪʃən/",
+        "meaningEn": "Using technology to elevate rather than replace human creativity",
+        "glossId": "penguatan kapabilitas manusia",
+        "example": "Responsible AI design treats automation as creative augmentation, not erasure."
+      },
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstjuːərdʃɪp/",
+        "meaningEn": "Ethical long-term guardianship over technology's societal impact",
+        "glossId": "tanggung jawab pemeliharaan etis",
+        "example": "Global summit leaders emphasized stewardship alongside rapid engineering scale."
+      },
+      {
+        "word": "originality",
+        "pos": "noun",
+        "ipa": "/əˌrɪdʒəˈnæləti/",
+        "meaningEn": "Distinctive human voice and creative freshness impossible to mass-clone",
+        "glossId": "orisinalitas karya manusia",
+        "example": "In an era of synthetic abundance, lived originality becomes even more prized."
+      },
+      {
+        "word": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "meaningEn": "Clear human ownership for the outcomes of automated decisions",
+        "glossId": "akuntabilitas yang jelas",
+        "example": "No algorithm can absorb moral accountability; a human leader must always stand behind it."
+      },
+      {
+        "word": "keynote",
+        "pos": "noun",
+        "ipa": "/ˈkiːnoʊt/",
+        "meaningEn": "The flagship address setting the thematic vision of a major summit",
+        "glossId": "pidato utama konferensi",
+        "example": "Her summit keynote blended a weaver's story in Yogyakarta with global labor data."
+      },
+      {
+        "word": "watershed",
+        "pos": "noun",
+        "ipa": "/ˈwɔːtərʃɛd/",
+        "meaningEn": "A historic turning point marking a permanent shift in human affairs",
+        "glossId": "tonggak perubahan bersejarah",
+        "example": "We stand at a watershed moment where design choices shape decades of creative work."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s480-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You step onto the main stage of the Global Future of Work Summit in Geneva. The moderator introduces you and asks you to frame the stakes of AI and human creativity.",
+      "npcLine": "Welcome to the summit stage! Many delegates here fear that generative tools will hollow out creative professions altogether—how do you open this conversation?",
+      "prompt": "Open with poised C2 concession, human framing, and sharp antithesis.",
+      "targetSentence": "Notwithstanding legitimate anxiety across creative studios, our task is not to replace human originality, but to build augmentation that honors human craft.",
+      "options": [
+        "Every wave of industrial automation has displaced legacy roles before creating new ones, so creative studios must simply adapt to market reality.",
+        "Across the studios we partner with, generative software is widely welcomed as a productivity breakthrough rather than a source of job anxiety.",
+        "Rather than dwelling on speculative cultural anxieties today, let us anchor this conversation on measurable enterprise productivity benchmarks.",
+        "Notwithstanding legitimate anxiety across creative studios, our task is not to replace human originality, but to build augmentation that honors human craft."
+      ],
+      "correctOption": "Notwithstanding legitimate anxiety across creative studios, our task is not to replace human originality, but to build augmentation that honors human craft.",
+      "explanation": "Combines \"Notwithstanding\" with balanced antithesis (\"not to replace... but to build...\")."
+    },
+    {
+      "id": "s480-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Mid-keynote, you zoom from global labor productivity statistics to a single artisan studio in Southeast Asia. The moderator asks why you chose a personal vignette over another macro chart.",
+      "npcLine": "You brought impressive global productivity numbers—why spend three minutes telling one animator's story from Surabaya?",
+      "prompt": "Explain the power of humanizing data with understated C2 wit.",
+      "targetSentence": "I am not entirely convinced that macro charts alone change minds; one honest vignette shows who actually bears the risk when tools are designed carelessly.",
+      "options": [
+        "With global productivity charts already circulating in the summit briefing book, a personal story felt like a livelier way to open the session.",
+        "Complex international audiences tend to lose focus during dense data slides, so opening with a human anecdote keeps the room engaged.",
+        "I am not entirely convinced that macro charts alone change minds; one honest vignette shows who actually bears the risk when tools are designed carelessly.",
+        "Aggregate macroeconomic charts rarely capture operational truth anyway, which is why qualitative anecdotes are always more reliable than statistics."
+      ],
+      "correctOption": "I am not entirely convinced that macro charts alone change minds; one honest vignette shows who actually bears the risk when tools are designed carelessly.",
+      "explanation": "Litotes + narrative rationale links empathy directly to ethical design accountability."
+    },
+    {
+      "id": "s480-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "During live Q&A, an investigative journalist challenges you sharply on whether tech companies are merely paying lip service to ethics while racing to ship faster.",
+      "npcLine": "Every summit features glossy talk about stewardship, yet labs keep shipping unverified models every week. Isn't this ethics rhetoric just polite window dressing?",
+      "prompt": "Meet the tough press challenge with candor, concession, and verifiable standards.",
+      "targetSentence": "Be that as it may, lofty pledges hardly earn public trust—real accountability requires independent provenance audits, albeit at the cost of slower release cycles.",
+      "options": [
+        "During a historic technological watershed, maintaining innovation velocity inevitably takes priority over slowing deployments for external audits.",
+        "Be that as it may, lofty pledges hardly earn public trust—real accountability requires independent provenance audits, albeit at the cost of slower release cycles.",
+        "Leading AI labs have already published comprehensive voluntary stewardship frameworks that establish strong internal accountability across releases.",
+        "That framing unfairly lumps responsible engineering organizations together with reckless entrants and overlooks the serious safety work underway."
+      ],
+      "correctOption": "Be that as it may, lofty pledges hardly earn public trust—real accountability requires independent provenance audits, albeit at the cost of slower release cycles.",
+      "explanation": "\"Be that as it may\" + \"hardly\" + \"albeit\" disarms press skepticism through concrete accountability."
+    },
+    {
+      "id": "s480-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A union representative in the balcony asks whether rapid reskilling programs actually pan out for mid-career workers displaced by automation.",
+      "npcLine": "We have heard reskilling promises for twenty years—why should mid-career creators believe this watershed will turn out differently?",
+      "prompt": "Respond with honest realism and grounded conviction.",
+      "targetSentence": "Try as governments and firms might to promise overnight transitions, reskilling only pans out when workers co-design the curriculum and share in the productivity gains.",
+      "options": [
+        "Try as governments and firms might to promise overnight transitions, reskilling only pans out when workers co-design the curriculum and share in the productivity gains.",
+        "Large-scale workforce transition is fundamentally a public-policy mandate for labor ministries rather than something technology firms can solve.",
+        "Modern digital reskilling programs have advanced considerably over the past decade and now deliver consistently strong placement outcomes.",
+        "Reskilling portals and training grants are already widely accessible, so long-term career resilience ultimately depends on individual initiative."
+      ],
+      "correctOption": "Try as governments and firms might to promise overnight transitions, reskilling only pans out when workers co-design the curriculum and share in the productivity gains.",
+      "explanation": "Inverted concession (\"Try as... might\") + \"pans out\" honors lived history while proposing structural agency."
+    },
+    {
+      "id": "s480-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The moderator signals sixty seconds left and invites you to deliver your closing synthesis for the global audience.",
+      "npcLine": "We have one minute left—what single conviction do you want every policymaker, founder, and artist in Geneva to carry home?",
+      "prompt": "Deliver a resonant, high-register closing synthesis with classical balance.",
+      "targetSentence": "Suffice it to say, cutting corners on human dignity will never build an enduring future—let us shape tools worthy of the originality they serve.",
+      "options": [
+        "Given the scale of uncertainty ahead, policymakers should consider a coordinated global pause on frontier deployment until consensus is reached.",
+        "Thank you all for an engaging morning in Geneva—please continue this dialogue with our research team at the afternoon breakout sessions.",
+        "Suffice it to say, cutting corners on human dignity will never build an enduring future—let us shape tools worthy of the originality they serve.",
+        "Adopt emerging capabilities decisively today so your organizations capture early productivity gains while governance norms evolve alongside them."
+      ],
+      "correctOption": "Suffice it to say, cutting corners on human dignity will never build an enduring future—let us shape tools worthy of the originality they serve.",
+      "explanation": "Unites \"Suffice it to say\", idiomatic directness, and timeless rhetorical cadence."
+    },
+    {
+      "id": "s480-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final keynote sign-off aloud with unhurried resonance and a clean two-second pause afterward.",
+      "targetSentence": "Technology sets the pace of our era, yet human stewardship decides its purpose—thank you, Geneva.",
+      "phoneticTip": "Pause half a second before \"yet\", let \"stewardship\" ring warmly, and drop pitch cleanly on \"Geneva\".",
+      "explanation": "A crisp final antithesis leaves a lasting emotional imprint across a summit hall."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s480-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 479,
+      "prompt": "[Review from Stage 479] Complete the onstage composure rule: \"Meeting sharp press dissent with ___ wins over undecided listeners.\"",
+      "targetSentence": "Meeting sharp press dissent with magnanimity wins over undecided listeners.",
+      "options": [
+        "legalese",
+        "breach",
+        "waiver",
+        "magnanimity"
+      ],
+      "correctOption": "magnanimity",
+      "explanation": "Reviews Stage 479 gracious stage composure noun \"magnanimity\"."
+    },
+    {
+      "id": "s480-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 470,
+      "prompt": "[Review from Stage 470] Complete the cryptographic trust standard: \"Verifiable ___ metadata lets audiences confirm how synthetic media was created.\"",
+      "targetSentence": "Verifiable provenance metadata lets audiences confirm how synthetic media was created.",
+      "options": [
+        "detente",
+        "provenance",
+        "royalty",
+        "repartee"
+      ],
+      "correctOption": "provenance",
+      "explanation": "Reviews Stage 470 digital-origin standard \"provenance\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

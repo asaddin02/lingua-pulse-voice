@@ -1,0 +1,312 @@
+{
+  "stageId": 87,
+  "stageNumber": 87,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Memorable Travel Moments",
+  "focusTag": "past_simple",
+  "grammarFocus": "Sequencing past events (first, then, after)",
+  "vocabTheme": "Beaches, museums, delays, food",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Sequencing past events (first, then, after)",
+    "grammarSummary": "Connect past actions clearly in time order using \"First, ...\", \"Then, ...\", \"After that, ...\", and \"Finally, ...\" with past simple verbs.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "First, we checked into our guesthouse near the beach.",
+      "After lunch, we visited the maritime museum downtown.",
+      "Finally, our delayed flight boarded at nine o'clock."
+    ],
+    "indonesianNote": "Gunakan kata penghubung urutan seperti \"First\" (pertama), \"Then\" (lalu), \"After that\" (setelah itu), dan \"Finally\" (akhirnya) agar cerita perjalananmu mengalir rapi dan mudah diikuti.",
+    "vocab": [
+      {
+        "word": "delay",
+        "pos": "noun",
+        "ipa": "/dɪˈleɪ/",
+        "meaningEn": "A period of waiting when something happens late",
+        "glossId": "penundaan",
+        "example": "A two-hour weather delay kept us at the airport."
+      },
+      {
+        "word": "museum",
+        "pos": "noun",
+        "ipa": "/mjuːˈziːəm/",
+        "meaningEn": "A building displaying art, history, or science objects",
+        "glossId": "museum sejarah",
+        "example": "First, we walked through the national history museum."
+      },
+      {
+        "word": "shoreline",
+        "pos": "noun",
+        "ipa": "/ˈʃɔːrlaɪn/",
+        "meaningEn": "The edge where the sea meets the land",
+        "glossId": "garis pantai",
+        "example": "Then we strolled along the quiet shoreline at sunset."
+      },
+      {
+        "word": "street food",
+        "pos": "noun",
+        "ipa": "/striːt fuːd/",
+        "meaningEn": "Ready-to-eat meals sold by outdoor vendors",
+        "glossId": "jajanan kaki lima",
+        "example": "After that, we tried spicy street food near the pier."
+      },
+      {
+        "word": "memorable",
+        "pos": "adjective",
+        "ipa": "/ˈmɛmərəbəl/",
+        "meaningEn": "Worth remembering because it was special",
+        "glossId": "berkesan",
+        "example": "Watching the lantern festival was a memorable evening."
+      },
+      {
+        "word": "finally",
+        "pos": "adverb",
+        "ipa": "/ˈfaɪnəli/",
+        "meaningEn": "At the end of a series of events",
+        "glossId": "akhirnya",
+        "example": "Finally, we caught the last shuttle back to town."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s87-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to start a travel story in order.",
+      "targetSentence": "First we dropped our bags at the hotel.",
+      "wordTiles": [
+        "first",
+        "we",
+        "dropped",
+        "our",
+        "bags",
+        "at",
+        "the",
+        "hotel",
+        "finally",
+        "drop"
+      ],
+      "hint": "Start with \"First\" and use past simple \"dropped\".",
+      "explanation": "\"First\" signals the opening step in a sequence of past events."
+    },
+    {
+      "id": "s87-ex02",
+      "type": "word_bank",
+      "prompt": "Build the next step in your beach day.",
+      "targetSentence": "Then we swam near the calm shoreline.",
+      "wordTiles": [
+        "then",
+        "we",
+        "swam",
+        "near",
+        "the",
+        "calm",
+        "shoreline",
+        "swim",
+        "first"
+      ],
+      "hint": "Use \"Then\" followed by irregular past \"swam\".",
+      "explanation": "\"Then\" connects the second event cleanly to the first."
+    },
+    {
+      "id": "s87-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to wrap up a long travel day.",
+      "targetSentence": "Finally our train arrived after a short delay.",
+      "wordTiles": [
+        "finally",
+        "our",
+        "train",
+        "arrived",
+        "after",
+        "a",
+        "short",
+        "delay",
+        "arrive",
+        "before"
+      ],
+      "hint": "Begin with \"Finally\" to mark the last event.",
+      "explanation": "\"Finally\" introduces the closing outcome of a story."
+    },
+    {
+      "id": "s87-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sequence: \"___ visiting the art museum, we walked to a seafood stall.\"",
+      "targetSentence": "After visiting the art museum, we walked to a seafood stall.",
+      "options": [
+        "Then",
+        "Finally",
+        "After",
+        "First"
+      ],
+      "correctOption": "After",
+      "explanation": "Use \"After + verb-ing\" to show which action happened earlier."
+    },
+    {
+      "id": "s87-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"We waited two hours at the gate, and ___ we boarded the plane.\"",
+      "targetSentence": "We waited two hours at the gate, and then we boarded the plane.",
+      "options": [
+        "then",
+        "during",
+        "first",
+        "after"
+      ],
+      "correctOption": "then",
+      "explanation": "\"And then\" naturally links a second past action after waiting."
+    },
+    {
+      "id": "s87-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence with clear past sequencing.",
+      "flawedSentence": "After that we eat local street food and went back to the beach.",
+      "targetSentence": "After that we ate local street food and went back to the beach.",
+      "options": [
+        "After that we eating local street food and went back to the beach.",
+        "After that we eat local street food and went back to the beach.",
+        "After that we eaten local street food and went back to the beach.",
+        "After that we ate local street food and went back to the beach."
+      ],
+      "correctOption": "After that we ate local street food and went back to the beach.",
+      "explanation": "Keep both verbs in the past simple (ate ... and went)."
+    },
+    {
+      "id": "s87-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact travel sequence.",
+      "targetSentence": "First we toured the castle, then we ate warm soup.",
+      "hint": "Listen for \"First\" and \"then\".",
+      "explanation": "Pair \"First\" and \"then\" to narrate two back-to-back activities."
+    },
+    {
+      "id": "s87-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this memorable travel highlight aloud.",
+      "targetSentence": "After the rain cleared, we saw a bright rainbow over the bay.",
+      "phoneticTip": "Pause lightly at the comma after \"cleared\" to make the story flow.",
+      "explanation": "A brief pause after an introductory time clause makes storytelling clearer."
+    },
+    {
+      "id": "s87-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Setelah itu, kami mencoba jajanan kaki lima di dekat pantai.",
+      "prompt": "Translate into English: \"Setelah itu, kami mencoba jajanan kaki lima di dekat pantai.\"",
+      "targetSentence": "After that, we tried street food near the beach.",
+      "options": [
+        "Before that, we tried street food on the plane.",
+        "After that, we tried street food near the beach.",
+        "First, we cooked street food at the museum.",
+        "Finally, we sold street food inside the hotel."
+      ],
+      "correctOption": "After that, we tried street food near the beach.",
+      "explanation": "\"Setelah itu\" = After that; \"mencoba\" = tried."
+    },
+    {
+      "id": "s87-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite the flight delay, the island trip was memorable.\"",
+      "targetSentence": "Meskipun ada penundaan penerbangan, perjalanan ke pulau itu sangat berkesan.",
+      "options": [
+        "Setelah penerbangan dibatalkan, kami pulang ke rumah lebih cepat.",
+        "Meskipun ada penundaan penerbangan, perjalanan ke pulau itu sangat berkesan.",
+        "Karena pesawat tepat waktu, perjalanan ke pulau itu sangat membosankan.",
+        "Sebelum naik pesawat, kami mengunjungi museum di kota."
+      ],
+      "correctOption": "Meskipun ada penundaan penerbangan, perjalanan ke pulau itu sangat berkesan.",
+      "explanation": "\"Flight delay\" = penundaan penerbangan; \"memorable\" = berkesan."
+    },
+    {
+      "id": "s87-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each travel word with its Indonesian meaning.",
+      "targetSentence": "Matched four travel story terms.",
+      "pairs": [
+        {
+          "left": "delay",
+          "right": "penundaan"
+        },
+        {
+          "left": "shoreline",
+          "right": "garis pantai"
+        },
+        {
+          "left": "street food",
+          "right": "jajanan kaki lima"
+        },
+        {
+          "left": "memorable",
+          "right": "berkesan"
+        }
+      ],
+      "explanation": "Useful words for telling travel stories."
+    },
+    {
+      "id": "s87-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this vacation recap into logical order.",
+      "targetSentence": "Lia: What did you do on your first day in Penang? Fajar: First, we explored the street art, then we visited a heritage museum. Lia: And after that? I bet you went straight for noodles!",
+      "dialogueLines": [
+        {
+          "speaker": "Lia",
+          "text": "And after that? I bet you went straight for noodles!"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "First, we explored the street art, then we visited a heritage museum."
+        },
+        {
+          "speaker": "Lia",
+          "text": "What did you do on your first day in Penang?"
+        }
+      ],
+      "correctOrder": [
+        "Lia: What did you do on your first day in Penang?",
+        "Fajar: First, we explored the street art, then we visited a heritage museum.",
+        "Lia: And after that? I bet you went straight for noodles!"
+      ],
+      "explanation": "Open with the question -> answer with \"First ... then ...\" -> follow up with \"And after that?\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s87-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 86,
+      "prompt": "[Review from Stage 86] Complete: \"I visited that small museum five years ___.\"",
+      "targetSentence": "I visited that small museum five years ago.",
+      "options": [
+        "before",
+        "last",
+        "ago",
+        "since"
+      ],
+      "correctOption": "ago",
+      "explanation": "Reviews past time marker \"ago\" from Stage 86."
+    },
+    {
+      "id": "s87-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 85,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami tidak pergi ke konser tadi malam.",
+      "prompt": "[Review from Stage 85] Translate: \"Kami tidak pergi ke konser tadi malam.\"",
+      "targetSentence": "We didn't go to the concert last night.",
+      "options": [
+        "We don't went to the concert last night.",
+        "We wasn't go to the concert last night.",
+        "We didn't went to the concert last night.",
+        "We didn't go to the concert last night."
+      ],
+      "correctOption": "We didn't go to the concert last night.",
+      "explanation": "Reviews past simple negative \"didn't + base verb\" from Stage 85."
+    }
+  ],
+  "contentStatus": "authored"
+}

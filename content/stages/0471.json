@@ -1,0 +1,321 @@
+{
+  "stageId": 471,
+  "stageNumber": 471,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Tech Leadership & Visionary Rhetoric",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Metaphor extension & evocative framing",
+  "vocabTheme": "Craft, stewardship, inflection, ethos",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Metaphor extension & evocative framing",
+    "grammarSummary": "Visionary tech leaders anchor ambitious narratives by extending a single coherent metaphor while using C2 concessives (\"notwithstanding\", \"be that as it may\") and dry restraint (\"hardly\", \"not entirely convinced\") to keep lofty ideas grounded.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding short-term hype cycles, enduring platforms are forged through quiet craft and stewardship.",
+      "Be that as it may, an inflection point rewards builders who refuse to cut corners on reliability.",
+      "Suffice it to say, scaling an engineering ethos from ten to a thousand people was a baptism by fire."
+    ],
+    "indonesianNote": "Retorika kepemimpinan teknologi di tingkat C2 tidak mengandalkan jargon kosong; kembangkan satu metafora yang konsisten dan seimbangkan visi besar dengan pengakuan realistis memakai \"notwithstanding\" atau \"be that as it may\".",
+    "vocab": [
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstjuːərdʃɪp/",
+        "meaningEn": "Responsible long-term care of shared systems, talent, or trust",
+        "glossId": "amanah pengelolaan jangka panjang",
+        "example": "True engineering stewardship means leaving the codebase cleaner for the next generation."
+      },
+      {
+        "word": "inflection point",
+        "pos": "noun",
+        "ipa": "/ɪnˈflɛkʃən pɔɪnt/",
+        "meaningEn": "A decisive turning moment when an industry's trajectory shifts permanently",
+        "glossId": "titik balik strategis",
+        "example": "Generative workflows represent a genuine inflection point for independent creative studios."
+      },
+      {
+        "word": "ethos",
+        "pos": "noun",
+        "ipa": "/ˈiːθɑːs/",
+        "meaningEn": "The defining moral character and guiding spirit of an organization",
+        "glossId": "etos dan jati diri",
+        "example": "Our product ethos prizes quiet durability over flashy quarterly announcements."
+      },
+      {
+        "word": "craftsmanship",
+        "pos": "noun",
+        "ipa": "/ˈkræftsmənʃɪp/",
+        "meaningEn": "Disciplined devotion to detail, usability, and lasting technical quality",
+        "glossId": "ketekunan mutu karya",
+        "example": "Users immediately sense craftsmanship when every micro-interaction feels effortless."
+      },
+      {
+        "word": "tailwind",
+        "pos": "noun",
+        "ipa": "/ˈteɪlwɪnd/",
+        "meaningEn": "An external trend or force accelerating an organization's momentum",
+        "glossId": "dorongan tren positif",
+        "example": "Falling inference costs gave our small architecture team an unexpected tailwind."
+      },
+      {
+        "word": "north star",
+        "pos": "noun",
+        "ipa": "/nɔːrθ stɑːr/",
+        "meaningEn": "An unchanging guiding principle that anchors every strategic decision",
+        "glossId": "kompas tujuan utama",
+        "example": "Customer trust remains our north star whenever roadmap trade-offs get noisy."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s471-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame visionary leadership with disciplined restraint.",
+      "targetSentence": "Notwithstanding fierce competition, quiet craftsmanship still defines our ethos.",
+      "wordTiles": [
+        "notwithstanding",
+        "fierce",
+        "competition",
+        "quiet",
+        "craftsmanship",
+        "still",
+        "defines",
+        "our",
+        "ethos",
+        "hardly",
+        "erases"
+      ],
+      "hint": "Start with \"Notwithstanding\" to ground the vision in market reality.",
+      "explanation": "Anchoring an ambitious ethos with a realistic concession makes leadership credible."
+    },
+    {
+      "id": "s471-ex02",
+      "type": "word_bank",
+      "prompt": "Build an understated pushback against reckless hype.",
+      "targetSentence": "I am not entirely convinced that chasing headlines builds lasting stewardship.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "chasing",
+        "headlines",
+        "builds",
+        "lasting",
+        "stewardship",
+        "always",
+        "tailwind"
+      ],
+      "hint": "Use litotes (\"not entirely convinced\") to critique short-termism calmly.",
+      "explanation": "Restrained understatement carries more authority than loud criticism."
+    },
+    {
+      "id": "s471-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this candid reflection on a pivotal company shift.",
+      "targetSentence": "Suffice it to say, navigating that inflection point felt like a baptism by fire.",
+      "wordTiles": [
+        "suffice",
+        "it",
+        "to",
+        "say",
+        "navigating",
+        "that",
+        "inflection",
+        "point",
+        "felt",
+        "like",
+        "a",
+        "baptism",
+        "by",
+        "fire",
+        "smooth",
+        "ethos"
+      ],
+      "hint": "Combine \"Suffice it to say\" with the vivid idiom \"baptism by fire\".",
+      "explanation": "Pairs high-register summary with an idiomatic metaphor for intense growth."
+    },
+    {
+      "id": "s471-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the strategic pivot: \"___, a favorable market tailwind never excuses cutting corners on core architecture.\"",
+      "targetSentence": "Be that as it may, a favorable market tailwind never excuses cutting corners on core architecture.",
+      "options": [
+        "Albeit",
+        "Whereby",
+        "Provided that",
+        "Be that as it may"
+      ],
+      "correctOption": "Be that as it may",
+      "explanation": "\"Be that as it may\" acknowledges external momentum while holding firm on craft."
+    },
+    {
+      "id": "s471-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the understated qualifier: \"Shipping half-baked features to beat a demo deadline is ___ visionary stewardship.\"",
+      "targetSentence": "Shipping half-baked features to beat a demo deadline is hardly visionary stewardship.",
+      "options": [
+        "hardly",
+        "notwithstanding",
+        "albeit",
+        "whereby"
+      ],
+      "correctOption": "hardly",
+      "explanation": "\"Hardly\" delivers dry executive irony without raising your voice."
+    },
+    {
+      "id": "s471-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that extends one coherent metaphor without mixing incompatible images.",
+      "flawedSentence": "Our north star caught a tailwind that baked fresh foundations across the ocean.",
+      "targetSentence": "With user trust as our north star, we can chart a steady course, albeit through choppy seas.",
+      "options": [
+        "Our ethos boiled over the mountain while steering the blueprint underground.",
+        "With user trust as our north star, we can chart a steady course, albeit through choppy seas.",
+        "Our north star caught a tailwind that baked fresh foundations across the ocean.",
+        "We planted a north star to sail our concrete runway into the harvest."
+      ],
+      "correctOption": "With user trust as our north star, we can chart a steady course, albeit through choppy seas.",
+      "explanation": "Nautical images (\"north star\", \"chart a course\", \"choppy seas\") reinforce one unified frame."
+    },
+    {
+      "id": "s471-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact visionary remark.",
+      "targetSentence": "Try as rivals might to imitate our interface, authentic craftsmanship takes years to cultivate.",
+      "hint": "Listen for \"Try as rivals might\" and \"craftsmanship\".",
+      "explanation": "Inverted concession highlights the durability of deep product culture."
+    },
+    {
+      "id": "s471-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this keynote framing aloud with warmth and deliberate rhythm.",
+      "targetSentence": "We are not merely shipping tools; we are exercising stewardship over how people create.",
+      "phoneticTip": "Pause lightly on the semicolon and elevate \"stewardship\" clearly.",
+      "explanation": "Elevates functional output into a shared mission without sounding pompous."
+    },
+    {
+      "id": "s471-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun begitu, titik balik industri tidak akan berhasil tanpa ketekunan mutu karya yang konsisten.",
+      "prompt": "Translate into natural C2 English: \"Meskipun begitu, titik balik industri tidak akan berhasil tanpa ketekunan mutu karya yang konsisten.\"",
+      "targetSentence": "Be that as it may, an industry inflection point will not pan out without consistent craftsmanship.",
+      "options": [
+        "Craftsmanship hardly matters once an industry reaches a major inflection point.",
+        "Because of consistent craftsmanship, industry inflection points never happen.",
+        "Notwithstanding an inflection point, consistent craftsmanship slows every team down.",
+        "Be that as it may, an industry inflection point will not pan out without consistent craftsmanship."
+      ],
+      "correctOption": "Be that as it may, an industry inflection point will not pan out without consistent craftsmanship.",
+      "explanation": "\"Be that as it may\" + \"pan out\" captures natural C2 executive rhetoric."
+    },
+    {
+      "id": "s471-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Our engineering ethos treats long-term stewardship as our unchanging north star.\"",
+      "targetSentence": "Etos rekayasa kami memperlakukan amanah pengelolaan jangka panjang sebagai kompas tujuan utama yang tak berubah.",
+      "options": [
+        "Etos rekayasa kami mengganti kompas tujuan utama setiap kali tren pasar bergeser.",
+        "Pengelolaan jangka panjang dianggap kurang penting dibanding peluncuran fitur cepat.",
+        "Etos rekayasa kami memperlakukan amanah pengelolaan jangka panjang sebagai kompas tujuan utama yang tak berubah.",
+        "Kompas tujuan utama kami berfokus pada keuntungan jangka pendek semata."
+      ],
+      "correctOption": "Etos rekayasa kami memperlakukan amanah pengelolaan jangka panjang sebagai kompas tujuan utama yang tak berubah.",
+      "explanation": "\"Stewardship\" = amanah pengelolaan jangka panjang; \"north star\" = kompas tujuan utama."
+    },
+    {
+      "id": "s471-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each visionary leadership term with its Indonesian equivalent.",
+      "targetSentence": "Matched four tech leadership rhetoric terms.",
+      "pairs": [
+        {
+          "left": "stewardship",
+          "right": "amanah pengelolaan jangka panjang"
+        },
+        {
+          "left": "inflection point",
+          "right": "titik balik strategis"
+        },
+        {
+          "left": "ethos",
+          "right": "etos dan jati diri"
+        },
+        {
+          "left": "craftsmanship",
+          "right": "ketekunan mutu karya"
+        }
+      ],
+      "explanation": "Core vocabulary for authentic, grounded leadership narratives."
+    },
+    {
+      "id": "s471-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this keynote speechwriting session into natural order.",
+      "targetSentence": "Founder: Does the opening paragraph sound too abstract for an engineering audience? Editor: A little—try anchoring the inflection point in one concrete craftsmanship metaphor. Founder: Good call; notwithstanding our global vision, builders want to see real stewardship in action.",
+      "dialogueLines": [
+        {
+          "speaker": "Founder",
+          "text": "Good call; notwithstanding our global vision, builders want to see real stewardship in action."
+        },
+        {
+          "speaker": "Founder",
+          "text": "Does the opening paragraph sound too abstract for an engineering audience?"
+        },
+        {
+          "speaker": "Editor",
+          "text": "A little—try anchoring the inflection point in one concrete craftsmanship metaphor."
+        }
+      ],
+      "correctOrder": [
+        "Founder: Does the opening paragraph sound too abstract for an engineering audience?",
+        "Editor: A little—try anchoring the inflection point in one concrete craftsmanship metaphor.",
+        "Founder: Good call; notwithstanding our global vision, builders want to see real stewardship in action."
+      ],
+      "explanation": "Check audience resonance -> sharpen metaphor -> ground vision in craft."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s471-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 470,
+      "prompt": "[Review from Stage 470] Complete the public-interest standard: \"Independent audits act as a vital ___ for algorithmic accountability.\"",
+      "targetSentence": "Independent audits act as a vital safeguard for algorithmic accountability.",
+      "options": [
+        "waiver",
+        "safeguard",
+        "detente",
+        "breach"
+      ],
+      "correctOption": "safeguard",
+      "explanation": "Reviews Stage 470 regulatory vocabulary \"safeguard\"."
+    },
+    {
+      "id": "s471-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "prompt": "[Review from Stage 269] Defend a roadmap decision calmly: \"___ the redesign adds two sprints now, it cuts onboarding friction in half.\"",
+      "targetSentence": "Even though the redesign adds two sprints now, it cuts onboarding friction in half.",
+      "options": [
+        "Without",
+        "Because of",
+        "Unless",
+        "Even though"
+      ],
+      "correctOption": "Even though",
+      "explanation": "Reviews Stage 269 concessive defense for skeptical stakeholders."
+    }
+  ],
+  "contentStatus": "authored"
+}

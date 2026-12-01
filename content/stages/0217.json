@@ -1,0 +1,317 @@
+{
+  "stageId": 217,
+  "stageNumber": 217,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "AI Tools in Everyday Work & Study",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Modals of possibility (may, might, could)",
+  "vocabTheme": "Automation, prompts, accuracy",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Modals of possibility (may, might, could)",
+    "grammarSummary": "Use \"may\", \"might\", and \"could\" + base verb to discuss realistic benefits or risks of AI tools without overstating certainty, often paired with \"if\" clauses describing how you prompt or verify outputs.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If you write clearer prompts, the assistant might summarize meeting notes with higher accuracy.",
+      "Workflow automation could save three hours a week, though it may still miss subtle context.",
+      "Could you tell me how your team verifies AI drafts before publishing?"
+    ],
+    "indonesianNote": "\"May\", \"might\", dan \"could\" diikuti kata kerja dasar (tanpa \"to\") untuk menyatakan kemungkinan yang wajar. Dalam diskusi teknologi AI, modal ini menjaga pernyataan tetap objektif karena hasil AI selalu perlu diverifikasi.",
+    "vocab": [
+      {
+        "word": "automation",
+        "pos": "noun",
+        "ipa": "/ˌɔːtəˈmeɪʃən/",
+        "meaningEn": "Using software to handle repetitive tasks with minimal human input",
+        "glossId": "otomatisasi",
+        "example": "Simple email automation saves our operations coordinator an hour daily."
+      },
+      {
+        "word": "prompts",
+        "pos": "noun",
+        "ipa": "/prɑːmpts/",
+        "meaningEn": "Written instructions given to an AI tool to guide its output",
+        "glossId": "perintah teks",
+        "example": "Specific prompts produce far more useful study outlines than vague ones."
+      },
+      {
+        "word": "accuracy",
+        "pos": "noun",
+        "ipa": "/ˈækjərəsi/",
+        "meaningEn": "How correct and free of errors a piece of information is",
+        "glossId": "ketepatan",
+        "example": "Always check dates and statistics for accuracy before sharing a report."
+      },
+      {
+        "word": "draft",
+        "pos": "noun",
+        "ipa": "/dræft/",
+        "meaningEn": "An early version of a document meant for further editing",
+        "glossId": "draf awal",
+        "example": "The tool generated a rough draft that we edited together."
+      },
+      {
+        "word": "verify",
+        "pos": "verb",
+        "ipa": "/ˈvɛrəfaɪ/",
+        "meaningEn": "To confirm that a claim or figure is genuinely true",
+        "glossId": "memverifikasi",
+        "example": "Students must verify every citation against the original textbook."
+      },
+      {
+        "word": "workflow",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkfloʊ/",
+        "meaningEn": "The sequence of steps used to finish a recurring task",
+        "glossId": "alur kerja",
+        "example": "Adding voice transcription streamlined her weekly research workflow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s217-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a possible benefit of better prompts.",
+      "targetSentence": "If you refine your prompts, accuracy might improve noticeably.",
+      "wordTiles": [
+        "if",
+        "you",
+        "refine",
+        "your",
+        "prompts",
+        "accuracy",
+        "might",
+        "improve",
+        "noticeably",
+        "improving",
+        "to"
+      ],
+      "hint": "Follow \"might\" directly with the base verb \"improve\".",
+      "explanation": "Modals like \"might\" take a bare infinitive without \"to\"."
+    },
+    {
+      "id": "s217-ex02",
+      "type": "word_bank",
+      "prompt": "Build a cautious statement about automation risks.",
+      "targetSentence": "Automation could speed up drafts, though it may miss nuance.",
+      "wordTiles": [
+        "automation",
+        "could",
+        "speed",
+        "up",
+        "drafts",
+        "though",
+        "it",
+        "may",
+        "miss",
+        "nuance",
+        "missed",
+        "missing"
+      ],
+      "hint": "Pair \"could speed up\" with \"may miss\".",
+      "explanation": "\"Could\" and \"may\" express balanced technical possibilities."
+    },
+    {
+      "id": "s217-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask about an AI study workflow.",
+      "targetSentence": "Could you tell me if this tool might summarize lecture notes?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "if",
+        "this",
+        "tool",
+        "might",
+        "summarize",
+        "lecture",
+        "notes",
+        "summarized",
+        "does"
+      ],
+      "hint": "Use \"if + subject + might + base verb\" inside the indirect question.",
+      "explanation": "Polite inquiry combining an indirect question with a modal of possibility."
+    },
+    {
+      "id": "s217-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the caution: \"If you skip fact-checking, an AI summary ___ contain outdated figures.\"",
+      "targetSentence": "If you skip fact-checking, an AI summary may contain outdated figures.",
+      "options": [
+        "having",
+        "may",
+        "must to",
+        "did"
+      ],
+      "correctOption": "may",
+      "explanation": "\"May + base verb\" expresses a realistic risk without exaggerating."
+    },
+    {
+      "id": "s217-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right verb form: \"That template could ___ our weekly workflow if everyone adopts it.\"",
+      "targetSentence": "That template could simplify our weekly workflow if everyone adopts it.",
+      "options": [
+        "simplified",
+        "simplifying",
+        "to simplify",
+        "simplify"
+      ],
+      "correctOption": "simplify",
+      "explanation": "Always follow \"could\" with the base verb \"simplify\"."
+    },
+    {
+      "id": "s217-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the modal verb error.",
+      "flawedSentence": "If we test shorter prompts, the model might to respond faster.",
+      "targetSentence": "If we test shorter prompts, the model might respond faster.",
+      "options": [
+        "If we test shorter prompts, the model might responded faster.",
+        "If we test shorter prompts, the model might responding faster.",
+        "If we test shorter prompts, the model might respond faster.",
+        "If we test shorter prompts, the model might to respond faster."
+      ],
+      "correctOption": "If we test shorter prompts, the model might respond faster.",
+      "explanation": "Never place \"to\" between a modal verb (\"might\") and the main verb."
+    },
+    {
+      "id": "s217-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the study advice.",
+      "targetSentence": "I would verify every citation because AI tools might invent sources.",
+      "hint": "Listen for \"verify every citation\" and \"invent sources\".",
+      "explanation": "Practical reminder about checking academic accuracy."
+    },
+    {
+      "id": "s217-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this workflow suggestion aloud smoothly.",
+      "targetSentence": "If we combine automation with human editing, our accuracy would stay high.",
+      "phoneticTip": "Stress \"automation\", \"human editing\", and \"accuracy\".",
+      "explanation": "Expresses a balanced human-in-the-loop perspective clearly."
+    },
+    {
+      "id": "s217-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika Anda memberi contoh dalam perintah teks, hasilnya mungkin lebih akurat.",
+      "prompt": "Translate into English: \"Jika Anda memberi contoh dalam perintah teks, hasilnya mungkin lebih akurat.\"",
+      "targetSentence": "If you include examples in your prompts, the output might be more accurate.",
+      "options": [
+        "If you include examples in your prompts, the output might be more accurate.",
+        "Because you wrote short prompts, the tool erased your draft.",
+        "If you skip examples in your workflow, accuracy becomes guaranteed.",
+        "Unless you delete your prompts, the output will always fail."
+      ],
+      "correctOption": "If you include examples in your prompts, the output might be more accurate.",
+      "explanation": "\"Hasilnya mungkin lebih akurat\" maps naturally to \"the output might be more accurate\"."
+    },
+    {
+      "id": "s217-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Voice notes could help you organize a first draft before writing.\"",
+      "targetSentence": "Catatan suara dapat membantu Anda menyusun draf awal sebelum menulis.",
+      "options": [
+        "Anda harus menghapus draf awal sebelum merekam catatan suara.",
+        "Catatan suara dapat membantu Anda menyusun draf awal sebelum menulis.",
+        "Otomatisasi membuat tugas menulis menjadi lebih lambat setiap hari.",
+        "Catatan suara selalu menggantikan semua proses penyuntingan naskah."
+      ],
+      "correctOption": "Catatan suara dapat membantu Anda menyusun draf awal sebelum menulis.",
+      "explanation": "\"Could help you organize a first draft\" diterjemahkan secara alami menjadi \"dapat membantu Anda menyusun draf awal\"."
+    },
+    {
+      "id": "s217-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each AI workflow term with its Indonesian meaning.",
+      "targetSentence": "Matched four AI work and study terms.",
+      "pairs": [
+        {
+          "left": "automation",
+          "right": "otomatisasi"
+        },
+        {
+          "left": "prompts",
+          "right": "perintah teks"
+        },
+        {
+          "left": "accuracy",
+          "right": "ketepatan"
+        },
+        {
+          "left": "verify",
+          "right": "memverifikasi"
+        }
+      ],
+      "explanation": "Key vocabulary for using AI responsibly in work and study."
+    },
+    {
+      "id": "s217-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this study-group conversation about AI tools in order.",
+      "targetSentence": "Dina: Do you use AI to outline your history essays? Kevin: Sometimes it might spark fresh angles, though I always verify the dates. Dina: That makes sense—if we double-check sources, accuracy stays solid.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "That makes sense—if we double-check sources, accuracy stays solid."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Do you use AI to outline your history essays?"
+        },
+        {
+          "speaker": "Kevin",
+          "text": "Sometimes it might spark fresh angles, though I always verify the dates."
+        }
+      ],
+      "correctOrder": [
+        "Dina: Do you use AI to outline your history essays?",
+        "Kevin: Sometimes it might spark fresh angles, though I always verify the dates.",
+        "Dina: That makes sense—if we double-check sources, accuracy stays solid."
+      ],
+      "explanation": "Question -> balanced habit using \"might\" -> agreement on verification."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s217-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 216,
+      "prompt": "[Review from Stage 216] Complete the habit update: \"He stopped ___ his phone every five minutes during study sessions.\"",
+      "targetSentence": "He stopped checking his phone every five minutes during study sessions.",
+      "options": [
+        "checking",
+        "checked",
+        "check",
+        "to check"
+      ],
+      "correctOption": "checking",
+      "explanation": "Reviews Stage 216 \"stop + gerund\" for quitting a distracting habit."
+    },
+    {
+      "id": "s217-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 90,
+      "prompt": "[Review from Stage 90] Complete the past narrative: \"I ___ testing a new prompt when my laptop battery died.\"",
+      "targetSentence": "I was testing a new prompt when my laptop battery died.",
+      "options": [
+        "did",
+        "were",
+        "am",
+        "was"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 90 past continuous interrupted by past simple."
+    }
+  ],
+  "contentStatus": "authored"
+}

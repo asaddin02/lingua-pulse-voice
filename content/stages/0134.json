@@ -1,0 +1,313 @@
+{
+  "stageId": 134,
+  "stageNumber": 134,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Everyday Office Small Talk",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Tag questions basics (isn't it? right?)",
+  "vocabTheme": "Commute, weather, coffee, weekend",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Tag questions basics (isn't it? right?)",
+    "grammarSummary": "Add a short tag like \"isn't it?\", \"wasn't it?\", or casual \"right?\" to a statement to invite agreement and keep office small talk warm.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "The morning commute was really smooth today, wasn't it?",
+      "This office coffee tastes great, doesn't it?",
+      "You're heading out early for the weekend, right?"
+    ],
+    "indonesianNote": "Question tag (isn't it?, wasn't it?, right?) mirip dengan kata \"kan?\" atau \"ya kan?\" dalam bahasa Indonesia. Jika kalimat utamanya positif, tag-nya negatif (It's warm today, isn't it?).",
+    "vocab": [
+      {
+        "word": "commute",
+        "pos": "noun",
+        "ipa": "/kəˈmjuːt/",
+        "meaningEn": "The regular daily journey between home and workplace",
+        "glossId": "perjalanan pulang-pergi kerja",
+        "example": "My train commute takes twenty-five minutes when the line runs on time."
+      },
+      {
+        "word": "small talk",
+        "pos": "noun",
+        "ipa": "/smɔːl tɔːk/",
+        "meaningEn": "Light, friendly conversation about everyday topics",
+        "glossId": "obrolan ringan",
+        "example": "Making brief small talk by the coffee machine builds team rapport."
+      },
+      {
+        "word": "coworker",
+        "pos": "noun",
+        "ipa": "/ˈkoʊˌwɜːrkər/",
+        "meaningEn": "Someone who works in the same company or team as you",
+        "glossId": "rekan kerja",
+        "example": "My coworker brought fresh pastries for the Monday stand-up."
+      },
+      {
+        "word": "humid",
+        "pos": "adjective",
+        "ipa": "/ˈhjuːmɪd/",
+        "meaningEn": "Warm and damp with lots of moisture in the air",
+        "glossId": "lembap",
+        "example": "It feels really humid outside after the afternoon rain, doesn't it?"
+      },
+      {
+        "word": "break room",
+        "pos": "noun",
+        "ipa": "/breɪk ruːm/",
+        "meaningEn": "A shared office kitchen or lounge for coffee and lunch",
+        "glossId": "ruang istirahat kantor",
+        "example": "Let's grab tea in the break room before the client call."
+      },
+      {
+        "word": "shift",
+        "pos": "noun",
+        "ipa": "/ʃɪft/",
+        "meaningEn": "A scheduled period of working hours in a day",
+        "glossId": "jam kerja giliran",
+        "example": "Her morning shift ends at three, so she beats rush hour."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s134-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to start friendly weather small talk.",
+      "targetSentence": "It is really humid outside today, isn't it?",
+      "wordTiles": [
+        "it",
+        "is",
+        "really",
+        "humid",
+        "outside",
+        "today",
+        "isn't",
+        "it",
+        "aren't",
+        "wasn't"
+      ],
+      "hint": "Match positive \"It is\" with negative \"isn't it?\".",
+      "explanation": "Positive \"is\" takes the negative tag \"isn't it?\"."
+    },
+    {
+      "id": "s134-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence asking a coworker about their train ride.",
+      "targetSentence": "The morning commute was quieter today, wasn't it?",
+      "wordTiles": [
+        "the",
+        "morning",
+        "commute",
+        "was",
+        "quieter",
+        "today",
+        "wasn't",
+        "it",
+        "isn't",
+        "were"
+      ],
+      "hint": "Match past \"was\" with \"wasn't it?\".",
+      "explanation": "Keep the same tense in the tag: \"was\" -> \"wasn't it?\"."
+    },
+    {
+      "id": "s134-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to chat about coffee in the break room.",
+      "targetSentence": "This roast smells fresh, and it wakes you up, right?",
+      "wordTiles": [
+        "this",
+        "roast",
+        "smells",
+        "fresh",
+        "and",
+        "it",
+        "wakes",
+        "you",
+        "up",
+        "right",
+        "but",
+        "them"
+      ],
+      "hint": "End with casual \"right?\" to invite agreement.",
+      "explanation": "Adding \"right?\" at the end is a friendly, everyday way to invite agreement."
+    },
+    {
+      "id": "s134-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the tag question: \"Your weekend hike was relaxing, ___?\"",
+      "targetSentence": "Your weekend hike was relaxing, wasn't it?",
+      "options": [
+        "isn't it",
+        "wasn't it",
+        "weren't they",
+        "didn't it"
+      ],
+      "correctOption": "wasn't it",
+      "explanation": "Singular past \"was\" pairs with \"wasn't it\"."
+    },
+    {
+      "id": "s134-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the casual small talk: \"The office feels cooler today because they fixed it, ___?\"",
+      "targetSentence": "The office feels cooler today because they fixed it, right?",
+      "options": [
+        "do it",
+        "aren't it",
+        "right",
+        "wasn't they"
+      ],
+      "correctOption": "right",
+      "explanation": "\"Right?\" works naturally as an informal tag after statements."
+    },
+    {
+      "id": "s134-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the tag question error.",
+      "flawedSentence": "Traffic was heavy after the rain, isn't it?",
+      "targetSentence": "Traffic was heavy after the rain, wasn't it?",
+      "options": [
+        "Traffic was heavy after the rain, wasn't it?",
+        "Traffic was heavy after the rain, didn't it?",
+        "Traffic was heavy after the rain, aren't it?",
+        "Traffic was heavy after the rain, weren't it?"
+      ],
+      "correctOption": "Traffic was heavy after the rain, wasn't it?",
+      "explanation": "Since the main verb is past \"was\", the tag must be \"wasn't it?\"."
+    },
+    {
+      "id": "s134-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the break-room greeting.",
+      "targetSentence": "Monday mornings go faster with good coffee, don't they?",
+      "hint": "Listen for \"don't they?\" at the end.",
+      "explanation": "Plural present simple statements use \"don't they?\"."
+    },
+    {
+      "id": "s134-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this Friday small-talk line with a friendly falling tag.",
+      "targetSentence": "This week flew by quickly, didn't it?",
+      "phoneticTip": "Let your pitch fall slightly on \"didn't it?\" when you expect agreement.",
+      "explanation": "Falling intonation on a tag question invites warm agreement."
+    },
+    {
+      "id": "s134-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Cuaca pagi ini terasa sangat sejuk, ya kan?",
+      "prompt": "Translate into English: \"Cuaca pagi ini terasa sangat sejuk, ya kan?\"",
+      "targetSentence": "The weather feels really cool this morning, doesn't it?",
+      "options": [
+        "Why is the break room so crowded this afternoon?",
+        "The weather feels really cool this morning, doesn't it?",
+        "The weather was freezing last winter, wasn't it?",
+        "Did you bring an umbrella to the meeting yesterday?"
+      ],
+      "correctOption": "The weather feels really cool this morning, doesn't it?",
+      "explanation": "\"Ya kan?\" diterjemahkan secara alami memakai question tag \"doesn't it?\"."
+    },
+    {
+      "id": "s134-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"You took the early train because of the rain, right?\"",
+      "targetSentence": "Kamu naik kereta pagi karena hujan, kan?",
+      "options": [
+        "Kereta pagi hari ini dibatalkan karena hujan deras.",
+        "Apakah kamu suka minum kopi di ruang istirahat?",
+        "Kamu ketinggalan kereta terakhir kemarin malam, kan?",
+        "Kamu naik kereta pagi karena hujan, kan?"
+      ],
+      "correctOption": "Kamu naik kereta pagi karena hujan, kan?",
+      "explanation": "\"Right?\" di akhir kalimat santai padanannya adalah \"kan?\"."
+    },
+    {
+      "id": "s134-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each office small-talk word with its Indonesian meaning.",
+      "targetSentence": "Matched four office small-talk terms.",
+      "pairs": [
+        {
+          "left": "commute",
+          "right": "perjalanan pulang-pergi kerja"
+        },
+        {
+          "left": "small talk",
+          "right": "obrolan ringan"
+        },
+        {
+          "left": "coworker",
+          "right": "rekan kerja"
+        },
+        {
+          "left": "humid",
+          "right": "lembap"
+        }
+      ],
+      "explanation": "Everyday vocabulary for friendly chats at work."
+    },
+    {
+      "id": "s134-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this friendly Monday morning chat by the elevator.",
+      "targetSentence": "Nina: Morning! Nice weekend, wasn't it? Farhan: Yes, it was sunny and I finally rested at home. Nina: Same here, and now I need a big cup of coffee!",
+      "dialogueLines": [
+        {
+          "speaker": "Farhan",
+          "text": "Yes, it was sunny and I finally rested at home."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Same here, and now I need a big cup of coffee!"
+        },
+        {
+          "speaker": "Nina",
+          "text": "Morning! Nice weekend, wasn't it?"
+        }
+      ],
+      "correctOrder": [
+        "Nina: Morning! Nice weekend, wasn't it?",
+        "Farhan: Yes, it was sunny and I finally rested at home.",
+        "Nina: Same here, and now I need a big cup of coffee!"
+      ],
+      "explanation": "Open with tag question -> share brief weekend note -> relatable response."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s134-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 130,
+      "prompt": "[Review from Stage 130] Complete with past simple: \"___ you enjoy the team lunch on Friday?\"",
+      "targetSentence": "Did you enjoy the team lunch on Friday?",
+      "options": [
+        "Do",
+        "Did",
+        "Have",
+        "Were"
+      ],
+      "correctOption": "Did",
+      "explanation": "Reviews past simple questions with \"Did + subject + base verb\"."
+    },
+    {
+      "id": "s134-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 126,
+      "prompt": "[Review from Stage 126] Choose the right question verb: \"What ___ the new office manager like?\"",
+      "targetSentence": "What is the new office manager like?",
+      "options": [
+        "looks",
+        "does",
+        "is",
+        "has"
+      ],
+      "correctOption": "is",
+      "explanation": "Reviews \"What is [person] like?\" for asking about personality."
+    }
+  ],
+  "contentStatus": "authored"
+}

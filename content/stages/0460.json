@@ -1,0 +1,198 @@
+{
+  "stageId": 460,
+  "stageNumber": 460,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Live Audio Essay Performance",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Literary style + native prosody",
+  "vocabTheme": "Personal essay & cultural reflection",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Literary style + native prosody",
+    "grammarSummary": "Performing a live audio essay unites every craft from this module: vivid sensory anchors, taut phrasing, nuanced C2 concessions (\"Notwithstanding\", \"Be that as it may\", \"albeit\"), dry understatement, and a circular closing coda delivered with warm, unhurried poise.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the noise of modern transit, a single street-corner coffee stall can still hold a city's memory.",
+      "Be that as it may, home is rarely a fixed address—it is the cadence of voices that recognize your footsteps.",
+      "Suffice it to say, returning to that quiet veranda after ten years abroad felt both unfamiliar and unmistakably mine."
+    ],
+    "indonesianNote": "Pementasan esai audio langsung memadukan seluruh keterampilan C2: citra indrawi yang hidup, konsesi halus tanpa menggurui, humor bersahaja, serta penutup melingkar yang diucapkan dengan napas tenang dan penuh kehadiran.",
+    "vocab": [
+      {
+        "word": "vignette",
+        "pos": "noun",
+        "ipa": "/vɪnˈjɛt/",
+        "meaningEn": "A brief, evocative literary snapshot capturing a single revealing moment",
+        "glossId": "cuplikan kisah puitis",
+        "example": "Her opening vignette about a monsoon power outage hushed the entire studio."
+      },
+      {
+        "word": "poise",
+        "pos": "noun",
+        "ipa": "/pɔɪz/",
+        "meaningEn": "Calm, graceful self-possession when speaking before a live audience",
+        "glossId": "ketenangan berwibawa",
+        "example": "Even when the teleprompter froze, she finished the essay with unhurried poise."
+      },
+      {
+        "word": "reverie",
+        "pos": "noun",
+        "ipa": "/ˈrɛvəri/",
+        "meaningEn": "A quiet, absorbing daydream or wistful cultural reflection",
+        "glossId": "lamunan reflektif",
+        "example": "A sudden chime of street bells pulled the narrator gently out of her reverie."
+      },
+      {
+        "word": "wistful",
+        "pos": "adjective",
+        "ipa": "/ˈwɪstfəl/",
+        "meaningEn": "Marked by tender, bittersweet longing for something fading or past",
+        "glossId": "rindu sendu nan lembut",
+        "example": "He avoided heavy sadness, choosing instead a wistful warmth about childhood summers."
+      },
+      {
+        "word": "unvarnished",
+        "pos": "adjective",
+        "ipa": "/ʌnˈvɑːrnɪʃt/",
+        "meaningEn": "Honest and unadorned, free from artificial polish or sentimentality",
+        "glossId": "jujur apa adanya",
+        "example": "Listeners trust an unvarnished memory far more than a rehearsed cliché."
+      },
+      {
+        "word": "resonant",
+        "pos": "adjective",
+        "ipa": "/ˈrɛzənənt/",
+        "meaningEn": "Rich in emotional depth that continues echoing after the final word",
+        "glossId": "bergema mendalam",
+        "example": "Her resonant closing line left the theater silent for three full seconds."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s460-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are onstage at a live cultural radio taping, performing a personal audio essay about returning to your hometown after years abroad. The host cues your opening line.",
+      "npcLine": "The red studio light is on—take us straight into your hometown essay whenever you're ready.",
+      "prompt": "Open with a magnetic, sensory C2 hook that avoids generic throat-clearing.",
+      "targetSentence": "Clove smoke curling past the night-bus window, I stepped back onto Surabaya asphalt—not entirely convinced the street still remembered my name.",
+      "options": [
+        "Clove smoke curling past the night-bus window, I stepped back onto Surabaya asphalt—not entirely convinced the street still remembered my name.",
+        "Sociologists often define a hometown not merely as a geographic coordinate, but as the formative environment that shapes one's early civic identity.",
+        "In this five-minute piece, I will first explore how my neighborhood's architecture changed, then turn to food traditions, and close on belonging.",
+        "Good evening everyone—tonight I would like to share a personal essay reflecting on what it feels like to return to my hometown after years abroad."
+      ],
+      "correctOption": "Clove smoke curling past the night-bus window, I stepped back onto Surabaya asphalt—not entirely convinced the street still remembered my name.",
+      "explanation": "Blends an absolute sensory phrase with C2 litotes (\"not entirely convinced\") for an instant literary hook."
+    },
+    {
+      "id": "s460-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Midway through the performance, you reflect on how gleaming new towers have replaced the modest corner shops of your childhood—without slipping into bitter nostalgia.",
+      "npcLine": "The audience leans in quietly as you turn from memory toward how rapidly the neighborhood has changed.",
+      "prompt": "Deliver a balanced, reflective C2 transition honoring both progress and loss.",
+      "targetSentence": "Notwithstanding the gleaming glass towers reshaping the skyline, I can hardly fault a city for refusing to stay frozen in my childhood.",
+      "options": [
+        "Cities inevitably modernize over time, so clinging sentimentally to old storefronts rarely adds much nuance to discussions of urban growth.",
+        "Notwithstanding the gleaming glass towers reshaping the skyline, I can hardly fault a city for refusing to stay frozen in my childhood.",
+        "Seeing glass high-rises replace every modest corner shop feels like an irreversible erasure of the neighborhood's authentic cultural memory.",
+        "Rapid vertical redevelopment across Southeast Asian corridors is closely correlated with rising land valuations and commercial lease turnover."
+      ],
+      "correctOption": "Notwithstanding the gleaming glass towers reshaping the skyline, I can hardly fault a city for refusing to stay frozen in my childhood.",
+      "explanation": "Pairs \"Notwithstanding\" with understated self-awareness (\"can hardly fault\") for mature cultural reflection."
+    },
+    {
+      "id": "s460-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You lighten the mood with a brief, wry vignette about trying—and failing—to recreate your grandmother's spice paste in a tiny overseas apartment.",
+      "npcLine": "A warm ripple of recognition moves through the theater as you bring up cooking far from home.",
+      "prompt": "Deliver a deadpan, playful C2 moment that earns genuine laughter.",
+      "targetSentence": "Suffice it to say, grinding lemongrass with a borrowed coffee mug proved a fragrant baptism by fire.",
+      "options": [
+        "Looking back, attempting to crush tough lemongrass stalks with a ceramic mug was easily one of my most chaotic kitchen disasters abroad.",
+        "Failing to replicate a grandmother's spice paste abroad is a quietly devastating reminder of how much culinary heritage vanishes in migration.",
+        "Suffice it to say, grinding lemongrass with a borrowed coffee mug proved a fragrant baptism by fire.",
+        "To prepare an authentic Javanese spice base abroad, start by sourcing fresh lemongrass, shallots, candlenuts, and a heavy granite mortar."
+      ],
+      "correctOption": "Suffice it to say, grinding lemongrass with a borrowed coffee mug proved a fragrant baptism by fire.",
+      "explanation": "Wry C2 understatement elevates an everyday kitchen mishap into charming radio storytelling."
+    },
+    {
+      "id": "s460-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "During the live Q&A right after your performance, an audience member asks whether living between two languages dilutes one's cultural identity.",
+      "npcLine": "When you think and write across two languages every day, do you ever worry your original voice gets diluted?",
+      "prompt": "Answer with poised, unvarnished C2 depth.",
+      "targetSentence": "Try as I might to keep both languages in separate drawers, they quietly enrich each other, albeit in ways I only notice aloud.",
+      "options": [
+        "That is a fascinating philosophical question about bilingualism, though it probably deserves a longer academic panel than tonight's Q&A.",
+        "Operating daily in a global language inevitably dulls one's instinctive cadence in a mother tongue, leaving both voices slightly compromised.",
+        "In practice, languages function mainly as interchangeable communication tools, so switching between them rarely alters one's personal voice.",
+        "Try as I might to keep both languages in separate drawers, they quietly enrich each other, albeit in ways I only notice aloud."
+      ],
+      "correctOption": "Try as I might to keep both languages in separate drawers, they quietly enrich each other, albeit in ways I only notice aloud.",
+      "explanation": "Uses a concrete metaphor (\"separate drawers\"), fronted concession (\"Try as I might\"), and \"albeit\" effortlessly."
+    },
+    {
+      "id": "s460-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks you to read your final bookended coda to close the broadcast.",
+      "npcLine": "Bring us home with your closing coda—the room is completely yours.",
+      "prompt": "Deliver a circular, resonant ending that echoes your opening night-bus image.",
+      "targetSentence": "Be that as it may, the moment the corner vendor poured my coffee without asking, I realized the street had never forgotten my name after all.",
+      "options": [
+        "Thank you all for listening so attentively this evening—if this essay resonated with you, please follow our broadcast series next week.",
+        "Be that as it may, the moment the corner vendor poured my coffee without asking, I realized the street had never forgotten my name after all.",
+        "To summarize my central reflection tonight, urban belonging is a multifaceted dialogue between personal nostalgia and civic transformation.",
+        "In conclusion, returning home taught me that familiar places change on the surface while preserving deeper memories underneath the skyline."
+      ],
+      "correctOption": "Be that as it may, the moment the corner vendor poured my coffee without asking, I realized the street had never forgotten my name after all.",
+      "explanation": "Bookends the opening line with quiet emotional symmetry and warm human specificity."
+    },
+    {
+      "id": "s460-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this final reflective sign-off aloud with unhurried poise and warm timbre.",
+      "targetSentence": "Notwithstanding the miles we travel, our truest cadence lingers wherever unvarnished stories still find a listening ear.",
+      "phoneticTip": "Pause lightly after \"travel\" and let \"listening ear\" settle softly on a warm falling pitch.",
+      "explanation": "Capstone spoken synthesis combining literary imagery, C2 concession, and native prosody."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s460-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 459,
+      "prompt": "[Review from Stage 459] Pick the adjective for tight, disciplined prose: \"Every ___ sentence earns its place.\"",
+      "targetSentence": "Every taut sentence earns its place.",
+      "options": [
+        "clipped",
+        "staccato",
+        "wistful",
+        "taut"
+      ],
+      "correctOption": "taut",
+      "explanation": "Reviews Stage 459 concision adjective \"taut\"."
+    },
+    {
+      "id": "s460-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 451,
+      "prompt": "[Review from Stage 451] Complete the literary noun: \"Reading aloud immediately tests a paragraph's natural ___.\"",
+      "targetSentence": "Reading aloud immediately tests a paragraph's natural cadence.",
+      "options": [
+        "cadence",
+        "friction",
+        "caveat",
+        "motion"
+      ],
+      "correctOption": "cadence",
+      "explanation": "Reviews Stage 451 noun \"cadence\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

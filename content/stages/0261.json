@@ -1,0 +1,320 @@
+{
+  "stageId": 261,
+  "stageNumber": 261,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Opening & Setting a Meeting Agenda",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Future continuous (\"We'll be covering...\")",
+  "vocabTheme": "Objectives, timebox, outcomes",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Future continuous (\"We'll be covering...\")",
+    "grammarSummary": "Open cross-functional meetings decisively using future continuous (\"Today we'll be covering...\") to map the session, \"What matters most is...\" to state the core decision needed, and \"We might want to...\" to timebox each topic.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Today we'll be covering Q3 hiring priorities and locking in our onboarding timeline.",
+      "What matters most is leaving this room with a clear sign-off on the launch date.",
+      "We might want to timebox the vendor demo to ten minutes so we have room for Q&A."
+    ],
+    "indonesianNote": "Gunakan future continuous (\"We'll be covering...\", \"We'll be walking through...\") saat membuka rapat agar struktur agenda terdengar rapi, terencana, dan menghargai waktu peserta.",
+    "vocab": [
+      {
+        "word": "timebox",
+        "pos": "verb",
+        "ipa": "/ˈtaɪmbɑːks/",
+        "meaningEn": "To assign a strict maximum number of minutes to a topic",
+        "glossId": "membatasi durasi bahasan",
+        "example": "Let's timebox the budget walkthrough to fifteen minutes."
+      },
+      {
+        "word": "objective",
+        "pos": "noun",
+        "ipa": "/əbˈdʒɛktɪv/",
+        "meaningEn": "The specific goal a meeting or project aims to achieve",
+        "glossId": "tujuan utama rapat",
+        "example": "Our primary objective today is finalizing the enterprise pricing tier."
+      },
+      {
+        "word": "outcome",
+        "pos": "noun",
+        "ipa": "/ˈaʊtkʌm/",
+        "meaningEn": "The concrete decision or deliverable produced by a session",
+        "glossId": "hasil keputusan konkret",
+        "example": "A clear written outcome prevents teams from revisiting the same debate."
+      },
+      {
+        "word": "pre-read",
+        "pos": "noun",
+        "ipa": "/ˈpriːriːd/",
+        "meaningEn": "A short brief shared ahead of a meeting for background context",
+        "glossId": "bahan bacaan prarapat",
+        "example": "Since everyone skimmed the pre-read, we can jump straight into decisions."
+      },
+      {
+        "word": "kick off",
+        "pos": "verb",
+        "ipa": "/kɪk ɔːf/",
+        "meaningEn": "To begin a meeting, project, or workshop promptly",
+        "glossId": "memulai sesi secara resmi",
+        "example": "Let's kick off with a five-minute recap of customer feedback."
+      },
+      {
+        "word": "agenda",
+        "pos": "noun",
+        "ipa": "/əˈdʒɛndə/",
+        "meaningEn": "The structured list of topics and owners for a meeting",
+        "glossId": "daftar bahasan rapat",
+        "example": "I dropped today's agenda and decision doc into the calendar invite."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s261-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state the main goal at the start of a meeting.",
+      "targetSentence": "What matters most is leaving today with two firm outcomes.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "leaving",
+        "today",
+        "with",
+        "two",
+        "firm",
+        "outcomes",
+        "left",
+        "which"
+      ],
+      "hint": "Start with \"What matters most is\".",
+      "explanation": "Stating desired outcomes up front keeps meetings focused on decisions, not updates."
+    },
+    {
+      "id": "s261-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite suggestion to keep the agenda on schedule.",
+      "targetSentence": "We might want to timebox the architecture recap to ten minutes.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "timebox",
+        "the",
+        "architecture",
+        "recap",
+        "to",
+        "ten",
+        "minutes",
+        "timeboxing",
+        "must"
+      ],
+      "hint": "Use \"We might want to timebox...\".",
+      "explanation": "Timeboxing protects the final decision block from being crowded out."
+    },
+    {
+      "id": "s261-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to open a tight session smoothly.",
+      "targetSentence": "Despite having a packed agenda, we will be covering all three objectives.",
+      "wordTiles": [
+        "despite",
+        "having",
+        "a",
+        "packed",
+        "agenda",
+        "we",
+        "will",
+        "be",
+        "covering",
+        "all",
+        "three",
+        "objectives",
+        "covered",
+        "although"
+      ],
+      "hint": "Combine \"Despite having\" with future continuous \"will be covering\".",
+      "explanation": "Pairs calm acknowledgment of a busy schedule with clear agenda structure."
+    },
+    {
+      "id": "s261-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the meeting opening: \"For the first half, we ___ walking through the Q4 roadmap.\"",
+      "targetSentence": "For the first half, we will be walking through the Q4 roadmap.",
+      "options": [
+        "will been",
+        "will be",
+        "would being",
+        "are be"
+      ],
+      "correctOption": "will be",
+      "explanation": "Future continuous uses \"will be + verb-ing\" to outline planned session blocks."
+    },
+    {
+      "id": "s261-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the tactful check: \"Some folks ___ missed the pre-read, so I will summarize it in two minutes.\"",
+      "targetSentence": "Some folks might have missed the pre-read, so I will summarize it in two minutes.",
+      "options": [
+        "could missing",
+        "must had",
+        "might have",
+        "might has"
+      ],
+      "correctOption": "might have",
+      "explanation": "\"Might have missed\" gracefully accommodates busy attendees without shaming anyone."
+    },
+    {
+      "id": "s261-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the future continuous and preposition error.",
+      "flawedSentence": "In spite of we started late, we will covering both launch objectives.",
+      "targetSentence": "In spite of starting late, we will be covering both launch objectives.",
+      "options": [
+        "In spite of starting late, we will be covering both launch objectives.",
+        "In spite of starting late, we will covered both launch objectives.",
+        "In spite of we starting late, we will be covering both launch objectives.",
+        "Despite of starting late, we will covering both launch objectives."
+      ],
+      "correctOption": "In spite of starting late, we will be covering both launch objectives.",
+      "explanation": "Use \"In spite of + gerund\" and \"will be + verb-ing\"."
+    },
+    {
+      "id": "s261-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this crisp meeting kickoff line.",
+      "targetSentence": "Thanks for joining on time—today we will be aligning on our beta launch objectives.",
+      "hint": "Listen for \"we will be aligning\" and \"beta launch objectives\".",
+      "explanation": "Sets a punctual, outcome-driven tone in the first ten seconds."
+    },
+    {
+      "id": "s261-ex08",
+      "type": "speak_phrase",
+      "prompt": "Open a cross-functional sync aloud with clear, confident pacing.",
+      "targetSentence": "What counts most today is agreeing on scope before we wrap at eleven.",
+      "phoneticTip": "Stress \"counts most\", \"scope\", and \"eleven\" to anchor the time boundary.",
+      "explanation": "Naming the hard stop up front helps every speaker stay concise."
+    },
+    {
+      "id": "s261-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sebaiknya kita batasi durasi pembahasan anggaran menjadi sepuluh menit agar ada waktu untuk keputusan akhir.",
+      "prompt": "Translate into English: \"Sebaiknya kita batasi durasi pembahasan anggaran menjadi sepuluh menit agar ada waktu untuk keputusan akhir.\"",
+      "targetSentence": "We might want to timebox the budget review to ten minutes so we have time for final decisions.",
+      "options": [
+        "Despite skipping the budget review, our final decisions took ten minutes.",
+        "We must extend the budget review by ten minutes even if decisions wait.",
+        "What matters most is reading the budget pre-read after the meeting ends.",
+        "We might want to timebox the budget review to ten minutes so we have time for final decisions."
+      ],
+      "correctOption": "We might want to timebox the budget review to ten minutes so we have time for final decisions.",
+      "explanation": "\"Membatasi durasi pembahasan\" = \"timebox\", istilah umum dalam manajemen rapat modern."
+    },
+    {
+      "id": "s261-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We will be covering customer retention metrics first, followed by our Q3 rollout plan.\"",
+      "targetSentence": "Kita akan membahas metrik retensi pelanggan terlebih dahulu, dilanjutkan dengan rencana peluncuran Q3.",
+      "options": [
+        "Kita tidak akan membahas rencana peluncuran Q3 sampai metrik pelanggan meningkat.",
+        "Kita akan membahas metrik retensi pelanggan terlebih dahulu, dilanjutkan dengan rencana peluncuran Q3.",
+        "Metrik retensi pelanggan sudah selesai dibahas sebelum rencana peluncuran Q3 dibuat.",
+        "Rencana peluncuran Q3 dibatalkan agar kita fokus pada retensi pelanggan saja."
+      ],
+      "correctOption": "Kita akan membahas metrik retensi pelanggan terlebih dahulu, dilanjutkan dengan rencana peluncuran Q3.",
+      "explanation": "Future continuous \"will be covering\" diterjemahkan lugas sebagai \"akan membahas\" dalam pembukaan rapat."
+    },
+    {
+      "id": "s261-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each meeting-facilitation term with its Indonesian meaning.",
+      "targetSentence": "Matched four meeting-agenda terms.",
+      "pairs": [
+        {
+          "left": "timebox",
+          "right": "membatasi durasi bahasan"
+        },
+        {
+          "left": "objective",
+          "right": "tujuan utama rapat"
+        },
+        {
+          "left": "outcome",
+          "right": "hasil keputusan konkret"
+        },
+        {
+          "left": "pre-read",
+          "right": "bahan bacaan prarapat"
+        }
+      ],
+      "explanation": "Core vocabulary for running crisp, structured meetings."
+    },
+    {
+      "id": "s261-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this meeting opening exchange in logical order.",
+      "targetSentence": "Grace: Thanks everyone for making it—today we will be covering Q3 staffing and vendor sign-off. Mateo: Should we timebox staffing to fifteen minutes so vendor contracts do not get squeezed? Grace: Great call—what matters most is leaving with a signed vendor decision by ten thirty.",
+      "dialogueLines": [
+        {
+          "speaker": "Grace",
+          "text": "Great call—what matters most is leaving with a signed vendor decision by ten thirty."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Thanks everyone for making it—today we will be covering Q3 staffing and vendor sign-off."
+        },
+        {
+          "speaker": "Mateo",
+          "text": "Should we timebox staffing to fifteen minutes so vendor contracts do not get squeezed?"
+        }
+      ],
+      "correctOrder": [
+        "Grace: Thanks everyone for making it—today we will be covering Q3 staffing and vendor sign-off.",
+        "Mateo: Should we timebox staffing to fifteen minutes so vendor contracts do not get squeezed?",
+        "Grace: Great call—what matters most is leaving with a signed vendor decision by ten thirty."
+      ],
+      "explanation": "Agenda preview -> timebox alignment -> core outcome confirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s261-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 260,
+      "prompt": "[Review from Stage 260] Complete the incident comms rule: \"We might want to post a ___ update every fifteen minutes.\"",
+      "targetSentence": "We might want to post a status page update every fifteen minutes.",
+      "options": [
+        "status page",
+        "blind spot",
+        "pull request",
+        "stack trace"
+      ],
+      "correctOption": "status page",
+      "explanation": "Reviews Stage 260 live incident communications vocabulary."
+    },
+    {
+      "id": "s261-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 252,
+      "prompt": "[Review from Stage 252] Choose the objective phrasing: \"The security sign-off has not ___ completed yet.\"",
+      "targetSentence": "The security sign-off has not been completed yet.",
+      "options": [
+        "was",
+        "being",
+        "been",
+        "be"
+      ],
+      "correctOption": "been",
+      "explanation": "Reviews Stage 252 present perfect passive for non-defensive updates."
+    }
+  ],
+  "contentStatus": "authored"
+}

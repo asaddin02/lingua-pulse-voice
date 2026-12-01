@@ -1,0 +1,199 @@
+{
+  "stageId": 5,
+  "stageNumber": 5,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Hostel Lobby First Impressions",
+  "focusTag": "be_negative",
+  "grammarFocus": "Affirmative & negative \"to be\" (is/isn't)",
+  "vocabTheme": "Traveler small talk & hometowns",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Affirmative & negative \"to be\" (is/isn't)",
+    "grammarSummary": "In polite small talk, correct gentle guesses using \"I'm not\", \"it isn't\", or \"they aren't\", then immediately offer the right detail.",
+    "grammarFormula": "Subject + am not / isn't / aren't + noun / adjective",
+    "grammarExamples": [
+      "No, I'm not from Thailand—I'm from Indonesia.",
+      "The hostel isn't far from the station; it's just two blocks away.",
+      "Those bags aren't mine, they're Liam's."
+    ],
+    "indonesianNote": "Saat meluruskan tebakan orang lain dengan sopan, gunakan \"Actually, I'm not...\" atau \"No, it isn't...\" lalu tambahkan informasi yang benar agar percakapan tetap hangat.",
+    "vocab": [
+      {
+        "word": "hotel",
+        "pos": "noun",
+        "ipa": "/hoʊˈtɛl/",
+        "meaningEn": "A place where travelers pay to stay overnight",
+        "glossId": "hotel",
+        "example": "Our hotel has a quiet room on the first floor."
+      },
+      {
+        "word": "front desk",
+        "pos": "noun",
+        "ipa": "/frʌnt dɛsk/",
+        "meaningEn": "The main counter when you enter a hotel",
+        "glossId": "meja depan",
+        "example": "Meet me near the front desk at eight."
+      },
+      {
+        "word": "guest",
+        "pos": "noun",
+        "ipa": "/ɡɛst/",
+        "meaningEn": "A person staying at a hotel or visiting",
+        "glossId": "tamu",
+        "example": "Every guest gets a free city map at check-in."
+      },
+      {
+        "word": "far",
+        "pos": "adjective",
+        "ipa": "/fɑːr/",
+        "meaningEn": "A long distance away",
+        "glossId": "jauh",
+        "example": "The night market isn't far from here."
+      },
+      {
+        "word": "actually",
+        "pos": "adverb",
+        "ipa": "/ˈæktʃuəli/",
+        "meaningEn": "Used to politely correct a small misunderstanding",
+        "glossId": "sebenarnya",
+        "example": "Actually, my flight isn't until tomorrow afternoon."
+      },
+      {
+        "word": "crowded",
+        "pos": "adjective",
+        "ipa": "/ˈkraʊdɪd/",
+        "meaningEn": "Filled with too many people",
+        "glossId": "penuh sesak",
+        "example": "The lobby isn't crowded this morning."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s5-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You just checked into a hostel in Lisbon and sit down in the lobby. Another traveler smiles and starts a chat.",
+      "npcLine": "Hi there! Are you from Malaysia?",
+      "prompt": "Choose the most polite and accurate reply.",
+      "targetSentence": "Actually, I'm not from Malaysia—I'm from Indonesia.",
+      "options": [
+        "No, that is the wrong country—I am from Indonesia.",
+        "No, I don't from Malaysia—I come Indonesia.",
+        "Actually, I isn't from Malaysia—I'm from Indonesia.",
+        "Actually, I'm not from Malaysia—I'm from Indonesia."
+      ],
+      "correctOption": "Actually, I'm not from Malaysia—I'm from Indonesia.",
+      "explanation": "\"Actually, I'm not...\" politely corrects a guess while keeping the conversation friendly."
+    },
+    {
+      "id": "s5-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The traveler asks about your first impression of the hostel.",
+      "npcLine": "Is your room noisy? Mine is right above the street.",
+      "prompt": "Tell them your room is quiet and comfortable.",
+      "targetSentence": "No, it isn't noisy at all—it's quiet and bright.",
+      "options": [
+        "Yes, it isn't noisy at all—it's near the street.",
+        "No, it isn't noisy at all—it's quiet and bright.",
+        "No, my room doesn't noisy—it's quiet and bright.",
+        "No, it aren't noisy at all—it's quiet and bright."
+      ],
+      "correctOption": "No, it isn't noisy at all—it's quiet and bright.",
+      "explanation": "Use singular negative \"it isn't\" for \"your room\"."
+    },
+    {
+      "id": "s5-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "They point to two backpacks near the reception counter.",
+      "npcLine": "Excuse me, are those green backpacks yours?",
+      "prompt": "Clarify politely that the bags are not yours.",
+      "targetSentence": "No, they aren't mine—my bag is already upstairs.",
+      "options": [
+        "No, they aren't mine—my bag is already upstairs.",
+        "Yes, they aren't mine—my bag is at the desk.",
+        "No, those bags doesn't mine—my bag is upstairs.",
+        "No, they isn't mine—my bag is already upstairs."
+      ],
+      "correctOption": "No, they aren't mine—my bag is already upstairs.",
+      "explanation": "Plural \"those backpacks\" requires \"they aren't\"."
+    },
+    {
+      "id": "s5-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The traveler asks if you are traveling with a tour group.",
+      "npcLine": "Are you here with a big tour group?",
+      "prompt": "Explain that you are traveling solo for a short break.",
+      "targetSentence": "No, I'm not with a group—I'm traveling solo this week.",
+      "options": [
+        "No, I don't with a group—I travel solo this week.",
+        "Yes, I'm not with a group—I arrived here last week.",
+        "No, I aren't with a group—I'm traveling solo this week.",
+        "No, I'm not with a group—I'm traveling solo this week."
+      ],
+      "correctOption": "No, I'm not with a group—I'm traveling solo this week.",
+      "explanation": "Contract \"I am not\" as \"I'm not\" (never \"I aren't\")."
+    },
+    {
+      "id": "s5-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "They ask whether the train station is far from the hostel.",
+      "npcLine": "Do you know if the main station is far from here?",
+      "prompt": "Reassure them that it is close by.",
+      "targetSentence": "It isn't far at all—it's only a five-minute walk.",
+      "options": [
+        "Yes, it isn't close—it's a five-minute walk away.",
+        "The station doesn't far—it's a five-minute walk.",
+        "It isn't far at all—it's only a five-minute walk.",
+        "It aren't far at all—it's only a five-minute walk."
+      ],
+      "correctOption": "It isn't far at all—it's only a five-minute walk.",
+      "explanation": "\"It isn't far at all\" is a natural, reassuring answer."
+    },
+    {
+      "id": "s5-turn06",
+      "type": "speak_phrase",
+      "prompt": "Now say your closing line aloud to invite them for coffee.",
+      "targetSentence": "The cafe downstairs isn't crowded—let's grab a coffee!",
+      "phoneticTip": "Stress \"isn't\" and \"crowded\" clearly.",
+      "explanation": "Practice saying negative \"isn't\" naturally in a friendly invitation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s5-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 4,
+      "prompt": "[Review from Stage 4] Complete: \"Where ___ your parents from?\"",
+      "targetSentence": "Where are your parents from?",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "do"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews plural subject \"your parents\" + \"are\"."
+    },
+    {
+      "id": "s5-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 4,
+      "prompt": "[Review from Stage 4] Pick the sentence with correct nationality grammar.",
+      "flawedSentence": "They are from Indonesian.",
+      "targetSentence": "They are Indonesian.",
+      "options": [
+        "They are Indonesian.",
+        "They are from Indonesian people.",
+        "They from Indonesia.",
+        "They is Indonesian."
+      ],
+      "correctOption": "They are Indonesian.",
+      "explanation": "Reviews nationality adjectives without \"from\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

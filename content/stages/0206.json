@@ -1,0 +1,315 @@
+{
+  "stageId": 206,
+  "stageNumber": 206,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Explaining a Billing or Subscription Error",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Passive with modals (should be refunded)",
+  "vocabTheme": "Invoice, overcharge, renewal, cancel",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Passive with modals (should be refunded)",
+    "grammarSummary": "When disputing an invoice or subscription error, use passive modals (modal + be + past participle) such as \"should be refunded\", \"must be corrected\", or \"needs to be canceled\" to keep your tone firm, objective, and focused on the fix rather than blaming the agent.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "The duplicate overcharge on invoice 409 should be refunded within five business days.",
+      "My annual renewal must be canceled immediately since I opted out last month.",
+      "This billing mistake needs to be corrected before the next statement closes."
+    ],
+    "indonesianNote": "Gunakan bentuk pasif dengan modal (\"should be + V3\" atau \"must be + V3\") saat menyampaikan komplain tagihan agar terdengar profesional dan fokus pada penyelesaian masalah, bukan menyalahkan staf secara pribadi.",
+    "vocab": [
+      {
+        "word": "invoice",
+        "pos": "noun",
+        "ipa": "/ˈɪnvɔɪs/",
+        "meaningEn": "An itemized bill listing charges for products or services",
+        "glossId": "faktur tagihan",
+        "example": "Please check invoice 812 because two seats were billed twice."
+      },
+      {
+        "word": "overcharge",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərtʃɑːrdʒ/",
+        "meaningEn": "An incorrect charge higher than the agreed price",
+        "glossId": "kelebihan tagihan",
+        "example": "That twenty-dollar overcharge should be refunded to my card."
+      },
+      {
+        "word": "renewal",
+        "pos": "noun",
+        "ipa": "/rɪˈnuːəl/",
+        "meaningEn": "Automatic extension of a subscription for another billing cycle",
+        "glossId": "perpanjangan langganan",
+        "example": "An unexpected renewal appeared after I switched off auto-pay."
+      },
+      {
+        "word": "refund",
+        "pos": "verb",
+        "ipa": "/rɪˈfʌnd/",
+        "meaningEn": "To return money paid for an erroneous or canceled charge",
+        "glossId": "mengembalikan dana",
+        "example": "Support confirmed the extra fee will be refunded by Friday."
+      },
+      {
+        "word": "statement",
+        "pos": "noun",
+        "ipa": "/ˈsteɪtmənt/",
+        "meaningEn": "A monthly summary showing all charges and payments",
+        "glossId": "rekening koran tagihan",
+        "example": "I spotted the double billing while reviewing my May statement."
+      },
+      {
+        "word": "cancel",
+        "pos": "verb",
+        "ipa": "/ˈkænsəl/",
+        "meaningEn": "To end an active subscription or scheduled payment",
+        "glossId": "membatalkan",
+        "example": "This duplicate plan must be canceled before Monday morning."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s206-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to request a billing refund clearly.",
+      "targetSentence": "This duplicate overcharge should be refunded to my card.",
+      "wordTiles": [
+        "this",
+        "duplicate",
+        "overcharge",
+        "should",
+        "be",
+        "refunded",
+        "to",
+        "my",
+        "card",
+        "refund",
+        "been"
+      ],
+      "hint": "Use \"should + be + past participle\" (\"refunded\").",
+      "explanation": "Passive modal \"should be refunded\" states the expected fix politely and firmly."
+    },
+    {
+      "id": "s206-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence requesting an immediate subscription fix.",
+      "targetSentence": "The automatic renewal must be stopped before next billing.",
+      "wordTiles": [
+        "the",
+        "automatic",
+        "renewal",
+        "must",
+        "be",
+        "stopped",
+        "before",
+        "next",
+        "billing",
+        "stopping",
+        "is"
+      ],
+      "hint": "Follow \"must be\" with the past participle \"stopped\".",
+      "explanation": "\"Must be stopped\" communicates urgency without sounding rude."
+    },
+    {
+      "id": "s206-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to point out an invoice mistake.",
+      "targetSentence": "My monthly invoice ought to be corrected right away.",
+      "wordTiles": [
+        "my",
+        "monthly",
+        "invoice",
+        "ought",
+        "to",
+        "be",
+        "corrected",
+        "right",
+        "away",
+        "correcting",
+        "correct"
+      ],
+      "hint": "Keep \"ought to be corrected\" together.",
+      "explanation": "\"Ought to be + past participle\" frames the correction as a fair expectation."
+    },
+    {
+      "id": "s206-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the billing dispute: \"The extra tax fee ___ be removed from my May statement.\"",
+      "targetSentence": "The extra tax fee should be removed from my May statement.",
+      "options": [
+        "is",
+        "was",
+        "should",
+        "has"
+      ],
+      "correctOption": "should",
+      "explanation": "Modal \"should\" combines with \"be removed\" to form a polite passive modal."
+    },
+    {
+      "id": "s206-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the policy reminder: \"Customers shouldn't ___ billed after closing an account.\"",
+      "targetSentence": "Customers shouldn't be billed after closing an account.",
+      "options": [
+        "be",
+        "been",
+        "are",
+        "being"
+      ],
+      "correctOption": "be",
+      "explanation": "Every passive modal uses the base form \"be\" before the past participle."
+    },
+    {
+      "id": "s206-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the passive modal error.",
+      "flawedSentence": "This wrong renewal charge must be cancel immediately.",
+      "targetSentence": "This wrong renewal charge must be canceled immediately.",
+      "options": [
+        "This wrong renewal charge must been canceled immediately.",
+        "This wrong renewal charge must be canceled immediately.",
+        "This wrong renewal charge must to be canceled immediately.",
+        "This wrong renewal charge must canceling immediately."
+      ],
+      "correctOption": "This wrong renewal charge must be canceled immediately.",
+      "explanation": "Always use the past participle (\"canceled\") after \"must be\"."
+    },
+    {
+      "id": "s206-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact billing request.",
+      "targetSentence": "The billing error has to be fixed before Friday.",
+      "hint": "Listen for \"has to be fixed\".",
+      "explanation": "\"Has to be fixed\" clearly states a necessary resolution deadline."
+    },
+    {
+      "id": "s206-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm, objective billing complaint aloud.",
+      "targetSentence": "I turned off auto-renewal last month, so this charge should be refunded in full.",
+      "phoneticTip": "Keep your voice steady; stress \"last month\", \"should be refunded\", and \"full\".",
+      "explanation": "Stating the fact first and the passive modal second sounds poised and persuasive."
+    },
+    {
+      "id": "s206-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kelebihan tagihan pada faktur ini harus segera dikembalikan.",
+      "prompt": "Translate into English: \"Kelebihan tagihan pada faktur ini harus segera dikembalikan.\"",
+      "targetSentence": "The overcharge on this invoice must be refunded promptly.",
+      "options": [
+        "The overcharge on this invoice should not be refunded promptly.",
+        "The overcharge on this invoice must be refunded promptly.",
+        "The overcharge on this invoice must refunding promptly.",
+        "The overcharge on this invoice has been paying promptly."
+      ],
+      "correctOption": "The overcharge on this invoice must be refunded promptly.",
+      "explanation": "\"Harus segera dikembalikan\" diterjemahkan menjadi \"must be refunded promptly\"."
+    },
+    {
+      "id": "s206-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"My subscription renewal needs to be reversed on this statement.\"",
+      "targetSentence": "Perpanjangan langganan saya perlu dibatalkan pada rekening koran tagihan ini.",
+      "options": [
+        "Paket langganan tahunan saya akan diperpanjang otomatis minggu depan.",
+        "Kelebihan tagihan tahun lalu tidak perlu dilaporkan ke layanan pelanggan.",
+        "Faktur tagihan bulan depan sudah dibayar lunas melalui transfer bank.",
+        "Perpanjangan langganan saya perlu dibatalkan pada rekening koran tagihan ini."
+      ],
+      "correctOption": "Perpanjangan langganan saya perlu dibatalkan pada rekening koran tagihan ini.",
+      "explanation": "\"Needs to be reversed\" dalam konteks tagihan bermakna \"perlu dibatalkan\"."
+    },
+    {
+      "id": "s206-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each billing dispute word with its Indonesian meaning.",
+      "targetSentence": "Matched four billing and subscription terms.",
+      "pairs": [
+        {
+          "left": "invoice",
+          "right": "faktur tagihan"
+        },
+        {
+          "left": "overcharge",
+          "right": "kelebihan tagihan"
+        },
+        {
+          "left": "renewal",
+          "right": "perpanjangan langganan"
+        },
+        {
+          "left": "statement",
+          "right": "rekening koran tagihan"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for resolving billing and subscription mistakes."
+    },
+    {
+      "id": "s206-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this billing support chat into natural order.",
+      "targetSentence": "Customer: Hi, I noticed an unexpected renewal on my April invoice even though I opted out. Agent: Let me check your account—yes, I see your cancellation timestamp from March twenty-eighth. Customer: Thanks for confirming; that overcharge should be refunded to my original card.",
+      "dialogueLines": [
+        {
+          "speaker": "Customer",
+          "text": "Thanks for confirming; that overcharge should be refunded to my original card."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Hi, I noticed an unexpected renewal on my April invoice even though I opted out."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Let me check your account—yes, I see your cancellation timestamp from March twenty-eighth."
+        }
+      ],
+      "correctOrder": [
+        "Customer: Hi, I noticed an unexpected renewal on my April invoice even though I opted out.",
+        "Agent: Let me check your account—yes, I see your cancellation timestamp from March twenty-eighth.",
+        "Customer: Thanks for confirming; that overcharge should be refunded to my original card."
+      ],
+      "explanation": "State the invoice error -> agent verifies record -> customer specifies refund clearly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s206-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 194,
+      "prompt": "[Review from Stage 194] Complete: \"You ___ save a screenshot of every cancellation receipt.\"",
+      "targetSentence": "You ought to save a screenshot of every cancellation receipt.",
+      "options": [
+        "ought to",
+        "must to",
+        "ought",
+        "should to"
+      ],
+      "correctOption": "ought to",
+      "explanation": "Reviews Stage 194 advice modal \"ought to + base verb\"."
+    },
+    {
+      "id": "s206-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 204,
+      "prompt": "[Review from Stage 204] Pick the polite semi-formal follow-up line.",
+      "flawedSentence": "If you need my receipt, I send it yesterday.",
+      "targetSentence": "If you need my receipt, I would be happy to attach it.",
+      "options": [
+        "If you need my receipt, I attaching it right now.",
+        "If you need my receipt, ask someone else in billing.",
+        "If you need my receipt, I would be happy to attach it.",
+        "If you need my receipt, I didn't keep any copy."
+      ],
+      "correctOption": "If you need my receipt, I would be happy to attach it.",
+      "explanation": "Reviews Stage 204 polite conditional offer."
+    }
+  ],
+  "contentStatus": "authored"
+}

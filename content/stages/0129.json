@@ -1,0 +1,316 @@
+{
+  "stageId": 129,
+  "stageNumber": 129,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Favorite Apps & Tech",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Infinitives of purpose (to save time)",
+  "vocabTheme": "Productivity, playlists, cloud, notes",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Infinitives of purpose (to save time)",
+    "grammarSummary": "Use \"to + base verb\" to explain why you use an app or feature, and connect ideas with \"and\", \"but\", \"because\", or \"so\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I use a notes app to organize my tasks and share them with my team.",
+      "She backs up her photos to the cloud because she wants to keep them safe.",
+      "This music app builds focus playlists to help me study, so I open it daily."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, tujuan melakukan sesuatu dinyatakan dengan \"to + kata kerja dasar\" (misalnya \"to save time\" = untuk menghemat waktu), bukan \"for save time\".",
+    "vocab": [
+      {
+        "word": "productivity",
+        "pos": "noun",
+        "ipa": "/ˌproʊdʌkˈtɪvəti/",
+        "meaningEn": "How effectively you complete tasks in a set amount of time",
+        "glossId": "produktivitas",
+        "example": "A clean checklist boosts my productivity during busy mornings."
+      },
+      {
+        "word": "playlist",
+        "pos": "noun",
+        "ipa": "/ˈpleɪlɪst/",
+        "meaningEn": "A custom list of songs grouped for listening together",
+        "glossId": "daftar putar",
+        "example": "I play a calm piano playlist to concentrate while reading."
+      },
+      {
+        "word": "cloud",
+        "pos": "noun",
+        "ipa": "/klaʊd/",
+        "meaningEn": "Online storage where files stay backed up across devices",
+        "glossId": "penyimpanan awan",
+        "example": "Save your travel tickets in the cloud to open them anywhere."
+      },
+      {
+        "word": "notes",
+        "pos": "noun",
+        "ipa": "/noʊts/",
+        "meaningEn": "Short written reminders, ideas, or meeting summaries",
+        "glossId": "catatan",
+        "example": "He keeps his grocery notes on his phone to save paper."
+      },
+      {
+        "word": "sync",
+        "pos": "verb",
+        "ipa": "/sɪŋk/",
+        "meaningEn": "To keep files updated automatically across multiple devices",
+        "glossId": "menyelaraskan",
+        "example": "My tablet and laptop sync automatically whenever I connect online."
+      },
+      {
+        "word": "shortcut",
+        "pos": "noun",
+        "ipa": "/ˈʃɔːrtkʌt/",
+        "meaningEn": "A quicker button or key combination to finish an action",
+        "glossId": "jalan pintas",
+        "example": "Learning keyboard shortcuts helps you finish reports much faster."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s129-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain why you use a calendar app.",
+      "targetSentence": "I use this app to track tasks and save time.",
+      "wordTiles": [
+        "i",
+        "use",
+        "this",
+        "app",
+        "to",
+        "track",
+        "tasks",
+        "and",
+        "save",
+        "time",
+        "for",
+        "saving"
+      ],
+      "hint": "Use \"to track\" instead of \"for track\".",
+      "explanation": "Infinitive of purpose uses \"to + base verb\" to state why you do something."
+    },
+    {
+      "id": "s129-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about cloud backups and object pronouns.",
+      "targetSentence": "She uploads notes to the cloud to keep them safe.",
+      "wordTiles": [
+        "she",
+        "uploads",
+        "notes",
+        "to",
+        "the",
+        "cloud",
+        "to",
+        "keep",
+        "them",
+        "safe",
+        "it",
+        "keeping"
+      ],
+      "hint": "Use \"them\" to refer back to plural \"notes\".",
+      "explanation": "\"To keep them safe\" expresses purpose using the plural pronoun \"them\"."
+    },
+    {
+      "id": "s129-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to talk about focus playlists.",
+      "targetSentence": "He makes calm playlists because they help him focus.",
+      "wordTiles": [
+        "he",
+        "makes",
+        "calm",
+        "playlists",
+        "because",
+        "they",
+        "help",
+        "him",
+        "focus",
+        "her",
+        "but"
+      ],
+      "hint": "Connect the reason with \"because\" and use \"him\" after \"help\".",
+      "explanation": "\"Because\" introduces the reason, and \"him\" is the object of \"help\"."
+    },
+    {
+      "id": "s129-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the purpose phrase: \"I turn off notifications ___ stay focused during study hours.\"",
+      "targetSentence": "I turn off notifications to stay focused during study hours.",
+      "options": [
+        "for",
+        "by",
+        "so",
+        "to"
+      ],
+      "correctOption": "to",
+      "explanation": "Use \"to + base verb\" (\"to stay\") to state purpose."
+    },
+    {
+      "id": "s129-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"This tool is free, ___ the pro version adds extra cloud storage.\"",
+      "targetSentence": "This tool is free, but the pro version adds extra cloud storage.",
+      "options": [
+        "but",
+        "because",
+        "him",
+        "to"
+      ],
+      "correctOption": "but",
+      "explanation": "Use \"but\" to contrast the free tier with the paid upgrade."
+    },
+    {
+      "id": "s129-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the infinitive of purpose error.",
+      "flawedSentence": "We sync our shared notes for check updates on the bus.",
+      "targetSentence": "We sync our shared notes to check updates on the bus.",
+      "options": [
+        "We sync our shared notes because check updates on the bus.",
+        "We sync our shared notes for checking updates on the bus.",
+        "We sync our shared notes to check updates on the bus.",
+        "We sync our shared notes to checked updates on the bus."
+      ],
+      "correctOption": "We sync our shared notes to check updates on the bus.",
+      "explanation": "Replace \"for check\" with \"to check\" to show purpose."
+    },
+    {
+      "id": "s129-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the speaker's tech tip.",
+      "targetSentence": "I use voice notes to capture ideas quickly and review them later.",
+      "hint": "Listen for \"voice notes\" and \"review them later\".",
+      "explanation": "Combines infinitive of purpose with \"and\" + object pronoun \"them\"."
+    },
+    {
+      "id": "s129-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this recommendation aloud clearly.",
+      "targetSentence": "Try this timer app to boost productivity, because it keeps distractions away.",
+      "phoneticTip": "Stress \"timer\", \"pro-duc-TI-vi-ty\", and \"dis-TRAC-tions\".",
+      "explanation": "Natural way to recommend a favorite app and explain its benefit."
+    },
+    {
+      "id": "s129-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya memakai aplikasi catatan untuk menghemat waktu di kantor.",
+      "prompt": "Translate into English: \"Saya memakai aplikasi catatan untuk menghemat waktu di kantor.\"",
+      "targetSentence": "I use a notes app to save time at the office.",
+      "options": [
+        "I listen to music playlists at the office every night.",
+        "I deleted my notes app yesterday at the office.",
+        "I bought a new laptop to play games at home.",
+        "I use a notes app to save time at the office."
+      ],
+      "correctOption": "I use a notes app to save time at the office.",
+      "explanation": "\"Untuk menghemat waktu\" diterjemahkan menjadi \"to save time\"."
+    },
+    {
+      "id": "s129-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She stores her files in the cloud so she can open them on her phone.\"",
+      "targetSentence": "Dia menyimpan berkasnya di penyimpanan awan agar bisa membukanya di ponsel.",
+      "options": [
+        "Dia menyimpan berkasnya di penyimpanan awan agar bisa membukanya di ponsel.",
+        "Dia menghapus semua foto lama untuk mengosongkan memori ponsel.",
+        "Dia lupa kata sandi ponselnya saat ingin membuka catatan.",
+        "Dia mencetak semua berkas kantor sebelum pulang ke rumah."
+      ],
+      "correctOption": "Dia menyimpan berkasnya di penyimpanan awan agar bisa membukanya di ponsel.",
+      "explanation": "\"In the cloud\" = di penyimpanan awan; \"so she can open them\" = agar bisa membukanya."
+    },
+    {
+      "id": "s129-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each app and tech word with its Indonesian meaning.",
+      "targetSentence": "Matched four tech and productivity words.",
+      "pairs": [
+        {
+          "left": "productivity",
+          "right": "produktivitas"
+        },
+        {
+          "left": "playlist",
+          "right": "daftar putar"
+        },
+        {
+          "left": "cloud",
+          "right": "penyimpanan awan"
+        },
+        {
+          "left": "shortcut",
+          "right": "jalan pintas"
+        }
+      ],
+      "explanation": "Useful everyday vocabulary for discussing digital tools."
+    },
+    {
+      "id": "s129-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick conversation about favorite apps.",
+      "targetSentence": "Omar: Which app do you use to organize your study notes? Putri: I use a cloud notebook because it syncs to my phone. Omar: Nice, I should download it to keep my lists tidy too.",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "I use a cloud notebook because it syncs to my phone."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Nice, I should download it to keep my lists tidy too."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Which app do you use to organize your study notes?"
+        }
+      ],
+      "correctOrder": [
+        "Omar: Which app do you use to organize your study notes?",
+        "Putri: I use a cloud notebook because it syncs to my phone.",
+        "Omar: Nice, I should download it to keep my lists tidy too."
+      ],
+      "explanation": "Ask for recommendation -> explain why with \"because\" -> react with purpose \"to keep\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s129-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 127,
+      "prompt": "[Review from Stage 127] Pick the right adjective: \"This new design app is really ___ to learn.\"",
+      "targetSentence": "This new design app is really interesting to learn.",
+      "options": [
+        "interested",
+        "interesting",
+        "interests",
+        "interest"
+      ],
+      "correctOption": "interesting",
+      "explanation": "Reviews -ing adjective for describing a thing (the app)."
+    },
+    {
+      "id": "s129-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 45,
+      "prompt": "[Review from Stage 45] Choose the right ability modal: \"You ___ open offline notes without Wi-Fi.\"",
+      "targetSentence": "You can open offline notes without Wi-Fi.",
+      "options": [
+        "canning",
+        "to can",
+        "can",
+        "cans"
+      ],
+      "correctOption": "can",
+      "explanation": "Reviews \"can + base verb\" for capability."
+    }
+  ],
+  "contentStatus": "authored"
+}

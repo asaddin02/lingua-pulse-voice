@@ -1,0 +1,266 @@
+{
+  "stageId": 23,
+  "stageNumber": 23,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Pronouncing Months & Ordinal Dates",
+  "focusTag": "ordinal_dates",
+  "grammarFocus": "Ordinal numbers (1st, 2nd, 3rd, 15th)",
+  "vocabTheme": "January–December, birthdays, holidays",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Ordinal numbers (1st, 2nd, 3rd, 15th)",
+    "grammarSummary": "Use ordinal numbers (first, second, third, fourth, fifteenth) when saying calendar dates aloud, and pronounce the final /θ/ gently with your tongue tip between your teeth.",
+    "grammarFormula": "Month + ordinal number (May 1st / the 15th of October)",
+    "grammarExamples": [
+      "My birthday is on May 1st.",
+      "The holiday starts on the 15th of October.",
+      "Classes begin on September 3rd this year."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, tanggal diucapkan menggunakan bilangan bertingkat (first, second, third, fourth), bukan bilangan biasa (one, two, three). Latih bunyi lembut /θ/ pada akhiran -th (fourth, fifth, tenth, fifteenth).",
+    "vocab": [
+      {
+        "word": "birthday",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrθdeɪ/",
+        "meaningEn": "The annual date when a person was born",
+        "glossId": "ulang tahun",
+        "example": "Her birthday falls on March 2nd."
+      },
+      {
+        "word": "holiday",
+        "pos": "noun",
+        "ipa": "/ˈhɑːlɪdeɪ/",
+        "meaningEn": "A special day of rest or public celebration",
+        "glossId": "hari libur",
+        "example": "We have a national holiday on August 17th."
+      },
+      {
+        "word": "January",
+        "pos": "noun",
+        "ipa": "/ˈdʒænjuˌɛri/",
+        "meaningEn": "The first month of the calendar year",
+        "glossId": "bulan Januari",
+        "example": "New Year's Day is on January 1st."
+      },
+      {
+        "word": "February",
+        "pos": "noun",
+        "ipa": "/ˈfɛbruˌɛri/",
+        "meaningEn": "The second and shortest month of the year",
+        "glossId": "bulan Februari",
+        "example": "Our short trip starts on February 14th."
+      },
+      {
+        "word": "October",
+        "pos": "noun",
+        "ipa": "/ɑːkˈtoʊbər/",
+        "meaningEn": "The tenth month of the calendar year",
+        "glossId": "bulan Oktober",
+        "example": "The book fair opens on October 10th."
+      },
+      {
+        "word": "fifteenth",
+        "pos": "adjective",
+        "ipa": "/ˌfɪfˈtiːnθ/",
+        "meaningEn": "The ordinal number for 15 in a sequence",
+        "glossId": "kelima belas",
+        "example": "Rent is due on the fifteenth of every month."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s23-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this date aloud with clear stress on \"first\".",
+      "targetSentence": "New Year's Day is on January first.",
+      "phoneticTip": "Stress \"JAN-u-ar-y\" and release the final /st/ in \"first\".",
+      "explanation": "Say \"first\" (not \"one\") for the 1st of any month."
+    },
+    {
+      "id": "s23-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice saying \"second\" and \"third\" clearly in one breath.",
+      "targetSentence": "The event runs from April second to April third.",
+      "phoneticTip": "Place your tongue gently between your teeth for /θ/ in \"third\" (/θɜːrd/).",
+      "explanation": "Irregular ordinals 1st, 2nd, and 3rd use first, second, and third."
+    },
+    {
+      "id": "s23-ex03",
+      "type": "speak_phrase",
+      "prompt": "Speak this birthday date with a soft final /θ/ sound.",
+      "targetSentence": "My cousin's birthday is on July fourth.",
+      "phoneticTip": "End \"fourth\" with a soft breathy /θ/, not /t/ or /s/.",
+      "explanation": "Ordinal numbers from 4th onward add the /θ/ ending."
+    },
+    {
+      "id": "s23-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this autumn date aloud smoothly.",
+      "targetSentence": "Our final exam is on the fifteenth of October.",
+      "phoneticTip": "Stress \"fif-TEEN-th\" and \"oc-TO-ber\" clearly.",
+      "explanation": "You can say either \"October fifteenth\" or \"the fifteenth of October\"."
+    },
+    {
+      "id": "s23-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice a compound ordinal date aloud.",
+      "targetSentence": "The winter concert starts on December twenty-first.",
+      "phoneticTip": "Keep \"twenty\" light and stress \"FIRST\" cleanly.",
+      "explanation": "For 21st, 22nd, and 23rd, only the second word becomes ordinal."
+    },
+    {
+      "id": "s23-ex06",
+      "type": "speak_phrase",
+      "prompt": "Say this holiday reminder with crisp consonants.",
+      "targetSentence": "We fly home on February tenth for the holiday.",
+      "phoneticTip": "Pronounce the /nθ/ cluster cleanly at the end of \"tenth\".",
+      "explanation": "Clear /θ/ endings help listeners tell \"ten\" from \"tenth\"."
+    },
+    {
+      "id": "s23-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "three",
+        "tree"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Put your tongue tip lightly between your front teeth for \"three\".",
+      "explanation": "\"Three\" starts with soft voiceless /θ/, whereas \"tree\" starts with a hard /t/."
+    },
+    {
+      "id": "s23-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /s/).",
+      "targetSentence": "think",
+      "options": [
+        "sink",
+        "think"
+      ],
+      "correctOption": "think",
+      "minimalPair": {
+        "targetWord": "think",
+        "contrastWord": "sink",
+        "targetIpa": "/θɪŋk/",
+        "contrastIpa": "/sɪŋk/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Notice the soft breath between the teeth for /θ/ in \"think\", not the hiss of /s/.",
+      "explanation": "\"Think\" uses voiceless /θ/, contrasting with /s/ in \"sink\"."
+    },
+    {
+      "id": "s23-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact calendar date sentence.",
+      "targetSentence": "Her wedding is on May fifth.",
+      "hint": "Listen for the month \"May\" and ordinal \"fifth\".",
+      "explanation": "\"Fifth\" changes the spelling from \"five\" and ends in /θ/."
+    },
+    {
+      "id": "s23-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence you hear.",
+      "targetSentence": "The new term begins on August twentieth.",
+      "hint": "Listen for \"August\" and \"twentieth\".",
+      "explanation": "Use \"on\" before a month + specific date."
+    },
+    {
+      "id": "s23-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this birthday conversation into natural order.",
+      "targetSentence": "Siti: When is your birthday? Daniel: It's on November 15th. Siti: Oh nice, mine is just three days later!",
+      "dialogueLines": [
+        {
+          "speaker": "Daniel",
+          "text": "It's on November 15th."
+        },
+        {
+          "speaker": "Siti",
+          "text": "Oh nice, mine is just three days later!"
+        },
+        {
+          "speaker": "Siti",
+          "text": "When is your birthday?"
+        }
+      ],
+      "correctOrder": [
+        "Siti: When is your birthday?",
+        "Daniel: It's on November 15th.",
+        "Siti: Oh nice, mine is just three days later!"
+      ],
+      "explanation": "Ask the date -> answer with \"on\" + month + ordinal -> react warmly."
+    },
+    {
+      "id": "s23-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this hotel booking date check.",
+      "targetSentence": "Clerk: What date do you check in? Guest: We arrive on June 2nd. Clerk: Perfect, your room is confirmed for June 2nd.",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "We arrive on June 2nd."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Perfect, your room is confirmed for June 2nd."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "What date do you check in?"
+        }
+      ],
+      "correctOrder": [
+        "Clerk: What date do you check in?",
+        "Guest: We arrive on June 2nd.",
+        "Clerk: Perfect, your room is confirmed for June 2nd."
+      ],
+      "explanation": "Ask check-in date -> state arrival date -> confirm reservation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s23-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 22,
+      "prompt": "[Review from Stage 22] Complete: \"We have a team meeting ___ Wednesday.\"",
+      "targetSentence": "We have a team meeting on Wednesday.",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "on"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews Stage 22: days of the week take \"on\"."
+    },
+    {
+      "id": "s23-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 21,
+      "prompt": "[Review from Stage 21] Complete: \"The shop opens at nine ___.\"",
+      "targetSentence": "The shop opens at nine o'clock.",
+      "options": [
+        "half",
+        "o'clock",
+        "quarter",
+        "minute"
+      ],
+      "correctOption": "o'clock",
+      "explanation": "Reviews Stage 21 exact clock hours with \"o'clock\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

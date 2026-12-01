@@ -1,0 +1,319 @@
+{
+  "stageId": 321,
+  "stageNumber": 321,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Leading a Design Critique Session",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Constructive hedging & user-centric framing",
+  "vocabTheme": "Usability, hierarchy, edge cases",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Constructive hedging & user-centric framing",
+    "grammarSummary": "Keep design critiques psychologically safe and actionable by centering feedback on user goals, hedging suggestions with \"We might want to...\", and acknowledging strong choices with \"Despite + -ing\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most here is helping first-time admins spot the primary action within three seconds.",
+      "We might want to soften the secondary button contrast so the visual hierarchy stays clear.",
+      "Despite looking sleek on desktop, the filter drawer could have accessibility issues on narrow phones."
+    ],
+    "indonesianNote": "Dalam sesi kritik desain (design critique), arahkan komentar pada pengalaman pengguna—bukan selera pribadi. Gunakan hedging seperti \"We might want to...\" agar desainer merasa diajak berkolaborasi, bukan dihakimi.",
+    "vocab": [
+      {
+        "word": "usability",
+        "pos": "noun",
+        "ipa": "/ˌjuːzəˈbɪləti/",
+        "meaningEn": "How easily and intuitively people can operate an interface",
+        "glossId": "kemudahan penggunaan",
+        "example": "Five quick hallway tests revealed a usability snag in the date picker."
+      },
+      {
+        "word": "hierarchy",
+        "pos": "noun",
+        "ipa": "/ˈhaɪərɑːrki/",
+        "meaningEn": "Visual arrangement showing which elements matter most first",
+        "glossId": "urutan prioritas visual",
+        "example": "Clear typographic hierarchy guides the reader straight to the summary metrics."
+      },
+      {
+        "word": "edge case",
+        "pos": "noun",
+        "ipa": "/ɛdʒ keɪs/",
+        "meaningEn": "An uncommon user scenario that can break default layouts",
+        "glossId": "kasus pengecualian",
+        "example": "We need an empty-state screen for the edge case of zero invoices."
+      },
+      {
+        "word": "affordance",
+        "pos": "noun",
+        "ipa": "/əˈfɔːrdəns/",
+        "meaningEn": "A visual clue indicating how a control can be interacted with",
+        "glossId": "petunjuk interaksi",
+        "example": "Subtle hover states give the drag handle a much clearer affordance."
+      },
+      {
+        "word": "friction",
+        "pos": "noun",
+        "ipa": "/ˈfrɪkʃən/",
+        "meaningEn": "Unnecessary effort or confusion that slows a user down",
+        "glossId": "hambatan pengguna",
+        "example": "Asking for billing details twice creates avoidable checkout friction."
+      },
+      {
+        "word": "scannable",
+        "pos": "adjective",
+        "ipa": "/ˈskænəbəl/",
+        "meaningEn": "Easy to read quickly without parsing dense blocks of text",
+        "glossId": "mudah dipindai",
+        "example": "Shorter card labels make the settings page far more scannable."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s321-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to give hedged, user-centric feedback on visual hierarchy.",
+      "targetSentence": "We might want to simplify the header to strengthen visual hierarchy.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "simplify",
+        "the",
+        "header",
+        "to",
+        "strengthen",
+        "visual",
+        "hierarchy",
+        "simplifying",
+        "must"
+      ],
+      "hint": "Start with \"We might want to simplify\".",
+      "explanation": "Pairing \"We might want to\" with a clear user-facing goal keeps critique constructive."
+    },
+    {
+      "id": "s321-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that anchors the critique on user usability.",
+      "targetSentence": "What matters most for new users is reducing friction during setup.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "for",
+        "new",
+        "users",
+        "is",
+        "reducing",
+        "friction",
+        "during",
+        "setup",
+        "reduced",
+        "are"
+      ],
+      "hint": "Use \"What matters most for new users is...\".",
+      "explanation": "A what-cleft shifts debate away from personal taste toward measurable usability."
+    },
+    {
+      "id": "s321-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a balanced critique that praises visual polish before flagging an edge case.",
+      "targetSentence": "Despite looking clean, the table breaks on long German strings.",
+      "wordTiles": [
+        "despite",
+        "looking",
+        "clean",
+        "the",
+        "table",
+        "breaks",
+        "on",
+        "long",
+        "german",
+        "strings",
+        "looked",
+        "although"
+      ],
+      "hint": "Start with \"Despite looking clean\".",
+      "explanation": "Acknowledging strengths with \"Despite + -ing\" makes edge-case feedback easier to receive."
+    },
+    {
+      "id": "s321-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the usability deduction: \"First-time visitors ___ overlooked the export icon because it lacked a text label.\"",
+      "targetSentence": "First-time visitors must have overlooked the export icon because it lacked a text label.",
+      "options": [
+        "might has",
+        "should having",
+        "must had",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" explains an observed usability test failure logically."
+    },
+    {
+      "id": "s321-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the critique note: \"___ the tighter mobile viewport, the summary cards remain remarkably scannable.\"",
+      "targetSentence": "In spite of the tighter mobile viewport, the summary cards remain remarkably scannable.",
+      "options": [
+        "Although",
+        "Despite of",
+        "Even though",
+        "In spite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" precedes a noun phrase (\"the tighter mobile viewport\")."
+    },
+    {
+      "id": "s321-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the grammatically sound and diplomatic design critique.",
+      "flawedSentence": "We might wanting to test how this modal behaves for keyboard users.",
+      "targetSentence": "We might want to test how this modal behaves for keyboard users.",
+      "options": [
+        "We might want testing how this modal behaves for keyboard users.",
+        "We might wants to test how this modal behaves for keyboard users.",
+        "We might want to test how this modal behaves for keyboard users.",
+        "We might to want test how this modal behaves for keyboard users."
+      ],
+      "correctOption": "We might want to test how this modal behaves for keyboard users.",
+      "explanation": "Modal \"might\" takes bare infinitive \"want\", followed by \"to + base verb\"."
+    },
+    {
+      "id": "s321-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact critique observation.",
+      "targetSentence": "Participants might have missed the filter reset link because its affordance was subtle.",
+      "hint": "Listen for \"might have missed\" and \"affordance\".",
+      "explanation": "Focusing on \"participants\" keeps design feedback empirical rather than personal."
+    },
+    {
+      "id": "s321-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this constructive critique aloud with a warm, collaborative tone.",
+      "targetSentence": "Despite loving the new color palette, we might want to bump body contrast for readability.",
+      "phoneticTip": "Keep your voice warm on \"loving\" and steady on \"bump body contrast\".",
+      "explanation": "Warm delivery combined with specific accessibility rationale builds team trust."
+    },
+    {
+      "id": "s321-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling penting bagi pengguna baru adalah urutan prioritas visual yang jelas di layar utama.",
+      "prompt": "Translate into English: \"Yang paling penting bagi pengguna baru adalah urutan prioritas visual yang jelas di layar utama.\"",
+      "targetSentence": "What matters most for new users is clear visual hierarchy on the home screen.",
+      "options": [
+        "Despite clear hierarchy, new users never open the home screen.",
+        "What matters most for new users is clear visual hierarchy on the home screen.",
+        "New users must have hidden the home screen hierarchy yesterday.",
+        "What matters least for new users is having any hierarchy on the screen."
+      ],
+      "correctOption": "What matters most for new users is clear visual hierarchy on the home screen.",
+      "explanation": "\"Yang paling penting\" maps to \"What matters most\", and \"urutan prioritas visual\" maps to \"visual hierarchy\"."
+    },
+    {
+      "id": "s321-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to map out empty-state edge cases before handoff to engineering.\"",
+      "targetSentence": "Sebaiknya kita memetakan kasus pengecualian kondisi kosong sebelum serah terima ke tim teknik.",
+      "options": [
+        "Sebaiknya kita memetakan kasus pengecualian kondisi kosong sebelum serah terima ke tim teknik.",
+        "Kita terpaksa menghapus semua kasus pengecualian setelah serah terima ke tim teknik.",
+        "Sebaiknya kita menyerahkan desain yang belum selesai tanpa memeriksa kasus pengecualian.",
+        "Tim teknik pasti sudah mengabaikan semua kasus pengecualian sejak minggu lalu."
+      ],
+      "correctOption": "Sebaiknya kita memetakan kasus pengecualian kondisi kosong sebelum serah terima ke tim teknik.",
+      "explanation": "\"Edge cases\" translates naturally as \"kasus pengecualian\", and \"handoff\" as \"serah terima\"."
+    },
+    {
+      "id": "s321-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each design-critique term with its Indonesian gloss.",
+      "targetSentence": "Matched four design critique terms.",
+      "pairs": [
+        {
+          "left": "usability",
+          "right": "kemudahan penggunaan"
+        },
+        {
+          "left": "edge case",
+          "right": "kasus pengecualian"
+        },
+        {
+          "left": "affordance",
+          "right": "petunjuk interaksi"
+        },
+        {
+          "left": "scannable",
+          "right": "mudah dipindai"
+        }
+      ],
+      "explanation": "Shared UX vocabulary makes cross-functional critiques faster and clearer."
+    },
+    {
+      "id": "s321-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this design critique exchange into natural collaborative order.",
+      "targetSentence": "Sofia: What feedback do you have on the updated billing drawer? Kenji: Despite the clean spacing, users might have trouble spotting the cancel link on mobile. Sofia: Good eye, we might want to add a subtle divider above secondary actions.",
+      "dialogueLines": [
+        {
+          "speaker": "Sofia",
+          "text": "Good eye, we might want to add a subtle divider above secondary actions."
+        },
+        {
+          "speaker": "Kenji",
+          "text": "Despite the clean spacing, users might have trouble spotting the cancel link on mobile."
+        },
+        {
+          "speaker": "Sofia",
+          "text": "What feedback do you have on the updated billing drawer?"
+        }
+      ],
+      "correctOrder": [
+        "Sofia: What feedback do you have on the updated billing drawer?",
+        "Kenji: Despite the clean spacing, users might have trouble spotting the cancel link on mobile.",
+        "Sofia: Good eye, we might want to add a subtle divider above secondary actions."
+      ],
+      "explanation": "Invite critique -> pair praise with a user-centric observation -> agree on a lightweight fix."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s321-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 320,
+      "prompt": "[Review from Stage 320] Complete the QBR reflection: \"We ___ tested the mobile flow earlier, which would have prevented the activation dip.\"",
+      "targetSentence": "We could have tested the mobile flow earlier, which would have prevented the activation dip.",
+      "options": [
+        "might has",
+        "could had",
+        "will have",
+        "could have"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" identifies a realistic past alternative."
+    },
+    {
+      "id": "s321-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 279,
+      "prompt": "[Review from Stage 279] Choose the clearest way to explain an API workflow to non-technical designers.",
+      "targetSentence": "Think of the webhook as an instant courier that notifies our billing screen.",
+      "options": [
+        "Think of the webhook as an instant courier that notifies our billing screen.",
+        "Just read the raw JSON payload specification and memorize every status code.",
+        "Webhooks are asynchronous HTTP POST callbacks triggered by state mutations.",
+        "You do not need to understand how notifications arrive on the screen."
+      ],
+      "correctOption": "Think of the webhook as an instant courier that notifies our billing screen.",
+      "explanation": "Everyday analogies translate complex technical flows cleanly for non-engineering peers."
+    }
+  ],
+  "contentStatus": "authored"
+}

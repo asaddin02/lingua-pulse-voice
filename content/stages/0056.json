@@ -1,0 +1,306 @@
+{
+  "stageId": 56,
+  "stageNumber": 56,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Four Seasons & Favorite Months",
+  "focusTag": "weather_seasons",
+  "grammarFocus": "In spring / summer / autumn / winter",
+  "vocabTheme": "Temperature, snow, breeze, sunshine",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "In spring / summer / autumn / winter",
+    "grammarSummary": "Use the preposition \"in\" before every season and month (in spring, in summer, in autumn, in winter, in October) when talking about seasonal weather.",
+    "grammarFormula": "It is + weather adj / It's raining | Let's + base verb | in spring/summer/autumn/winter",
+    "grammarExamples": [
+      "Flowers bloom everywhere in spring when the air is mild.",
+      "We enjoy the cool evening breeze in autumn.",
+      "Deep snow covers the mountain roads in winter."
+    ],
+    "indonesianNote": "Selalu gunakan preposisi \"in\" (bukan \"on\" atau \"at\") sebelum nama musim dan bulan dalam bahasa Inggris: \"in spring\", \"in summer\", \"in autumn\", \"in winter\", dan \"in July\".",
+    "vocab": [
+      {
+        "word": "spring",
+        "pos": "noun",
+        "ipa": "/sprɪŋ/",
+        "meaningEn": "The mild season between winter and summer",
+        "glossId": "musim semi",
+        "example": "Many travelers visit Japan in spring for cherry blossoms."
+      },
+      {
+        "word": "summer",
+        "pos": "noun",
+        "ipa": "/ˈsʌmər/",
+        "meaningEn": "The warmest season of the year",
+        "glossId": "musim panas",
+        "example": "Days stay bright until late evening in summer."
+      },
+      {
+        "word": "autumn",
+        "pos": "noun",
+        "ipa": "/ˈɔːtəm/",
+        "meaningEn": "The cool season when leaves turn gold",
+        "glossId": "musim gugur",
+        "example": "We love walking through parks in autumn."
+      },
+      {
+        "word": "winter",
+        "pos": "noun",
+        "ipa": "/ˈwɪntər/",
+        "meaningEn": "The coldest season of the year",
+        "glossId": "musim dingin",
+        "example": "People wear thick coats and scarves in winter."
+      },
+      {
+        "word": "snow",
+        "pos": "noun",
+        "ipa": "/snoʊ/",
+        "meaningEn": "Soft white frozen flakes falling in winter",
+        "glossId": "salju",
+        "example": "Children build snowmen when fresh snow falls."
+      },
+      {
+        "word": "breeze",
+        "pos": "noun",
+        "ipa": "/briːz/",
+        "meaningEn": "A gentle, pleasant wind blowing softly",
+        "glossId": "angin sepoi-sepoi",
+        "example": "A cool sea breeze makes summer nights comfortable."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s56-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about spring weather.",
+      "targetSentence": "Fresh flowers open in spring every year.",
+      "wordTiles": [
+        "fresh",
+        "flowers",
+        "open",
+        "in",
+        "spring",
+        "every",
+        "year",
+        "on",
+        "at"
+      ],
+      "hint": "Use \"in\" before \"spring\".",
+      "explanation": "Seasons always take the preposition \"in\"."
+    },
+    {
+      "id": "s56-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about winter temperatures.",
+      "targetSentence": "Cold snow falls here in winter.",
+      "wordTiles": [
+        "cold",
+        "snow",
+        "falls",
+        "here",
+        "in",
+        "winter",
+        "on",
+        "summer"
+      ],
+      "hint": "End with \"in winter\".",
+      "explanation": "Use \"in winter\" to place an event in that season."
+    },
+    {
+      "id": "s56-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to describe autumn air.",
+      "targetSentence": "A cool breeze blows in autumn.",
+      "wordTiles": [
+        "a",
+        "cool",
+        "breeze",
+        "blows",
+        "in",
+        "autumn",
+        "at",
+        "snow"
+      ],
+      "hint": "Start with \"A cool breeze\".",
+      "explanation": "Combines seasonal vocabulary with \"in autumn\"."
+    },
+    {
+      "id": "s56-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"The sunshine feels very warm ___ summer.\"",
+      "targetSentence": "The sunshine feels very warm in summer.",
+      "options": [
+        "by",
+        "in",
+        "on",
+        "at"
+      ],
+      "correctOption": "in",
+      "explanation": "Use \"in\" before all four seasons."
+    },
+    {
+      "id": "s56-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My favorite season is ___ because the leaves turn red.\"",
+      "targetSentence": "My favorite season is autumn because the leaves turn red.",
+      "options": [
+        "temperature",
+        "breeze",
+        "summer",
+        "autumn"
+      ],
+      "correctOption": "autumn",
+      "explanation": "Leaves change color during \"autumn\" (also called \"fall\")."
+    },
+    {
+      "id": "s56-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the season preposition.",
+      "flawedSentence": "We usually visit the beach on summer.",
+      "targetSentence": "We usually visit the beach in summer.",
+      "options": [
+        "We usually visit the beach by summer.",
+        "We usually visit the beach to summer.",
+        "We usually visit the beach in summer.",
+        "We usually visit the beach at summer."
+      ],
+      "correctOption": "We usually visit the beach in summer.",
+      "explanation": "Replace \"on summer\" with \"in summer\"."
+    },
+    {
+      "id": "s56-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact seasonal description.",
+      "targetSentence": "Temperatures drop below zero in winter with heavy snow.",
+      "hint": "Listen for \"Temperatures\", \"winter\", and \"snow\".",
+      "explanation": "Describes winter weather using \"in winter\"."
+    },
+    {
+      "id": "s56-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with warm, clear emphasis.",
+      "targetSentence": "I love bright sunshine in spring and crisp air in autumn.",
+      "phoneticTip": "Stress \"sunshine\", \"spring\", \"crisp\", and \"autumn\".",
+      "explanation": "Contrasts two favorite seasons clearly."
+    },
+    {
+      "id": "s56-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Musim favorit saya adalah musim semi.",
+      "prompt": "Translate into English: \"Musim favorit saya adalah musim semi.\"",
+      "targetSentence": "My favorite season is spring.",
+      "options": [
+        "My favorite season is spring.",
+        "My favorite season is winter.",
+        "Her favorite month is July.",
+        "Our favorite park is sunny."
+      ],
+      "correctOption": "My favorite season is spring.",
+      "explanation": "\"Musim semi\" = \"spring\"."
+    },
+    {
+      "id": "s56-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"It is cold and snowy in December.\"",
+      "targetSentence": "Di bulan Desember cuacanya dingin dan bersalju.",
+      "options": [
+        "Di bulan Desember cuacanya dingin dan bersalju.",
+        "Musim gugur selalu cerah di kota ini.",
+        "Kami suka berenang saat musim panas.",
+        "Di bulan Juli anginnya sangat hangat."
+      ],
+      "correctOption": "Di bulan Desember cuacanya dingin dan bersalju.",
+      "explanation": "\"Cold and snowy\" = \"dingin dan bersalju\"."
+    },
+    {
+      "id": "s56-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each season or weather noun with its Indonesian meaning.",
+      "targetSentence": "Matched four seasons and seasonal words.",
+      "pairs": [
+        {
+          "left": "spring",
+          "right": "musim semi"
+        },
+        {
+          "left": "autumn",
+          "right": "musim gugur"
+        },
+        {
+          "left": "snow",
+          "right": "salju"
+        },
+        {
+          "left": "breeze",
+          "right": "angin sepoi-sepoi"
+        }
+      ],
+      "explanation": "Core vocabulary for the four seasons."
+    },
+    {
+      "id": "s56-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this conversation about favorite seasons in order.",
+      "targetSentence": "Nia: Which season do you like best? Ken: I love autumn because the cool breeze feels great. Nia: Nice, I prefer summer for the warm sunshine.",
+      "dialogueLines": [
+        {
+          "speaker": "Ken",
+          "text": "I love autumn because the cool breeze feels great."
+        },
+        {
+          "speaker": "Nia",
+          "text": "Nice, I prefer summer for the warm sunshine."
+        },
+        {
+          "speaker": "Nia",
+          "text": "Which season do you like best?"
+        }
+      ],
+      "correctOrder": [
+        "Nia: Which season do you like best?",
+        "Ken: I love autumn because the cool breeze feels great.",
+        "Nia: Nice, I prefer summer for the warm sunshine."
+      ],
+      "explanation": "Ask about favorite season -> give a reason -> share your own choice."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s56-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 55,
+      "prompt": "[Review from Stage 55] Complete: \"___ visit the art museum this afternoon.\"",
+      "targetSentence": "Let's visit the art museum this afternoon.",
+      "options": [
+        "Is",
+        "Let",
+        "Let's",
+        "We're"
+      ],
+      "correctOption": "Let's",
+      "explanation": "Reviews Stage 55 \"Let's\" + base verb for suggestions."
+    },
+    {
+      "id": "s56-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 8,
+      "prompt": "[Review from Stage 8] Complete: \"I live ___ 42 Oak Street.\"",
+      "targetSentence": "I live at 42 Oak Street.",
+      "options": [
+        "in",
+        "by",
+        "on",
+        "at"
+      ],
+      "correctOption": "at",
+      "explanation": "Reviews Stage 8 preposition \"at\" before a full street address."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,305 @@
+{
+  "stageId": 61,
+  "stageNumber": 61,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Parts of the Body",
+  "focusTag": "health_feelings",
+  "grammarFocus": "\"My [body part] hurts\" & have a + ache",
+  "vocabTheme": "Head, back, throat, stomach, knee",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"My [body part] hurts\" & have a + ache",
+    "grammarSummary": "Describe pain in two simple ways: \"My [body part] hurts\" (or plural \"hurt\") and \"I have a headache / stomachache / sore throat\".",
+    "grammarFormula": "My [body part] hurts / I have a [fever/headache] / I feel [adj] / Could you help me...?",
+    "grammarExamples": [
+      "My right knee hurts after the long run.",
+      "I have a bad headache and need to rest.",
+      "She has a sore throat from the cold wind."
+    ],
+    "indonesianNote": "Gunakan akhiran -s pada \"hurts\" untuk satu bagian tubuh (\"My back hurts\"), tetapi tanpa -s untuk bagian tubuh jamak (\"My knees hurt\"). Untuk keluhan umum, selalu pakai artikel \"a\": \"I have a headache\".",
+    "vocab": [
+      {
+        "word": "head",
+        "pos": "noun",
+        "ipa": "/hɛd/",
+        "meaningEn": "The top part of your body above your neck",
+        "glossId": "kepala",
+        "example": "My head hurts after staring at the bright screen."
+      },
+      {
+        "word": "back",
+        "pos": "noun",
+        "ipa": "/bæk/",
+        "meaningEn": "The rear part of your body from shoulders down",
+        "glossId": "punggung",
+        "example": "His lower back hurts from lifting heavy boxes."
+      },
+      {
+        "word": "throat",
+        "pos": "noun",
+        "ipa": "/θroʊt/",
+        "meaningEn": "The inside passage at the back of your mouth",
+        "glossId": "tenggorokan",
+        "example": "Warm honey tea helps soothe a sore throat."
+      },
+      {
+        "word": "stomach",
+        "pos": "noun",
+        "ipa": "/ˈstʌmək/",
+        "meaningEn": "The front middle part of your body for food",
+        "glossId": "perut",
+        "example": "My stomach hurts when I eat too quickly."
+      },
+      {
+        "word": "knee",
+        "pos": "noun",
+        "ipa": "/niː/",
+        "meaningEn": "The bending joint in the middle of your leg",
+        "glossId": "lutut",
+        "example": "She rested her sore knee with an ice pack."
+      },
+      {
+        "word": "headache",
+        "pos": "noun",
+        "ipa": "/ˈhɛdeɪk/",
+        "meaningEn": "A steady pain felt inside your head",
+        "glossId": "sakit kepala",
+        "example": "I have a mild headache today, so I'm resting."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s61-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say your knee is in pain.",
+      "targetSentence": "My left knee hurts after running.",
+      "wordTiles": [
+        "my",
+        "left",
+        "knee",
+        "hurts",
+        "after",
+        "running",
+        "hurt",
+        "have"
+      ],
+      "hint": "Singular \"knee\" takes \"hurts\".",
+      "explanation": "Use \"My [singular body part] hurts\" to describe pain."
+    },
+    {
+      "id": "s61-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a headache.",
+      "targetSentence": "I have a bad headache today.",
+      "wordTiles": [
+        "i",
+        "have",
+        "a",
+        "bad",
+        "headache",
+        "today",
+        "am",
+        "hurts"
+      ],
+      "hint": "Include \"a\" before \"bad headache\".",
+      "explanation": "Use \"have a\" before \"headache\", \"stomachache\", or \"sore throat\"."
+    },
+    {
+      "id": "s61-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to mention throat pain.",
+      "targetSentence": "She has a sore throat tonight.",
+      "wordTiles": [
+        "she",
+        "has",
+        "a",
+        "sore",
+        "throat",
+        "tonight",
+        "have",
+        "hurts"
+      ],
+      "hint": "Use \"has\" with \"She\".",
+      "explanation": "Third-person \"She\" takes \"has a sore throat\"."
+    },
+    {
+      "id": "s61-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My lower back ___ after sitting all day.\"",
+      "targetSentence": "My lower back hurts after sitting all day.",
+      "options": [
+        "hurt",
+        "hurting",
+        "hurts",
+        "is hurt"
+      ],
+      "correctOption": "hurts",
+      "explanation": "Singular \"My lower back\" requires \"hurts\"."
+    },
+    {
+      "id": "s61-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I ate too fast and now I have a ___.\"",
+      "targetSentence": "I ate too fast and now I have a stomachache.",
+      "options": [
+        "sore",
+        "hurts",
+        "knee",
+        "stomachache"
+      ],
+      "correctOption": "stomachache",
+      "explanation": "Pain in the stomach is called a \"stomachache\"."
+    },
+    {
+      "id": "s61-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the missing article.",
+      "flawedSentence": "He has terrible headache this afternoon.",
+      "targetSentence": "He has a terrible headache this afternoon.",
+      "options": [
+        "He is a terrible headache this afternoon.",
+        "He has a terrible headache this afternoon.",
+        "He have a terrible headache this afternoon.",
+        "He has an terrible headache this afternoon."
+      ],
+      "correctOption": "He has a terrible headache this afternoon.",
+      "explanation": "Always include \"a\" before \"headache\" (\"has a terrible headache\")."
+    },
+    {
+      "id": "s61-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact symptom sentence.",
+      "targetSentence": "My stomach hurts, so I need warm water.",
+      "hint": "Listen for \"stomach hurts\" and \"warm water\".",
+      "explanation": "Clear way to explain a stomach ache."
+    },
+    {
+      "id": "s61-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this clinic line aloud with clear pronunciation of \"knee\" and \"throat\".",
+      "targetSentence": "Doctor, my right knee hurts and I have a sore throat.",
+      "phoneticTip": "Keep the \"k\" silent in \"knee\" (/niː/) and place your tongue between your teeth for \"throat\" (/θroʊt/).",
+      "explanation": "Practices silent \"k\" and voiceless /θ/ in health words."
+    },
+    {
+      "id": "s61-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Punggung saya sakit hari ini.",
+      "prompt": "Translate into English: \"Punggung saya sakit hari ini.\"",
+      "targetSentence": "My back hurts today.",
+      "options": [
+        "My head is cold today.",
+        "I have a fever tonight.",
+        "My back hurts today.",
+        "Her knee feels strong today."
+      ],
+      "correctOption": "My back hurts today.",
+      "explanation": "\"Punggung saya sakit\" = \"My back hurts\"."
+    },
+    {
+      "id": "s61-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I have a mild headache and a cough.\"",
+      "targetSentence": "Saya mengalami sakit kepala ringan dan batuk.",
+      "options": [
+        "Lutut kiri saya membaik setelah istirahat.",
+        "Kami pergi ke apotek dekat taman kota.",
+        "Dia merasa lapar karena belum sarapan.",
+        "Saya mengalami sakit kepala ringan dan batuk."
+      ],
+      "correctOption": "Saya mengalami sakit kepala ringan dan batuk.",
+      "explanation": "\"Mild headache\" = \"sakit kepala ringan\"; \"cough\" = \"batuk\"."
+    },
+    {
+      "id": "s61-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each body part with its Indonesian meaning.",
+      "targetSentence": "Matched four parts of the body.",
+      "pairs": [
+        {
+          "left": "head",
+          "right": "kepala"
+        },
+        {
+          "left": "back",
+          "right": "punggung"
+        },
+        {
+          "left": "throat",
+          "right": "tenggorokan"
+        },
+        {
+          "left": "knee",
+          "right": "lutut"
+        }
+      ],
+      "explanation": "Core body-part vocabulary for describing pain."
+    },
+    {
+      "id": "s61-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short clinic visit in natural order.",
+      "targetSentence": "Nurse: Hello, how can I help you today? Patient: Hi, I have a sore throat and a headache. Nurse: Drink warm tea and rest your voice today.",
+      "dialogueLines": [
+        {
+          "speaker": "Patient",
+          "text": "Hi, I have a sore throat and a headache."
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Drink warm tea and rest your voice today."
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Hello, how can I help you today?"
+        }
+      ],
+      "correctOrder": [
+        "Nurse: Hello, how can I help you today?",
+        "Patient: Hi, I have a sore throat and a headache.",
+        "Nurse: Drink warm tea and rest your voice today."
+      ],
+      "explanation": "Greeting -> describe symptoms -> nurse gives advice."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s61-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 60,
+      "prompt": "[Review from Stage 60] Complete: \"___ I have a paper receipt, please?\"",
+      "targetSentence": "Could I have a paper receipt, please?",
+      "options": [
+        "Could",
+        "Are",
+        "Am",
+        "Does"
+      ],
+      "correctOption": "Could",
+      "explanation": "Reviews Stage 60 polite request \"Could I have...\"."
+    },
+    {
+      "id": "s61-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 3,
+      "prompt": "[Review from Stage 3] Complete: \"Could you ___ your last name for the clinic form?\"",
+      "targetSentence": "Could you spell your last name for the clinic form?",
+      "options": [
+        "spelled",
+        "spells",
+        "spelling",
+        "spell"
+      ],
+      "correctOption": "spell",
+      "explanation": "Reviews Stage 3 \"spell\" in base form after \"Could you\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

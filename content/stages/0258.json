@@ -1,0 +1,272 @@
+{
+  "stageId": 258,
+  "stageNumber": 258,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Pronouncing Tech & SaaS Jargon Clearly",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Multi-syllable stress (infrastructure, schema)",
+  "vocabTheme": "Deployment, migration, telemetry, webhook",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Multi-syllable stress (infrastructure, schema)",
+    "grammarSummary": "Long SaaS and DevOps terms lose clarity when every syllable gets equal weight. Place sharp primary stress on the anchor syllable: IN-fra-struc-ture, SKEE-ma (/ˈskiːmə/), de-PLOY-ment, mi-GRA-tion, and te-LEM-e-try, reducing unstressed vowels to a relaxed schwa.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Say SKEE-ma (/ˈskiːmə/) with a hard /k/ sound, never \"shee-ma\".",
+      "Stress the second syllable in te-LEM-e-try (/təˈlɛmətri/) and de-PLOY-ment (/dɪˈplɔɪmənt/).",
+      "Stress the first syllable in IN-fra-struc-ture (/ˈɪnfrəstrʌktʃər/) and WEB-hook (/ˈwɛbhʊk/)."
+    ],
+    "indonesianNote": "Kata teknis panjang dalam bahasa Inggris memiliki satu suku kata yang sangat dominan. Perhatikan khususnya \"schema\" (/ˈskiːmə/, berbunyi \"ski-ma\") dan \"telemetry\" (tekanan di \"LEM\"), bukan datar di semua suku kata.",
+    "vocab": [
+      {
+        "word": "deployment",
+        "pos": "noun",
+        "ipa": "/dɪˈplɔɪmənt/",
+        "meaningEn": "The process of releasing tested software to live servers",
+        "glossId": "penerapan rilis produksi",
+        "example": "Our Friday deployment finished in six minutes with zero errors."
+      },
+      {
+        "word": "migration",
+        "pos": "noun",
+        "ipa": "/maɪˈɡreɪʃən/",
+        "meaningEn": "Moving data or workloads from one system or schema to another",
+        "glossId": "migrasi data sistem",
+        "example": "The database migration ran overnight without locking user tables."
+      },
+      {
+        "word": "telemetry",
+        "pos": "noun",
+        "ipa": "/təˈlɛmətri/",
+        "meaningEn": "Automated collection of runtime logs, traces, and metrics",
+        "glossId": "telemetri pemantauan",
+        "example": "Rich telemetry helped us pinpoint the slow checkout endpoint immediately."
+      },
+      {
+        "word": "webhook",
+        "pos": "noun",
+        "ipa": "/ˈwɛbhʊk/",
+        "meaningEn": "An automated HTTP callback triggered when an event occurs",
+        "glossId": "panggilan balik otomatis",
+        "example": "Stripe sends a webhook whenever a subscription renewal succeeds."
+      },
+      {
+        "word": "schema",
+        "pos": "noun",
+        "ipa": "/ˈskiːmə/",
+        "meaningEn": "The formal blueprint defining database tables and field types",
+        "glossId": "skema basis data",
+        "example": "Every engineer reviews schema changes before running a migration."
+      },
+      {
+        "word": "infrastructure",
+        "pos": "noun",
+        "ipa": "/ˈɪnfrəstrʌktʃər/",
+        "meaningEn": "The underlying servers, networks, and cloud resources running apps",
+        "glossId": "infrastruktur komputasi",
+        "example": "Defining infrastructure as code makes staging match production reliably."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s258-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, keeping primary stress on IN-fra-struc-ture and de-PLOY-ment.",
+      "targetSentence": "Our cloud infrastructure handled the blue-green deployment very smoothly ↘.",
+      "phoneticTip": "Stress IN-fra-struc-ture and de-PLOY-ment; keep /v/ voiced in \"very\".",
+      "explanation": "Strong primary stress makes multi-syllable DevOps terms crisp on international calls."
+    },
+    {
+      "id": "s258-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice the hard /sk/ sound in schema (/ˈskiːmə/) and clear rhythm.",
+      "targetSentence": "We verified the updated schema right before triggering the full migration ↘.",
+      "phoneticTip": "Pronounce schema as /ˈskiːmə/ (like \"ski\" + \"ma\") and stress mi-GRA-tion.",
+      "explanation": "Hard /sk/ in \"schema\" is a classic pronunciation marker for senior engineers."
+    },
+    {
+      "id": "s258-ex03",
+      "type": "speak_phrase",
+      "prompt": "Deliver this observability sentence with clean stress on te-LEM-e-try.",
+      "targetSentence": "Live telemetry shows our billing webhook worked without a single retry ↘.",
+      "phoneticTip": "Stress te-LEM-e-try (/təˈlɛmətri/) and WEB-hook; say worked as one syllable /wɜːrkt/.",
+      "explanation": "Reducing the first syllable of \"telemetry\" to schwa /tə/ creates natural English rhythm."
+    },
+    {
+      "id": "s258-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this SaaS release check aloud with clear syllable contrast.",
+      "targetSentence": "I think three partner webhooks failed right after the schema rollover ↘.",
+      "phoneticTip": "Keep /θ/ crisp in \"think\" and \"three\", and stress SKEE-ma.",
+      "explanation": "Clean consonant onset keeps incident summaries intelligible over compressed audio."
+    },
+    {
+      "id": "s258-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice downward ending pitch on this deployment readiness statement.",
+      "targetSentence": "Let's save a full backup snapshot before we leave the staging console ↘.",
+      "phoneticTip": "Voice the final /v/ in \"save\" and \"leave\"; keep /ʊ/ relaxed in \"full\".",
+      "explanation": "Distinct /v/ and /ʊ/ vowels prevent \"save/safe\" and \"full/fool\" slips."
+    },
+    {
+      "id": "s258-ex06",
+      "type": "speak_phrase",
+      "prompt": "Ask this architecture check-in with polite rising intonation at the end.",
+      "targetSentence": "Can you share the telemetry dashboard link right before the sync starts ↗?",
+      "phoneticTip": "Keep /ʃ/ smooth in \"share\" and rise gently on \"starts\".",
+      "explanation": "Rising pitch frames operational requests warmly rather than abruptly."
+    },
+    {
+      "id": "s258-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/v/ vs /f/ — key for save/verify vs safe/fail).",
+      "targetSentence": "save",
+      "options": [
+        "save",
+        "safe"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Feel vocal cord vibration and a slightly longer vowel before final /v/ in \"save\".",
+      "explanation": "Voiced final /v/ lengthens the vowel in \"save\" compared to voiceless /f/ in \"safe\"."
+    },
+    {
+      "id": "s258-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/t/ vs /ɪd/ past endings).",
+      "targetSentence": "worked",
+      "options": [
+        "wanted",
+        "worked"
+      ],
+      "correctOption": "worked",
+      "minimalPair": {
+        "targetWord": "worked",
+        "contrastWord": "wanted",
+        "targetIpa": "/wɜːrkt/",
+        "contrastIpa": "/ˈwɑːntɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "\"Worked\" has one syllable ending in /kt/, whereas \"wanted\" adds an extra /ɪd/ syllable.",
+      "explanation": "Only verbs ending in /t/ or /d/ add an extra syllable for -ed."
+    },
+    {
+      "id": "s258-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type this cloud migration update accurately.",
+      "targetSentence": "Our telemetry confirms the schema migration worked cleanly with zero downtime.",
+      "hint": "Check the spelling of \"telemetry\", \"schema\", and \"migration\".",
+      "explanation": "Reinforces listening comprehension of high-frequency SaaS infrastructure terms."
+    },
+    {
+      "id": "s258-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type this webhook troubleshooting sentence.",
+      "targetSentence": "Please check the webhook payload and stress-test the infrastructure before Friday.",
+      "hint": "Listen for \"webhook payload\" and \"infrastructure\".",
+      "explanation": "Builds fast spelling and phonetic mapping for DevOps standups."
+    },
+    {
+      "id": "s258-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pre-deployment readiness check between two SREs.",
+      "targetSentence": "Nadia: Did the dry-run schema migration pass on our staging infrastructure? Reza: Yes, it worked in under ninety seconds, and telemetry looks completely green. Nadia: Awesome—let's kick off the live deployment right after lunch.",
+      "dialogueLines": [
+        {
+          "speaker": "Reza",
+          "text": "Yes, it worked in under ninety seconds, and telemetry looks completely green."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Awesome—let's kick off the live deployment right after lunch."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Did the dry-run schema migration pass on our staging infrastructure?"
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Did the dry-run schema migration pass on our staging infrastructure?",
+        "Reza: Yes, it worked in under ninety seconds, and telemetry looks completely green.",
+        "Nadia: Awesome—let's kick off the live deployment right after lunch."
+      ],
+      "explanation": "Readiness check -> telemetry confirmation -> go-live decision."
+    },
+    {
+      "id": "s258-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this webhook debugging dialogue in natural order.",
+      "targetSentence": "Lucas: Why are invoice webhooks timing out on the European cluster? Yuki: Telemetry shows a slow schema lookup right after the morning deployment. Lucas: Good find—let's roll back that query and share the fix in Slack.",
+      "dialogueLines": [
+        {
+          "speaker": "Lucas",
+          "text": "Good find—let's roll back that query and share the fix in Slack."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Why are invoice webhooks timing out on the European cluster?"
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Telemetry shows a slow schema lookup right after the morning deployment."
+        }
+      ],
+      "correctOrder": [
+        "Lucas: Why are invoice webhooks timing out on the European cluster?",
+        "Yuki: Telemetry shows a slow schema lookup right after the morning deployment.",
+        "Lucas: Good find—let's roll back that query and share the fix in Slack."
+      ],
+      "explanation": "Symptom -> telemetry evidence -> rollback action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s258-rev1",
+      "type": "minimal_pair_listening",
+      "isReview": true,
+      "reviewFromStage": 253,
+      "prompt": "[Review from Stage 253] Listen and choose the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "share",
+      "options": [
+        "share",
+        "chair"
+      ],
+      "correctOption": "share",
+      "minimalPair": {
+        "targetWord": "share",
+        "contrastWord": "chair",
+        "targetIpa": "/ʃɛər/",
+        "contrastIpa": "/tʃɛər/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Let air flow smoothly for /ʃ/ in \"share\".",
+      "explanation": "Reviews Stage 253 /ʃ/ vs /tʃ/ distinction."
+    },
+    {
+      "id": "s258-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 257,
+      "prompt": "[Review from Stage 257] Complete the ownership statement: \"I ___ shared the draft earlier to get alignment.\"",
+      "targetSentence": "I could have shared the draft earlier to get alignment.",
+      "options": [
+        "could had",
+        "could have",
+        "might sharing",
+        "must has"
+      ],
+      "correctOption": "could have",
+      "explanation": "Reviews Stage 257 constructive ownership after tough feedback."
+    }
+  ],
+  "contentStatus": "authored"
+}

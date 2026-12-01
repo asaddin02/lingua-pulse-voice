@@ -1,0 +1,322 @@
+{
+  "stageId": 419,
+  "stageNumber": 419,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Mock Boardroom Crisis & Pivot Vote",
+  "focusTag": "executive_c1",
+  "grammarFocus": "High-stakes persuasion & consensus",
+  "vocabTheme": "Runway, restructuring, approval",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Mock Boardroom Crisis & Pivot Vote",
+    "grammarSummary": "Winning a high-stakes boardroom pivot vote requires unifying anxious directors around clear runway math, transparent restructuring milestones, and decisive C1 persuasion—combining negative inversion, inverted conditionals, and mandative subjunctive motions.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were the board to defer this restructuring vote until Q2, our cash runway would narrow below nine months.",
+      "Not only does the proposed pivot preserve twenty-four months of runway, it also concentrates capital on our highest-margin segment.",
+      "It is imperative that the board approve the bridge facility alongside quarterly governance checkpoints."
+    ],
+    "indonesianNote": "Saat meminta persetujuan dewan komisaris dalam rapat pemungutan suara pivot atau restrukturisasi krisis, sajikan perhitungan runway secara transparan dengan kalimat kondisional terbalik dan usulan tata kelola yang jelas.",
+    "vocab": [
+      {
+        "word": "runway",
+        "pos": "noun",
+        "ipa": "/ˈrʌnweɪ/",
+        "meaningEn": "Months a company can operate before cash reserves run out",
+        "glossId": "napas kas operasional",
+        "example": "Cutting non-essential leases extended our operating runway to twenty-two months."
+      },
+      {
+        "word": "restructuring",
+        "pos": "noun",
+        "ipa": "/ˌriːˈstrʌktʃərɪŋ/",
+        "meaningEn": "A formal reorganization of teams, debt, or operations to restore health",
+        "glossId": "restrukturisasi organisasi",
+        "example": "The board approved a phased restructuring to protect core engineering capacity."
+      },
+      {
+        "word": "consensus",
+        "pos": "noun",
+        "ipa": "/kənˈsɛnsəs/",
+        "meaningEn": "Broad, unified agreement reached after thorough boardroom debate",
+        "glossId": "konsensus bulat",
+        "example": "Clear downside modeling built consensus among both early and late investors."
+      },
+      {
+        "word": "bridge facility",
+        "pos": "noun",
+        "ipa": "/brɪdʒ fəˈsɪləti/",
+        "meaningEn": "Short-term financing securing liquidity until a major milestone or round",
+        "glossId": "fasilitas dana talangan",
+        "example": "Our lead investors offered a bridge facility tied to Q3 enterprise conversion."
+      },
+      {
+        "word": "fiduciary",
+        "pos": "adjective",
+        "ipa": "/fɪˈduːʃiɛri/",
+        "meaningEn": "Legally bound to act in the best financial interest of stakeholders",
+        "glossId": "kewajiban fidusia",
+        "example": "Every director weighed the pivot vote through their fiduciary duty to shareholders."
+      },
+      {
+        "word": "motion",
+        "pos": "noun",
+        "ipa": "/ˈmoʊʃən/",
+        "meaningEn": "A formal proposal placed before a board for an official vote",
+        "glossId": "mosi keputusan rapat",
+        "example": "The chair called for a formal motion to ratify the revised annual budget."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s419-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame the urgency of the boardroom pivot vote.",
+      "targetSentence": "Were we to postpone this pivot vote, cash runway would shrink dangerously.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "postpone",
+        "this",
+        "pivot",
+        "vote",
+        "cash",
+        "runway",
+        "would",
+        "shrink",
+        "dangerously",
+        "postponing",
+        "was"
+      ],
+      "hint": "Start with inverted conditional 'Were we to postpone'.",
+      "explanation": "Frames inaction objectively without resorting to panic."
+    },
+    {
+      "id": "s419-ex02",
+      "type": "word_bank",
+      "prompt": "Build a formal board motion using the mandative subjunctive.",
+      "targetSentence": "It is imperative that the board ratify this restructuring motion today.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "the",
+        "board",
+        "ratify",
+        "this",
+        "restructuring",
+        "motion",
+        "today",
+        "ratifies",
+        "ratified"
+      ],
+      "hint": "Use bare infinitive 'ratify' after 'imperative that'.",
+      "explanation": "Mandative subjunctive matches formal board-resolution register."
+    },
+    {
+      "id": "s419-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to highlight the dual advantage of the proposed pivot.",
+      "targetSentence": "Not only does this pivot extend runway, it also protects enterprise clients.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "this",
+        "pivot",
+        "extend",
+        "runway",
+        "it",
+        "also",
+        "protects",
+        "enterprise",
+        "clients",
+        "extends",
+        "do"
+      ],
+      "hint": "Invert 'does' before 'this pivot' and keep 'extend' in base form.",
+      "explanation": "Reassures directors that cost discipline will not harm core accounts."
+    },
+    {
+      "id": "s419-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional bridge-financing offer: \"Our lead fund will unlock the bridge facility ___ that the board approves the revised operating budget.\"",
+      "targetSentence": "Our lead fund will unlock the bridge facility provided that the board approves the revised operating budget.",
+      "options": [
+        "rarely",
+        "albeit",
+        "seldom",
+        "provided"
+      ],
+      "correctOption": "provided",
+      "explanation": "'Provided that' ties liquidity directly to formal board governance."
+    },
+    {
+      "id": "s419-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the boardroom reflection: \"Seldom ___ a divided board reach unanimous consensus without transparent downside scenarios.\"",
+      "targetSentence": "Seldom does a divided board reach unanimous consensus without transparent downside scenarios.",
+      "options": [
+        "do",
+        "are",
+        "does",
+        "have"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular 'a divided board' takes inverted 'does' + base verb 'reach'."
+    },
+    {
+      "id": "s419-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the subjunctive error in this fiduciary resolution.",
+      "flawedSentence": "It is essential that management reports weekly liquidity metrics to the audit chair.",
+      "targetSentence": "It is essential that management report weekly liquidity metrics to the audit chair.",
+      "options": [
+        "It is essential that management report weekly liquidity metrics to the audit chair.",
+        "It is essential that management reporting weekly liquidity metrics to the audit chair.",
+        "It is essential that management reported weekly liquidity metrics to the audit chair.",
+        "It is essential that management to report weekly liquidity metrics to the audit chair."
+      ],
+      "correctOption": "It is essential that management report weekly liquidity metrics to the audit chair.",
+      "explanation": "Formal governance mandates use bare infinitive 'report' after 'essential that'."
+    },
+    {
+      "id": "s419-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact boardroom counterfactual.",
+      "targetSentence": "Had we ignored early churn warnings, this pivot vote would have come far too late.",
+      "hint": "Listen for 'Had we ignored' and 'far too late'.",
+      "explanation": "Inverted third conditional frames proactive timing as fiduciary stewardship."
+    },
+    {
+      "id": "s419-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this pre-vote consensus call aloud with steady boardroom authority.",
+      "targetSentence": "Rarely has our board faced a tougher choice, yet provided that we act with unity today, this company emerges stronger.",
+      "phoneticTip": "Pause cleanly before 'yet provided that' and drop your pitch decisively on 'stronger'.",
+      "explanation": "Combines negative inversion and conditional framing to rally a board vote."
+    },
+    {
+      "id": "s419-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar dewan komisaris menyetujui mosi restrukturisasi ini demi menjaga napas kas.",
+      "prompt": "Translate into formal boardroom English: \"Sangat penting agar dewan komisaris menyetujui mosi restrukturisasi ini demi menjaga napas kas.\"",
+      "targetSentence": "It is imperative that the board approve this restructuring motion to preserve cash runway.",
+      "options": [
+        "Seldom does the board approve cash runway during a calm quarter.",
+        "It is imperative that the board approve this restructuring motion to preserve cash runway.",
+        "It is imperative that the board approves this restructuring motion next quarter.",
+        "Had the board approved this motion, cash runway shrinks immediately."
+      ],
+      "correctOption": "It is imperative that the board approve this restructuring motion to preserve cash runway.",
+      "explanation": "Pairs mandative subjunctive 'approve' with 'restructuring motion' and 'cash runway'."
+    },
+    {
+      "id": "s419-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Transparent downside modeling helped the board reach unanimous consensus on the pivot.\"",
+      "targetSentence": "Pemodelan risiko penurunan yang transparan membantu dewan mencapai konsensus bulat atas keputusan pivot.",
+      "options": [
+        "Pemodelan risiko penurunan yang transparan membantu dewan mencapai konsensus bulat atas keputusan pivot.",
+        "Keputusan pivot ditunda hingga kuartal berikutnya karena dewan gagal bersepakat.",
+        "Dewan menolak pemodelan risiko karena ingin segera mengambil keputusan tanpa rapat.",
+        "Konsensus bulat hanya tercapai jika seluruh angka risiko penurunan disembunyikan."
+      ],
+      "correctOption": "Pemodelan risiko penurunan yang transparan membantu dewan mencapai konsensus bulat atas keputusan pivot.",
+      "explanation": "Menerjemahkan 'downside modeling' dan 'unanimous consensus' secara profesional."
+    },
+    {
+      "id": "s419-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each boardroom-vote term with its Indonesian gloss.",
+      "targetSentence": "Matched four boardroom crisis-vote terms.",
+      "pairs": [
+        {
+          "left": "runway",
+          "right": "napas kas operasional"
+        },
+        {
+          "left": "restructuring",
+          "right": "restrukturisasi organisasi"
+        },
+        {
+          "left": "bridge facility",
+          "right": "fasilitas dana talangan"
+        },
+        {
+          "left": "motion",
+          "right": "mosi keputusan rapat"
+        }
+      ],
+      "explanation": "Core governance and board-resolution vocabulary."
+    },
+    {
+      "id": "s419-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this boardroom pivot-vote sequence in logical order.",
+      "targetSentence": "Director: Before I back this motion, confirm how many months of runway the restructuring unlocks. CFO: It extends runway from eleven to twenty-three months without touching core enterprise support. Director: That satisfies my fiduciary concern—I second the motion to approve the pivot.",
+      "dialogueLines": [
+        {
+          "speaker": "Director",
+          "text": "That satisfies my fiduciary concern—I second the motion to approve the pivot."
+        },
+        {
+          "speaker": "Director",
+          "text": "Before I back this motion, confirm how many months of runway the restructuring unlocks."
+        },
+        {
+          "speaker": "CFO",
+          "text": "It extends runway from eleven to twenty-three months without touching core enterprise support."
+        }
+      ],
+      "correctOrder": [
+        "Director: Before I back this motion, confirm how many months of runway the restructuring unlocks.",
+        "CFO: It extends runway from eleven to twenty-three months without touching core enterprise support.",
+        "Director: That satisfies my fiduciary concern—I second the motion to approve the pivot."
+      ],
+      "explanation": "Fiduciary verification -> quantified runway gain -> seconding the board motion."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s419-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 417,
+      "prompt": "[Review from Stage 417] Choose the turnaround noun: \"The board respected management's candid ___ of why enterprise churn rose.\"",
+      "targetSentence": "The board respected management's candid diagnosis of why enterprise churn rose.",
+      "options": [
+        "royalty",
+        "uptalk",
+        "addendum",
+        "diagnosis"
+      ],
+      "correctOption": "diagnosis",
+      "explanation": "Reviews 'diagnosis' from Stage 417."
+    },
+    {
+      "id": "s419-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 418,
+      "prompt": "[Review from Stage 418] Choose the vocal-delivery term: \"Eliminating ___ makes every boardroom recommendation sound decisive.\"",
+      "targetSentence": "Eliminating uptalk makes every boardroom recommendation sound decisive.",
+      "options": [
+        "cohort",
+        "leverage",
+        "uptalk",
+        "runway"
+      ],
+      "correctOption": "uptalk",
+      "explanation": "Reviews 'uptalk' from Stage 418."
+    }
+  ],
+  "contentStatus": "authored"
+}

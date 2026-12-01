@@ -1,0 +1,321 @@
+{
+  "stageId": 267,
+  "stageNumber": 267,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Saying No to Unrealistic Deadlines",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Polite refusal + constructive alternatives",
+  "vocabTheme": "Capacity, phased rollout, MVP",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Polite refusal + constructive alternatives",
+    "grammarSummary": "Pushing back on an impossible deadline works best when you pair a clear capacity boundary with a realistic alternative like an MVP or phased rollout. Use \"What matters most is...\", \"We might want to...\", and \"Despite + -ing\" to sound solution-oriented rather than obstructive.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite wanting to hit June 1st, our current capacity only supports a phased rollout.",
+      "We might want to ship the core MVP on Friday and follow up with bulk imports in phase two.",
+      "What matters most is delivering a reliable payment flow without burning out the squad."
+    ],
+    "indonesianNote": "Menolak tenggat yang tidak realistis di kantor global sebaiknya selalu disertai alternatif solusi (seperti merilis MVP dulu atau phased rollout). Alih-alih bilang \"That's impossible\", tawarkan opsi bertahap yang tetap menjawab kebutuhan bisnis.",
+    "vocab": [
+      {
+        "word": "capacity",
+        "pos": "noun",
+        "ipa": "/kəˈpæsəti/",
+        "meaningEn": "The maximum volume of work a team can deliver sustainably",
+        "glossId": "daya tampung kerja tim",
+        "example": "With two engineers on leave, our sprint capacity dropped by thirty percent."
+      },
+      {
+        "word": "phased rollout",
+        "pos": "noun",
+        "ipa": "/feɪzd ˈroʊlaʊt/",
+        "meaningEn": "Launching a product in planned stages rather than all at once",
+        "glossId": "peluncuran bertahap",
+        "example": "A phased rollout lets us validate stability with ten percent of users first."
+      },
+      {
+        "word": "MVP",
+        "pos": "noun",
+        "ipa": "/ˌɛmviːˈpiː/",
+        "meaningEn": "Minimum Viable Product containing only essential launch features",
+        "glossId": "produk layak minimum",
+        "example": "Shipping a focused MVP let sales demo the workflow two weeks early."
+      },
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Severe exhaustion caused by sustained unrealistic workloads",
+        "glossId": "kelelahan kerja berat",
+        "example": "Honest timeline pushback protects the team from weekend burnout."
+      },
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "A major scheduled checkpoint marking key project progress",
+        "glossId": "tonggak pencapaian utama",
+        "example": "Our first beta milestone lands on May 15th."
+      },
+      {
+        "word": "feasible",
+        "pos": "adjective",
+        "ipa": "/ˈfiːzəbəl/",
+        "meaningEn": "Practical and realistically achievable with current resources",
+        "glossId": "layak dan realistis dicapai",
+        "example": "A full redesign is not feasible in ten days, but a navigation refresh is."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s267-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to propose a staged launch instead of a rushed deadline.",
+      "targetSentence": "We might want to propose a phased rollout starting with the MVP.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "propose",
+        "a",
+        "phased",
+        "rollout",
+        "starting",
+        "with",
+        "the",
+        "mvp",
+        "proposed",
+        "must"
+      ],
+      "hint": "Start with \"We might want to propose\".",
+      "explanation": "Offering a phased rollout turns a flat refusal into a credible delivery strategy."
+    },
+    {
+      "id": "s267-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that anchors your pushback on quality and reliability.",
+      "targetSentence": "What matters most is shipping a stable MVP without risking burnout.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "shipping",
+        "a",
+        "stable",
+        "mvp",
+        "without",
+        "risking",
+        "burnout",
+        "shipped",
+        "which"
+      ],
+      "hint": "Use \"What matters most is\" + gerund.",
+      "explanation": "Aligning around stability makes timeline realism persuasive to leadership."
+    },
+    {
+      "id": "s267-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to decline an aggressive date while showing commitment.",
+      "targetSentence": "Despite wanting to hit Friday, a full launch is not feasible.",
+      "wordTiles": [
+        "despite",
+        "wanting",
+        "to",
+        "hit",
+        "friday",
+        "a",
+        "full",
+        "launch",
+        "is",
+        "not",
+        "feasible",
+        "wanted",
+        "although"
+      ],
+      "hint": "Begin with \"Despite wanting to hit Friday\".",
+      "explanation": "Acknowledging shared urgency before stating what is feasible softens the refusal."
+    },
+    {
+      "id": "s267-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the honest risk assessment: \"Rushing QA to meet Monday ___ introduced severe billing defects.\"",
+      "targetSentence": "Rushing QA to meet Monday could have introduced severe billing defects.",
+      "options": [
+        "must had",
+        "could have",
+        "might introducing",
+        "could has"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" illustrates concrete quality risks objectively."
+    },
+    {
+      "id": "s267-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right phrase: \"___ having full capacity next week, we still need ten days for security audits.\"",
+      "targetSentence": "In spite of having full capacity next week, we still need ten days for security audits.",
+      "options": [
+        "Despite of",
+        "Whereas",
+        "In spite of",
+        "Although"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + gerund\" frames external audit lead times clearly."
+    },
+    {
+      "id": "s267-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the polite preference error.",
+      "flawedSentence": "I would rather we committed to a feasible milestone than miss an aggressive one.",
+      "targetSentence": "I would rather we committed to a feasible milestone than missed an aggressive one.",
+      "options": [
+        "I would rather we committed to a feasible milestone than missed an aggressive one.",
+        "I would rather we committing to a feasible milestone than missing an aggressive one.",
+        "I would rather we commit to a feasible milestone than missed an aggressive one.",
+        "I would rather we to commit to a feasible milestone than miss an aggressive one."
+      ],
+      "correctOption": "I would rather we committed to a feasible milestone than missed an aggressive one.",
+      "explanation": "Keep both verbs parallel in past simple after \"would rather we\": \"committed ... than missed\"."
+    },
+    {
+      "id": "s267-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this constructive deadline counter-proposal.",
+      "targetSentence": "Given our current capacity, we can deliver phase one on Friday and phase two next Wednesday.",
+      "hint": "Listen for \"Given our current capacity\" and \"phase one\".",
+      "explanation": "Pairing a boundary with exact phased dates builds executive trust."
+    },
+    {
+      "id": "s267-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this firm, diplomatic pushback aloud with steady composure.",
+      "targetSentence": "If we had cut testing to meet Tuesday, we would have risked a costly production outage.",
+      "phoneticTip": "Stress \"cut testing\" and \"costly\" calmly, without raising your volume.",
+      "explanation": "Explaining the business downside of rushing reinforces why your estimate protects the company."
+    },
+    {
+      "id": "s267-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun kami ingin mengejar target Jumat, peluncuran penuh tidak realistis dengan daya tampung tim saat ini.",
+      "prompt": "Translate into English: \"Meskipun kami ingin mengejar target Jumat, peluncuran penuh tidak realistis dengan daya tampung tim saat ini.\"",
+      "targetSentence": "Despite wanting to hit Friday's target, a full launch is not feasible with our current capacity.",
+      "options": [
+        "Because we hit Friday's target already, our team has extra capacity this week.",
+        "What matters most is hiding our capacity limits until Friday evening.",
+        "Despite wanting to hit Friday's target, a full launch is not feasible with our current capacity.",
+        "We must force a full launch by Friday even if burnout happens."
+      ],
+      "correctOption": "Despite wanting to hit Friday's target, a full launch is not feasible with our current capacity.",
+      "explanation": "\"Tidak realistis\" = \"not feasible\", dan \"daya tampung tim\" = \"current capacity\"."
+    },
+    {
+      "id": "s267-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to ship a focused MVP by May 10th and roll out analytics in phase two.\"",
+      "targetSentence": "Sebaiknya kita rilis produk layak minimum yang fokus pada 10 Mei dan luncurkan analitik pada tahap kedua.",
+      "options": [
+        "Sebaiknya kita rilis produk layak minimum yang fokus pada 10 Mei dan luncurkan analitik pada tahap kedua.",
+        "Kita akan menunda seluruh produk sampai fitur analitik selesai bulan depan.",
+        "Kita tidak memerlukan analitik sama sekali setelah tahap pertama selesai.",
+        "Produk layak minimum dan analitik sudah diluncurkan bersamaan sejak 10 Mei lalu."
+      ],
+      "correctOption": "Sebaiknya kita rilis produk layak minimum yang fokus pada 10 Mei dan luncurkan analitik pada tahap kedua.",
+      "explanation": "Menawarkan rilis MVP lalu tahap kedua adalah pola komunikasi negosiasi tenggat yang efektif."
+    },
+    {
+      "id": "s267-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each timeline-negotiation term with its Indonesian meaning.",
+      "targetSentence": "Matched four deadline-negotiation terms.",
+      "pairs": [
+        {
+          "left": "capacity",
+          "right": "daya tampung kerja tim"
+        },
+        {
+          "left": "phased rollout",
+          "right": "peluncuran bertahap"
+        },
+        {
+          "left": "feasible",
+          "right": "layak dan realistis dicapai"
+        },
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian utama"
+        }
+      ],
+      "explanation": "Essential vocabulary for negotiating realistic delivery dates."
+    },
+    {
+      "id": "s267-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this constructive deadline negotiation in natural order.",
+      "targetSentence": "Maria: Sales promised the client full SSO and custom billing dashboards by next Tuesday. Arif: Despite wanting to support that deal, delivering both in four days is not feasible with our current capacity. Maria: That makes sense—what if we ship the SSO MVP on Tuesday and schedule dashboards for phase two?",
+      "dialogueLines": [
+        {
+          "speaker": "Maria",
+          "text": "That makes sense—what if we ship the SSO MVP on Tuesday and schedule dashboards for phase two?"
+        },
+        {
+          "speaker": "Maria",
+          "text": "Sales promised the client full SSO and custom billing dashboards by next Tuesday."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Despite wanting to support that deal, delivering both in four days is not feasible with our current capacity."
+        }
+      ],
+      "correctOrder": [
+        "Maria: Sales promised the client full SSO and custom billing dashboards by next Tuesday.",
+        "Arif: Despite wanting to support that deal, delivering both in four days is not feasible with our current capacity.",
+        "Maria: That makes sense—what if we ship the SSO MVP on Tuesday and schedule dashboards for phase two?"
+      ],
+      "explanation": "Aggressive ask -> empathetic capacity boundary -> collaborative phased compromise."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s267-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 266,
+      "prompt": "[Review from Stage 266] Complete the trade-off: \"If we add custom exports now, QA sign-off ___ by five days.\"",
+      "targetSentence": "If we add custom exports now, QA sign-off slips by five days.",
+      "options": [
+        "has slipped",
+        "slips",
+        "slipped",
+        "slipping"
+      ],
+      "correctOption": "slips",
+      "explanation": "Reviews Stage 266 conditional trade-offs for scope creep."
+    },
+    {
+      "id": "s267-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 240,
+      "prompt": "[Review from Stage 240] Complete the compromise: \"If we trim the extra day trip, our budget ___ comfortably on track.\"",
+      "targetSentence": "If we trim the extra day trip, our budget stays comfortably on track.",
+      "options": [
+        "staying",
+        "had stayed",
+        "stayed",
+        "stays"
+      ],
+      "correctOption": "stays",
+      "explanation": "Reviews Stage 240 negotiating balanced compromises."
+    }
+  ],
+  "contentStatus": "authored"
+}

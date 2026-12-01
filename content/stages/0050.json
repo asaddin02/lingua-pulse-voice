@@ -1,0 +1,199 @@
+{
+  "stageId": 50,
+  "stageNumber": 50,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Guided Tour of Your Neighborhood",
+  "focusTag": "prepositions_place",
+  "grammarFocus": "Combining There is/are + directions",
+  "vocabTheme": "Local shops, parks, transit access",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Combining There is/are + directions",
+    "grammarSummary": "When showing a guest around your neighborhood, introduce places with \"There is/are\", then pinpoint them using \"next to\", \"across from\", \"between\", and clear turn directions.",
+    "grammarFormula": "next to / between / across from / behind / in front of / turn left / go straight",
+    "grammarExamples": [
+      "There is a warm bakery right next to the bus stop.",
+      "Go straight two blocks and turn left at the crosswalk.",
+      "The quiet park is across from the local pharmacy."
+    ],
+    "indonesianNote": "Gabungkan \"There is/are\" untuk menyebut tempat yang ada, lalu tambahkan preposisi lokasi seperti \"next to\" (di sebelah) atau \"across from\" (di seberang) agar petunjuk arah lebih jelas.",
+    "vocab": [
+      {
+        "word": "neighborhood",
+        "pos": "noun",
+        "ipa": "/ˈneɪbərhʊd/",
+        "meaningEn": "The local area around where you live",
+        "glossId": "lingkungan sekitar",
+        "example": "Our neighborhood is peaceful and easy to explore on foot."
+      },
+      {
+        "word": "bakery",
+        "pos": "noun",
+        "ipa": "/ˈbeɪkəri/",
+        "meaningEn": "A shop that bakes and sells fresh bread",
+        "glossId": "toko roti",
+        "example": "There is a small bakery on the corner."
+      },
+      {
+        "word": "corner",
+        "pos": "noun",
+        "ipa": "/ˈkɔːrnər/",
+        "meaningEn": "The point where two streets meet",
+        "glossId": "sudut jalan",
+        "example": "Turn right at the corner by the green cafe."
+      },
+      {
+        "word": "crosswalk",
+        "pos": "noun",
+        "ipa": "/ˈkrɔːswɔːk/",
+        "meaningEn": "A marked path for people to cross a road",
+        "glossId": "penyeberangan jalan",
+        "example": "Wait for the green signal at the crosswalk."
+      },
+      {
+        "word": "bus stop",
+        "pos": "noun",
+        "ipa": "/bʌs stɑːp/",
+        "meaningEn": "A marked place where buses pick up riders",
+        "glossId": "halte bus",
+        "example": "The nearest bus stop is in front of the bank."
+      },
+      {
+        "word": "pharmacy",
+        "pos": "noun",
+        "ipa": "/ˈfɑːrməsi/",
+        "meaningEn": "A store where you buy medicine and supplies",
+        "glossId": "apotek",
+        "example": "The pharmacy stays open until ten every night."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s50-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend from out of town is visiting your neighborhood for the first time. You step outside your apartment building.",
+      "npcLine": "This street looks lovely! Where can we grab fresh bread for breakfast?",
+      "prompt": "Point out the local bakery using clear location words.",
+      "targetSentence": "There is a great bakery right next to the corner cafe.",
+      "options": [
+        "There isn't a bakery near the corner cafe on this street.",
+        "There are a great bakery right next to the corner cafe.",
+        "There is a great bakery right next to the corner cafe.",
+        "There is a great bakery right next the corner cafe."
+      ],
+      "correctOption": "There is a great bakery right next to the corner cafe.",
+      "explanation": "Combines \"There is\" with \"next to\" to locate the bakery clearly."
+    },
+    {
+      "id": "s50-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend notices they forgot to pack travel-sized sunscreen and Band-Aids.",
+      "npcLine": "Oh, is there a pharmacy nearby? I need to buy a few basics.",
+      "prompt": "Explain that the pharmacy is directly opposite the park.",
+      "targetSentence": "Yes, there is a pharmacy across from the city park.",
+      "options": [
+        "Yes, there is a pharmacy between the city park.",
+        "Yes, there is a pharmacy behind the city park.",
+        "Yes, there are a pharmacy across from the city park.",
+        "Yes, there is a pharmacy across from the city park."
+      ],
+      "correctOption": "Yes, there is a pharmacy across from the city park.",
+      "explanation": "\"Across from\" tells your friend the pharmacy sits on the opposite side."
+    },
+    {
+      "id": "s50-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You both walk toward the main avenue. Your friend wants to know how to reach the subway station later.",
+      "npcLine": "How do I get to the train station from here?",
+      "prompt": "Give simple, clear walking directions.",
+      "targetSentence": "Go straight two blocks and turn left at the traffic light.",
+      "options": [
+        "Go straight two blocks and turns left at the traffic light.",
+        "There is a train station somewhere down this street.",
+        "Go straight two blocks and turn left at the traffic light.",
+        "Going straight two blocks and turning left at the light."
+      ],
+      "correctOption": "Go straight two blocks and turn left at the traffic light.",
+      "explanation": "Imperatives \"Go straight\" and \"turn left\" give clear street directions."
+    },
+    {
+      "id": "s50-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend asks if there is a bus stop close to your building for rainy days.",
+      "npcLine": "Is the bus stop far if it rains tomorrow?",
+      "prompt": "Explain that the bus stop is right in front of the library.",
+      "targetSentence": "Not at all, the bus stop is in front of the library.",
+      "options": [
+        "Not at all, the bus stop is in front of the library.",
+        "Not at all, the bus stop are in front of the library.",
+        "Not at all, the bus stop is in front the library.",
+        "Yes, the bus stop is far behind the local library."
+      ],
+      "correctOption": "Not at all, the bus stop is in front of the library.",
+      "explanation": "\"In front of\" pinpoints the bus stop's exact spot."
+    },
+    {
+      "id": "s50-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You reach a lively square with small local shops and food stalls.",
+      "npcLine": "Where is that noodle shop you always talk about?",
+      "prompt": "Tell them it sits between the bookstore and the flower shop.",
+      "targetSentence": "It is right between the bookstore and the flower shop.",
+      "options": [
+        "It are right between the bookstore and the flower shop.",
+        "It is right between the bookstore and the flower shop.",
+        "It is right next to the bookstore and the flower shop.",
+        "It is right between the bookstore or the flower shop."
+      ],
+      "correctOption": "It is right between the bookstore and the flower shop.",
+      "explanation": "\"Between\" always connects two landmarks with \"and\"."
+    },
+    {
+      "id": "s50-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your closing tour line aloud to point out the neighborhood park.",
+      "targetSentence": "Turn right at the crosswalk to see the park behind the museum.",
+      "phoneticTip": "Stress \"Turn right\", \"crosswalk\", and \"behind\".",
+      "explanation": "Combines an imperative direction with a clear preposition of place."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s50-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 49,
+      "prompt": "[Review from Stage 49] Complete: \"There ___ any stairs in the front hallway.\"",
+      "targetSentence": "There aren't any stairs in the front hallway.",
+      "options": [
+        "am not",
+        "isn't",
+        "aren't",
+        "not"
+      ],
+      "correctOption": "aren't",
+      "explanation": "Reviews Stage 49 negative plural \"There aren't any\"."
+    },
+    {
+      "id": "s50-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 14,
+      "prompt": "[Review from Stage 14] Choose the sentence with correct adjective order.",
+      "flawedSentence": "We have a neighbor friendly.",
+      "targetSentence": "We have a friendly neighbor.",
+      "options": [
+        "We have a friendly neighbor.",
+        "We are a neighbor friendly.",
+        "We have friendly a neighbor.",
+        "We have neighbor a friendly."
+      ],
+      "correctOption": "We have a friendly neighbor.",
+      "explanation": "Reviews Stage 14 adjective + noun word order."
+    }
+  ],
+  "contentStatus": "authored"
+}

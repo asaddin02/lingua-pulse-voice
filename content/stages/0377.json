@@ -1,0 +1,322 @@
+{
+  "stageId": 377,
+  "stageNumber": 377,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Mediating Conflict Between Senior Leaders",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Neutralizing language & shared-goal reframing",
+  "vocabTheme": "Alignment, friction, charter, resolution",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Neutralizing language & shared-goal reframing",
+    "grammarSummary": "De-escalate executive turf disputes by stripping blame, reframing around a shared charter, and using C1 precision: mandative subjunctive (imperative that...), negative inversion (Not only / Seldom), and conditional resolution (Provided that / Were both teams to...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only do both divisions share the same enterprise retention goal, but our joint charter clarifies final sign-off.",
+      "It is imperative that product and revenue leaders resolve boundary friction before annual planning locks.",
+      "Were both teams to co-own the onboarding scorecard, handoff disputes would dissolve quickly."
+    ],
+    "indonesianNote": "Saat memediasi konflik antar-eksekutif senior, hindari bahasa yang memihak. Gunakan bahasa penetral dan struktur C1 seperti subjunktif mandatif (\"It is essential that both leaders commit to...\") serta kondisional terbalik untuk memfokuskan kembali diskusi pada piagam kerja bersama.",
+    "vocab": [
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "Shared agreement across leaders on priorities, ownership, and success metrics",
+        "glossId": "keselarasan arah strategis",
+        "example": "Executive alignment requires explicit trade-offs rather than polite silence."
+      },
+      {
+        "word": "friction",
+        "pos": "noun",
+        "ipa": "/ˈfrɪkʃən/",
+        "meaningEn": "Recurring operational tension caused by overlapping authority or competing incentives",
+        "glossId": "gesekan antar-unit kerja",
+        "example": "Ambiguous handoff criteria triggered friction between sales and delivery."
+      },
+      {
+        "word": "charter",
+        "pos": "noun",
+        "ipa": "/ˈtʃɑːrtər/",
+        "meaningEn": "Written document defining a team's mandate, decision rights, and boundaries",
+        "glossId": "piagam wewenang tim",
+        "example": "Drafting a crisp operating charter resolved months of overlapping decisions."
+      },
+      {
+        "word": "resolution",
+        "pos": "noun",
+        "ipa": "/ˌrɛzəˈluːʃən/",
+        "meaningEn": "Durable settlement of a leadership dispute with agreed accountability",
+        "glossId": "penyelesaian konflik menyeluruh",
+        "example": "True resolution addresses structural incentives rather than personality clashes."
+      },
+      {
+        "word": "escalation",
+        "pos": "noun",
+        "ipa": "/ˌɛskəˈleɪʃən/",
+        "meaningEn": "Structured path for raising unresolved disagreements to senior decision-makers",
+        "glossId": "mekanisme eskalasi keputusan",
+        "example": "A clear escalation rule keeps tactical debates from stalling launches."
+      },
+      {
+        "word": "decision rights",
+        "pos": "noun phrase",
+        "ipa": "/dɪˈsɪʒən raɪts/",
+        "meaningEn": "Explicit authority designating which executive owns final approval",
+        "glossId": "hak pengambilan keputusan akhir",
+        "example": "Documenting decision rights prevented duplicated work across regional hubs."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s377-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to establish a neutral executive mediation standard.",
+      "targetSentence": "It is imperative that both divisions honor our revised operating charter.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "both",
+        "divisions",
+        "honor",
+        "our",
+        "revised",
+        "operating",
+        "charter",
+        "honors",
+        "honored"
+      ],
+      "hint": "Pair \"imperative that\" with the bare infinitive \"honor\".",
+      "explanation": "Mandative subjunctive sets a neutral, shared obligation for both teams."
+    },
+    {
+      "id": "s377-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted C1 statement reframing conflict around shared goals.",
+      "targetSentence": "Not only does clarity reduce friction, but shared metrics accelerate resolution.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "clarity",
+        "reduce",
+        "friction",
+        "but",
+        "shared",
+        "metrics",
+        "accelerate",
+        "resolution",
+        "do",
+        "reduces"
+      ],
+      "hint": "Place \"does\" before \"clarity\" and keep \"reduce\" in base form.",
+      "explanation": "Negative inversion links structural clarity directly to durable conflict resolution."
+    },
+    {
+      "id": "s377-ex03",
+      "type": "word_bank",
+      "prompt": "Construct an inverted conditional proposing co-owned decision rights.",
+      "targetSentence": "Were both leaders to align on decision rights, handoff delays would vanish.",
+      "wordTiles": [
+        "were",
+        "both",
+        "leaders",
+        "to",
+        "align",
+        "on",
+        "decision",
+        "rights",
+        "handoff",
+        "delays",
+        "would",
+        "vanish",
+        "was",
+        "vanished"
+      ],
+      "hint": "Start with \"Were both leaders to align on decision rights\".",
+      "explanation": "Inverted second conditional reframes a dispute into a constructive joint outcome."
+    },
+    {
+      "id": "s377-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the mediation principle: \"___ does assigning personal blame produce lasting alignment between competing department heads.\"",
+      "targetSentence": "Seldom does assigning personal blame produce lasting alignment between competing department heads.",
+      "options": [
+        "Seldom",
+        "Usually",
+        "Always",
+        "Often"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "Fronting \"Seldom\" triggers auxiliary-subject inversion (\"Seldom does...\")."
+    },
+    {
+      "id": "s377-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional agreement: \"___ that engineering and sales sign the joint charter Friday, escalation bottlenecks will clear immediately.\"",
+      "targetSentence": "Provided that engineering and sales sign the joint charter Friday, escalation bottlenecks will clear immediately.",
+      "options": [
+        "Despite",
+        "Unless",
+        "Provided",
+        "Whereas"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" links concrete charter sign-off to smoother operations."
+    },
+    {
+      "id": "s377-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is essential that our escalation protocol specifies a single tie-breaker for roadmap disputes.",
+      "targetSentence": "It is essential that our escalation protocol specify a single tie-breaker for roadmap disputes.",
+      "options": [
+        "It is essential that our escalation protocol specified a single tie-breaker for roadmap disputes.",
+        "It is essential that our escalation protocol specify a single tie-breaker for roadmap disputes.",
+        "It is essential that our escalation protocol specifying a single tie-breaker for roadmap disputes.",
+        "It is essential for our escalation protocol specifies a single tie-breaker for roadmap disputes."
+      ],
+      "correctOption": "It is essential that our escalation protocol specify a single tie-breaker for roadmap disputes.",
+      "explanation": "Mandative subjunctive uses bare infinitive \"specify\" after \"essential that\"."
+    },
+    {
+      "id": "s377-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact post-mediation insight.",
+      "targetSentence": "Had we documented decision rights during Q1 planning, this cross-functional friction would never have escalated.",
+      "hint": "Notice the inverted third conditional \"Had we documented\".",
+      "explanation": "Diagnoses structural root causes neutrally without blaming either leader."
+    },
+    {
+      "id": "s377-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this neutralizing executive mediation line with calm authority.",
+      "targetSentence": "Rarely do senior leaders disagree on the destination—most friction stems from unaligned quarterly incentives.",
+      "phoneticTip": "Pause cleanly at the dash and stress \"unaligned quarterly incentives\".",
+      "explanation": "Reframes interpersonal tension as an addressable structural alignment issue."
+    },
+    {
+      "id": "s377-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi kedua kepala divisi untuk menyepakati hak pengambilan keputusan sebelum siklus anggaran dimulai.",
+      "prompt": "Translate into C1 mediation English: \"Sangat penting bagi kedua kepala divisi untuk menyepakati hak pengambilan keputusan sebelum siklus anggaran dimulai.\"",
+      "targetSentence": "It is imperative that both division heads agree on decision rights before the budget cycle begins.",
+      "options": [
+        "It is imperative that both division heads delay decision rights until after the budget cycle ends.",
+        "Both division heads rarely discussed decision rights while the budget cycle remained stalled.",
+        "It is optional whether division heads clarify decision rights once budgets are finalized.",
+        "It is imperative that both division heads agree on decision rights before the budget cycle begins."
+      ],
+      "correctOption": "It is imperative that both division heads agree on decision rights before the budget cycle begins.",
+      "explanation": "Uses formal mandative subjunctive \"imperative that both division heads agree\"."
+    },
+    {
+      "id": "s377-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Reframing the dispute around our shared customer charter turned lingering friction into swift resolution.\"",
+      "targetSentence": "Membingkai ulang perselisihan berdasarkan piagam pelanggan bersama mengubah gesekan yang berlarut menjadi penyelesaian cepat.",
+      "options": [
+        "Perselisihan antar-divisi semakin memanas setelah kedua pemimpin menolak piagam pelanggan bersama.",
+        "Membingkai ulang perselisihan berdasarkan piagam pelanggan bersama mengubah gesekan yang berlarut menjadi penyelesaian cepat.",
+        "Piagam pelanggan bersama dihapus agar masing-masing divisi dapat menghindari proses penyelesaian konflik.",
+        "Gesekan yang berlarut tetap tidak terselesaikan meskipun seluruh target pelanggan telah disepakati."
+      ],
+      "correctOption": "Membingkai ulang perselisihan berdasarkan piagam pelanggan bersama mengubah gesekan yang berlarut menjadi penyelesaian cepat.",
+      "explanation": "Menangkap nuansa \"Reframing...\" dan \"shared customer charter\" secara alami."
+    },
+    {
+      "id": "s377-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each executive-mediation term with its Indonesian gloss.",
+      "targetSentence": "Matched four leadership-mediation terms.",
+      "pairs": [
+        {
+          "left": "alignment",
+          "right": "keselarasan arah strategis"
+        },
+        {
+          "left": "friction",
+          "right": "gesekan antar-unit kerja"
+        },
+        {
+          "left": "charter",
+          "right": "piagam wewenang tim"
+        },
+        {
+          "left": "decision rights",
+          "right": "hak pengambilan keputusan akhir"
+        }
+      ],
+      "explanation": "Core vocabulary for resolving senior leadership conflict constructively."
+    },
+    {
+      "id": "s377-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this executive mediation exchange led by the COO.",
+      "targetSentence": "VP Product: Sales keeps promising custom deadlines without checking our sprint capacity. COO: Both of you are protecting enterprise growth from different angles—let's define clear decision rights in a one-page charter today. VP Sales: If we agree on a forty-eight-hour feasibility check, my team will honor every engineering boundary.",
+      "dialogueLines": [
+        {
+          "speaker": "VP Sales",
+          "text": "If we agree on a forty-eight-hour feasibility check, my team will honor every engineering boundary."
+        },
+        {
+          "speaker": "VP Product",
+          "text": "Sales keeps promising custom deadlines without checking our sprint capacity."
+        },
+        {
+          "speaker": "COO",
+          "text": "Both of you are protecting enterprise growth from different angles—let's define clear decision rights in a one-page charter today."
+        }
+      ],
+      "correctOrder": [
+        "VP Product: Sales keeps promising custom deadlines without checking our sprint capacity.",
+        "COO: Both of you are protecting enterprise growth from different angles—let's define clear decision rights in a one-page charter today.",
+        "VP Sales: If we agree on a forty-eight-hour feasibility check, my team will honor every engineering boundary."
+      ],
+      "explanation": "Tension voiced -> neutral shared-goal reframe + charter -> constructive bilateral commitment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s377-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 376,
+      "prompt": "[Review from Stage 376] Complete the coaching counterfactual: \"Had you surfaced that constraint earlier, engineering ___ adjusted sprint staffing.\"",
+      "targetSentence": "Had you surfaced that constraint earlier, engineering could have adjusted sprint staffing.",
+      "options": [
+        "can have",
+        "must has",
+        "will had",
+        "could have"
+      ],
+      "correctOption": "could have",
+      "explanation": "Reviews Stage 376 modal perfect \"could have\" inside an inverted conditional."
+    },
+    {
+      "id": "s377-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 265,
+      "prompt": "[Review from Stage 265] Choose the clearest closing action-item summary.",
+      "flawedSentence": "Somebody from product or sales will maybe write a charter eventually.",
+      "targetSentence": "Rina and Daniel will co-draft the one-page operating charter by Thursday at noon.",
+      "options": [
+        "Somebody from product or sales will maybe write a charter eventually.",
+        "Everyone assumes another department already finished drafting the charter.",
+        "Rina and Daniel will co-draft the one-page operating charter by Thursday at noon.",
+        "We should probably discuss charters again next quarter without assigning owners."
+      ],
+      "correctOption": "Rina and Daniel will co-draft the one-page operating charter by Thursday at noon.",
+      "explanation": "Reviews Stage 265 concrete owner and deadline assignment."
+    }
+  ],
+  "contentStatus": "authored"
+}

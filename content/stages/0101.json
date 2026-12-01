@@ -1,0 +1,311 @@
+{
+  "stageId": 101,
+  "stageNumber": 101,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Booking Flights & Reading Itineraries",
+  "focusTag": "present_simple",
+  "grammarFocus": "Present simple for fixed timetables",
+  "vocabTheme": "Departure, layover, baggage, gate",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present simple for fixed timetables",
+    "grammarSummary": "Use the present simple to talk about scheduled flights, trains, boarding times, and fixed itineraries—even when they happen tomorrow or next week (\"Boarding starts at 6:40\", \"The flight takes two hours\").",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "Boarding starts at gate twelve at six forty tomorrow morning.",
+      "Our direct flight takes two hours and has one short layover on the return.",
+      "Check-in usually finishes forty-five minutes before departure."
+    ],
+    "indonesianNote": "Untuk jadwal resmi yang sudah tetap seperti penerbangan, kereta, atau waktu boarding, bahasa Inggris memakai Present Simple (\"The flight starts / takes / goes...\") meski waktunya di masa depan.",
+    "vocab": [
+      {
+        "word": "departure",
+        "pos": "noun",
+        "ipa": "/dɪˈpɑːrtʃər/",
+        "meaningEn": "The scheduled time a flight or train leaves",
+        "glossId": "keberangkatan",
+        "example": "Gate check-in finishes thirty minutes before departure."
+      },
+      {
+        "word": "layover",
+        "pos": "noun",
+        "ipa": "/ˈleɪoʊvər/",
+        "meaningEn": "A short stop between two connecting flights",
+        "glossId": "transit penerbangan",
+        "example": "The return itinerary has a two-hour layover in Singapore."
+      },
+      {
+        "word": "baggage",
+        "pos": "noun",
+        "ipa": "/ˈbæɡɪdʒ/",
+        "meaningEn": "Suitcases and bags you travel with",
+        "glossId": "bagasi",
+        "example": "This economy fare usually includes twenty kilos of checked baggage."
+      },
+      {
+        "word": "gate",
+        "pos": "noun",
+        "ipa": "/ɡeɪt/",
+        "meaningEn": "The airport exit doorway leading to your plane",
+        "glossId": "gerbang keberangkatan",
+        "example": "Boarding starts at gate seven in twenty minutes."
+      },
+      {
+        "word": "itinerary",
+        "pos": "noun",
+        "ipa": "/aɪˈtɪnərəri/",
+        "meaningEn": "A detailed written plan of flight times and stops",
+        "glossId": "rencana perjalanan",
+        "example": "Always check your itinerary the evening before you fly."
+      },
+      {
+        "word": "direct flight",
+        "pos": "noun",
+        "ipa": "/dəˈrɛkt flaɪt/",
+        "meaningEn": "A flight that goes to your destination without stopping",
+        "glossId": "penerbangan langsung",
+        "example": "The direct flight takes only ninety minutes to Bali."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s101-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a scheduled boarding time.",
+      "targetSentence": "Boarding starts at gate seven tomorrow morning.",
+      "wordTiles": [
+        "boarding",
+        "starts",
+        "at",
+        "gate",
+        "seven",
+        "tomorrow",
+        "morning",
+        "start",
+        "starting"
+      ],
+      "hint": "Use singular present simple \"starts\" for fixed schedules.",
+      "explanation": "Fixed airport timetables use present simple (Boarding starts...)."
+    },
+    {
+      "id": "s101-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about flight duration.",
+      "targetSentence": "The direct flight takes two hours every Friday.",
+      "wordTiles": [
+        "the",
+        "direct",
+        "flight",
+        "takes",
+        "two",
+        "hours",
+        "every",
+        "friday",
+        "take",
+        "took"
+      ],
+      "hint": "Add -s to \"take\" for singular \"The direct flight\".",
+      "explanation": "Present simple \"takes\" describes a regular scheduled duration."
+    },
+    {
+      "id": "s101-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to talk about a layover on your itinerary.",
+      "targetSentence": "Our evening flight has a short layover in Jakarta.",
+      "wordTiles": [
+        "our",
+        "evening",
+        "flight",
+        "has",
+        "a",
+        "short",
+        "layover",
+        "in",
+        "jakarta",
+        "have",
+        "had"
+      ],
+      "hint": "Singular \"flight\" pairs with \"has\".",
+      "explanation": "Use \"has\" to state a scheduled stop on an itinerary."
+    },
+    {
+      "id": "s101-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the timetable sentence: \"The baggage drop counter ___ forty minutes before departure.\"",
+      "targetSentence": "The baggage drop counter finishes forty minutes before departure.",
+      "options": [
+        "finish",
+        "finishing",
+        "finished",
+        "finishes"
+      ],
+      "correctOption": "finishes",
+      "explanation": "Add -es to \"finish\" for third-person singular timetables."
+    },
+    {
+      "id": "s101-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"What time ___ the airport shuttle go to Terminal Two?\"",
+      "targetSentence": "What time does the airport shuttle go to Terminal Two?",
+      "options": [
+        "is",
+        "did",
+        "does",
+        "do"
+      ],
+      "correctOption": "does",
+      "explanation": "Use \"does\" + base verb \"go\" for singular timetable questions."
+    },
+    {
+      "id": "s101-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence with correct present simple timetable grammar.",
+      "flawedSentence": "The morning shuttle don't go directly to gate four.",
+      "targetSentence": "The morning shuttle doesn't go directly to gate four.",
+      "options": [
+        "The morning shuttle isn't go directly to gate four.",
+        "The morning shuttle doesn't go directly to gate four.",
+        "The morning shuttle doesn't goes directly to gate four.",
+        "The morning shuttle don't go directly to gate four."
+      ],
+      "correctOption": "The morning shuttle doesn't go directly to gate four.",
+      "explanation": "Singular \"the morning shuttle\" takes \"doesn't\" + base verb \"go\"."
+    },
+    {
+      "id": "s101-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact itinerary note.",
+      "targetSentence": "She always checks her departure gate before security.",
+      "hint": "Notice the -s on \"checks\" after \"She\".",
+      "explanation": "Third-person singular habits and routines take -s (checks)."
+    },
+    {
+      "id": "s101-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this flight schedule aloud with crisp clarity.",
+      "targetSentence": "The express train usually takes thirty minutes to reach departures.",
+      "phoneticTip": "Stress \"ex-PRESS\", \"THIR-ty\", and \"de-PAR-tures\".",
+      "explanation": "Clear stress on numbers and \"departures\" prevents travel confusion."
+    },
+    {
+      "id": "s101-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Penerbangan langsung ke Bali memakan waktu dua jam.",
+      "prompt": "Translate into English: \"Penerbangan langsung ke Bali memakan waktu dua jam.\"",
+      "targetSentence": "The direct flight to Bali takes two hours.",
+      "options": [
+        "The direct flight to Bali take two hours.",
+        "The layover in Bali took two days.",
+        "The departure gate opens in two hours.",
+        "The direct flight to Bali takes two hours."
+      ],
+      "correctOption": "The direct flight to Bali takes two hours.",
+      "explanation": "\"Memakan waktu\" for a schedule = takes."
+    },
+    {
+      "id": "s101-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Our itinerary has a ninety-minute layover in Kuala Lumpur.\"",
+      "targetSentence": "Rencana perjalanan kami memiliki transit penerbangan sembilan puluh menit di Kuala Lumpur.",
+      "options": [
+        "Rencana perjalanan kami memiliki transit penerbangan sembilan puluh menit di Kuala Lumpur.",
+        "Bagasi kami hilang saat keberangkatan dari Kuala Lumpur.",
+        "Gerbang keberangkatan kami tutup sembilan puluh menit yang lalu.",
+        "Penerbangan langsung kami ke Kuala Lumpur dibatalkan pagi ini."
+      ],
+      "correctOption": "Rencana perjalanan kami memiliki transit penerbangan sembilan puluh menit di Kuala Lumpur.",
+      "explanation": "\"Itinerary\" = rencana perjalanan; \"layover\" = transit penerbangan."
+    },
+    {
+      "id": "s101-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each flight itinerary term with its Indonesian meaning.",
+      "targetSentence": "Matched four airport itinerary terms.",
+      "pairs": [
+        {
+          "left": "departure",
+          "right": "keberangkatan"
+        },
+        {
+          "left": "layover",
+          "right": "transit penerbangan"
+        },
+        {
+          "left": "baggage",
+          "right": "bagasi"
+        },
+        {
+          "left": "itinerary",
+          "right": "rencana perjalanan"
+        }
+      ],
+      "explanation": "Core vocabulary for reading flight tickets and schedules."
+    },
+    {
+      "id": "s101-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick travel-planning check in order.",
+      "targetSentence": "Yoga: Does our flight tomorrow have a layover? Mira: No, it's a direct flight—boarding starts at eight fifteen. Yoga: Great, I usually check my baggage an hour before departure.",
+      "dialogueLines": [
+        {
+          "speaker": "Mira",
+          "text": "No, it's a direct flight—boarding starts at eight fifteen."
+        },
+        {
+          "speaker": "Yoga",
+          "text": "Great, I usually check my baggage an hour before departure."
+        },
+        {
+          "speaker": "Yoga",
+          "text": "Does our flight tomorrow have a layover?"
+        }
+      ],
+      "correctOrder": [
+        "Yoga: Does our flight tomorrow have a layover?",
+        "Mira: No, it's a direct flight—boarding starts at eight fifteen.",
+        "Yoga: Great, I usually check my baggage an hour before departure."
+      ],
+      "explanation": "Ask about layover -> confirm direct timetable -> mention check-in routine."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s101-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 100,
+      "prompt": "[Review from Stage 100] Complete: \"The silver laptop is much ___ than my old desktop.\"",
+      "targetSentence": "The silver laptop is much lighter than my old desktop.",
+      "options": [
+        "lightest",
+        "more light",
+        "lighter",
+        "light"
+      ],
+      "correctOption": "lighter",
+      "explanation": "Reviews comparative adjectives from Stage 100."
+    },
+    {
+      "id": "s101-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 99,
+      "prompt": "[Review from Stage 99] Complete: \"Excuse me, ___ I get a refund back to my card, please?\"",
+      "targetSentence": "Excuse me, could I get a refund back to my card, please?",
+      "options": [
+        "did",
+        "could",
+        "am",
+        "were"
+      ],
+      "correctOption": "could",
+      "explanation": "Reviews polite \"could I\" requests from Stage 99."
+    }
+  ],
+  "contentStatus": "authored"
+}

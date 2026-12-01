@@ -1,0 +1,200 @@
+{
+  "stageId": 275,
+  "stageNumber": 275,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Pitching a New Feature Proposal",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Non-defining relative clauses for ROI context",
+  "vocabTheme": "Adoption, impact, effort, hypothesis",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Non-defining relative clauses for ROI context in pitches",
+    "grammarSummary": "Embed ROI context smoothly using non-defining relative clauses (\", which...\") alongside diplomatic B2 hedging (\"We might want to...\", \"Despite + -ing\", \"What matters most is...\") to win stakeholder buy-in.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Our hypothesis targets bulk billing, which accounts for forty percent of support tickets.",
+      "Despite requiring two engineering sprints, the feature should pay for itself within six months.",
+      "What matters most is validating adoption with ten pilot accounts before scaling."
+    ],
+    "indonesianNote": "Dalam presentasi proposal fitur, gunakan klausa relatif non-definitif (\", which...\") untuk menyisipkan konteks ROI secara halus tanpa memutus alur argumen utama.",
+    "vocab": [
+      {
+        "word": "adoption",
+        "pos": "noun",
+        "ipa": "/əˈdɑːpʃən/",
+        "meaningEn": "The rate at which users actively start using a feature",
+        "glossId": "tingkat adopsi fitur",
+        "example": "Early adoption reached sixty percent among our enterprise pilot teams."
+      },
+      {
+        "word": "hypothesis",
+        "pos": "noun",
+        "ipa": "/haɪˈpɑːθəsɪs/",
+        "meaningEn": "A testable assumption behind a product change",
+        "glossId": "hipotesis produk",
+        "example": "Our core hypothesis is that one-click templates cut setup time in half."
+      },
+      {
+        "word": "impact",
+        "pos": "noun",
+        "ipa": "/ˈɪmpækt/",
+        "meaningEn": "The measurable business effect produced by a launch",
+        "glossId": "dampak bisnis",
+        "example": "We ranked every roadmap item by revenue impact and engineering effort."
+      },
+      {
+        "word": "effort",
+        "pos": "noun",
+        "ipa": "/ˈɛfərt/",
+        "meaningEn": "The time and team capacity needed to build a feature",
+        "glossId": "upaya pengerjaan",
+        "example": "Scoping a lighter first release trims backend effort by two weeks."
+      },
+      {
+        "word": "buy-in",
+        "pos": "noun",
+        "ipa": "/ˈbaɪ ɪn/",
+        "meaningEn": "Active agreement and support from key decision-makers",
+        "glossId": "dukungan pemangku kepentingan",
+        "example": "Sharing clear ROI math secured leadership buy-in before kickoff."
+      },
+      {
+        "word": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪd ɔːf/",
+        "meaningEn": "A balanced compromise between two competing priorities",
+        "glossId": "kompromi prioritas",
+        "example": "Delaying custom themes was a fair trade-off for faster mobile speed."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s275-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are pitching a self-serve invoice export feature to the VP of Product during quarterly planning.",
+      "npcLine": "Our roadmap is packed this quarter. Why should this feature jump ahead of other requests?",
+      "prompt": "Frame the proposal around measurable ROI and your core priority.",
+      "targetSentence": "What matters most is cutting billing tickets, which currently consume thirty support hours weekly.",
+      "options": [
+        "What matters most is cutting billing tickets, which currently consume thirty support hours weekly.",
+        "Several enterprise customers requested invoice exports recently, so prioritizing it now keeps renewal sentiment high.",
+        "What matter most is reducing billing tickets that currently take up thirty hours of support time.",
+        "Because this export flow is straightforward to build, we can slot it ahead of larger roadmap bets this quarter."
+      ],
+      "correctOption": "What matters most is cutting billing tickets, which currently consume thirty support hours weekly.",
+      "explanation": "Pairs cleft emphasis (\"What matters most is...\") with a non-defining \", which...\" ROI clause."
+    },
+    {
+      "id": "s275-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The engineering lead asks about the build cost and risk.",
+      "npcLine": "It sounds helpful, but two weeks of backend effort is still a real trade-off.",
+      "prompt": "Acknowledge the effort while highlighting the upside.",
+      "targetSentence": "Despite needing two sprints of effort, this update should recover its cost within one quarter.",
+      "options": [
+        "Despite it needs two sprints of backend work, this export should pay for itself within one quarter.",
+        "Two sprints is a modest engineering investment compared to the broader platform rewrites on our Q3 list.",
+        "Despite needing two sprints of effort, this update should recover its cost within one quarter.",
+        "In spite of the two-sprint build cost, we can trim QA coverage slightly to bring the rollout in under ten days."
+      ],
+      "correctOption": "Despite needing two sprints of effort, this update should recover its cost within one quarter.",
+      "explanation": "\"Despite + -ing\" respects engineering constraints while grounding the payback period."
+    },
+    {
+      "id": "s275-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The finance director questions whether customers will actually adopt the new workflow.",
+      "npcLine": "How confident are you in your adoption hypothesis?",
+      "prompt": "Suggest a low-risk validation step before full rollout.",
+      "targetSentence": "We might want to test the hypothesis with twelve enterprise accounts, which represent our highest ticket volume.",
+      "options": [
+        "Based on recent support feedback, we are confident enough to launch globally and track adoption over the next quarter.",
+        "Perhaps we could survey a broader sample of mid-market users next month before committing to any pilot cohort.",
+        "We might wanting to pilot the export with twelve enterprise accounts that generate our highest ticket load.",
+        "We might want to test the hypothesis with twelve enterprise accounts, which represent our highest ticket volume."
+      ],
+      "correctOption": "We might want to test the hypothesis with twelve enterprise accounts, which represent our highest ticket volume.",
+      "explanation": "Hedged pilot framing shows rigor while using \", which...\" to justify the sample."
+    },
+    {
+      "id": "s275-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP wonders why a similar export tool failed to gain traction last year.",
+      "npcLine": "We shipped a CSV download last year and adoption stalled. What makes this different?",
+      "prompt": "Diagnose the past gap objectively without blaming earlier teams.",
+      "targetSentence": "Users might have skipped that CSV tool because it lacked scheduled delivery, which finance teams rely on.",
+      "options": [
+        "Users must had skipped last year's CSV download because finance teams needed automated scheduled delivery.",
+        "Last year's product squad missed key finance requirements, which explains why the earlier CSV tool never gained traction.",
+        "Users might have skipped that CSV tool because it lacked scheduled delivery, which finance teams rely on.",
+        "Adoption probably stalled last year because customer success did not promote the CSV download enough during onboarding."
+      ],
+      "correctOption": "Users might have skipped that CSV tool because it lacked scheduled delivery, which finance teams rely on.",
+      "explanation": "\"Might have + past participle\" offers a diplomatic, evidence-based explanation."
+    },
+    {
+      "id": "s275-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The engineering lead asks if you prefer a full custom report builder or a leaner scope.",
+      "npcLine": "Should we scope custom columns into version one, or keep it lean?",
+      "prompt": "Express a clear preference for a focused first release.",
+      "targetSentence": "I'd rather you shipped a reliable core export first, which lets us validate real impact faster.",
+      "options": [
+        "Let's include custom column filters in version one so we avoid revisiting the reporting backend next quarter.",
+        "I'd rather you shipped a reliable core export first, which lets us validate real impact faster.",
+        "I'd rather you shipping a lean core export first so we can measure real customer adoption right away.",
+        "I prefer we delay the initial release by two sprints until every optional reporting filter is fully polished."
+      ],
+      "correctOption": "I'd rather you shipped a reliable core export first, which lets us validate real impact faster.",
+      "explanation": "\"I'd rather you + past simple\" is a polished B2 way to steer scope collaboratively."
+    },
+    {
+      "id": "s275-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing pitch aloud to secure leadership buy-in.",
+      "targetSentence": "What counts most is proving measurable impact early, which will guide our Q4 investment.",
+      "phoneticTip": "Stress \"measurable impact\" and pause lightly before \"which will guide\".",
+      "explanation": "A crisp closing ties the pilot directly to upcoming budget decisions."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s275-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 274,
+      "prompt": "[Review from Stage 274] Complete the growth figure: \"Enterprise retention surged ___ nine percent after onboarding support launched.\"",
+      "targetSentence": "Enterprise retention surged by nine percent after onboarding support launched.",
+      "options": [
+        "by",
+        "in",
+        "at",
+        "to"
+      ],
+      "correctOption": "by",
+      "explanation": "Reviews Stage 274 preposition \"by\" for magnitude of metric increase."
+    },
+    {
+      "id": "s275-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 190,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Fitur ekspor baru, yang menghemat lima jam per minggu, segera diuji coba.",
+      "prompt": "[Review from Stage 190] Translate: \"Fitur ekspor baru, yang menghemat lima jam per minggu, segera diuji coba.\"",
+      "targetSentence": "The new export feature, which saves five hours per week, will be piloted soon.",
+      "options": [
+        "The new export feature, which saves five hours per week, will be piloted soon.",
+        "The new export feature, that saves five hours per week, will be piloted soon.",
+        "The new export feature saves five hours per week and never launches.",
+        "The new export feature, who saves five hours per week, was piloted last year."
+      ],
+      "correctOption": "The new export feature, which saves five hours per week, will be piloted soon.",
+      "explanation": "Reviews Stage 190 non-defining relative clause with \", which...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

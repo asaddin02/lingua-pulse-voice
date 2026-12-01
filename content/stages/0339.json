@@ -1,0 +1,317 @@
+{
+  "stageId": 339,
+  "stageNumber": 339,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Diplomatic Disagreement in the C-Suite",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Subjunctive & formal hedging (\"It is imperative that...\")",
+  "vocabTheme": "Fiduciary duty, risk appetite, alignment",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Subjunctive & formal hedging (\"It is imperative that...\")",
+    "grammarSummary": "Challenge a peer executive without triggering defensiveness by pairing mandative subjunctive directives (\"It is imperative that we weigh...\") with inverted conditionals (\"Were we to proceed...\") that focus on fiduciary duty rather than personal blame.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "It is imperative that we align on risk appetite before committing working capital.",
+      "Were we to accelerate hiring now, our fiduciary duty to preserve runway would be tested.",
+      "Seldom does aggressive leverage pay off when credit markets are tightening."
+    ],
+    "indonesianNote": "Menyampaikan ketidaksetujuan di level direksi membutuhkan bahasa yang tegas pada risiko tetapi tetap menghormati rekan. Gunakan subjunctive (\"It is imperative that...\") dan pengandaian inversi (\"Were we to...\") agar argumen terdengar objektif.",
+    "vocab": [
+      {
+        "word": "fiduciary duty",
+        "pos": "noun",
+        "ipa": "/fɪˈduːʃəri ˈduːti/",
+        "meaningEn": "A legal obligation to act in stakeholders' best financial interest",
+        "glossId": "kewajiban fidusia kepada pemegang saham",
+        "example": "Our fiduciary duty requires stress-testing downside scenarios thoroughly."
+      },
+      {
+        "word": "risk appetite",
+        "pos": "noun",
+        "ipa": "/rɪsk ˈæpɪtaɪt/",
+        "meaningEn": "The level of uncertainty an organization is willing to accept",
+        "glossId": "selera risiko perusahaan",
+        "example": "That debt structure exceeds our board's stated risk appetite."
+      },
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "Shared agreement on priorities, goals, and execution standards",
+        "glossId": "keselarasan strategis",
+        "example": "We need full C-suite alignment before announcing the reorganization."
+      },
+      {
+        "word": "dissent",
+        "pos": "noun",
+        "ipa": "/dɪˈsɛnt/",
+        "meaningEn": "Constructive expression of a differing view from the majority",
+        "glossId": "perbedaan pendapat yang konstruktif",
+        "example": "Healthy dissent in executive reviews prevents costly blind spots."
+      },
+      {
+        "word": "prudence",
+        "pos": "noun",
+        "ipa": "/ˈpruːdəns/",
+        "meaningEn": "Careful judgment that avoids unnecessary financial exposure",
+        "glossId": "kehati-hatian finansial",
+        "example": "Fiscal prudence does not mean abandoning ambitious innovation."
+      },
+      {
+        "word": "reservation",
+        "pos": "noun",
+        "ipa": "/ˌrɛzərˈveɪʃən/",
+        "meaningEn": "A polite doubt or concern about a proposed course",
+        "glossId": "keberatan atau keraguan",
+        "example": "I share the goal, though I have one reservation regarding timing."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s339-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to voice a principled executive concern.",
+      "targetSentence": "It is imperative that we weigh our fiduciary duty carefully.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "we",
+        "weigh",
+        "our",
+        "fiduciary",
+        "duty",
+        "carefully",
+        "weighed",
+        "weighs"
+      ],
+      "hint": "Follow \"imperative that we\" with the base verb \"weigh\".",
+      "explanation": "Mandative subjunctive keeps the verb in bare infinitive form after \"imperative that\"."
+    },
+    {
+      "id": "s339-ex02",
+      "type": "word_bank",
+      "prompt": "Build a diplomatic counter-scenario using an inverted conditional.",
+      "targetSentence": "Were we to double headcount today, liquidity would tighten sharply.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "double",
+        "headcount",
+        "today",
+        "liquidity",
+        "would",
+        "tighten",
+        "sharply",
+        "was",
+        "will"
+      ],
+      "hint": "Begin with \"Were we to\" for a formal hypothetical.",
+      "explanation": "\"Were + subject + to + base verb\" frames cautionary pushback without sounding confrontational."
+    },
+    {
+      "id": "s339-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to set a diplomatic condition for agreement.",
+      "targetSentence": "Provided that risk appetite stays capped, I support this initiative.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "risk",
+        "appetite",
+        "stays",
+        "capped",
+        "i",
+        "support",
+        "this",
+        "initiative",
+        "stayed",
+        "capping"
+      ],
+      "hint": "Start with \"Provided that\" to signal conditional alignment.",
+      "explanation": "Conditional backing turns disagreement into constructive guardrails."
+    },
+    {
+      "id": "s339-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the diplomatic pushback: \"It is essential that finance ___ a downside stress test before we sign.\"",
+      "targetSentence": "It is essential that finance run a downside stress test before we sign.",
+      "options": [
+        "runs",
+        "run",
+        "running",
+        "ran"
+      ],
+      "correctOption": "run",
+      "explanation": "Use the bare infinitive \"run\" in mandative subjunctive clauses."
+    },
+    {
+      "id": "s339-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the executive reflection: \"Seldom ___ healthy dissent weaken alignment when handled with respect.\"",
+      "targetSentence": "Seldom does healthy dissent weaken alignment when handled with respect.",
+      "options": [
+        "is",
+        "do",
+        "has",
+        "does"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular \"healthy dissent\" takes \"does\" in negative inversion with bare infinitive \"weaken\"."
+    },
+    {
+      "id": "s339-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the inverted conditional error.",
+      "flawedSentence": "Were the CFO to opposes this debt facility, the committee would pause immediately.",
+      "targetSentence": "Were the CFO to oppose this debt facility, the committee would pause immediately.",
+      "options": [
+        "Was the CFO to oppose this debt facility, the committee would pause immediately.",
+        "Were the CFO to oppose this debt facility, the committee would pause immediately.",
+        "Were the CFO opposing this debt facility, the committee will pause immediately.",
+        "Had the CFO to oppose this debt facility, the committee would pause immediately."
+      ],
+      "correctOption": "Were the CFO to oppose this debt facility, the committee would pause immediately.",
+      "explanation": "Always use \"Were + subject + to + bare infinitive\" (\"to oppose\", not \"to opposes\")."
+    },
+    {
+      "id": "s339-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this diplomatic C-suite reservation.",
+      "targetSentence": "Had we consulted legal earlier, this reservation would already be resolved.",
+      "hint": "Start with the inverted conditional \"Had we consulted\".",
+      "explanation": "Inverted third/mixed conditionals critique process calmly without naming culprits."
+    },
+    {
+      "id": "s339-ex08",
+      "type": "speak_phrase",
+      "prompt": "Voice this principled disagreement with calm executive poise.",
+      "targetSentence": "Not only does this timeline strain prudence, it also exceeds our risk appetite.",
+      "phoneticTip": "Stress \"Not only\", \"prudence\", and \"risk appetite\" smoothly.",
+      "explanation": "Pairing two objective criteria keeps C-suite pushback grounded in governance."
+    },
+    {
+      "id": "s339-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat krusial agar kita menyelaraskan selera risiko sebelum menyetujui akuisisi ini.",
+      "prompt": "Translate into C1 executive English: \"Sangat krusial agar kita menyelaraskan selera risiko sebelum menyetujui akuisisi ini.\"",
+      "targetSentence": "It is imperative that we align our risk appetite before approving this acquisition.",
+      "options": [
+        "Were we to ignore risk appetite, the acquisition would happen faster.",
+        "Rarely do we align our risk appetite when approving acquisitions.",
+        "It is imperative that we align our risk appetite before approving this acquisition.",
+        "It is imperative that we aligned our risk appetite after approving this acquisition."
+      ],
+      "correctOption": "It is imperative that we align our risk appetite before approving this acquisition.",
+      "explanation": "\"Sangat krusial agar kita...\" translates cleanly to \"It is imperative that we + bare infinitive\"."
+    },
+    {
+      "id": "s339-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural executive Indonesian: \"Were we to overlook our fiduciary duty, investor confidence would erode overnight.\"",
+      "targetSentence": "Seandainya kita mengabaikan kewajiban fidusia, kepercayaan investor akan terkikis dalam semalam.",
+      "options": [
+        "Karena kita selalu mematuhi kewajiban fidusia, investor tidak pernah merasa ragu.",
+        "Jika kepercayaan investor menurun, kita harus segera mengubah kewajiban fidusia.",
+        "Meskipun kita meninjau kewajiban fidusia, pasar tetap bereaksi berlebihan.",
+        "Seandainya kita mengabaikan kewajiban fidusia, kepercayaan investor akan terkikis dalam semalam."
+      ],
+      "correctOption": "Seandainya kita mengabaikan kewajiban fidusia, kepercayaan investor akan terkikis dalam semalam.",
+      "explanation": "Inverted hypothetical \"Were we to overlook...\" corresponds naturally to \"Seandainya kita mengabaikan...\"."
+    },
+    {
+      "id": "s339-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each C-suite diplomacy term with its Indonesian gloss.",
+      "targetSentence": "Matched four C-suite diplomacy terms with Indonesian equivalents.",
+      "pairs": [
+        {
+          "left": "fiduciary duty",
+          "right": "kewajiban fidusia kepada pemegang saham"
+        },
+        {
+          "left": "risk appetite",
+          "right": "selera risiko perusahaan"
+        },
+        {
+          "left": "dissent",
+          "right": "perbedaan pendapat yang konstruktif"
+        },
+        {
+          "left": "prudence",
+          "right": "kehati-hatian finansial"
+        }
+      ],
+      "explanation": "Precise executive vocabulary helps frame dissent around shared duties."
+    },
+    {
+      "id": "s339-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this executive committee disagreement cleanly.",
+      "targetSentence": "COO: I recommend doubling our warehouse leases before peak season. CFO: I respect the growth goal, yet it is imperative that we stay within our risk appetite. COO: Fair point—provided that we lease one hub flexibly, can finance endorse a phased rollout?",
+      "dialogueLines": [
+        {
+          "speaker": "COO",
+          "text": "Fair point—provided that we lease one hub flexibly, can finance endorse a phased rollout?"
+        },
+        {
+          "speaker": "COO",
+          "text": "I recommend doubling our warehouse leases before peak season."
+        },
+        {
+          "speaker": "CFO",
+          "text": "I respect the growth goal, yet it is imperative that we stay within our risk appetite."
+        }
+      ],
+      "correctOrder": [
+        "COO: I recommend doubling our warehouse leases before peak season.",
+        "CFO: I respect the growth goal, yet it is imperative that we stay within our risk appetite.",
+        "COO: Fair point—provided that we lease one hub flexibly, can finance endorse a phased rollout?"
+      ],
+      "explanation": "Proposal -> respectful subjunctive pushback -> conditional compromise."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s339-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 256,
+      "prompt": "[Review from Stage 256] Complete the hedged suggestion: \"We ___ want to revisit the rollout sequence before Friday.\"",
+      "targetSentence": "We might want to revisit the rollout sequence before Friday.",
+      "options": [
+        "might",
+        "must to",
+        "can to",
+        "should to"
+      ],
+      "correctOption": "might",
+      "explanation": "Reviews Stage 256 hedging modal \"might want to\" for tactful suggestions."
+    },
+    {
+      "id": "s339-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 337,
+      "prompt": "[Review from Stage 337] Complete the inverted conditional: \"___ we distributed the charter earlier, voting would be finished.\"",
+      "targetSentence": "Had we distributed the charter earlier, voting would be finished.",
+      "options": [
+        "Have",
+        "Did",
+        "Had",
+        "Were"
+      ],
+      "correctOption": "Had",
+      "explanation": "Reviews Stage 337 inverted past conditional \"Had we + past participle\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

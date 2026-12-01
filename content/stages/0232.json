@@ -1,0 +1,314 @@
+{
+  "stageId": 232,
+  "stageNumber": 232,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Passive Voice for Processes",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "How coffee / apps / products are made",
+  "vocabTheme": "Roasted, tested, shipped, deployed",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Passive Voice for Processes",
+    "grammarSummary": "Use present simple passive (is/are + past participle) to describe manufacturing, coffee roasting, or software deployment steps when the process matters more than who performs each action.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Fresh Arabica beans are washed, dried, and roasted in small batches.",
+      "If a critical bug were found, the mobile build would be paused before release.",
+      "Could you tell me where these ceramic mugs are inspected and packed?"
+    ],
+    "indonesianNote": "Kalimat pasif bahasa Inggris (am/is/are + Verb 3) setara dengan awalan \"di-\" dalam bahasa Indonesia, misalnya \"are roasted\" = dipanggang atau \"is deployed\" = dirilis.",
+    "vocab": [
+      {
+        "word": "roast",
+        "pos": "verb",
+        "ipa": "/roʊst/",
+        "meaningEn": "To heat coffee beans until their flavor develops",
+        "glossId": "memanggang biji kopi",
+        "example": "Single-origin beans are roasted at precise temperatures for twelve minutes."
+      },
+      {
+        "word": "deploy",
+        "pos": "verb",
+        "ipa": "/dɪˈplɔɪ/",
+        "meaningEn": "To release tested software to live users",
+        "glossId": "merilis ke produksi",
+        "example": "Every verified update is deployed automatically on Tuesday nights."
+      },
+      {
+        "word": "inspect",
+        "pos": "verb",
+        "ipa": "/ɪnˈspɛkt/",
+        "meaningEn": "To check an item carefully for defects",
+        "glossId": "memeriksa kualitas",
+        "example": "Each parcel is inspected before the shipping label is printed."
+      },
+      {
+        "word": "batch",
+        "pos": "noun",
+        "ipa": "/bætʃ/",
+        "meaningEn": "A group of products made together at one time",
+        "glossId": "kelompok produksi",
+        "example": "This batch of espresso beans was sealed yesterday afternoon."
+      },
+      {
+        "word": "ship",
+        "pos": "verb",
+        "ipa": "/ʃɪp/",
+        "meaningEn": "To send finished goods to customers or stores",
+        "glossId": "mengirimkan barang",
+        "example": "International orders are shipped from our warehouse within forty-eight hours."
+      },
+      {
+        "word": "packaging",
+        "pos": "noun",
+        "ipa": "/ˈpækɪdʒɪŋ/",
+        "meaningEn": "Materials used to wrap and protect a product",
+        "glossId": "kemasan",
+        "example": "Recyclable packaging is chosen to cut down plastic waste."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s232-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask politely about a coffee roasting process.",
+      "targetSentence": "Could you tell me how the beans are roasted?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "how",
+        "the",
+        "beans",
+        "are",
+        "roasted",
+        "is",
+        "roasting"
+      ],
+      "hint": "Use plural \"are\" + past participle \"roasted\".",
+      "explanation": "Plural \"beans\" requires \"are roasted\" in present simple passive."
+    },
+    {
+      "id": "s232-ex02",
+      "type": "word_bank",
+      "prompt": "Build a conditional sentence about software quality checks.",
+      "targetSentence": "If tests failed, the update would not be deployed.",
+      "wordTiles": [
+        "if",
+        "tests",
+        "failed",
+        "the",
+        "update",
+        "would",
+        "not",
+        "be",
+        "deployed",
+        "deploy",
+        "is"
+      ],
+      "hint": "Combine \"would not be\" with the past participle.",
+      "explanation": "Passive with modal \"would\" follows the pattern \"would (not) be + past participle\"."
+    },
+    {
+      "id": "s232-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask about warehouse shipping.",
+      "targetSentence": "Do you know where the orders are shipped from?",
+      "wordTiles": [
+        "do",
+        "you",
+        "know",
+        "where",
+        "the",
+        "orders",
+        "are",
+        "shipped",
+        "from",
+        "ship",
+        "was"
+      ],
+      "hint": "Keep statement order after \"where\".",
+      "explanation": "Indirect question + passive: \"where the orders are shipped from\"."
+    },
+    {
+      "id": "s232-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the process step: \"After harvesting, the cherries ___ washed and sorted by hand.\"",
+      "targetSentence": "After harvesting, the cherries are washed and sorted by hand.",
+      "options": [
+        "are",
+        "is",
+        "were",
+        "be"
+      ],
+      "correctOption": "are",
+      "explanation": "Present simple passive for a recurring process with plural \"cherries\" uses \"are\"."
+    },
+    {
+      "id": "s232-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional step: \"If a defect appeared, the entire batch ___ be inspected again.\"",
+      "targetSentence": "If a defect appeared, the entire batch would be inspected again.",
+      "options": [
+        "is",
+        "has",
+        "was",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "Hypothetical process rule uses \"would be + past participle\"."
+    },
+    {
+      "id": "s232-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the passive verb form.",
+      "flawedSentence": "If the build passes, the mobile app would be deploy automatically.",
+      "targetSentence": "If the build passed, the mobile app would be deployed automatically.",
+      "options": [
+        "If the build passed, the mobile app would deploying automatically.",
+        "If the build passed, the mobile app would be deployed automatically.",
+        "If the build passes, the mobile app was deployed automatically.",
+        "If the build passed, the mobile app would be deploys automatically."
+      ],
+      "correctOption": "If the build passed, the mobile app would be deployed automatically.",
+      "explanation": "Passive voice requires the past participle \"deployed\" after \"would be\"."
+    },
+    {
+      "id": "s232-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about packaging.",
+      "targetSentence": "Every bottle is sealed and labeled before it leaves the factory.",
+      "hint": "Notice the two passive participles: \"sealed\" and \"labeled\".",
+      "explanation": "Singular \"Every bottle\" pairs with \"is\" and two past participles."
+    },
+    {
+      "id": "s232-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this indirect question aloud with clear rising-falling intonation.",
+      "targetSentence": "Could you tell me when the final firmware is tested and approved?",
+      "phoneticTip": "Pronounce the /ɪd/ ending clearly in \"tested\" and /d/ in \"approved\".",
+      "explanation": "Clear -ed endings keep passive process descriptions easy to follow."
+    },
+    {
+      "id": "s232-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Biji kopi pilihan dipanggang perlahan agar aromanya tetap terjaga.",
+      "prompt": "Translate into English: \"Biji kopi pilihan dipanggang perlahan agar aromanya tetap terjaga.\"",
+      "targetSentence": "Selected coffee beans are roasted slowly so their aroma stays rich.",
+      "options": [
+        "Selected coffee beans is roasted slowly for keeping aroma.",
+        "Selected coffee beans roast slowly so they are rich.",
+        "Selecting coffee beans were roasting slowly to keep their aroma.",
+        "Selected coffee beans are roasted slowly so their aroma stays rich."
+      ],
+      "correctOption": "Selected coffee beans are roasted slowly so their aroma stays rich.",
+      "explanation": "\"Dipanggang\" translates to plural present passive \"are roasted\"."
+    },
+    {
+      "id": "s232-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Every new feature is tested carefully before it is shipped.\"",
+      "targetSentence": "Setiap fitur baru diuji dengan teliti sebelum dirilis ke pengguna.",
+      "options": [
+        "Setiap fitur baru diuji dengan teliti sebelum dirilis ke pengguna.",
+        "Semua fitur lama sedang diuji setelah dikirim minggu lalu.",
+        "Setiap fitur baru menguji pengguna sebelum dikirimkan.",
+        "Fitur baru tersebut tidak perlu diuji sebelum dikirim."
+      ],
+      "correctOption": "Setiap fitur baru diuji dengan teliti sebelum dirilis ke pengguna.",
+      "explanation": "\"Is tested\" dan \"is shipped\" diterjemahkan menggunakan kata kerja pasif berawalan \"di-\"."
+    },
+    {
+      "id": "s232-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each process verb or noun with its Indonesian meaning.",
+      "targetSentence": "Matched four production process terms.",
+      "pairs": [
+        {
+          "left": "roast",
+          "right": "memanggang biji kopi"
+        },
+        {
+          "left": "deploy",
+          "right": "merilis ke produksi"
+        },
+        {
+          "left": "inspect",
+          "right": "memeriksa kualitas"
+        },
+        {
+          "left": "packaging",
+          "right": "kemasan"
+        }
+      ],
+      "explanation": "Key vocabulary for explaining how products and apps are built."
+    },
+    {
+      "id": "s232-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this roastery tour Q&A into logical order.",
+      "targetSentence": "Visitor: Could you tell me how long each batch is roasted? Guide: Usually twelve minutes, then the beans are cooled right away. Visitor: That explains why the espresso tastes so clean and balanced.",
+      "dialogueLines": [
+        {
+          "speaker": "Visitor",
+          "text": "That explains why the espresso tastes so clean and balanced."
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Could you tell me how long each batch is roasted?"
+        },
+        {
+          "speaker": "Guide",
+          "text": "Usually twelve minutes, then the beans are cooled right away."
+        }
+      ],
+      "correctOrder": [
+        "Visitor: Could you tell me how long each batch is roasted?",
+        "Guide: Usually twelve minutes, then the beans are cooled right away.",
+        "Visitor: That explains why the espresso tastes so clean and balanced."
+      ],
+      "explanation": "Ask about the roasting step -> explain timing and cooling -> react to the explanation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s232-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 231,
+      "prompt": "[Review from Stage 231] Complete: \"New engineers soon get used to ___ automated checks.\"",
+      "targetSentence": "New engineers soon get used to running automated checks.",
+      "options": [
+        "run",
+        "running",
+        "ran",
+        "runs"
+      ],
+      "correctOption": "running",
+      "explanation": "Reviews Stage 231: \"get used to\" is followed by verb-ing."
+    },
+    {
+      "id": "s232-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 135,
+      "prompt": "[Review from Stage 135] Complete the postal request: \"Could I have a ___ number for this fragile parcel?\"",
+      "targetSentence": "Could I have a tracking number for this fragile parcel?",
+      "options": [
+        "boarding",
+        "customs",
+        "tracking",
+        "billing"
+      ],
+      "correctOption": "tracking",
+      "explanation": "Reviews Stage 135 package delivery vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

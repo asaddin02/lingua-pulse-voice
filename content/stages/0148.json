@@ -1,0 +1,267 @@
+{
+  "stageId": 148,
+  "stageNumber": 148,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Clear /ɪ/ vs /iː/ Vowel Contrasts",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Minimal pairs (live/leave, sit/seat)",
+  "vocabTheme": "Everyday high-frequency pairs",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Minimal pairs (live/leave, sit/seat)",
+    "grammarSummary": "Contrast short relaxed /ɪ/ (live, sit, ship, fill, slip) with long tense /iː/ (leave, seat, sheep, feel, sleep) by tightening and spreading your lips for /iː/.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Where do you live (/lɪv/), and what time do you leave (/liːv/)?",
+      "Please sit (/sɪt/) down in the window seat (/siːt/).",
+      "Fill (/fɪl/) the bottle and feel (/fiːl/) how cold it is."
+    ],
+    "indonesianNote": "Bahasa Indonesia hanya memiliki satu bunyi \"i\", sehingga penutur Indonesia sering menyamakan \"live\" (/lɪv/) dan \"leave\" (/liːv/). Untuk /iː/, tarik sudut bibir seperti tersenyum dan panjangkan vokal; untuk /ɪ/, lepaskan rahang dan ucapkan singkat.",
+    "vocab": [
+      {
+        "word": "live",
+        "pos": "verb",
+        "ipa": "/lɪv/",
+        "meaningEn": "To have your home in a particular place",
+        "glossId": "tinggal",
+        "example": "My cousins live near the central station."
+      },
+      {
+        "word": "leave",
+        "pos": "verb",
+        "ipa": "/liːv/",
+        "meaningEn": "To depart or go away from a place",
+        "glossId": "berangkat",
+        "example": "Our morning train will leave at seven sharp."
+      },
+      {
+        "word": "sit",
+        "pos": "verb",
+        "ipa": "/sɪt/",
+        "meaningEn": "To rest your body on a chair or bench",
+        "glossId": "duduk",
+        "example": "Come sit beside me near the window."
+      },
+      {
+        "word": "seat",
+        "pos": "noun",
+        "ipa": "/siːt/",
+        "meaningEn": "A chair or reserved place for sitting",
+        "glossId": "tempat duduk",
+        "example": "Check your ticket to find your seat number."
+      },
+      {
+        "word": "fill",
+        "pos": "verb",
+        "ipa": "/fɪl/",
+        "meaningEn": "To put liquid or items into a container until full",
+        "glossId": "mengisi",
+        "example": "Fill your water bottle before boarding the bus."
+      },
+      {
+        "word": "feel",
+        "pos": "verb",
+        "ipa": "/fiːl/",
+        "meaningEn": "To experience a physical sensation or emotion",
+        "glossId": "merasa",
+        "example": "I feel much more energetic after a good sleep."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s148-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, contrasting short /ɪ/ in \"live\" with long /iː/ in \"leave\".",
+      "targetSentence": "We live close to the port, so we leave late.",
+      "phoneticTip": "Keep \"live\" (/lɪv/) crisp and relaxed; stretch \"leave\" (/liːv/) with spread lips.",
+      "explanation": "Clear vowel length prevents listeners from confusing \"live\" and \"leave\"."
+    },
+    {
+      "id": "s148-ex02",
+      "type": "speak_phrase",
+      "prompt": "Speak this boarding instruction aloud with distinct /ɪ/ and /iː/ vowels.",
+      "targetSentence": "Please sit down in the front window seat.",
+      "phoneticTip": "Relax your tongue for \"sit\" (/sɪt/) and tense it high for \"seat\" (/siːt/).",
+      "explanation": "Polite seat instructions rely on separating \"sit\" from \"seat\"."
+    },
+    {
+      "id": "s148-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice contrasting \"ship\" and \"sheep\" in one smooth sentence.",
+      "targetSentence": "A big cargo ship passed the green hill of sheep.",
+      "phoneticTip": "Shorten \"ship\" (/ʃɪp/) and hold the tense /iː/ in \"sheep\" (/ʃiːp/).",
+      "explanation": "Exaggerating the length difference in drills builds lasting muscle memory."
+    },
+    {
+      "id": "s148-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this everyday reminder with clear /ɪ/ vs /iː/ contrast.",
+      "targetSentence": "Fill the cold glass and feel the fresh breeze.",
+      "phoneticTip": "Keep \"fill\" (/fɪl/) short before /l/, and stretch \"feel\" (/fiːl/).",
+      "explanation": "Dark /l/ after vowels can blur /ɪ/ and /iː/ unless you keep /iː/ tense."
+    },
+    {
+      "id": "s148-ex05",
+      "type": "speak_phrase",
+      "prompt": "Shadow this warning and rest sentence clearly.",
+      "targetSentence": "Don't slip on the wet floor before you sleep.",
+      "phoneticTip": "Drop your jaw slightly on \"slip\" (/slɪp/); smile slightly on \"sleep\" (/sliːp/).",
+      "explanation": "Contrasting \"slip\" and \"sleep\" sharpens vowel precision after consonant clusters."
+    },
+    {
+      "id": "s148-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this question with natural rising-falling intonation.",
+      "targetSentence": "Did he live in Bali before he had to leave?",
+      "phoneticTip": "Stress \"live\" (/lɪv/) mid-sentence and hold \"leave\" (/liːv/) at the end.",
+      "explanation": "Final-position vowels are easiest to monitor for clear length."
+    },
+    {
+      "id": "s148-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "leave",
+      "options": [
+        "leave",
+        "live"
+      ],
+      "correctOption": "leave",
+      "minimalPair": {
+        "targetWord": "leave",
+        "contrastWord": "live",
+        "targetIpa": "/liːv/",
+        "contrastIpa": "/lɪv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Listen for the longer, brighter /iː/ vowel in \"leave\".",
+      "explanation": "\"Leave\" (/liːv/) has a tense long vowel, while \"live\" (/lɪv/) is short and relaxed."
+    },
+    {
+      "id": "s148-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "sit",
+      "options": [
+        "seat",
+        "sit"
+      ],
+      "correctOption": "sit",
+      "minimalPair": {
+        "targetWord": "sit",
+        "contrastWord": "seat",
+        "targetIpa": "/sɪt/",
+        "contrastIpa": "/siːt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Notice the quick, clipped /ɪ/ before /t/ in \"sit\".",
+      "explanation": "\"Sit\" (/sɪt/) uses short /ɪ/, whereas \"seat\" (/siːt/) uses long /iː/."
+    },
+    {
+      "id": "s148-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "Please leave your bag near the empty seat.",
+      "hint": "Both \"leave\" and \"seat\" use long /iː/.",
+      "explanation": "Recognizing long /iː/ in connected speech improves listening accuracy."
+    },
+    {
+      "id": "s148-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type what the speaker says.",
+      "targetSentence": "I feel ready to sit by the window now.",
+      "hint": "Notice \"feel\" (long /iː/) and \"sit\" (short /ɪ/).",
+      "explanation": "Listening for vowel tension helps distinguish similar-sounding verbs."
+    },
+    {
+      "id": "s148-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this train-boarding exchange into natural order.",
+      "targetSentence": "Attendant: Excuse me, is this your seat? Passenger: Sorry, I will sit in row six instead. Attendant: Thanks, we leave in three minutes.",
+      "dialogueLines": [
+        {
+          "speaker": "Attendant",
+          "text": "Thanks, we leave in three minutes."
+        },
+        {
+          "speaker": "Attendant",
+          "text": "Excuse me, is this your seat?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Sorry, I will sit in row six instead."
+        }
+      ],
+      "correctOrder": [
+        "Attendant: Excuse me, is this your seat?",
+        "Passenger: Sorry, I will sit in row six instead.",
+        "Attendant: Thanks, we leave in three minutes."
+      ],
+      "explanation": "Check the seat -> apologize and move to sit -> confirm departure time."
+    },
+    {
+      "id": "s148-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this brief hostel conversation about travel plans.",
+      "targetSentence": "Maya: Where do you live in Indonesia? Kevin: I live in Bandung, and I leave tomorrow. Maya: Have a safe trip and get some sleep!",
+      "dialogueLines": [
+        {
+          "speaker": "Kevin",
+          "text": "I live in Bandung, and I leave tomorrow."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Have a safe trip and get some sleep!"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Where do you live in Indonesia?"
+        }
+      ],
+      "correctOrder": [
+        "Maya: Where do you live in Indonesia?",
+        "Kevin: I live in Bandung, and I leave tomorrow.",
+        "Maya: Have a safe trip and get some sleep!"
+      ],
+      "explanation": "Question with \"live\" -> answer contrasting \"live\" and \"leave\" -> warm send-off."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s148-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 147,
+      "prompt": "[Review from Stage 147] Complete the forecast: \"It ___ rain later, so bring an umbrella.\"",
+      "targetSentence": "It will rain later, so bring an umbrella.",
+      "options": [
+        "was",
+        "will",
+        "does",
+        "is"
+      ],
+      "correctOption": "will",
+      "explanation": "Use \"will + base verb\" for weather predictions."
+    },
+    {
+      "id": "s148-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 146,
+      "prompt": "[Review from Stage 146] Pick the sentence with correct zero conditional grammar.",
+      "flawedSentence": "If you skips watering the fern, it dries out.",
+      "targetSentence": "If you skip watering the fern, it dries out.",
+      "options": [
+        "If you skipping watering the fern, it dries out.",
+        "If you skip watering the fern, it dries out.",
+        "If you skipped watering the fern, it drying out.",
+        "If you skip watering the fern, it dry out."
+      ],
+      "correctOption": "If you skip watering the fern, it dries out.",
+      "explanation": "\"You\" takes base verb \"skip\", and \"it\" takes \"dries\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

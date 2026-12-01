@@ -1,0 +1,324 @@
+{
+  "stageId": 374,
+  "stageNumber": 374,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Rebuilding Trust After a Public Misstep",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Past acknowledgment + verifiable future commitments",
+  "vocabTheme": "Audit, transparency report, guardrails",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past acknowledgment + verifiable future commitments",
+    "grammarSummary": "Rebuild credibility after a public misstep by pairing candid past counterfactuals (Had we listened earlier...) with verifiable future guardrails using negative inversion (Not only...), mandative subjunctive (imperative that...), and conditional accountability (Provided that...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Had we solicited external review before launching that update, we would have caught the privacy flaw immediately.",
+      "Not only are we publishing a quarterly transparency report, but independent auditors now verify every automated guardrail.",
+      "It is imperative that our post-incident commitments carry dated public milestones rather than vague pledges."
+    ],
+    "indonesianNote": "Kepercayaan publik tidak pulih hanya lewat permintaan maaf. Gabungkan pengakuan jujur atas kekeliruan masa lalu (\"Had we consulted users earlier...\") dengan komitmen masa depan yang dapat diverifikasi seperti laporan transparansi berkala dan audit independen.",
+    "vocab": [
+      {
+        "word": "transparency report",
+        "pos": "noun phrase",
+        "ipa": "/trænsˈpærənsi rɪˈpɔːrt/",
+        "meaningEn": "Regular public disclosure detailing incidents, audits, and compliance metrics",
+        "glossId": "laporan transparansi berkala",
+        "example": "Our semi-annual transparency report publishes every external audit finding."
+      },
+      {
+        "word": "guardrails",
+        "pos": "noun",
+        "ipa": "/ˈɡɑːrdreɪlz/",
+        "meaningEn": "Automated technical and policy boundaries preventing recurring operational errors",
+        "glossId": "pagar pengaman operasional",
+        "example": "Engineering deployed automated guardrails blocking unreviewed permission changes."
+      },
+      {
+        "word": "credibility",
+        "pos": "noun",
+        "ipa": "/ˌkrɛdəˈbɪləti/",
+        "meaningEn": "Earned trustworthiness backed by consistent follow-through over time",
+        "glossId": "kredibilitas yang teruji",
+        "example": "Executive credibility rebounds only when public promises match audited results."
+      },
+      {
+        "word": "misstep",
+        "pos": "noun",
+        "ipa": "/ˈmɪsstɛp/",
+        "meaningEn": "A visible strategic or communication blunder damaging stakeholder trust",
+        "glossId": "kekeliruan langkah strategis",
+        "example": "Candid acknowledgment of our pricing misstep halted customer backlash."
+      },
+      {
+        "word": "verifiable",
+        "pos": "adjective",
+        "ipa": "/ˈvɛrɪfaɪəbəl/",
+        "meaningEn": "Capable of being independently checked and proven against objective evidence",
+        "glossId": "dapat diverifikasi secara objektif",
+        "example": "Stakeholders expect verifiable milestones instead of polished public apologies."
+      },
+      {
+        "word": "redress",
+        "pos": "noun",
+        "ipa": "/rɪˈdrɛs/",
+        "meaningEn": "Tangible corrective remedy compensating parties harmed by a mistake",
+        "glossId": "pemulihan kerugian nyata",
+        "example": "We offered immediate billing redress to every merchant affected by the error."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s374-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to acknowledge a past error with an inverted counterfactual.",
+      "targetSentence": "Had we sought external review earlier, this public misstep would never have occurred.",
+      "wordTiles": [
+        "had",
+        "we",
+        "sought",
+        "external",
+        "review",
+        "earlier",
+        "this",
+        "public",
+        "misstep",
+        "would",
+        "never",
+        "have",
+        "occurred",
+        "seek",
+        "occurs"
+      ],
+      "hint": "Start with \"Had we sought external review earlier\".",
+      "explanation": "Inverted third conditional demonstrates unhedged ownership of a preventable mistake."
+    },
+    {
+      "id": "s374-ex02",
+      "type": "word_bank",
+      "prompt": "Build a C1 negative inversion showcasing verifiable institutional guardrails.",
+      "targetSentence": "Not only have we installed strict guardrails, but our transparency report publishes quarterly.",
+      "wordTiles": [
+        "not",
+        "only",
+        "have",
+        "we",
+        "installed",
+        "strict",
+        "guardrails",
+        "but",
+        "our",
+        "transparency",
+        "report",
+        "publishes",
+        "quarterly",
+        "has",
+        "publish"
+      ],
+      "hint": "Invert \"have\" before \"we\" right after \"Not only\".",
+      "explanation": "Negative inversion pairs internal technical guardrails with external public reporting."
+    },
+    {
+      "id": "s374-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a mandative subjunctive standard for post-misstep accountability.",
+      "targetSentence": "It is imperative that every future commitment remain independently verifiable.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "future",
+        "commitment",
+        "remain",
+        "independently",
+        "verifiable",
+        "remains",
+        "remained"
+      ],
+      "hint": "Use bare infinitive \"remain\" after \"imperative that\".",
+      "explanation": "Mandative subjunctive establishes an objective bar for trust recovery."
+    },
+    {
+      "id": "s374-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the trust-rebuilding observation: \"___ does stakeholder credibility return overnight after a major governance misstep.\"",
+      "targetSentence": "Seldom does stakeholder credibility return overnight after a major governance misstep.",
+      "options": [
+        "Always",
+        "Often",
+        "Usually",
+        "Seldom"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "Fronting \"Seldom\" triggers auxiliary-subject inversion (\"Seldom does...\")."
+    },
+    {
+      "id": "s374-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional accountability commitment: \"___ that our independent audit clears every benchmark, enterprise renewals will stabilize by Q4.\"",
+      "targetSentence": "Provided that our independent audit clears every benchmark, enterprise renewals will stabilize by Q4.",
+      "options": [
+        "Whereas",
+        "Provided",
+        "Unless",
+        "Despite"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" ties commercial recovery honestly to verified audit performance."
+    },
+    {
+      "id": "s374-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive verb error.",
+      "flawedSentence": "It is essential that our transparency report discloses both resolved incidents and open audit items.",
+      "targetSentence": "It is essential that our transparency report disclose both resolved incidents and open audit items.",
+      "options": [
+        "It is essential that our transparency report disclose both resolved incidents and open audit items.",
+        "It is essential for our transparency report discloses both resolved incidents and open audit items.",
+        "It is essential that our transparency report disclosed both resolved incidents and open audit items.",
+        "It is essential that our transparency report disclosing both resolved incidents and open audit items."
+      ],
+      "correctOption": "It is essential that our transparency report disclose both resolved incidents and open audit items.",
+      "explanation": "After \"essential that\", use bare infinitive \"disclose\", not \"discloses\"."
+    },
+    {
+      "id": "s374-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact trust-recovery safeguard.",
+      "targetSentence": "Were any automated guardrail to fail again, deployments would halt automatically pending human review.",
+      "hint": "Notice the inverted second conditional \"Were any automated guardrail to fail\".",
+      "explanation": "Demonstrates durable engineering safeguards that prevent repeat missteps."
+    },
+    {
+      "id": "s374-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this candid leadership reflection aloud with calm poise.",
+      "targetSentence": "Rarely do customers expect perfection, yet they rightly demand rapid redress and verifiable proof.",
+      "phoneticTip": "Pause lightly before \"yet\" and emphasize \"rapid redress\" and \"verifiable proof\".",
+      "explanation": "Negative inversion frames trust rebuilding around action rather than perfection."
+    },
+    {
+      "id": "s374-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi direksi untuk menerbitkan laporan transparansi secara berkala demi memulihkan kredibilitas publik.",
+      "prompt": "Translate into C1 executive English: \"Sangat penting bagi direksi untuk menerbitkan laporan transparansi secara berkala demi memulihkan kredibilitas publik.\"",
+      "targetSentence": "It is imperative that the board publish a regular transparency report to restore public credibility.",
+      "options": [
+        "The board rarely published transparency reports because public credibility no longer mattered.",
+        "It is imperative that the board hides its transparency report to protect public credibility.",
+        "It is optional whether the board issues transparency reports after restoring credibility.",
+        "It is imperative that the board publish a regular transparency report to restore public credibility."
+      ],
+      "correctOption": "It is imperative that the board publish a regular transparency report to restore public credibility.",
+      "explanation": "Uses formal mandative subjunctive \"imperative that the board publish\"."
+    },
+    {
+      "id": "s374-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Rather than offering vague assurances, we established independent audits and immediate billing redress.\"",
+      "targetSentence": "Alih-alih memberikan janji yang samar, kami menetapkan audit independen dan pemulihan tagihan secara langsung.",
+      "options": [
+        "Kami memilih memberikan janji umum tanpa melibatkan auditor independen maupun pengembalian tagihan.",
+        "Pemulihan tagihan hanya berlaku bagi pelanggan baru setelah audit selesai tahun depan.",
+        "Alih-alih memberikan janji yang samar, kami menetapkan audit independen dan pemulihan tagihan secara langsung.",
+        "Audit independen ditunda sementara kami menyiapkan pernyataan maaf yang lebih panjang."
+      ],
+      "correctOption": "Alih-alih memberikan janji yang samar, kami menetapkan audit independen dan pemulihan tagihan secara langsung.",
+      "explanation": "Menerjemahkan \"Rather than...\" menjadi \"Alih-alih...\" secara idiomatis dan tegas."
+    },
+    {
+      "id": "s374-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each trust-recovery term with its Indonesian equivalent.",
+      "targetSentence": "Matched four trust-rebuilding terms.",
+      "pairs": [
+        {
+          "left": "transparency report",
+          "right": "laporan transparansi berkala"
+        },
+        {
+          "left": "guardrails",
+          "right": "pagar pengaman operasional"
+        },
+        {
+          "left": "misstep",
+          "right": "kekeliruan langkah strategis"
+        },
+        {
+          "left": "redress",
+          "right": "pemulihan kerugian nyata"
+        }
+      ],
+      "explanation": "Core vocabulary for rebuilding stakeholder credibility after a misstep."
+    },
+    {
+      "id": "s374-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this enterprise customer advisory board review after a public misstep.",
+      "targetSentence": "Customer Chair: Your apology sounded sincere, yet our security team still wants proof the error cannot repeat. CEO: Understandably—not only have we added automated release guardrails, but our external audit summary posts publicly every quarter. Customer Chair: Having verifiable third-party oversight gives us a clear reason to stay.",
+      "dialogueLines": [
+        {
+          "speaker": "Customer Chair",
+          "text": "Having verifiable third-party oversight gives us a clear reason to stay."
+        },
+        {
+          "speaker": "Customer Chair",
+          "text": "Your apology sounded sincere, yet our security team still wants proof the error cannot repeat."
+        },
+        {
+          "speaker": "CEO",
+          "text": "Understandably—not only have we added automated release guardrails, but our external audit summary posts publicly every quarter."
+        }
+      ],
+      "correctOrder": [
+        "Customer Chair: Your apology sounded sincere, yet our security team still wants proof the error cannot repeat.",
+        "CEO: Understandably—not only have we added automated release guardrails, but our external audit summary posts publicly every quarter.",
+        "Customer Chair: Having verifiable third-party oversight gives us a clear reason to stay."
+      ],
+      "explanation": "Skepticism after apology -> verifiable guardrails + public audit -> renewed customer confidence."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s374-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 372,
+      "prompt": "[Review from Stage 372] Complete the ethical AI commitment: \"Not only does C2PA verify ___, but it gives audiences tamper-evident proof.\"",
+      "targetSentence": "Not only does C2PA verify authenticity, but it gives audiences tamper-evident proof.",
+      "options": [
+        "authenticity",
+        "hesitation",
+        "speculation",
+        "dilution"
+      ],
+      "correctOption": "authenticity",
+      "explanation": "Reviews Stage 372 provenance vocabulary \"authenticity\"."
+    },
+    {
+      "id": "s374-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Choose the most transparent bad-news update to a client.",
+      "flawedSentence": "Everything is completely fine, although your integration might quietly break next week.",
+      "targetSentence": "We identified a migration bug early and have already scheduled a zero-downtime patch for Tuesday.",
+      "options": [
+        "Please ignore any errors you see until our engineering team returns from vacation.",
+        "We decided not to tell clients about the bug until someone complains.",
+        "We identified a migration bug early and have already scheduled a zero-downtime patch for Tuesday.",
+        "Everything is completely fine, although your integration might quietly break next week."
+      ],
+      "correctOption": "We identified a migration bug early and have already scheduled a zero-downtime patch for Tuesday.",
+      "explanation": "Reviews Stage 289 early transparency paired with a concrete mitigation plan."
+    }
+  ],
+  "contentStatus": "authored"
+}

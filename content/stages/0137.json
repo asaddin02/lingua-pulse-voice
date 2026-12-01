@@ -1,0 +1,315 @@
+{
+  "stageId": 137,
+  "stageNumber": 137,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Goals for This Year",
+  "focusTag": "going_to_future",
+  "grammarFocus": "Will vs. going to for decisions vs. plans",
+  "vocabTheme": "Fitness, English, career, savings",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Will vs. going to for decisions vs. plans",
+    "grammarSummary": "Use \"be going to + base verb\" for plans and goals you already decided on, and \"will + base verb\" for spontaneous decisions or promises made right now.",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "I am going to run three times a week to build my fitness.",
+      "She is going to save twenty percent of her bonus this year.",
+      "That study group sounds great—I'll sign up tonight!"
+    ],
+    "indonesianNote": "Gunakan \"be going to\" untuk rencana atau target yang sudah dipikirkan sebelumnya (I'm going to improve my English). Gunakan \"will\" (sering disingkat 'll) untuk keputusan spontan yang baru dibuat saat berbicara (I'll join you!).",
+    "vocab": [
+      {
+        "word": "fitness",
+        "pos": "noun",
+        "ipa": "/ˈfɪtnəs/",
+        "meaningEn": "The state of being physically strong, healthy, and active",
+        "glossId": "kebugaran tubuh",
+        "example": "Cycling to work twice a week improved my overall fitness."
+      },
+      {
+        "word": "career",
+        "pos": "noun",
+        "ipa": "/kəˈrɪər/",
+        "meaningEn": "Your long-term professional path and work growth",
+        "glossId": "karier",
+        "example": "He wants to take a data course to grow his career."
+      },
+      {
+        "word": "goal",
+        "pos": "noun",
+        "ipa": "/ɡoʊl/",
+        "meaningEn": "A clear result you plan and work to achieve",
+        "glossId": "tujuan",
+        "example": "My main goal this year is speaking English smoothly at work."
+      },
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "An important step marking real progress toward a big goal",
+        "glossId": "tonggak pencapaian",
+        "example": "Finishing my first ten-kilometer run felt like a huge milestone."
+      },
+      {
+        "word": "habit",
+        "pos": "noun",
+        "ipa": "/ˈhæbɪt/",
+        "meaningEn": "A small regular action repeated until it feels natural",
+        "glossId": "kebiasaan",
+        "example": "Reading ten pages every night is an easy habit to keep."
+      },
+      {
+        "word": "emergency fund",
+        "pos": "noun",
+        "ipa": "/ɪˈmɜːrdʒənsi fʌnd/",
+        "meaningEn": "Saved money kept only for unexpected bills or crises",
+        "glossId": "dana darurat",
+        "example": "We are going to build a six-month emergency fund by December."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s137-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to share a planned fitness goal.",
+      "targetSentence": "I am going to jog every morning before work.",
+      "wordTiles": [
+        "i",
+        "am",
+        "going",
+        "to",
+        "jog",
+        "every",
+        "morning",
+        "before",
+        "work",
+        "jogging",
+        "is"
+      ],
+      "hint": "Use \"am going to\" followed by the base verb \"jog\".",
+      "explanation": "\"Be going to + base verb\" states an already-decided personal plan."
+    },
+    {
+      "id": "s137-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a planned savings goal for this year.",
+      "targetSentence": "We are going to build an emergency fund this year.",
+      "wordTiles": [
+        "we",
+        "are",
+        "going",
+        "to",
+        "build",
+        "an",
+        "emergency",
+        "fund",
+        "this",
+        "year",
+        "is",
+        "building"
+      ],
+      "hint": "Pair \"We\" with \"are going to build\".",
+      "explanation": "Plural \"we\" takes \"are going to + base verb\"."
+    },
+    {
+      "id": "s137-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to invite a friend to join your study goal.",
+      "targetSentence": "Would you like to practice English together next week?",
+      "wordTiles": [
+        "would",
+        "you",
+        "like",
+        "to",
+        "practice",
+        "english",
+        "together",
+        "next",
+        "week",
+        "practicing",
+        "will"
+      ],
+      "hint": "Follow \"Would you like to\" with the base verb \"practice\".",
+      "explanation": "\"Would you like to...\" invites someone politely to share a future activity."
+    },
+    {
+      "id": "s137-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the planned career step: \"Siti ___ take an online course in project management.\"",
+      "targetSentence": "Siti is going to take an online course in project management.",
+      "options": [
+        "are going to",
+        "is going to",
+        "going to",
+        "is go to"
+      ],
+      "correctOption": "is going to",
+      "explanation": "Singular \"Siti\" takes \"is going to + base verb\" for a prior plan."
+    },
+    {
+      "id": "s137-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the spontaneous decision made right now: \"Oh, you need a running buddy? I ___ join you tomorrow!\"",
+      "targetSentence": "Oh, you need a running buddy? I will join you tomorrow!",
+      "options": [
+        "will",
+        "going to",
+        "am going",
+        "was"
+      ],
+      "correctOption": "will",
+      "explanation": "Use \"will\" for a spontaneous decision made at the moment of speaking."
+    },
+    {
+      "id": "s137-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the future plan grammar.",
+      "flawedSentence": "They going to save more money for their career transition.",
+      "targetSentence": "They are going to save more money for their career transition.",
+      "options": [
+        "They will going to save more money for their career transition.",
+        "They are going to saving more money for their career transition.",
+        "They are going to save more money for their career transition.",
+        "They is going to save more money for their career transition."
+      ],
+      "correctOption": "They are going to save more money for their career transition.",
+      "explanation": "Never drop \"be\" (\"are\") before \"going to + base verb\"."
+    },
+    {
+      "id": "s137-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the speaker's English study goal.",
+      "targetSentence": "I want to read one short English book every month this year.",
+      "hint": "Listen for \"want to read\" and \"every month\".",
+      "explanation": "\"Want to + base verb\" clearly states a personal learning ambition."
+    },
+    {
+      "id": "s137-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this yearly goal aloud with confident energy.",
+      "targetSentence": "This year I'm going to focus on my fitness and steady savings.",
+      "phoneticTip": "Stress \"focus\", \"fitness\", and \"steady savings\" clearly.",
+      "explanation": "Sharing concrete goals out loud builds clear future-tense fluency."
+    },
+    {
+      "id": "s137-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tahun ini saya berencana meningkatkan kemampuan bahasa Inggris untuk karier saya.",
+      "prompt": "Translate into English: \"Tahun ini saya berencana meningkatkan kemampuan bahasa Inggris untuk karier saya.\"",
+      "targetSentence": "This year I am going to improve my English for my career.",
+      "options": [
+        "I am going to quit my job and travel tomorrow.",
+        "My coworker already finished her English course last month.",
+        "Last year I forgot to study English for my job.",
+        "This year I am going to improve my English for my career."
+      ],
+      "correctOption": "This year I am going to improve my English for my career.",
+      "explanation": "\"Berencana meningkatkan\" = am going to improve."
+    },
+    {
+      "id": "s137-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"That's a smart habit—I'll start tracking my savings tonight too.\"",
+      "targetSentence": "Itu kebiasaan yang cerdas—saya juga akan mulai mencatat tabungan malam ini.",
+      "options": [
+        "Saya tidak punya tujuan keuangan apa pun untuk tahun ini.",
+        "Itu kebiasaan yang cerdas—saya juga akan mulai mencatat tabungan malam ini.",
+        "Apakah kamu mau berlari bersama di taman besok pagi?",
+        "Saya sudah berhenti mencatat pengeluaran bulanan sejak tahun lalu."
+      ],
+      "correctOption": "Itu kebiasaan yang cerdas—saya juga akan mulai mencatat tabungan malam ini.",
+      "explanation": "\"I'll start\" menunjukkan keputusan spontan saat itu juga."
+    },
+    {
+      "id": "s137-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each goal-setting word with its Indonesian meaning.",
+      "targetSentence": "Matched four personal goal vocabulary items.",
+      "pairs": [
+        {
+          "left": "fitness",
+          "right": "kebugaran tubuh"
+        },
+        {
+          "left": "career",
+          "right": "karier"
+        },
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian"
+        },
+        {
+          "left": "emergency fund",
+          "right": "dana darurat"
+        }
+      ],
+      "explanation": "Useful words for discussing annual plans and habits."
+    },
+    {
+      "id": "s137-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this New Year goal conversation between friends.",
+      "targetSentence": "Daniel: What is your biggest goal for this year? Grace: I am going to practice English speaking fifteen minutes every day. Daniel: That's inspiring—I'll join you and practice together next week!",
+      "dialogueLines": [
+        {
+          "speaker": "Grace",
+          "text": "I am going to practice English speaking fifteen minutes every day."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "That's inspiring—I'll join you and practice together next week!"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "What is your biggest goal for this year?"
+        }
+      ],
+      "correctOrder": [
+        "Daniel: What is your biggest goal for this year?",
+        "Grace: I am going to practice English speaking fifteen minutes every day.",
+        "Daniel: That's inspiring—I'll join you and practice together next week!"
+      ],
+      "explanation": "Ask about goal -> state existing plan (\"going to\") -> make spontaneous decision (\"I'll\")."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s137-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 132,
+      "prompt": "[Review from Stage 132] Complete the budget goal: \"We don't have ___ savings yet for a new bike.\"",
+      "targetSentence": "We don't have enough savings yet for a new bike.",
+      "options": [
+        "enough",
+        "too many",
+        "much",
+        "many"
+      ],
+      "correctOption": "enough",
+      "explanation": "Reviews \"enough\" before nouns (\"enough savings\")."
+    },
+    {
+      "id": "s137-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 129,
+      "prompt": "[Review from Stage 129] Complete the purpose phrase: \"I use a habit tracker ___ stay consistent.\"",
+      "targetSentence": "I use a habit tracker to stay consistent.",
+      "options": [
+        "by",
+        "at",
+        "to",
+        "for"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews infinitive of purpose (\"to stay\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

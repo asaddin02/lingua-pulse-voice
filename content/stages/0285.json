@@ -1,0 +1,198 @@
+{
+  "stageId": 285,
+  "stageNumber": 285,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Client Discovery & Requirements Call",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Probing, paraphrasing & next-step framing",
+  "vocabTheme": "Timeline, stakeholders, constraints",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Running a full B2B client discovery & requirements call",
+    "grammarSummary": "Combine probing questions, empathetic deductions (\"must have\"), explicit priority framing (\"What matters most is...\"), and collaborative boundary setting (\"We might want to...\", \"Despite + -ing\") to earn a clear next step.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is uncovering every compliance constraint before we draft the timeline.",
+      "Managing four regional warehouses on spreadsheets must have stretched your ops team thin.",
+      "We might want to invite your IT security lead to Thursday's technical scoping call."
+    ],
+    "indonesianNote": "Dalam simulasi panggilan discovery ini, padukan empat keterampilan sekaligus: gali hambatan secara mendalam, parafrasekan kebutuhan klien, akui batasan jadwal/stakeholder, dan tutup dengan langkah selanjutnya yang terukur.",
+    "vocab": [
+      {
+        "word": "timeline",
+        "pos": "noun",
+        "ipa": "/ˈtaɪmlaɪn/",
+        "meaningEn": "A dated schedule mapping milestones from kickoff to launch",
+        "glossId": "linimasa jadwal proyek",
+        "example": "Their fiscal year-end sets a firm October timeline for launch."
+      },
+      {
+        "word": "discovery",
+        "pos": "noun",
+        "ipa": "/dɪˈskʌvəri/",
+        "meaningEn": "The structured phase of learning a client's needs before quoting",
+        "glossId": "tahap penggalian kebutuhan",
+        "example": "Thorough discovery prevented costly surprises during implementation."
+      },
+      {
+        "word": "decision-maker",
+        "pos": "noun",
+        "ipa": "/dɪˈsɪʒən ˈmeɪkər/",
+        "meaningEn": "The executive with final authority to approve budget and scope",
+        "glossId": "pengambil keputusan akhir",
+        "example": "We confirmed the CFO is the final decision-maker on annual contracts."
+      },
+      {
+        "word": "dependency",
+        "pos": "noun",
+        "ipa": "/dɪˈpɛndənsi/",
+        "meaningEn": "An upstream task or system that must finish before another starts",
+        "glossId": "ketergantungan antartugas",
+        "example": "API sandbox access is our main dependency for week two."
+      },
+      {
+        "word": "next steps",
+        "pos": "noun",
+        "ipa": "/nɛkst stɛps/",
+        "meaningEn": "Concrete follow-up actions with owners and target dates",
+        "glossId": "langkah tindak lanjut",
+        "example": "Every discovery call should close with dated next steps."
+      },
+      {
+        "word": "criteria",
+        "pos": "noun",
+        "ipa": "/kraɪˈtɪriə/",
+        "meaningEn": "The measurable standards used to judge vendor success",
+        "glossId": "kriteria penilaian keberhasilan",
+        "example": "Uptime and onboarding speed are their top selection criteria."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s285-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are leading a 30-minute discovery call with the Operations Director of a regional logistics company.",
+      "npcLine": "Thanks for making time. We want to replace our manual dispatch tracker before peak shipping season.",
+      "prompt": "Acknowledge their challenge and probe the core operational bottleneck.",
+      "targetSentence": "Tracking peak volume manually must have strained your dispatchers—what slows the team down most each morning?",
+      "options": [
+        "Tracking peak volume manually must has strained your dispatchers—how many spreadsheets are they updating each day?",
+        "Our automated dispatch platform is built specifically for peak shipping surges—would you like to see our pricing tiers?",
+        "Tracking peak volume manually must have strained your dispatchers—what slows the team down most each morning?",
+        "Many regional carriers replace manual trackers much earlier—what held your operations team back from automating sooner?"
+      ],
+      "correctOption": "Tracking peak volume manually must have strained your dispatchers—what slows the team down most each morning?",
+      "explanation": "Combines empathetic deduction (\"must have strained\") with an open diagnostic probe."
+    },
+    {
+      "id": "s285-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The director explains that drivers send status updates via chat while warehouse clerks retype them into an ERP.",
+      "npcLine": "Drivers message updates in chat, then clerks retype everything into our ERP, and errors slip through.",
+      "prompt": "Paraphrase the core pain point and verify their primary success criterion.",
+      "targetSentence": "So if I'm hearing you right, what matters most is syncing driver updates straight into your ERP without double entry.",
+      "options": [
+        "So if I'm hearing you right, what matters most is syncing driver updates straight into your ERP without double entry.",
+        "That sounds primarily like an internal process discipline issue that clearer clerk training could resolve before buying tools.",
+        "So your main goal is reducing warehouse clerk headcount by replacing manual ERP entry with a driver mobile app.",
+        "What matter most is eliminating manual chat updates so your dispatchers can manage shipments inside one interface."
+      ],
+      "correctOption": "So if I'm hearing you right, what matters most is syncing driver updates straight into your ERP without double entry.",
+      "explanation": "Active paraphrasing plus cleft emphasis locks in the exact value driver."
+    },
+    {
+      "id": "s285-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The director mentions a hard launch date in eight weeks, right before the holiday shipping surge.",
+      "npcLine": "We need this live in eight weeks, though our IT security review usually takes three weeks alone.",
+      "prompt": "Address the tight timeline realistically while protecting quality.",
+      "targetSentence": "Despite facing an eight-week timeline, we can stay on track if we start your security questionnaire this week.",
+      "options": [
+        "Given a three-week security review, eight weeks is probably too tight—we should target a launch after peak season instead.",
+        "We can still meet your eight-week target if we compress user acceptance testing into the final forty-eight hours.",
+        "Despite we face an eight-week deadline, we can stay on schedule if IT waives the full security review for Phase 1.",
+        "Despite facing an eight-week timeline, we can stay on track if we start your security questionnaire this week."
+      ],
+      "correctOption": "Despite facing an eight-week timeline, we can stay on track if we start your security questionnaire this week.",
+      "explanation": "\"Despite + -ing\" stays constructive and immediately flags the key dependency."
+    },
+    {
+      "id": "s285-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You need to identify all stakeholders before drafting a statement of work.",
+      "npcLine": "I own the operations budget, though our IT lead and finance VP will both want a look before sign-off.",
+      "prompt": "Suggest bringing the remaining stakeholders into the next step smoothly.",
+      "targetSentence": "We might want to bring your IT lead into Thursday's architecture check so we catch every ERP dependency early.",
+      "options": [
+        "We might wanting to loop in your IT lead next week once we finalize the commercial pricing and rollout timeline.",
+        "Could you ask your IT lead to email us their ERP documentation whenever they have time so we can review it offline?",
+        "We might want to bring your IT lead into Thursday's architecture check so we catch every ERP dependency early.",
+        "It is usually smoother to finalize the statement of work with operations first before bringing IT and finance into details."
+      ],
+      "correctOption": "We might want to bring your IT lead into Thursday's architecture check so we catch every ERP dependency early.",
+      "explanation": "Proactively involving technical stakeholders prevents late-stage deal blockers."
+    },
+    {
+      "id": "s285-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The director asks whether you want a full wish list of custom reports right now or just Phase 1 essentials.",
+      "npcLine": "Should I send over all twenty reporting ideas we brainstormed, or focus on the core dispatch flow first?",
+      "prompt": "Guide them politely toward prioritizing Phase 1 essentials.",
+      "targetSentence": "I'd rather you flagged your top five Phase 1 criteria first so our initial scope protects your eight-week launch.",
+      "options": [
+        "I'd rather you flagged your top five Phase 1 criteria first so our initial scope protects your eight-week launch.",
+        "Please send over all twenty reporting ideas today so our engineers can estimate the complete custom build upfront.",
+        "We already have standard logistics dashboards built in, so you will not need to prioritize custom reporting criteria now.",
+        "I'd rather you flagging your top five Phase 1 criteria now so we can protect the eight-week launch schedule."
+      ],
+      "correctOption": "I'd rather you flagged your top five Phase 1 criteria first so our initial scope protects your eight-week launch.",
+      "explanation": "\"I'd rather you + past simple\" keeps scope disciplined while tying back to their deadline."
+    },
+    {
+      "id": "s285-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your crisp closing line aloud to lock in dated next steps.",
+      "targetSentence": "What counts most before Thursday is sharing your security checklist so we can confirm our Phase 1 timeline.",
+      "phoneticTip": "Stress \"before Thursday\" and \"Phase 1 timeline\" with steady falling pitch.",
+      "explanation": "Ending with a clear owner and deadline keeps client momentum strong."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s285-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 284,
+      "prompt": "[Review from Stage 284] Complete the scope boundary line: \"What matters most is documenting every ___ inside the statement of work.\"",
+      "targetSentence": "What matters most is documenting every exclusion inside the statement of work.",
+      "options": [
+        "exclude",
+        "exclusion",
+        "excluded",
+        "excluding"
+      ],
+      "correctOption": "exclusion",
+      "explanation": "Reviews Stage 284 noun \"exclusion\" for clear contract boundaries."
+    },
+    {
+      "id": "s285-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 210,
+      "prompt": "[Review from Stage 210] Complete the action follow-up: \"Could we agree ___ a concrete target date before we wrap up?\"",
+      "targetSentence": "Could we agree on a concrete target date before we wrap up?",
+      "options": [
+        "on",
+        "by",
+        "in",
+        "at"
+      ],
+      "correctOption": "on",
+      "explanation": "\"Agree on\" is the standard verb-preposition pairing for shared decisions."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,508 @@
+{
+  "testId": 10,
+  "code": "IELTS-SPK-P3",
+  "title": "IELTS-Style Speaking Part 3 Abstract Discussion",
+  "category": "IELTS-Style Practice",
+  "scoringScale": "Estimated Band Range 4.0-9.0 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t10-list-1",
+      "section": "listening",
+      "partLabel": "Part 3 Exchange — Nuanced Hedging",
+      "prompt": "Why does the candidate qualify their answer instead of giving a simple 'yes' or 'no'?",
+      "scriptOrPassage": "Examiner: Do you think remote work has weakened workplace loyalty? Candidate: To a certain extent, yes—especially for entry-level hires who rarely get informal corridor mentoring. That said, I wouldn't go so far as to say loyalty has vanished altogether; companies that invest in transparent career progression still retain remote staff remarkably well.",
+      "options": [
+        "To argue that remote work should be legally prohibited",
+        "To acknowledge a partial truth while introducing an important counter-condition",
+        "To prove that entry-level employees never want mentoring",
+        "To avoid answering the examiner's question directly"
+      ],
+      "correctOption": "To acknowledge a partial truth while introducing an important counter-condition",
+      "explanation": "Hedging with 'To a certain extent' and 'That said, I wouldn't go so far as to say...' demonstrates Band 8+ analytical balance."
+    },
+    {
+      "id": "t10-list-2",
+      "section": "listening",
+      "partLabel": "Part 3 Exchange — Speculating on Future Shifts",
+      "prompt": "Which linguistic cue signals cautious speculation about the future in the candidate's response?",
+      "scriptOrPassage": "Examiner: How might urban commuting change over the next twenty years? Candidate: In all likelihood, we'll see fewer single-occupancy petrol cars in city centers, largely because congestion pricing is gaining political traction. What's less clear is whether autonomous shuttles will genuinely replace commuter rail or simply feed passengers into existing stations.",
+      "options": [
+        "Repeating the exact phrase 'over the next twenty years' twice",
+        "Stating guaranteed statistics without any qualification",
+        "Using the past simple tense to describe future transport",
+        "'In all likelihood' paired with 'What's less clear is whether...'"
+      ],
+      "correctOption": "'In all likelihood' paired with 'What's less clear is whether...'",
+      "explanation": "Distinguishing probable trends ('In all likelihood') from open uncertainties ('What's less clear is...') shows sophisticated speculation."
+    },
+    {
+      "id": "t10-list-3",
+      "section": "listening",
+      "partLabel": "Part 3 Exchange — Weighing Trade-offs",
+      "prompt": "How does the candidate structure their comparison between public and private funding of the arts?",
+      "scriptOrPassage": "Examiner: Should governments subsidize museums and symphony orchestras? Candidate: On the face of it, leaving cultural institutions to market forces sounds fiscally tidy. In practice, however, purely commercial venues tend to favor blockbuster shows, whereas modest public subsidies keep experimental work and free youth programs alive.",
+      "options": [
+        "By agreeing entirely with commercial privatization",
+        "By shifting the conversation to personal hobbies",
+        "By listing ticket prices of five famous museums from memory",
+        "By contrasting surface appeal ('On the face of it') with real-world outcomes ('In practice, however')"
+      ],
+      "correctOption": "By contrasting surface appeal ('On the face of it') with real-world outcomes ('In practice, however')",
+      "explanation": "The 'On the face of it... In practice, however...' frame is a classic C1/C2 evaluative structure."
+    },
+    {
+      "id": "t10-list-4",
+      "section": "listening",
+      "partLabel": "Part 3 Exchange — Generalizing Beyond Self",
+      "prompt": "How does the candidate keep their answer appropriately abstract for Part 3 rather than overly personal?",
+      "scriptOrPassage": "Examiner: Why do older and younger generations sometimes disagree about privacy online? Candidate: Broadly speaking, people who came of age before smartphones tend to treat personal data as something guarded by default, while younger cohorts often view selective sharing as a normal price of social participation—though attitudes are definitely tightening as data breaches hit the headlines.",
+      "options": [
+        "By framing the contrast around generational cohorts ('Broadly speaking, people who...') instead of a single family anecdote",
+        "By naming their own parents and quoting a recent argument at dinner",
+        "By refusing to compare age groups at all",
+        "By defining the technical encryption protocols behind smartphones"
+      ],
+      "correctOption": "By framing the contrast around generational cohorts ('Broadly speaking, people who...') instead of a single family anecdote",
+      "explanation": "Part 3 rewards broad societal analysis using generalizing markers such as 'Broadly speaking' and 'younger cohorts'."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t10-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Hedging — Softening Sweeping Claims",
+      "prompt": "Which sentence replaces an overly absolute claim with natural C1 hedging?",
+      "options": [
+        "Algorithmic feeds always destroy every citizen's ability to think critically without exception.",
+        "Algorithmic feeds definitely ruin 100 percent of news readers immediately.",
+        "Heavy reliance on algorithmic feeds can, over time, narrow a reader's exposure to dissenting viewpoints.",
+        "Every single person using social media never reads balanced journalism anymore."
+      ],
+      "correctOption": "Heavy reliance on algorithmic feeds can, over time, narrow a reader's exposure to dissenting viewpoints.",
+      "explanation": "Modals ('can') and temporal qualifiers ('over time') prevent sweeping overgeneralization in abstract discussion."
+    },
+    {
+      "id": "t10-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Discourse Markers — Concession",
+      "prompt": "Select the most accurate C2 concessive marker to complete the argument: '___ the initial outlay for district heating is steep, municipalities typically recoup the investment through lower winter energy bills.'",
+      "options": [
+        "Inasmuch as",
+        "Granted that",
+        "Unless",
+        "Provided that"
+      ],
+      "correctOption": "Granted that",
+      "explanation": "'Granted that' concedes an acknowledged drawback before introducing the counterbalancing benefit."
+    },
+    {
+      "id": "t10-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Speculation — Conditional Projection",
+      "prompt": "Which sentence uses inverted conditional syntax accurately to speculate on policy outcomes?",
+      "options": [
+        "Should cities to convert underused office towers into housing, downtown foot traffic would rebound.",
+        "Were cities converting underused office towers into housing, downtown foot traffic will rebound.",
+        "Were cities to convert underused office towers into housing, downtown foot traffic would likely rebound.",
+        "If were cities to convert office towers into housing, downtown foot traffic would rebound."
+      ],
+      "correctOption": "Were cities to convert underused office towers into housing, downtown foot traffic would likely rebound.",
+      "explanation": "'Were + subject + to-infinitive, ... would + base verb' is a formal, high-band speculative conditional."
+    },
+    {
+      "id": "t10-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Comparison — Correlative Structures",
+      "prompt": "Choose the grammatically sound comparative sentence for discussing housing affordability.",
+      "options": [
+        "Longer commuting corridors stretch, the most acute the strain on regional transit networks becomes.",
+        "The longer commuting corridors stretch, more acute the strain on regional transit networks becomes.",
+        "The longest commuting corridors stretch, the more acutely the strain on transit becomes.",
+        "The longer commuting corridors stretch, the more acute the strain on regional transit networks becomes."
+      ],
+      "correctOption": "The longer commuting corridors stretch, the more acute the strain on regional transit networks becomes.",
+      "explanation": "Double comparatives require parallel 'The + comparative..., the + comparative...' phrasing."
+    },
+    {
+      "id": "t10-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Discourse Markers — Reframing",
+      "prompt": "Which phrase best signals that you are shifting from a financial angle to a broader social angle?",
+      "options": [
+        "Repeating the exact budget numbers once more...",
+        "Looking at the issue through a wider social lens...",
+        "Despite having no other angle to discuss...",
+        "On the identical hand, financially speaking..."
+      ],
+      "correctOption": "Looking at the issue through a wider social lens...",
+      "explanation": "Metaphorical framing ('through a wider social lens') smoothly broadens a Part 3 response across dimensions."
+    },
+    {
+      "id": "t10-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Hedging — Attributing Views",
+      "prompt": "Which phrase neutrally introduces a viewpoint held by critics without endorsing it as absolute fact?",
+      "options": [
+        "Skeptics contend that standardized exams reward short-term memorization over curiosity.",
+        "Skeptics prove beyond doubt that standardized exams are completely worthless.",
+        "Everybody secretly agrees that standardized exams destroy curiosity.",
+        "It is an indisputable law that standardized exams fail every learner."
+      ],
+      "correctOption": "Skeptics contend that standardized exams reward short-term memorization over curiosity.",
+      "explanation": "'Skeptics contend that...' attributes an argument accurately and maintains academic neutrality."
+    },
+    {
+      "id": "t10-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Comparison — Subtle Distinction",
+      "prompt": "Complete the comparison naturally: 'Public libraries differ fundamentally from commercial cafes ___ they impose no expectation to spend money in order to stay.'",
+      "options": [
+        "even so",
+        "in that",
+        "despite that",
+        "regardless of"
+      ],
+      "correctOption": "in that",
+      "explanation": "'In that' introduces the exact respect in which two concepts differ."
+    },
+    {
+      "id": "t10-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Speculation — Epistemic Adverbs",
+      "prompt": "Which option expresses moderate probability rather than near certainty?",
+      "options": [
+        "Conceivably, four-day workweeks could become standard in knowledge industries within a decade.",
+        "Categorically, four-day workweeks are guaranteed to double national output.",
+        "Undeniably, four-day workweeks will replace every five-day contract next year.",
+        "Inevitably, every factory and hospital will close on Fridays by 2030."
+      ],
+      "correctOption": "Conceivably, four-day workweeks could become standard in knowledge industries within a decade.",
+      "explanation": "'Conceivably' paired with 'could' signals a plausible yet uncertain future scenario."
+    },
+    {
+      "id": "t10-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Discourse Markers — Buying Thinking Time",
+      "prompt": "When faced with an unexpected abstract question about bioethics, which opening buys natural thinking time without sounding evasive?",
+      "options": [
+        "I have no opinion on this topic, please ask me an easier question instead.",
+        "Um, let me think for thirty seconds in silence before I start talking.",
+        "That's a nuanced question—off the top of my head, I'd say it hinges on how strictly oversight boards operate.",
+        "That is a very interesting question indeed, and it is also a very complex question."
+      ],
+      "correctOption": "That's a nuanced question—off the top of my head, I'd say it hinges on how strictly oversight boards operate.",
+      "explanation": "A brief, natural filler immediately followed by a substantive analytical angle ('hinges on...') maintains fluency."
+    },
+    {
+      "id": "t10-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Lexical Precision — Cause & Effect",
+      "prompt": "Which verb accurately completes this sociological claim: 'Rising childcare costs have ___ a broader trend toward delaying parenthood in major metropolitan areas.'",
+      "options": [
+        "persuaded",
+        "obeyed",
+        "invented",
+        "accelerated"
+      ],
+      "correctOption": "accelerated",
+      "explanation": "'Accelerate a trend' is a precise collocation indicating that a factor speeds up an existing shift rather than solely causing it."
+    },
+    {
+      "id": "t10-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Comparison — Balancing Two Sides",
+      "prompt": "Choose the sentence that correctly uses 'whereas' to contrast two policy approaches.",
+      "options": [
+        "Direct cash grants offer immediate relief, whereas, however, skills training yields durable gains.",
+        "Whereas direct cash grants offer immediate relief, but skills training yields more durable gains.",
+        "Direct cash grants offer immediate relief to households. Whereas skills training yields more durable gains.",
+        "Direct cash grants offer immediate relief to households, whereas skills training yields slower but more durable gains."
+      ],
+      "correctOption": "Direct cash grants offer immediate relief to households, whereas skills training yields slower but more durable gains.",
+      "explanation": "'Whereas' is a subordinating conjunction joining two contrasting clauses in a single sentence without 'but' or 'however'."
+    },
+    {
+      "id": "t10-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Discourse Markers — Qualifying an Example",
+      "prompt": "Which marker smoothly introduces a concrete societal example to support an abstract point?",
+      "options": [
+        "A final termination is the rapid revival of night trains across Central Europe.",
+        "A random story in my pocket is the rapid revival of night trains across Central Europe.",
+        "A telling case in point is the rapid revival of night trains across Central Europe.",
+        "An opposite contradiction is the rapid revival of night trains across Central Europe."
+      ],
+      "correctOption": "A telling case in point is the rapid revival of night trains across Central Europe.",
+      "explanation": "'A telling case in point' is an idiomatic C1/C2 phrase for introducing a highly illustrative example."
+    },
+    {
+      "id": "t10-gv-13",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Grammar — Negative Inversion for Emphasis",
+      "prompt": "Select the grammatically accurate negative inversion for emphasizing a dual benefit.",
+      "options": [
+        "Only not does community composting cut landfill methane, but it also enriches urban soil.",
+        "Not only does community composting cut landfill methane, but it also enriches urban soil.",
+        "Not only community composting cuts landfill methane, but it also enriches urban soil.",
+        "Not only does community composting cuts landfill methane, and it enriches urban soil."
+      ],
+      "correctOption": "Not only does community composting cut landfill methane, but it also enriches urban soil.",
+      "explanation": "Fronting 'Not only' requires subject-auxiliary inversion ('does community composting cut') with the base verb."
+    },
+    {
+      "id": "t10-gv-14",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Hedging — Distinguishing Correlation",
+      "prompt": "Which phrasing carefully avoids claiming direct causation when discussing screen time and sleep?",
+      "options": [
+        "Late-night screen exposure appears closely linked to fragmented sleep, though underlying stress may be a confounding factor.",
+        "Screen exposure forces every teenager to wake up five times every night.",
+        "Because people own phones, sleep disorders did not exist before 2007.",
+        "Late-night screen exposure is the sole scientific reason anyone ever loses sleep."
+      ],
+      "correctOption": "Late-night screen exposure appears closely linked to fragmented sleep, though underlying stress may be a confounding factor.",
+      "explanation": "Using 'appears closely linked to' and noting a 'confounding factor' demonstrates critical, hedged reasoning."
+    },
+    {
+      "id": "t10-gv-15",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Speculation — Weighing Long-Term Risks",
+      "prompt": "Choose the most idiomatic phrase to express an unintended negative consequence of a well-meaning policy.",
+      "options": [
+        "carry the accident of unintentionally emptying poor houses",
+        "walk the danger of accidentally kicking out cheaper citizens",
+        "drive the hazard of wrongly removing budget people",
+        "run the risk of inadvertently pricing out lower-income residents"
+      ],
+      "correctOption": "run the risk of inadvertently pricing out lower-income residents",
+      "explanation": "'Run the risk of inadvertently + -ing' and 'pricing out' are natural C1/C2 policy collocations."
+    },
+    {
+      "id": "t10-gv-16",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Discourse Markers — Conceding & Pivoting",
+      "prompt": "Which sentence uses 'be that as it may' accurately in a spoken discussion?",
+      "options": [
+        "Electric vehicles charge overnight; be that as it may, electricity comes from cables.",
+        "Be that as it may, electric vehicles are therefore completely identical to petrol cars.",
+        "Electric vehicles still require energy-intensive battery mining; be that as it may, their lifetime emissions remain lower than petrol models.",
+        "Electric vehicles are quiet; be that as it may, they also have four wheels."
+      ],
+      "correctOption": "Electric vehicles still require energy-intensive battery mining; be that as it may, their lifetime emissions remain lower than petrol models.",
+      "explanation": "'Be that as it may' acknowledges the preceding caveat while pivoting back to a stronger overarching conclusion."
+    },
+    {
+      "id": "t10-gv-17",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Comparison — Degree of Difference",
+      "prompt": "Which modifier naturally intensifies a comparative adjective in formal or semi-formal spoken English?",
+      "options": [
+        "too much pronounced",
+        "far more pronounced",
+        "highly more pronounced",
+        "very more pronounced"
+      ],
+      "correctOption": "far more pronounced",
+      "explanation": "'Far' (along with 'considerably' or 'significantly') modifies comparatives; 'very' and 'highly' do not."
+    },
+    {
+      "id": "t10-gv-18",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3 Discourse Markers — Synthesizing a Position",
+      "prompt": "Which closing phrase effectively synthesizes a balanced two-sided Part 3 response?",
+      "options": [
+        "Ultimately, it comes down to striking a workable balance between innovation and accountability.",
+        "In the final chapter of my essay, both sides are totally right and totally wrong.",
+        "At the bottom line, innovation and accountability are the exact same word.",
+        "To finish this paragraph, I have now said everything I know about the topic."
+      ],
+      "correctOption": "Ultimately, it comes down to striking a workable balance between innovation and accountability.",
+      "explanation": "'Ultimately, it comes down to striking a workable balance...' concisely synthesizes competing priorities."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t10-spk-1",
+      "partLabel": "Part 3 — Abstract Discussion #1",
+      "prompt": "Do you think societies today place too much value on constant productivity at the expense of genuine rest?",
+      "bulletPoints": [
+        "Compare attitudes toward leisure across different generations",
+        "Weigh economic competitiveness against mental well-being",
+        "Speculate on whether workplace norms will shift over the next decade"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-2",
+      "partLabel": "Part 3 — Abstract Discussion #2",
+      "prompt": "To what extent should universities prioritize vocational, job-ready skills over broad humanities and theoretical inquiry?",
+      "bulletPoints": [
+        "Consider the immediate expectations of employers and graduates",
+        "Evaluate the long-term adaptability provided by critical thinking",
+        "Suggest how curricula might balance both priorities"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-3",
+      "partLabel": "Part 3 — Abstract Discussion #3",
+      "prompt": "How has the rise of short-form video platforms altered the way people consume news and form political or social opinions?",
+      "bulletPoints": [
+        "Assess gains in accessibility and grassroots reporting",
+        "Analyze risks such as oversimplification and echo chambers",
+        "Discuss who bears responsibility for media literacy"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-4",
+      "partLabel": "Part 3 — Abstract Discussion #4",
+      "prompt": "When historic neighborhoods undergo rapid redevelopment, how can cities modernize infrastructure without erasing local character?",
+      "bulletPoints": [
+        "Contrast economic revitalization with cultural displacement",
+        "Consider the role of heritage regulations and community consultation",
+        "Give a broad example of adaptive reuse versus demolition"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-5",
+      "partLabel": "Part 3 — Abstract Discussion #5",
+      "prompt": "Should scientific research funding be directed primarily toward urgent practical problems, or should governments continue financing curiosity-driven basic science?",
+      "bulletPoints": [
+        "Weigh immediate public-health and climate priorities",
+        "Consider how unexpected breakthroughs often emerge from pure research",
+        "Evaluate public accountability in taxpayer-funded grants"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-6",
+      "partLabel": "Part 3 — Abstract Discussion #6",
+      "prompt": "Why do some people argue that cashless societies increase convenience, while others worry they exclude vulnerable groups?",
+      "bulletPoints": [
+        "Compare transaction efficiency and fraud reduction against accessibility barriers",
+        "Consider elderly citizens, unbanked workers, and power outages",
+        "Speculate on whether legal mandates to accept cash will grow"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-7",
+      "partLabel": "Part 3 — Abstract Discussion #7",
+      "prompt": "In an era of rapid automation and artificial intelligence, which distinctly human abilities do you think will grow more valuable in the workplace?",
+      "bulletPoints": [
+        "Distinguish routine analytical tasks from ethical judgment and empathy",
+        "Discuss how education systems may need to adapt",
+        "Acknowledge sectors where automation could complement rather than replace workers"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-8",
+      "partLabel": "Part 3 — Abstract Discussion #8",
+      "prompt": "Are international sporting events still worth the enormous public expense required to host them?",
+      "bulletPoints": [
+        "Evaluate infrastructure legacies and tourism revenue",
+        "Critique cost overruns and underused stadiums after the event",
+        "Consider alternative models such as co-hosting across regions"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-9",
+      "partLabel": "Part 3 — Abstract Discussion #9",
+      "prompt": "How much influence should consumers' individual purchasing choices have in tackling climate change compared with government regulation?",
+      "bulletPoints": [
+        "Assess the signaling power of ethical consumer demand",
+        "Identify structural limits where individuals lack affordable green alternatives",
+        "Weigh carbon standards and corporate accountability"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-10",
+      "partLabel": "Part 3 — Abstract Discussion #10",
+      "prompt": "Why are traditional crafts and handmade goods experiencing a revival among younger urban consumers?",
+      "bulletPoints": [
+        "Contrast mass-produced uniformity with authenticity and durability",
+        "Consider the role of social media in showcasing artisans",
+        "Evaluate whether price barriers keep handmade goods a niche luxury"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-11",
+      "partLabel": "Part 3 — Abstract Discussion #11",
+      "prompt": "Do you think growing up in a multilingual environment shapes a person's worldview differently from learning a second language later in life?",
+      "bulletPoints": [
+        "Compare cognitive flexibility and cultural intuition",
+        "Acknowledge the deliberate analytical strengths of adult language learners",
+        "Consider how globalization affects minority and regional languages"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-12",
+      "partLabel": "Part 3 — Abstract Discussion #12",
+      "prompt": "What are the main advantages and drawbacks of relying on public-private partnerships to run essential services like transit or healthcare?",
+      "bulletPoints": [
+        "Consider capital investment and operational efficiency",
+        "Weigh profit motives against universal equitable access",
+        "Discuss what regulatory safeguards are essential"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-13",
+      "partLabel": "Part 3 — Abstract Discussion #13",
+      "prompt": "How might rising life expectancy reshape family structures, retirement ages, and urban design over the coming decades?",
+      "bulletPoints": [
+        "Examine multi-generational living and caregiving responsibilities",
+        "Discuss phased retirement and lifelong retraining",
+        "Consider accessible housing and walkable neighborhood design"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-14",
+      "partLabel": "Part 3 — Abstract Discussion #14",
+      "prompt": "Should cultural artifacts held in foreign museums be returned to their countries of origin, or is there a case for keeping international collections?",
+      "bulletPoints": [
+        "Address historical ownership and cultural identity",
+        "Consider conservation resources and global educational access",
+        "Explore compromises such as long-term loans and shared digital archives"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t10-spk-15",
+      "partLabel": "Part 3 — Abstract Discussion #15",
+      "prompt": "Why do people often struggle to distinguish genuine expertise from confident misinformation in public debates?",
+      "bulletPoints": [
+        "Contrast cautious scientific nuance with simplified, emotionally charged rhetoric",
+        "Analyze the role of confirmation bias and social trust",
+        "Propose practical ways institutions can communicate uncertainty more clearly"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    }
+  ],
+  "writingPrompts": []
+}

@@ -1,0 +1,315 @@
+{
+  "stageId": 99,
+  "stageNumber": 99,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Returning a Defective Item",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Explaining faults & requesting refunds",
+  "vocabTheme": "Receipt, exchange, store credit, broken",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Explaining faults & requesting refunds",
+    "grammarSummary": "At a customer service desk, state the problem calmly (\"The zipper is broken\" / \"It doesn't charge\"), mention your receipt, and politely ask \"Could I get a refund or an exchange, please?\".",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, I bought this kettle yesterday, and the lid is broken.",
+      "Here is my receipt—could I get a full refund, please?",
+      "Could you exchange this for a working unit, or offer store credit?"
+    ],
+    "indonesianNote": "Saat mengembalikan barang rusak di toko, tetap tenang dan gunakan \"Could I get a refund, please?\" (refund uang kembali) atau \"Could I exchange this, please?\" (tukar barang baru) agar petugas segera membantu.",
+    "vocab": [
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "ipa": "/rɪˈsiːt/",
+        "meaningEn": "Paper or digital proof that you paid for an item",
+        "glossId": "struk belanja",
+        "example": "Please keep your receipt in case you need a refund."
+      },
+      {
+        "word": "refund",
+        "pos": "noun",
+        "ipa": "/ˈriːfʌnd/",
+        "meaningEn": "Money returned to a buyer for a faulty product",
+        "glossId": "pengembalian dana",
+        "example": "Could I get a refund back to my debit card, please?"
+      },
+      {
+        "word": "exchange",
+        "pos": "verb",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "meaningEn": "To swap a faulty item for a working replacement",
+        "glossId": "menukar barang",
+        "example": "Can I exchange these earbuds for a new pair?"
+      },
+      {
+        "word": "store credit",
+        "pos": "noun",
+        "ipa": "/stɔːr ˈkrɛdɪt/",
+        "meaningEn": "A voucher you can spend only at the same store",
+        "glossId": "saldo belanja toko",
+        "example": "Without a receipt, they only offer store credit."
+      },
+      {
+        "word": "defective",
+        "pos": "adjective",
+        "ipa": "/dɪˈfɛktɪv/",
+        "meaningEn": "Having a fault that stops an item from working properly",
+        "glossId": "cacat produksi",
+        "example": "The power button was defective right out of the box."
+      },
+      {
+        "word": "broken",
+        "pos": "adjective",
+        "ipa": "/ˈbroʊkən/",
+        "meaningEn": "Damaged or no longer working",
+        "glossId": "rusak",
+        "example": "Excuse me, the handle on this mug arrived broken."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s99-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to politely ask for a refund.",
+      "targetSentence": "Excuse me could I get a refund please?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "could",
+        "i",
+        "get",
+        "a",
+        "refund",
+        "please",
+        "getting",
+        "receipt"
+      ],
+      "hint": "Start with \"Excuse me\" and end with \"please\".",
+      "explanation": "\"Could I get a refund, please?\" is clear and courteous at any counter."
+    },
+    {
+      "id": "s99-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request to swap a damaged item.",
+      "targetSentence": "Can I exchange this broken toaster for a new one?",
+      "wordTiles": [
+        "can",
+        "i",
+        "exchange",
+        "this",
+        "broken",
+        "toaster",
+        "for",
+        "a",
+        "new",
+        "one",
+        "exchanged",
+        "credit"
+      ],
+      "hint": "Use \"exchange ... for\" with a base verb after \"Can I\".",
+      "explanation": "Always pair \"Can I\" with the base verb \"exchange\"."
+    },
+    {
+      "id": "s99-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask staff to check a faulty charger.",
+      "targetSentence": "Could you check this defective charger for me please?",
+      "wordTiles": [
+        "could",
+        "you",
+        "check",
+        "this",
+        "defective",
+        "charger",
+        "for",
+        "me",
+        "please",
+        "checked",
+        "i"
+      ],
+      "hint": "Use \"Could you + base verb\" to ask a clerk for help.",
+      "explanation": "\"Could you check ... for me, please?\" is polite and direct."
+    },
+    {
+      "id": "s99-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the request: \"___ me, the screen on this watch won't turn on.\"",
+      "targetSentence": "Excuse me, the screen on this watch won't turn on.",
+      "options": [
+        "Welcome",
+        "Thank",
+        "Please",
+        "Excuse"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "Open politely with \"Excuse me\" before explaining the fault."
+    },
+    {
+      "id": "s99-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I have my original receipt, so ___ I have a refund to my card?\"",
+      "targetSentence": "I have my original receipt, so could I have a refund to my card?",
+      "options": [
+        "did",
+        "could",
+        "does",
+        "was"
+      ],
+      "correctOption": "could",
+      "explanation": "Use \"could I\" for a polite customer service request."
+    },
+    {
+      "id": "s99-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence with polite, accurate return grammar.",
+      "flawedSentence": "Could I exchanging this defective kettle for store credit, please?",
+      "targetSentence": "Could I exchange this defective kettle for store credit, please?",
+      "options": [
+        "Could I exchange this defective kettle for store credit, please?",
+        "Could I to exchange this defective kettle for store credit, please?",
+        "Could I exchanging this defective kettle for store credit, please?",
+        "Could I exchanged this defective kettle for store credit, please?"
+      ],
+      "correctOption": "Could I exchange this defective kettle for store credit, please?",
+      "explanation": "Modal \"could\" is always followed by the base verb \"exchange\"."
+    },
+    {
+      "id": "s99-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the return desk sentence.",
+      "targetSentence": "Sorry, the zipper broke today—can I exchange it, please?",
+      "hint": "Notice the silent \"p\" in \"receipt\" is not here, focus on \"zipper\" and \"exchange\".",
+      "explanation": "States the defect briefly and immediately asks for a solution."
+    },
+    {
+      "id": "s99-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this polite return statement aloud clearly.",
+      "targetSentence": "Here is my receipt—thank you for helping with the exchange.",
+      "phoneticTip": "Remember the \"p\" in \"receipt\" is silent (/rɪˈsiːt/).",
+      "explanation": "Pronouncing \"receipt\" as /rɪˈsiːt/ avoids a very common learner slip."
+    },
+    {
+      "id": "s99-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bolehkah saya menukar lampu yang rusak ini dengan yang baru?",
+      "prompt": "Translate into English: \"Permisi, bolehkah saya menukar lampu yang rusak ini dengan yang baru?\"",
+      "targetSentence": "Excuse me, could I exchange this broken lamp for a new one?",
+      "options": [
+        "Excuse me, could I exchange this broken lamp for a new one?",
+        "Thank you, I fixed this new lamp at home.",
+        "Sorry, I lost my receipt for the store credit.",
+        "Excuse me, could I buy a broken lamp from your store?"
+      ],
+      "correctOption": "Excuse me, could I exchange this broken lamp for a new one?",
+      "explanation": "\"Menukar ... dengan yang baru\" = exchange ... for a new one."
+    },
+    {
+      "id": "s99-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Without the receipt, we can only offer store credit.\"",
+      "targetSentence": "Tanpa struk belanja, kami hanya dapat menawarkan saldo belanja toko.",
+      "options": [
+        "Barang cacat produksi ini tidak memiliki garansi toko.",
+        "Tanpa struk belanja, kami hanya dapat menawarkan saldo belanja toko.",
+        "Dengan struk belanja, Anda tidak bisa menukar barang rusak.",
+        "Kami akan mengembalikan uang tunai meskipun tanpa struk."
+      ],
+      "correctOption": "Tanpa struk belanja, kami hanya dapat menawarkan saldo belanja toko.",
+      "explanation": "\"Store credit\" translates clearly as \"saldo belanja toko\"."
+    },
+    {
+      "id": "s99-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each return-desk word with its Indonesian meaning.",
+      "targetSentence": "Matched four return-policy terms.",
+      "pairs": [
+        {
+          "left": "receipt",
+          "right": "struk belanja"
+        },
+        {
+          "left": "refund",
+          "right": "pengembalian dana"
+        },
+        {
+          "left": "store credit",
+          "right": "saldo belanja toko"
+        },
+        {
+          "left": "defective",
+          "right": "cacat produksi"
+        }
+      ],
+      "explanation": "Key vocabulary for returns and exchanges."
+    },
+    {
+      "id": "s99-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this customer service counter exchange in order.",
+      "targetSentence": "Customer: Excuse me, this blender is defective—the motor won't start. Clerk: I'm sorry about that! Do you have your receipt with you? Customer: Yes, right here—could I get a refund back to my card, please?",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "I'm sorry about that! Do you have your receipt with you?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes, right here—could I get a refund back to my card, please?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Excuse me, this blender is defective—the motor won't start."
+        }
+      ],
+      "correctOrder": [
+        "Customer: Excuse me, this blender is defective—the motor won't start.",
+        "Clerk: I'm sorry about that! Do you have your receipt with you?",
+        "Customer: Yes, right here—could I get a refund back to my card, please?"
+      ],
+      "explanation": "Explain the fault -> clerk checks receipt -> politely request a refund."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s99-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 98,
+      "prompt": "[Review from Stage 98] Complete: \"The metal stand is much ___ than the plastic one.\"",
+      "targetSentence": "The metal stand is much sturdier than the plastic one.",
+      "options": [
+        "sturdiest",
+        "more sturdy",
+        "sturdy",
+        "sturdier"
+      ],
+      "correctOption": "sturdier",
+      "explanation": "Reviews two-syllable -y comparative (sturdy -> sturdier) from Stage 98."
+    },
+    {
+      "id": "s99-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 97,
+      "translationDirection": "en_to_id",
+      "prompt": "[Review from Stage 97] Translate: \"This seller has the highest rating online.\"",
+      "targetSentence": "Penjual ini memiliki penilaian bintang tertinggi secara daring.",
+      "options": [
+        "Pengiriman toko ini paling lambat minggu ini.",
+        "Pembeli itu menulis ulasan panjang kemarin.",
+        "Penjual ini memiliki penilaian bintang tertinggi secara daring.",
+        "Penjual ini memiliki harga termurah di pasar."
+      ],
+      "correctOption": "Penjual ini memiliki penilaian bintang tertinggi secara daring.",
+      "explanation": "Reviews superlative \"the highest rating\" from Stage 97."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,318 @@
+{
+  "stageId": 201,
+  "stageNumber": 201,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Describing a Past Challenge You Solved",
+  "focusTag": "past_simple",
+  "grammarFocus": "Chronological problem-action-result",
+  "vocabTheme": "Deadlines, bugs, collaboration",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Chronological problem-action-result",
+    "grammarSummary": "Tell clear behavioral interview stories in past simple using three chronological beats: state the problem first, walk through the concrete actions you took (first, next, then), and finish with the measurable result.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "Last week, a payment bug slowed checkout right before our Friday deadline.",
+      "First, I checked the server logs and called the backend lead immediately.",
+      "As a result, we fixed the issue in two hours and met our launch target."
+    ],
+    "indonesianNote": "Saat menceritakan tantangan kerja di masa lalu (metode STAR/PAR), jaga konsistensi waktu lampau (past simple) dari awal sampai akhir, dan gunakan penanda urutan seperti \"First\", \"Then\", dan \"As a result\" agar alur cerita mudah diikuti.",
+    "vocab": [
+      {
+        "word": "deadline",
+        "pos": "noun",
+        "ipa": "/ˈdɛdlaɪn/",
+        "meaningEn": "The final date or time by which work must finish",
+        "glossId": "tenggat waktu",
+        "example": "We stayed focused and delivered the release before the deadline."
+      },
+      {
+        "word": "bottleneck",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəlnɛk/",
+        "meaningEn": "A point where a workflow slows down or gets stuck",
+        "glossId": "hambatan alur kerja",
+        "example": "Manual invoice review was our biggest bottleneck last quarter."
+      },
+      {
+        "word": "troubleshoot",
+        "pos": "verb",
+        "ipa": "/ˈtrʌbəlʃuːt/",
+        "meaningEn": "To trace and fix a technical or operational problem",
+        "glossId": "mengatasi gangguan",
+        "example": "I worked with support to troubleshoot the login failure."
+      },
+      {
+        "word": "collaboration",
+        "pos": "noun",
+        "ipa": "/kəˌlæbəˈreɪʃən/",
+        "meaningEn": "Joint effort between people or teams to solve a task",
+        "glossId": "kolaborasi tim",
+        "example": "Close collaboration between design and QA saved the launch."
+      },
+      {
+        "word": "root cause",
+        "pos": "noun",
+        "ipa": "/ruːt kɔːz/",
+        "meaningEn": "The underlying reason why a problem originally happened",
+        "glossId": "akar masalah",
+        "example": "We found the root cause after testing three backup files."
+      },
+      {
+        "word": "outcome",
+        "pos": "noun",
+        "ipa": "/ˈaʊtkʌm/",
+        "meaningEn": "The final measurable result of an action or project",
+        "glossId": "hasil akhir",
+        "example": "The outcome was a thirty percent drop in support tickets."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s201-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to introduce a past technical problem.",
+      "targetSentence": "A major login bug appeared two days before our deadline.",
+      "wordTiles": [
+        "a",
+        "major",
+        "login",
+        "bug",
+        "appeared",
+        "two",
+        "days",
+        "before",
+        "our",
+        "deadline",
+        "appear",
+        "after"
+      ],
+      "hint": "Use past simple \"appeared\" for a finished past event.",
+      "explanation": "Opening with the specific problem and timeframe sets clear context."
+    },
+    {
+      "id": "s201-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing the first action you took.",
+      "targetSentence": "First, I checked the error logs and called our lead.",
+      "wordTiles": [
+        "first",
+        "i",
+        "checked",
+        "the",
+        "error",
+        "logs",
+        "and",
+        "called",
+        "our",
+        "lead",
+        "check",
+        "calling"
+      ],
+      "hint": "Keep both verbs (\"checked\", \"called\") in past simple.",
+      "explanation": "Parallel past verbs keep chronological action steps crisp."
+    },
+    {
+      "id": "s201-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report the final outcome.",
+      "targetSentence": "We found the root cause and finished right on schedule.",
+      "wordTiles": [
+        "we",
+        "found",
+        "the",
+        "root",
+        "cause",
+        "and",
+        "finished",
+        "right",
+        "on",
+        "schedule",
+        "find",
+        "finishing"
+      ],
+      "hint": "Pair irregular past \"found\" with regular past \"finished\".",
+      "explanation": "Ending with a clear result closes the problem-action-result story strongly."
+    },
+    {
+      "id": "s201-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the interview follow-up question: \"How ___ you resolve the bottleneck under pressure?\"",
+      "targetSentence": "How did you resolve the bottleneck under pressure?",
+      "options": [
+        "have",
+        "did",
+        "were",
+        "was"
+      ],
+      "correctOption": "did",
+      "explanation": "Use \"did + subject + base verb\" to ask past simple action questions."
+    },
+    {
+      "id": "s201-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the collaboration step: \"Our QA team ___ closely with developers all afternoon.\"",
+      "targetSentence": "Our QA team worked closely with developers all afternoon.",
+      "options": [
+        "were work",
+        "work",
+        "worked",
+        "working"
+      ],
+      "correctOption": "worked",
+      "explanation": "Regular past simple \"worked\" describes a completed past action."
+    },
+    {
+      "id": "s201-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the past simple question error.",
+      "flawedSentence": "Did your squad met the client deadline after the fix?",
+      "targetSentence": "Did your squad meet the client deadline after the fix?",
+      "options": [
+        "Did your squad meet the client deadline after the fix?",
+        "Did your squad meeting the client deadline after the fix?",
+        "Did your squad meets the client deadline after the fix?",
+        "Was your squad meet the client deadline after the fix?"
+      ],
+      "correctOption": "Did your squad meet the client deadline after the fix?",
+      "explanation": "After \"Did\", always use the base verb (\"meet\"), not the past form (\"met\")."
+    },
+    {
+      "id": "s201-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact problem-solving summary.",
+      "targetSentence": "I talked with two designers and decided to simplify the form.",
+      "hint": "Listen for \"talked\" and \"decided\".",
+      "explanation": "Combines two clear past simple actions to show collaboration."
+    },
+    {
+      "id": "s201-ex08",
+      "type": "speak_phrase",
+      "prompt": "Tell this concise result sentence aloud with confident pacing.",
+      "targetSentence": "Last quarter, we spotted a hidden bottleneck, rebuilt the checklist, and cut delays in half.",
+      "phoneticTip": "Give clear beats to \"spotted\", \"rebuilt\", and \"cut\" so the three steps stand out.",
+      "explanation": "A three-part past simple summary sounds crisp and results-focused."
+    },
+    {
+      "id": "s201-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami menemukan akar masalahnya kemarin dan menyelesaikan perbaikan sebelum tenggat waktu.",
+      "prompt": "Translate into English: \"Kami menemukan akar masalahnya kemarin dan menyelesaikan perbaikan sebelum tenggat waktu.\"",
+      "targetSentence": "We found the root cause yesterday and finished the fix before the deadline.",
+      "options": [
+        "We were finding the root cause yesterday and finishing never.",
+        "We find the root cause yesterday and finish the fix before the deadline.",
+        "We have found the root cause yesterday and finished the fix tomorrow.",
+        "We found the root cause yesterday and finished the fix before the deadline."
+      ],
+      "correctOption": "We found the root cause yesterday and finished the fix before the deadline.",
+      "explanation": "Karena ada penanda waktu \"kemarin\" (yesterday), gunakan past simple \"found\" dan \"finished\"."
+    },
+    {
+      "id": "s201-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Strong collaboration helped us solve the billing bug in three hours.\"",
+      "targetSentence": "Kolaborasi tim yang kuat membantu kami mengatasi gangguan tagihan dalam tiga jam.",
+      "options": [
+        "Hasil akhir survei menunjukkan kenaikan jumlah pelanggan setia.",
+        "Hambatan alur kerja memaksa kami menunda peluncuran selama tiga minggu.",
+        "Kolaborasi tim yang kuat membantu kami mengatasi gangguan tagihan dalam tiga jam.",
+        "Tenggat waktu baru diumumkan oleh manajer produk pada pagi hari."
+      ],
+      "correctOption": "Kolaborasi tim yang kuat membantu kami mengatasi gangguan tagihan dalam tiga jam.",
+      "explanation": "\"Strong collaboration helped us solve...\" berarti \"Kolaborasi tim yang kuat membantu kami mengatasi...\"."
+    },
+    {
+      "id": "s201-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each problem-solving term with its Indonesian meaning.",
+      "targetSentence": "Matched four problem-solving terms.",
+      "pairs": [
+        {
+          "left": "deadline",
+          "right": "tenggat waktu"
+        },
+        {
+          "left": "bottleneck",
+          "right": "hambatan alur kerja"
+        },
+        {
+          "left": "root cause",
+          "right": "akar masalah"
+        },
+        {
+          "left": "outcome",
+          "right": "hasil akhir"
+        }
+      ],
+      "explanation": "Essential B1 vocabulary for behavioral interview stories."
+    },
+    {
+      "id": "s201-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this behavioral interview story into natural order.",
+      "targetSentence": "Interviewer: Tell me about a tight deadline you handled recently. Candidate: Last month, a sync bug broke our dashboard forty-eight hours before launch, so I paired with engineering to patch it. Interviewer: Nice teamwork—what was the final outcome for the client?",
+      "dialogueLines": [
+        {
+          "speaker": "Interviewer",
+          "text": "Nice teamwork—what was the final outcome for the client?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Last month, a sync bug broke our dashboard forty-eight hours before launch, so I paired with engineering to patch it."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Tell me about a tight deadline you handled recently."
+        }
+      ],
+      "correctOrder": [
+        "Interviewer: Tell me about a tight deadline you handled recently.",
+        "Candidate: Last month, a sync bug broke our dashboard forty-eight hours before launch, so I paired with engineering to patch it.",
+        "Interviewer: Nice teamwork—what was the final outcome for the client?"
+      ],
+      "explanation": "Behavioral prompt -> problem and action in past simple -> follow-up on measurable outcome."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s201-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 196,
+      "prompt": "[Review from Stage 196] Complete: \"I ___ led three bug-triage sprints since joining this company.\"",
+      "targetSentence": "I have led three bug-triage sprints since joining this company.",
+      "options": [
+        "was",
+        "have",
+        "did",
+        "had"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews Stage 196 present perfect with \"since\" for ongoing role achievements."
+    },
+    {
+      "id": "s201-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 199,
+      "prompt": "[Review from Stage 199] Choose the sentence with a correct purpose clause.",
+      "flawedSentence": "We added automated tests in order to the bug won't return.",
+      "targetSentence": "We added automated tests so that the bug won't return.",
+      "options": [
+        "We added automated tests to the bug won't return.",
+        "We added automated tests in order that the bug returning.",
+        "We added automated tests for the bug won't return.",
+        "We added automated tests so that the bug won't return."
+      ],
+      "correctOption": "We added automated tests so that the bug won't return.",
+      "explanation": "Reviews Stage 199 \"so that + new subject + verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

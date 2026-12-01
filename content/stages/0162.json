@@ -1,0 +1,310 @@
+{
+  "stageId": 162,
+  "stageNumber": 162,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Reviewing Present Perfect Signals",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Ever, never, just, already, yet, for, since",
+  "vocabTheme": "Recent life updates",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Ever, never, just, already, yet, for, since",
+    "grammarSummary": "Master all seven present perfect time signals: \"ever/never\" for life experience, \"just/already/yet\" for recent completion, \"for\" + duration (for two years), and \"since\" + starting point (since 2023).",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "Have you ever tried pottery, or have you never taken an art class?",
+      "I have lived in this apartment for three years—since June 2023.",
+      "She has already packed her bag, but she hasn't booked a taxi yet."
+    ],
+    "indonesianNote": "Gunakan \"for\" diikuti lamanya waktu (for six months, for two weeks), dan \"since\" diikuti titik mulainya waktu (since Monday, since 2022). Letakkan \"yet\" di akhir kalimat tanya atau kalimat negatif.",
+    "vocab": [
+      {
+        "word": "update",
+        "pos": "noun",
+        "ipa": "/ˈʌpdeɪt/",
+        "meaningEn": "Recent news about what has changed in your life",
+        "glossId": "kabar terbaru",
+        "example": "Here is a quick life update from my new city."
+      },
+      {
+        "word": "lately",
+        "pos": "adverb",
+        "ipa": "/ˈleɪtli/",
+        "meaningEn": "In the recent days or weeks up to now",
+        "glossId": "akhir-akhir ini",
+        "example": "Have you watched any good documentaries lately?"
+      },
+      {
+        "word": "since",
+        "pos": "preposition",
+        "ipa": "/sɪns/",
+        "meaningEn": "From a specific point in the past until now",
+        "glossId": "sejak",
+        "example": "He has practiced guitar every night since January."
+      },
+      {
+        "word": "yet",
+        "pos": "adverb",
+        "ipa": "/jɛt/",
+        "meaningEn": "Up to now, used in questions and negatives",
+        "glossId": "belum",
+        "example": "I haven't replied to that email yet."
+      },
+      {
+        "word": "move in",
+        "pos": "verb",
+        "ipa": "/muːv ɪn/",
+        "meaningEn": "To begin living in a new house or flat",
+        "glossId": "pindah masuk",
+        "example": "They have just moved in and unpacked their books."
+      },
+      {
+        "word": "abroad",
+        "pos": "adverb",
+        "ipa": "/əˈbrɔːd/",
+        "meaningEn": "In or to a foreign country",
+        "glossId": "di luar negeri",
+        "example": "My sister has worked abroad for nearly two years."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s162-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to share how long you have lived somewhere.",
+      "targetSentence": "I have lived in Surabaya since last autumn.",
+      "wordTiles": [
+        "i",
+        "have",
+        "lived",
+        "in",
+        "surabaya",
+        "since",
+        "last",
+        "autumn",
+        "for",
+        "living"
+      ],
+      "hint": "Use \"since\" before a starting point like \"last autumn\".",
+      "explanation": "\"Since\" marks when an ongoing state began."
+    },
+    {
+      "id": "s162-ex02",
+      "type": "word_bank",
+      "prompt": "Build a negative update using \"yet\".",
+      "targetSentence": "She hasn't unpacked her kitchen boxes yet.",
+      "wordTiles": [
+        "she",
+        "hasn't",
+        "unpacked",
+        "her",
+        "kitchen",
+        "boxes",
+        "yet",
+        "already",
+        "haven't"
+      ],
+      "hint": "Put \"yet\" at the very end of the negative sentence.",
+      "explanation": "Use \"hasn't + past participle ... yet\" for an expected task not done so far."
+    },
+    {
+      "id": "s162-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to share a life experience with \"never\".",
+      "targetSentence": "We have never traveled abroad during winter.",
+      "wordTiles": [
+        "we",
+        "have",
+        "never",
+        "traveled",
+        "abroad",
+        "during",
+        "winter",
+        "ever",
+        "has"
+      ],
+      "hint": "Place \"never\" between \"have\" and \"traveled\".",
+      "explanation": "\"Never\" makes the verb negative without adding \"not\"."
+    },
+    {
+      "id": "s162-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the duration: \"He has studied Japanese ___ eight months.\"",
+      "targetSentence": "He has studied Japanese for eight months.",
+      "options": [
+        "yet",
+        "for",
+        "ever",
+        "since"
+      ],
+      "correctOption": "for",
+      "explanation": "Use \"for\" with a length of time (\"eight months\")."
+    },
+    {
+      "id": "s162-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Have you ___ tried baking sourdough bread at home?\"",
+      "targetSentence": "Have you ever tried baking sourdough bread at home?",
+      "options": [
+        "never",
+        "since",
+        "yet",
+        "ever"
+      ],
+      "correctOption": "ever",
+      "explanation": "Questions about life experience use \"ever\" before the past participle."
+    },
+    {
+      "id": "s162-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the present perfect signal error.",
+      "flawedSentence": "They have known each other since five years.",
+      "targetSentence": "They have known each other for five years.",
+      "options": [
+        "They have known each other yet five years.",
+        "They have known each other for five years.",
+        "They has known each other for five years.",
+        "They have know each other for five years."
+      ],
+      "correctOption": "They have known each other for five years.",
+      "explanation": "\"Five years\" is a duration, so it requires \"for\", not \"since\"."
+    },
+    {
+      "id": "s162-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact recent update.",
+      "targetSentence": "I have just started a new role at a studio.",
+      "hint": "Listen for \"have just started\".",
+      "explanation": "\"Just\" signals that something happened very recently."
+    },
+    {
+      "id": "s162-ex08",
+      "type": "speak_phrase",
+      "prompt": "Share this warm life update aloud with natural contractions.",
+      "targetSentence": "We've already moved in, and we've met half our neighbors since Monday.",
+      "phoneticTip": "Glide smoothly through \"we've\" and stress \"already\" and \"Monday\".",
+      "explanation": "Using \"already\" and \"since\" together gives a vivid recent update."
+    },
+    {
+      "id": "s162-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Apakah kamu sudah mencoba kedai kopi baru di sudut jalan?",
+      "prompt": "Translate into English: \"Apakah kamu sudah mencoba kedai kopi baru di sudut jalan?\"",
+      "targetSentence": "Have you tried the new coffee shop on the corner yet?",
+      "options": [
+        "You have already opened a coffee shop for two years.",
+        "Are you going to try the bakery next weekend?",
+        "Did you never visit the coffee shop since yesterday?",
+        "Have you tried the new coffee shop on the corner yet?"
+      ],
+      "correctOption": "Have you tried the new coffee shop on the corner yet?",
+      "explanation": "\"Apakah kamu sudah ...?\" in present perfect uses \"Have you + V3 ... yet?\"."
+    },
+    {
+      "id": "s162-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She has worked abroad for three years, and she loves her team.\"",
+      "targetSentence": "Dia telah bekerja di luar negeri selama tiga tahun, dan dia menyukai timnya.",
+      "options": [
+        "Dia belum pernah bepergian ke luar negeri sejak lulus kuliah.",
+        "Dia akan pindah ke kota baru bulan depan bersama timnya.",
+        "Dia telah bekerja di luar negeri selama tiga tahun, dan dia menyukai timnya.",
+        "Mereka baru saja bertemu di bandara setelah tiga tahun berpisah."
+      ],
+      "correctOption": "Dia telah bekerja di luar negeri selama tiga tahun, dan dia menyukai timnya.",
+      "explanation": "\"Has worked abroad for three years\" = telah bekerja di luar negeri selama tiga tahun."
+    },
+    {
+      "id": "s162-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each life-update word with its Indonesian meaning.",
+      "targetSentence": "Matched four life-update words.",
+      "pairs": [
+        {
+          "left": "update",
+          "right": "kabar terbaru"
+        },
+        {
+          "left": "lately",
+          "right": "akhir-akhir ini"
+        },
+        {
+          "left": "since",
+          "right": "sejak"
+        },
+        {
+          "left": "abroad",
+          "right": "di luar negeri"
+        }
+      ],
+      "explanation": "Key words for sharing recent news and time frames."
+    },
+    {
+      "id": "s162-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this catching-up conversation into natural order.",
+      "targetSentence": "Ayu: Long time no see! What have you been up to lately? Kris: I have just moved into a new flat, and I've worked remotely since March. Ayu: Awesome! Have you invited friends over yet?",
+      "dialogueLines": [
+        {
+          "speaker": "Ayu",
+          "text": "Awesome! Have you invited friends over yet?"
+        },
+        {
+          "speaker": "Kris",
+          "text": "I have just moved into a new flat, and I've worked remotely since March."
+        },
+        {
+          "speaker": "Ayu",
+          "text": "Long time no see! What have you been up to lately?"
+        }
+      ],
+      "correctOrder": [
+        "Ayu: Long time no see! What have you been up to lately?",
+        "Kris: I have just moved into a new flat, and I've worked remotely since March.",
+        "Ayu: Awesome! Have you invited friends over yet?"
+      ],
+      "explanation": "Greet and ask for an update -> share news with \"just\" and \"since\" -> follow up with \"yet\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s162-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 161,
+      "prompt": "[Review from Stage 161] Complete: \"We have ___ of space in the new living room.\"",
+      "targetSentence": "We have plenty of space in the new living room.",
+      "options": [
+        "plenty",
+        "many",
+        "several",
+        "few"
+      ],
+      "correctOption": "plenty",
+      "explanation": "\"Plenty of\" pairs smoothly with uncountable \"space\"."
+    },
+    {
+      "id": "s162-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 157,
+      "prompt": "[Review from Stage 157] Pick the sentence with correct tense shift.",
+      "flawedSentence": "I have finished the course—I have passed the test last Friday.",
+      "targetSentence": "I have finished the course—I passed the test last Friday.",
+      "options": [
+        "I finished the course—I have passed the test last Friday.",
+        "I have finished the course—I passed the test last Friday.",
+        "I has finished the course—I passed the test last Friday.",
+        "I have finish the course—I passed the test last Friday."
+      ],
+      "correctOption": "I have finished the course—I passed the test last Friday.",
+      "explanation": "Switch to past simple (\"passed\") when adding a specific past time (\"last Friday\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

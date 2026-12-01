@@ -1,0 +1,198 @@
+{
+  "stageId": 225,
+  "stageNumber": 225,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Podcast Guest Mini-Interview",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Spontaneous B1 discussion on modern life",
+  "vocabTheme": "Habits, tech, balance",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Spontaneous B1 discussion on modern life",
+    "grammarSummary": "On a live podcast or interview, give engaging, structured answers by linking past habits (\"I used to...\"), realistic conditionals (\"If I could change one habit...\"), and concrete everyday examples.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I used to answer work messages at midnight until burnout forced me to reset.",
+      "If listeners adopted just one habit this week, I would suggest a phone-free first hour.",
+      "What surprised me most was how much calmer my mornings felt after cutting notifications."
+    ],
+    "indonesianNote": "Saat diwawancarai di podcast, hindari jawaban singkat satu kata. Jawab pertanyaan inti terlebih dahulu, lalu tambahkan perbandingan kebiasaan lama (\"I used to...\") atau saran konkret (\"If someone wants to start, I would suggest...\").",
+    "vocab": [
+      {
+        "word": "balance",
+        "pos": "noun",
+        "ipa": "/ˈbæləns/",
+        "meaningEn": "A healthy mix between work demands and personal recovery",
+        "glossId": "keseimbangan hidup",
+        "example": "Protecting Sunday mornings helped him find sustainable balance."
+      },
+      {
+        "word": "routine",
+        "pos": "noun",
+        "ipa": "/ruːˈtiːn/",
+        "meaningEn": "A regular sequence of daily actions you follow consistently",
+        "glossId": "rutinitas harian",
+        "example": "A ten-minute stretching routine anchors her early mornings."
+      },
+      {
+        "word": "boundaries",
+        "pos": "noun",
+        "ipa": "/ˈbaʊndəriz/",
+        "meaningEn": "Clear personal limits protecting your time and energy",
+        "glossId": "batasan pribadi",
+        "example": "Remote teams thrive when managers respect evening boundaries."
+      },
+      {
+        "word": "distraction",
+        "pos": "noun",
+        "ipa": "/dɪˈstrækʃən/",
+        "meaningEn": "Anything that pulls your attention away from your main task",
+        "glossId": "gangguan perhatian",
+        "example": "Leaving your phone in another room removes the biggest distraction."
+      },
+      {
+        "word": "sustainable",
+        "pos": "adjective",
+        "ipa": "/səˈsteɪnəbəl/",
+        "meaningEn": "Able to be maintained comfortably over the long term",
+        "glossId": "berkelanjutan",
+        "example": "Small fifteen-minute habits feel far more sustainable than extreme diets."
+      },
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaningEn": "The most useful main lesson listeners remember afterward",
+        "glossId": "pelajaran utama",
+        "example": "Her closing takeaway encouraged listeners to experiment gently."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s225-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are a guest on an English lifestyle podcast called Modern Rhythm. The host introduces you and opens with a warm question about tech habits.",
+      "npcLine": "Welcome to Modern Rhythm! First off, how has your relationship with your phone changed over the last couple of years?",
+      "prompt": "Give an engaging B1+ answer comparing your past habit with your current routine.",
+      "targetSentence": "Thanks for having me—I used to check feeds before getting out of bed, whereas now I keep my phone outside the bedroom.",
+      "options": [
+        "Thanks for having me—I used to check feeds before getting out of bed, whereas now I keep my phone outside the bedroom.",
+        "Thanks for having me—I used to checking feeds in bed, so I started leaving my phone outside last month.",
+        "Thanks for having me—I have been using the same phone for two years, and the battery still holds up well.",
+        "Thanks for having me—I am used to check feeds before getting out of bed, whereas now I keep my phone outside."
+      ],
+      "correctOption": "Thanks for having me—I used to check feeds before getting out of bed, whereas now I keep my phone outside the bedroom.",
+      "explanation": "Warmly greets the host and contrasts past vs. present habits in one crisp sentence."
+    },
+    {
+      "id": "s225-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks how you balance using helpful AI tools without losing personal creativity.",
+      "npcLine": "You also write about productivity tools. Where do you draw the line with AI in your creative routine?",
+      "prompt": "Share a balanced, realistic perspective using a conditional.",
+      "targetSentence": "I use AI to brainstorm rough outlines, though if I relied on it for final drafts, my writing would lose its personal voice.",
+      "options": [
+        "I use AI to brainstorm rough outlines, though if I would rely on it for final drafts, my writing loses its voice.",
+        "I use AI to brainstorm rough outlines, though if I relied on it for final drafts, my writing would lose its personal voice.",
+        "I usually avoid discussing AI tools on podcasts because most writers already have strong opinions about them.",
+        "I use AI to brainstorm rough outlines, though if I rely on it for final drafts, my writing lost its personal voice."
+      ],
+      "correctOption": "I use AI to brainstorm rough outlines, though if I relied on it for final drafts, my writing would lose its personal voice.",
+      "explanation": "Shows nuanced B1+ reasoning with a natural second conditional."
+    },
+    {
+      "id": "s225-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host follows up on remote work and evening boundaries.",
+      "npcLine": "A lot of our listeners work remotely and struggle to switch off after six. What actually helped you protect your evenings?",
+      "prompt": "Describe one concrete boundary that made your balance sustainable.",
+      "targetSentence": "Setting a shutdown ritual helped most—if I write tomorrow's top three tasks at five-thirty, my brain lets go of work easily.",
+      "options": [
+        "Setting a shutdown ritual helped most—if I wrote tomorrow's tasks at five-thirty, my brain will let go easily.",
+        "Setting a shutdown ritual helped most—if I will write tomorrow's top three tasks at five-thirty, my brain lets go easily.",
+        "Working remotely is definitely tricky after six, so I mostly just try to stay disciplined whenever evenings get busy.",
+        "Setting a shutdown ritual helped most—if I write tomorrow's top three tasks at five-thirty, my brain lets go of work easily."
+      ],
+      "correctOption": "Setting a shutdown ritual helped most—if I write tomorrow's top three tasks at five-thirty, my brain lets go of work easily.",
+      "explanation": "Gives a specific, actionable example that listeners can picture immediately."
+    },
+    {
+      "id": "s225-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks what you would recommend to someone feeling overwhelmed by too many habits at once.",
+      "npcLine": "If a listener feels burned out and wants to reset next Monday, what single small change would you suggest first?",
+      "prompt": "Offer a gentle, sustainable recommendation using \"would\".",
+      "targetSentence": "I would start with one tiny habit, like a fifteen-minute walk without headphones, rather than rebuilding your whole schedule overnight.",
+      "options": [
+        "I would suggest redesigning your morning, afternoon, and evening routines all at once so Monday feels like a fresh start.",
+        "I would start with one tiny habit, like a fifteen-minute walk without headphones, rather than rebuilding your whole schedule overnight.",
+        "I would starting with one tiny habit, like a fifteen-minute walk without headphones, instead of changing everything at once.",
+        "If a listener felt burned out, I will suggest taking a short walk without headphones before rebuilding their schedule."
+      ],
+      "correctOption": "I would start with one tiny habit, like a fifteen-minute walk without headphones, rather than rebuilding your whole schedule overnight.",
+      "explanation": "Directly answers the host's hypothetical question with practical, empathetic advice."
+    },
+    {
+      "id": "s225-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks a playful rapid-fire question before wrapping up the episode.",
+      "npcLine": "Last quick question: if you could mute one modern distraction forever, what would it be?",
+      "prompt": "Give a light, relatable podcast answer using \"would\".",
+      "targetSentence": "I would mute autoplay video previews so a five-minute break never turns into forty minutes of mindless scrolling.",
+      "options": [
+        "I would muting autoplay video previews so a five-minute break never turns into forty minutes of scrolling.",
+        "If I could mute one distraction, I will choose autoplay video previews so short breaks stay short.",
+        "I probably would not mute anything, since notifications are easy enough to ignore once you build willpower.",
+        "I would mute autoplay video previews so a five-minute break never turns into forty minutes of mindless scrolling."
+      ],
+      "correctOption": "I would mute autoplay video previews so a five-minute break never turns into forty minutes of mindless scrolling.",
+      "explanation": "Relatable, concise, and fits the conversational energy of a podcast wrap-up."
+    },
+    {
+      "id": "s225-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your warm closing takeaway aloud for the podcast listeners.",
+      "targetSentence": "My biggest takeaway is simple: if a routine feels kind and sustainable, you would actually keep doing it.",
+      "phoneticTip": "Pause briefly after \"simple\" and stress \"kind\", \"sustainable\", and \"actually\".",
+      "explanation": "Ends the interview on a memorable, conversational note."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s225-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 224,
+      "prompt": "[Review from Stage 224] Complete the habit insight: \"Once I stopped ___ my morning walk off, my energy climbed.\"",
+      "targetSentence": "Once I stopped putting my morning walk off, my energy climbed.",
+      "options": [
+        "putting",
+        "put",
+        "to put",
+        "puts"
+      ],
+      "correctOption": "putting",
+      "explanation": "Reviews Stage 224 \"put off\" paired with \"stop + gerund\"."
+    },
+    {
+      "id": "s225-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 221,
+      "prompt": "[Review from Stage 221] Complete the energy check: \"Is your evening routine calm ___ to help you unwind?\"",
+      "targetSentence": "Is your evening routine calm enough to help you unwind?",
+      "options": [
+        "much",
+        "very",
+        "enough",
+        "too"
+      ],
+      "correctOption": "enough",
+      "explanation": "Reviews Stage 221 \"adjective + enough + to\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

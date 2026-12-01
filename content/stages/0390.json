@@ -1,0 +1,198 @@
+{
+  "stageId": 390,
+  "stageNumber": 390,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Debating Macro Trends & Industry Shifts",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Nuanced hedging & counter-examples",
+  "vocabTheme": "Commoditization, consolidation, disruption",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Nuanced hedging & counter-examples",
+    "grammarSummary": "In high-level strategy debates, resist sweeping hype. Pair calibrated counter-examples with C1 negative inversion, inverted conditionals, and mandative subjunctives to separate real industry shifts from passing buzz.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom does rapid commoditization wipe out providers who own mission-critical workflows.",
+      "Were consolidation to accelerate across Southeast Asia, mid-tier vendors would face margin pressure.",
+      "It is essential that we distinguish genuine structural disruption from temporary hype."
+    ],
+    "indonesianNote": "Saat berdebat tentang tren makro industri, hindari klaim hitam-putih. Gunakan inversi seperti \"Seldom does...\" atau kondisional \"Were consolidation to...\" untuk memberi contoh tandingan yang matang dan berbobot.",
+    "vocab": [
+      {
+        "word": "commoditization",
+        "pos": "noun",
+        "ipa": "/kəˌmɒdɪtaɪˈzeɪʃən/",
+        "meaningEn": "The process where unique products become interchangeable and compete on price",
+        "glossId": "komoditisasi produk",
+        "example": "Rapid commoditization is pushing basic cloud storage toward razor-thin margins."
+      },
+      {
+        "word": "consolidation",
+        "pos": "noun",
+        "ipa": "/kənˌsɒlɪˈdeɪʃən/",
+        "meaningEn": "Industry mergers reducing many small competitors into a few dominant players",
+        "glossId": "konsolidasi industri",
+        "example": "Tighter capital markets typically trigger a wave of regional consolidation."
+      },
+      {
+        "word": "disruption",
+        "pos": "noun",
+        "ipa": "/dɪsˈrʌpʃən/",
+        "meaningEn": "Fundamental innovation that reshapes an industry's business model",
+        "glossId": "disrupsi model bisnis",
+        "example": "True disruption redraws unit economics rather than merely adding flashy features."
+      },
+      {
+        "word": "incumbent",
+        "pos": "noun",
+        "ipa": "/ɪnˈkʌmbənt/",
+        "meaningEn": "An established market leader holding existing customers and distribution",
+        "glossId": "pemain lama mapan",
+        "example": "Incumbents rarely fall overnight when switching costs remain high."
+      },
+      {
+        "word": "moat",
+        "pos": "noun",
+        "ipa": "/moʊt/",
+        "meaningEn": "A durable competitive advantage protecting market share from rivals",
+        "glossId": "keunggulan kompetitif bertahan",
+        "example": "Regulatory certification and deep workflow integration form a resilient moat."
+      },
+      {
+        "word": "tailwind",
+        "pos": "noun",
+        "ipa": "/ˈteɪlwɪnd/",
+        "meaningEn": "A favorable macroeconomic or regulatory trend accelerating growth",
+        "glossId": "dorongan tren pasar",
+        "example": "Mandatory e-invoicing created a multi-year tailwind for enterprise finance platforms."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s390-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are debating an activist investor on a closed-door strategy panel. They claim AI tools will immediately commoditize all B2B workflow software.",
+      "npcLine": "Let's face it—foundation models will commoditize every vertical SaaS product within eighteen months.",
+      "prompt": "Offer a nuanced counter-example using negative inversion.",
+      "targetSentence": "Seldom does model commoditization erase incumbents that own regulated audit workflows.",
+      "options": [
+        "Seldom does model commoditization erase incumbents that own regulated audit workflows.",
+        "Rapid commoditization is already eroding vertical software moats, making standalone SaaS unsustainable next year.",
+        "Foundation models still lack deterministic reliability, so vertical SaaS pricing will remain largely unaffected.",
+        "Seldom model commoditization erases incumbents that own regulated audit workflows."
+      ],
+      "correctOption": "Seldom does model commoditization erase incumbents that own regulated audit workflows.",
+      "explanation": "\"Seldom does...\" delivers a sharp, evidence-based counterweight without sounding defensive."
+    },
+    {
+      "id": "s390-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A managing partner asks how mid-sized regional players should react if private equity rolls up three local competitors.",
+      "npcLine": "If two private equity funds consolidate the mid-market this year, can an independent firm still compete?",
+      "prompt": "Respond with an inverted conditional highlighting strategic positioning.",
+      "targetSentence": "Were consolidation to squeeze generic vendors, focused specialists with deep integrations would actually gain share.",
+      "options": [
+        "Enterprise procurement committees prioritize contract continuity, so mid-market consolidation rarely shifts buying patterns.",
+        "Were consolidation to squeeze generic vendors, focused specialists with deep integrations would actually gain share.",
+        "Were consolidation squeezing generic vendors, focused specialists with deep integrations will definitely gain share.",
+        "When private equity rolls up a category, independent regional players are usually better off exploring a strategic exit early."
+      ],
+      "correctOption": "Were consolidation to squeeze generic vendors, focused specialists with deep integrations would actually gain share.",
+      "explanation": "\"Were consolidation to squeeze...\" frames a nuanced strategic scenario cleanly."
+    },
+    {
+      "id": "s390-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another panelist argues that lower interest rates alone will revive sluggish enterprise IT budgets overnight.",
+      "npcLine": "Once central banks trim rates twice, enterprise software spending will snap right back to 2021 levels.",
+      "prompt": "Qualify that forecast with a clear conditional boundary.",
+      "targetSentence": "Provided that CFOs still demand twelve-month payback, budgets will favor efficiency over pure expansion.",
+      "options": [
+        "Provided that central banks cut rates twice, enterprise CFOs will relax payback thresholds and expand software spend.",
+        "Enterprise IT budgets follow multi-year digital roadmaps and remain largely insulated from central bank rate cycles.",
+        "Provided that CFOs still demand twelve-month payback, budgets will favor efficiency over pure expansion.",
+        "Provided that CFOs demanded twelve-month payback last year, budgets will automatically expand once rates drop."
+      ],
+      "correctOption": "Provided that CFOs still demand twelve-month payback, budgets will favor efficiency over pure expansion.",
+      "explanation": "\"Provided that\" anchors macro optimism to real buyer procurement behavior."
+    },
+    {
+      "id": "s390-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The moderator presses you on whether incumbent banks are too slow to respond to cross-border payment disruption.",
+      "npcLine": "Aren't legacy banks structurally incapable of matching fintech speed in cross-border settlement?",
+      "prompt": "Give a balanced dual-point rebuttal using \"Not only\".",
+      "targetSentence": "Not only have top regional banks modernized core rails, they also retain unmatched balance-sheet trust.",
+      "options": [
+        "Not only have top regional banks modernized core rails, they also retain unmatched balance-sheet trust.",
+        "Not only top regional banks have modernized core rails, they also retain unmatched balance-sheet trust.",
+        "Cross-border fintech rails have already captured the majority of institutional settlement volume across Asia.",
+        "Legacy compliance overhead makes it nearly impossible for incumbent banks to match fintech settlement speed."
+      ],
+      "correctOption": "Not only have top regional banks modernized core rails, they also retain unmatched balance-sheet trust.",
+      "explanation": "\"Not only have...\" pairs concrete counter-evidence with a durable structural advantage."
+    },
+    {
+      "id": "s390-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "To close the debate, the host asks what principle executive teams should use when evaluating noisy macro forecasts.",
+      "npcLine": "What single discipline keeps a leadership team from overreacting to every headline trend?",
+      "prompt": "State a disciplined governance rule using the mandative subjunctive.",
+      "targetSentence": "It is essential that leadership test macro narratives against actual renewal conversations every quarter.",
+      "options": [
+        "Leadership teams perform best when they tune out external macro commentary and focus solely on internal execution.",
+        "It is essential that leadership tests macro narratives against actual renewal conversations every quarter.",
+        "Staying ahead of macro shifts requires adjusting product roadmaps immediately whenever analyst consensus turns.",
+        "It is essential that leadership test macro narratives against actual renewal conversations every quarter."
+      ],
+      "correctOption": "It is essential that leadership test macro narratives against actual renewal conversations every quarter.",
+      "explanation": "\"It is essential that leadership test...\" grounds macro debate in customer reality."
+    },
+    {
+      "id": "s390-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing takeaway aloud with poised, analytical authority.",
+      "targetSentence": "Had incumbents treated early cloud shifts as a passing fad, half of them would not exist today.",
+      "phoneticTip": "Stress \"Had\", \"passing fad\", and \"exist\" with a measured, unhurried cadence.",
+      "explanation": "An inverted third conditional closes the debate with a memorable historical counterweight."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s390-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 389,
+      "prompt": "[Review from Stage 389] Complete the hypothetical risk check: \"___ we to fund a small pilot first, we could verify demand before scaling.\"",
+      "targetSentence": "Were we to fund a small pilot first, we could verify demand before scaling.",
+      "options": [
+        "Were",
+        "Had",
+        "Was",
+        "Did"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews hypothetical inversion from Stage 389."
+    },
+    {
+      "id": "s390-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 386,
+      "prompt": "[Review from Stage 386] Complete the research synthesis: \"Not only ___ the audit corroborate our telemetry, it also flagged two outliers.\"",
+      "targetSentence": "Not only did the audit corroborate our telemetry, it also flagged two outliers.",
+      "options": [
+        "has",
+        "does",
+        "was",
+        "did"
+      ],
+      "correctOption": "did",
+      "explanation": "Reviews past-tense negative inversion from Stage 386."
+    }
+  ],
+  "contentStatus": "authored"
+}

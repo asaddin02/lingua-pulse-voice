@@ -1,0 +1,314 @@
+{
+  "stageId": 184,
+  "stageNumber": 184,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "News Headlines & Current Events",
+  "focusTag": "past_simple",
+  "grammarFocus": "Passive voice (present & past simple)",
+  "vocabTheme": "Announcements, discoveries, launches",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present & Past Simple Passive in News Reporting",
+    "grammarSummary": "Use \"am/is/are + past participle\" for current facts or regular processes, and \"was/were + past participle\" for completed news events when the action matters more than who performed it.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "A new solar ferry was launched along the northern harbor yesterday.",
+      "Three ancient pottery kilns were discovered beneath the museum courtyard.",
+      "Over ten thousand tree saplings are planted across city parks every spring."
+    ],
+    "indonesianNote": "Kalimat pasif bahasa Inggris dibentuk dari \"to be (is/are/was/were) + Verb 3 (past participle)\". Gunakan \"by + pelaku\" hanya jika pelaku perlu disebutkan; dalam berita, pelaku sering dihilangkan karena fokusnya pada peristiwanya.",
+    "vocab": [
+      {
+        "word": "headline",
+        "pos": "noun",
+        "ipa": "/ˈhɛdlaɪn/",
+        "meaningEn": "The bold title at the top of a news story",
+        "glossId": "judul berita utama",
+        "example": "The solar ferry launch made the morning headline across regional papers."
+      },
+      {
+        "word": "unveil",
+        "pos": "verb",
+        "ipa": "/ʌnˈveɪl/",
+        "meaningEn": "To officially reveal a new product, monument, or plan",
+        "glossId": "meresmikan dan memperkenalkan",
+        "example": "A sleek electric tram was unveiled at the downtown depot yesterday."
+      },
+      {
+        "word": "archaeologist",
+        "pos": "noun",
+        "ipa": "/ˌɑːrkiˈɑːlədʒɪst/",
+        "meaningEn": "A scientist who studies past cultures through physical remains",
+        "glossId": "arkeolog",
+        "example": "Rare bronze coins were cataloged by an archaeologist near the riverbank."
+      },
+      {
+        "word": "satellite",
+        "pos": "noun",
+        "ipa": "/ˈsætəlaɪt/",
+        "meaningEn": "A spacecraft orbiting Earth to relay signals or weather data",
+        "glossId": "satelit",
+        "example": "A new weather satellite was launched before dawn to track storms."
+      },
+      {
+        "word": "fundraise",
+        "pos": "verb",
+        "ipa": "/ˈfʌndreɪz/",
+        "meaningEn": "To gather voluntary donations for a public cause",
+        "glossId": "menggalang dana",
+        "example": "Local students worked hard to fundraise for the coastal turtle sanctuary."
+      },
+      {
+        "word": "restore",
+        "pos": "verb",
+        "ipa": "/rɪˈstɔːr/",
+        "meaningEn": "To repair an old building or artwork to its former state",
+        "glossId": "memugar",
+        "example": "The historic wooden bridge was restored after six months of careful work."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s184-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to write a past-simple passive news update.",
+      "targetSentence": "A new weather satellite was launched yesterday morning.",
+      "wordTiles": [
+        "a",
+        "new",
+        "weather",
+        "satellite",
+        "was",
+        "launched",
+        "yesterday",
+        "morning",
+        "were",
+        "launching"
+      ],
+      "hint": "Use singular \"was\" + past participle \"launched\".",
+      "explanation": "Past simple passive uses \"was/were + past participle\" for completed news events."
+    },
+    {
+      "id": "s184-ex02",
+      "type": "word_bank",
+      "prompt": "Build a passive sentence announcing a plural discovery.",
+      "targetSentence": "Two sunken merchant ships were found near the reef.",
+      "wordTiles": [
+        "two",
+        "sunken",
+        "merchant",
+        "ships",
+        "were",
+        "found",
+        "near",
+        "the",
+        "reef",
+        "was",
+        "find"
+      ],
+      "hint": "Match plural \"ships\" with \"were found\".",
+      "explanation": "Use \"were\" with plural subjects in the past simple passive."
+    },
+    {
+      "id": "s184-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report a public restoration announcement.",
+      "targetSentence": "The old railway station was restored and reopened last week.",
+      "wordTiles": [
+        "the",
+        "old",
+        "railway",
+        "station",
+        "was",
+        "restored",
+        "and",
+        "reopened",
+        "last",
+        "week",
+        "were",
+        "restoring"
+      ],
+      "hint": "Pair \"was\" with both past participles: \"restored and reopened\".",
+      "explanation": "A single \"was\" can smoothly govern two coordinated past participles."
+    },
+    {
+      "id": "s184-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the news report: \"Over five hundred electric buses ___ delivered to regional depots last month.\"",
+      "targetSentence": "Over five hundred electric buses were delivered to regional depots last month.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "did"
+      ],
+      "correctOption": "were",
+      "explanation": "\"Last month\" signals past simple, and plural \"buses\" requires \"were\"."
+    },
+    {
+      "id": "s184-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the present-simple passive fact: \"Fresh storm alerts ___ broadcast every hour on coastal radio.\"",
+      "targetSentence": "Fresh storm alerts are broadcast every hour on coastal radio.",
+      "options": [
+        "was",
+        "are",
+        "been",
+        "is"
+      ],
+      "correctOption": "are",
+      "explanation": "Regular ongoing routines use present simple passive: \"are + past participle\"."
+    },
+    {
+      "id": "s184-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the passive voice verb form.",
+      "flawedSentence": "The community science center was unveil by the mayor yesterday.",
+      "targetSentence": "The community science center was unveiled by the mayor yesterday.",
+      "options": [
+        "The community science center was unveiled by the mayor yesterday.",
+        "The community science center was unveiling by the mayor yesterday.",
+        "The community science center did unveiled by the mayor yesterday.",
+        "The community science center were unveiled by the mayor yesterday."
+      ],
+      "correctOption": "The community science center was unveiled by the mayor yesterday.",
+      "explanation": "Passive voice always requires the past participle (\"unveiled\"), never the base verb."
+    },
+    {
+      "id": "s184-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the breaking local announcement.",
+      "targetSentence": "A rare coral reef was protected after marine biologists shared their survey.",
+      "hint": "Starts with \"A rare coral reef was protected\".",
+      "explanation": "Combines past simple passive with a clear time clause."
+    },
+    {
+      "id": "s184-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this news bulletin aloud with steady broadcast clarity.",
+      "targetSentence": "Free coding workshops were opened across twelve public libraries last week.",
+      "phoneticTip": "Stress \"Free\", \"opened\", \"twelve\", and \"last week\" for crisp anchor delivery.",
+      "explanation": "Natural passive phrasing for civic news announcements."
+    },
+    {
+      "id": "s184-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jembatan kayu bersejarah itu dipugar tahun lalu.",
+      "prompt": "Translate into English: \"Jembatan kayu bersejarah itu dipugar tahun lalu.\"",
+      "targetSentence": "The historic wooden bridge was restored last year.",
+      "options": [
+        "The historic wooden bridge restored itself last year.",
+        "The historic wooden bridge is restoring next year.",
+        "The historic wooden bridge were restored yesterday.",
+        "The historic wooden bridge was restored last year."
+      ],
+      "correctOption": "The historic wooden bridge was restored last year.",
+      "explanation": "\"Dipugar tahun lalu\" maps directly to past simple passive \"was restored last year\"."
+    },
+    {
+      "id": "s184-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Thousands of mango trees are planted along the canal every rainy season.\"",
+      "targetSentence": "Ribuan pohon mangga ditanam di sepanjang kanal setiap musim hujan.",
+      "options": [
+        "Ribuan pohon mangga ditebang di pinggir kanal dua tahun lalu.",
+        "Hanya sedikit pohon mangga yang tumbuh saat musim kemarau panjang.",
+        "Ribuan pohon mangga ditanam di sepanjang kanal setiap musim hujan.",
+        "Warga dilarang menanam pohon buah di dekat saluran air kota."
+      ],
+      "correctOption": "Ribuan pohon mangga ditanam di sepanjang kanal setiap musim hujan.",
+      "explanation": "\"Are planted\" translates naturally into the Indonesian passive \"ditanam\"."
+    },
+    {
+      "id": "s184-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each current-events word with its Indonesian gloss.",
+      "targetSentence": "Matched four news and announcement terms.",
+      "pairs": [
+        {
+          "left": "headline",
+          "right": "judul berita utama"
+        },
+        {
+          "left": "unveil",
+          "right": "meresmikan dan memperkenalkan"
+        },
+        {
+          "left": "satellite",
+          "right": "satelit"
+        },
+        {
+          "left": "restore",
+          "right": "memugar"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for reading and summarizing news."
+    },
+    {
+      "id": "s184-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this breakfast chat about morning news headlines.",
+      "targetSentence": "Zara: Did you see the headline about the old harbor lighthouse? Ben: Yes, it was restored and opened to visitors yesterday morning! Zara: Let us visit this weekend before the crowds hear about it.",
+      "dialogueLines": [
+        {
+          "speaker": "Zara",
+          "text": "Let us visit this weekend before the crowds hear about it."
+        },
+        {
+          "speaker": "Zara",
+          "text": "Did you see the headline about the old harbor lighthouse?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Yes, it was restored and opened to visitors yesterday morning!"
+        }
+      ],
+      "correctOrder": [
+        "Zara: Did you see the headline about the old harbor lighthouse?",
+        "Ben: Yes, it was restored and opened to visitors yesterday morning!",
+        "Zara: Let us visit this weekend before the crowds hear about it."
+      ],
+      "explanation": "News prompt -> passive summary -> weekend suggestion."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s184-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 180,
+      "prompt": "[Review from Stage 180] Complete the reported update: \"The spokesperson said the ferry ___ ready for trials.\"",
+      "targetSentence": "The spokesperson said the ferry was ready for trials.",
+      "options": [
+        "was",
+        "is",
+        "will",
+        "be"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 180 reported speech backshift."
+    },
+    {
+      "id": "s184-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 174,
+      "prompt": "[Review from Stage 174] Complete the news cause: \"The launch was postponed ___ strong coastal winds.\"",
+      "targetSentence": "The launch was postponed due to strong coastal winds.",
+      "options": [
+        "therefore",
+        "due to",
+        "although",
+        "because"
+      ],
+      "correctOption": "due to",
+      "explanation": "Reviews Stage 174 cause connectors before noun phrases."
+    }
+  ],
+  "contentStatus": "authored"
+}

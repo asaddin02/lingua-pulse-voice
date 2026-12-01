@@ -1,0 +1,198 @@
+{
+  "stageId": 455,
+  "stageNumber": 455,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Mastering Tone: Urgent, Reflective, Playful",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Lexical density & sentence-length modulation",
+  "vocabTheme": "Editorial voice, storytelling",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Lexical density & sentence-length modulation",
+    "grammarSummary": "Master editors shift emotional register on command: short, clipped clauses create urgency; flowing, balanced sentences invite reflection; crisp understatement and dry idioms bring playful wit—all without breaking editorial coherence.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Urgent: The grid is failing. Notwithstanding last year's promises, stopgaps will not hold past Friday.",
+      "Reflective: Be that as it may, cities rarely notice what they cherish until quiet landmarks vanish.",
+      "Playful: Suffice it to say, our brave attempt at sourdough bread proved a humbling baptism by fire."
+    ],
+    "indonesianNote": "Penguasaan nada (tone) di level C2 ditentukan oleh panjang kalimat dan pilihan diksi. Kalimat pendek dan padat membangun urgensi; kalimat mengalir dengan konsesi halus memicu refleksi; sedangkan litotes (understatement) melahirkan humor cerdas yang elegan.",
+    "vocab": [
+      {
+        "word": "register",
+        "pos": "noun",
+        "ipa": "/ˈrɛdʒɪstər/",
+        "meaningEn": "The level of formality and tonal stance suited to an audience",
+        "glossId": "laras bahasa",
+        "example": "A sharp columnist shifts register seamlessly between policy analysis and wry anecdote."
+      },
+      {
+        "word": "modulation",
+        "pos": "noun",
+        "ipa": "/ˌmɑːdʒəˈleɪʃən/",
+        "meaningEn": "Deliberate variation in sentence rhythm, pace, or tonal intensity",
+        "glossId": "pengaturan variasi nada",
+        "example": "Clever modulation between long clauses and three-word punches keeps readers riveted."
+      },
+      {
+        "word": "wry",
+        "pos": "adjective",
+        "ipa": "/raɪ/",
+        "meaningEn": "Using dry, understated humor to point out gentle irony",
+        "glossId": "jenaka namun halus",
+        "example": "Her wry footnote about committee acronyms drew quiet chuckles across the newsroom."
+      },
+      {
+        "word": "clipped",
+        "pos": "adjective",
+        "ipa": "/klɪpt/",
+        "meaningEn": "Short, brisk, and direct in phrasing to heighten urgency",
+        "glossId": "ringkas dan mendesak",
+        "example": "Clipped sentences work best when breaking news demands immediate clarity."
+      },
+      {
+        "word": "contemplative",
+        "pos": "adjective",
+        "ipa": "/kənˈtɛmplətɪv/",
+        "meaningEn": "Thoughtful, unhurried, and quietly reflective in mood",
+        "glossId": "penuh perenungan",
+        "example": "Sunday longreads favor a contemplative pace over breaking-news adrenaline."
+      },
+      {
+        "word": "deadpan",
+        "pos": "adjective",
+        "ipa": "/ˈdɛdpæn/",
+        "meaningEn": "Delivered with deliberate seriousness for understated comedic effect",
+        "glossId": "datar tapi menggelitik",
+        "example": "His deadpan observation about airport coffee landed better than any loud joke."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s455-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are the senior editor in a magazine story meeting. The managing editor wants the opening paragraph of a coastal-flooding report to feel genuinely URGENT rather than academic.",
+      "npcLine": "This climate draft reads too sleepy for a cover story. Give me an urgent lead that wakes readers up immediately.",
+      "prompt": "Choose the response that uses clipped pacing and crisp C2 urgency.",
+      "targetSentence": "The seawall is already cracking. Notwithstanding five years of feasibility memos, stopgaps can hardly hold another monsoon.",
+      "options": [
+        "In this cover report, we will examine several notable hydrological factors shaping coastal maintenance budgets ahead of the monsoon season.",
+        "With five years of municipal engineering memos now on file, it is worth reviewing how historic seawall designs performed during prior storms.",
+        "One might gently consider whether our aging coastal infrastructure could eventually benefit from phased reinforcement before the next cycle.",
+        "The seawall is already cracking. Notwithstanding five years of feasibility memos, stopgaps can hardly hold another monsoon."
+      ],
+      "correctOption": "The seawall is already cracking. Notwithstanding five years of feasibility memos, stopgaps can hardly hold another monsoon.",
+      "explanation": "A five-word clipped opener followed by \"Notwithstanding... hardly\" delivers urgent editorial punch."
+    },
+    {
+      "id": "s455-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Next, you review a Sunday cultural essay about disappearing neighborhood bookshops. The editor asks for a REFLECTIVE closing transition.",
+      "npcLine": "Now shift gears completely—we need a contemplative closing line for the bookshop feature.",
+      "prompt": "Select the line that achieves warm, unhurried C2 reflection.",
+      "targetSentence": "Be that as it may, we seldom measure what a neighborhood loses until the last lit window goes dark.",
+      "options": [
+        "Be that as it may, we seldom measure what a neighborhood loses until the last lit window goes dark.",
+        "Readers who value independent publishing must act this weekend to support local bookshops before urban retail shifts close them for good.",
+        "Independent bookshops face rising commercial lease ratios per square foot, making their gradual contraction a predictable retail outcome.",
+        "Although neighborhood bookshops still attract loyal weekend foot traffic, digital subscriptions have steadily reshaped how readers browse."
+      ],
+      "correctOption": "Be that as it may, we seldom measure what a neighborhood loses until the last lit window goes dark.",
+      "explanation": "Measured rhythm and understated imagery create genuine contemplative resonance."
+    },
+    {
+      "id": "s455-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Now the lifestyle desk needs a PLAYFUL, wry subhead for a column about overly complicated smart-home gadgets that refuse to turn on a simple lamp.",
+      "npcLine": "Give me something deadpan and playful for the smart-home column—wry, not slapstick.",
+      "prompt": "Pick the line that nails understated C2 wit.",
+      "targetSentence": "Suffice it to say, spending forty minutes rebooting a light bulb proved a humbling baptism by fire.",
+      "options": [
+        "Consumer reliance on connected lighting hubs represents a troubling erosion of basic domestic autonomy across modern urban households.",
+        "Honestly, trying to pair a stubborn smart bulb over home Wi-Fi felt like a ridiculously chaotic comedy of errors from start to finish.",
+        "Suffice it to say, spending forty minutes rebooting a light bulb proved a humbling baptism by fire.",
+        "This review evaluates wireless illumination protocols, bridge latency, and firmware update reliability across leading residential lighting tiers."
+      ],
+      "correctOption": "Suffice it to say, spending forty minutes rebooting a light bulb proved a humbling baptism by fire.",
+      "explanation": "Pairing formal \"Suffice it to say\" and dramatic \"baptism by fire\" with a humble light bulb creates classic dry wit."
+    },
+    {
+      "id": "s455-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A junior writer asks whether mixing playful irony into a serious investigative report will make the piece feel smarter.",
+      "npcLine": "Should I sprinkle a few sarcastic jokes into our hospital-billing investigation to keep readers entertained?",
+      "prompt": "Coach them with diplomatic C2 editorial judgment.",
+      "targetSentence": "Try as writers might to lighten heavy reporting, I am not entirely convinced irony pans out when real families are hurting.",
+      "options": [
+        "Your tonal instincts on this piece feel off-base for a sensitive topic, so it may be safer to reassign the framing to a senior editor.",
+        "Try as writers might to lighten heavy reporting, I am not entirely convinced irony pans out when real families are hurting.",
+        "Sprinkling a few sharp ironic asides throughout the billing investigation could help keep busy readers engaged through dense financial details.",
+        "As a rule, investigative journalism should exclude wit and levity across every section of the magazine to preserve institutional authority."
+      ],
+      "correctOption": "Try as writers might to lighten heavy reporting, I am not entirely convinced irony pans out when real families are hurting.",
+      "explanation": "Teaches register discipline with tactful C2 phrasing (\"Try as... might\", \"not entirely convinced\", \"pans out\")."
+    },
+    {
+      "id": "s455-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before adjourning the pitch meeting, the managing editor asks for one guiding rule on tonal modulation for the whole editorial team.",
+      "npcLine": "Give the room one crisp principle to remember before everyone heads back to draft.",
+      "prompt": "Offer a memorable C2 editorial guideline on tone and rhythm.",
+      "targetSentence": "Match your sentence length to the emotional stakes, albeit never at the expense of clarity.",
+      "options": [
+        "Favor elaborate, multi-clause periodic sentences across every feature so our house style projects consistent intellectual authority.",
+        "Keep every sentence clipped and punchy under twelve words regardless of whether you are filing breaking news or a Sunday memoir.",
+        "Focus primarily on factual accuracy and clean copyediting first, since tonal pacing usually takes care of itself during final layout.",
+        "Match your sentence length to the emotional stakes, albeit never at the expense of clarity."
+      ],
+      "correctOption": "Match your sentence length to the emotional stakes, albeit never at the expense of clarity.",
+      "explanation": "Distills lexical density and sentence-length modulation into one memorable rule."
+    },
+    {
+      "id": "s455-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing coaching line aloud, modulating smoothly from brisk to warm.",
+      "targetSentence": "Notwithstanding tight deadlines, cutting corners on editorial register always shows in the final read.",
+      "phoneticTip": "Keep \"cutting corners\" crisp and relax your cadence slightly on \"final read\".",
+      "explanation": "Demonstrates vocal control mirroring tonal modulation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s455-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 454,
+      "prompt": "[Review from Stage 454] Complete the structural term: \"Returning to the opening image in the ___ creates symmetry.\"",
+      "targetSentence": "Returning to the opening image in the coda creates symmetry.",
+      "options": [
+        "friction",
+        "polemic",
+        "axiom",
+        "coda"
+      ],
+      "correctOption": "coda",
+      "explanation": "Reviews Stage 454 structural noun \"coda\"."
+    },
+    {
+      "id": "s455-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 451,
+      "prompt": "[Review from Stage 451] Complete the craft verb: \"Two sharp sensory details ___ more mood than ten adjectives.\"",
+      "targetSentence": "Two sharp sensory details evoke more mood than ten adjectives.",
+      "options": [
+        "trudge",
+        "reconcile",
+        "evoke",
+        "concede"
+      ],
+      "correctOption": "evoke",
+      "explanation": "Reviews Stage 451 literary verb \"evoke\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

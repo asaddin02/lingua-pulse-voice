@@ -1,0 +1,330 @@
+{
+  "stageId": 296,
+  "stageNumber": 296,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Negotiating Job Offers & Compensation",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Polite anchoring & conditional framing",
+  "vocabTheme": "Base salary, equity, bonus, level",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Polite anchoring & conditional framing",
+    "grammarSummary": "Negotiate compensation collaboratively by hedging counter-offers, highlighting total-package priorities with cleft clauses, and exploring equity or sign-on trade-offs without sounding adversarial.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is aligning the level and total compensation with the scope we discussed.",
+      "We might want to look at a sign-on bonus if the base salary band is fixed.",
+      "Despite loving the team, I need the base offer closer to market benchmarks before signing."
+    ],
+    "indonesianNote": "Saat menegosiasikan tawaran kerja dalam bahasa Inggris, hindari kalimat ultimatum. Gunakan pelunak seperti \"We might want to explore...\" atau \"What matters most is...\" agar pembicaraan gaji terasa sebagai pemecahan masalah bersama.",
+    "vocab": [
+      {
+        "word": "base salary",
+        "pos": "noun",
+        "ipa": "/beɪs ˈsæləri/",
+        "meaningEn": "Fixed annual cash pay before bonuses or equity",
+        "glossId": "gaji pokok",
+        "example": "We agreed on a base salary at the upper end of the senior band."
+      },
+      {
+        "word": "equity",
+        "pos": "noun",
+        "ipa": "/ˈɛkwɪti/",
+        "meaningEn": "Company stock or options granted as part of compensation",
+        "glossId": "saham karyawan",
+        "example": "Her four-year equity grant vests quarterly after a one-year cliff."
+      },
+      {
+        "word": "sign-on bonus",
+        "pos": "noun",
+        "ipa": "/ˈsaɪn ɑːn ˈboʊnəs/",
+        "meaningEn": "One-time cash payment offered upon joining a company",
+        "glossId": "bonus bergabung",
+        "example": "A sign-on bonus bridged the gap for my forfeited annual payout."
+      },
+      {
+        "word": "benchmark",
+        "pos": "noun",
+        "ipa": "/ˈbɛntʃmɑːrk/",
+        "meaningEn": "Market standard used to compare pay or performance",
+        "glossId": "tolok ukur pasar",
+        "example": "Regional salary benchmarks put this staff role fifteen percent higher."
+      },
+      {
+        "word": "vesting",
+        "pos": "noun",
+        "ipa": "/ˈvɛstɪŋ/",
+        "meaningEn": "Schedule by which an employee earns full ownership of shares",
+        "glossId": "masa kepemilikan saham",
+        "example": "Ask the recruiter to clarify the vesting schedule in writing."
+      },
+      {
+        "word": "counteroffer",
+        "pos": "noun",
+        "ipa": "/ˈkaʊntərˌɔːfər/",
+        "meaningEn": "Revised proposal made in response to an initial offer",
+        "glossId": "penawaran balasan",
+        "example": "He sent a polite, data-backed counteroffer within twenty-four hours."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s296-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state your priority during an offer call.",
+      "targetSentence": "What matters most is matching the compensation band to the staff scope.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "matching",
+        "the",
+        "compensation",
+        "band",
+        "to",
+        "the",
+        "staff",
+        "scope",
+        "which",
+        "match"
+      ],
+      "hint": "Start with \"What matters most is...\".",
+      "explanation": "Anchoring on scope and level keeps salary negotiations objective."
+    },
+    {
+      "id": "s296-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite suggestion for bridging a salary gap.",
+      "targetSentence": "We might want to revisit the sign-on bonus if base pay is capped.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "revisit",
+        "the",
+        "sign",
+        "on",
+        "bonus",
+        "if",
+        "base",
+        "pay",
+        "is",
+        "capped",
+        "must",
+        "revising"
+      ],
+      "hint": "Use \"We might want to\" to open a collaborative trade-off.",
+      "explanation": "Proposing a sign-on bonus gives recruiters flexibility when base bands are rigid."
+    },
+    {
+      "id": "s296-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express enthusiasm while holding your anchor.",
+      "targetSentence": "Despite being excited about the mission, I must evaluate total cash carefully.",
+      "wordTiles": [
+        "despite",
+        "being",
+        "excited",
+        "about",
+        "the",
+        "mission",
+        "i",
+        "must",
+        "evaluate",
+        "total",
+        "cash",
+        "carefully",
+        "although",
+        "exciting"
+      ],
+      "hint": "Start with \"Despite being excited...\".",
+      "explanation": "Pairing warmth with firm criteria keeps negotiations respectful and clear."
+    },
+    {
+      "id": "s296-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the recruiter's deduction: \"The hiring committee ___ misread your years of leadership experience.\"",
+      "targetSentence": "The hiring committee might have misread your years of leadership experience.",
+      "options": [
+        "might have",
+        "may had",
+        "might has",
+        "must to"
+      ],
+      "correctOption": "might have",
+      "explanation": "\"Might have + past participle\" diplomatically suggests a leveling oversight without accusing anyone."
+    },
+    {
+      "id": "s296-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the polite preference: \"I'd ___ sent the full equity breakdown before we schedule our final call.\"",
+      "targetSentence": "I'd rather you sent the full equity breakdown before we schedule our final call.",
+      "options": [
+        "rather that",
+        "prefer you",
+        "rather to you",
+        "rather you"
+      ],
+      "correctOption": "rather you",
+      "explanation": "\"I'd rather you + past simple\" is a polished B2+ structure for stating a preference about someone else's action."
+    },
+    {
+      "id": "s296-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the concessive grammar error.",
+      "flawedSentence": "Despite the equity package looks generous, the base salary falls below market benchmarks.",
+      "targetSentence": "Despite the generous equity package, the base salary falls below market benchmarks.",
+      "options": [
+        "Despite of the generous equity package, the base salary falls below market benchmarks.",
+        "Despite the generous equity package, the base salary falls below market benchmarks.",
+        "Despite the equity package looking is generous, the base salary falls below market benchmarks.",
+        "In spite the equity package looks generous, the base salary falls below market benchmarks."
+      ],
+      "correctOption": "Despite the generous equity package, the base salary falls below market benchmarks.",
+      "explanation": "Use \"Despite + noun phrase\" (never \"despite of\" or \"despite + subject + finite verb\")."
+    },
+    {
+      "id": "s296-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact conditional framing sentence.",
+      "targetSentence": "Had I known the role was leveled at L4, I would have clarified scope earlier.",
+      "hint": "Listen for the inverted past conditional \"Had I known...\".",
+      "explanation": "Inverted conditionals convey calm precision when addressing a leveling mismatch."
+    },
+    {
+      "id": "s296-ex08",
+      "type": "speak_phrase",
+      "prompt": "Practice delivering this polite counteroffer anchor aloud.",
+      "targetSentence": "In spite of the tight budget cycle, could we bridge the gap with additional equity?",
+      "phoneticTip": "Keep your tone warm and rise gently at the end of \"additional equity?\".",
+      "explanation": "Framing a request as a question invites the recruiter to partner on a solution."
+    },
+    {
+      "id": "s296-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling penting bagi saya adalah paket kompensasi yang sepadan dengan cakupan kepemimpinan ini.",
+      "prompt": "Translate into English: \"Yang paling penting bagi saya adalah paket kompensasi yang sepadan dengan cakupan kepemimpinan ini.\"",
+      "targetSentence": "What matters most to me is a compensation package that reflects this leadership scope.",
+      "options": [
+        "What matters most to me is a compensation package that reflects this leadership scope.",
+        "Despite this leadership scope, I do not need a revised compensation package.",
+        "I only care about getting the highest salary without discussing scope.",
+        "What mattered most was signing quickly before reading the contract."
+      ],
+      "correctOption": "What matters most to me is a compensation package that reflects this leadership scope.",
+      "explanation": "\"Yang paling penting bagi saya\" = \"What matters most to me\", followed by a clear value anchor."
+    },
+    {
+      "id": "s296-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We could have finalized the offer today if the vesting schedule had been clearer.\"",
+      "targetSentence": "Kami sebenarnya sudah bisa menyelesaikan tawaran hari ini seandainya jadwal kepemilikan sahamnya lebih jelas.",
+      "options": [
+        "Tawaran kerja ini sudah final tanpa perlu meninjau rincian saham karyawan.",
+        "Jadwal kepemilikan saham baru akan dikirim bulan depan setelah kontrak ditandatangani.",
+        "Kami pasti menolak tawaran ini karena jadwal saham tidak pernah berubah.",
+        "Kami sebenarnya sudah bisa menyelesaikan tawaran hari ini seandainya jadwal kepemilikan sahamnya lebih jelas."
+      ],
+      "correctOption": "Kami sebenarnya sudah bisa menyelesaikan tawaran hari ini seandainya jadwal kepemilikan sahamnya lebih jelas.",
+      "explanation": "\"Could have finalized\" secara alami diterjemahkan menjadi \"sebenarnya sudah bisa menyelesaikan\"."
+    },
+    {
+      "id": "s296-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each compensation term with its Indonesian equivalent.",
+      "targetSentence": "Matched four offer negotiation terms.",
+      "pairs": [
+        {
+          "left": "base salary",
+          "right": "gaji pokok"
+        },
+        {
+          "left": "equity",
+          "right": "saham karyawan"
+        },
+        {
+          "left": "benchmark",
+          "right": "tolok ukur pasar"
+        },
+        {
+          "left": "counteroffer",
+          "right": "penawaran balasan"
+        }
+      ],
+      "explanation": "Essential terms for reviewing and negotiating job offers."
+    },
+    {
+      "id": "s296-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this recruiter compensation call in natural sequence.",
+      "targetSentence": "Recruiter: We are thrilled to extend our senior engineer offer today. Candidate: Thank you, I really enjoyed meeting the team and reviewing the roadmap. Recruiter: How do the base salary and equity numbers look on your end? Candidate: Based on market benchmarks, we might want to explore a ten percent bump in base pay.",
+      "dialogueLines": [
+        {
+          "speaker": "Candidate",
+          "text": "Based on market benchmarks, we might want to explore a ten percent bump in base pay."
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "How do the base salary and equity numbers look on your end?"
+        },
+        {
+          "speaker": "Recruiter",
+          "text": "We are thrilled to extend our senior engineer offer today."
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Thank you, I really enjoyed meeting the team and reviewing the roadmap."
+        }
+      ],
+      "correctOrder": [
+        "Recruiter: We are thrilled to extend our senior engineer offer today.",
+        "Candidate: Thank you, I really enjoyed meeting the team and reviewing the roadmap.",
+        "Recruiter: How do the base salary and equity numbers look on your end?",
+        "Candidate: Based on market benchmarks, we might want to explore a ten percent bump in base pay."
+      ],
+      "explanation": "Express gratitude first, let the recruiter invite feedback, then anchor calmly on market data."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s296-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 286,
+      "prompt": "[Review from Stage 286] Choose the confident value framing: \"Our annual tier is ___ to deliver measurable ROI within sixty days.\"",
+      "targetSentence": "Our annual tier is structured to deliver measurable ROI within sixty days.",
+      "options": [
+        "hoping",
+        "structured",
+        "maybe",
+        "sorry"
+      ],
+      "correctOption": "structured",
+      "explanation": "Reviews Stage 286 confident value-anchored phrasing."
+    },
+    {
+      "id": "s296-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 295,
+      "prompt": "[Review from Stage 295] Complete the system design sentence: \"Decoupling webhooks with a ___ absorbs sudden traffic bursts.\"",
+      "targetSentence": "Decoupling webhooks with a queue absorbs sudden traffic bursts.",
+      "options": [
+        "vesting",
+        "salary",
+        "queue",
+        "sharding"
+      ],
+      "correctOption": "queue",
+      "explanation": "Reviews Stage 295 architectural vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

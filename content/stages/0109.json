@@ -1,0 +1,311 @@
+{
+  "stageId": 109,
+  "stageNumber": 109,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Future Travel Plans & Packing Lists",
+  "focusTag": "going_to_future",
+  "grammarFocus": "Going to for intentions & plans",
+  "vocabTheme": "Passport, adapter, itinerary, suitcase",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Going to for intentions & plans",
+    "grammarSummary": "Use \"am / is / are + going to + base verb\" to talk about trip plans and packing intentions you have already decided before speaking.",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "I am going to pack a universal power adapter tonight.",
+      "She is going to print our full itinerary before Friday.",
+      "Are we going to bring one large suitcase or two small bags?"
+    ],
+    "indonesianNote": "Gunakan \"am/is/are + going to + kata kerja dasar\" untuk rencana perjalanan yang sudah Anda putuskan sebelumnya. Jangan lupa menyertakan \"am/is/are\" sebelum \"going to\".",
+    "vocab": [
+      {
+        "word": "passport",
+        "pos": "noun",
+        "ipa": "/ˈpæspɔːrt/",
+        "meaningEn": "An official booklet needed to travel between countries",
+        "glossId": "paspor",
+        "example": "I am going to double-check my passport expiration date."
+      },
+      {
+        "word": "adapter",
+        "pos": "noun",
+        "ipa": "/əˈdæptər/",
+        "meaningEn": "A small plug device for foreign electrical outlets",
+        "glossId": "adaptor colokan",
+        "example": "Don't forget to pack a travel adapter for Japan."
+      },
+      {
+        "word": "itinerary",
+        "pos": "noun",
+        "ipa": "/aɪˈtɪnəˌrɛri/",
+        "meaningEn": "A detailed day-by-day schedule for a trip",
+        "glossId": "rencana perjalanan",
+        "example": "We are going to review the itinerary after dinner."
+      },
+      {
+        "word": "suitcase",
+        "pos": "noun",
+        "ipa": "/ˈsuːtkeɪs/",
+        "meaningEn": "A large rectangular bag with wheels for clothes",
+        "glossId": "koper",
+        "example": "He is going to pack his blue suitcase tonight."
+      },
+      {
+        "word": "pack",
+        "pos": "verb",
+        "ipa": "/pæk/",
+        "meaningEn": "To put clothes and items into travel bags",
+        "glossId": "mengemas barang",
+        "example": "We are going to pack light for our train trip."
+      },
+      {
+        "word": "checklist",
+        "pos": "noun",
+        "ipa": "/ˈtʃɛklɪst/",
+        "meaningEn": "A written list of things to remember before leaving",
+        "glossId": "daftar periksa",
+        "example": "I wrote a short checklist for chargers and medicine."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s109-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a packing plan for tonight.",
+      "targetSentence": "I am going to pack my suitcase tonight.",
+      "wordTiles": [
+        "i",
+        "am",
+        "going",
+        "to",
+        "pack",
+        "my",
+        "suitcase",
+        "tonight",
+        "is",
+        "packed"
+      ],
+      "hint": "Follow \"I am going to\" with \"pack\".",
+      "explanation": "Use \"am going to + base verb\" for a decided personal plan."
+    },
+    {
+      "id": "s109-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about preparing a travel schedule.",
+      "targetSentence": "She is going to print our itinerary tomorrow.",
+      "wordTiles": [
+        "she",
+        "is",
+        "going",
+        "to",
+        "print",
+        "our",
+        "itinerary",
+        "tomorrow",
+        "are",
+        "printing"
+      ],
+      "hint": "Pair \"She\" with \"is going to\".",
+      "explanation": "Singular subjects like \"she\" take \"is going to\"."
+    },
+    {
+      "id": "s109-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about a travel plug.",
+      "targetSentence": "Are you going to bring a travel adapter?",
+      "wordTiles": [
+        "are",
+        "you",
+        "going",
+        "to",
+        "bring",
+        "a",
+        "travel",
+        "adapter",
+        "is",
+        "brought"
+      ],
+      "hint": "Start the question with \"Are you going to\".",
+      "explanation": "Invert \"Are\" and \"you\" to ask about someone's future plan."
+    },
+    {
+      "id": "s109-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the plan: \"We ___ going to renew our passports next week.\"",
+      "targetSentence": "We are going to renew our passports next week.",
+      "options": [
+        "do",
+        "am",
+        "are",
+        "is"
+      ],
+      "correctOption": "are",
+      "explanation": "Plural \"we\" always pairs with \"are going to\"."
+    },
+    {
+      "id": "s109-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the packing decision: \"I'm not going to ___ heavy winter coats.\"",
+      "targetSentence": "I'm not going to carry heavy winter coats.",
+      "options": [
+        "carries",
+        "carried",
+        "carrying",
+        "carry"
+      ],
+      "correctOption": "carry",
+      "explanation": "Always use the base verb \"carry\" after \"going to\"."
+    },
+    {
+      "id": "s109-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the \"going to\" structure.",
+      "flawedSentence": "They going to book train tickets this weekend.",
+      "targetSentence": "They are going to book train tickets this weekend.",
+      "options": [
+        "They going booking train tickets this weekend.",
+        "They are going to book train tickets this weekend.",
+        "They are go to book train tickets this weekend.",
+        "They is going to book train tickets this weekend."
+      ],
+      "correctOption": "They are going to book train tickets this weekend.",
+      "explanation": "Never drop the \"be\" verb (\"are\") before \"going to\"."
+    },
+    {
+      "id": "s109-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact packing reminder.",
+      "targetSentence": "We are going to check our packing checklist before leaving.",
+      "hint": "Listen for \"packing checklist\".",
+      "explanation": "Reviewing a checklist keeps essential travel documents from being forgotten."
+    },
+    {
+      "id": "s109-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this trip invitation aloud with warm enthusiasm.",
+      "targetSentence": "Would you like to look over our Kyoto itinerary tonight?",
+      "phoneticTip": "Stress \"Kyoto\" and \"i-TIN-er-ar-y\" clearly.",
+      "explanation": "\"Would you like to...\" is a polite way to invite a travel partner to plan together."
+    },
+    {
+      "id": "s109-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya akan mengemas paspor dan adaptor malam ini.",
+      "prompt": "Translate into English: \"Saya akan mengemas paspor dan adaptor malam ini.\"",
+      "targetSentence": "I am going to pack my passport and adapter tonight.",
+      "options": [
+        "I packed my suitcase at the airport yesterday.",
+        "I am going to pack my passport and adapter tonight.",
+        "She is going to cancel our hotel tomorrow.",
+        "We already printed the itinerary last Monday."
+      ],
+      "correctOption": "I am going to pack my passport and adapter tonight.",
+      "explanation": "\"Saya akan mengemas\" untuk rencana yang sudah diputuskan memakai \"I am going to pack\"."
+    },
+    {
+      "id": "s109-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We are going to share one large suitcase.\"",
+      "targetSentence": "Kami akan berbagi satu koper besar.",
+      "options": [
+        "Kami akan berbagi satu koper besar.",
+        "Mereka sudah membeli adaptor baru kemarin.",
+        "Apakah kamu membawa daftar periksa perjalanan?",
+        "Paspor saya disimpan di dalam tas kecil."
+      ],
+      "correctOption": "Kami akan berbagi satu koper besar.",
+      "explanation": "\"We are going to share one large suitcase\" artinya \"Kami akan berbagi satu koper besar\"."
+    },
+    {
+      "id": "s109-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each packing term with its Indonesian meaning.",
+      "targetSentence": "Matched four packing list words.",
+      "pairs": [
+        {
+          "left": "passport",
+          "right": "paspor"
+        },
+        {
+          "left": "adapter",
+          "right": "adaptor colokan"
+        },
+        {
+          "left": "itinerary",
+          "right": "rencana perjalanan"
+        },
+        {
+          "left": "suitcase",
+          "right": "koper"
+        }
+      ],
+      "explanation": "Essential words for planning and packing for a trip."
+    },
+    {
+      "id": "s109-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this pre-trip packing chat in natural order.",
+      "targetSentence": "Dina: Are you going to bring a raincoat for the trip? Arif: Yes, I am going to put one inside my carry-on. Dina: Good idea, I want to add an umbrella to my checklist too.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "Good idea, I want to add an umbrella to my checklist too."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Are you going to bring a raincoat for the trip?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "Yes, I am going to put one inside my carry-on."
+        }
+      ],
+      "correctOrder": [
+        "Dina: Are you going to bring a raincoat for the trip?",
+        "Arif: Yes, I am going to put one inside my carry-on.",
+        "Dina: Good idea, I want to add an umbrella to my checklist too."
+      ],
+      "explanation": "Ask about packing plan -> confirm with \"going to\" -> add a related item."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s109-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 55,
+      "prompt": "[Review from Stage 55] Complete the suggestion: \"___ take the morning ferry if it stays sunny.\"",
+      "targetSentence": "Let's take the morning ferry if it stays sunny.",
+      "options": [
+        "Going",
+        "We're",
+        "Let's",
+        "Let"
+      ],
+      "correctOption": "Let's",
+      "explanation": "Use \"Let's + base verb\" to suggest a shared activity."
+    },
+    {
+      "id": "s109-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 102,
+      "prompt": "[Review from Stage 102] Complete: \"Can I bring this backpack as my ___?\"",
+      "targetSentence": "Can I bring this backpack as my carry-on?",
+      "options": [
+        "viewpoint",
+        "deposit",
+        "carousel",
+        "carry-on"
+      ],
+      "correctOption": "carry-on",
+      "explanation": "Reviews Stage 102 cabin luggage vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

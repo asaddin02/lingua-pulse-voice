@@ -1,0 +1,306 @@
+{
+  "stageId": 52,
+  "stageNumber": 52,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Sports & Physical Activities",
+  "focusTag": "like_verb_ing",
+  "grammarFocus": "Play vs. do vs. go with sports",
+  "vocabTheme": "Football, yoga, running, cycling",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Play vs. do vs. go with sports",
+    "grammarSummary": "Use \"play\" for ball and team games (play football, play tennis), \"do\" for individual exercises (do yoga), and \"go\" for -ing outdoor sports (go running, go cycling).",
+    "grammarFormula": "Subject + like / love / enjoy / prefer + verb-ing (or play/do/go + sport)",
+    "grammarExamples": [
+      "We play football at the city field every Friday.",
+      "I do yoga in my living room before work.",
+      "They go cycling along the river path on Sunday."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia kita sering memakai \"bermain\" atau \"berolahraga\" untuk banyak cabang, sedangkan bahasa Inggris memisahkan \"play\" (permainan bola/tim), \"do\" (senam/yoga/bela diri), dan \"go\" (olahraga berakhiran -ing seperti running dan cycling).",
+    "vocab": [
+      {
+        "word": "football",
+        "pos": "noun",
+        "ipa": "/ˈfʊtbɔːl/",
+        "meaningEn": "A team game played by kicking a ball",
+        "glossId": "sepak bola",
+        "example": "My coworkers play football on Saturday evenings."
+      },
+      {
+        "word": "yoga",
+        "pos": "noun",
+        "ipa": "/ˈjoʊɡə/",
+        "meaningEn": "Slow stretching and breathing exercises for balance",
+        "glossId": "yoga",
+        "example": "Nadia and I do yoga at sunrise."
+      },
+      {
+        "word": "running",
+        "pos": "noun",
+        "ipa": "/ˈrʌnɪŋ/",
+        "meaningEn": "Moving fast on foot for exercise",
+        "glossId": "berlari",
+        "example": "We go running around the green park daily."
+      },
+      {
+        "word": "cycling",
+        "pos": "noun",
+        "ipa": "/ˈsaɪklɪŋ/",
+        "meaningEn": "Riding a bicycle for sport or travel",
+        "glossId": "bersepeda",
+        "example": "My friends go cycling along the beach road."
+      },
+      {
+        "word": "tennis",
+        "pos": "noun",
+        "ipa": "/ˈtɛnɪs/",
+        "meaningEn": "A racket sport played across a net",
+        "glossId": "tenis",
+        "example": "Do you play tennis on indoor courts?"
+      },
+      {
+        "word": "basketball",
+        "pos": "noun",
+        "ipa": "/ˈbæskɪtbɔːl/",
+        "meaningEn": "A team sport shooting a ball through hoops",
+        "glossId": "bola basket",
+        "example": "Our neighbors play basketball after school."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s52-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about a team sport.",
+      "targetSentence": "We play football after work on Friday.",
+      "wordTiles": [
+        "we",
+        "play",
+        "football",
+        "after",
+        "work",
+        "on",
+        "friday",
+        "do",
+        "go"
+      ],
+      "hint": "Ball games always use \"play\".",
+      "explanation": "Use \"play\" before team ball games like \"football\"."
+    },
+    {
+      "id": "s52-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about morning stretching.",
+      "targetSentence": "I do yoga every Tuesday morning.",
+      "wordTiles": [
+        "i",
+        "do",
+        "yoga",
+        "every",
+        "tuesday",
+        "morning",
+        "play",
+        "go"
+      ],
+      "hint": "Use \"do\" with \"yoga\".",
+      "explanation": "Individual fitness practices like \"yoga\" take \"do\"."
+    },
+    {
+      "id": "s52-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to describe a weekend bike ride.",
+      "targetSentence": "They go cycling near the lake.",
+      "wordTiles": [
+        "they",
+        "go",
+        "cycling",
+        "near",
+        "the",
+        "lake",
+        "play",
+        "do"
+      ],
+      "hint": "Sports ending in -ing take \"go\".",
+      "explanation": "Use \"go\" + -ing activity for \"cycling\"."
+    },
+    {
+      "id": "s52-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My cousins ___ basketball at the local gym.\"",
+      "targetSentence": "My cousins play basketball at the local gym.",
+      "options": [
+        "go",
+        "do",
+        "play",
+        "make"
+      ],
+      "correctOption": "play",
+      "explanation": "\"Basketball\" is a ball game, so it takes \"play\"."
+    },
+    {
+      "id": "s52-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"We ___ running in the park before seven.\"",
+      "targetSentence": "We go running in the park before seven.",
+      "options": [
+        "go",
+        "play",
+        "are",
+        "do"
+      ],
+      "correctOption": "go",
+      "explanation": "Use \"go\" before -ing sports like \"running\"."
+    },
+    {
+      "id": "s52-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that uses the right sport verb.",
+      "flawedSentence": "I play yoga with my sister twice a week.",
+      "targetSentence": "I do yoga with my sister twice a week.",
+      "options": [
+        "I am yoga with my sister twice a week.",
+        "I make yoga with my sister twice a week.",
+        "I go yoga with my sister twice a week.",
+        "I do yoga with my sister twice a week."
+      ],
+      "correctOption": "I do yoga with my sister twice a week.",
+      "explanation": "\"Yoga\" is not a game, so use \"do yoga\" instead of \"play yoga\"."
+    },
+    {
+      "id": "s52-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sports schedule.",
+      "targetSentence": "We play tennis on Saturday and go swimming on Sunday.",
+      "hint": "Listen for \"play tennis\" and \"go swimming\".",
+      "explanation": "Combines \"play\" (tennis) and \"go\" (swimming) naturally."
+    },
+    {
+      "id": "s52-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this active routine aloud with steady rhythm.",
+      "targetSentence": "I love running outside, and I do yoga at night.",
+      "phoneticTip": "Stress \"running\" and \"yoga\" clearly.",
+      "explanation": "Practices both \"love + -ing\" and \"do yoga\"."
+    },
+    {
+      "id": "s52-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami bermain tenis setiap akhir pekan.",
+      "prompt": "Translate into English: \"Kami bermain tenis setiap akhir pekan.\"",
+      "targetSentence": "We play tennis every weekend.",
+      "options": [
+        "They play football every Monday.",
+        "We play tennis every weekend.",
+        "We do tennis every weekend.",
+        "We go tennis every morning."
+      ],
+      "correctOption": "We play tennis every weekend.",
+      "explanation": "\"Bermain tenis\" = \"play tennis\"."
+    },
+    {
+      "id": "s52-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"They go cycling around the hills.\"",
+      "targetSentence": "Mereka pergi bersepeda mengelilingi perbukitan.",
+      "options": [
+        "Saya suka berlari di pantai setiap sore.",
+        "Dia melakukan yoga di ruang tamu.",
+        "Kami bermain bola basket di lapangan sekolah.",
+        "Mereka pergi bersepeda mengelilingi perbukitan."
+      ],
+      "correctOption": "Mereka pergi bersepeda mengelilingi perbukitan.",
+      "explanation": "\"Go cycling\" diterjemahkan secara alami sebagai \"pergi bersepeda\"."
+    },
+    {
+      "id": "s52-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each sport with its Indonesian meaning.",
+      "targetSentence": "Matched four sports and physical activities.",
+      "pairs": [
+        {
+          "left": "football",
+          "right": "sepak bola"
+        },
+        {
+          "left": "cycling",
+          "right": "bersepeda"
+        },
+        {
+          "left": "running",
+          "right": "berlari"
+        },
+        {
+          "left": "basketball",
+          "right": "bola basket"
+        }
+      ],
+      "explanation": "Core vocabulary for everyday sports."
+    },
+    {
+      "id": "s52-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this gym chat into natural order.",
+      "targetSentence": "Rafi: Do you play any sports on weekends? Mei: Yes, I go running and play tennis with friends. Rafi: Awesome, maybe we can play tennis next Sunday!",
+      "dialogueLines": [
+        {
+          "speaker": "Mei",
+          "text": "Yes, I go running and play tennis with friends."
+        },
+        {
+          "speaker": "Rafi",
+          "text": "Awesome, maybe we can play tennis next Sunday!"
+        },
+        {
+          "speaker": "Rafi",
+          "text": "Do you play any sports on weekends?"
+        }
+      ],
+      "correctOrder": [
+        "Rafi: Do you play any sports on weekends?",
+        "Mei: Yes, I go running and play tennis with friends.",
+        "Rafi: Awesome, maybe we can play tennis next Sunday!"
+      ],
+      "explanation": "Question about sports -> answer with go/play -> friendly invitation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s52-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 51,
+      "prompt": "[Review from Stage 51] Complete: \"My aunt enjoys ___ fresh herbs.\"",
+      "targetSentence": "My aunt enjoys gardening fresh herbs.",
+      "options": [
+        "garden",
+        "gardens",
+        "gardening",
+        "gardened"
+      ],
+      "correctOption": "gardening",
+      "explanation": "Reviews Stage 51 verb-ing after \"enjoys\"."
+    },
+    {
+      "id": "s52-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Complete: \"That is ___ tennis racket.\"",
+      "targetSentence": "That is Anna's tennis racket.",
+      "options": [
+        "Anna's",
+        "Anna is",
+        "Anna",
+        "Annas"
+      ],
+      "correctOption": "Anna's",
+      "explanation": "Reviews Stage 12 possessive 's for ownership."
+    }
+  ],
+  "contentStatus": "authored"
+}

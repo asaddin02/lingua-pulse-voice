@@ -1,0 +1,198 @@
+{
+  "stageId": 175,
+  "stageNumber": 175,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Defending Your Choice of Hobby or Tech",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Structured opinion (Point, Reason, Example)",
+  "vocabTheme": "Tools, lifestyle, learning methods",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Structured Opinions Using Point, Reason, Example",
+    "grammarSummary": "State your choice clearly (Point), back it up with \"because\" or \"so\" (Reason), and ground it in a concrete habit or story (Example).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I prefer paper notebooks because writing by hand helps me remember key ideas.",
+      "My main reason is focus, and for example I finish reading twice as fast without alerts.",
+      "E-readers seem pricier at first, but carrying twenty books in one bag makes travel effortless."
+    ],
+    "indonesianNote": "Gunakan pola PRE (Point–Reason–Example) agar pendapatmu terdengar meyakinkan: nyatakan pilihanmu terlebih dahulu, jelaskan alasannya dengan \"because\", lalu beri contoh nyata dengan \"for example\" atau \"for instance\".",
+    "vocab": [
+      {
+        "word": "tactile",
+        "pos": "adjective",
+        "ipa": "/ˈtæktəl/",
+        "meaningEn": "Connected with the physical sense of touch and texture",
+        "glossId": "terasa nyata saat disentuh",
+        "example": "Many artists prefer tactile sketchbooks over glossy tablet screens."
+      },
+      {
+        "word": "portable",
+        "pos": "adjective",
+        "ipa": "/ˈpɔːrtəbəl/",
+        "meaningEn": "Light and compact enough to carry anywhere easily",
+        "glossId": "mudah dibawa",
+        "example": "A portable keyboard lets me draft articles comfortably on the train."
+      },
+      {
+        "word": "immersion",
+        "pos": "noun",
+        "ipa": "/ɪˈmɜːrʒən/",
+        "meaningEn": "Deep active involvement in a language or skill environment",
+        "glossId": "pendalaman langsung",
+        "example": "Daily podcast immersion trains your ear faster than passive grammar drills."
+      },
+      {
+        "word": "practical",
+        "pos": "adjective",
+        "ipa": "/ˈpræktɪkəl/",
+        "meaningEn": "Useful and effective in real everyday situations",
+        "glossId": "praktis",
+        "example": "Film cameras feel nostalgic, yet mirrorless cameras are far more practical."
+      },
+      {
+        "word": "retain",
+        "pos": "verb",
+        "ipa": "/rɪˈteɪn/",
+        "meaningEn": "To keep and remember newly learned information over time",
+        "glossId": "mengingat dan mempertahankan",
+        "example": "Spaced flashcards help learners retain tricky phrases for months."
+      },
+      {
+        "word": "minimalist",
+        "pos": "adjective",
+        "ipa": "/ˈmɪnɪməlɪst/",
+        "meaningEn": "Simple in design with only essential features included",
+        "glossId": "minimalis",
+        "example": "A minimalist e-ink tablet keeps my study desk calm and distraction-free."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s175-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are chatting at a weekend tech meetup. A fellow member notices your simple e-ink reader and asks why you don't read on a tablet.",
+      "npcLine": "Why carry a dedicated e-reader when a regular tablet does everything?",
+      "prompt": "State your Point and Reason clearly.",
+      "targetSentence": "I prefer an e-reader because it blocks notifications and protects my eyes at night.",
+      "options": [
+        "I carry an e-reader too, so regular tablets are probably fine if you like bright screens.",
+        "I prefer an e-reader, although a regular tablet blocks notifications and protects my eyes.",
+        "I am preferring an e-reader because of it blocks notifications and protects my eyes.",
+        "I prefer an e-reader because it blocks notifications and protects my eyes at night."
+      ],
+      "correctOption": "I prefer an e-reader because it blocks notifications and protects my eyes at night.",
+      "explanation": "Clearly states your choice (Point) plus two concrete reasons linked with \"because\" and \"and\"."
+    },
+    {
+      "id": "s175-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The member stays curious and asks for a real-life example of how it changed your reading habit.",
+      "npcLine": "Interesting! Has switching actually changed how much you read each week?",
+      "prompt": "Give a specific, relatable Example.",
+      "targetSentence": "For example, I finished three novels last month because I stopped scrolling before bed.",
+      "options": [
+        "For example, I finished three novels last month because I stopped scrolling before bed.",
+        "For example, I finish three novels last month so I stopped scrolling before bed.",
+        "For example, I bought three novels last month, although I have not had time to open them.",
+        "Yes, switching really improved my reading habit, and I feel much more focused every evening."
+      ],
+      "correctOption": "For example, I finished three novels last month because I stopped scrolling before bed.",
+      "explanation": "Grounds your opinion in a measurable personal example."
+    },
+    {
+      "id": "s175-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The conversation shifts to hobbies. Another attendee asks why you still shoot with a compact camera instead of just your phone.",
+      "npcLine": "Modern phone cameras are so sharp now—why bother bringing a separate camera on hikes?",
+      "prompt": "Acknowledge their view and defend your choice with a clear reason.",
+      "targetSentence": "Phone cameras are convenient, but a dedicated camera slows me down and sharpens my framing.",
+      "options": [
+        "Although phone cameras are convenient, but a dedicated camera helps me focus on framing.",
+        "Phone cameras are convenient, because a dedicated camera slows me down and sharpens my framing.",
+        "Phone cameras are convenient, but a dedicated camera slows me down and sharpens my framing.",
+        "Phone cameras are not really sharp enough for hikes, so I never bring my phone outside."
+      ],
+      "correctOption": "Phone cameras are convenient, but a dedicated camera slows me down and sharpens my framing.",
+      "explanation": "Concedes convenience first, then gives a thoughtful reason with \"but\" and \"and\"."
+    },
+    {
+      "id": "s175-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Someone at the table asks about your favorite method for learning a new language during busy workweeks.",
+      "npcLine": "Do you prefer structured textbook drills or daily audio immersion for languages?",
+      "prompt": "Answer using a clear preference and reason.",
+      "targetSentence": "I prefer short audio shadowing because it trains natural rhythm and fits my commute.",
+      "options": [
+        "Both textbook drills and audio immersion are useful, depending on how much free time you have.",
+        "I prefer short audio shadowing because of it trains natural rhythm during my commute.",
+        "I prefer short audio shadowing, so it trains natural rhythm and fits my commute.",
+        "I prefer short audio shadowing because it trains natural rhythm and fits my commute."
+      ],
+      "correctOption": "I prefer short audio shadowing because it trains natural rhythm and fits my commute.",
+      "explanation": "Connects your preference to practical lifestyle benefits."
+    },
+    {
+      "id": "s175-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The meetup host asks whether you recommend the same setup for complete beginners.",
+      "npcLine": "Would you tell a beginner to buy specialized gear right away, or start with what they own?",
+      "prompt": "Give a balanced, practical recommendation with an example.",
+      "targetSentence": "Start with simple tools first, and upgrade only when you outgrow them—for instance, after three months.",
+      "options": [
+        "Start with simple tools first, and upgrade only when you outgrow them—for instance, after three months.",
+        "Start with simple tools first, although upgrade right away before you learn the basic habits.",
+        "Start with simple tools first, so you should never spend money on specialized equipment later.",
+        "I usually recommend buying mid-range gear immediately, because basic tools rarely last very long."
+      ],
+      "correctOption": "Start with simple tools first, and upgrade only when you outgrow them—for instance, after three months.",
+      "explanation": "Combines a clear Point with a concrete timeframe example (\"for instance, after three months\")."
+    },
+    {
+      "id": "s175-turn06",
+      "type": "speak_phrase",
+      "prompt": "Wrap up your meetup contribution aloud with a concise, memorable takeaway.",
+      "targetSentence": "The best tool is the one you enjoy using daily because consistency beats expensive specs.",
+      "phoneticTip": "Stress \"enjoy\", \"daily\", and \"consistency\" to land your closing point cleanly.",
+      "explanation": "Closes a structured opinion with a memorable principle."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s175-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 174,
+      "prompt": "[Review from Stage 174] Complete the cause phrase: \"___ fewer alerts, I read forty pages every evening.\"",
+      "targetSentence": "Due to fewer alerts, I read forty pages every evening.",
+      "options": [
+        "Therefore",
+        "Due to",
+        "Because",
+        "Although"
+      ],
+      "correctOption": "Due to",
+      "explanation": "Reviews Stage 174: use \"Due to\" before a noun phrase."
+    },
+    {
+      "id": "s175-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 166,
+      "prompt": "[Review from Stage 166] Complete the gerund subject: \"___ notes by hand helps me retain new concepts.\"",
+      "targetSentence": "Taking notes by hand helps me retain new concepts.",
+      "options": [
+        "Taking",
+        "Takes",
+        "Take",
+        "Took"
+      ],
+      "correctOption": "Taking",
+      "explanation": "Reviews Stage 166 gerund subjects."
+    }
+  ],
+  "contentStatus": "authored"
+}

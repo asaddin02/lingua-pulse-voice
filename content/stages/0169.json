@@ -1,0 +1,325 @@
+{
+  "stageId": 169,
+  "stageNumber": 169,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Explaining Pros and Cons Clearly",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Contrast connectors (although, whereas, while)",
+  "vocabTheme": "City life, startups, electric cars",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Weighing Pros and Cons with Contrast Connectors",
+    "grammarSummary": "Use \"although\" to show a surprising contrast, and use \"whereas\" or \"while\" to compare two opposite features side by side.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Although electric cars cost more upfront, they save drivers fuel and maintenance.",
+      "Startups move quickly, whereas large corporations offer steadier job security.",
+      "While city apartments keep you close to transit, they leave little quiet space."
+    ],
+    "indonesianNote": "Jangan menggabungkan \"although\" dan \"but\" dalam satu kalimat bahasa Inggris. Cukup pilih salah satu: \"Although electric cars are pricey, they save fuel\" atau \"Electric cars are pricey, but they save fuel\".",
+    "vocab": [
+      {
+        "word": "upfront",
+        "pos": "adjective",
+        "ipa": "/ˈʌpfrʌnt/",
+        "meaningEn": "Paid or required at the very beginning",
+        "glossId": "di muka",
+        "example": "Solar panels require a higher upfront payment before savings appear."
+      },
+      {
+        "word": "drawback",
+        "pos": "noun",
+        "ipa": "/ˈdrɔːbæk/",
+        "meaningEn": "A disadvantage or weak point of an option",
+        "glossId": "kelemahan",
+        "example": "The main drawback of street parking is finding space at night."
+      },
+      {
+        "word": "whereas",
+        "pos": "conjunction",
+        "ipa": "/wɛərˈæz/",
+        "meaningEn": "In contrast or comparison with another fact",
+        "glossId": "sedangkan",
+        "example": "Subways run on fixed schedules, whereas buses often face traffic jams."
+      },
+      {
+        "word": "maintenance",
+        "pos": "noun",
+        "ipa": "/ˈmeɪntənəns/",
+        "meaningEn": "Regular care and repairs that keep equipment working",
+        "glossId": "perawatan",
+        "example": "Electric motors need far less routine maintenance than petrol engines."
+      },
+      {
+        "word": "stability",
+        "pos": "noun",
+        "ipa": "/stəˈbɪləti/",
+        "meaningEn": "The quality of being steady, secure, and predictable",
+        "glossId": "stabilitas",
+        "example": "Many graduates weigh startup excitement against long-term financial stability."
+      },
+      {
+        "word": "charging",
+        "pos": "noun",
+        "ipa": "/ˈtʃɑːrdʒɪŋ/",
+        "meaningEn": "Supplying electrical power to refill a battery",
+        "glossId": "pengisian daya",
+        "example": "Fast charging stations along highways make road trips much easier."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s169-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to contrast electric cars with petrol cars.",
+      "targetSentence": "Although electric cars cost more initially, they save drivers money because charging is cheaper.",
+      "wordTiles": [
+        "although",
+        "electric",
+        "cars",
+        "cost",
+        "more",
+        "initially",
+        "they",
+        "save",
+        "drivers",
+        "money",
+        "because",
+        "charging",
+        "is",
+        "cheaper",
+        "but",
+        "costs"
+      ],
+      "hint": "Start with \"Although\" and do not add \"but\".",
+      "explanation": "\"Although\" introduces the concession, while \"because\" explains the reason."
+    },
+    {
+      "id": "s169-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence comparing startups and large firms.",
+      "targetSentence": "Startups offer rapid growth, whereas big firms provide stability and clear perks.",
+      "wordTiles": [
+        "startups",
+        "offer",
+        "rapid",
+        "growth",
+        "whereas",
+        "big",
+        "firms",
+        "provide",
+        "stability",
+        "and",
+        "clear",
+        "perks",
+        "offers",
+        "so"
+      ],
+      "hint": "Use \"whereas\" in the middle to contrast both workplaces.",
+      "explanation": "\"Whereas\" neatly balances two opposing features in one sentence."
+    },
+    {
+      "id": "s169-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to describe city living trade-offs.",
+      "targetSentence": "While city life brings vibrant culture, many families still prefer quieter suburbs.",
+      "wordTiles": [
+        "while",
+        "city",
+        "life",
+        "brings",
+        "vibrant",
+        "culture",
+        "many",
+        "families",
+        "still",
+        "prefer",
+        "quieter",
+        "suburbs",
+        "bring",
+        "preferred"
+      ],
+      "hint": "Begin with \"While\" to introduce the contrasting advantage.",
+      "explanation": "\"While\" at the start of a sentence highlights a clear pro-and-con contrast."
+    },
+    {
+      "id": "s169-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the right contrast connector: \"Electric scooters run quietly, ___ older motorbikes create loud traffic noise.\"",
+      "targetSentence": "Electric scooters run quietly, whereas older motorbikes create loud traffic noise.",
+      "options": [
+        "unless",
+        "therefore",
+        "whereas",
+        "because"
+      ],
+      "correctOption": "whereas",
+      "explanation": "Use \"whereas\" to set two opposite facts side by side."
+    },
+    {
+      "id": "s169-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"___ downtown rent keeps rising, young professionals still value its convenience.\"",
+      "targetSentence": "Although downtown rent keeps rising, young professionals still value its convenience.",
+      "options": [
+        "Therefore",
+        "Although",
+        "Because",
+        "Despite"
+      ],
+      "correctOption": "Although",
+      "explanation": "\"Although\" takes a full clause (subject + verb), unlike \"despite\"."
+    },
+    {
+      "id": "s169-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the double-connector mistake.",
+      "flawedSentence": "Although the startup pays less, but it gives staff stock options.",
+      "targetSentence": "Although the startup pays less, it gives staff stock options.",
+      "options": [
+        "Although the startup pays less, it gives staff stock options.",
+        "Despite the startup pays less, it gives staff stock options.",
+        "Although the startup pays less, so but it gives stock options.",
+        "Although the startup paying less, it gives staff stock options."
+      ],
+      "correctOption": "Although the startup pays less, it gives staff stock options.",
+      "explanation": "Never pair \"although\" with \"but\" in the same sentence."
+    },
+    {
+      "id": "s169-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the pro-and-con statement about electric vehicles.",
+      "targetSentence": "While battery range keeps improving, rural charging stations remain scarce and slow.",
+      "hint": "Starts with \"While\" and ends with \"scarce and slow\".",
+      "explanation": "Balances an ongoing strength against a current drawback."
+    },
+    {
+      "id": "s169-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this comparison aloud with clear stress on the contrasting ideas.",
+      "targetSentence": "City transit saves parking fees, but crowded trains can exhaust commuters.",
+      "phoneticTip": "Stress \"saves\" and \"crowded\" to highlight the contrast clearly.",
+      "explanation": "Natural vocal contrast makes pros-and-cons explanations easy to follow."
+    },
+    {
+      "id": "s169-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun biaya di muka lebih tinggi, mobil listrik membutuhkan perawatan yang lebih sedikit.",
+      "prompt": "Translate into English: \"Meskipun biaya di muka lebih tinggi, mobil listrik membutuhkan perawatan yang lebih sedikit.\"",
+      "targetSentence": "Although the upfront cost is higher, electric cars require less maintenance.",
+      "options": [
+        "Because the upfront cost is lower, electric cars break down frequently.",
+        "Although the upfront cost is higher, electric cars require less maintenance.",
+        "Although the upfront cost is higher, but electric cars need more fuel.",
+        "Whereas the upfront cost stays free, electric cars need daily repairs."
+      ],
+      "correctOption": "Although the upfront cost is higher, electric cars require less maintenance.",
+      "explanation": "\"Meskipun\" translates cleanly to \"Although\" without adding \"but\"."
+    },
+    {
+      "id": "s169-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Startups let you learn fast, whereas big companies offer steadier hours.\"",
+      "targetSentence": "Perusahaan rintisan membuatmu belajar cepat, sedangkan perusahaan besar menawarkan jam kerja lebih stabil.",
+      "options": [
+        "Perusahaan besar melarang karyawannya belajar hal baru selama jam kantor.",
+        "Perusahaan rintisan selalu tutup lebih awal daripada perusahaan besar di kota.",
+        "Semua karyawan baru wajib memilih perusahaan kecil karena gajinya pasti tinggi.",
+        "Perusahaan rintisan membuatmu belajar cepat, sedangkan perusahaan besar menawarkan jam kerja lebih stabil."
+      ],
+      "correctOption": "Perusahaan rintisan membuatmu belajar cepat, sedangkan perusahaan besar menawarkan jam kerja lebih stabil.",
+      "explanation": "\"Whereas\" translates naturally as \"sedangkan\" when comparing two subjects."
+    },
+    {
+      "id": "s169-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each pros-and-cons vocabulary word with its Indonesian gloss.",
+      "targetSentence": "Matched four pros-and-cons terms.",
+      "pairs": [
+        {
+          "left": "upfront",
+          "right": "di muka"
+        },
+        {
+          "left": "drawback",
+          "right": "kelemahan"
+        },
+        {
+          "left": "maintenance",
+          "right": "perawatan"
+        },
+        {
+          "left": "whereas",
+          "right": "sedangkan"
+        }
+      ],
+      "explanation": "Essential B1 words for structured comparisons."
+    },
+    {
+      "id": "s169-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this conversation about switching to an electric car in order.",
+      "targetSentence": "Farhan: Are you still thinking about buying an electric hatchback? Putri: Yes, although the sticker price is steep, it lowers monthly bills. Farhan: Good point, and our office garage just added free chargers.",
+      "dialogueLines": [
+        {
+          "speaker": "Farhan",
+          "text": "Good point, and our office garage just added free chargers."
+        },
+        {
+          "speaker": "Farhan",
+          "text": "Are you still thinking about buying an electric hatchback?"
+        },
+        {
+          "speaker": "Putri",
+          "text": "Yes, although the sticker price is steep, it lowers monthly bills."
+        }
+      ],
+      "correctOrder": [
+        "Farhan: Are you still thinking about buying an electric hatchback?",
+        "Putri: Yes, although the sticker price is steep, it lowers monthly bills.",
+        "Farhan: Good point, and our office garage just added free chargers."
+      ],
+      "explanation": "Question -> balanced pro/con reply -> supporting detail."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s169-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 166,
+      "prompt": "[Review from Stage 166] Complete the gerund subject: \"___ a shorter commute improves work-life balance.\"",
+      "targetSentence": "Having a shorter commute improves work-life balance.",
+      "options": [
+        "Having",
+        "Have",
+        "Has",
+        "Had"
+      ],
+      "correctOption": "Having",
+      "explanation": "Reviews Stage 166 gerund subjects."
+    },
+    {
+      "id": "s169-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 161,
+      "prompt": "[Review from Stage 161] Choose the right quantifier for uncountable nouns: \"We have ___ time left to compare both offers.\"",
+      "targetSentence": "We have little time left to compare both offers.",
+      "options": [
+        "many",
+        "few",
+        "little",
+        "several"
+      ],
+      "correctOption": "little",
+      "explanation": "Reviews Stage 161: use \"little\" (not \"few\") with uncountable \"time\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

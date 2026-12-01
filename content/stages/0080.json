@@ -1,0 +1,217 @@
+{
+  "stageId": 80,
+  "stageNumber": 80,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Unit 1 Final Boss: New City Survival",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Full A1 consolidation across all topics",
+  "vocabTheme": "Greetings, food, directions, plans",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full A1 consolidation across all topics",
+    "grammarSummary": "Combine everything from Unit 1—greetings, polite ordering, directions, clarification, and near-future plans—linked naturally with \"and\", \"but\", \"because\", and \"so\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Hi, I am Siti from Indonesia, and I just arrived today.",
+      "Could I have a hot tea and a sandwich, please?",
+      "Sorry, could you repeat the street name because I am new here?"
+    ],
+    "indonesianNote": "Di tantangan akhir Unit 1 ini, gabungkan seluruh keterampilan A1+ Anda: menyapa dengan ramah, memesan makanan dengan sopan, menanyakan arah, meminta klarifikasi bila perlu, dan membagikan rencana esok hari.",
+    "vocab": [
+      {
+        "word": "neighborhood",
+        "pos": "noun",
+        "ipa": "/ˈneɪbərhʊd/",
+        "meaningEn": "The local area around where you live or stay",
+        "glossId": "lingkungan sekitar",
+        "example": "This quiet neighborhood has three cozy bakeries."
+      },
+      {
+        "word": "directions",
+        "pos": "noun",
+        "ipa": "/dəˈrɛkʃənz/",
+        "meaningEn": "Clear steps showing how to walk or ride somewhere",
+        "glossId": "petunjuk arah",
+        "example": "Thank you for giving me clear directions to the station."
+      },
+      {
+        "word": "order",
+        "pos": "verb",
+        "ipa": "/ˈɔːrdər/",
+        "meaningEn": "To ask a waiter or barista for food or drinks",
+        "glossId": "memesan",
+        "example": "I am ready to order a warm soup and tea."
+      },
+      {
+        "word": "recommend",
+        "pos": "verb",
+        "ipa": "/ˌrɛkəˈmɛnd/",
+        "meaningEn": "To suggest a good place, dish, or activity to try",
+        "glossId": "merekomendasikan",
+        "example": "Could you recommend a good local noodle shop?"
+      },
+      {
+        "word": "platform",
+        "pos": "noun",
+        "ipa": "/ˈplætfɔːrm/",
+        "meaningEn": "The raised walkway where passengers board a train",
+        "glossId": "peron",
+        "example": "Our train departs from platform four at noon."
+      },
+      {
+        "word": "excited",
+        "pos": "adjective",
+        "ipa": "/ɪkˈsaɪtɪd/",
+        "meaningEn": "Feeling very happy and eager about upcoming plans",
+        "glossId": "bersemangat",
+        "example": "I am excited to explore the old harbor tomorrow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s80-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You just arrived in a new city and step into a lively corner cafe near your hotel. The barista greets you warmly.",
+      "npcLine": "Welcome in! Are you visiting the city for the first time?",
+      "prompt": "Greet the barista, introduce yourself briefly, and mention you just arrived.",
+      "targetSentence": "Hi! I am Tari from Indonesia, and I just arrived today.",
+      "options": [
+        "Hi! My name are Tari from Indonesia, and I arrive today.",
+        "Yes, I visited this city last year and I live nearby.",
+        "Just give me the menu—I don't have time to chat today.",
+        "Hi! I am Tari from Indonesia, and I just arrived today."
+      ],
+      "correctOption": "Hi! I am Tari from Indonesia, and I just arrived today.",
+      "explanation": "Warm greeting + \"I am [Name] from [Country]\" + \"and\" to add context."
+    },
+    {
+      "id": "s80-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The barista hands you the menu and asks what you would like.",
+      "npcLine": "How exciting! What can I get for you to drink and eat?",
+      "prompt": "Order politely and explain your preference simply.",
+      "targetSentence": "Could I have a hot tea and a muffin, because I prefer tea?",
+      "options": [
+        "Could I have an iced coffee and a sandwich, please?",
+        "Could I having a hot tea and a muffin, because I prefer tea?",
+        "Give me a hot tea and a muffin right now, please.",
+        "Could I have a hot tea and a muffin, because I prefer tea?"
+      ],
+      "correctOption": "Could I have a hot tea and a muffin, because I prefer tea?",
+      "explanation": "Combines polite ordering (\"Could I have...\") with \"and\" + \"because I prefer...\"."
+    },
+    {
+      "id": "s80-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "While paying, you want to find the central train station to buy a weekend pass.",
+      "npcLine": "Here is your tea! Do you need any tips for exploring the neighborhood?",
+      "prompt": "Ask politely for directions to the nearest train station.",
+      "targetSentence": "Yes, please! How do I get to the station, and is it far?",
+      "options": [
+        "Tell me where the station is and how long it takes to walk.",
+        "Yes, please! How do I get to the station, and is it far?",
+        "No thanks, I already know where the nearest train station is.",
+        "Yes, please! How does I get to the station, and are it far?"
+      ],
+      "correctOption": "Yes, please! How do I get to the station, and is it far?",
+      "explanation": "Pairs \"How do I get to...\" with \"and is it far?\" cleanly."
+    },
+    {
+      "id": "s80-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The barista speaks quickly while naming the cross street.",
+      "npcLine": "Just go straight two blocks, turn left on Mercer Avenue, and look for Platform B.",
+      "prompt": "Ask politely to repeat and spell the street name so you catch it.",
+      "targetSentence": "Sorry, could you repeat that street name and spell it, please?",
+      "options": [
+        "Sorry, could you repeat that street name and spell it, please?",
+        "You spoke too fast—say that street name again more slowly.",
+        "Thanks, I got the street name, so I don't need the spelling.",
+        "Sorry, could you repeating that street name and spelling it?"
+      ],
+      "correctOption": "Sorry, could you repeat that street name and spell it, please?",
+      "explanation": "Polite clarification using \"repeat\" + \"and spell it, please?\""
+    },
+    {
+      "id": "s80-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The barista spells M-E-R-C-E-R slowly and asks about your plans for tomorrow.",
+      "npcLine": "Got it! It's M-E-R-C-E-R. What are you going to see tomorrow?",
+      "prompt": "Share your plan for tomorrow and explain why you are excited.",
+      "targetSentence": "I am going to visit the harbor tomorrow because I love sea views.",
+      "options": [
+        "I am going visit the harbor tomorrow because I loving sea views.",
+        "I visited the harbor tomorrow because I loved sea views.",
+        "I am going to visit the harbor tomorrow because I love sea views.",
+        "I am going to stay at the hotel tomorrow because I'm tired."
+      ],
+      "correctOption": "I am going to visit the harbor tomorrow because I love sea views.",
+      "explanation": "Uses \"am going to + base verb\" for tomorrow's plan plus \"because\"."
+    },
+    {
+      "id": "s80-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your warm thank-you and farewell aloud as you leave the cafe.",
+      "targetSentence": "Thank you so much for your help, and see you again soon!",
+      "phoneticTip": "Smile through \"Thank you so much\" and finish \"soon!\" with cheerful energy.",
+      "explanation": "Congratulations—you completed Unit 1 by handling greetings, food, directions, clarification, and plans!"
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s80-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 79,
+      "prompt": "[Review from Stage 79] Complete: \"I study daily ___ I want to travel abroad.\"",
+      "targetSentence": "I study daily because I want to travel abroad.",
+      "options": [
+        "but",
+        "to",
+        "or",
+        "because"
+      ],
+      "correctOption": "because",
+      "explanation": "Reviews Stage 79 \"because\" for stating your learning goal."
+    },
+    {
+      "id": "s80-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 71,
+      "prompt": "[Review from Stage 71] Choose the correct hometown sentence.",
+      "flawedSentence": "There is many friendly cafes in this neighborhood.",
+      "targetSentence": "There are many friendly cafes in this neighborhood.",
+      "options": [
+        "There are many friendly cafes in this neighborhood.",
+        "There am many friendly cafes in this neighborhood.",
+        "There is many friendly cafes in this neighborhood.",
+        "There have many friendly cafes in this neighborhood."
+      ],
+      "correctOption": "There are many friendly cafes in this neighborhood.",
+      "explanation": "Reviews Stage 71 \"There are\" with plural nouns."
+    },
+    {
+      "id": "s80-rev3",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 66,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Maukah kamu makan malam bersama malam ini?",
+      "prompt": "[Review from Stage 66] Translate: \"Maukah kamu makan malam bersama malam ini?\"",
+      "targetSentence": "Would you like to have dinner together tonight?",
+      "options": [
+        "I am cooking breakfast tomorrow morning.",
+        "Where is the nearest dinner party?",
+        "Would you like to have dinner together tonight?",
+        "Did you eat dinner alone yesterday night?"
+      ],
+      "correctOption": "Would you like to have dinner together tonight?",
+      "explanation": "Reviews Stage 66 polite \"Would you like to...\" invitation."
+    }
+  ],
+  "contentStatus": "authored"
+}

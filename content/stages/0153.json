@@ -1,0 +1,266 @@
+{
+  "stageId": 153,
+  "stageNumber": 153,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Clear /æ/ vs /ɛ/ Vowel Contrasts",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Minimal pairs (bad/bed, man/men)",
+  "vocabTheme": "Everyday clarity drills",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Minimal pairs (bad/bed, man/men)",
+    "grammarSummary": "Separate open front /æ/ (bad, man, pan, sad, bat) from mid-open /ɛ/ (bed, men, pen, said, bet) by dropping your jaw wider and flattening your tongue for /æ/.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "After a bad (/bæd/) day, I went straight to bed (/bɛd/).",
+      "One man (/mæn/) greeted the ten men (/mɛn/) at the gate.",
+      "Put the blue pen (/pɛn/) beside the frying pan (/pæn/)."
+    ],
+    "indonesianNote": "Bunyi /æ/ seperti pada \"bad\" dan \"man\" tidak ada dalam bahasa Indonesia, sehingga sering terdengar seperti /ɛ/ (\"bed\", \"men\"). Buka rahang lebih lebar dan tarik sudut mulut sedikit ke samping saat mengucapkan /æ/.",
+    "vocab": [
+      {
+        "word": "bad",
+        "pos": "adjective",
+        "ipa": "/bæd/",
+        "meaningEn": "Unpleasant, poor in quality, or harmful",
+        "glossId": "buruk",
+        "example": "A bad rainstorm delayed our evening bus."
+      },
+      {
+        "word": "bed",
+        "pos": "noun",
+        "ipa": "/bɛd/",
+        "meaningEn": "A piece of furniture used for sleeping",
+        "glossId": "tempat tidur",
+        "example": "I climbed into bed right after reading."
+      },
+      {
+        "word": "man",
+        "pos": "noun",
+        "ipa": "/mæn/",
+        "meaningEn": "One adult male person",
+        "glossId": "pria",
+        "example": "That kind man returned my dropped transit card."
+      },
+      {
+        "word": "men",
+        "pos": "noun",
+        "ipa": "/mɛn/",
+        "meaningEn": "Two or more adult male people",
+        "glossId": "para pria",
+        "example": "Three men carried the heavy table upstairs."
+      },
+      {
+        "word": "pan",
+        "pos": "noun",
+        "ipa": "/pæn/",
+        "meaningEn": "A flat metal container used for frying food",
+        "glossId": "wajan",
+        "example": "Warm a spoon of oil in the pan."
+      },
+      {
+        "word": "pen",
+        "pos": "noun",
+        "ipa": "/pɛn/",
+        "meaningEn": "A tool with ink used for writing",
+        "glossId": "pulpen",
+        "example": "Could I borrow a black pen to sign?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s153-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, dropping your jaw wide on \"bad\" and relaxing on \"bed\".",
+      "targetSentence": "I had a bad headache, so I went to bed early.",
+      "phoneticTip": "Open wide for \"bad\" (/bæd/), then keep your jaw mid-open for \"bed\" (/bɛd/).",
+      "explanation": "Distinct jaw height separates /æ/ and /ɛ/ clearly for listeners."
+    },
+    {
+      "id": "s153-ex02",
+      "type": "speak_phrase",
+      "prompt": "Speak this singular-vs-plural contrast clearly aloud.",
+      "targetSentence": "One tall man spoke with four young men outside.",
+      "phoneticTip": "Stretch and open \"man\" (/mæn/), and keep \"men\" (/mɛn/) tighter and shorter.",
+      "explanation": "Singular \"man\" and plural \"men\" depend entirely on the vowel sound."
+    },
+    {
+      "id": "s153-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice contrasting \"pan\" and \"pen\" in one kitchen scene.",
+      "targetSentence": "Please wash the pan after you sign with that pen.",
+      "phoneticTip": "Flatten your tongue low on \"pan\" (/pæn/) and relax on \"pen\" (/pɛn/).",
+      "explanation": "Clear /æ/ vs /ɛ/ prevents everyday object mix-ups."
+    },
+    {
+      "id": "s153-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence clearly, separating \"sad\" (/æ/) from \"said\" (/ɛ/).",
+      "targetSentence": "She felt sad when he said the trip was over.",
+      "phoneticTip": "Remember \"said\" is pronounced /sɛd/ (like \"bed\"), not /seɪd/.",
+      "explanation": "Contrasting \"sad\" and \"said\" fixes a very common A2 pronunciation habit."
+    },
+    {
+      "id": "s153-ex05",
+      "type": "speak_phrase",
+      "prompt": "Shadow this playful sports sentence with crisp /æ/ and /ɛ/ vowels.",
+      "targetSentence": "I bet the player can hit far with that bat.",
+      "phoneticTip": "Keep \"bet\" (/bɛt/) crisp and open your jaw wider for \"bat\" (/bæt/).",
+      "explanation": "Voiceless /t/ shortens both vowels, so jaw opening carries the contrast."
+    },
+    {
+      "id": "s153-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this office update aloud with smooth rhythm.",
+      "targetSentence": "The manager handed the black bag back to the ten men.",
+      "phoneticTip": "Hit open /æ/ on \"black\", \"bag\", and \"back\", then tighten for \"ten men\" (/ɛ/).",
+      "explanation": "Chaining multiple /æ/ words before /ɛ/ strengthens articulation control."
+    },
+    {
+      "id": "s153-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "bad",
+      "options": [
+        "bad",
+        "bed"
+      ],
+      "correctOption": "bad",
+      "minimalPair": {
+        "targetWord": "bad",
+        "contrastWord": "bed",
+        "targetIpa": "/bæd/",
+        "contrastIpa": "/bɛd/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Listen for the wider, flatter /æ/ vowel in \"bad\".",
+      "explanation": "\"Bad\" (/bæd/) uses open /æ/, while \"bed\" (/bɛd/) uses mid /ɛ/."
+    },
+    {
+      "id": "s153-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "men",
+      "options": [
+        "man",
+        "men"
+      ],
+      "correctOption": "men",
+      "minimalPair": {
+        "targetWord": "men",
+        "contrastWord": "man",
+        "targetIpa": "/mɛn/",
+        "contrastIpa": "/mæn/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Notice the shorter, mid-open /ɛ/ sound in plural \"men\".",
+      "explanation": "\"Men\" (/mɛn/) is plural with /ɛ/, contrasting with singular \"man\" (/mæn/)."
+    },
+    {
+      "id": "s153-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "That kind man left a blue pen near the bed.",
+      "hint": "Listen for \"man\" (/æ/), \"pen\" (/ɛ/), and \"bed\" (/ɛ/).",
+      "explanation": "Hearing /æ/ vs /ɛ/ in full sentences builds real-world listening skill."
+    },
+    {
+      "id": "s153-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type what the speaker says.",
+      "targetSentence": "She said the bad traffic made the men late.",
+      "hint": "Notice \"said\" and \"men\" use /ɛ/, while \"bad\" uses /æ/.",
+      "explanation": "High-frequency words like \"said\" and \"bad\" appear in daily conversation."
+    },
+    {
+      "id": "s153-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hotel check-in exchange into natural order.",
+      "targetSentence": "Clerk: Did you say you need a spare pen? Guest: Yes, and the bed in room four feels great. Clerk: Glad to hear that—here is a blue pen.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "Glad to hear that—here is a blue pen."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Did you say you need a spare pen?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Yes, and the bed in room four feels great."
+        }
+      ],
+      "correctOrder": [
+        "Clerk: Did you say you need a spare pen?",
+        "Guest: Yes, and the bed in room four feels great.",
+        "Clerk: Glad to hear that—here is a blue pen."
+      ],
+      "explanation": "Clarify the request -> confirm and compliment -> hand over the pen."
+    },
+    {
+      "id": "s153-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this kitchen chat into natural sequence.",
+      "targetSentence": "Raka: Where did the delivery man leave our new pan? Dewi: He said he placed it on the counter. Raka: Oh, I see it now—not a bad size at all!",
+      "dialogueLines": [
+        {
+          "speaker": "Dewi",
+          "text": "He said he placed it on the counter."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Oh, I see it now—not a bad size at all!"
+        },
+        {
+          "speaker": "Raka",
+          "text": "Where did the delivery man leave our new pan?"
+        }
+      ],
+      "correctOrder": [
+        "Raka: Where did the delivery man leave our new pan?",
+        "Dewi: He said he placed it on the counter.",
+        "Raka: Oh, I see it now—not a bad size at all!"
+      ],
+      "explanation": "Question with \"man\" and \"pan\" -> answer with \"said\" -> reaction with \"bad\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s153-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 152,
+      "prompt": "[Review from Stage 152] Complete the step: \"First, ___ in the kettle and add water.\"",
+      "targetSentence": "First, plug in the kettle and add water.",
+      "options": [
+        "plugging",
+        "plugs",
+        "plugged",
+        "plug"
+      ],
+      "correctOption": "plug",
+      "explanation": "Imperative steps start with the base verb \"plug\"."
+    },
+    {
+      "id": "s153-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 148,
+      "prompt": "[Review from Stage 148] Choose the right word: \"Our train will ___ at eight sharp.\"",
+      "targetSentence": "Our train will leave at eight sharp.",
+      "options": [
+        "leave",
+        "live",
+        "fill",
+        "sit"
+      ],
+      "correctOption": "leave",
+      "explanation": "\"Leave\" (/liːv/) means to depart, contrasting with \"live\" (/lɪv/)."
+    }
+  ],
+  "contentStatus": "authored"
+}

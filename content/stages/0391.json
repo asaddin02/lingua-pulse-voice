@@ -1,0 +1,326 @@
+{
+  "stageId": 391,
+  "stageNumber": 391,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Distilling 1-Hour Meetings into 60 Seconds",
+  "focusTag": "executive_c1",
+  "grammarFocus": "High-density appositives & summary framing",
+  "vocabTheme": "Decisions, open questions, owners",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "High-density appositives & summary framing",
+    "grammarSummary": "Turn sixty minutes of sprawling discussion into a crisp sixty-second recap by packing context into appositives and locking down decisions, open questions, and named owners with C1 inversion, subjunctives, and conditionals.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "It is imperative that every recap name one accountable owner per open question.",
+      "Not only did the steering group freeze Q4 pricing, it also assigned three legal checks.",
+      "Provided that Priya circulates the revised timeline by noon, procurement can release the deposit."
+    ],
+    "indonesianNote": "Ringkasan rapat eksekutif bukan transkrip kronologis. Saring hasil rapat menjadi tiga bagian inti—keputusan final, pertanyaan terbuka, dan penanggung jawab—menggunakan frasa apositif padat serta struktur tegas seperti \"It is imperative that...\" dan \"Provided that...\".",
+    "vocab": [
+      {
+        "word": "distill",
+        "pos": "verb",
+        "ipa": "/dɪˈstɪl/",
+        "meaningEn": "To compress a lengthy discussion into its essential decisions and actions",
+        "glossId": "memeras inti pembahasan",
+        "example": "A sharp chief of staff can distill a ninety-minute debate into five bullet points."
+      },
+      {
+        "word": "actionable",
+        "pos": "adjective",
+        "ipa": "/ˈækʃənəbl/",
+        "meaningEn": "Specific enough for a named owner to execute immediately",
+        "glossId": "siap ditindaklanjuti",
+        "example": "Every recap item must remain concrete, time-bound, and immediately actionable."
+      },
+      {
+        "word": "owner",
+        "pos": "noun",
+        "ipa": "/ˈoʊnər/",
+        "meaningEn": "The single individual accountable for delivering a specific next step",
+        "glossId": "penanggung jawab tunggal",
+        "example": "When two departments share an item without a single owner, deadlines quietly slip."
+      },
+      {
+        "word": "open question",
+        "pos": "noun",
+        "ipa": "/ˈoʊpən ˈkwɛstʃən/",
+        "meaningEn": "An unresolved issue requiring further data before final sign-off",
+        "glossId": "isu yang belum tuntas",
+        "example": "Flag the customs tariff as an open question rather than burying it in minutes."
+      },
+      {
+        "word": "recap",
+        "pos": "noun",
+        "ipa": "/ˈriːkæp/",
+        "meaningEn": "A brief closing summary confirming shared understanding and deadlines",
+        "glossId": "ringkasan penutup rapat",
+        "example": "Seldom does a sixty-second closing recap fail to prevent post-meeting confusion."
+      },
+      {
+        "word": "sign-off",
+        "pos": "noun",
+        "ipa": "/ˈsaɪn ɔːf/",
+        "meaningEn": "Formal executive approval authorizing execution to begin",
+        "glossId": "persetujuan resmi",
+        "example": "Finance gave conditional sign-off pending updated vendor security scores."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s391-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a clear meeting-recap governance rule.",
+      "targetSentence": "It is imperative that every recap list named owners and firm deadlines.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "recap",
+        "list",
+        "named",
+        "owners",
+        "and",
+        "firm",
+        "deadlines",
+        "lists",
+        "listed"
+      ],
+      "hint": "Keep the base verb \"list\" after \"every recap\".",
+      "explanation": "Mandative subjunctive establishes an unambiguous standard for post-meeting notes."
+    },
+    {
+      "id": "s391-ex02",
+      "type": "word_bank",
+      "prompt": "Build a high-density recap sentence combining two concrete decisions.",
+      "targetSentence": "Not only did the committee approve the Singapore hub, it also funded local hiring.",
+      "wordTiles": [
+        "not",
+        "only",
+        "did",
+        "the",
+        "committee",
+        "approve",
+        "the",
+        "singapore",
+        "hub",
+        "it",
+        "also",
+        "funded",
+        "local",
+        "hiring",
+        "approved",
+        "does"
+      ],
+      "hint": "Invert \"did\" before \"the committee\" and use base verb \"approve\".",
+      "explanation": "Negative inversion packs two parallel decisions into one crisp executive sentence."
+    },
+    {
+      "id": "s391-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional next-step handoff using \"Provided that\".",
+      "targetSentence": "Provided that Legal clears the indemnity clause today, Procurement will issue the contract.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "legal",
+        "clears",
+        "the",
+        "indemnity",
+        "clause",
+        "today",
+        "procurement",
+        "will",
+        "issue",
+        "the",
+        "contract",
+        "cleared",
+        "unless"
+      ],
+      "hint": "Open with \"Provided that Legal clears...\".",
+      "explanation": "Explicit dependencies turn an open question into a clean operational trigger."
+    },
+    {
+      "id": "s391-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the executive summary insight: \"Seldom ___ an unowned action item survive past Monday morning.\"",
+      "targetSentence": "Seldom does an unowned action item survive past Monday morning.",
+      "options": [
+        "do",
+        "does",
+        "has",
+        "is"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular \"an unowned action item\" requires inverted auxiliary \"does\" + base verb \"survive\"."
+    },
+    {
+      "id": "s391-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical recap check: \"___ we to leave three open questions unassigned, next week's sync would repeat today's debate.\"",
+      "targetSentence": "Were we to leave three open questions unassigned, next week's sync would repeat today's debate.",
+      "options": [
+        "Did",
+        "Should",
+        "Were",
+        "Had"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were we to leave...\" crisply warns against vague meeting endings."
+    },
+    {
+      "id": "s391-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is essential that the project lead confirms all three sign-off dates aloud.",
+      "targetSentence": "It is essential that the project lead confirm all three sign-off dates aloud.",
+      "options": [
+        "It is essential for the project lead confirms all three sign-off dates aloud.",
+        "It is essential that the project lead confirm all three sign-off dates aloud.",
+        "It is essential that the project lead confirming all three sign-off dates aloud.",
+        "It is essential that the project lead confirmed all three sign-off dates aloud."
+      ],
+      "correctOption": "It is essential that the project lead confirm all three sign-off dates aloud.",
+      "explanation": "Mandative subjunctive uses the bare infinitive \"confirm\"."
+    },
+    {
+      "id": "s391-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact retrospective summary note.",
+      "targetSentence": "Had we closed with a sixty-second recap, both teams would have caught the date clash.",
+      "hint": "Notice the inverted third conditional \"Had we closed\".",
+      "explanation": "Verbal recaps surface silent misalignments before participants leave the room."
+    },
+    {
+      "id": "s391-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this crisp closing summary aloud with confident, steady pacing.",
+      "targetSentence": "Rarely does an executive need a play-by-play transcript—just the decisions, risks, and owners.",
+      "phoneticTip": "Pause cleanly on the em-dash and deliver the final triad with crisp separation.",
+      "explanation": "Separating decisions, risks, and owners keeps closing recaps under one minute."
+    },
+    {
+      "id": "s391-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar setiap pertanyaan terbuka memiliki satu penanggung jawab sebelum rapat berakhir.",
+      "prompt": "Translate into formal C1 English: \"Sangat penting agar setiap pertanyaan terbuka memiliki satu penanggung jawab sebelum rapat berakhir.\"",
+      "targetSentence": "It is essential that every open question have a single owner before the meeting ends.",
+      "options": [
+        "It is essential that every open question has a single owner before the meeting ends.",
+        "It is optional that every open question receives an owner after next week.",
+        "Rarely does an open question need any owner once the meeting ends.",
+        "It is essential that every open question have a single owner before the meeting ends."
+      ],
+      "correctOption": "It is essential that every open question have a single owner before the meeting ends.",
+      "explanation": "Notice bare infinitive \"have\" (not \"has\") after \"It is essential that every open question\"."
+    },
+    {
+      "id": "s391-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"To distill the past hour: pricing is locked, legal owns the tax review, and launch remains May tenth.\"",
+      "targetSentence": "Untuk menyaring rapat satu jam terakhir: harga sudah dikunci, tim hukum memegang tinjauan pajak, dan peluncuran tetap sepuluh Mei.",
+      "options": [
+        "Karena rapat satu jam terakhir belum sepakat, harga, tinjauan pajak, dan jadwal peluncuran semuanya ditunda.",
+        "Tim hukum baru saja mengubah harga produk sehingga peluncuran bulan Mei harus diundur.",
+        "Untuk menyaring rapat satu jam terakhir: harga sudah dikunci, tim hukum memegang tinjauan pajak, dan peluncuran tetap sepuluh Mei.",
+        "Selama satu jam ke depan, kita akan mulai membahas harga baru bersama tim hukum untuk bulan Mei."
+      ],
+      "correctOption": "Untuk menyaring rapat satu jam terakhir: harga sudah dikunci, tim hukum memegang tinjauan pajak, dan peluncuran tetap sepuluh Mei.",
+      "explanation": "Preserves the tight three-part executive recap structure in natural Indonesian."
+    },
+    {
+      "id": "s391-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each meeting-synthesis term with its Indonesian meaning.",
+      "targetSentence": "Matched four executive recap terms.",
+      "pairs": [
+        {
+          "left": "distill",
+          "right": "memeras inti pembahasan"
+        },
+        {
+          "left": "actionable",
+          "right": "siap ditindaklanjuti"
+        },
+        {
+          "left": "open question",
+          "right": "isu yang belum tuntas"
+        },
+        {
+          "left": "sign-off",
+          "right": "persetujuan resmi"
+        }
+      ],
+      "explanation": "Core vocabulary for high-density meeting summaries."
+    },
+    {
+      "id": "s391-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this sixty-second meeting wrap-up between a Program Director and VP.",
+      "targetSentence": "VP: We have sixty seconds left—can you distill where we landed across all three workstreams? Director: Two decisions are locked: Finance approved the pilot budget, and Engineering froze scope until Friday. VP: Great—and provided that Legal closes the data-residency question by Thursday, we launch on schedule.",
+      "dialogueLines": [
+        {
+          "speaker": "Director",
+          "text": "Two decisions are locked: Finance approved the pilot budget, and Engineering froze scope until Friday."
+        },
+        {
+          "speaker": "VP",
+          "text": "Great—and provided that Legal closes the data-residency question by Thursday, we launch on schedule."
+        },
+        {
+          "speaker": "VP",
+          "text": "We have sixty seconds left—can you distill where we landed across all three workstreams?"
+        }
+      ],
+      "correctOrder": [
+        "VP: We have sixty seconds left—can you distill where we landed across all three workstreams?",
+        "Director: Two decisions are locked: Finance approved the pilot budget, and Engineering froze scope until Friday.",
+        "VP: Great—and provided that Legal closes the data-residency question by Thursday, we launch on schedule."
+      ],
+      "explanation": "Prompt the recap, list locked decisions, and confirm the final conditional dependency."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s391-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 390,
+      "prompt": "[Review from Stage 390] Complete the macro counter-example: \"Seldom ___ model commoditization erase incumbents owning regulated workflows.\"",
+      "targetSentence": "Seldom does model commoditization erase incumbents owning regulated workflows.",
+      "options": [
+        "does",
+        "had",
+        "is",
+        "do"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews negative inversion from Stage 390."
+    },
+    {
+      "id": "s391-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the concise standup update: \"We ___ resolved the cache timeout, and next we'll benchmark peak load.\"",
+      "targetSentence": "We have resolved the cache timeout, and next we'll benchmark peak load.",
+      "options": [
+        "were",
+        "had",
+        "have",
+        "are"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews present perfect + plan framing from Stage 251."
+    }
+  ],
+  "contentStatus": "authored"
+}

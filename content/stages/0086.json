@@ -1,0 +1,309 @@
+{
+  "stageId": 86,
+  "stageNumber": 86,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Childhood Favorites & School Days",
+  "focusTag": "past_simple",
+  "grammarFocus": "Past time markers (ago, last year)",
+  "vocabTheme": "Elementary school, toys, friends",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past time markers (ago, last year)",
+    "grammarSummary": "Place \"ago\" after a length of time (ten years ago, two weeks ago) and place \"last\" directly before a time unit without \"the\" (last year, last summer).",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "I started elementary school fifteen years ago.",
+      "Our class visited the science museum last year.",
+      "My best friend lived across the street when we were kids."
+    ],
+    "indonesianNote": "Kata \"ago\" selalu diletakkan di belakang durasi waktu (\"ten years ago\" = sepuluh tahun yang lalu). Untuk \"last year\" atau \"last month\", jangan sisipkan \"the\" atau \"in\" di depannya.",
+    "vocab": [
+      {
+        "word": "elementary school",
+        "pos": "noun",
+        "ipa": "/ˌɛləˈmɛntəri skuːl/",
+        "meaningEn": "The first school children attend for basic subjects",
+        "glossId": "sekolah dasar",
+        "example": "I walked to elementary school with my older brother."
+      },
+      {
+        "word": "childhood",
+        "pos": "noun",
+        "ipa": "/ˈtʃaɪldhʊd/",
+        "meaningEn": "The period of life when you are a child",
+        "glossId": "masa kecil",
+        "example": "I spent most of my childhood in a small coastal town."
+      },
+      {
+        "word": "toy",
+        "pos": "noun",
+        "ipa": "/tɔɪ/",
+        "meaningEn": "An object that children play with",
+        "glossId": "mainan",
+        "example": "My favorite childhood toy was a bright red wooden train."
+      },
+      {
+        "word": "classmate",
+        "pos": "noun",
+        "ipa": "/ˈklæsmeɪt/",
+        "meaningEn": "Someone in the same school class as you",
+        "glossId": "teman sekelas",
+        "example": "I met an old classmate at the bookstore last month."
+      },
+      {
+        "word": "ago",
+        "pos": "adverb",
+        "ipa": "/əˈɡoʊ/",
+        "meaningEn": "Before the present time",
+        "glossId": "yang lalu",
+        "example": "We moved away from that village twelve years ago."
+      },
+      {
+        "word": "playground",
+        "pos": "noun",
+        "ipa": "/ˈpleɪɡraʊnd/",
+        "meaningEn": "An outdoor area where children run and play",
+        "glossId": "taman bermain",
+        "example": "Every afternoon we played tag on the school playground."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s86-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say when you finished elementary school.",
+      "targetSentence": "I finished elementary school twelve years ago.",
+      "wordTiles": [
+        "i",
+        "finished",
+        "elementary",
+        "school",
+        "twelve",
+        "years",
+        "ago",
+        "last",
+        "before"
+      ],
+      "hint": "Put \"ago\" at the very end after \"twelve years\".",
+      "explanation": "\"Ago\" always follows the time duration (twelve years ago)."
+    },
+    {
+      "id": "s86-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about meeting an old school friend.",
+      "targetSentence": "We met our favorite teacher last summer.",
+      "wordTiles": [
+        "we",
+        "met",
+        "our",
+        "favorite",
+        "teacher",
+        "last",
+        "summer",
+        "ago",
+        "in"
+      ],
+      "hint": "Do not add \"in\" before \"last summer\".",
+      "explanation": "Use \"last summer\" directly with no preposition."
+    },
+    {
+      "id": "s86-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to talk about a childhood habit.",
+      "targetSentence": "My brother loved plastic robots during childhood.",
+      "wordTiles": [
+        "my",
+        "brother",
+        "loved",
+        "plastic",
+        "robots",
+        "during",
+        "childhood",
+        "love",
+        "ago"
+      ],
+      "hint": "Use the past simple \"loved\".",
+      "explanation": "\"During childhood\" pairs naturally with past simple verbs."
+    },
+    {
+      "id": "s86-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Our family moved to Surabaya eight years ___.\"",
+      "targetSentence": "Our family moved to Surabaya eight years ago.",
+      "options": [
+        "since",
+        "yesterday",
+        "ago",
+        "last"
+      ],
+      "correctOption": "ago",
+      "explanation": "Use \"ago\" after a specific count of years to show how far in the past."
+    },
+    {
+      "id": "s86-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I found my old comic books in the attic ___ year.\"",
+      "targetSentence": "I found my old comic books in the attic last year.",
+      "options": [
+        "past",
+        "before",
+        "ago",
+        "last"
+      ],
+      "correctOption": "last",
+      "explanation": "\"Last year\" is the standard marker for the previous calendar year."
+    },
+    {
+      "id": "s86-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past time marker.",
+      "flawedSentence": "She visited her old elementary school in last month.",
+      "targetSentence": "She visited her old elementary school last month.",
+      "options": [
+        "She visited her old elementary school the last month.",
+        "She visited her old elementary school last month.",
+        "She visited her old elementary school ago last month.",
+        "She visited her old elementary school in last month."
+      ],
+      "correctOption": "She visited her old elementary school last month.",
+      "explanation": "Drop \"in\" and \"the\" before \"last month\"."
+    },
+    {
+      "id": "s86-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the childhood memory.",
+      "targetSentence": "My classmate gave me that wooden toy ten years ago.",
+      "hint": "Listen for \"classmate\" and \"ten years ago\".",
+      "explanation": "Combines irregular past \"gave\" with a clear \"ago\" time marker."
+    },
+    {
+      "id": "s86-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this memory aloud with natural pacing.",
+      "targetSentence": "We played soccer on the school playground every Friday.",
+      "phoneticTip": "Stress \"PLAY-ground\" on the first syllable and keep \"played\" as one syllable.",
+      "explanation": "Compound nouns like \"playground\" take primary stress on the first word."
+    },
+    {
+      "id": "s86-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya bertemu teman sekelas lama saya dua minggu yang lalu.",
+      "prompt": "Translate into English: \"Saya bertemu teman sekelas lama saya dua minggu yang lalu.\"",
+      "targetSentence": "I met my old classmate two weeks ago.",
+      "options": [
+        "I called my old neighbor two months ago.",
+        "I met my old classmate two weeks ago.",
+        "I saw my new teacher last two weeks.",
+        "I meet my old classmate two weeks last."
+      ],
+      "correctOption": "I met my old classmate two weeks ago.",
+      "explanation": "\"Dua minggu yang lalu\" translates as \"two weeks ago\"."
+    },
+    {
+      "id": "s86-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Our school reunion was in Bandung last year.\"",
+      "targetSentence": "Reuni sekolah kami berlangsung di Bandung tahun lalu.",
+      "options": [
+        "Reuni sekolah kami berlangsung di Bandung tahun lalu.",
+        "Sekolah dasar kami pindah ke Bandung bulan depan.",
+        "Acara sekolah kami dibatalkan di Bandung kemarin.",
+        "Teman sekelas kami tinggal di Bandung sepuluh tahun lalu."
+      ],
+      "correctOption": "Reuni sekolah kami berlangsung di Bandung tahun lalu.",
+      "explanation": "\"Last year\" = tahun lalu; \"school reunion\" = reuni sekolah."
+    },
+    {
+      "id": "s86-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each school and childhood term with its Indonesian meaning.",
+      "targetSentence": "Matched four childhood vocabulary words.",
+      "pairs": [
+        {
+          "left": "elementary school",
+          "right": "sekolah dasar"
+        },
+        {
+          "left": "childhood",
+          "right": "masa kecil"
+        },
+        {
+          "left": "classmate",
+          "right": "teman sekelas"
+        },
+        {
+          "left": "playground",
+          "right": "taman bermain"
+        }
+      ],
+      "explanation": "Core vocabulary for talking about growing up and school days."
+    },
+    {
+      "id": "s86-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this nostalgic conversation in natural order.",
+      "targetSentence": "Raka: Did you keep any toys from elementary school? Dewi: Yes, I still have a small blue bicycle from ten years ago. Raka: That is awesome—I gave mine away last year.",
+      "dialogueLines": [
+        {
+          "speaker": "Dewi",
+          "text": "Yes, I still have a small blue bicycle from ten years ago."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Did you keep any toys from elementary school?"
+        },
+        {
+          "speaker": "Raka",
+          "text": "That is awesome—I gave mine away last year."
+        }
+      ],
+      "correctOrder": [
+        "Raka: Did you keep any toys from elementary school?",
+        "Dewi: Yes, I still have a small blue bicycle from ten years ago.",
+        "Raka: That is awesome—I gave mine away last year."
+      ],
+      "explanation": "Question -> childhood detail with \"ago\" -> follow-up comment with \"last year\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s86-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 85,
+      "prompt": "[Review from Stage 85] Complete: \"Did you ___ your grandparents during the holiday?\"",
+      "targetSentence": "Did you visit your grandparents during the holiday?",
+      "options": [
+        "visiting",
+        "visited",
+        "visits",
+        "visit"
+      ],
+      "correctOption": "visit",
+      "explanation": "Reviews base verb after \"Did you\" from Stage 85."
+    },
+    {
+      "id": "s86-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 84,
+      "prompt": "[Review from Stage 84] Pick the sentence with the correct irregular verb.",
+      "flawedSentence": "We goed to the night market after dinner.",
+      "targetSentence": "We went to the night market after dinner.",
+      "options": [
+        "We goed to the night market after dinner.",
+        "We goes to the night market after dinner.",
+        "We went to the night market after dinner.",
+        "We gone to the night market after dinner."
+      ],
+      "correctOption": "We went to the night market after dinner.",
+      "explanation": "Reviews irregular past \"went\" from Stage 84."
+    }
+  ],
+  "contentStatus": "authored"
+}

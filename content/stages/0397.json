@@ -1,0 +1,323 @@
+{
+  "stageId": 397,
+  "stageNumber": 397,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Subjunctive & Formal Mandates",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Recommend that he be / Insist that it remain",
+  "vocabTheme": "Governance, policy, legal, board",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Recommend that he be / Insist that it remain",
+    "grammarSummary": "In board resolutions, compliance charters, and legal mandates, use the mandative subjunctive—always the bare infinitive (\"be\", \"remain\", \"not disclose\") after triggers like imperative that, essential that, recommend that, and insist that.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "It is imperative that the external auditor be granted unrestricted ledger access.",
+      "The ethics committee recommended that the clause remain confidential pending review.",
+      "It is essential that no officer be excluded from quarterly conflict-of-interest filings."
+    ],
+    "indonesianNote": "Dalam dokumen tata kelola (governance), kebijakan hukum, dan resolusi dewan, bentuk mandative subjunctive selalu memakai kata kerja dasar tanpa -s dan \"be\" (bukan \"is/are\"), termasuk bentuk negatif \"not + verb\" tanpa \"do/does\" (contoh: \"insist that he not vote\").",
+    "vocab": [
+      {
+        "word": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "meaningEn": "The framework of rules, oversight, and accountability guiding an organization",
+        "glossId": "tata kelola perusahaan",
+        "example": "Strong corporate governance reassures institutional lenders during volatile cycles."
+      },
+      {
+        "word": "mandate",
+        "pos": "noun",
+        "ipa": "/ˈmændeɪt/",
+        "meaningEn": "An official binding directive issued by a board or regulator",
+        "glossId": "mandat kebijakan resmi",
+        "example": "The board issued a clear mandate requiring annual third-party security audits."
+      },
+      {
+        "word": "fiduciary",
+        "pos": "adjective",
+        "ipa": "/fɪˈduːʃəri/",
+        "meaningEn": "Legally bound to act solely in the best financial interest of stakeholders",
+        "glossId": "kewajiban fidusia",
+        "example": "Every director carries a fiduciary duty to scrutinize related-party transactions."
+      },
+      {
+        "word": "recuse",
+        "pos": "verb",
+        "ipa": "/rɪˈkjuːz/",
+        "meaningEn": "To step aside from a vote over a conflict of interest",
+        "glossId": "mengundurkan diri dari pemungutan suara",
+        "example": "Counsel insisted that the director recuse himself from the vendor selection vote."
+      },
+      {
+        "word": "stipulate",
+        "pos": "verb",
+        "ipa": "/ˈstɪpjʊleɪt/",
+        "meaningEn": "To specify an explicit mandatory requirement inside a contract or charter",
+        "glossId": "menetapkan syarat mengikat",
+        "example": "Our bylaws stipulate that audit minutes remain archived for seven years."
+      },
+      {
+        "word": "unanimous",
+        "pos": "adjective",
+        "ipa": "/juːˈnænɪməs/",
+        "meaningEn": "Supported by every single voting member without dissent",
+        "glossId": "sepakat bulat tanpa penolakan",
+        "example": "Major equity issuances require unanimous consent from the preferred shareholders."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s397-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to write a formal passive subjunctive board mandate.",
+      "targetSentence": "It is imperative that the independent auditor be granted full ledger access.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "the",
+        "independent",
+        "auditor",
+        "be",
+        "granted",
+        "full",
+        "ledger",
+        "access",
+        "is",
+        "was"
+      ],
+      "hint": "Use bare infinitive \"be\" (not \"is\") before \"granted\".",
+      "explanation": "Passive mandative subjunctive always uses \"be + past participle\"."
+    },
+    {
+      "id": "s397-ex02",
+      "type": "word_bank",
+      "prompt": "Build a negative mandative subjunctive clause for conflict-of-interest governance.",
+      "targetSentence": "It is essential that any conflicted director not vote on the resolution.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "any",
+        "conflicted",
+        "director",
+        "not",
+        "vote",
+        "on",
+        "the",
+        "resolution",
+        "does",
+        "votes"
+      ],
+      "hint": "Place \"not\" directly before base verb \"vote\" without \"does\".",
+      "explanation": "Negative mandative subjunctive uses \"not + bare infinitive\" with no auxiliary \"do\"."
+    },
+    {
+      "id": "s397-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional legal safeguard using \"Provided that\".",
+      "targetSentence": "Provided that the minutes remain sealed, outside counsel will sign the waiver.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "the",
+        "minutes",
+        "remain",
+        "sealed",
+        "outside",
+        "counsel",
+        "will",
+        "sign",
+        "the",
+        "waiver",
+        "remained",
+        "unless"
+      ],
+      "hint": "Start with \"Provided that the minutes remain...\".",
+      "explanation": "Clear conditional terms bind legal waivers to strict confidentiality rules."
+    },
+    {
+      "id": "s397-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the governance charter rule: \"It is imperative that the compliance officer ___ directly to the audit committee.\"",
+      "targetSentence": "It is imperative that the compliance officer report directly to the audit committee.",
+      "options": [
+        "reports",
+        "reporting",
+        "reported",
+        "report"
+      ],
+      "correctOption": "report",
+      "explanation": "Third-person singular \"the compliance officer\" still takes bare infinitive \"report\" in the subjunctive."
+    },
+    {
+      "id": "s397-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the board resolution: \"It is essential that the reserve covenant ___ intact until the bond matures.\"",
+      "targetSentence": "It is essential that the reserve covenant remain intact until the bond matures.",
+      "options": [
+        "remains",
+        "remaining",
+        "remained",
+        "remain"
+      ],
+      "correctOption": "remain",
+      "explanation": "Use base verb \"remain\" after \"It is essential that\"."
+    },
+    {
+      "id": "s397-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the formal subjunctive error.",
+      "flawedSentence": "It is imperative that the treasurer is notified whenever credit lines shift.",
+      "targetSentence": "It is imperative that the treasurer be notified whenever credit lines shift.",
+      "options": [
+        "It is imperative that the treasurer was notified whenever credit lines shift.",
+        "It is imperative for the treasurer is notified whenever credit lines shift.",
+        "It is imperative that the treasurer be notified whenever credit lines shift.",
+        "It is imperative that the treasurer being notified whenever credit lines shift."
+      ],
+      "correctOption": "It is imperative that the treasurer be notified whenever credit lines shift.",
+      "explanation": "Replace indicative \"is notified\" with passive subjunctive \"be notified\"."
+    },
+    {
+      "id": "s397-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact fiduciary governance rule.",
+      "targetSentence": "Seldom does a board grant unanimous approval unless fiduciary safeguards remain airtight.",
+      "hint": "Listen for \"Seldom does\" and \"fiduciary safeguards\".",
+      "explanation": "Negative inversion reinforces high governance standards."
+    },
+    {
+      "id": "s397-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this formal legal stipulation aloud with calm, authoritative precision.",
+      "targetSentence": "Were a director to withhold a material conflict, the entire resolution would become void.",
+      "phoneticTip": "Stress \"withhold\", \"material conflict\", and \"void\" with crisp articulation.",
+      "explanation": "Inverted conditionals state legal consequences cleanly without sounding aggressive."
+    },
+    {
+      "id": "s397-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar direktur yang memiliki benturan kepentingan mengundurkan diri dari pemungutan suara.",
+      "prompt": "Translate into formal C1 English: \"Sangat penting agar direktur yang memiliki benturan kepentingan mengundurkan diri dari pemungutan suara.\"",
+      "targetSentence": "It is imperative that a conflicted director recuse himself from the vote.",
+      "options": [
+        "It is imperative that a conflicted director recuse himself from the vote.",
+        "It is imperative that a conflicted director recuses himself from the vote.",
+        "Rarely does a conflicted director recuse himself before the audit finishes.",
+        "It is optional that a conflicted director joins every single board vote."
+      ],
+      "correctOption": "It is imperative that a conflicted director recuse himself from the vote.",
+      "explanation": "Maps \"mengundurkan diri dari pemungutan suara\" to \"recuse himself\" in bare infinitive."
+    },
+    {
+      "id": "s397-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Our bylaws stipulate that every related-party contract be reviewed by independent counsel.\"",
+      "targetSentence": "Anggaran dasar kami menetapkan bahwa setiap kontrak pihak terkait harus ditinjau oleh penasihat hukum independen.",
+      "options": [
+        "Penasihat hukum independen berwenang menandatangani kontrak tanpa persetujuan anggaran dasar.",
+        "Anggaran dasar kami menetapkan bahwa setiap kontrak pihak terkait harus ditinjau oleh penasihat hukum independen.",
+        "Setiap kontrak baru hanya perlu ditinjau setelah seluruh anggaran tahunan habis.",
+        "Anggaran dasar kami membebaskan kontrak pihak terkait dari peninjauan penasihat hukum mana pun."
+      ],
+      "correctOption": "Anggaran dasar kami menetapkan bahwa setiap kontrak pihak terkait harus ditinjau oleh penasihat hukum independen.",
+      "explanation": "Translates passive subjunctive \"be reviewed\" cleanly as \"harus ditinjau\"."
+    },
+    {
+      "id": "s397-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each corporate governance term with its Indonesian meaning.",
+      "targetSentence": "Matched four board governance terms.",
+      "pairs": [
+        {
+          "left": "governance",
+          "right": "tata kelola perusahaan"
+        },
+        {
+          "left": "fiduciary",
+          "right": "kewajiban fidusia"
+        },
+        {
+          "left": "stipulate",
+          "right": "menetapkan syarat mengikat"
+        },
+        {
+          "left": "unanimous",
+          "right": "sepakat bulat tanpa penolakan"
+        }
+      ],
+      "explanation": "Essential legal and boardroom governance vocabulary."
+    },
+    {
+      "id": "s397-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this boardroom compliance exchange between General Counsel and the Chair.",
+      "targetSentence": "Chair: Before we vote on the logistics acquisition, are there any governance disclosures required? Counsel: Yes—because Mark holds advisory shares in the target, it is imperative that he recuse himself. Chair: Understood; please record in the minutes that the remaining vote was unanimous.",
+      "dialogueLines": [
+        {
+          "speaker": "Counsel",
+          "text": "Yes—because Mark holds advisory shares in the target, it is imperative that he recuse himself."
+        },
+        {
+          "speaker": "Chair",
+          "text": "Understood; please record in the minutes that the remaining vote was unanimous."
+        },
+        {
+          "speaker": "Chair",
+          "text": "Before we vote on the logistics acquisition, are there any governance disclosures required?"
+        }
+      ],
+      "correctOrder": [
+        "Chair: Before we vote on the logistics acquisition, are there any governance disclosures required?",
+        "Counsel: Yes—because Mark holds advisory shares in the target, it is imperative that he recuse himself.",
+        "Chair: Understood; please record in the minutes that the remaining vote was unanimous."
+      ],
+      "explanation": "Check disclosures, issue the formal subjunctive mandate, and document the clean unanimous vote."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s397-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 396,
+      "prompt": "[Review from Stage 396] Complete the case-study inversion: \"Little ___ the committee expect that regulatory approval would arrive six weeks early.\"",
+      "targetSentence": "Little did the committee expect that regulatory approval would arrive six weeks early.",
+      "options": [
+        "had",
+        "did",
+        "was",
+        "does"
+      ],
+      "correctOption": "did",
+      "explanation": "Reviews \"Little did\" negative inversion from Stage 396."
+    },
+    {
+      "id": "s397-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 389,
+      "prompt": "[Review from Stage 389] Complete the risk-mitigation clause: \"___ we included a break clause in the lease, our downside exposure would have stayed capped.\"",
+      "targetSentence": "Had we included a break clause in the lease, our downside exposure would have stayed capped.",
+      "options": [
+        "Should",
+        "Did",
+        "Were",
+        "Had"
+      ],
+      "correctOption": "Had",
+      "explanation": "Reviews inverted third conditional from Stage 389."
+    }
+  ],
+  "contentStatus": "authored"
+}

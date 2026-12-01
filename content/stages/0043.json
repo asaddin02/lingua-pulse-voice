@@ -1,0 +1,266 @@
+{
+  "stageId": 43,
+  "stageNumber": 43,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Clear Street Direction Commands",
+  "focusTag": "prepositions_place",
+  "grammarFocus": "Imperatives (Turn left, go straight)",
+  "vocabTheme": "Blocks, crosswalk, traffic light",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Imperatives (Turn left, go straight)",
+    "grammarSummary": "Give street directions clearly using base-verb imperatives (\"Go straight\", \"Turn left\", \"Cross the street\") with short pauses between each step.",
+    "grammarFormula": "next to / between / across from / behind / in front of / turn left / go straight",
+    "grammarExamples": [
+      "Go straight for two blocks, then turn left at the traffic light.",
+      "Use the crosswalk and walk past the corner bank.",
+      "Turn right after the bridge and keep going straight ahead."
+    ],
+    "indonesianNote": "Saat memberi petunjuk arah jalan dalam bahasa Inggris, langsung gunakan kata kerja dasar (imperative) tanpa subjek \"you\", misalnya \"Go straight\", \"Turn left\", dan \"Cross at the traffic light\", dengan jeda singkat di tiap langkah.",
+    "vocab": [
+      {
+        "word": "block",
+        "pos": "noun",
+        "ipa": "/blɑːk/",
+        "meaningEn": "The section of a street between two intersections",
+        "glossId": "blok jalan",
+        "example": "Walk straight for three blocks toward the river."
+      },
+      {
+        "word": "crosswalk",
+        "pos": "noun",
+        "ipa": "/ˈkrɔːswɔːk/",
+        "meaningEn": "The striped street area where pedestrians cross safely",
+        "glossId": "zebra cross",
+        "example": "Wait at the crosswalk until the light turns green."
+      },
+      {
+        "word": "traffic light",
+        "pos": "noun",
+        "ipa": "/ˈtræfɪk laɪt/",
+        "meaningEn": "The red, yellow, and green signal controlling street traffic",
+        "glossId": "lampu lalu lintas",
+        "example": "Turn right right after the second traffic light."
+      },
+      {
+        "word": "turn left",
+        "pos": "phrase",
+        "ipa": "/tɜːrn lɛft/",
+        "meaningEn": "Change direction toward your left side",
+        "glossId": "belok kiri",
+        "example": "Turn left at the bakery to reach the park."
+      },
+      {
+        "word": "turn right",
+        "pos": "phrase",
+        "ipa": "/tɜːrn raɪt/",
+        "meaningEn": "Change direction toward your right side",
+        "glossId": "belok kanan",
+        "example": "Turn right at the corner and look for the sign."
+      },
+      {
+        "word": "go straight",
+        "pos": "phrase",
+        "ipa": "/ɡoʊ streɪt/",
+        "meaningEn": "Continue walking forward without turning",
+        "glossId": "jalan lurus",
+        "example": "Go straight until you see the train station."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s43-ex01",
+      "type": "speak_phrase",
+      "prompt": "Give this two-step street direction aloud with a clear pause.",
+      "targetSentence": "Go straight for two blocks, then turn left.",
+      "phoneticTip": "Stress \"straight\", \"two blocks\", and \"left\" clearly.",
+      "explanation": "Chunking directions into two short steps makes them easy to remember."
+    },
+    {
+      "id": "s43-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice saying \"turn right\" and \"traffic light\" distinctly.",
+      "targetSentence": "Turn right at the second traffic light ahead.",
+      "phoneticTip": "Curl your tongue back for /r/ in \"right\" and touch the ridge for /l/ in \"light\".",
+      "explanation": "Clear /r/ vs. /l/ articulation avoids confusion between \"right\" and \"light\"."
+    },
+    {
+      "id": "s43-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say this safe pedestrian instruction aloud.",
+      "targetSentence": "Use the crosswalk and walk past the corner bank.",
+      "phoneticTip": "Stress \"CROSS-walk\" and \"bank\" with steady pacing.",
+      "explanation": "Imperatives \"Use\" and \"walk\" give direct, helpful guidance."
+    },
+    {
+      "id": "s43-ex04",
+      "type": "speak_phrase",
+      "prompt": "Direct someone to keep walking forward.",
+      "targetSentence": "Keep going straight ahead for three short blocks.",
+      "phoneticTip": "Link \"straight ahead\" smoothly without dropping the /t/.",
+      "explanation": "\"Straight ahead\" emphasizes continuing directly forward."
+    },
+    {
+      "id": "s43-ex05",
+      "type": "speak_phrase",
+      "prompt": "Give a clear turn near a neighborhood landmark.",
+      "targetSentence": "Turn left on the corner right behind the museum.",
+      "phoneticTip": "Pause lightly before \"right behind\" so the landmark stands out.",
+      "explanation": "Pairing an imperative turn with a landmark helps travelers stay oriented."
+    },
+    {
+      "id": "s43-ex06",
+      "type": "speak_phrase",
+      "prompt": "Explain where to stop walking aloud.",
+      "targetSentence": "Walk one block and stop across from the pharmacy.",
+      "phoneticTip": "Keep final /k/ crisp in \"walk\" and \"block\".",
+      "explanation": "Giving an ending landmark tells the listener where to look."
+    },
+    {
+      "id": "s43-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "light",
+        "right"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "For /r/ in \"right\", do not let your tongue tip touch the roof of your mouth.",
+      "explanation": "Distinguishing \"right\" from \"light\" is vital when giving street directions."
+    },
+    {
+      "id": "s43-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/r/ vs /l/).",
+      "targetSentence": "road",
+      "options": [
+        "road",
+        "load"
+      ],
+      "correctOption": "road",
+      "minimalPair": {
+        "targetWord": "road",
+        "contrastWord": "load",
+        "targetIpa": "/roʊd/",
+        "contrastIpa": "/loʊd/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Round your lips slightly for initial /r/ in \"road\".",
+      "explanation": "\"Road\" starts with bunched /r/, while \"load\" starts with tongue-tip /l/."
+    },
+    {
+      "id": "s43-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact walking command.",
+      "targetSentence": "Cross at the traffic light and turn left.",
+      "hint": "Listen for \"traffic light\" and \"turn left\".",
+      "explanation": "Short imperative directions are standard in everyday city navigation."
+    },
+    {
+      "id": "s43-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the block count and turn accurately.",
+      "targetSentence": "Go straight two blocks, then turn right.",
+      "hint": "Listen for the number of blocks and the turn direction.",
+      "explanation": "Accurate listening for left vs. right prevents wrong turns."
+    },
+    {
+      "id": "s43-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this street corner direction exchange.",
+      "targetSentence": "Tourist: Should I turn left here? Local: No, go straight past the traffic light first. Tourist: Okay, I see the crosswalk ahead!",
+      "dialogueLines": [
+        {
+          "speaker": "Local",
+          "text": "No, go straight past the traffic light first."
+        },
+        {
+          "speaker": "Tourist",
+          "text": "Okay, I see the crosswalk ahead!"
+        },
+        {
+          "speaker": "Tourist",
+          "text": "Should I turn left here?"
+        }
+      ],
+      "correctOrder": [
+        "Tourist: Should I turn left here?",
+        "Local: No, go straight past the traffic light first.",
+        "Tourist: Okay, I see the crosswalk ahead!"
+      ],
+      "explanation": "Check turn -> correct with \"go straight\" -> confirm landmark."
+    },
+    {
+      "id": "s43-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick walking direction check.",
+      "targetSentence": "Hana: Is the library down this street? Ben: Yes, walk two blocks and turn right. Hana: Thanks, that is super clear!",
+      "dialogueLines": [
+        {
+          "speaker": "Hana",
+          "text": "Thanks, that is super clear!"
+        },
+        {
+          "speaker": "Hana",
+          "text": "Is the library down this street?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Yes, walk two blocks and turn right."
+        }
+      ],
+      "correctOrder": [
+        "Hana: Is the library down this street?",
+        "Ben: Yes, walk two blocks and turn right.",
+        "Hana: Thanks, that is super clear!"
+      ],
+      "explanation": "Confirm street -> give block count and turn -> thank."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s43-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 42,
+      "prompt": "[Review from Stage 42] Complete: \"The hotel stands ___ from the park.\"",
+      "targetSentence": "The hotel stands across from the park.",
+      "options": [
+        "between",
+        "behind",
+        "across",
+        "next"
+      ],
+      "correctOption": "across",
+      "explanation": "Reviews Stage 42 \"across from\"."
+    },
+    {
+      "id": "s43-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 3,
+      "prompt": "[Review from Stage 3] Complete: \"Could you ___ your street name, please?\"",
+      "targetSentence": "Could you spell your street name, please?",
+      "options": [
+        "spell",
+        "spelled",
+        "spelling",
+        "spells"
+      ],
+      "correctOption": "spell",
+      "explanation": "Reviews Stage 3 spelling request with base verb \"spell\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

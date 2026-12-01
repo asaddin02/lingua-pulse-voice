@@ -1,0 +1,198 @@
+{
+  "stageId": 265,
+  "stageNumber": 265,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Closing with Clear Action Items",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Assigning owners & deadlines precisely",
+  "vocabTheme": "Takeaways, DRI, follow-up, due date",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Assigning owners & deadlines precisely",
+    "grammarSummary": "Never end a meeting with vague \"we should\" promises. Reserve the last five minutes to recap decisions, name one Directly Responsible Individual (DRI) per task, confirm exact due dates, and use B2 framing (\"What matters most is...\", \"We might want to...\", \"Despite + -ing\") to lock accountability cleanly.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most before we drop is confirming one DRI and due date for each takeaway.",
+      "We might want to send a five-bullet recap in Slack so remote teammates stay aligned.",
+      "Despite covering a lot of ground today, we have locked three clear follow-ups for Friday."
+    ],
+    "indonesianNote": "Hindari menutup rapat dengan kalimat samar seperti \"Nanti kita urus bareng ya\". Tunjuk satu penanggung jawab utama (DRI) dan tanggal tenggat yang jelas untuk setiap tindak lanjut agar keputusan rapat benar-benar dieksekusi.",
+    "vocab": [
+      {
+        "word": "DRI",
+        "pos": "noun",
+        "ipa": "/ˌdiːɑːrˈaɪ/",
+        "meaningEn": "Directly Responsible Individual who owns a task's final delivery",
+        "glossId": "penanggung jawab utama tunggal",
+        "example": "Every launch checklist row needs a single DRI, never a whole department."
+      },
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaningEn": "A key decision or conclusion everyone leaves a meeting with",
+        "glossId": "poin kesimpulan utama",
+        "example": "Our main takeaway was to delay mobile dark mode until Q4."
+      },
+      {
+        "word": "due date",
+        "pos": "noun",
+        "ipa": "/duː deɪt/",
+        "meaningEn": "The exact calendar deadline by which a deliverable is expected",
+        "glossId": "tanggal tenggat penyelesaian",
+        "example": "Let's set Wednesday at 5 p.m. as the due date for legal edits."
+      },
+      {
+        "word": "follow-up",
+        "pos": "noun",
+        "ipa": "/ˈfɑːloʊʌp/",
+        "meaningEn": "A written recap or subsequent check-in after a meeting",
+        "glossId": "tindak lanjut pascarapat",
+        "example": "Her crisp follow-up email prevented two teams from duplicating work."
+      },
+      {
+        "word": "sign-off",
+        "pos": "noun",
+        "ipa": "/ˈsaɪnɔːf/",
+        "meaningEn": "Formal approval from a stakeholder to proceed to the next stage",
+        "glossId": "persetujuan resmi",
+        "example": "Finance gave final sign-off on the annual cloud contract."
+      },
+      {
+        "word": "recap",
+        "pos": "noun",
+        "ipa": "/ˈriːkæp/",
+        "meaningEn": "A concise summary of agreed decisions and next steps",
+        "glossId": "ringkasan keputusan rapat",
+        "example": "Please post the meeting recap in the project channel before noon."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s265-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You have five minutes left in a busy launch-readiness meeting. People are starting to pack up without agreeing on who owns what.",
+      "npcLine": "Looks like we're almost at the top of the hour—great chat, everyone!",
+      "prompt": "Hold the room briefly to lock in clear owners and deadlines.",
+      "targetSentence": "Before we wrap, what matters most is confirming a DRI and due date for our three takeaways.",
+      "options": [
+        "Before we wrap, what matters most is confirming a DRI and due date for our three takeaways.",
+        "I suggest we extend this meeting by fifteen minutes to walk through the open slides before picking owners.",
+        "Before we wrap, let's send a quick summary email later today so everyone can volunteer for next steps.",
+        "Since we are almost at the top of the hour, each team lead can track their own takeaways offline this week."
+      ],
+      "correctOption": "Before we wrap, what matters most is confirming a DRI and due date for our three takeaways.",
+      "explanation": "A crisp two-minute wrap-up prevents accountability gaps after good discussions."
+    },
+    {
+      "id": "s265-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "You ask who will update the partner API documentation. Two teams look at each other hesitantly.",
+      "npcLine": "Well, engineering and devrel both touch those docs, so we'll figure it out together.",
+      "prompt": "Assign a single DRI tactfully while keeping collaboration warm.",
+      "targetSentence": "We might want to name one DRI so nothing falls through the cracks—Paul, could you own the draft with devrel reviewing?",
+      "options": [
+        "Perhaps both teams could coordinate informally in Slack this week and let me know once the partner docs look ready.",
+        "We might want to name one DRI so nothing falls through the cracks—Paul, could you own the draft with devrel reviewing?",
+        "Engineering should take full responsibility for rewriting and publishing the partner docs without waiting for devrel review.",
+        "Having engineering and devrel co-own the API draft equally should keep both teams aligned without adding formal overhead."
+      ],
+      "correctOption": "We might want to name one DRI so nothing falls through the cracks—Paul, could you own the draft with devrel reviewing?",
+      "explanation": "Naming one DRI plus a clear reviewer eliminates shared-ownership ambiguity."
+    },
+    {
+      "id": "s265-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Paul agrees to own the API doc draft, and offers a vague timeline.",
+      "npcLine": "Sure, I can own the draft—I'll get it over to you sometime soon.",
+      "prompt": "Pin down a specific, realistic due date without sounding pushy.",
+      "targetSentence": "I would rather you gave us a realistic day—would Wednesday at 4 p.m. work as the due date?",
+      "options": [
+        "That sounds completely fine; just share the updated API draft whenever your sprint workload frees up this week.",
+        "I would rather you giving us a firm delivery date before we wrap up today's launch-readiness call.",
+        "I would rather you gave us a realistic day—would Wednesday at 4 p.m. work as the due date?",
+        "That timeline feels too open-ended—please send the finished API draft by end of day tomorrow without fail."
+      ],
+      "correctOption": "I would rather you gave us a realistic day—would Wednesday at 4 p.m. work as the due date?",
+      "explanation": "Proposing a concrete timestamp turns \"soon\" into an actionable commitment."
+    },
+    {
+      "id": "s265-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A teammate who joined late asks whether finance already approved the SMS vendor budget.",
+      "npcLine": "Wait—did finance already give sign-off on the SMS vendor, or is that still open?",
+      "prompt": "Clarify the open item cleanly and capture the follow-up.",
+      "targetSentence": "You might have missed our earlier note—finance sign-off is still open, and Kate is chasing it by Tuesday.",
+      "options": [
+        "You might have missed our earlier note—finance sign-off is still open, and Kate is chasing it by Tuesday.",
+        "We covered the SMS vendor budget at the start of the call, so please check the meeting notes for the exact status.",
+        "Finance must have already signed off on the SMS vendor last week, since nobody raised a blocker on Tuesday.",
+        "Since we are close to launch, let's assume finance approval is on track and kick off vendor onboarding this afternoon."
+      ],
+      "correctOption": "You might have missed our earlier note—finance sign-off is still open, and Kate is chasing it by Tuesday.",
+      "explanation": "\"You might have missed...\" updates latecomers gracefully while reinforcing who owns the open item."
+    },
+    {
+      "id": "s265-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Two London-based engineers could not attend due to time zones and need the final decisions.",
+      "npcLine": "How are we making sure the London folks see these updated due dates?",
+      "prompt": "Commit to a clear written recap channel and timing.",
+      "targetSentence": "Despite the time-zone gap, I will post a bulleted recap with every DRI and due date in Slack within the hour.",
+      "options": [
+        "In spite of the time-zone gap, the London engineers can catch up by watching the full meeting recording tomorrow.",
+        "Once everyone finalizes their sub-tasks later this week, I will send a consolidated update to the London channel.",
+        "We could schedule a separate sync with the London team tomorrow morning to walk through all three action items live.",
+        "Despite the time-zone gap, I will post a bulleted recap with every DRI and due date in Slack within the hour."
+      ],
+      "correctOption": "Despite the time-zone gap, I will post a bulleted recap with every DRI and due date in Slack within the hour.",
+      "explanation": "A timely written recap keeps distributed teams aligned asynchronously."
+    },
+    {
+      "id": "s265-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver the final closing wrap-up aloud with crisp, upbeat energy.",
+      "targetSentence": "Despite a packed agenda, every takeaway now has a clear DRI and due date—I will share the written follow-up shortly.",
+      "phoneticTip": "Stress \"DRI\", \"due date\", and \"shortly\" with a clean downward close.",
+      "explanation": "Ends the meeting on time with crystal-clear accountability."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s265-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 264,
+      "prompt": "[Review from Stage 264] Complete the redirect: \"Let's move that Q4 idea to the ___ so we finish launch scope.\"",
+      "targetSentence": "Let's move that Q4 idea to the parking lot so we finish launch scope.",
+      "options": [
+        "status page",
+        "stack trace",
+        "guard clause",
+        "parking lot"
+      ],
+      "correctOption": "parking lot",
+      "explanation": "Reviews Stage 264 polite meeting steering."
+    },
+    {
+      "id": "s265-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Choose the right verb: \"Clearing the QA ticket will ___ our mobile release.\"",
+      "targetSentence": "Clearing the QA ticket will unblock our mobile release.",
+      "options": [
+        "table",
+        "timebox",
+        "unblock",
+        "mute"
+      ],
+      "correctOption": "unblock",
+      "explanation": "Reviews Stage 251 standup vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

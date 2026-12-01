@@ -1,0 +1,314 @@
+{
+  "stageId": 246,
+  "stageNumber": 246,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Reviewing Conditionals 0, 1, 2 & 3",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Choosing the right conditional fast",
+  "vocabTheme": "Real vs. hypothetical situations",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Choosing the right conditional fast",
+    "grammarSummary": "Pick your conditional by time and reality: Zero for general facts (present/present), First for real future plans (present/will), Second for imaginary present/future (past/would), and Third for past regrets (had + V3 / would have + V3).",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Zero: If water reaches one hundred degrees, it boils. | First: If it rains tonight, we will eat indoors.",
+      "Second: If I had a free week, I would hike across Flores.",
+      "Third: If we had checked the gate number, we wouldn't have sprinted through Terminal 2."
+    ],
+    "indonesianNote": "Bedakan empat conditional dari tingkat kenyataannya: Tipe 0 = fakta umum, Tipe 1 = kemungkinan nyata di masa depan, Tipe 2 = khayalan sekarang/nanti, Tipe 3 = penyesalan masa lalu yang sudah lewat.",
+    "vocab": [
+      {
+        "word": "hypothetical",
+        "pos": "adjective",
+        "ipa": "/ˌhaɪpəˈθɛtɪkəl/",
+        "meaningEn": "Imagined as a possibility rather than a real fact",
+        "glossId": "bersifat pengandaian",
+        "example": "Second conditional helps you explore hypothetical career moves calmly."
+      },
+      {
+        "word": "likely",
+        "pos": "adjective",
+        "ipa": "/ˈlaɪkli/",
+        "meaningEn": "Having a strong chance of actually happening",
+        "glossId": "kemungkinan besar",
+        "example": "Use first conditional whenever a future outcome feels genuinely likely."
+      },
+      {
+        "word": "consequence",
+        "pos": "noun",
+        "ipa": "/ˈkɑːnsəkwəns/",
+        "meaningEn": "A direct result that follows from a specific choice",
+        "glossId": "konsekuensi",
+        "example": "Every conditional sentence links a condition to its clear consequence."
+      },
+      {
+        "word": "unless",
+        "pos": "conjunction",
+        "ipa": "/ənˈlɛs/",
+        "meaningEn": "Used to mean \"if not\" in conditional clauses",
+        "glossId": "kecuali jika",
+        "example": "We will launch on Monday unless the security check flags an error."
+      },
+      {
+        "word": "trigger",
+        "pos": "verb",
+        "ipa": "/ˈtrɪɡər/",
+        "meaningEn": "To cause an automatic reaction or system event",
+        "glossId": "memicu",
+        "example": "If smoke enters the hallway, it triggers the alarm immediately."
+      },
+      {
+        "word": "scenario",
+        "pos": "noun",
+        "ipa": "/səˈnɛrioʊ/",
+        "meaningEn": "A specific imagined or real situation you are analyzing",
+        "glossId": "skenario",
+        "example": "Let's test the worst-case scenario before finalizing our launch plan."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s246-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to build a zero conditional general truth.",
+      "targetSentence": "If you heat ice, it melts into water.",
+      "wordTiles": [
+        "if",
+        "you",
+        "heat",
+        "ice",
+        "it",
+        "melts",
+        "into",
+        "water",
+        "heated",
+        "would"
+      ],
+      "hint": "Zero conditional uses present simple in both clauses.",
+      "explanation": "General scientific facts use present simple in both the if-clause and result clause."
+    },
+    {
+      "id": "s246-ex02",
+      "type": "word_bank",
+      "prompt": "Build a first conditional sentence for a likely future plan.",
+      "targetSentence": "If the train arrives early, we will grab coffee.",
+      "wordTiles": [
+        "if",
+        "the",
+        "train",
+        "arrives",
+        "early",
+        "we",
+        "will",
+        "grab",
+        "coffee",
+        "arrived",
+        "would"
+      ],
+      "hint": "Pair present simple \"arrives\" with \"will grab\".",
+      "explanation": "First conditional expresses real, likely future consequences."
+    },
+    {
+      "id": "s246-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to form a second conditional hypothetical.",
+      "targetSentence": "If I spoke fluent French, I would apply in Lyon.",
+      "wordTiles": [
+        "if",
+        "i",
+        "spoke",
+        "fluent",
+        "french",
+        "i",
+        "would",
+        "apply",
+        "in",
+        "lyon",
+        "speak",
+        "will"
+      ],
+      "hint": "Pair past simple \"spoke\" with \"would apply\".",
+      "explanation": "Second conditional describes an imaginary present or unlikely future scenario."
+    },
+    {
+      "id": "s246-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete this third conditional sentence: \"If they had left earlier, they ___ have caught the ferry.\"",
+      "targetSentence": "If they had left earlier, they would have caught the ferry.",
+      "options": [
+        "would",
+        "will",
+        "had",
+        "are"
+      ],
+      "correctOption": "would",
+      "explanation": "Third conditional pairs \"had + V3\" with \"would have + V3\"."
+    },
+    {
+      "id": "s246-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the connector meaning \"if not\": \"The app won't sync ___ you connect to Wi-Fi first.\"",
+      "targetSentence": "The app won't sync unless you connect to Wi-Fi first.",
+      "options": [
+        "although",
+        "unless",
+        "whereas",
+        "because"
+      ],
+      "correctOption": "unless",
+      "explanation": "\"Unless\" replaces \"if ... not\" cleanly in first conditional rules."
+    },
+    {
+      "id": "s246-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mismatched conditional tenses.",
+      "flawedSentence": "If she lived closer to the beach, she will swim every sunrise.",
+      "targetSentence": "If she lived closer to the beach, she would swim every sunrise.",
+      "options": [
+        "If she lives closer to the beach, she would swim every sunrise.",
+        "If she lived closer to the beach, she would swam every sunrise.",
+        "If she had lived closer to the beach, she will swim every sunrise.",
+        "If she lived closer to the beach, she would swim every sunrise."
+      ],
+      "correctOption": "If she lived closer to the beach, she would swim every sunrise.",
+      "explanation": "Past simple \"lived\" in the if-clause requires \"would swim\" (not \"will swim\")."
+    },
+    {
+      "id": "s246-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact conditional sentence.",
+      "targetSentence": "If the sensor detects moisture, it triggers an instant alert.",
+      "hint": "Zero conditional describing an automatic system rule.",
+      "explanation": "Automatic cause-and-effect rules use present simple in both clauses."
+    },
+    {
+      "id": "s246-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this third conditional sentence aloud with smooth contractions.",
+      "targetSentence": "If we had tested that scenario yesterday, we wouldn't have faced this delay today.",
+      "phoneticTip": "Glide \"wouldn't have\" smoothly and stress \"tested\" and \"delay\".",
+      "explanation": "Mixed/third conditionals link past actions directly to consequences."
+    },
+    {
+      "id": "s246-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika hujan berhenti sebelum pukul lima, kita akan berjalan kaki ke taman.",
+      "prompt": "Translate into English: \"Jika hujan berhenti sebelum pukul lima, kita akan berjalan kaki ke taman.\"",
+      "targetSentence": "If the rain stops before five, we will walk to the park.",
+      "options": [
+        "Unless the rain stops before five, we will walk to the park.",
+        "If the rain stopped before five, we walked to the park.",
+        "If the rain had stopped before five, we will walk to the park.",
+        "If the rain stops before five, we will walk to the park."
+      ],
+      "correctOption": "If the rain stops before five, we will walk to the park.",
+      "explanation": "Kemungkinan nyata di masa depan menggunakan first conditional (present simple + will)."
+    },
+    {
+      "id": "s246-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"If I had more free evenings, I would take a ceramics class.\"",
+      "targetSentence": "Seandainya saya punya lebih banyak waktu luang di malam hari, saya akan ikut kelas keramik.",
+      "options": [
+        "Seandainya saya punya lebih banyak waktu luang di malam hari, saya akan ikut kelas keramik.",
+        "Jika saya ikut kelas keramik kemarin, saya pasti sangat lelah.",
+        "Saya tidak pernah tertarik mengikuti kelas keramik pada malam hari.",
+        "Karena saya punya banyak waktu luang, saya sudah lulus dari kelas keramik."
+      ],
+      "correctOption": "Seandainya saya punya lebih banyak waktu luang di malam hari, saya akan ikut kelas keramik.",
+      "explanation": "Second conditional mengungkapkan pengandaian sekarang dengan \"Seandainya...\"."
+    },
+    {
+      "id": "s246-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each conditional-review term with its Indonesian meaning.",
+      "targetSentence": "Matched four conditional-review terms.",
+      "pairs": [
+        {
+          "left": "hypothetical",
+          "right": "bersifat pengandaian"
+        },
+        {
+          "left": "consequence",
+          "right": "konsekuensi"
+        },
+        {
+          "left": "unless",
+          "right": "kecuali jika"
+        },
+        {
+          "left": "trigger",
+          "right": "memicu"
+        }
+      ],
+      "explanation": "Core vocabulary for analyzing real and hypothetical situations."
+    },
+    {
+      "id": "s246-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this quick grammar-coaching check.",
+      "targetSentence": "Rina: Why did you use \"would\" instead of \"will\" in that budget sentence? Arif: Because the client hasn't approved the deal yet—it is still a hypothetical scenario. Rina: Got it, so once they sign, we switch back to first conditional.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "Got it, so once they sign, we switch back to first conditional."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Why did you use \"would\" instead of \"will\" in that budget sentence?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "Because the client hasn't approved the deal yet—it is still a hypothetical scenario."
+        }
+      ],
+      "correctOrder": [
+        "Rina: Why did you use \"would\" instead of \"will\" in that budget sentence?",
+        "Arif: Because the client hasn't approved the deal yet—it is still a hypothetical scenario.",
+        "Rina: Got it, so once they sign, we switch back to first conditional."
+      ],
+      "explanation": "Ask why \"would\" was chosen -> explain hypothetical status -> confirm rule."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s246-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 245,
+      "prompt": "[Review from Stage 245] Complete: \"Setting a midweek ___ keeps the whole project on track.\"",
+      "targetSentence": "Setting a midweek checkpoint keeps the whole project on track.",
+      "options": [
+        "alibi",
+        "checkpoint",
+        "headline",
+        "consequence"
+      ],
+      "correctOption": "checkpoint",
+      "explanation": "Reviews Stage 245 project accountability vocabulary."
+    },
+    {
+      "id": "s246-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 239,
+      "prompt": "[Review from Stage 239] Complete: \"In ___, we should have saved an offline backup copy.\"",
+      "targetSentence": "In hindsight, we should have saved an offline backup copy.",
+      "options": [
+        "autonomy",
+        "cadence",
+        "hindsight",
+        "pacing"
+      ],
+      "correctOption": "hindsight",
+      "explanation": "Reviews Stage 239 past-reflection expression \"In hindsight\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

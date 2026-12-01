@@ -1,0 +1,308 @@
+{
+  "stageId": 34,
+  "stageNumber": 34,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Lunch & Dinner Favorites",
+  "focusTag": "present_simple",
+  "grammarFocus": "Present simple with food preferences",
+  "vocabTheme": "Rice, pasta, chicken, salad, soup",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present simple with food preferences",
+    "grammarSummary": "Use the present simple to talk about meals you regularly eat or enjoy. Remember to add -s to the verb for he, she, or it (\"She eats salad\", \"He cooks pasta\").",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "We usually eat warm rice and grilled chicken for lunch.",
+      "My brother cooks tomato pasta every Friday night.",
+      "She often has hot soup when the evening feels cool."
+    ],
+    "indonesianNote": "Saat menceritakan makanan favorit atau kebiasaan makan sehari-hari dalam bentuk present simple, jangan lupa menambahkan akhiran -s/-es pada kata kerja jika subjeknya orang ketiga tunggal (he, she, it), misalnya \"He eats soup\" dan \"She cooks rice\".",
+    "vocab": [
+      {
+        "word": "rice",
+        "pos": "noun",
+        "ipa": "/raɪs/",
+        "meaningEn": "Small white or brown grains cooked as a staple food",
+        "glossId": "nasi",
+        "example": "Most families here eat steamed rice for dinner."
+      },
+      {
+        "word": "pasta",
+        "pos": "noun",
+        "ipa": "/ˈpɑːstə/",
+        "meaningEn": "Italian noodles made from wheat flour and water",
+        "glossId": "pasta",
+        "example": "He makes garlic pasta on busy weeknights."
+      },
+      {
+        "word": "chicken",
+        "pos": "noun",
+        "ipa": "/ˈtʃɪkɪn/",
+        "meaningEn": "Common poultry meat roasted, fried, or grilled",
+        "glossId": "daging ayam",
+        "example": "We order roasted chicken when friends visit."
+      },
+      {
+        "word": "salad",
+        "pos": "noun",
+        "ipa": "/ˈsæləd/",
+        "meaningEn": "A cold dish of mixed fresh vegetables and greens",
+        "glossId": "salad",
+        "example": "Maya brings a crisp green salad to the office."
+      },
+      {
+        "word": "soup",
+        "pos": "noun",
+        "ipa": "/suːp/",
+        "meaningEn": "A warm liquid meal cooked with vegetables or meat",
+        "glossId": "sup",
+        "example": "I love a hot bowl of vegetable soup at night."
+      },
+      {
+        "word": "dinner",
+        "pos": "noun",
+        "ipa": "/ˈdɪnər/",
+        "meaningEn": "The main meal eaten in the evening",
+        "glossId": "makan malam",
+        "example": "Our family eats dinner together at seven."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s34-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to share your usual lunch.",
+      "targetSentence": "I usually eat rice and grilled chicken.",
+      "wordTiles": [
+        "i",
+        "usually",
+        "eat",
+        "rice",
+        "and",
+        "grilled",
+        "chicken",
+        "eats",
+        "is"
+      ],
+      "hint": "Use the base verb \"eat\" with \"I\".",
+      "explanation": "First-person \"I\" takes the base verb \"eat\" without -s."
+    },
+    {
+      "id": "s34-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about your coworker's dinner habit.",
+      "targetSentence": "She cooks tomato pasta every Sunday evening.",
+      "wordTiles": [
+        "she",
+        "cooks",
+        "tomato",
+        "pasta",
+        "every",
+        "sunday",
+        "evening",
+        "cook",
+        "are"
+      ],
+      "hint": "Add -s to \"cook\" for \"she\".",
+      "explanation": "Third-person singular \"she\" requires \"cooks\"."
+    },
+    {
+      "id": "s34-ex03",
+      "type": "word_bank",
+      "prompt": "Put this lunch preference sentence in order.",
+      "targetSentence": "They often have warm soup for lunch.",
+      "wordTiles": [
+        "they",
+        "often",
+        "have",
+        "warm",
+        "soup",
+        "for",
+        "lunch",
+        "has",
+        "is"
+      ],
+      "hint": "Pair \"they\" with \"have\".",
+      "explanation": "Plural subject \"they\" uses \"have\", not \"has\"."
+    },
+    {
+      "id": "s34-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My father ___ a fresh salad with dinner.\"",
+      "targetSentence": "My father eats a fresh salad with dinner.",
+      "options": [
+        "are",
+        "eats",
+        "eat",
+        "eating"
+      ],
+      "correctOption": "eats",
+      "explanation": "\"My father\" is third-person singular (he), so add -s: \"eats\"."
+    },
+    {
+      "id": "s34-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"We ___ like heavy meals late at night.\"",
+      "targetSentence": "We don't like heavy meals late at night.",
+      "options": [
+        "isn't",
+        "doesn't",
+        "aren't",
+        "don't"
+      ],
+      "correctOption": "don't",
+      "explanation": "Use \"don't\" for present simple negatives with I, you, we, and they."
+    },
+    {
+      "id": "s34-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the verb agreement error.",
+      "flawedSentence": "Budi always drink iced tea with fried rice.",
+      "targetSentence": "Budi always drinks iced tea with fried rice.",
+      "options": [
+        "Budi always drinks iced tea with fried rice.",
+        "Budi always drinked iced tea with fried rice.",
+        "Budi always drinking iced tea with fried rice.",
+        "Budi always is drink iced tea with fried rice."
+      ],
+      "correctOption": "Budi always drinks iced tea with fried rice.",
+      "explanation": "Add -s to \"drink\" for singular third-person subject \"Budi\"."
+    },
+    {
+      "id": "s34-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact dinner routine.",
+      "targetSentence": "He makes chicken soup when the weather turns cold.",
+      "hint": "Listen for the -s on \"makes\" and \"turns\".",
+      "explanation": "Both \"he\" and \"the weather\" take third-person -s verbs."
+    },
+    {
+      "id": "s34-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say your favorite weekday lunch aloud clearly.",
+      "targetSentence": "I always enjoy noodles and fresh salad at noon.",
+      "phoneticTip": "Stress \"always\", \"noodles\", and \"salad\" evenly.",
+      "explanation": "Clear stress on food nouns makes meal descriptions easy to follow."
+    },
+    {
+      "id": "s34-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia sering memasak sup ayam untuk makan malam.",
+      "prompt": "Translate into English: \"Dia sering memasak sup ayam untuk makan malam.\"",
+      "targetSentence": "She often cooks chicken soup for dinner.",
+      "options": [
+        "She often cook chicken soup for dinner.",
+        "She often cooks chicken soup for dinner.",
+        "They often cook beef pasta for lunch.",
+        "He never eats vegetable salad at night."
+      ],
+      "correctOption": "She often cooks chicken soup for dinner.",
+      "explanation": "\"Sering memasak\" = often cooks; \"sup ayam\" = chicken soup; \"untuk makan malam\" = for dinner."
+    },
+    {
+      "id": "s34-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We rarely eat pasta on weekday lunches.\"",
+      "targetSentence": "Kami jarang makan pasta saat makan siang hari kerja.",
+      "options": [
+        "Kami selalu memasak nasi goreng setiap akhir pekan.",
+        "Saya sering membawa salad segar ke kantor.",
+        "Kami jarang makan pasta saat makan siang hari kerja.",
+        "Mereka suka makan sup hangat di malam hari."
+      ],
+      "correctOption": "Kami jarang makan pasta saat makan siang hari kerja.",
+      "explanation": "\"Rarely\" berarti \"jarang\", dan \"weekday lunches\" berarti \"makan siang hari kerja\"."
+    },
+    {
+      "id": "s34-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each meal word with its Indonesian meaning.",
+      "targetSentence": "Matched four core lunch and dinner words.",
+      "pairs": [
+        {
+          "left": "rice",
+          "right": "nasi"
+        },
+        {
+          "left": "chicken",
+          "right": "daging ayam"
+        },
+        {
+          "left": "soup",
+          "right": "sup"
+        },
+        {
+          "left": "dinner",
+          "right": "makan malam"
+        }
+      ],
+      "explanation": "Everyday lunch and dinner vocabulary."
+    },
+    {
+      "id": "s34-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this office lunch conversation into natural order.",
+      "targetSentence": "Nadia: What do you usually eat for lunch? Tom: I usually have grilled chicken and rice. Nadia: Nice, I often bring a green salad.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "Nice, I often bring a green salad."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "What do you usually eat for lunch?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I usually have grilled chicken and rice."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: What do you usually eat for lunch?",
+        "Tom: I usually have grilled chicken and rice.",
+        "Nadia: Nice, I often bring a green salad."
+      ],
+      "explanation": "Ask about lunch habits -> share choice -> respond with your own habit."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s34-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 33,
+      "prompt": "[Review from Stage 33] Complete the polite order: \"___ I have a small latte, please?\"",
+      "targetSentence": "Can I have a small latte, please?",
+      "options": [
+        "Do",
+        "Does",
+        "Am",
+        "Can"
+      ],
+      "correctOption": "Can",
+      "explanation": "Reviews Stage 33 polite cafe ordering with \"Can I have...\"."
+    },
+    {
+      "id": "s34-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete the price question: \"How much ___ these apples?\"",
+      "targetSentence": "How much are these apples?",
+      "options": [
+        "is",
+        "am",
+        "do",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 7 plural price questions with \"How much are...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

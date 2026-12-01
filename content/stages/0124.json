@@ -1,0 +1,312 @@
+{
+  "stageId": 124,
+  "stageNumber": 124,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Making Arrangements by Phone",
+  "focusTag": "present_continuous",
+  "grammarFocus": "Present continuous for fixed future plans",
+  "vocabTheme": "Calendar, reschedule, confirm, address",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present continuous for fixed future plans",
+    "grammarSummary": "Use am, is, or are + verb-ing with a future time expression to talk about confirmed appointments and scheduled arrangements.",
+    "grammarFormula": "Subject + am / is / are + (not) + verb-ing (right now)",
+    "grammarExamples": [
+      "I am meeting the dentist at three o'clock on Thursday.",
+      "We are moving our team call to Friday morning.",
+      "She isn't coming to the office tomorrow afternoon."
+    ],
+    "indonesianNote": "Untuk janji temu atau jadwal yang sudah pasti di masa depan, bahasa Inggris sering memakai present continuous (am/is/are + verb-ing) disertai keterangan waktu seperti tomorrow atau next Tuesday.",
+    "vocab": [
+      {
+        "word": "calendar",
+        "pos": "noun",
+        "ipa": "/ˈkælɪndər/",
+        "meaningEn": "A chart or app showing days, weeks, and scheduled events",
+        "glossId": "kalender",
+        "example": "Let me check my calendar before we pick a day."
+      },
+      {
+        "word": "reschedule",
+        "pos": "verb",
+        "ipa": "/ˌriːˈskɛdʒuːl/",
+        "meaningEn": "To change an appointment to a different date or time",
+        "glossId": "menjadwal ulang",
+        "example": "Could we reschedule our phone call for Monday morning?"
+      },
+      {
+        "word": "confirm",
+        "pos": "verb",
+        "ipa": "/kənˈfɜːrm/",
+        "meaningEn": "To state clearly that a plan or booking is definite",
+        "glossId": "mengonfirmasi",
+        "example": "Please text me tonight to confirm our lunch time."
+      },
+      {
+        "word": "address",
+        "pos": "noun",
+        "ipa": "/ˈædrɛs/",
+        "meaningEn": "The exact street location of a building or office",
+        "glossId": "alamat",
+        "example": "I am sending the clinic address to your phone now."
+      },
+      {
+        "word": "appointment",
+        "pos": "noun",
+        "ipa": "/əˈpɔɪntmənt/",
+        "meaningEn": "A formal arrangement to meet someone at a set time",
+        "glossId": "janji temu",
+        "example": "My doctor appointment starts right after lunch on Tuesday."
+      },
+      {
+        "word": "available",
+        "pos": "adjective",
+        "ipa": "/əˈveɪləbəl/",
+        "meaningEn": "Free and able to meet or talk at a certain time",
+        "glossId": "tersedia",
+        "example": "Are you available for a quick call around four?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s124-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a confirmed plan for tomorrow.",
+      "targetSentence": "I am meeting the client at two tomorrow.",
+      "wordTiles": [
+        "i",
+        "am",
+        "meeting",
+        "the",
+        "client",
+        "at",
+        "two",
+        "tomorrow",
+        "meet",
+        "was"
+      ],
+      "hint": "Use \"am meeting\" for a fixed arrangement.",
+      "explanation": "Present continuous expresses a confirmed appointment with a specific time."
+    },
+    {
+      "id": "s124-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about moving a meeting on your calendar.",
+      "targetSentence": "We are rescheduling the call for Thursday morning.",
+      "wordTiles": [
+        "we",
+        "are",
+        "rescheduling",
+        "the",
+        "call",
+        "for",
+        "thursday",
+        "morning",
+        "is",
+        "reschedule"
+      ],
+      "hint": "Start with \"We are\" followed by the -ing verb.",
+      "explanation": "\"We are rescheduling\" describes a firm change to the calendar."
+    },
+    {
+      "id": "s124-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to share an updated location.",
+      "targetSentence": "Rina is texting the new office address tonight.",
+      "wordTiles": [
+        "rina",
+        "is",
+        "texting",
+        "the",
+        "new",
+        "office",
+        "address",
+        "tonight",
+        "are",
+        "text"
+      ],
+      "hint": "Use \"is texting\" for a singular subject.",
+      "explanation": "Singular subjects take \"is + verb-ing\" for arranged future actions."
+    },
+    {
+      "id": "s124-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the phone arrangement: \"Our technician ___ visiting your apartment on Wednesday.\"",
+      "targetSentence": "Our technician is visiting your apartment on Wednesday.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "correctOption": "is",
+      "explanation": "\"Our technician\" is singular, so pair it with \"is visiting\"."
+    },
+    {
+      "id": "s124-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the negative plan: \"They ___ attending the early briefing next Monday.\"",
+      "targetSentence": "They aren't attending the early briefing next Monday.",
+      "options": [
+        "isn't",
+        "aren't",
+        "wasn't",
+        "don't"
+      ],
+      "correctOption": "aren't",
+      "explanation": "Use \"aren't + verb-ing\" to negate a future arrangement with \"they\"."
+    },
+    {
+      "id": "s124-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the future arrangement tense.",
+      "flawedSentence": "She are confirming our hotel booking by phone later.",
+      "targetSentence": "She is confirming our hotel booking by phone later.",
+      "options": [
+        "She am confirming our hotel booking by phone later.",
+        "She is confirm our hotel booking by phone later.",
+        "She is confirming our hotel booking by phone later.",
+        "She confirming our hotel booking by phone later."
+      ],
+      "correctOption": "She is confirming our hotel booking by phone later.",
+      "explanation": "With \"she\", use \"is\" plus the -ing form \"confirming\"."
+    },
+    {
+      "id": "s124-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the confirmed schedule detail.",
+      "targetSentence": "Dr. Lim is seeing you at ten thirty on Friday.",
+      "hint": "Listen for the doctor's name and the exact time.",
+      "explanation": "Receptionists commonly use present continuous to confirm appointment times."
+    },
+    {
+      "id": "s124-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this phone confirmation clearly and politely.",
+      "targetSentence": "I'm calling to confirm our appointment for tomorrow afternoon.",
+      "phoneticTip": "Stress \"confirm\" and \"tomorrow\" while keeping \"I'm calling\" smooth.",
+      "explanation": "Starting a call with \"I'm calling to confirm...\" states your purpose right away."
+    },
+    {
+      "id": "s124-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami akan makan siang bersama di kantor baru besok.",
+      "prompt": "Translate into English: \"Kami akan makan siang bersama di kantor baru besok.\"",
+      "targetSentence": "We are having lunch together at the new office tomorrow.",
+      "options": [
+        "We have lunch together at the old office yesterday.",
+        "They are eating dinner alone at home tonight.",
+        "We are canceling lunch at the new office tomorrow.",
+        "We are having lunch together at the new office tomorrow."
+      ],
+      "correctOption": "We are having lunch together at the new office tomorrow.",
+      "explanation": "A set plan for tomorrow uses \"We are having lunch...\"."
+    },
+    {
+      "id": "s124-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Could we reschedule our meeting to Tuesday afternoon?\"",
+      "targetSentence": "Bisakah kita menjadwal ulang rapat kita ke Selasa sore?",
+      "options": [
+        "Bisakah kita menjadwal ulang rapat kita ke Selasa sore?",
+        "Apakah rapat kita sudah selesai sejak Selasa pagi?",
+        "Saya tidak bisa datang ke kantor pada hari Rabu.",
+        "Tolong kirimkan alamat kantor Anda sebelum Selasa malam."
+      ],
+      "correctOption": "Bisakah kita menjadwal ulang rapat kita ke Selasa sore?",
+      "explanation": "\"Reschedule\" diterjemahkan secara alami sebagai \"menjadwal ulang\"."
+    },
+    {
+      "id": "s124-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each scheduling word with its Indonesian meaning.",
+      "targetSentence": "Matched four phone scheduling terms.",
+      "pairs": [
+        {
+          "left": "reschedule",
+          "right": "menjadwal ulang"
+        },
+        {
+          "left": "confirm",
+          "right": "mengonfirmasi"
+        },
+        {
+          "left": "address",
+          "right": "alamat"
+        },
+        {
+          "left": "available",
+          "right": "tersedia"
+        }
+      ],
+      "explanation": "Essential vocabulary for setting and updating appointments by phone."
+    },
+    {
+      "id": "s124-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short phone scheduling exchange in natural order.",
+      "targetSentence": "Receptionist: Good morning, how can I help you? Caller: Hi, I am calling to reschedule my Tuesday appointment. Receptionist: No problem, we have an open slot on Thursday.",
+      "dialogueLines": [
+        {
+          "speaker": "Caller",
+          "text": "Hi, I am calling to reschedule my Tuesday appointment."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "No problem, we have an open slot on Thursday."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Good morning, how can I help you?"
+        }
+      ],
+      "correctOrder": [
+        "Receptionist: Good morning, how can I help you?",
+        "Caller: Hi, I am calling to reschedule my Tuesday appointment.",
+        "Receptionist: No problem, we have an open slot on Thursday."
+      ],
+      "explanation": "Greeting -> state reason for calling -> offer a new slot."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s124-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 18,
+      "prompt": "[Review from Stage 18] Complete with the right time preposition: \"Our flight leaves ___ Friday morning.\"",
+      "targetSentence": "Our flight leaves on Friday morning.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "in"
+      ],
+      "correctOption": "on",
+      "explanation": "Use \"on\" before specific days of the week, including \"Friday morning\"."
+    },
+    {
+      "id": "s124-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 35,
+      "prompt": "[Review from Stage 35] Choose the sentence with the correct polite request.",
+      "flawedSentence": "Could you sending me the clinic phone number?",
+      "targetSentence": "Could you send me the clinic phone number?",
+      "options": [
+        "Could you sent me the clinic phone number?",
+        "Could you to send me the clinic phone number?",
+        "Could you sends me the clinic phone number?",
+        "Could you send me the clinic phone number?"
+      ],
+      "correctOption": "Could you send me the clinic phone number?",
+      "explanation": "Always follow \"Could you\" with the base form of the verb."
+    }
+  ],
+  "contentStatus": "authored"
+}

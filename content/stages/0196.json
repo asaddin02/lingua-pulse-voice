@@ -1,0 +1,315 @@
+{
+  "stageId": 196,
+  "stageNumber": 196,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Walking Through Your Resume",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect vs. past simple for roles",
+  "vocabTheme": "Responsibilities, achievements, tools",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present perfect vs. past simple for roles",
+    "grammarSummary": "When walking an interviewer through your resume, use past simple for finished previous jobs (with dates like \"in 2023\") and present perfect for your current role or career-wide achievements that still matter today.",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "I have led our customer onboarding squad for two years.",
+      "In my previous role, I redesigned our weekly reporting dashboard.",
+      "She has already trained twelve junior analysts across two offices."
+    ],
+    "indonesianNote": "Untuk pekerjaan lama yang sudah selesai (disertai tahun atau durasi lampau), selalu pakai past simple (\"I managed...\"). Untuk peran yang masih dijalani sekarang atau pencapaian karier hingga kini, gunakan present perfect (\"I have managed...\").",
+    "vocab": [
+      {
+        "word": "responsibility",
+        "pos": "noun",
+        "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+        "meaningEn": "A regular duty you are expected to handle at work",
+        "glossId": "tanggung jawab",
+        "example": "My main responsibility has been coordinating weekly product releases."
+      },
+      {
+        "word": "achievement",
+        "pos": "noun",
+        "ipa": "/əˈtʃiːvmənt/",
+        "meaningEn": "A notable result you succeeded in completing",
+        "glossId": "pencapaian",
+        "example": "Cutting response time by half was my proudest achievement."
+      },
+      {
+        "word": "oversee",
+        "pos": "verb",
+        "ipa": "/ˌoʊvərˈsiː/",
+        "meaningEn": "To supervise a process or team to ensure quality",
+        "glossId": "mengawasi",
+        "example": "I have overseen vendor invoices since joining the finance team."
+      },
+      {
+        "word": "streamline",
+        "pos": "verb",
+        "ipa": "/ˈstriːmlaɪn/",
+        "meaningEn": "To make a workflow simpler and faster",
+        "glossId": "menyederhanakan proses",
+        "example": "We streamlined our ticketing tool and saved six hours weekly."
+      },
+      {
+        "word": "credential",
+        "pos": "noun",
+        "ipa": "/krɪˈdɛnʃəl/",
+        "meaningEn": "A qualification or certificate proving your skills",
+        "glossId": "kualifikasi resmi",
+        "example": "He has earned a cloud architecture credential this year."
+      },
+      {
+        "word": "internship",
+        "pos": "noun",
+        "ipa": "/ˈɪntɜːrnʃɪp/",
+        "meaningEn": "A temporary training role for students or graduates",
+        "glossId": "program magang",
+        "example": "During my internship, I assisted engineers with bug testing."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s196-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your current role duration.",
+      "targetSentence": "I have managed regional client accounts since last May.",
+      "wordTiles": [
+        "i",
+        "have",
+        "managed",
+        "regional",
+        "client",
+        "accounts",
+        "since",
+        "last",
+        "may",
+        "managing",
+        "for"
+      ],
+      "hint": "Use \"have + past participle\" with \"since\" for an ongoing role.",
+      "explanation": "Present perfect connects a past start date (last May) to your current job."
+    },
+    {
+      "id": "s196-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence highlighting a career-wide achievement.",
+      "targetSentence": "She has streamlined three internal reporting tools so far.",
+      "wordTiles": [
+        "she",
+        "has",
+        "streamlined",
+        "three",
+        "internal",
+        "reporting",
+        "tools",
+        "so",
+        "far",
+        "have",
+        "streamline"
+      ],
+      "hint": "\"So far\" signals present perfect.",
+      "explanation": "\"Has streamlined ... so far\" highlights cumulative work achievements."
+    },
+    {
+      "id": "s196-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report a recent professional credential.",
+      "targetSentence": "Farhan has just earned a project management credential.",
+      "wordTiles": [
+        "farhan",
+        "has",
+        "just",
+        "earned",
+        "a",
+        "project",
+        "management",
+        "credential",
+        "earning",
+        "have"
+      ],
+      "hint": "Place \"just\" between \"has\" and \"earned\".",
+      "explanation": "\"Has just earned\" reports a recent resume milestone."
+    },
+    {
+      "id": "s196-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the resume highlight: \"I ___ overseen our billing operations for four years.\"",
+      "targetSentence": "I have overseen our billing operations for four years.",
+      "options": [
+        "was",
+        "has",
+        "have",
+        "am"
+      ],
+      "correctOption": "have",
+      "explanation": "Use \"have overseen\" for a responsibility that started four years ago and continues now."
+    },
+    {
+      "id": "s196-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the past role detail: \"During my 2022 internship, I ___ daily user feedback.\"",
+      "targetSentence": "During my 2022 internship, I summarized daily user feedback.",
+      "options": [
+        "summarize",
+        "summarized",
+        "have summarized",
+        "summarizing"
+      ],
+      "correctOption": "summarized",
+      "explanation": "A finished past period (\"During my 2022 internship\") requires past simple."
+    },
+    {
+      "id": "s196-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the resume tense error.",
+      "flawedSentence": "I have worked at my current agency since three years.",
+      "targetSentence": "I have worked at my current agency for three years.",
+      "options": [
+        "I am worked at my current agency for three years.",
+        "I have work at my current agency for three years.",
+        "I have worked at my current agency for three years.",
+        "I has worked at my current agency for three years."
+      ],
+      "correctOption": "I have worked at my current agency for three years.",
+      "explanation": "Use \"for\" with a length of time (three years) and \"since\" with a starting point."
+    },
+    {
+      "id": "s196-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact resume summary.",
+      "targetSentence": "We have built a reliable workflow that cuts manual errors.",
+      "hint": "Listen for \"We have built\".",
+      "explanation": "Present perfect frames an achievement whose benefit continues today."
+    },
+    {
+      "id": "s196-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise resume walkthrough aloud with confident pacing.",
+      "targetSentence": "I joined as an analyst in 2023, and I have led our reporting tools ever since.",
+      "phoneticTip": "Stress \"joined\", \"2023\", and \"led\" to separate past and ongoing chapters.",
+      "explanation": "Moving smoothly from past simple to present perfect is the clearest way to narrate a resume."
+    },
+    {
+      "id": "s196-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya telah mengawasi jadwal pengiriman tim selama dua tahun.",
+      "prompt": "Translate into English: \"Saya telah mengawasi jadwal pengiriman tim selama dua tahun.\"",
+      "targetSentence": "I have overseen the team delivery schedule for two years.",
+      "options": [
+        "I have overseen the team delivery schedule for two years.",
+        "I have oversee the team delivery schedule since two years.",
+        "I am overseeing the team delivery schedule two years ago.",
+        "I oversaw the team delivery schedule for next year."
+      ],
+      "correctOption": "I have overseen the team delivery schedule for two years.",
+      "explanation": "\"Telah mengawasi selama dua tahun\" (masih berlangsung) memakai \"have overseen ... for two years\"."
+    },
+    {
+      "id": "s196-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Her biggest achievement was launching the mobile guide on time.\"",
+      "targetSentence": "Pencapaian terbesarnya adalah meluncurkan panduan seluler tepat waktu.",
+      "options": [
+        "Program magangnya dimulai bulan depan di kantor cabang pusat.",
+        "Kualifikasi resminya membantu tim mengurangi biaya perjalanan dinas.",
+        "Tanggung jawab utamanya adalah memeriksa tagihan bulanan kantor.",
+        "Pencapaian terbesarnya adalah meluncurkan panduan seluler tepat waktu."
+      ],
+      "correctOption": "Pencapaian terbesarnya adalah meluncurkan panduan seluler tepat waktu.",
+      "explanation": "\"Her biggest achievement\" diterjemahkan menjadi \"pencapaian terbesarnya\"."
+    },
+    {
+      "id": "s196-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each resume term with its Indonesian meaning.",
+      "targetSentence": "Matched four resume and career terms.",
+      "pairs": [
+        {
+          "left": "responsibility",
+          "right": "tanggung jawab"
+        },
+        {
+          "left": "achievement",
+          "right": "pencapaian"
+        },
+        {
+          "left": "oversee",
+          "right": "mengawasi"
+        },
+        {
+          "left": "internship",
+          "right": "program magang"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for presenting work history clearly."
+    },
+    {
+      "id": "s196-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this resume walkthrough exchange into natural order.",
+      "targetSentence": "Interviewer: Could you walk me through your current role first? Candidate: Sure, I have coordinated our support tools for two years and trained six new hires. Interviewer: Impressive—and what did you focus on during your previous internship?",
+      "dialogueLines": [
+        {
+          "speaker": "Interviewer",
+          "text": "Impressive—and what did you focus on during your previous internship?"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Could you walk me through your current role first?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Sure, I have coordinated our support tools for two years and trained six new hires."
+        }
+      ],
+      "correctOrder": [
+        "Interviewer: Could you walk me through your current role first?",
+        "Candidate: Sure, I have coordinated our support tools for two years and trained six new hires.",
+        "Interviewer: Impressive—and what did you focus on during your previous internship?"
+      ],
+      "explanation": "Prompt for current role -> present perfect summary -> follow-up on finished past internship."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s196-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 187,
+      "prompt": "[Review from Stage 187] Complete: \"I have ___ updating my resume since Tuesday.\"",
+      "targetSentence": "I have been updating my resume since Tuesday.",
+      "options": [
+        "been",
+        "am",
+        "being",
+        "was"
+      ],
+      "correctOption": "been",
+      "explanation": "Reviews Stage 187 present perfect continuous structure."
+    },
+    {
+      "id": "s196-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 195,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bisakah Anda memberi tahu saya bagaimana jalur karier Anda dimulai?",
+      "prompt": "[Review from Stage 195] Translate: \"Bisakah Anda memberi tahu saya bagaimana jalur karier Anda dimulai?\"",
+      "targetSentence": "Could you tell me how your career path started?",
+      "options": [
+        "Could you tell me how did your career path start?",
+        "Tell me when starts your career path today.",
+        "Do you know where is your career path going?",
+        "Could you tell me how your career path started?"
+      ],
+      "correctOption": "Could you tell me how your career path started?",
+      "explanation": "Reviews Stage 195 indirect networking question."
+    }
+  ],
+  "contentStatus": "authored"
+}

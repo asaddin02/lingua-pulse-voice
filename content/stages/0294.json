@@ -1,0 +1,329 @@
+{
+  "stageId": 294,
+  "stageNumber": 294,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Explaining a Major Failure & Lesson Learned",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Mixed conditionals (\"If we hadn't..., we wouldn't...\")",
+  "vocabTheme": "Accountability, post-mortem, growth",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Mixed conditionals (\"If we hadn't..., we wouldn't...\")",
+    "grammarSummary": "Connect a past mistake to its present lesson using mixed conditionals, past modals of deduction, and cleft emphasis so accountability sounds constructive rather than defensive.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Had we tested the migration script on staging, we would have caught the timeout before launch.",
+      "What matters most is turning a painful outage into a permanent safeguard.",
+      "Despite losing three hours of checkout traffic, we now run automated rollback drills every sprint."
+    ],
+    "indonesianNote": "Saat menjelaskan kegagalan kerja dalam wawancara atau evaluasi, hindari nada menyalahkan. Gunakan pola \"Had we... we would have...\" atau \"What matters most is...\" untuk langsung menyoroti tanggung jawab dan perbaikan sistem.",
+    "vocab": [
+      {
+        "word": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "meaningEn": "Willingness to own decisions and their outcomes",
+        "glossId": "tanggung jawab penuh",
+        "example": "Taking accountability early rebuilt trust with our enterprise customers."
+      },
+      {
+        "word": "post-mortem",
+        "pos": "noun",
+        "ipa": "/ˌpoʊstˈmɔːrtəm/",
+        "meaningEn": "A structured review after an incident to prevent repeats",
+        "glossId": "evaluasi pascainsiden",
+        "example": "Our blameless post-mortem surfaced three missing alert thresholds."
+      },
+      {
+        "word": "oversight",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərsaɪt/",
+        "meaningEn": "An unintentional mistake caused by missing a detail",
+        "glossId": "kelalaian",
+        "example": "That configuration oversight taught us to automate every deployment check."
+      },
+      {
+        "word": "safeguard",
+        "pos": "noun",
+        "ipa": "/ˈseɪfɡɑːrd/",
+        "meaningEn": "A measure designed to prevent damage or failure",
+        "glossId": "pengaman sistem",
+        "example": "We added a canary safeguard so bad releases halt automatically."
+      },
+      {
+        "word": "remediation",
+        "pos": "noun",
+        "ipa": "/rɪˌmiːdiˈeɪʃən/",
+        "meaningEn": "Action taken to fix a root cause permanently",
+        "glossId": "tindakan perbaikan",
+        "example": "Every high-severity ticket now closes with a verified remediation plan."
+      },
+      {
+        "word": "resilience",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪliəns/",
+        "meaningEn": "Ability of a team or system to recover quickly",
+        "glossId": "ketangguhan",
+        "example": "That rough launch ultimately strengthened our platform resilience."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s294-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a past oversight constructively.",
+      "targetSentence": "Had we run a full load test, we would have spotted the memory leak.",
+      "wordTiles": [
+        "had",
+        "we",
+        "run",
+        "a",
+        "full",
+        "load",
+        "test",
+        "we",
+        "would",
+        "have",
+        "spotted",
+        "the",
+        "memory",
+        "leak",
+        "will",
+        "ran"
+      ],
+      "hint": "Start with inverted conditional \"Had we run...\".",
+      "explanation": "Inverted third conditional \"Had we + past participle, we would have...\" sounds crisp and reflective in B2+ interviews."
+    },
+    {
+      "id": "s294-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence highlighting the main takeaway from a failure.",
+      "targetSentence": "What matters most is building a safeguard so the oversight never recurs.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "building",
+        "a",
+        "safeguard",
+        "so",
+        "the",
+        "oversight",
+        "never",
+        "recurs",
+        "which",
+        "build"
+      ],
+      "hint": "Open with the cleft structure \"What matters most is...\".",
+      "explanation": "Cleft emphasis directs the listener's attention straight to the durable lesson learned."
+    },
+    {
+      "id": "s294-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a past deduction about a missed risk.",
+      "targetSentence": "We must have underestimated how quickly retry traffic would spike.",
+      "wordTiles": [
+        "we",
+        "must",
+        "have",
+        "underestimated",
+        "how",
+        "quickly",
+        "retry",
+        "traffic",
+        "would",
+        "spike",
+        "should",
+        "spiking"
+      ],
+      "hint": "Use \"must have\" + past participle for strong retrospective deduction.",
+      "explanation": "\"Must have underestimated\" shows candid diagnosis without making excuses."
+    },
+    {
+      "id": "s294-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reflection: \"___ missing our Q2 launch window, the post-mortem doubled our release reliability.\"",
+      "targetSentence": "Despite missing our Q2 launch window, the post-mortem doubled our release reliability.",
+      "options": [
+        "Although",
+        "Because",
+        "Even",
+        "Despite"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite\" is followed directly by a gerund (-ing) or noun phrase, unlike \"although\" which requires a full clause."
+    },
+    {
+      "id": "s294-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the hedged suggestion for a post-mortem meeting: \"We ___ review our alert routing before Friday's deploy.\"",
+      "targetSentence": "We might want to review our alert routing before Friday's deploy.",
+      "options": [
+        "had wanted",
+        "might want to",
+        "might to",
+        "must wanting to"
+      ],
+      "correctOption": "might want to",
+      "explanation": "\"We might want to + base verb\" softens recommendations so teammates feel invited rather than blamed."
+    },
+    {
+      "id": "s294-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the conditional verb error.",
+      "flawedSentence": "If we would have written a post-mortem earlier, we wouldn't face this billing bug today.",
+      "targetSentence": "If we had written a post-mortem earlier, we wouldn't face this billing bug today.",
+      "options": [
+        "If we had written a post-mortem earlier, we wouldn't face this billing bug today.",
+        "If we would write a post-mortem earlier, we wouldn't face this billing bug today.",
+        "If we wrote a post-mortem earlier, we wouldn't have faced this billing bug today.",
+        "If we have written a post-mortem earlier, we wouldn't face this billing bug today."
+      ],
+      "correctOption": "If we had written a post-mortem earlier, we wouldn't face this billing bug today.",
+      "explanation": "Never put \"would have\" inside the \"if\" clause; use past perfect (\"had written\") for the past condition and \"wouldn't + base verb\" for the present result."
+    },
+    {
+      "id": "s294-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact accountability statement.",
+      "targetSentence": "I could have flagged the schema mismatch two days earlier during code review.",
+      "hint": "Listen for the past modal \"could have flagged\".",
+      "explanation": "\"Could have + past participle\" owns a missed opportunity clearly and professionally."
+    },
+    {
+      "id": "s294-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this balanced post-mortem summary aloud with steady composure.",
+      "targetSentence": "In spite of that costly rollback, our team now catches configuration drift within minutes.",
+      "phoneticTip": "Pause lightly after \"rollback\" and stress \"catches\" and \"minutes\".",
+      "explanation": "Framing a setback with \"In spite of...\" pivots cleanly from cost to measurable growth."
+    },
+    {
+      "id": "s294-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Andai kami mengaudit izin akses lebih awal, kami pasti sudah mencegah kebocoran data itu.",
+      "prompt": "Translate into natural B2+ English: \"Andai kami mengaudit izin akses lebih awal, kami pasti sudah mencegah kebocoran data itu.\"",
+      "targetSentence": "Had we audited access permissions earlier, we would have prevented that data leak.",
+      "options": [
+        "Had we audited access permissions earlier, we will have prevented that data leak.",
+        "Despite auditing access permissions earlier, we would prevent that data leak.",
+        "If we audit access permissions earlier, we will prevent that data leak.",
+        "Had we audited access permissions earlier, we would have prevented that data leak."
+      ],
+      "correctOption": "Had we audited access permissions earlier, we would have prevented that data leak.",
+      "explanation": "\"Andai kami... pasti sudah mencegah\" maps naturally to the inverted third conditional \"Had we audited..., we would have prevented...\"."
+    },
+    {
+      "id": "s294-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Choose the most natural Indonesian translation for: \"What counts most is owning the mistake openly and shipping a lasting fix.\"",
+      "targetSentence": "Yang paling penting adalah mengakui kesalahan secara terbuka dan merilis perbaikan jangka panjang.",
+      "options": [
+        "Kesalahan besar tidak perlu dibahas selama tim tetap bekerja lembur.",
+        "Yang paling penting adalah menyembunyikan kesalahan dan menunda perbaikan sementara.",
+        "Yang paling penting adalah mengakui kesalahan secara terbuka dan merilis perbaikan jangka panjang.",
+        "Kami pasti sudah memperbaiki sistem sebelum rapat evaluasi dimulai."
+      ],
+      "correctOption": "Yang paling penting adalah mengakui kesalahan secara terbuka dan merilis perbaikan jangka panjang.",
+      "explanation": "\"What counts most\" diterjemahkan alami sebagai \"Yang paling penting\", dan \"shipping a lasting fix\" sebagai \"merilis perbaikan jangka panjang\"."
+    },
+    {
+      "id": "s294-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each accountability term with its Indonesian meaning.",
+      "targetSentence": "Matched four post-mortem vocabulary items.",
+      "pairs": [
+        {
+          "left": "accountability",
+          "right": "tanggung jawab penuh"
+        },
+        {
+          "left": "post-mortem",
+          "right": "evaluasi pascainsiden"
+        },
+        {
+          "left": "safeguard",
+          "right": "pengaman sistem"
+        },
+        {
+          "left": "remediation",
+          "right": "tindakan perbaikan"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing failures and lessons learned in tech teams."
+    },
+    {
+      "id": "s294-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this behavioral interview exchange into logical order.",
+      "targetSentence": "Interviewer: Tell me about a launch that did not go as planned. Candidate: We shipped a caching change without load testing, which slowed checkout for twenty minutes. Interviewer: Looking back, what would you change about how you handled it? Candidate: We might have caught it earlier with a canary deploy, so I instituted automated staging checks.",
+      "dialogueLines": [
+        {
+          "speaker": "Candidate",
+          "text": "We might have caught it earlier with a canary deploy, so I instituted automated staging checks."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Tell me about a launch that did not go as planned."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Looking back, what would you change about how you handled it?"
+        },
+        {
+          "speaker": "Candidate",
+          "text": "We shipped a caching change without load testing, which slowed checkout for twenty minutes."
+        }
+      ],
+      "correctOrder": [
+        "Interviewer: Tell me about a launch that did not go as planned.",
+        "Candidate: We shipped a caching change without load testing, which slowed checkout for twenty minutes.",
+        "Interviewer: Looking back, what would you change about how you handled it?",
+        "Candidate: We might have caught it earlier with a canary deploy, so I instituted automated staging checks."
+      ],
+      "explanation": "Open with the prompt, state the factual mistake concisely, answer the reflection follow-up, and close with the permanent safeguard."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s294-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 291,
+      "prompt": "[Review from Stage 291] Complete the STAR Situation sentence: \"Before I joined, onboarding ___ three separate spreadsheets.\"",
+      "targetSentence": "Before I joined, onboarding had relied on three separate spreadsheets.",
+      "options": [
+        "had relied on",
+        "has relying on",
+        "relying on",
+        "was rely on"
+      ],
+      "correctOption": "had relied on",
+      "explanation": "Reviews Stage 291 past perfect for background context before a past action."
+    },
+    {
+      "id": "s294-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Pick the transparent client delay update.",
+      "flawedSentence": "There is a delay, maybe we fix it sometime next month.",
+      "targetSentence": "We hit a third-party API snag, so we are revising the ETA to Thursday with a daily status update.",
+      "options": [
+        "We hit a snag, so we will just wait until you ask for a new date.",
+        "There is a delay, and we don't know who caused it.",
+        "Our ETA is delayed because clients changed too many things.",
+        "We hit a third-party API snag, so we are revising the ETA to Thursday with a daily status update."
+      ],
+      "correctOption": "We hit a third-party API snag, so we are revising the ETA to Thursday with a daily status update.",
+      "explanation": "Reviews Stage 289 pairing bad news with root cause and a concrete mitigation plan."
+    }
+  ],
+  "contentStatus": "authored"
+}

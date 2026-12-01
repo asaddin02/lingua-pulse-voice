@@ -1,0 +1,198 @@
+{
+  "stageId": 300,
+  "stageNumber": 300,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Senior Engineering / PM Panel Interview",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "STAR, trade-offs & mixed conditionals",
+  "vocabTheme": "Architecture, roadmap, conflict",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "STAR, trade-offs & mixed conditionals",
+    "grammarSummary": "Excel in a senior cross-functional panel by combining crisp STAR storytelling, candid trade-off analysis, mixed conditionals, and diplomatic stakeholder alignment.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is showing how your architectural trade-off protected customer velocity.",
+      "Had we ignored product's onboarding friction, we would have built a fast tool nobody adopted.",
+      "Despite fierce initial disagreement over Q3 scope, both squads aligned around shared retention metrics."
+    ],
+    "indonesianNote": "Dalam wawancara panel senior bersama manajer teknik dan produk, tunjukkan bahwa Anda memahami perspektif teknis sekaligus bisnis. Gunakan \"Despite...\", \"Had we...\", dan \"What matters most is...\" untuk membungkus kompromi secara dewasa.",
+    "vocab": [
+      {
+        "word": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪd ɔːf/",
+        "meaningEn": "Deliberate balance between two desirable but competing qualities",
+        "glossId": "kompromi pilihan",
+        "example": "Every latency optimization involves a clear cost or complexity trade-off."
+      },
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "Shared agreement among teams on priorities and success metrics",
+        "glossId": "keselarasan tim",
+        "example": "Securing cross-functional alignment early saved three weeks of rework."
+      },
+      {
+        "word": "technical debt",
+        "pos": "noun",
+        "ipa": "/ˈtɛknɪkəl dɛt/",
+        "meaningEn": "Future maintenance cost created by choosing a faster shortcut now",
+        "glossId": "utang teknis",
+        "example": "We budgeted twenty percent of each sprint to pay down legacy technical debt."
+      },
+      {
+        "word": "roadmap",
+        "pos": "noun",
+        "ipa": "/ˈroʊdmæp/",
+        "meaningEn": "Strategic plan mapping upcoming product milestones over time",
+        "glossId": "peta jalan produk",
+        "example": "She reprioritized the Q4 roadmap after enterprise churn spiked."
+      },
+      {
+        "word": "escalation",
+        "pos": "noun",
+        "ipa": "/ˌɛskəˈleɪʃən/",
+        "meaningEn": "Raising a stalled conflict to leadership for a timely decision",
+        "glossId": "eskalasi keputusan",
+        "example": "Clean escalation presents neutral options instead of venting frustration."
+      },
+      {
+        "word": "ownership",
+        "pos": "noun",
+        "ipa": "/ˈoʊnərʃɪp/",
+        "meaningEn": "End-to-end accountability for outcomes beyond your immediate tasks",
+        "glossId": "rasa kepemilikan",
+        "example": "Senior engineers demonstrate ownership from design review through customer launch."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s300-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are facing a senior panel with a Principal Engineer and a Group PM. The PM asks about a time you disagreed with a roadmap decision.",
+      "npcLine": "Tell us about a time you pushed back on a product roadmap priority. How did you handle the conflict?",
+      "prompt": "Answer with balanced stakeholder framing and cleft emphasis.",
+      "targetSentence": "What mattered most was anchoring our debate on checkout failure data instead of personal opinions.",
+      "options": [
+        "Because engineering owns system stability, I held firm on delaying the roadmap feature until our latency metrics improved.",
+        "Once product made their priority clear, I accepted the decision quietly and focused my team on meeting the original deadline.",
+        "What mattered most was anchoring our debate on checkout failure data instead of personal opinions.",
+        "What mattering most was escalating the checkout risk to leadership until product agreed to reprioritize the sprint."
+      ],
+      "correctOption": "What mattered most was anchoring our debate on checkout failure data instead of personal opinions.",
+      "explanation": "Data-anchored disagreement shows senior cross-functional maturity."
+    },
+    {
+      "id": "s300-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Principal Engineer follows up on the technical shortcut your team took to hit an enterprise launch deadline.",
+      "npcLine": "You took on technical debt to meet that partner deadline. Looking back, was that the right call?",
+      "prompt": "Evaluate the trade-off honestly using concessive framing.",
+      "targetSentence": "Despite adding short-term maintenance overhead, shipping on time unlocked our largest enterprise contract.",
+      "options": [
+        "Despite we added short-term maintenance overhead, shipping on time helped us close our largest enterprise contract.",
+        "Despite adding short-term maintenance overhead, shipping on time unlocked our largest enterprise contract.",
+        "We only noticed the maintenance overhead several months later, so it felt like a low-risk shortcut at the time.",
+        "In hindsight, taking on technical debt is rarely worth it, even when a major enterprise renewal depends on the launch."
+      ],
+      "correctOption": "Despite adding short-term maintenance overhead, shipping on time unlocked our largest enterprise contract.",
+      "explanation": "\"Despite + -ing\" explicitly weighs engineering cost against business impact."
+    },
+    {
+      "id": "s300-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The PM probes what would have happened if your team had insisted on a full rewrite first.",
+      "npcLine": "What would have happened if engineering had insisted on a six-month rewrite before launching?",
+      "prompt": "Respond with a crisp inverted conditional showing business awareness.",
+      "targetSentence": "Had we delayed launch for a full rewrite, we would have missed the entire renewal window.",
+      "options": [
+        "Had we delayed launch for a full rewrite, we would have missed the entire renewal window.",
+        "If we delayed launch for a full rewrite, our architecture would be cleaner and renewals would wait.",
+        "Had we delayed launch for a full rewrite, account management would have needed to renegotiate the renewal.",
+        "Had we scoped the rewrite more tightly, we could have finished both the migration and the renewal on time."
+      ],
+      "correctOption": "Had we delayed launch for a full rewrite, we would have missed the entire renewal window.",
+      "explanation": "Connecting architectural timing to commercial windows is a hallmark of senior judgment."
+    },
+    {
+      "id": "s300-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Principal Engineer asks about an unexpected latency regression during the pilot rollout.",
+      "npcLine": "When pilot latency spiked on day two, how did you diagnose what had slipped past testing?",
+      "prompt": "Explain the root cause deduction clearly using a past modal.",
+      "targetSentence": "Our staging suite must have missed the real-world payload size from legacy enterprise accounts.",
+      "options": [
+        "The QA team had not yet added legacy enterprise payloads to the regression suite before we opened the pilot.",
+        "Intermittent pilot latency often stems from client-side network variance, so restarting the nodes stabilized traffic.",
+        "Our staging suite must has missed the real-world payload size coming from legacy enterprise accounts.",
+        "Our staging suite must have missed the real-world payload size from legacy enterprise accounts."
+      ],
+      "correctOption": "Our staging suite must have missed the real-world payload size from legacy enterprise accounts.",
+      "explanation": "Blameless root-cause deduction focuses on system gaps rather than individuals."
+    },
+    {
+      "id": "s300-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The PM asks how you would approach your first thirty days if you join their platform organization.",
+      "npcLine": "If you join us next month, how would you earn alignment across our three autonomous squads?",
+      "prompt": "Propose a collaborative onboarding strategy using polite hedging.",
+      "targetSentence": "We might want to start by mapping shared bottlenecks with each lead before proposing any big changes.",
+      "options": [
+        "If any squad resisted shared platform norms early on, I would escalate quickly to the VP to establish clear authority.",
+        "We might want to start by mapping shared bottlenecks with each lead before proposing any big changes.",
+        "I would spend my first thirty days drafting a unified platform charter independently before presenting it to the leads.",
+        "We might wanting to standardize every squad's architecture guidelines during my first two weeks to align delivery."
+      ],
+      "correctOption": "We might want to start by mapping shared bottlenecks with each lead before proposing any big changes.",
+      "explanation": "Listening first and co-diagnosing bottlenecks earns trust without authority."
+    },
+    {
+      "id": "s300-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your confident closing statement to the interview panel aloud.",
+      "targetSentence": "What counts most to me is pairing clean architecture with measurable customer outcomes every quarter.",
+      "phoneticTip": "Stress \"counts most\", \"clean architecture\", and \"customer outcomes\" with steady falling pitch.",
+      "explanation": "Ending a panel with a clear engineering philosophy leaves a lasting impression."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s300-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 299,
+      "prompt": "[Review from Stage 299] Choose the right growth term: \"Leading the APAC partner integration is my main ___ for Q4.\"",
+      "targetSentence": "Leading the APAC partner integration is my main stretch goal for Q4.",
+      "options": [
+        "blind spot",
+        "sign-on bonus",
+        "load balancer",
+        "stretch goal"
+      ],
+      "correctOption": "stretch goal",
+      "explanation": "Reviews Stage 299 performance review vocabulary."
+    },
+    {
+      "id": "s300-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 298,
+      "prompt": "[Review from Stage 298] Complete the interview pacing tip: \"Lead with a one-sentence ___ before unpacking supporting details.\"",
+      "targetSentence": "Lead with a one-sentence headline before unpacking supporting details.",
+      "options": [
+        "headline",
+        "tangent",
+        "vesting",
+        "rubric"
+      ],
+      "correctOption": "headline",
+      "explanation": "Reviews Stage 298 concise interview structuring."
+    }
+  ],
+  "contentStatus": "authored"
+}

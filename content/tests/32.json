@@ -1,0 +1,579 @@
+{
+  "testId": 32,
+  "code": "DET-ADAPT",
+  "title": "DET-Style Practice (Simplified Non-Adaptive)",
+  "category": "PTE, DET & Global Practice",
+  "scoringScale": "Estimated 10-160 Range (Simplified, Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "simplifiedFormatNote": "Simplified Practice Version: Real Duolingo English Test computerized item-response adaptivity cannot be reproduced offline. This bank provides fixed-bank listening/reading/grammar MCQs plus timed speaking and writing prompts.",
+  "listeningItems": [
+    {
+      "id": "t32-list-1",
+      "section": "listening",
+      "partLabel": "DET Listening (Level A2 — Campus Notice)",
+      "prompt": "What time does the campus bookstore close on Saturdays?",
+      "scriptOrPassage": "Hello students. Just a quick reminder that the campus bookstore is open from nine in the morning until six on weekdays, and from ten until three on Saturdays. We are closed on Sundays.",
+      "options": [
+        "At 10:00 a.m.",
+        "At 6:00 p.m.",
+        "It stays closed all weekend",
+        "At 3:00 p.m."
+      ],
+      "correctOption": "At 3:00 p.m.",
+      "explanation": "The announcement states the bookstore is open from ten until three on Saturdays."
+    },
+    {
+      "id": "t32-list-2",
+      "section": "listening",
+      "partLabel": "DET Listening (Level A2 — Everyday Plan)",
+      "prompt": "What did Amir forget to bring to the picnic?",
+      "scriptOrPassage": "Hi Nadia, I'm already at the south gate of the botanical park. I packed the sandwiches, the cold lemonade, and the picnic blanket, but I left the paper cups on my kitchen counter. Could you grab a pack from the corner shop?",
+      "options": [
+        "Paper cups",
+        "The picnic blanket",
+        "The sandwiches",
+        "Cold lemonade"
+      ],
+      "correctOption": "Paper cups",
+      "explanation": "Amir says he packed the food, drink, and blanket, but left the paper cups on his kitchen counter."
+    },
+    {
+      "id": "t32-list-3",
+      "section": "listening",
+      "partLabel": "DET Listening (Level B1 — Student Services)",
+      "prompt": "How should first-year students request a replacement ID card?",
+      "scriptOrPassage": "If you misplace your student ID card, please do not wait in line at the registrar's window. Log into the student portal, upload a clear passport-style photo, and select 'Card Reissue'. Your new badge will be ready for pickup at the library desk within twenty-four hours.",
+      "options": [
+        "Queue at the registrar's window with a paper form",
+        "Wait until the start of the following semester",
+        "Submit a photo through the online student portal",
+        "Email the library desk with their student number"
+      ],
+      "correctOption": "Submit a photo through the online student portal",
+      "explanation": "Students are told to log into the student portal, upload a photo, and select 'Card Reissue' rather than queuing at the registrar."
+    },
+    {
+      "id": "t32-list-4",
+      "section": "listening",
+      "partLabel": "DET Listening (Level B1 — Interactive Listening)",
+      "prompt": "Why does the student want to switch her seminar section?",
+      "scriptOrPassage": "Student: Professor Kim, I'm currently enrolled in your Tuesday morning economics seminar, but my biology lab was just shifted to the exact same slot. Is there any room left in Thursday's afternoon section? Professor: Let me check the roster—yes, two seats opened up yesterday. I'll approve your transfer request online this evening.",
+      "options": [
+        "Her biology lab was moved to the same time slot",
+        "She prefers studying economics later in the week",
+        "She wants to join a friend in the Thursday group",
+        "The Tuesday seminar room is too far from her dorm"
+      ],
+      "correctOption": "Her biology lab was moved to the same time slot",
+      "explanation": "She explains that her biology lab was shifted to the exact same Tuesday morning slot."
+    },
+    {
+      "id": "t32-list-5",
+      "section": "listening",
+      "partLabel": "DET Listening (Level B2 — Academic Briefing)",
+      "prompt": "What does the lab coordinator ask researchers to do before running the centrifuge?",
+      "scriptOrPassage": "Before starting the high-speed centrifuge, always weigh opposing sample tubes on the analytical balance so their masses match within half a gram. Even a tiny imbalance at twelve thousand revolutions per minute can trigger an emergency rotor shutdown and delay everyone else's assays.",
+      "options": [
+        "Pre-heat sample tubes for twelve minutes",
+        "Log every completed assay in the paper binder first",
+        "Verify that opposite tubes have nearly identical weights",
+        "Run the rotor at half speed during the first cycle"
+      ],
+      "correctOption": "Verify that opposite tubes have nearly identical weights",
+      "explanation": "The coordinator instructs researchers to weigh opposing tubes so their masses match within half a gram."
+    },
+    {
+      "id": "t32-list-6",
+      "section": "listening",
+      "partLabel": "DET Listening (Level B2 — Project Discussion)",
+      "prompt": "What compromise do the two teammates reach regarding the survey?",
+      "scriptOrPassage": "Liam: If we send out forty questions, half the alumni will abandon the form midway. Tessa: I hear you, yet trimming it to ten questions leaves out our career-mentorship section entirely. What if we keep fifteen core questions mandatory and put ten mentorship items in an optional second page? Liam: That strikes the right balance—let's build it that way.",
+      "options": [
+        "Cut the mentorship section and keep only ten core questions",
+        "Require fifteen core questions and make the mentorship page optional",
+        "Send all forty questions but offer a gift-card raffle",
+        "Split alumni into two separate surveys sent a month apart"
+      ],
+      "correctOption": "Require fifteen core questions and make the mentorship page optional",
+      "explanation": "Both agree on Tessa's proposal of fifteen mandatory core questions plus an optional ten-item mentorship page."
+    },
+    {
+      "id": "t32-list-7",
+      "section": "listening",
+      "partLabel": "DET Listening (Level C1 — Lecture Synthesis)",
+      "prompt": "What flaw does the speaker identify in relying solely on average temperatures to assess crop risk?",
+      "scriptOrPassage": "Seasonal mean temperatures can look deceptively benign on a regional climate chart while concealing agricultural disaster. Maize pollination, for instance, is exquisitely sensitive to brief heat spikes: just three consecutive afternoons above thirty-six degrees Celsius during silking can slash kernel yields by a third, even if cooler nights keep the monthly average within historical norms.",
+      "options": [
+        "Maize crops require temperatures above thirty-six degrees to pollinate",
+        "Cooler nights damage kernel development more than afternoon heat",
+        "Historical climate charts fail to record overnight frost events",
+        "Monthly averages mask brief daytime heat spikes that ruin pollination"
+      ],
+      "correctOption": "Monthly averages mask brief daytime heat spikes that ruin pollination",
+      "explanation": "The speaker explains that three hot afternoons during silking can cut yields by a third even when cool nights keep monthly means normal."
+    },
+    {
+      "id": "t32-list-8",
+      "section": "listening",
+      "partLabel": "DET Listening (Level C2 — Critical Evaluation)",
+      "prompt": "What is the historian's nuanced conclusion about the nineteenth-century telegraph's effect on diplomacy?",
+      "scriptOrPassage": "Popular histories often credit the undersea telegraph with ushering in calm, transparent international relations. Archival dispatches tell a far more ambivalent story: while instant cables did let capitals clarify border skirmishes within hours instead of months, they also stripped ambassadors of the cooling-off period that slow mail once afforded, pressuring ministers to react publicly before tempers subsided.",
+      "options": [
+        "Faster communication resolved some misunderstandings quickly but increased impulsive public reactions",
+        "Ambassadors refused to use telegraph lines because slow mail was more secure",
+        "Undersea cables eliminated diplomatic crises by keeping negotiations strictly private",
+        "Instant dispatches had no noticeable impact on nineteenth-century border disputes"
+      ],
+      "correctOption": "Faster communication resolved some misunderstandings quickly but increased impulsive public reactions",
+      "explanation": "The historian describes an ambivalent effect: quicker clarification of skirmishes, but loss of the cooling-off period."
+    }
+  ],
+  "readingItems": [
+    {
+      "id": "t32-read-1",
+      "section": "reading",
+      "partLabel": "DET Reading (Level A2 — Everyday Notice)",
+      "prompt": "What do visitors need to bring to the free Saturday yoga class?",
+      "scriptOrPassage": "Riverside Community Centre hosts a free beginner yoga class every Saturday from 8:00 to 9:00 a.m. in the garden pavilion. No registration is needed, and drinking water is provided on site, though participants should bring their own exercise mat and towel.",
+      "options": [
+        "A reusable water bottle only",
+        "A printed registration ticket",
+        "An exercise mat and a towel",
+        "A small cash donation"
+      ],
+      "correctOption": "An exercise mat and a towel",
+      "explanation": "The notice states registration is unnecessary and water is provided, while participants should bring their own mat and towel."
+    },
+    {
+      "id": "t32-read-2",
+      "section": "reading",
+      "partLabel": "DET Reading (Level A2 — Main Idea)",
+      "prompt": "What is the best title for this short passage?",
+      "scriptOrPassage": "Many apartment dwellers assume they cannot compost kitchen scraps without a backyard garden. However, compact countertop bins lined with charcoal filters trap odours effectively, allowing residents to collect fruit peels and coffee grounds all week and drop them off at neighbourhood farmers' markets on Sunday.",
+      "options": [
+        "Why Farmers' Markets Ban Coffee Grounds",
+        "The High Cost of Charcoal Air Filters",
+        "How to Build a Backyard Vegetable Bed",
+        "Easy Ways to Compost in Small Apartments"
+      ],
+      "correctOption": "Easy Ways to Compost in Small Apartments",
+      "explanation": "The passage explains how apartment residents can compost easily using odour-filtering countertop bins and market drop-offs."
+    },
+    {
+      "id": "t32-read-3",
+      "section": "reading",
+      "partLabel": "DET Reading (Level B1 — Detail)",
+      "prompt": "According to the passage, why do desert foxes have unusually large ears?",
+      "scriptOrPassage": "The fennec fox, the smallest member of the canid family, thrives across the arid dunes of the Sahara. Its oversized, fifteen-centimetre ears serve a dual survival purpose: they amplify the faint scratching of underground beetles at night, and their dense network of blood vessels radiates excess body heat into the desert air.",
+      "options": [
+        "They allow the fox to communicate across several kilometres",
+        "They help detect underground prey and release excess body heat",
+        "They store extra water during dry summer months",
+        "They shield the fox's eyes from blowing sandstorms"
+      ],
+      "correctOption": "They help detect underground prey and release excess body heat",
+      "explanation": "The text identifies two functions: amplifying faint prey sounds and radiating excess body heat."
+    },
+    {
+      "id": "t32-read-4",
+      "section": "reading",
+      "partLabel": "DET Reading (Level B1 — Complete the Passage)",
+      "prompt": "Which sentence best fits the blank to connect the two ideas logically?",
+      "scriptOrPassage": "Public transit agencies once relied on annual paper surveys to measure which bus routes were overcrowded. ___ Today, anonymized smart-card tap data reveals passenger surges hour by hour, allowing dispatchers to deploy extra buses before long queues form.",
+      "options": [
+        "Therefore, passengers preferred paying exact change in coins rather than using transit cards.",
+        "In addition, paper surveys accurately predicted traffic jams down to the minute.",
+        "As a result, most cities permanently discontinued bus service on weekends.",
+        "Because those questionnaires took months to tabulate, schedules often lagged behind actual rider demand."
+      ],
+      "correctOption": "Because those questionnaires took months to tabulate, schedules often lagged behind actual rider demand.",
+      "explanation": "This sentence explains the limitation of slow paper surveys, creating a smooth contrast with real-time smart-card data."
+    },
+    {
+      "id": "t32-read-5",
+      "section": "reading",
+      "partLabel": "DET Reading (Level B2 — Inference)",
+      "prompt": "What can be inferred about the early reception of stainless steel cutlery?",
+      "scriptOrPassage": "When Harry Brearley accidentally formulated rust-resistant chromium steel in Sheffield in 1913 while trying to prevent gun-barrel erosion, local cutlery makers initially scoffed at the alloy. Because it was harder to stamp and sharpen than traditional carbon steel, workshops resisted retooling until a single progressive manufacturer demonstrated that stain-free knives eliminated hours of household polishing.",
+      "options": [
+        "Brearley originally invented the alloy specifically to sell to luxury hotel kitchens",
+        "Sheffield workshops adopted the new alloy immediately in 1913",
+        "Cutlery makers hesitated due to higher manufacturing difficulty until consumer convenience proved its appeal",
+        "Traditional carbon steel knives never required household polishing"
+      ],
+      "correctOption": "Cutlery makers hesitated due to higher manufacturing difficulty until consumer convenience proved its appeal",
+      "explanation": "Workshops resisted retooling because the metal was harder to stamp and sharpen, until stain-free convenience won over buyers."
+    },
+    {
+      "id": "t32-read-6",
+      "section": "reading",
+      "partLabel": "DET Reading (Level B2 — Identify the Idea)",
+      "prompt": "What is the author's primary argument about 'dark sky' lighting ordinances?",
+      "scriptOrPassage": "Opponents of dark-sky municipal bylaws often worry that dimming streetlamps will compromise pedestrian safety. Yet optical engineers emphasize that dark-sky standards rarely call for darkness; instead, they require fully shielded fixtures that direct warm-toned light downward onto sidewalks rather than wasting half of it into the night sky and creating blinding glare.",
+      "options": [
+        "Unshielded bright white lamps provide the safest illumination for pedestrians",
+        "Shielded downward lighting protects night skies while maintaining or improving sidewalk visibility",
+        "Dark-sky ordinances double municipal electricity bills in residential neighbourhoods",
+        "Cities must turn off all streetlamps after midnight to protect migrating birds"
+      ],
+      "correctOption": "Shielded downward lighting protects night skies while maintaining or improving sidewalk visibility",
+      "explanation": "The author clarifies that dark-sky bylaws focus on shielded downward light that reduces glare rather than leaving streets dark."
+    },
+    {
+      "id": "t32-read-7",
+      "section": "reading",
+      "partLabel": "DET Reading (Level C1 — Analytical Synthesis)",
+      "prompt": "Why does the author mention the 'cobra effect' in the context of performance metrics?",
+      "scriptOrPassage": "Organizations frequently tie employee bonuses to narrow, easily audited numbers—such as call-centre tickets closed per hour. Without qualitative guardrails, such targets routinely trigger the 'cobra effect', where an incentive inadvertently worsens the problem it aimed to solve: agents rush callers off the line prematurely, driving up repeat calls and depressing customer trust even as headline closure rates soar.",
+      "options": [
+        "To illustrate how poorly designed quantitative targets can incentivize counterproductive behaviour",
+        "To show that financial bonuses always outperform qualitative coaching",
+        "To prove that customer trust improves whenever headline closure rates rise",
+        "To argue that call centres should stop tracking ticket volume altogether"
+      ],
+      "correctOption": "To illustrate how poorly designed quantitative targets can incentivize counterproductive behaviour",
+      "explanation": "The cobra effect illustrates how narrow numerical incentives cause agents to close tickets prematurely, worsening repeat calls."
+    },
+    {
+      "id": "t32-read-8",
+      "section": "reading",
+      "partLabel": "DET Reading (Level C2 — Author's Stance)",
+      "prompt": "Which statement best captures the author's perspective on algorithmic translation tools?",
+      "scriptOrPassage": "Neural machine translation has undeniably democratized access to technical manuals and breaking international news, compressing what once required days of agency turnaround into milliseconds. Nevertheless, treating statistical fluency as synonymous with literary equivalence risks flattening idiomatic resonance: a poem's deliberate ambiguity or a legal treaty's calibrated hedging demands cultural judgement that probability distributions approximate but do not possess.",
+      "options": [
+        "Their statistical fluency makes them slower than traditional translation agencies",
+        "They excel at rapid practical utility but cannot replace human judgement in nuanced literary or legal texts",
+        "They should be restricted from translating technical manuals and news articles",
+        "They have already achieved full literary equivalence across poetry and legal treaties"
+      ],
+      "correctOption": "They excel at rapid practical utility but cannot replace human judgement in nuanced literary or legal texts",
+      "explanation": "The author praises neural translation for speed and practical access while warning it lacks cultural judgement for literary ambiguity and legal hedging."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t32-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level A2)",
+      "prompt": "Choose the correct word to complete the sentence: \"Maya usually ___ her bicycle to the train station when the weather is dry.\"",
+      "options": [
+        "rides",
+        "riding",
+        "rode",
+        "is ride"
+      ],
+      "correctOption": "rides",
+      "explanation": "Habitual actions with 'usually' take the present simple third-person singular form 'rides'."
+    },
+    {
+      "id": "t32-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level A2)",
+      "prompt": "Choose the correct preposition: \"The community art exhibition opens ___ Saturday morning at ten o'clock.\"",
+      "options": [
+        "in",
+        "to",
+        "on",
+        "at"
+      ],
+      "correctOption": "on",
+      "explanation": "Use 'on' before specific days and parts of specific days ('on Saturday morning')."
+    },
+    {
+      "id": "t32-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level B1)",
+      "prompt": "Choose the best verb tense: \"By the time the ferry arrived, the passengers ___ on the pier for nearly forty minutes.\"",
+      "options": [
+        "were wait",
+        "will be waiting",
+        "have waited",
+        "had been waiting"
+      ],
+      "correctOption": "had been waiting",
+      "explanation": "Past perfect continuous ('had been waiting') describes an ongoing action continuing up to a past reference point ('arrived')."
+    },
+    {
+      "id": "t32-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level B1)",
+      "prompt": "Identify the real English word that fits the sentence: \"The clinic hired a bilingual receptionist to make appointment scheduling more ___ for elderly patients.\"",
+      "options": [
+        "accessive",
+        "accedible",
+        "accessible",
+        "accessful"
+      ],
+      "correctOption": "accessible",
+      "explanation": "'Accessible' is the real English adjective meaning easy to reach, understand, or use."
+    },
+    {
+      "id": "t32-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level B2)",
+      "prompt": "Choose the grammatically accurate completion: \"The project manager insisted on ___ the accessibility audit before releasing the mobile update.\"",
+      "options": [
+        "completing",
+        "to complete",
+        "completed",
+        "complete"
+      ],
+      "correctOption": "completing",
+      "explanation": "The verb-preposition combination 'insist on' is followed by a gerund ('completing')."
+    },
+    {
+      "id": "t32-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level B2)",
+      "prompt": "Select the most precise vocabulary word: \"Because the mountain pass is prone to sudden rockfalls, engineers built a reinforced concrete gallery to ___ oncoming vehicles.\"",
+      "options": [
+        "shatter",
+        "shield",
+        "shrink",
+        "shrug"
+      ],
+      "correctOption": "shield",
+      "explanation": "'Shield' means to protect from impact or hazard."
+    },
+    {
+      "id": "t32-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level C1)",
+      "prompt": "Choose the accurate formal structure: \"Scarcely ___ the keynote concluded when delegates crowded the stage to ask about the open-source dataset.\"",
+      "options": [
+        "did",
+        "was",
+        "were",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Fronted 'Scarcely' with a past participle ('concluded') requires past-perfect inversion ('Scarcely had the keynote concluded when...')."
+    },
+    {
+      "id": "t32-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "DET Grammar & Vocab (Level C2)",
+      "prompt": "Select the exact C2 lexical choice: \"Rather than issuing a sweeping ban, the tribunal adopted a ___ approach that balanced archival freedom with copyright protection.\"",
+      "options": [
+        "meddled",
+        "mercurial",
+        "meagre",
+        "measured"
+      ],
+      "correctOption": "measured",
+      "explanation": "'A measured approach' is a refined C2 collocation meaning calm, proportionate, and carefully considered."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t32-spk-1",
+      "partLabel": "DET Read Then Speak 1",
+      "prompt": "Talk about a neighbourhood park, café, or public space where you enjoy spending quiet time.",
+      "bulletPoints": [
+        "Where this place is located and what it looks like",
+        "What you usually do when you visit",
+        "Why you prefer it over busier spots in your city"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-2",
+      "partLabel": "DET Read Then Speak 2",
+      "prompt": "Discuss whether universities should require all students to take at least one course in financial literacy before graduating.",
+      "bulletPoints": [
+        "State your position clearly",
+        "Give two practical reasons supporting your view",
+        "Address one possible counterargument"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-3",
+      "partLabel": "DET Read Then Speak 3",
+      "prompt": "Describe a piece of technology or household tool that genuinely saves you time every week.",
+      "bulletPoints": [
+        "What the tool is and how you started using it",
+        "What specific routine it simplifies",
+        "One limitation or improvement you would suggest"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-4",
+      "partLabel": "DET Read Then Speak 4",
+      "prompt": "Explain how learning a second language has changed the way you read news, travel, or collaborate with others.",
+      "bulletPoints": [
+        "Give a concrete example from work, study, or travel",
+        "Describe one cultural nuance you noticed",
+        "Share a goal you still want to reach in that language"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-5",
+      "partLabel": "DET Listen Then Speak 1",
+      "prompt": "Audio Prompt: \"Many cities are replacing surface parking lots with small pocket parks and bike lanes. Do you think this change benefits most residents, or does it create unfair problems for drivers? Explain your view.\"",
+      "bulletPoints": [
+        "Respond directly to the spoken question",
+        "Compare benefits for pedestrians and concerns for commuters",
+        "Support your stance with a realistic example"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-6",
+      "partLabel": "DET Listen Then Speak 2",
+      "prompt": "Audio Prompt: \"Some people prefer working on one major project from start to finish before starting anything else, while others like juggling several smaller tasks in the same week. Which style suits you better and why?\"",
+      "bulletPoints": [
+        "Identify your preferred working style",
+        "Explain how it affects your focus and quality",
+        "Mention a situation where the opposite approach helps"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-7",
+      "partLabel": "DET Listen Then Speak 3",
+      "prompt": "Audio Prompt: \"Think about a memorable meal you cooked yourself or shared with friends during a celebration. What made that occasion stand out?\"",
+      "bulletPoints": [
+        "Describe the food and setting briefly",
+        "Explain who was there and what you celebrated",
+        "Share why the memory stayed with you"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-8",
+      "partLabel": "DET Listen Then Speak 4",
+      "prompt": "Audio Prompt: \"Museums increasingly offer free virtual 3D tours online. Do you believe virtual exhibits encourage more people to visit in person, or do they replace physical trips?\"",
+      "bulletPoints": [
+        "State your opinion clearly",
+        "Discuss accessibility for distant audiences",
+        "Explain what an in-person museum visit still offers"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-9",
+      "partLabel": "DET Speak About the Photo 1",
+      "prompt": "Speak for up to 90 seconds describing the scene shown in this photo.\nPhoto Scene: A sunlit Saturday farmers' market along a brick pedestrian street. In the foreground, a wooden stall displays woven baskets of red tomatoes, leafy greens, and handwritten chalkboard price signs. A vendor in a canvas apron hands a paper bag to an elderly shopper while two cyclists wheel bicycles past a coffee cart in the background.",
+      "bulletPoints": [
+        "Describe the foreground objects and people first",
+        "Mention the background activity and lighting",
+        "Infer the atmosphere and time of week"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-10",
+      "partLabel": "DET Speak About the Photo 2",
+      "prompt": "Speak for up to 90 seconds describing the scene shown in this photo.\nPhoto Scene: An indoor university robotics workshop with tall industrial windows. Three students in safety glasses lean over a workbench, testing a four-wheeled rover connected by colour-coded jumper cables to a laptop screen showing sensor graphs. Shelves lined with plastic component bins and a whiteboard covered in wiring diagrams fill the back wall.",
+      "bulletPoints": [
+        "Describe what the students are collaborating on",
+        "Note specific equipment and safety details",
+        "Summarize the purpose of the workspace"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-11",
+      "partLabel": "DET Speak About the Photo 3",
+      "prompt": "Speak for up to 90 seconds describing the scene shown in this photo.\nPhoto Scene: A misty dawn at a coastal fishing harbour. Wooden fishing boats painted blue and white bob gently beside a concrete jetty where two fishermen sort bright orange nets into plastic crates. Seagulls circle low above the water, and warm yellow lamps still glow along the harbourfront storefronts.",
+      "bulletPoints": [
+        "Capture the mood, weather, and lighting",
+        "Describe the fishermen's actions and boats",
+        "Detail the background harbourfront"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t32-spk-12",
+      "partLabel": "DET Speak About the Photo 4",
+      "prompt": "Speak for up to 90 seconds describing the scene shown in this photo.\nPhoto Scene: A cozy independent bookshop on a rainy evening. Floor-to-ceiling wooden bookshelves curve around a narrow aisle where a young woman wearing a raincoat examines a paperback near a small step-ladder. A brass reading lamp illuminates a wooden table stacked with staff-pick recommendations, and raindrops streak the front display window.",
+      "bulletPoints": [
+        "Describe the interior layout and lighting",
+        "Focus on the shopper's action and clothing",
+        "Contrast the warm interior with the rainy weather outside"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    }
+  ],
+  "writingPrompts": [
+    {
+      "id": "t32-wrt-1",
+      "partLabel": "DET Write About the Photo 1",
+      "prompt": "Write a clear, detailed description of the evening commuter train platform scene below in at least 45 words, noting the passengers, approaching train, lighting, and background skyline.",
+      "contextText": "Photo Scene: A crowded commuter train platform at dusk. Passengers holding umbrellas stand behind a yellow safety line as a silver electric train pulls into the station with illuminated headlights. Digital overhead boards display arrival times in green text, and office tower windows glow against a deep blue evening sky.",
+      "minWords": 45,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-2",
+      "partLabel": "DET Write About the Photo 2",
+      "prompt": "Describe the pottery studio scene below in at least 45 words, focusing on the teenager's actions at the spinning wheel, the tools nearby, and the surrounding workspace.",
+      "contextText": "Photo Scene: A bright pottery studio where a teenager shapes a tall clay vase on a spinning wheel. Both hands are coated in wet grey slip, and a sponge and wooden rib tool sit on the splash pan beside a shelf of drying mugs and bowls.",
+      "minWords": 45,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-3",
+      "partLabel": "DET Write About the Photo 3",
+      "prompt": "Write a vivid description of the alpine hiking trail scene below in at least 45 words, covering the two hikers, the glacial lake, and the mountain landscape.",
+      "contextText": "Photo Scene: Two hikers pause on a rocky alpine trail overlooking a turquoise glacial lake surrounded by pine trees and snow-dusted peaks. One hiker points toward a distant wooden footbridge while the other adjusts the straps on a red backpack.",
+      "minWords": 45,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-4",
+      "partLabel": "DET Interactive Writing 1",
+      "prompt": "Neighborhood tool libraries allow residents to borrow power drills, sewing machines, and camping gear instead of buying items they rarely use. Explain the main environmental and financial benefits of community sharing libraries, identify one practical challenge in running them, and suggest how organizers could keep the program sustainable.",
+      "contextText": "Follow-up consideration: Should local municipalities fund tool libraries through small annual membership fees, public grants, or partnerships with hardware stores?",
+      "minWords": 100,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-5",
+      "partLabel": "DET Interactive Writing 2",
+      "prompt": "Short-form video platforms have become a primary source of news and study tips for young adults. Discuss how this format helps or hinders deep understanding of complex topics, and suggest one practical habit learners can adopt to verify what they watch.",
+      "contextText": "Follow-up consideration: Should secondary schools teach short-form media literacy alongside traditional essay writing?",
+      "minWords": 100,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-6",
+      "partLabel": "DET Interactive Writing 3",
+      "prompt": "When historic neighborhoods attract high-end cafés and boutique hotels, property values rise while long-time residents sometimes struggle with higher rents. Discuss how city planners can encourage local economic revitalization without displacing established communities.",
+      "contextText": "Follow-up consideration: What role should public transit or rent-stabilized housing play in your proposal?",
+      "minWords": 100,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-7",
+      "partLabel": "DET Read Then Write 1",
+      "prompt": "Gamified mobile apps make daily vocabulary practice convenient and motivating, yet many linguists argue that real fluency still requires live conversation and structured feedback. In at least 120 words, evaluate how adult language learners should balance self-paced apps with human interaction.",
+      "contextText": "Writing guidance: State a clear thesis, support your view with concrete examples of what each method does well or poorly, and conclude with a practical recommendation for busy learners.",
+      "minWords": 120,
+      "recommendedMinutes": 5
+    },
+    {
+      "id": "t32-wrt-8",
+      "partLabel": "DET Read Then Write 2",
+      "prompt": "Indoor vertical farms can grow leafy greens year-round inside cities using far less water than open fields, but they require substantial electricity for LED lighting and climate control. In at least 120 words, discuss whether metropolitan regions should subsidize vertical farming or invest instead in protecting nearby rural farmland.",
+      "contextText": "Writing guidance: Compare the trade-offs in energy use, food security, and supply-chain resilience, and defend your preferred regional food strategy with clear reasoning.",
+      "minWords": 120,
+      "recommendedMinutes": 5
+    }
+  ]
+}

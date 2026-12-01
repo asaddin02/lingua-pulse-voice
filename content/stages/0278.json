@@ -1,0 +1,266 @@
+{
+  "stageId": 278,
+  "stageNumber": 278,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Pronouncing Financial & Metric Figures",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Millions, basis points, decimals & ratios",
+  "vocabTheme": "YoY, QoQ, CAC, LTV, margin",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Pronouncing financial figures, decimals & SaaS acronyms",
+    "grammarSummary": "Read decimals digit by digit (\"three point seven five\"), keep \"million\" singular after numbers (\"four point two million\"), and articulate acronyms like YoY, CAC, and LTV with crisp letter stress.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Gross margin expanded by sixty basis points year over year ↘.",
+      "Our LTV to CAC ratio reached three point five to one last quarter ↘.",
+      "Did recurring revenue cross four point eight million on Friday ↗?"
+    ],
+    "indonesianNote": "Dalam bahasa Inggris bisnis, angka desimal diucapkan satu per satu setelah kata \"point\" (2.45 = two point four five), dan kata \"million\" atau \"billion\" tidak memakai akhiran -s setelah angka spesifik.",
+    "vocab": [
+      {
+        "word": "basis points",
+        "pos": "noun",
+        "ipa": "/ˈbeɪsɪs pɔɪnts/",
+        "meaningEn": "One hundredth of one percentage point in finance",
+        "glossId": "poin basis persentase",
+        "example": "Operating margin widened by forty basis points this quarter."
+      },
+      {
+        "word": "margin",
+        "pos": "noun",
+        "ipa": "/ˈmɑːrdʒɪn/",
+        "meaningEn": "The share of revenue remaining after direct costs",
+        "glossId": "marjin keuntungan",
+        "example": "Software gross margin stayed above seventy-eight percent."
+      },
+      {
+        "word": "ratio",
+        "pos": "noun",
+        "ipa": "/ˈreɪʃioʊ/",
+        "meaningEn": "A quantitative comparison between two related figures",
+        "glossId": "rasio perbandingan",
+        "example": "A three-to-one LTV to CAC ratio signals healthy unit economics."
+      },
+      {
+        "word": "YoY",
+        "pos": "adverb",
+        "ipa": "/ˌwaɪ oʊ ˈwaɪ/",
+        "meaningEn": "Year-over-year comparison against the same period last year",
+        "glossId": "dibandingkan tahun lalu",
+        "example": "Enterprise bookings rose twenty-four percent YoY."
+      },
+      {
+        "word": "CAC",
+        "pos": "noun",
+        "ipa": "/kæk/",
+        "meaningEn": "Customer acquisition cost spent to win one new buyer",
+        "glossId": "biaya akuisisi pelanggan",
+        "example": "Organic referrals lowered blended CAC by twelve percent."
+      },
+      {
+        "word": "LTV",
+        "pos": "noun",
+        "ipa": "/ˌɛl tiː ˈviː/",
+        "meaningEn": "Lifetime value earned from an average customer relationship",
+        "glossId": "nilai umur pelanggan",
+        "example": "Multi-year contracts lifted average LTV to eighteen thousand dollars."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s278-ex01",
+      "type": "speak_phrase",
+      "prompt": "Read this ratio figure aloud with crisp /θ/ and /v/ articulation.",
+      "targetSentence": "Our LTV to CAC ratio hit three point five to one ↘.",
+      "phoneticTip": "Voice /v/ clearly in \"LTV\" and \"five\", and keep /θ/ crisp in \"three\".",
+      "explanation": "Clean articulation keeps executive unit-economics metrics immediately clear."
+    },
+    {
+      "id": "s278-ex02",
+      "type": "speak_phrase",
+      "prompt": "Shadow this year-over-year revenue update with steady falling pitch.",
+      "targetSentence": "Net revenue reached six point four million, up twelve percent year over year ↘.",
+      "phoneticTip": "Say \"six point four million\" without plural -s and drop pitch cleanly on \"year\".",
+      "explanation": "Singular \"million\" after a number is mandatory in spoken English finance."
+    },
+    {
+      "id": "s278-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice basis points and clear /p/ vs /b/ contrast.",
+      "targetSentence": "Gross margin climbed seventy-five basis points back to our target band ↘.",
+      "phoneticTip": "Aspirate /p/ in \"points\" and keep /b/ voiced in \"basis\" and \"back\".",
+      "explanation": "Financial briefings rely on crisp /p/ and /b/ distinctions."
+    },
+    {
+      "id": "s278-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this decimal comparison with deliberate syllable stress.",
+      "targetSentence": "Quarter-over-quarter churn dropped from three point two to two point seven percent ↘.",
+      "phoneticTip": "Stress each digit after \"point\" so \"three point two\" and \"two point seven\" stand apart.",
+      "explanation": "Reading decimals digit by digit avoids mishearing numbers on conference calls."
+    },
+    {
+      "id": "s278-ex05",
+      "type": "speak_phrase",
+      "prompt": "Ask this finance check question with a natural rising pitch.",
+      "targetSentence": "Did they save enough on cloud spend to protect full-year margin ↗?",
+      "phoneticTip": "Voice final /v/ in \"save\" and keep relaxed /ʊ/ in \"full\".",
+      "explanation": "Final /v/ clarity distinguishes \"save\" from \"safe\" in budget reviews."
+    },
+    {
+      "id": "s278-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice past -ed endings alongside clear metric stress.",
+      "targetSentence": "Our finance lead worked late and wanted every decimal verified before the board call ↘.",
+      "phoneticTip": "Keep \"worked\" one syllable /wɜːrkt/ and add /ɪd/ only to \"wanted\" /ˈwɑːntɪd/.",
+      "explanation": "Accurate -ed endings keep spoken financial updates polished."
+    },
+    {
+      "id": "s278-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "save",
+      "options": [
+        "save",
+        "safe"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Hold throat vibration on final /v/ in \"save\" versus voiceless /f/ in \"safe\".",
+      "explanation": "Distinguishing \"save\" and \"safe\" prevents confusion in cost and risk updates."
+    },
+    {
+      "id": "s278-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/t/ vs /d/ vs /ɪd/).",
+      "targetSentence": "worked",
+      "options": [
+        "worked",
+        "wanted"
+      ],
+      "correctOption": "worked",
+      "minimalPair": {
+        "targetWord": "worked",
+        "contrastWord": "wanted",
+        "targetIpa": "/wɜːrkt/",
+        "contrastIpa": "/ˈwɑːntɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "Notice \"worked\" has one syllable ending in /kt/, whereas \"wanted\" adds /ɪd/.",
+      "explanation": "Mastering -ed syllable counts prevents distracting pronunciation slips."
+    },
+    {
+      "id": "s278-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact financial metric sentence.",
+      "targetSentence": "Operating margin improved by ninety basis points right before fiscal close.",
+      "hint": "Listen for \"ninety basis points\" and \"right before\".",
+      "explanation": "Basis points are the standard unit for reporting small percentage shifts."
+    },
+    {
+      "id": "s278-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact ratio readout.",
+      "targetSentence": "They kept blended CAC very low while expanding enterprise LTV.",
+      "hint": "Listen for \"CAC\", \"very low\", and \"LTV\".",
+      "explanation": "Balancing acquisition cost against lifetime value drives SaaS profitability."
+    },
+    {
+      "id": "s278-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pre-board finance pronunciation check.",
+      "targetSentence": "CFO: Should I read that figure as zero point eight five million or eight hundred fifty thousand? Analyst: Eight hundred fifty thousand sounds cleaner, and stress the YoY jump right after. CFO: Great—then I will finish with our three-to-one LTV to CAC ratio.",
+      "dialogueLines": [
+        {
+          "speaker": "Analyst",
+          "text": "Eight hundred fifty thousand sounds cleaner, and stress the YoY jump right after."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Great—then I will finish with our three-to-one LTV to CAC ratio."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Should I read that figure as zero point eight five million or eight hundred fifty thousand?"
+        }
+      ],
+      "correctOrder": [
+        "CFO: Should I read that figure as zero point eight five million or eight hundred fifty thousand?",
+        "Analyst: Eight hundred fifty thousand sounds cleaner, and stress the YoY jump right after.",
+        "CFO: Great—then I will finish with our three-to-one LTV to CAC ratio."
+      ],
+      "explanation": "Ask about number phrasing -> recommend clearer spoken form -> lock in closing metric."
+    },
+    {
+      "id": "s278-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quarterly earnings rehearsal exchange into natural order.",
+      "targetSentence": "Director: Did the margin slide sound clear when I said forty-five basis points? Finance Partner: Very clear, though slow down slightly before saying two point six million. Director: Will do—I want every number to land with steady rhythm.",
+      "dialogueLines": [
+        {
+          "speaker": "Finance Partner",
+          "text": "Very clear, though slow down slightly before saying two point six million."
+        },
+        {
+          "speaker": "Director",
+          "text": "Will do—I want every number to land with steady rhythm."
+        },
+        {
+          "speaker": "Director",
+          "text": "Did the margin slide sound clear when I said forty-five basis points?"
+        }
+      ],
+      "correctOrder": [
+        "Director: Did the margin slide sound clear when I said forty-five basis points?",
+        "Finance Partner: Very clear, though slow down slightly before saying two point six million.",
+        "Director: Will do—I want every number to land with steady rhythm."
+      ],
+      "explanation": "Request clarity check -> receive targeted pacing advice -> confirm adjustment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s278-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 277,
+      "prompt": "[Review from Stage 277] Complete the calm demo recovery line: \"Our staging server ___ timed out, so let's switch to our backup deck.\"",
+      "targetSentence": "Our staging server might have timed out, so let's switch to our backup deck.",
+      "options": [
+        "might has",
+        "might have",
+        "could has",
+        "must had"
+      ],
+      "correctOption": "might have",
+      "explanation": "Reviews Stage 277 calm technical hedging with \"might have + past participle\"."
+    },
+    {
+      "id": "s278-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 198,
+      "prompt": "[Review from Stage 198] Choose the right verb form: \"We need to ___ our quarterly margin trends clearly to the board.\"",
+      "targetSentence": "We need to present our quarterly margin trends clearly to the board.",
+      "options": [
+        "presenting",
+        "presented",
+        "presents",
+        "present"
+      ],
+      "correctOption": "present",
+      "explanation": "Reviews Stage 198 verb stress (pre-SENT) after \"need to\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

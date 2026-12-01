@@ -1,0 +1,266 @@
+{
+  "stageId": 123,
+  "stageNumber": 123,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Weak Forms of Have & Been",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Natural /həv/ and /bɪn/ reductions",
+  "vocabTheme": "Casual experience questions",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Natural /həv/ and /bɪn/ reductions",
+    "grammarSummary": "In fast everyday English, auxiliary \"have\" softens to weak /həv/ or /əv/ (often contracted to \"'ve\"), and \"been\" reduces to crisp, short /bɪn/ (rhyming with \"win\", not \"bean\").",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Where have (/həv/) you been (/bɪn/) all day?",
+      "They've worked in three cities since last spring.",
+      "Have you ever wanted to live near the sea?"
+    ],
+    "indonesianNote": "Dalam percakapan santai, kata bantu \"have\" tidak ditekan keras (diucapkan ringan /həv/ atau disingkat \"'ve\"), dan \"been\" diucapkan pendek /bɪn/ (seperti \"bin\"), bukan panjang seperti \"bean\".",
+    "vocab": [
+      {
+        "word": "been",
+        "pos": "verb",
+        "ipa": "/bɪn/",
+        "meaningEn": "Past participle of \"be\", reduced to /bɪn/ in speech",
+        "glossId": "pernah berada",
+        "example": "Have you ever been to a night market in Penang?"
+      },
+      {
+        "word": "reduction",
+        "pos": "noun",
+        "ipa": "/rɪˈdʌkʃən/",
+        "meaningEn": "Pronouncing an unstressed word shorter and softer in speech",
+        "glossId": "pelemahan bunyi",
+        "example": "Using natural reduction makes your questions sound smooth."
+      },
+      {
+        "word": "rhythm",
+        "pos": "noun",
+        "ipa": "/ˈrɪðəm/",
+        "meaningEn": "The natural beat of stressed and unstressed syllables",
+        "glossId": "irama ucapan",
+        "example": "Softening \"have\" and \"been\" improves your English rhythm."
+      },
+      {
+        "word": "lately",
+        "pos": "adverb",
+        "ipa": "/ˈleɪtli/",
+        "meaningEn": "During the recent days or weeks up to now",
+        "glossId": "akhir-akhir ini",
+        "example": "How have you been doing lately?"
+      },
+      {
+        "word": "contraction",
+        "pos": "noun",
+        "ipa": "/kənˈtrækʃən/",
+        "meaningEn": "A shortened spoken form combining two words like \"I've\"",
+        "glossId": "bentuk singkatan",
+        "example": "Native speakers often use the contraction \"we've\" in chat."
+      },
+      {
+        "word": "abroad",
+        "pos": "adverb",
+        "ipa": "/əˈbrɔːd/",
+        "meaningEn": "In or to a foreign country outside your homeland",
+        "glossId": "di luar negeri",
+        "example": "They've never lived abroad before this year."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s123-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this casual question with weak /həv/ and crisp short /bɪn/.",
+      "targetSentence": "Where have you been all day since breakfast?",
+      "phoneticTip": "Say \"Where-əv you bɪn\" smoothly, keeping \"been\" short like \"bin\" and stressing \"WHERE\" and \"DAY\".",
+      "explanation": "Reducing \"have\" and \"been\" keeps everyday catch-up questions natural."
+    },
+    {
+      "id": "s123-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice smooth contraction and natural rhythm on this work experience line.",
+      "targetSentence": "They've worked together on three projects and wanted a break.",
+      "phoneticTip": "Blend \"They've\" lightly and pronounce \"worked\" (/wɜːrkt/) with one syllable and \"wanted\" (/ˈwɑːntɪd/) with two.",
+      "explanation": "Contrasting weak \"'ve\" against strong past participles builds fluent rhythm."
+    },
+    {
+      "id": "s123-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say this travel question aloud with light /həv/ and short /bɪn/.",
+      "targetSentence": "Have you ever been back to the town where you used to live?",
+      "phoneticTip": "Keep \"Have\" light (/həv/), \"been\" short (/bɪn/), and \"live\" crisp (/lɪv/).",
+      "explanation": "Short /ɪ/ vowels in \"been\" and \"live\" give this question crisp flow."
+    },
+    {
+      "id": "s123-ex04",
+      "type": "speak_phrase",
+      "prompt": "Shadow this friendly catch-up line with natural weak forms.",
+      "targetSentence": "We've been right here waiting for a full hour!",
+      "phoneticTip": "Keep \"We've been\" quick (/wɪv bɪn/) and stress \"RIGHT\", \"HERE\", and \"FULL\".",
+      "explanation": "Strong stress on content words balances reduced auxiliaries."
+    },
+    {
+      "id": "s123-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice light \"have\" in this casual experience question.",
+      "targetSentence": "What have they wanted to pack for their mountain trip?",
+      "phoneticTip": "Link \"What have\" smoothly as /wʌtəv/ and stress \"WANTED\" and \"PACK\".",
+      "explanation": "Linking \"what + have\" into /wʌtəv/ is standard in natural spoken English."
+    },
+    {
+      "id": "s123-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this reflection aloud with soft /əv/ and steady rhythm.",
+      "targetSentence": "I think you've been doing a great job with your English rhythm.",
+      "phoneticTip": "Keep \"you've been\" light (/jʊv bɪn/) and stress \"GREAT\" and \"RHYTHM\".",
+      "explanation": "Smooth weak forms make compliments sound genuine and relaxed."
+    },
+    {
+      "id": "s123-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "live",
+      "options": [
+        "leave",
+        "live"
+      ],
+      "correctOption": "live",
+      "minimalPair": {
+        "targetWord": "live",
+        "contrastWord": "leave",
+        "targetIpa": "/lɪv/",
+        "contrastIpa": "/liːv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Notice the short, relaxed /ɪ/ in \"live\", the same vowel used in reduced \"been\" (/bɪn/).",
+      "explanation": "Mastering short /ɪ/ helps both \"live\" and natural \"been\" sound authentic."
+    },
+    {
+      "id": "s123-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/t/ vs /ɪd/).",
+      "targetSentence": "worked",
+      "options": [
+        "worked",
+        "wanted"
+      ],
+      "correctOption": "worked",
+      "minimalPair": {
+        "targetWord": "worked",
+        "contrastWord": "wanted",
+        "targetIpa": "/wɜːrkt/",
+        "contrastIpa": "/ˈwɑːntɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "\"Worked\" stays one crisp syllable ending in /t/, while \"wanted\" adds /ɪd/.",
+      "explanation": "Clean -ed endings make present perfect participles easy to understand."
+    },
+    {
+      "id": "s123-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact casual question.",
+      "targetSentence": "How long have you been living in this neighborhood?",
+      "hint": "Notice how \"have\" and \"been\" sound very light.",
+      "explanation": "Training your ear for reduced \"have\" and \"been\" boosts real-world listening."
+    },
+    {
+      "id": "s123-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact catch-up sentence.",
+      "targetSentence": "I've been meaning to visit your new cafe lately.",
+      "hint": "Type the contraction \"I've\" and \"been\".",
+      "explanation": "\"I've been meaning to...\" is a super common casual conversation starter."
+    },
+    {
+      "id": "s123-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this casual reunion chat between old classmates.",
+      "targetSentence": "Siti: Hey Arif, how have you been lately? Arif: I've been great—I've worked remotely from Bali for three months. Siti: Wow, I've always wanted to try that too!",
+      "dialogueLines": [
+        {
+          "speaker": "Siti",
+          "text": "Wow, I've always wanted to try that too!"
+        },
+        {
+          "speaker": "Siti",
+          "text": "Hey Arif, how have you been lately?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "I've been great—I've worked remotely from Bali for three months."
+        }
+      ],
+      "correctOrder": [
+        "Siti: Hey Arif, how have you been lately?",
+        "Arif: I've been great—I've worked remotely from Bali for three months.",
+        "Siti: Wow, I've always wanted to try that too!"
+      ],
+      "explanation": "Warm greeting with reduced \"have been\" -> share update -> react warmly."
+    },
+    {
+      "id": "s123-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick travel chat about living abroad.",
+      "targetSentence": "Daniel: Have you ever been abroad during winter? Yuki: Yes, I've been to Sapporo once when the snow was super deep. Daniel: Sounds amazing—we've wanted to see snow there for years.",
+      "dialogueLines": [
+        {
+          "speaker": "Yuki",
+          "text": "Yes, I've been to Sapporo once when the snow was super deep."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Sounds amazing—we've wanted to see snow there for years."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Have you ever been abroad during winter?"
+        }
+      ],
+      "correctOrder": [
+        "Daniel: Have you ever been abroad during winter?",
+        "Yuki: Yes, I've been to Sapporo once when the snow was super deep.",
+        "Daniel: Sounds amazing—we've wanted to see snow there for years."
+      ],
+      "explanation": "Ask \"Have you ever been...?\" -> share memory -> respond with \"we've wanted\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s123-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 122,
+      "prompt": "[Review from Stage 122] Complete: \"Have you finished packing your suitcase ___?\"",
+      "targetSentence": "Have you finished packing your suitcase yet?",
+      "options": [
+        "just",
+        "never",
+        "already",
+        "yet"
+      ],
+      "correctOption": "yet",
+      "explanation": "Reviews \"yet\" at the end of present perfect questions from Stage 122."
+    },
+    {
+      "id": "s123-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 121,
+      "prompt": "[Review from Stage 121] Complete: \"I have ___ tried skydiving, but I want to someday.\"",
+      "targetSentence": "I have never tried skydiving, but I want to someday.",
+      "options": [
+        "ever",
+        "yet",
+        "never",
+        "since"
+      ],
+      "correctOption": "never",
+      "explanation": "Reviews \"have never + past participle\" from Stage 121."
+    }
+  ],
+  "contentStatus": "authored"
+}

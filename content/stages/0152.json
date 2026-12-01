@@ -1,0 +1,315 @@
+{
+  "stageId": 152,
+  "stageNumber": 152,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Explaining a Simple How-To Guide",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Sequencers & imperatives",
+  "vocabTheme": "Brewing coffee, setting up Wi-Fi",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Sequencers & imperatives",
+    "grammarSummary": "Give clear step-by-step instructions with sequencers (First, Next, Then, Finally), base-verb imperatives (Boil, Plug in, Tap), and pronouns (it, them) plus conjunctions (and, so, because).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "First, boil fresh water and pour it slowly over the coffee grounds.",
+      "Next, plug in the router and wait until the green light stops blinking.",
+      "Finally, open your Wi-Fi settings, choose the network, and type the password."
+    ],
+    "indonesianNote": "Dalam panduan langkah demi langkah, gunakan kata kerja bentuk dasar (imperatif) tanpa subjek \"you\", lalu hubungkan langkah dengan First, Next, Then, dan Finally.",
+    "vocab": [
+      {
+        "word": "brew",
+        "pos": "verb",
+        "ipa": "/bruː/",
+        "meaningEn": "To prepare coffee or tea by adding hot water",
+        "glossId": "menyeduh",
+        "example": "First, rinse the paper filter before you brew the coffee."
+      },
+      {
+        "word": "kettle",
+        "pos": "noun",
+        "ipa": "/ˈkɛtəl/",
+        "meaningEn": "A container used to boil water for hot drinks",
+        "glossId": "teko pemanas",
+        "example": "Fill the electric kettle and press the switch down."
+      },
+      {
+        "word": "grounds",
+        "pos": "noun",
+        "ipa": "/ɡraʊndz/",
+        "meaningEn": "Crushed coffee beans ready for brewing",
+        "glossId": "bubuk kopi",
+        "example": "Spoon two tablespoons of fresh grounds into the dripper."
+      },
+      {
+        "word": "plug in",
+        "pos": "verb",
+        "ipa": "/plʌɡ ɪn/",
+        "meaningEn": "To connect a device cable to a wall outlet",
+        "glossId": "mencolokkan",
+        "example": "Plug in the power cable and press the back button."
+      },
+      {
+        "word": "password",
+        "pos": "noun",
+        "ipa": "/ˈpæswɜːrd/",
+        "meaningEn": "A secret code needed to connect to a network",
+        "glossId": "kata sandi",
+        "example": "Type the Wi-Fi password carefully because capital letters matter."
+      },
+      {
+        "word": "restart",
+        "pos": "verb",
+        "ipa": "/ˌriːˈstɑːrt/",
+        "meaningEn": "To turn a device off and back on again",
+        "glossId": "memulai ulang",
+        "example": "If the signal drops, restart the router and wait one minute."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s152-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain the first step of brewing coffee.",
+      "targetSentence": "First, boil the water and let it cool briefly.",
+      "wordTiles": [
+        "first",
+        "boil",
+        "the",
+        "water",
+        "and",
+        "let",
+        "it",
+        "cool",
+        "briefly",
+        "boiled",
+        "them"
+      ],
+      "hint": "Start with \"First\" followed by base verb \"boil\".",
+      "explanation": "Imperatives use the base verb (\"boil\", \"let\") with \"it\" referring to \"the water\"."
+    },
+    {
+      "id": "s152-ex02",
+      "type": "word_bank",
+      "prompt": "Build the next step for setting up a home Wi-Fi router.",
+      "targetSentence": "Next, plug in the router and switch it on.",
+      "wordTiles": [
+        "next",
+        "plug",
+        "in",
+        "the",
+        "router",
+        "and",
+        "switch",
+        "it",
+        "on",
+        "plugging",
+        "off"
+      ],
+      "hint": "Connect the two imperatives with \"and\".",
+      "explanation": "Use \"plug in\" and \"switch it on\" for clear device setup steps."
+    },
+    {
+      "id": "s152-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to give a troubleshooting tip.",
+      "targetSentence": "Finally, test the connection because the light turned green.",
+      "wordTiles": [
+        "finally",
+        "test",
+        "the",
+        "connection",
+        "because",
+        "the",
+        "light",
+        "turned",
+        "green",
+        "testing",
+        "but"
+      ],
+      "hint": "Lead with \"Finally\" and base verb \"test\".",
+      "explanation": "\"Finally\" signals the last step in a how-to guide."
+    },
+    {
+      "id": "s152-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the instruction: \"Then, ___ the coffee grounds evenly and pour slowly.\"",
+      "targetSentence": "Then, stir the coffee grounds evenly and pour slowly.",
+      "options": [
+        "stirred",
+        "stir",
+        "stirs",
+        "stirring"
+      ],
+      "correctOption": "stir",
+      "explanation": "Imperative instructions always use the base verb form (\"stir\")."
+    },
+    {
+      "id": "s152-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right pronoun: \"Check the cables and push ___ in firmly.\"",
+      "targetSentence": "Check the cables and push them in firmly.",
+      "options": [
+        "it",
+        "they",
+        "them",
+        "him"
+      ],
+      "correctOption": "them",
+      "explanation": "Use \"them\" to refer to plural \"cables\"."
+    },
+    {
+      "id": "s152-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the imperative error.",
+      "flawedSentence": "Next, pressing the power button and wait thirty seconds.",
+      "targetSentence": "Next, press the power button and wait thirty seconds.",
+      "options": [
+        "Next, presses the power button and wait thirty seconds.",
+        "Next, to press the power button and wait thirty seconds.",
+        "Next, pressed the power button and wait thirty seconds.",
+        "Next, press the power button and wait thirty seconds."
+      ],
+      "correctOption": "Next, press the power button and wait thirty seconds.",
+      "explanation": "Use base verb \"press\" (not \"pressing\" or \"to press\") in imperatives."
+    },
+    {
+      "id": "s152-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact Wi-Fi setup step.",
+      "targetSentence": "Open your settings, select the network, and enter it.",
+      "hint": "Notice the three imperatives joined by commas and \"and\".",
+      "explanation": "Short imperative verbs make technical steps easy to follow."
+    },
+    {
+      "id": "s152-ex08",
+      "type": "speak_phrase",
+      "prompt": "Explain this coffee-brewing step aloud clearly.",
+      "targetSentence": "Pour the hot water in slow circles so the coffee brews evenly.",
+      "phoneticTip": "Stress \"slow circles\" and \"evenly\" so the listener catches the key technique.",
+      "explanation": "Adding \"so\" explains the purpose behind a step."
+    },
+    {
+      "id": "s152-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pertama, colokkan teko pemanas lalu tuangkan air bersih.",
+      "prompt": "Translate into English: \"Pertama, colokkan teko pemanas lalu tuangkan air bersih.\"",
+      "targetSentence": "First, plug in the kettle and pour clean water.",
+      "options": [
+        "First, plug in the kettle and pour clean water.",
+        "Next, boil the milk and add sweet sugar.",
+        "First, unplug the router and restart your laptop.",
+        "Finally, turn off the kettle and drink cold tea."
+      ],
+      "correctOption": "First, plug in the kettle and pour clean water.",
+      "explanation": "\"Pertama\" = First, \"colokkan\" = plug in, \"teko pemanas\" = kettle."
+    },
+    {
+      "id": "s152-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Restart the router if the signal is slow, and check it again.\"",
+      "targetSentence": "Mulai ulang router jika sinyalnya lambat, lalu periksa kembali.",
+      "options": [
+        "Ganti kata sandi setiap minggu agar koneksi tetap aman.",
+        "Mulai ulang router jika sinyalnya lambat, lalu periksa kembali.",
+        "Matikan lampu jika ruangan terang, lalu buka jendela.",
+        "Seduh kopi dengan air hangat, lalu sajikan segera."
+      ],
+      "correctOption": "Mulai ulang router jika sinyalnya lambat, lalu periksa kembali.",
+      "explanation": "\"Restart\" = mulai ulang; \"signal is slow\" = sinyalnya lambat."
+    },
+    {
+      "id": "s152-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each how-to guide word with its Indonesian meaning.",
+      "targetSentence": "Matched four how-to guide words.",
+      "pairs": [
+        {
+          "left": "brew",
+          "right": "menyeduh"
+        },
+        {
+          "left": "kettle",
+          "right": "teko pemanas"
+        },
+        {
+          "left": "password",
+          "right": "kata sandi"
+        },
+        {
+          "left": "restart",
+          "right": "memulai ulang"
+        }
+      ],
+      "explanation": "Practical verbs and nouns for everyday instructions."
+    },
+    {
+      "id": "s152-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick Wi-Fi troubleshooting exchange into natural order.",
+      "targetSentence": "Fajar: My laptop still cannot connect to the office Wi-Fi. Sari: First, check the password, then restart your laptop and try again. Fajar: It worked! Thanks for the simple fix.",
+      "dialogueLines": [
+        {
+          "speaker": "Fajar",
+          "text": "It worked! Thanks for the simple fix."
+        },
+        {
+          "speaker": "Fajar",
+          "text": "My laptop still cannot connect to the office Wi-Fi."
+        },
+        {
+          "speaker": "Sari",
+          "text": "First, check the password, then restart your laptop and try again."
+        }
+      ],
+      "correctOrder": [
+        "Fajar: My laptop still cannot connect to the office Wi-Fi.",
+        "Sari: First, check the password, then restart your laptop and try again.",
+        "Fajar: It worked! Thanks for the simple fix."
+      ],
+      "explanation": "State the problem -> give sequenced steps -> confirm it worked."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s152-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 151,
+      "prompt": "[Review from Stage 151] Complete: \"The new fiber internet is much ___ than before.\"",
+      "targetSentence": "The new fiber internet is much faster than before.",
+      "options": [
+        "more fast",
+        "fastest",
+        "faster",
+        "fast"
+      ],
+      "correctOption": "faster",
+      "explanation": "One-syllable \"fast\" becomes \"faster\" before \"than\"."
+    },
+    {
+      "id": "s152-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 149,
+      "prompt": "[Review from Stage 149] Pick the sentence with correct narrative tense.",
+      "flawedSentence": "I was brewing coffee when the power go out.",
+      "targetSentence": "I was brewing coffee when the power went out.",
+      "options": [
+        "I am brewing coffee when the power went out.",
+        "I brewed coffee when the power going out.",
+        "I was brewing coffee when the power went out.",
+        "I was brew coffee when the power went out."
+      ],
+      "correctOption": "I was brewing coffee when the power went out.",
+      "explanation": "Pair past continuous \"was brewing\" with past simple \"went out\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

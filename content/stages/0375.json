@@ -1,0 +1,199 @@
+{
+  "stageId": 375,
+  "stageNumber": 375,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Live Press & Stakeholder Crisis Briefing",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Bridging, empathy & regulatory precision",
+  "vocabTheme": "Incident, remediation, Q&A",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Bridging, empathy & regulatory precision",
+    "grammarSummary": "Command a live multi-stakeholder crisis briefing by combining sincere empathy, calm media bridging, and regulatory accuracy using C1 inversion (Not only / Seldom), mandative subjunctive (imperative that...), and conditional bounds (Provided that / Were...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only have we notified regional regulators within the statutory window, but every affected merchant has already received direct remediation instructions.",
+      "Were we to speculate before forensic logs conclude, we would undermine both accuracy and stakeholder trust.",
+      "It is imperative that our briefing keep affected customers' recovery at the center of every answer."
+    ],
+    "indonesianNote": "Dalam konferensi pers krisis langsung yang dihadiri jurnalis, regulator, dan perwakilan pelanggan, setiap kalimat dinilai dari empati, ketepatan regulasi, dan ketenangan. Gunakan teknik bridging dan struktur C1 seperti inversi negatif serta subjunktif mandatif untuk mengendalikan forum tanpa bersikap defensif.",
+    "vocab": [
+      {
+        "word": "incident",
+        "pos": "noun",
+        "ipa": "/ˈɪnsɪdənt/",
+        "meaningEn": "An unplanned operational or security event disrupting normal service",
+        "glossId": "insiden gangguan operasional",
+        "example": "Our engineering command center logged the incident at 04:12 local time."
+      },
+      {
+        "word": "forensic",
+        "pos": "adjective",
+        "ipa": "/fəˈrɛnzɪk/",
+        "meaningEn": "Methodical technical investigation verifying exact causes and scope of impact",
+        "glossId": "investigasi forensik teknis",
+        "example": "Independent forensic specialists are auditing every affected server node."
+      },
+      {
+        "word": "stakeholder",
+        "pos": "noun",
+        "ipa": "/ˈsteɪkhoʊldər/",
+        "meaningEn": "Any group—customers, regulators, investors, or staff—affected by company actions",
+        "glossId": "pemangku kepentingan utama",
+        "example": "Every stakeholder group received tailored, verified updates simultaneously."
+      },
+      {
+        "word": "statutory window",
+        "pos": "noun phrase",
+        "ipa": "/ˈstætʃətɔːri ˈwɪndoʊ/",
+        "meaningEn": "Legally mandated timeframe for reporting an incident to authorities",
+        "glossId": "batas waktu pelaporan resmi",
+        "example": "Compliance filed formal notice well inside the seventy-two-hour statutory window."
+      },
+      {
+        "word": "continuity",
+        "pos": "noun",
+        "ipa": "/ˌkɒntɪˈnjuːəti/",
+        "meaningEn": "Uninterrupted delivery of essential services during recovery operations",
+        "glossId": "keberlanjutan layanan inti",
+        "example": "Redundant failover clusters preserved payment continuity across regional nodes."
+      },
+      {
+        "word": "briefing",
+        "pos": "noun",
+        "ipa": "/ˈbriːfɪŋ/",
+        "meaningEn": "Structured live session presenting verified updates and answering questions",
+        "glossId": "paparan informasi resmi",
+        "example": "The CEO opened the live briefing with a direct apology and timeline."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s375-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are at the podium of a live crisis briefing with press, regulators, and enterprise clients following a two-hour payment gateway disruption. A broadcast reporter opens aggressively.",
+      "npcLine": "Critics say your engineering leadership was asleep at the wheel—will you admit negligence on the record?",
+      "prompt": "Bridge calmly away from hostile phrasing toward verified empathy and remediation.",
+      "targetSentence": "I will not characterize our engineers that way, because the core issue here is accountability: not only have we restored full continuity, but we are compensating every disrupted merchant automatically.",
+      "options": [
+        "We acknowledge that our engineering leadership fell short of acceptable oversight standards today, and we are initiating immediate personnel reviews across the department.",
+        "On advice of counsel, I cannot comment on internal engineering operations during an active review—please refer to our written legal statement for approved details.",
+        "Those outside commentators clearly lack visibility into distributed payment infrastructure, so we are not going to engage with uninformed speculation on social media.",
+        "I will not characterize our engineers that way, because the core issue here is accountability: not only have we restored full continuity, but we are compensating every disrupted merchant automatically."
+      ],
+      "correctOption": "I will not characterize our engineers that way, because the core issue here is accountability: not only have we restored full continuity, but we are compensating every disrupted merchant automatically.",
+      "explanation": "Refuses hostile framing, bridges to accountability, and uses negative inversion (\"not only have we restored...\")."
+    },
+    {
+      "id": "s375-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A financial journalist presses you to confirm an unverified rumor circulating online that customer card numbers were stolen.",
+      "npcLine": "An anonymous forum post claims millions of card numbers leaked—can you deny that right now?",
+      "prompt": "Respond with regulatory precision using an inverted conditional against speculation.",
+      "targetSentence": "Were we to comment on unverified forum rumors, we would risk misleading the public; our forensic logs confirm payment vaults remained encrypted and untouched.",
+      "options": [
+        "Anonymous forum claims routinely surface during high-profile outages, so our team is prioritizing checkout throughput rather than chasing unverified internet rumors.",
+        "Were we to comment on unverified forum rumors, we would risk misleading the public; our forensic logs confirm payment vaults remained encrypted and untouched.",
+        "Were we commenting on unverified forum rumors right now, we would risk misleading the public; our forensic logs confirm payment vaults remained untouched.",
+        "Our security engineering team is still indexing the afternoon access logs, so at this moment we cannot definitively rule out whether any cardholder records were exposed."
+      ],
+      "correctOption": "Were we to comment on unverified forum rumors, we would risk misleading the public; our forensic logs confirm payment vaults remained encrypted and untouched.",
+      "explanation": "Uses inverted second conditional (\"Were we to comment...\") paired with verified forensic facts."
+    },
+    {
+      "id": "s375-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A regulatory representative in the second row asks whether your compliance team met formal notification obligations.",
+      "npcLine": "Did your compliance office notify the central bank within the mandatory reporting threshold?",
+      "prompt": "Confirm statutory compliance with crisp formal precision.",
+      "targetSentence": "It is imperative that every regulated incident meet statutory obligations, and we submitted our formal filing within four hours—well inside the mandatory window.",
+      "options": [
+        "Our compliance counsel is drafting a comprehensive root-cause package and plans to file it with the central bank once internal engineering sign-off completes next week.",
+        "It is imperative that every regulated incident meet statutory obligations, and we submitted our formal filing within four hours—well inside the mandatory window.",
+        "Because our public status page updated regulators and enterprise merchants in real time, we treated the formal central bank notice as a secondary post-incident step.",
+        "It is imperative that every regulated incident meets statutory obligations, and we submitted our formal filing within four hours—well inside the mandatory window."
+      ],
+      "correctOption": "It is imperative that every regulated incident meet statutory obligations, and we submitted our formal filing within four hours—well inside the mandatory window.",
+      "explanation": "Uses mandative subjunctive (\"imperative that every regulated incident meet\") and exact timing."
+    },
+    {
+      "id": "s375-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A small-business merchant representative asks when they will see concrete proof that this failure will not repeat during peak holiday traffic.",
+      "npcLine": "My shops lost two hours of checkout sales today—why should we trust your platform next month?",
+      "prompt": "Combine sincere empathy with a verifiable conditional safeguard.",
+      "targetSentence": "We are deeply sorry for the sales you lost today; provided that our external auditor signs off Friday, our new multi-region failover will go live before peak season.",
+      "options": [
+        "We regret today's interruption; going forward, we encourage retail merchants to maintain secondary offline point-of-sale backups during peak holiday volume as well.",
+        "While any disruption is regrettable, a two-hour interruption remains well within industry norms for payment processors, so merchants can rely on our historical track record.",
+        "We are deeply sorry for the sales you lost today; provided that our external auditor signs off Friday, our new multi-region failover will go live before peak season.",
+        "Our engineers have already eliminated the faulty routing rule permanently, so you have our assurance that checkout stability is fully restored without further external review."
+      ],
+      "correctOption": "We are deeply sorry for the sales you lost today; provided that our external auditor signs off Friday, our new multi-region failover will go live before peak season.",
+      "explanation": "Pairs direct empathy with conditional verifiable governance (\"provided that our external auditor signs off\")."
+    },
+    {
+      "id": "s375-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "An institutional investor asks why your automated alert system did not isolate the faulty routing update faster.",
+      "npcLine": "Why didn't your existing guardrails catch that routing error before checkout traffic dropped?",
+      "prompt": "Own the gap candidly with an inverted past conditional.",
+      "targetSentence": "Had our staging mirror replicated live merchant concurrency accurately, the routing flaw would have been blocked before release—and we have already rebuilt that test gate.",
+      "options": [
+        "Had our staging mirror replicated live merchant concurrency accurately, the routing flaw would have been blocked before release—and we have already rebuilt that test gate.",
+        "Our pre-launch staging environment passed every automated check without error, indicating that the sudden concurrency spike originated from downstream merchant gateway retries.",
+        "Had our staging mirror replicated live merchant concurrency accurately, the routing flaw would have been blocked before release—though we had paused load tests for speed.",
+        "Complex distributed routing interactions cannot always be predicted ahead of live traffic, so our primary focus remains shortening manual rollback times rather than changing staging."
+      ],
+      "correctOption": "Had our staging mirror replicated live merchant concurrency accurately, the routing flaw would have been blocked before release—and we have already rebuilt that test gate.",
+      "explanation": "Inverted third conditional (\"Had our staging mirror replicated...\") gives an honest technical diagnosis plus fix."
+    },
+    {
+      "id": "s375-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing crisis-briefing commitment aloud with measured dignity.",
+      "targetSentence": "Seldom is trust tested more sharply than during an outage, and we will prove our commitment through open weekly transparency reports.",
+      "phoneticTip": "Slow your tempo on \"Seldom is trust tested\" and finish \"transparency reports\" steadily downward.",
+      "explanation": "Combines C1 negative inversion with verifiable post-crisis accountability."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s375-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 374,
+      "prompt": "[Review from Stage 374] Complete the trust-recovery pledge: \"Not only have we deployed automated ___, but independent audits publish quarterly.\"",
+      "targetSentence": "Not only have we deployed automated guardrails, but independent audits publish quarterly.",
+      "options": [
+        "speculations",
+        "dilutions",
+        "rumors",
+        "guardrails"
+      ],
+      "correctOption": "guardrails",
+      "explanation": "Reviews Stage 374 operational recovery vocabulary \"guardrails\"."
+    },
+    {
+      "id": "s375-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 367,
+      "prompt": "[Review from Stage 367] Choose the sentence with accurate C1 negative inversion.",
+      "flawedSentence": "Rarely a crisis spokesperson regains credibility by arguing angrily with reporters.",
+      "targetSentence": "Rarely does a crisis spokesperson regain credibility by arguing angrily with reporters.",
+      "options": [
+        "Rarely does a crisis spokesperson regain credibility by arguing angrily with reporters.",
+        "Rarely do a crisis spokesperson regain credibility by arguing angrily with reporters.",
+        "Rarely a crisis spokesperson does regain credibility by arguing angrily with reporters.",
+        "Rarely regained a crisis spokesperson credibility by arguing angrily with reporters."
+      ],
+      "correctOption": "Rarely does a crisis spokesperson regain credibility by arguing angrily with reporters.",
+      "explanation": "Reviews Stage 367 negative inversion with singular subject \"a crisis spokesperson\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,192 @@
+{
+  "stageId": 200,
+  "stageNumber": 200,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "First-Round HR Screening Call",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Modals of ability & future intentions",
+  "vocabTheme": "Availability, notice period, range",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Modals of ability & future intentions",
+    "grammarSummary": "During an HR screening call, use modals like \"I can\", \"I would be able to\", and \"I plan to\" to state your availability, notice period, and compensation range politely and clearly.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If we moved forward, I would be able to start after my four-week notice period.",
+      "Could you tell me what the budgeted compensation range for this level is?",
+      "I can comfortably work in a hybrid schedule three days a week."
+    ],
+    "indonesianNote": "Dalam panggilan penyaringan HR, jawab pertanyaan soal masa pemberitahuan (notice period), jadwal kerja, dan kisaran gaji secara tenang dan sopan menggunakan \"I would be able to...\" atau \"Could you tell me...\" tanpa terkesan kaku.",
+    "vocab": [
+      {
+        "word": "notice period",
+        "pos": "noun",
+        "ipa": "/ˈnoʊtɪs ˈpɪriəd/",
+        "meaningEn": "The weeks you must work after resigning from a job",
+        "glossId": "masa pemberitahuan keluar",
+        "example": "My current contract requires a thirty-day notice period."
+      },
+      {
+        "word": "availability",
+        "pos": "noun",
+        "ipa": "/əˌveɪləˈbɪləti/",
+        "meaningEn": "When you are free to interview or begin a new role",
+        "glossId": "ketersediaan waktu",
+        "example": "I sent my afternoon availability for the technical interview."
+      },
+      {
+        "word": "range",
+        "pos": "noun",
+        "ipa": "/reɪndʒ/",
+        "meaningEn": "The minimum and maximum numbers for a salary band",
+        "glossId": "kisaran angka",
+        "example": "Could you share the compensation range for this position?"
+      },
+      {
+        "word": "hybrid",
+        "pos": "adjective",
+        "ipa": "/ˈhaɪbrɪd/",
+        "meaningEn": "Splitting work time between the office and home",
+        "glossId": "kerja hibrida",
+        "example": "I am happy with a hybrid schedule two days weekly."
+      },
+      {
+        "word": "screening",
+        "pos": "noun",
+        "ipa": "/ˈskriːnɪŋ/",
+        "meaningEn": "An initial short call to check basic role fit",
+        "glossId": "wawancara awal",
+        "example": "The fifteen-minute HR screening call went very smoothly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s200-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are on a fifteen-minute first-round phone screening with Grace, a recruiter at a SaaS company.",
+      "npcLine": "Hi! Thanks for hopping on today. First, are you comfortable with our hybrid policy—two days in our Jakarta office?",
+      "prompt": "Confirm clearly that you can work the hybrid schedule.",
+      "targetSentence": "Yes, I can easily commute twice a week, and a hybrid schedule would fit me well.",
+      "options": [
+        "Yes, I am working hybrid since two years, so commuting twice a week fits me well.",
+        "I can commute once a month if needed, though I prefer working remotely full time.",
+        "Yes, I could easily commute twice a week, if your office would be near my apartment.",
+        "Yes, I can easily commute twice a week, and a hybrid schedule would fit me well."
+      ],
+      "correctOption": "Yes, I can easily commute twice a week, and a hybrid schedule would fit me well.",
+      "explanation": "Clearly affirms ability (\"I can easily\") and enthusiasm (\"would fit me well\")."
+    },
+    {
+      "id": "s200-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Grace checks your timeline and asks how soon you could join if selected.",
+      "npcLine": "Great to hear. If an offer worked out, how long is your current notice period?",
+      "prompt": "State your one-month notice period professionally and show readiness to hand over cleanly.",
+      "targetSentence": "I have a one-month notice period, so I would be able to start smoothly four weeks after signing.",
+      "options": [
+        "I have a one-month notice period, so I can to start four weeks after I will sign.",
+        "I have a one-month notice period, so I would be able to start smoothly four weeks after signing.",
+        "I probably need a few weeks to wrap up, though I have not checked my contract terms yet.",
+        "I have a one-month notice period, so I would able to start four weeks after signing."
+      ],
+      "correctOption": "I have a one-month notice period, so I would be able to start smoothly four weeks after signing.",
+      "explanation": "\"Would be able to + base verb\" states your realistic start timeline clearly."
+    },
+    {
+      "id": "s200-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Grace asks about your salary expectations for the role.",
+      "npcLine": "To make sure we are aligned early, what compensation range are you targeting?",
+      "prompt": "Ask politely for the role's budgeted range while staying open and collaborative.",
+      "targetSentence": "Could you tell me what the budgeted range for this level is so I can share an aligned figure?",
+      "options": [
+        "Could you tell me what the budgeted range for this level is so I can share an aligned figure?",
+        "Could you tell me what is the budgeted range for this level so I can share a figure?",
+        "I am open to any number you normally offer, so whatever fits your budget is fine with me.",
+        "Before we continue, I need you to confirm the exact salary band for this role right away."
+      ],
+      "correctOption": "Could you tell me what the budgeted range for this level is so I can share an aligned figure?",
+      "explanation": "Polite indirect question invites transparency while staying cooperative."
+    },
+    {
+      "id": "s200-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Grace shares a fair range that matches your expectations and checks your availability for the next round.",
+      "npcLine": "That range works for you? Wonderful! What is your availability for a hiring manager chat next week?",
+      "prompt": "Offer two clear time windows so scheduling is effortless.",
+      "targetSentence": "That range works well—if Tuesday or Thursday afternoon is open, I would be free between two and five.",
+      "options": [
+        "That range works well—if Tuesday afternoon was open, I will be free between two and five.",
+        "That range works well—if Tuesday or Thursday afternoon will be open, I would be free after two.",
+        "That range works well—if Tuesday or Thursday afternoon is open, I would be free between two and five.",
+        "That range works well—I am completely open any day next month whenever your manager is free."
+      ],
+      "correctOption": "That range works well—if Tuesday or Thursday afternoon is open, I would be free between two and five.",
+      "explanation": "Offering concrete windows with \"if... is open, I would be free...\" makes scheduling fast."
+    },
+    {
+      "id": "s200-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Grace wraps up the screening and asks if you have one quick question about the process.",
+      "npcLine": "I will send that calendar invite shortly. Do you have any quick questions for me before we hang up?",
+      "prompt": "Ask politely about the remaining interview stages.",
+      "targetSentence": "Could you tell me how many rounds the rest of the interview process includes?",
+      "options": [
+        "Could you tell me how many rounds the rest of the interview process includes?",
+        "I think we covered everything, so just let me know once the team makes a final decision.",
+        "Could you tell me how many rounds does the rest of the interview process include?",
+        "Do you know when do I hear back from the hiring manager about a final offer?"
+      ],
+      "correctOption": "Could you tell me how many rounds the rest of the interview process includes?",
+      "explanation": "Uses proper indirect question word order to clarify next steps."
+    },
+    {
+      "id": "s200-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your polite closing line aloud before ending the screening call.",
+      "targetSentence": "Thank you so much for the clear overview—if you need anything else, I would be happy to send it over.",
+      "phoneticTip": "Keep your tone bright and warm; stress \"clear overview\" and \"happy to send it\".",
+      "explanation": "Leaves a poised, cooperative impression at the end of an HR screening."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s200-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 199,
+      "prompt": "[Review from Stage 199] Complete: \"I sent my availability early ___ HR can book the call smoothly.\"",
+      "targetSentence": "I sent my availability early so that HR can book the call smoothly.",
+      "options": [
+        "because to",
+        "in order to",
+        "for to",
+        "so that"
+      ],
+      "correctOption": "so that",
+      "explanation": "Reviews Stage 199 purpose clause \"so that + subject + can\"."
+    },
+    {
+      "id": "s200-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 194,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kamu sebaiknya menyiapkan catatan singkat sebelum wawancara awal.",
+      "prompt": "[Review from Stage 194] Translate: \"Kamu sebaiknya menyiapkan catatan singkat sebelum wawancara awal.\"",
+      "targetSentence": "You ought to prepare brief notes before the screening call.",
+      "options": [
+        "You suggest to prepare brief notes before the screening call.",
+        "You ought to prepare brief notes before the screening call.",
+        "You ought preparing brief notes before the screening call.",
+        "You must not prepare brief notes before the screening call."
+      ],
+      "correctOption": "You ought to prepare brief notes before the screening call.",
+      "explanation": "Reviews Stage 194 \"ought to + base verb\" advice."
+    }
+  ],
+  "contentStatus": "authored"
+}

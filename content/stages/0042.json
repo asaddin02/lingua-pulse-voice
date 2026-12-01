@@ -1,0 +1,311 @@
+{
+  "stageId": 42,
+  "stageNumber": 42,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Prepositions of Place",
+  "focusTag": "prepositions_place",
+  "grammarFocus": "Next to, between, across from, behind",
+  "vocabTheme": "Corners, buildings, landmarks",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Next to, between, across from, behind",
+    "grammarSummary": "Describe exact building locations using \"next to\" (beside), \"between A and B\", \"across from\" (on the opposite side of the street), \"behind\", and \"on the corner\".",
+    "grammarFormula": "next to / between / across from / behind / in front of / turn left / go straight",
+    "grammarExamples": [
+      "The post office is next to the city library.",
+      "Our cafe sits between the bookstore and the bank.",
+      "The museum is right across from the central park."
+    ],
+    "indonesianNote": "Perhatikan pasangan kata yang tetap: \"next to\" selalu memakai \"to\", \"across from\" selalu memakai \"from\", dan \"between\" selalu diikuti dua tempat dengan kata \"and\" (\"between the bank and the hotel\").",
+    "vocab": [
+      {
+        "word": "corner",
+        "pos": "noun",
+        "ipa": "/ˈkɔːrnər/",
+        "meaningEn": "The point where two streets meet",
+        "glossId": "sudut jalan",
+        "example": "There is a flower shop right on the corner."
+      },
+      {
+        "word": "building",
+        "pos": "noun",
+        "ipa": "/ˈbɪldɪŋ/",
+        "meaningEn": "A structure with walls and a roof like an office or school",
+        "glossId": "gedung",
+        "example": "Our office is inside the tall glass building."
+      },
+      {
+        "word": "landmark",
+        "pos": "noun",
+        "ipa": "/ˈlændmɑːrk/",
+        "meaningEn": "A famous building or monument that helps you find your way",
+        "glossId": "ikon kota",
+        "example": "The old clock tower is a helpful landmark."
+      },
+      {
+        "word": "between",
+        "pos": "preposition",
+        "ipa": "/bɪˈtwiːn/",
+        "meaningEn": "In the space separating two places or objects",
+        "glossId": "di antara",
+        "example": "The bakery stands between the bank and the pharmacy."
+      },
+      {
+        "word": "behind",
+        "pos": "preposition",
+        "ipa": "/bɪˈhaɪnd/",
+        "meaningEn": "At the back side of another building or object",
+        "glossId": "di belakang",
+        "example": "Free bicycle parking is located behind the museum."
+      },
+      {
+        "word": "across from",
+        "pos": "preposition",
+        "ipa": "/əˈkrɔːs frʌm/",
+        "meaningEn": "Directly on the opposite side of a street",
+        "glossId": "di seberang",
+        "example": "The bus shelter is across from the main entrance."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s42-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to show where the bank stands.",
+      "targetSentence": "The bank is next to the corner bakery.",
+      "wordTiles": [
+        "the",
+        "bank",
+        "is",
+        "next",
+        "to",
+        "the",
+        "corner",
+        "bakery",
+        "from",
+        "are"
+      ],
+      "hint": "Keep \"next to\" together.",
+      "explanation": "\"Next to\" describes a building immediately beside another."
+    },
+    {
+      "id": "s42-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence placing the cafe between two shops.",
+      "targetSentence": "Our cafe is between the gym and bookshop.",
+      "wordTiles": [
+        "our",
+        "cafe",
+        "is",
+        "between",
+        "the",
+        "gym",
+        "and",
+        "bookshop",
+        "behind",
+        "or"
+      ],
+      "hint": "Use \"between\" followed by \"and\".",
+      "explanation": "\"Between\" always connects two reference points with \"and\"."
+    },
+    {
+      "id": "s42-ex03",
+      "type": "word_bank",
+      "prompt": "Put this street landmark description in order.",
+      "targetSentence": "The clock tower stands across from the museum.",
+      "wordTiles": [
+        "the",
+        "clock",
+        "tower",
+        "stands",
+        "across",
+        "from",
+        "the",
+        "museum",
+        "to",
+        "stand"
+      ],
+      "hint": "Pair \"across\" with \"from\".",
+      "explanation": "Use \"across from\" when two buildings face each other over a road."
+    },
+    {
+      "id": "s42-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the location: \"The small garden is right ___ the old library.\"",
+      "targetSentence": "The small garden is right behind the old library.",
+      "options": [
+        "behind",
+        "between",
+        "next",
+        "across"
+      ],
+      "correctOption": "behind",
+      "explanation": "\"Behind\" works directly before a single noun without needing \"to\" or \"from\"."
+    },
+    {
+      "id": "s42-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the location: \"Meet me ___ the corner of Pine and Fourth Street.\"",
+      "targetSentence": "Meet me on the corner of Pine and Fourth Street.",
+      "options": [
+        "behind",
+        "on",
+        "in",
+        "between"
+      ],
+      "correctOption": "on",
+      "explanation": "For street intersections, English uses \"on the corner\"."
+    },
+    {
+      "id": "s42-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the preposition mistake.",
+      "flawedSentence": "The train station is across to the tall glass building.",
+      "targetSentence": "The train station is across from the tall glass building.",
+      "options": [
+        "The train station is between the tall glass building.",
+        "The train station is next from the tall glass building.",
+        "The train station is across from the tall glass building.",
+        "The train station is across of the tall glass building."
+      ],
+      "correctOption": "The train station is across from the tall glass building.",
+      "explanation": "Always say \"across from\" (not \"across to\") and \"next to\" (not \"next from\")."
+    },
+    {
+      "id": "s42-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact landmark location.",
+      "targetSentence": "A bronze statue stands in front of city hall.",
+      "hint": "Listen for the three-word phrase \"in front of\".",
+      "explanation": "\"In front of\" places something on the facing side of a building."
+    },
+    {
+      "id": "s42-ex08",
+      "type": "speak_phrase",
+      "prompt": "Describe this building location aloud clearly.",
+      "targetSentence": "The pharmacy is right next to the blue building.",
+      "phoneticTip": "Stress \"pharmacy\", \"next to\", and \"blue\".",
+      "explanation": "Adding \"right\" before \"next to\" emphasizes how close two places are."
+    },
+    {
+      "id": "s42-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Toko buku itu berada di seberang taman kota.",
+      "prompt": "Translate into English: \"Toko buku itu berada di seberang taman kota.\"",
+      "targetSentence": "The bookstore is across from the city park.",
+      "options": [
+        "The bakery is next to the tall building.",
+        "The bookstore is behind the city park.",
+        "The bookstore is between the city park.",
+        "The bookstore is across from the city park."
+      ],
+      "correctOption": "The bookstore is across from the city park.",
+      "explanation": "\"Di seberang\" = across from; \"toko buku itu\" = The bookstore."
+    },
+    {
+      "id": "s42-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The parking lot is behind the red brick building.\"",
+      "targetSentence": "Tempat parkir itu berada di belakang gedung bata merah.",
+      "options": [
+        "Apotek itu terletak di antara bank dan kedai kopi.",
+        "Tempat parkir itu berada di belakang gedung bata merah.",
+        "Halte bus itu berada di depan perpustakaan lama.",
+        "Menara jam itu berdiri di sudut jalan utama."
+      ],
+      "correctOption": "Tempat parkir itu berada di belakang gedung bata merah.",
+      "explanation": "\"Behind\" berarti \"di belakang\", dan \"red brick building\" berarti \"gedung bata merah\"."
+    },
+    {
+      "id": "s42-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each place word or preposition with its Indonesian meaning.",
+      "targetSentence": "Matched four core location words.",
+      "pairs": [
+        {
+          "left": "corner",
+          "right": "sudut jalan"
+        },
+        {
+          "left": "between",
+          "right": "di antara"
+        },
+        {
+          "left": "behind",
+          "right": "di belakang"
+        },
+        {
+          "left": "across from",
+          "right": "di seberang"
+        }
+      ],
+      "explanation": "Essential location prepositions for navigating a city."
+    },
+    {
+      "id": "s42-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick location check into natural order.",
+      "targetSentence": "Mira: Where is the new post office? Doni: It is between the bank and the pharmacy. Mira: Oh, I know that corner—thanks!",
+      "dialogueLines": [
+        {
+          "speaker": "Mira",
+          "text": "Oh, I know that corner—thanks!"
+        },
+        {
+          "speaker": "Mira",
+          "text": "Where is the new post office?"
+        },
+        {
+          "speaker": "Doni",
+          "text": "It is between the bank and the pharmacy."
+        }
+      ],
+      "correctOrder": [
+        "Mira: Where is the new post office?",
+        "Doni: It is between the bank and the pharmacy.",
+        "Mira: Oh, I know that corner—thanks!"
+      ],
+      "explanation": "Ask where a building is -> give clear landmarks -> confirm recognition."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s42-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 41,
+      "prompt": "[Review from Stage 41] Complete: \"___ two nice cafes near the station.\"",
+      "targetSentence": "There are two nice cafes near the station.",
+      "options": [
+        "There are",
+        "Is there",
+        "There is",
+        "It is"
+      ],
+      "correctOption": "There are",
+      "explanation": "Reviews Stage 41 plural \"There are\"."
+    },
+    {
+      "id": "s42-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 4,
+      "prompt": "[Review from Stage 4] Complete: \"Where ___ your coworkers from?\"",
+      "targetSentence": "Where are your coworkers from?",
+      "options": [
+        "do",
+        "am",
+        "are",
+        "is"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 4 \"Where are... from?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

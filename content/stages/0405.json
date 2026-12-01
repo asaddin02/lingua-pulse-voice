@@ -1,0 +1,191 @@
+{
+  "stageId": 405,
+  "stageNumber": 405,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Policy Debate & Counter-Argument",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Inversion, concession & evidence",
+  "vocabTheme": "AI regulation, privacy, innovation",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Policy Debate & Counter-Argument",
+    "grammarSummary": "In high-level policy hearings, effective debaters pair measured concessions with negative inversion, formal subjunctive mandates, and conditional safeguards backed by empirical evidence.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only do cryptographic provenance standards protect consumers, they also give legitimate creators legal clarity.",
+      "It is imperative that AI regulation remain risk-tiered so startups are not crushed by compliance costs.",
+      "Were lawmakers to mandate blanket source-code disclosure, open-source innovation would stall."
+    ],
+    "indonesianNote": "Dalam debat kebijakan publik seperti regulasi AI dan privasi, kombinasikan pengakuan atas kekhawatiran lawan bicara dengan struktur inversi dan syarat terukur agar argumen terdengar berimbang dan kokoh.",
+    "vocab": [
+      {
+        "word": "provenance",
+        "pos": "noun",
+        "ipa": "/ˈprɑːvənəns/",
+        "meaningEn": "Verifiable origin and edit history of digital media or data",
+        "glossId": "asal-usul terverifikasi",
+        "example": "Cryptographic provenance lets readers distinguish authentic journalism from synthetic clips."
+      },
+      {
+        "word": "safeguard",
+        "pos": "noun",
+        "ipa": "/ˈseɪfɡɑːrd/",
+        "meaningEn": "A technical or legal measure designed to prevent harm",
+        "glossId": "langkah pengamanan",
+        "example": "Proportionate safeguards protect user privacy without freezing research."
+      },
+      {
+        "word": "proportionate",
+        "pos": "adjective",
+        "ipa": "/prəˈpɔːrʃənət/",
+        "meaningEn": "Appropriately scaled to the actual level of risk involved",
+        "glossId": "proporsional sesuai risiko",
+        "example": "Regulators should apply proportionate oversight to high-risk medical models."
+      },
+      {
+        "word": "interoperability",
+        "pos": "noun",
+        "ipa": "/ˌɪntərˌɑːpərəˈbɪləti/",
+        "meaningEn": "The ability of different systems and standards to work seamlessly together",
+        "glossId": "interoperabilitas sistem",
+        "example": "Cross-border interoperability prevents firms from facing conflicting compliance rules."
+      },
+      {
+        "word": "chilling effect",
+        "pos": "noun",
+        "ipa": "/ˈtʃɪlɪŋ ɪˈfɛkt/",
+        "meaningEn": "Discouragement of legitimate innovation caused by overly broad rules",
+        "glossId": "efek jera berlebihan",
+        "example": "Ambiguous liability statutes can create a chilling effect on academic research."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s405-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are testifying before a parliamentary digital-policy panel in Brussels on generative AI transparency.",
+      "npcLine": "Industry leaders always claim regulation kills innovation—why shouldn't we impose strict pre-release licensing on every AI model?",
+      "prompt": "Refute the binary framing with a nuanced, risk-tiered policy counter-argument.",
+      "targetSentence": "Not only do we support accountability for high-risk deployments, but it is also imperative that rules remain proportionate to actual harm.",
+      "options": [
+        "Broad pre-release licensing tends to slow domestic startups disproportionately, so voluntary industry standards remain the more workable route.",
+        "Not only we support accountability for high-risk deployments, it is also imperative that rules remains proportionate to actual harm.",
+        "Not only do we support accountability for high-risk deployments, but it is also imperative that rules remain proportionate to actual harm.",
+        "We could back strict pre-release licensing across all commercial models as long as early-stage domestic firms receive a five-year carve-out."
+      ],
+      "correctOption": "Not only do we support accountability for high-risk deployments, but it is also imperative that rules remain proportionate to actual harm.",
+      "explanation": "Pairs negative inversion ('Not only do we...') with the mandative subjunctive ('imperative that rules remain') to reject a false dichotomy."
+    },
+    {
+      "id": "s405-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A privacy advocate argues that watermarking synthetic media is easily stripped and therefore useless.",
+      "npcLine": "Bad actors strip metadata in seconds—doesn't that prove provenance standards are a waste of time?",
+      "prompt": "Concede the limitation while arguing for cryptographic provenance and layered safeguards.",
+      "targetSentence": "Seldom has a single technical safeguard eliminated abuse entirely, yet cryptographic provenance still raises verification trust across mainstream platforms.",
+      "options": [
+        "Because determined actors can strip file headers so easily, mandating provenance metadata adds engineering overhead without meaningful deterrence.",
+        "Seldom has a single technical safeguard eliminated abuse entirely, yet cryptographic provenance still raises verification trust across mainstream platforms.",
+        "Modern cryptographic provenance chains are engineered to resist tampering end to end, so metadata stripping is largely an outdated concern.",
+        "Seldom a single technical safeguard has eliminated abuse entirely, so lawmakers should wait until tamper-proof watermarking matures before legislating."
+      ],
+      "correctOption": "Seldom has a single technical safeguard eliminated abuse entirely, yet cryptographic provenance still raises verification trust across mainstream platforms.",
+      "explanation": "Inverted 'Seldom has...' calmly concedes imperfection while defending practical ecosystem-wide gains."
+    },
+    {
+      "id": "s405-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A committee member proposes forcing all AI developers to disclose proprietary training datasets publicly.",
+      "npcLine": "Full public disclosure of every training dataset would make auditing effortless—would your coalition back that mandate?",
+      "prompt": "Highlight the unintended privacy and competitive risk using an inverted hypothetical.",
+      "targetSentence": "Were lawmakers to mandate blanket dataset publication, they would expose personal records; structured third-party audits work far better provided that confidentiality holds.",
+      "options": [
+        "Were lawmakers to mandate blanket dataset publication, they would expose personal records; structured third-party audits work far better provided that confidentiality holds.",
+        "Because proprietary training corpora represent core intellectual property, our coalition opposes external dataset inspection by either regulators or auditors.",
+        "Full public dataset disclosure would certainly simplify transparency reviews, so our coalition is open to publishing anonymized training archives next quarter.",
+        "Were lawmakers mandating blanket dataset publication, they would expose personal records; structured third-party audits work far better if confidentiality holds."
+      ],
+      "correctOption": "Were lawmakers to mandate blanket dataset publication, they would expose personal records; structured third-party audits work far better provided that confidentiality holds.",
+      "explanation": "'Were lawmakers to mandate...' and 'provided that...' offer a constructive, privacy-preserving alternative."
+    },
+    {
+      "id": "s405-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another panelist warns that delaying enforcement could erode public confidence before national elections.",
+      "npcLine": "If we grant a twelve-month compliance grace period, won't voters face a flood of unlabeled synthetic content?",
+      "prompt": "Bridge between immediate transparency milestones and workable engineering timelines.",
+      "targetSentence": "Had regulators waited for global treaties before setting disclosure norms, platforms would still lack basic labels; it is essential that phased milestones begin this quarter.",
+      "options": [
+        "Had regulators waiting for global treaties before setting disclosure norms, platforms lacked basic labels; it is essential that phased milestones begins now.",
+        "Engineering teams across the sector cannot realistically deploy labeling pipelines this year, so enforcement should pause until international standards finalize.",
+        "Had regulators waited for global treaties before setting disclosure norms, platforms would still lack basic labels; it is essential that phased milestones begin this quarter.",
+        "A twelve-month compliance grace period carries minimal election risk, since mainstream media literacy campaigns already help voters evaluate synthetic clips."
+      ],
+      "correctOption": "Had regulators waited for global treaties before setting disclosure norms, platforms would still lack basic labels; it is essential that phased milestones begin this quarter.",
+      "explanation": "Combines inverted third conditional ('Had regulators waited...') with subjunctive 'essential that phased milestones begin'."
+    },
+    {
+      "id": "s405-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The chair asks how smaller regional startups can comply without being priced out by multinational incumbents.",
+      "npcLine": "How do we prevent strict compliance rules from entrenching only the largest tech giants?",
+      "prompt": "Advocate for open interoperability standards and tiered compliance thresholds.",
+      "targetSentence": "Provided that regulators endorse open interoperability toolkits and tiered thresholds, nimble startups can meet high safety standards without a chilling effect.",
+      "options": [
+        "To keep domestic innovation competitive, early-stage startups should remain fully exempt from transparency obligations until they surpass enterprise scale.",
+        "Provided that regulators allow startups to design their own proprietary audit formats, smaller teams can avoid the overhead of shared interoperability standards.",
+        "Enterprise compliance naturally requires dedicated legal teams, so smaller developers will likely partner with or license infrastructure from larger incumbents.",
+        "Provided that regulators endorse open interoperability toolkits and tiered thresholds, nimble startups can meet high safety standards without a chilling effect."
+      ],
+      "correctOption": "Provided that regulators endorse open interoperability toolkits and tiered thresholds, nimble startups can meet high safety standards without a chilling effect.",
+      "explanation": "'Provided that...' frames an actionable policy mechanism that balances safety and competition."
+    },
+    {
+      "id": "s405-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing statement to the policy panel with measured conviction.",
+      "targetSentence": "It is imperative that public trust and technological progress advance together, grounded in verifiable standards rather than fear.",
+      "phoneticTip": "Pause lightly after 'together' and stress 'verifiable standards' with steady downward inflection.",
+      "explanation": "Closes the debate with a memorable mandative subjunctive synthesis."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s405-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 404,
+      "prompt": "[Review from Stage 404] Choose the precise term: \"I must politely challenge the ___ behind that question.\"",
+      "targetSentence": "I must politely challenge the premise behind that question.",
+      "options": [
+        "premise",
+        "whitepaper",
+        "candor",
+        "cadence"
+      ],
+      "correctOption": "premise",
+      "explanation": "Reviews 'premise' from Stage 404 on handling loaded questions."
+    },
+    {
+      "id": "s405-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 402,
+      "prompt": "[Review from Stage 402] Pick the sentence with correct negative inversion.",
+      "flawedSentence": "Rarely corporate slogans build lasting credibility with regulators.",
+      "targetSentence": "Rarely do corporate slogans build lasting credibility with regulators.",
+      "options": [
+        "Rarely does corporate slogans build lasting credibility with regulators.",
+        "Rarely do corporate slogans build lasting credibility with regulators.",
+        "Rarely did corporate slogans built lasting credibility with regulators.",
+        "Rarely are corporate slogans build lasting credibility with regulators."
+      ],
+      "correctOption": "Rarely do corporate slogans build lasting credibility with regulators.",
+      "explanation": "Reviews negative inversion with plural subject 'corporate slogans'."
+    }
+  ],
+  "contentStatus": "authored"
+}

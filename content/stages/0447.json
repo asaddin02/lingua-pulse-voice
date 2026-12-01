@@ -1,0 +1,322 @@
+{
+  "stageId": 447,
+  "stageNumber": 447,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Ethics of Technology & Attention Economy",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Complex cause-effect & moral framing",
+  "vocabTheme": "Incentives, externalities, stewardship",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Complex cause-effect & moral framing",
+    "grammarSummary": "Frame systemic tech ethics by linking economic incentives to social externalities, using C2 concessions (\"Notwithstanding\", \"Be that as it may\") and understated idioms (\"cut corners\", \"pan out\") rather than simplistic blame.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding well-meaning wellness toggles, ad-driven incentives hardly reward genuine digital stewardship.",
+      "Be that as it may, platforms that cut corners on youth safeguards eventually pay a steep civic price.",
+      "Try as product teams might to preach user autonomy, infinite scroll quietly manufactures cognitive externalities."
+    ],
+    "indonesianNote": "Saat membahas etika teknologi dan ekonomi atensi, penutur C2 tidak hanya menyalahkan pengguna atau perusahaan, melainkan memetakan hubungan antara insentif bisnis (incentives), dampak eksternal (externalities), dan tanggung jawab jangka panjang (stewardship).",
+    "vocab": [
+      {
+        "word": "externalities",
+        "pos": "noun",
+        "ipa": "/ˌɛkstərˈnælətiz/",
+        "meaningEn": "Unintended social costs or side effects borne by third parties",
+        "glossId": "dampak eksternal",
+        "example": "Fragmented adolescent sleep is among the most visible externalities of autoplay feeds."
+      },
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstuːərdʃɪp/",
+        "meaningEn": "Responsible long-term care of a shared civic or digital resource",
+        "glossId": "tanggung jawab pengelolaan",
+        "example": "True platform stewardship requires measuring user well-being alongside quarterly engagement."
+      },
+      {
+        "word": "incentives",
+        "pos": "noun",
+        "ipa": "/ɪnˈsɛntɪvz/",
+        "meaningEn": "Underlying rewards that steer organizational or human behavior",
+        "glossId": "dorongan insentif",
+        "example": "Unless advertising incentives shift, outrage will continue to outpace nuance online."
+      },
+      {
+        "word": "friction",
+        "pos": "noun",
+        "ipa": "/ˈfrɪkʃən/",
+        "meaningEn": "Intentional pause or resistance built into an interface design",
+        "glossId": "hambatan sadar",
+        "example": "Adding modest friction before resharing unverified claims noticeably curbs rumor velocity."
+      },
+      {
+        "word": "complicit",
+        "pos": "adjective",
+        "ipa": "/kəmˈplɪsɪt/",
+        "meaningEn": "Indirectly involved in enabling a harmful outcome or practice",
+        "glossId": "turut terlibat",
+        "example": "Ranking algorithms can become complicit in polarization even without explicit human malice."
+      },
+      {
+        "word": "baptism by fire",
+        "pos": "idiom",
+        "ipa": "/ˈbæptɪzəm baɪ ˈfaɪər/",
+        "meaningEn": "A harsh, abrupt initiation into a demanding or high-stakes role",
+        "glossId": "ujian berat pertama",
+        "example": "Facing a parliamentary inquiry in her first month proved a true baptism by fire."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s447-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to critique self-regulation in the attention economy.",
+      "targetSentence": "Notwithstanding voluntary pledges, engagement incentives hardly promote responsible civic stewardship.",
+      "wordTiles": [
+        "notwithstanding",
+        "voluntary",
+        "pledges",
+        "engagement",
+        "incentives",
+        "hardly",
+        "promote",
+        "responsible",
+        "civic",
+        "stewardship",
+        "although",
+        "barely"
+      ],
+      "hint": "Start with \"Notwithstanding voluntary pledges\".",
+      "explanation": "Connects formal concession with understated C2 systemic critique."
+    },
+    {
+      "id": "s447-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted concessive sentence about algorithmic design.",
+      "targetSentence": "Try as platforms might, cosmetic screen timers cannot erase social externalities.",
+      "wordTiles": [
+        "try",
+        "as",
+        "platforms",
+        "might",
+        "cosmetic",
+        "screen",
+        "timers",
+        "cannot",
+        "erase",
+        "social",
+        "externalities",
+        "should",
+        "remove"
+      ],
+      "hint": "Open with \"Try as platforms might\".",
+      "explanation": "Highlights the gap between surface features and structural externalities."
+    },
+    {
+      "id": "s447-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express measured doubt about pure market fixes.",
+      "targetSentence": "I am not entirely convinced ad-free tiers alone will pan out equitably.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "ad",
+        "free",
+        "tiers",
+        "alone",
+        "will",
+        "pan",
+        "out",
+        "equitably",
+        "totally",
+        "turn"
+      ],
+      "hint": "Split \"ad-free\" into two tiles and end with \"pan out equitably\".",
+      "explanation": "Pairs C2 litotes with the natural phrasal verb \"pan out\"."
+    },
+    {
+      "id": "s447-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the moral framing: \"___ that as it may, platforms that cut corners on trust eventually erode their own legitimacy.\"",
+      "targetSentence": "Be that as it may, platforms that cut corners on trust eventually erode their own legitimacy.",
+      "options": [
+        "Was",
+        "Be",
+        "Been",
+        "Being"
+      ],
+      "correctOption": "Be",
+      "explanation": "\"Be that as it may\" acknowledges commercial pressure before asserting a moral consequence."
+    },
+    {
+      "id": "s447-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the executive reflection: \"Suffice it to say, leading our first privacy overhaul became a ___ by fire.\"",
+      "targetSentence": "Suffice it to say, leading our first privacy overhaul became a baptism by fire.",
+      "options": [
+        "baptism",
+        "trial",
+        "passage",
+        "walk"
+      ],
+      "correctOption": "baptism",
+      "explanation": "\"Baptism by fire\" is the fixed C2 idiom for an intense, unforgiving initiation."
+    },
+    {
+      "id": "s447-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that corrects the flawed cause-effect phrasing.",
+      "flawedSentence": "Albeit intentional friction slows sharing, yet it measurably curbs viral misinformation.",
+      "targetSentence": "Albeit modest in scope, intentional friction measurably curbs viral misinformation.",
+      "options": [
+        "Albeit of modest scope, intentional friction measurably curbs viral misinformation.",
+        "Notwithstanding intentional friction slows sharing, it measurably curbs viral misinformation.",
+        "Albeit modest in scope, intentional friction measurably curbs viral misinformation.",
+        "Albeit intentional friction slows sharing, but it measurably curbs viral misinformation."
+      ],
+      "correctOption": "Albeit modest in scope, intentional friction measurably curbs viral misinformation.",
+      "explanation": "\"Albeit\" pairs cleanly with a concise adjective phrase (\"Albeit modest in scope\"), never with a redundant \"yet\" or \"but\"."
+    },
+    {
+      "id": "s447-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence on platform incentives.",
+      "targetSentence": "Suffice it to say, perverse incentives make design teams quietly complicit in burnout.",
+      "hint": "Listen for \"perverse incentives\" and \"complicit\".",
+      "explanation": "Uses exact moral vocabulary without slipping into sensationalism."
+    },
+    {
+      "id": "s447-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this policy reflection aloud with steady, authoritative pacing.",
+      "targetSentence": "Notwithstanding rapid user growth, neglecting long-term stewardship can hardly be defended.",
+      "phoneticTip": "Stress \"stewardship\" and drop your tone calmly on \"defended\".",
+      "explanation": "Delivers firm ethical judgment through understated C2 passive framing."
+    },
+    {
+      "id": "s447-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Cukup dikatakan bahwa mengambil jalan pintas pada privasi pengguna selalu memicu dampak eksternal yang mahal.",
+      "prompt": "Translate into C2 English: \"Cukup dikatakan bahwa mengambil jalan pintas pada privasi pengguna selalu memicu dampak eksternal yang mahal.\"",
+      "targetSentence": "Suffice it to say, cutting corners on user privacy inevitably triggers costly externalities.",
+      "options": [
+        "Suffice it to say, strict privacy rules always eliminate technological innovation immediately.",
+        "On the contrary, user privacy has no connection to platform incentives or externalities.",
+        "Because privacy is inexpensive, cutting corners rarely produces any social externalities.",
+        "Suffice it to say, cutting corners on user privacy inevitably triggers costly externalities."
+      ],
+      "correctOption": "Suffice it to say, cutting corners on user privacy inevitably triggers costly externalities.",
+      "explanation": "Maps \"mengambil jalan pintas\" to \"cutting corners\" and \"dampak eksternal\" to \"externalities\"."
+    },
+    {
+      "id": "s447-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Adding gentle friction can restore user autonomy without crippling product utility.\"",
+      "targetSentence": "Menambahkan hambatan sadar yang halus dapat memulihkan otonomi pengguna tanpa melumpuhkan kegunaan produk.",
+      "options": [
+        "Menghapus seluruh hambatan antarmuka selalu menjamin otonomi penuh bagi setiap pengguna.",
+        "Menambahkan hambatan sadar yang halus dapat memulihkan otonomi pengguna tanpa melumpuhkan kegunaan produk.",
+        "Kegunaan produk digital otomatis hilang setiap kali pengembang memperkenalkan fitur privasi.",
+        "Otonomi pengguna tidak dapat dipulihkan kecuali seluruh produk teknologi berhenti beroperasi."
+      ],
+      "correctOption": "Menambahkan hambatan sadar yang halus dapat memulihkan otonomi pengguna tanpa melumpuhkan kegunaan produk.",
+      "explanation": "\"Gentle friction\" diterjemahkan secara tepat menjadi \"hambatan sadar yang halus\"."
+    },
+    {
+      "id": "s447-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each tech-ethics expression with its Indonesian equivalent.",
+      "targetSentence": "Matched four C2 terms on technology ethics.",
+      "pairs": [
+        {
+          "left": "externalities",
+          "right": "dampak eksternal"
+        },
+        {
+          "left": "stewardship",
+          "right": "tanggung jawab pengelolaan"
+        },
+        {
+          "left": "complicit",
+          "right": "turut terlibat"
+        },
+        {
+          "left": "baptism by fire",
+          "right": "ujian berat pertama"
+        }
+      ],
+      "explanation": "Key vocabulary for discussing incentives and ethical responsibility in tech."
+    },
+    {
+      "id": "s447-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this product ethics review dialogue into natural order.",
+      "targetSentence": "Devon: Our autoplay redesign boosted session length by eighteen percent last quarter. Sinta: Be that as it may, I am not entirely convinced we accounted for teen sleep externalities. Devon: Fair point—let's test gentle evening friction before we roll this out globally.",
+      "dialogueLines": [
+        {
+          "speaker": "Devon",
+          "text": "Fair point—let's test gentle evening friction before we roll this out globally."
+        },
+        {
+          "speaker": "Devon",
+          "text": "Our autoplay redesign boosted session length by eighteen percent last quarter."
+        },
+        {
+          "speaker": "Sinta",
+          "text": "Be that as it may, I am not entirely convinced we accounted for teen sleep externalities."
+        }
+      ],
+      "correctOrder": [
+        "Devon: Our autoplay redesign boosted session length by eighteen percent last quarter.",
+        "Sinta: Be that as it may, I am not entirely convinced we accounted for teen sleep externalities.",
+        "Devon: Fair point—let's test gentle evening friction before we roll this out globally."
+      ],
+      "explanation": "Metric report -> principled C2 ethical pushback -> constructive design adjustment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s447-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 446,
+      "prompt": "[Review from Stage 446] Complete the aesthetic critique: \"Her minimalist score triumphs through quiet ___, not spectacle.\"",
+      "targetSentence": "Her minimalist score triumphs through quiet restraint, not spectacle.",
+      "options": [
+        "polemic",
+        "determinism",
+        "restraint",
+        "causality"
+      ],
+      "correctOption": "restraint",
+      "explanation": "Reviews Stage 446 aesthetic noun \"restraint\"."
+    },
+    {
+      "id": "s447-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 441,
+      "prompt": "[Review from Stage 441] Pick the grammatically accurate concessive sentence.",
+      "flawedSentence": "Notwithstanding that the risks are clear, teams still chase short-term clicks.",
+      "targetSentence": "Notwithstanding the clear risks, teams still chase short-term clicks.",
+      "options": [
+        "Notwithstanding the clear risks, teams still chase short-term clicks.",
+        "Notwithstanding of the clear risks, teams still chase short-term clicks.",
+        "Notwithstanding the risks being are clear, teams still chase short-term clicks.",
+        "Notwithstanding that clear risks, teams still chase short-term clicks."
+      ],
+      "correctOption": "Notwithstanding the clear risks, teams still chase short-term clicks.",
+      "explanation": "Reviews Stage 441 noun-phrase rule after \"Notwithstanding\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

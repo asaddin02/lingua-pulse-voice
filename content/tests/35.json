@@ -1,0 +1,556 @@
+{
+  "testId": 35,
+  "code": "STARTUP-PITCH",
+  "title": "Global Startup Pitch & Investor Q&A Practice",
+  "category": "PTE, DET & Global Practice",
+  "scoringScale": "Practice Score 0-100 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t35-read-1",
+      "section": "reading",
+      "partLabel": "Unit Economics Reading 1",
+      "prompt": "Why does the VC partner remain cautious despite the startup's 140% top-line ARR growth?",
+      "scriptOrPassage": "Memo Excerpt — Series A Diligence: NovaLedger grew ARR from $1.2M to $2.9M over twelve months, yet customer acquisition cost climbed from $4,100 to $9,800 per account. With gross margin at 68% and average annual contract value at $6,000, CAC payback has stretched to 28.8 months, well beyond the 15-month threshold typical for mid-market SaaS.",
+      "options": [
+        "Top-line ARR fell below $1.5M in Q4.",
+        "Customer acquisition costs surged, pushing CAC payback to nearly 29 months.",
+        "Annual contract values doubled faster than customer support could hire.",
+        "Gross margins dropped below 20% due to hardware manufacturing."
+      ],
+      "correctOption": "Customer acquisition costs surged, pushing CAC payback to nearly 29 months.",
+      "explanation": "The memo highlights rising CAC ($4,100 to $9,800) stretching payback to 28.8 months against a 15-month benchmark."
+    },
+    {
+      "id": "t35-read-2",
+      "section": "reading",
+      "partLabel": "Term Sheet Reading 2",
+      "prompt": "What happens to common shareholders if the company sells for $40M under this term sheet?",
+      "scriptOrPassage": "Term Sheet Summary: Lead investors are purchasing $15M of Series B Preferred Stock with a 1x participating liquidation preference (no cap) representing 25% of fully diluted equity. Prior Series A investors hold non-participating preferred shares with a $5M preference.",
+      "options": [
+        "Common shareholders receive the first $15M before preferred investors are paid.",
+        "Series B investors forfeit their liquidation preference whenever the exit exceeds $20M.",
+        "Series B investors must choose between taking $15M or converting to 25% of the $40M exit.",
+        "Series B investors first take $15M off the top and then also receive 25% of the remaining proceeds."
+      ],
+      "correctOption": "Series B investors first take $15M off the top and then also receive 25% of the remaining proceeds.",
+      "explanation": "An uncapped 1x participating liquidation preference lets preferred holders collect their initial investment first and still share pro rata in the remaining proceeds."
+    },
+    {
+      "id": "t35-read-3",
+      "section": "reading",
+      "partLabel": "Product-Market Fit Reading 3",
+      "prompt": "Which cohort signal most strongly indicates genuine product-market fit in the passage?",
+      "scriptOrPassage": "Retention Review: Across 18 monthly signup cohorts, PulseOps saw Day-30 retention drop sharply to 42%, largely driven by curious free-tier signups. However, among accounts that integrate at least two data connectors in Week 1, retention flattens completely at 78% from Month 4 through Month 18, and organic seat expansion pushes net dollar retention to 124%.",
+      "options": [
+        "A flat 78% long-term retention curve and 124% net dollar retention for activated accounts",
+        "High initial top-of-funnel signups from paid social ads",
+        "The Day-30 drop to 42% among free-tier users",
+        "Offering unlimited free accounts without onboarding checklists"
+      ],
+      "correctOption": "A flat 78% long-term retention curve and 124% net dollar retention for activated accounts",
+      "explanation": "A retention curve that flattens asymptotically paired with >120% NDR demonstrates durable, expanding value for the core ICP."
+    },
+    {
+      "id": "t35-read-4",
+      "section": "reading",
+      "partLabel": "SAFE & Dilution Reading 4",
+      "prompt": "Why can stacking multiple post-money SAFEs surprise founders at Series A?",
+      "scriptOrPassage": "Cap Table Advisory: Unlike pre-money SAFEs, post-money SAFEs lock in each investor's exact ownership percentage right before the priced equity round. Because every subsequent post-money SAFE dilutes existing founders rather than earlier SAFE holders, raising three separate bridge notes at $8M, $12M, and $15M caps can leave founders with significantly less equity than anticipated.",
+      "options": [
+        "Post-money SAFEs charge 18% compound monthly interest.",
+        "Valuation caps on post-money SAFEs expire after six months.",
+        "Each additional post-money SAFE dilutes the founders exclusively rather than sharing dilution with earlier SAFE holders.",
+        "Post-money SAFEs automatically grant board veto power to angel investors."
+      ],
+      "correctOption": "Each additional post-money SAFE dilutes the founders exclusively rather than sharing dilution with earlier SAFE holders.",
+      "explanation": "Post-money SAFEs fix each SAFE holder's slice of the pre-Series A cap table, so cumulative bridge dilution falls entirely on common/founder shares."
+    },
+    {
+      "id": "t35-read-5",
+      "section": "reading",
+      "partLabel": "Capital Efficiency Reading 5",
+      "prompt": "What does a burn multiple of 0.9x tell an institutional investor?",
+      "scriptOrPassage": "Q2 Board Packet: Over the past two quarters, FreightIQ burned $1.8M in net cash while adding $2.0M in net new ARR, yielding a burn multiple of 0.9x. By contrast, two comparable logistics platforms raised larger rounds last year and currently operate at burn multiples above 2.6x.",
+      "options": [
+        "FreightIQ is losing 90% of its newly acquired customers each quarter.",
+        "FreightIQ is spending less than one dollar of net cash for every dollar of net new ARR added.",
+        "FreightIQ has less than nine months of cash runway remaining.",
+        "FreightIQ's competitors are nearly three times more capital-efficient."
+      ],
+      "correctOption": "FreightIQ is spending less than one dollar of net cash for every dollar of net new ARR added.",
+      "explanation": "Burn multiple equals Net Burn divided by Net New ARR; under 1.0x signals exceptional capital efficiency."
+    },
+    {
+      "id": "t35-read-6",
+      "section": "reading",
+      "partLabel": "Enterprise GTM Reading 6",
+      "prompt": "What strategic bottleneck did the startup uncover in its enterprise pilot program?",
+      "scriptOrPassage": "GTM Postmortem: Our engineering buyers loved the developer sandbox and completed technical validation in ten days. Yet seven of ten enterprise deals stalled for four months in legal and security review because we lacked SOC 2 Type II certification and a standardized Data Processing Addendum.",
+      "options": [
+        "The product's annual pricing was lower than competitors.",
+        "Compliance gaps (SOC 2 Type II and DPA) stalled procurement after technical buy-in.",
+        "The sales team lacked outbound lead generation tools.",
+        "Developers found the sandbox too complex to integrate."
+      ],
+      "correctOption": "Compliance gaps (SOC 2 Type II and DPA) stalled procurement after technical buy-in.",
+      "explanation": "Technical validation took only ten days; the four-month stall happened in security and legal due to missing SOC 2 Type II and DPA."
+    },
+    {
+      "id": "t35-read-7",
+      "section": "reading",
+      "partLabel": "Investor Communication Reading 7",
+      "prompt": "Why does the experienced founder open the monthly investor update with the missed target?",
+      "scriptOrPassage": "Founder Playbook: When Q3 bookings came in 18% below plan, Maya led her monthly investor email with the exact shortfall, the two root causes (delayed self-serve billing launch and one slipped hospital contract), and the revised Q4 hiring freeze. Two board members replied within an hour offering warm introductions to hospital CIOs.",
+      "options": [
+        "Because candid, front-loaded bad news builds trust and mobilizes targeted investor help",
+        "Because securities law bans reporting positive metrics first",
+        "To announce that the company is shutting down operations",
+        "To discourage investors from reading the financial appendix"
+      ],
+      "correctOption": "Because candid, front-loaded bad news builds trust and mobilizes targeted investor help",
+      "explanation": "Leading with transparent variance analysis demonstrates founder command and enables investors to offer specific, actionable assistance."
+    },
+    {
+      "id": "t35-read-8",
+      "section": "reading",
+      "partLabel": "Gross Margin Analysis Reading 8",
+      "prompt": "Why did the VC firm reclassify ClearAudit's revenue multiple closer to a tech-enabled service than pure SaaS?",
+      "scriptOrPassage": "Financial Diligence Note: Although ClearAudit markets an AI compliance platform, our review of COGS revealed that 44% of revenue goes directly toward human QA reviewers and high-volume third-party LLM inference calls, leaving a blended gross margin of 51% instead of the 75–85% benchmark for software.",
+      "options": [
+        "Pure SaaS companies are not allowed to use cloud hosting.",
+        "ClearAudit's software has zero monthly active users.",
+        "Heavy human QA and inference costs compressed gross margins to 51%.",
+        "ClearAudit only bills customers once every three years."
+      ],
+      "correctOption": "Heavy human QA and inference costs compressed gross margins to 51%.",
+      "explanation": "Investors value pure SaaS at higher multiples largely because of 75–85% gross margins; 51% margin due to human labor and inference looks like a tech-enabled service."
+    },
+    {
+      "id": "t35-read-9",
+      "section": "reading",
+      "partLabel": "Term Sheet Governance Reading 9",
+      "prompt": "What protection does a broad-based weighted-average anti-dilution clause provide to Series A investors?",
+      "scriptOrPassage": "Legal Brief: If the company raises a future down round at a valuation lower than the Series A price, a broad-based weighted-average clause adjusts the Series A conversion price downward proportionally to both the new share price and the size of the new issuance—far less punitive to founders than a full-ratchet clause.",
+      "options": [
+        "It automatically cancels all unvested employee stock options.",
+        "It prevents founders from ever hiring a new CEO.",
+        "It guarantees investors a minimum 3x cash dividend every year.",
+        "It proportionally lowers the Series A conversion price in a down round without wiping out common holders as harshly as full ratchet."
+      ],
+      "correctOption": "It proportionally lowers the Series A conversion price in a down round without wiping out common holders as harshly as full ratchet.",
+      "explanation": "Broad-based weighted-average anti-dilution accounts for both the lower price and the number of new shares issued, moderating founder dilution compared to full ratchet."
+    },
+    {
+      "id": "t35-read-10",
+      "section": "reading",
+      "partLabel": "Market Sizing Reading 10",
+      "prompt": "Why did the investment committee reject the startup's $40B TAM slide?",
+      "scriptOrPassage": "IC Feedback: Claiming '1% of the $40B global logistics industry' tells us nothing about your wedge. Show us a bottom-up SAM: exact count of mid-sized cold-chain fleets in Southeast Asia multiplied by your realistic $18,000 annual ACV.",
+      "options": [
+        "Because investors only fund companies targeting Europe",
+        "Because $40B is too small for a venture-scale outcome",
+        "Because top-down '1% of a huge market' math lacks a grounded bottom-up customer count and ACV",
+        "Because cold-chain fleets do not use software"
+      ],
+      "correctOption": "Because top-down '1% of a huge market' math lacks a grounded bottom-up customer count and ACV",
+      "explanation": "VCs favor bottom-up sizing (targetable accounts × realistic ACV) over arbitrary top-down percentage claims."
+    },
+    {
+      "id": "t35-read-11",
+      "section": "reading",
+      "partLabel": "Pro-Rata Rights Reading 11",
+      "prompt": "What does a seed investor's pro-rata right allow them to do in the Series A round?",
+      "scriptOrPassage": "Investor Rights Clause: Major Investors holding at least 5% of outstanding equity receive pro-rata participation rights, enabling them to invest additional capital in subsequent priced rounds to maintain their existing ownership percentage.",
+      "options": [
+        "Force the company to buy back their shares at double the original price",
+        "Block any new investor from joining the Series A round",
+        "Convert their equity into senior bank debt upon request",
+        "Invest additional capital in future rounds to keep their ownership percentage from being diluted"
+      ],
+      "correctOption": "Invest additional capital in future rounds to keep their ownership percentage from being diluted",
+      "explanation": "Pro-rata rights give existing investors the option (not obligation) to buy their proportional share of new equity to maintain their ownership stake."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t35-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Investor Pitch Precision 1",
+      "prompt": "Choose the crispest, most investor-ready way to describe a customer metric: \"Our enterprise cohort shows a 118% net dollar retention, meaning expansion revenue from existing accounts ___ gross churn.\"",
+      "options": [
+        "is bigger than some of",
+        "more than offsets",
+        "basically cancels",
+        "kind of covers up"
+      ],
+      "correctOption": "more than offsets",
+      "explanation": "'More than offsets' is concise, formal financial phrasing that accurately explains why NDR exceeds 100%."
+    },
+    {
+      "id": "t35-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "VC Terminology 2",
+      "prompt": "Which term refers to the exact monthly rate at which a startup's cash balance decreases after accounting for incoming cash collections?",
+      "options": [
+        "Net burn",
+        "Deferred revenue",
+        "Gross margin",
+        "Authorized float"
+      ],
+      "correctOption": "Net burn",
+      "explanation": "Net burn equals cash outflows minus cash inflows per month, determining true runway."
+    },
+    {
+      "id": "t35-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Concision 3",
+      "prompt": "Select the sharpest single-sentence value proposition for a Seed pitch deck opener:",
+      "options": [
+        "We automate customs duty classification for mid-market importers, cutting clearance delays by 62%.",
+        "Our platform tries to help various businesses in logistics work somewhat faster with modern tools.",
+        "We are a passionate team leveraging synergistic AI paradigms to disrupt the supply chain ecosystem.",
+        "In today's fast-paced world, companies face many challenges that our innovative solution hopes to address."
+      ],
+      "correctOption": "We automate customs duty classification for mid-market importers, cutting clearance delays by 62%.",
+      "explanation": "Strong pitch openers state the exact action, specific target buyer, and quantified outcome without buzzwords."
+    },
+    {
+      "id": "t35-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Term Sheet Lexis 4",
+      "prompt": "Complete the clause: \"Founder shares are subject to a four-year vesting schedule with a one-year ___, ensuring no equity vests if a founder departs within twelve months.\"",
+      "options": [
+        "covenant",
+        "tranche",
+        "cap",
+        "cliff"
+      ],
+      "correctOption": "cliff",
+      "explanation": "A 'one-year cliff' means 0% vests until the 12-month mark, when 25% vests all at once."
+    },
+    {
+      "id": "t35-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Q&A Defensiveness Control 5",
+      "prompt": "An investor asks why a major incumbent won't copy your feature. Which response sounds most credible and grounded?",
+      "options": [
+        "We have a secret algorithm that cannot be discussed until after you wire funds.",
+        "Nobody else in the market is smart enough to build what we built.",
+        "Copying the UI is easy, but replicating our proprietary compliance dataset and 14-month bank integrations would cannibalize their legacy seat-based pricing.",
+        "They are way too slow and bureaucratic to ever understand our vision."
+      ],
+      "correctOption": "Copying the UI is easy, but replicating our proprietary compliance dataset and 14-month bank integrations would cannibalize their legacy seat-based pricing.",
+      "explanation": "Credible moat answers acknowledge what is copyable while citing structural incentives (cannibalization) and data/integration barriers."
+    },
+    {
+      "id": "t35-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Financial Grammar 6",
+      "prompt": "Choose the grammatically accurate projection statement: \"Were our outbound sales cycle ___ by three weeks, we would hit cash-flow breakeven two quarters earlier.\"",
+      "options": [
+        "compressed",
+        "to compress",
+        "compressing",
+        "will compress"
+      ],
+      "correctOption": "to compress",
+      "explanation": "Formal hypothetical inversion uses 'Were + subject + to-infinitive' ('Were our outbound sales cycle to compress')."
+    },
+    {
+      "id": "t35-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Unit Economics Lexis 7",
+      "prompt": "Which phrase accurately distinguishes booked annual contract value from recognized monthly income?",
+      "options": [
+        "Bookings and GAAP revenue are legally identical terms for SaaS startups.",
+        "Bookings only count free trial signups that have not entered credit cards.",
+        "Bookings represent committed customer contracts, whereas GAAP revenue is recognized ratably as the service is delivered.",
+        "GAAP revenue is always higher than bookings in fast-growing annual-prepay businesses."
+      ],
+      "correctOption": "Bookings represent committed customer contracts, whereas GAAP revenue is recognized ratably as the service is delivered.",
+      "explanation": "Confusing bookings, billings, and recognized revenue is a classic founder red flag in diligence."
+    },
+    {
+      "id": "t35-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Board Communication 8",
+      "prompt": "Choose the most accurate verb: \"We decided to ___ our consumer mobile app so the entire engineering team can focus on B2B API reliability.\"",
+      "options": [
+        "inflate",
+        "sunset",
+        "syndicate",
+        "amortize"
+      ],
+      "correctOption": "sunset",
+      "explanation": "'Sunset' is standard product/startup terminology for intentionally winding down a product line."
+    },
+    {
+      "id": "t35-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Investor Framing 9",
+      "prompt": "Complete the sentence with the right preposition: \"Our $3.5M Seed round gives us 22 months of runway, contingent ___ maintaining current monthly burn under $160K.\"",
+      "options": [
+        "to",
+        "by",
+        "with",
+        "on"
+      ],
+      "correctOption": "on",
+      "explanation": "'Contingent on' (or 'upon') is the required collocation meaning dependent on a specific condition."
+    },
+    {
+      "id": "t35-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Deal Structure Lexis 10",
+      "prompt": "What does \"option pool shuffle\" refer to in a Series A term sheet negotiation?",
+      "options": [
+        "Requiring an expanded employee option pool to be created on the pre-money cap table, placing its dilution on existing shareholders rather than new investors.",
+        "Extending the post-termination exercise window from 90 days to 10 years.",
+        "Allowing employees to trade stock options with each other on a weekly basis.",
+        "Granting founders double voting rights on preferred shares."
+      ],
+      "correctOption": "Requiring an expanded employee option pool to be created on the pre-money cap table, placing its dilution on existing shareholders rather than new investors.",
+      "explanation": "Sizing the option pool pre-money effectively lowers the founders' true pre-money valuation."
+    },
+    {
+      "id": "t35-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Crisp Attribution 11",
+      "prompt": "Which sentence communicates a hiring milestone to investors with the greatest clarity?",
+      "options": [
+        "We are super excited to announce that our engineering leadership is leveling up soon.",
+        "Engineering headcount has been strategically augmented to optimize future synergies.",
+        "Someone very senior from a big fintech company might join us next quarter.",
+        "We hired former Stripe staff engineer Clara Lin as VP of Engineering, starting May 5, to lead our multi-region ledger rollout."
+      ],
+      "correctOption": "We hired former Stripe staff engineer Clara Lin as VP of Engineering, starting May 5, to lead our multi-region ledger rollout.",
+      "explanation": "Investors value concrete names, credible prior pedigree, start dates, and clear operational mandate."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t35-spk-1",
+      "partLabel": "Startup Pitch 1 — 60-Second Investor Elevator Pitch",
+      "prompt": "Deliver a 60-second Seed-stage elevator pitch for a B2B software startup of your choice (or a hypothetical workflow automation tool) to a partner at a global VC fund.",
+      "bulletPoints": [
+        "Open with a sharp one-sentence problem and target buyer",
+        "State your solution and why now",
+        "Cite concrete traction or pilot metrics",
+        "Close with your fundraising ask and 18-month milestone"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 65
+    },
+    {
+      "id": "t35-spk-2",
+      "partLabel": "Investor Q&A 2 — Defending High Early Churn",
+      "prompt": "A Series A partner challenges you: 'Your SMB churn was 6% monthly last quarter. Why should we believe this isn't a leaky bucket?' Respond candidly and analytically.",
+      "bulletPoints": [
+        "Acknowledge the headline figure without deflecting",
+        "Segment churn by cohort (e.g., micro-SMB vs. mid-market ICP)",
+        "Explain the specific product or onboarding fix already shipped",
+        "Show the leading retention indicator from the newest cohort"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t35-spk-3",
+      "partLabel": "Investor Q&A 3 — Competitive Moat Against Big Tech",
+      "prompt": "An investor asks: 'What stops Microsoft or Google from bundling this feature into their suite for free within twelve months?'",
+      "bulletPoints": [
+        "Avoid dismissing incumbents as slow or unaware",
+        "Highlight structural business-model or workflow incentives",
+        "Detail your proprietary data, vertical integration, or switching costs",
+        "Explain how you win distribution in your wedge first"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t35-spk-4",
+      "partLabel": "Investor Q&A 4 — Justifying Valuation & Use of Funds",
+      "prompt": "A lead investor says your $18M pre-money valuation feels rich for $600K ARR. Defend your valuation calmly and tie your $4M raise to clear Series B milestones.",
+      "bulletPoints": [
+        "Anchor on growth velocity, gross margin, or net dollar retention",
+        "Break down capital allocation (engineering, GTM, compliance)",
+        "State the exact ARR and efficiency targets 18 months out",
+        "Keep tone collaborative rather than combative"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t35-spk-5",
+      "partLabel": "Startup Pitch 5 — Explaining a Strategic Pivot",
+      "prompt": "You spent 10 months building a consumer budgeting app before pivoting to B2B treasury automation for exporters. Explain this pivot to a skeptical prospective investor.",
+      "bulletPoints": [
+        "State objectively what the consumer data revealed (e.g., poor CAC/LTV)",
+        "Explain the customer discovery insight that triggered the B2B pivot",
+        "Highlight what technical IP carried over cleanly",
+        "Share early B2B design-partner validation"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 65
+    },
+    {
+      "id": "t35-spk-6",
+      "partLabel": "Investor Q&A 6 — Gross Margin & AI Inference Costs",
+      "prompt": "An investor notes that your AI copilot currently runs at 54% gross margin due to model inference costs. Walk through your path to 75%+ gross margin over the next four quarters.",
+      "bulletPoints": [
+        "Break down current COGS drivers clearly",
+        "Outline concrete technical levers (model routing, caching, distillation)",
+        "Explain pricing-tier alignment (usage caps or outcome-based pricing)",
+        "Give a realistic quarterly margin trajectory"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t35-spk-7",
+      "partLabel": "Startup Pitch 7 — Enterprise GTM & Sales Motion",
+      "prompt": "Explain how your startup transitions from founder-led sales ($400K ARR) to a repeatable sales motion ($2.5M ARR) without blowing up CAC payback.",
+      "bulletPoints": [
+        "Define your exact Ideal Customer Profile and buying committee",
+        "Explain when and how you hire your first two Account Executives",
+        "State your target quota-to-OTE ratio and ramp timeline",
+        "Identify the single biggest execution risk in the transition"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 65
+    },
+    {
+      "id": "t35-spk-8",
+      "partLabel": "Investor Q&A 8 — Runway Extension & Downside Plan",
+      "prompt": "A board member asks: 'If enterprise deals slip by two quarters and Series A markets tighten, how do you extend runway from 14 months to 24 months?'",
+      "bulletPoints": [
+        "State your current monthly net burn and cash balance assumptions",
+        "Outline tiered cost levers (hiring freeze, cloud optimization, marketing trim)",
+        "Identify revenue acceleration moves (annual prepay discounts)",
+        "Specify the exact trigger date for activating the contingency plan"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t35-spk-9",
+      "partLabel": "Investor Q&A 9 — Regulatory & Compliance Risk",
+      "prompt": "Your fintech or health-tech startup operates across two jurisdictions with evolving data-residency rules. Reassure an institutional investor that regulation is a moat, not a fatal flaw.",
+      "bulletPoints": [
+        "Acknowledge the exact regulatory requirements up front",
+        "Explain your architectural compliance (regional hosting, audit trails)",
+        "Mention external legal/compliance advisors or certifications underway",
+        "Show why compliance raises barriers for underfunded competitors"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t35-spk-10",
+      "partLabel": "Startup Pitch 10 — Pricing Model Redesign",
+      "prompt": "Present to your board why you are shifting from flat per-seat pricing to a hybrid platform-fee plus usage model.",
+      "bulletPoints": [
+        "Explain why per-seat pricing under-monetizes automation value",
+        "Detail the new packaging tiers and predictable base fee",
+        "Address how existing customers will be grandfathered or migrated",
+        "Project the expected lift in ACV and Net Dollar Retention"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 65
+    },
+    {
+      "id": "t35-spk-11",
+      "partLabel": "Investor Q&A 11 — Co-Founder Departure Framing",
+      "prompt": "During diligence, an investor asks why your original third co-founder left six months ago. Answer transparently, professionally, and cleanly.",
+      "bulletPoints": [
+        "Explain the misalignment on role or stage without personal attacks",
+        "Confirm clean cap-table resolution (vesting cliff / IP assignment signed)",
+        "Clarify who now owns their former responsibilities",
+        "Pivot back to current leadership cohesion and execution"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t35-spk-12",
+      "partLabel": "Startup Pitch 12 — Demo Day Closing Hook",
+      "prompt": "Deliver the final 45-second closing of a Demo Day pitch: synthesize your unfair team advantage, market timing, and the exact call to action for investors in the room.",
+      "bulletPoints": [
+        "Connect founder-market fit directly to the problem",
+        "Reinforce one unforgettable traction metric",
+        "State round size, lead status, and closing timeline",
+        "End with confident, unhurried vocal authority"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 50
+    }
+  ],
+  "writingPrompts": [
+    {
+      "id": "t35-wrt-1",
+      "partLabel": "Startup Writing 1 — Monthly Investor Update Email",
+      "prompt": "Write a concise monthly investor update email for a B2B SaaS startup that hit $1.4M ARR (+11% MoM) but missed its enterprise pipeline target due to a delayed SOC 2 audit. Include a clear TL;DR, KPI snapshot, one key win, one candid lowlight, and two specific investor asks.",
+      "contextText": "Target audience: Seed and Series A investors who skim updates in under 90 seconds. Prioritize scannable structure, exact figures, and zero fluff.",
+      "minWords": 150,
+      "recommendedMinutes": 15
+    },
+    {
+      "id": "t35-wrt-2",
+      "partLabel": "Startup Writing 2 — Executive Memo on Pricing Pivot",
+      "prompt": "Draft a one-page internal executive memo to your leadership team proposing a shift from a 30-day free trial to a paid 14-day guided pilot for enterprise prospects. Outline the diagnosis, expected impact on conversion and sales cycle, rollout timeline, and success metrics.",
+      "contextText": "Write in crisp executive memo format (Context, Recommendation, Risks & Mitigations, Next Steps).",
+      "minWords": 160,
+      "recommendedMinutes": 18
+    },
+    {
+      "id": "t35-wrt-3",
+      "partLabel": "Startup Writing 3 — Cold B2B Outreach to Enterprise Buyer",
+      "prompt": "Write a high-converting cold outbound email to the VP of Compliance at a mid-market European AI startup offering an automated provenance and audit-logging SDK. Keep it personalized, problem-led, free of hype, and ending with a low-friction CTA.",
+      "contextText": "Aim for 90–140 words of crisp, peer-level B2B copy with a compelling subject line.",
+      "minWords": 85,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t35-wrt-4",
+      "partLabel": "Startup Writing 4 — Board Risk Brief on Customer Concentration",
+      "prompt": "Compose a formal Board Risk Brief addressing the fact that your largest enterprise customer now represents 34% of total ARR and is up for renewal in five months. Detail the exposure, renewal mitigation plan, and pipeline diversification targets.",
+      "contextText": "Maintain calm, data-driven boardroom tone; separate confirmed renewal signals from open risks.",
+      "minWords": 160,
+      "recommendedMinutes": 18
+    },
+    {
+      "id": "t35-wrt-5",
+      "partLabel": "Startup Writing 5 — Post-Meeting Investor Follow-Up Email",
+      "prompt": "Write a follow-up email to a VC partner after a 45-minute Series A first meeting. Thank them briefly, answer two sharp diligence questions they raised (CAC payback trend and international expansion timing), and link cleanly to the data room.",
+      "contextText": "Keep tone sharp, confident, and respectful of the partner's time.",
+      "minWords": 130,
+      "recommendedMinutes": 12
+    },
+    {
+      "id": "t35-wrt-6",
+      "partLabel": "Startup Writing 6 — Executive Memo on Runway Extension",
+      "prompt": "Write a candid memo to your co-founders and VP of Finance outlining a plan to extend cash runway from 13 months to 21 months without sacrificing core engineering velocity. Specify exact trade-offs and quarterly review checkpoints.",
+      "contextText": "Use clear decision-memo structure with concrete levers rather than vague cost-cutting platitudes.",
+      "minWords": 160,
+      "recommendedMinutes": 18
+    },
+    {
+      "id": "t35-wrt-7",
+      "partLabel": "Startup Writing 7 — Cold B2B Design-Partner Invitation",
+      "prompt": "Draft a cold outreach message to the Head of Logistics at a regional cold-chain distributor inviting them to join a 6-week paid design-partner program for real-time temperature anomaly alerts. Emphasize mutual ROI and minimal IT lift.",
+      "contextText": "Include a clear subject line, concise proof of domain credibility, and a specific 15-minute call offer.",
+      "minWords": 90,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t35-wrt-8",
+      "partLabel": "Startup Writing 8 — Board Risk Brief on Security Incident",
+      "prompt": "Draft a concise Board Risk Brief after an automated scanner detected an exposed staging API key that was revoked within 12 minutes with zero production data access. Summarize timeline, root cause, customer communication decision, and permanent controls.",
+      "contextText": "Balance urgency and transparency without sensationalism; include concrete remediation owners and dates.",
+      "minWords": 150,
+      "recommendedMinutes": 15
+    }
+  ]
+}

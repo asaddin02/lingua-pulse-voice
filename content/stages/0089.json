@@ -1,0 +1,314 @@
+{
+  "stageId": 89,
+  "stageNumber": 89,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "What Were You Doing? Interrupted Actions",
+  "focusTag": "past_continuous_when",
+  "grammarFocus": "Past continuous + when + past simple",
+  "vocabTheme": "Phone calls, rainstorms, surprises",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past continuous + when + past simple",
+    "grammarSummary": "Use the past continuous (was/were + verb-ing) for the longer background action in progress, and use \"when + past simple\" for the shorter event that interrupted it.",
+    "grammarFormula": "Subject + was/were + verb-ing + when + subject + past simple",
+    "grammarExamples": [
+      "I was cooking soup when my sister called from Jakarta.",
+      "They were walking home when a sudden rainstorm started.",
+      "What were you doing when the lights went out?"
+    ],
+    "indonesianNote": "Pola ini mirip dengan \"sedang ... ketika ...\" dalam bahasa Indonesia. Aksi yang sedang berlangsung memakai \"was/were + verb-ing\", sedangkan kejadian mendadak setelah \"when\" memakai past simple.",
+    "vocab": [
+      {
+        "word": "rainstorm",
+        "pos": "noun",
+        "ipa": "/ˈreɪnstɔːrm/",
+        "meaningEn": "Heavy rain accompanied by strong wind",
+        "glossId": "badai hujan",
+        "example": "We were cycling by the lake when a rainstorm hit."
+      },
+      {
+        "word": "interrupt",
+        "pos": "verb",
+        "ipa": "/ˌɪntəˈrʌpt/",
+        "meaningEn": "To stop someone or an action midway",
+        "glossId": "menyela",
+        "example": "A delivery knock interrupted our study session."
+      },
+      {
+        "word": "power outage",
+        "pos": "noun",
+        "ipa": "/ˈpaʊər ˈaʊtɪdʒ/",
+        "meaningEn": "A temporary loss of electricity in an area",
+        "glossId": "pemadaman listrik",
+        "example": "I was saving my file when the power outage happened."
+      },
+      {
+        "word": "ring",
+        "pos": "verb",
+        "ipa": "/rɪŋ/",
+        "meaningEn": "To make a bell or phone sound (past: rang)",
+        "glossId": "berdering",
+        "example": "She was taking a shower when her phone rang."
+      },
+      {
+        "word": "suddenly",
+        "pos": "adverb",
+        "ipa": "/ˈsʌdənli/",
+        "meaningEn": "Quickly and without warning",
+        "glossId": "tiba-tiba",
+        "example": "The bus was climbing the hill when it suddenly stopped."
+      },
+      {
+        "word": "knock",
+        "pos": "verb",
+        "ipa": "/nɑːk/",
+        "meaningEn": "To tap on a door to get attention",
+        "glossId": "mengetuk",
+        "example": "I was reading in bed when someone knocked on the door."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s89-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe an interrupted phone call.",
+      "targetSentence": "I was cooking dinner when my phone rang.",
+      "wordTiles": [
+        "i",
+        "was",
+        "cooking",
+        "dinner",
+        "when",
+        "my",
+        "phone",
+        "rang",
+        "were",
+        "ringing"
+      ],
+      "hint": "Use \"was cooking\" for the ongoing action and \"rang\" for the interruption.",
+      "explanation": "Past continuous (was cooking) sets the scene; past simple (rang) interrupts it."
+    },
+    {
+      "id": "s89-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about getting caught in the rain.",
+      "targetSentence": "We were waiting outside when the rainstorm began.",
+      "wordTiles": [
+        "we",
+        "were",
+        "waiting",
+        "outside",
+        "when",
+        "the",
+        "rainstorm",
+        "began",
+        "was",
+        "begin"
+      ],
+      "hint": "Pair \"We\" with \"were waiting\".",
+      "explanation": "\"Were waiting\" is ongoing; \"began\" is the sudden event."
+    },
+    {
+      "id": "s89-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask about an interrupted moment.",
+      "targetSentence": "What were you reading when the lights went out?",
+      "wordTiles": [
+        "what",
+        "were",
+        "you",
+        "reading",
+        "when",
+        "the",
+        "lights",
+        "went",
+        "out",
+        "was",
+        "go"
+      ],
+      "hint": "Start with \"What were you reading\".",
+      "explanation": "Past continuous questions invert \"were\" before the subject."
+    },
+    {
+      "id": "s89-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"She ___ an email when the power outage hit our street.\"",
+      "targetSentence": "She was writing an email when the power outage hit our street.",
+      "options": [
+        "wrote",
+        "were writing",
+        "was writing",
+        "is writing"
+      ],
+      "correctOption": "was writing",
+      "explanation": "Use singular \"was writing\" for the background action in progress."
+    },
+    {
+      "id": "s89-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"They were having breakfast when the courier ___ on the gate.\"",
+      "targetSentence": "They were having breakfast when the courier knocked on the gate.",
+      "options": [
+        "knocked",
+        "knocking",
+        "knocks",
+        "was knocking"
+      ],
+      "correctOption": "knocked",
+      "explanation": "The short interrupting action after \"when\" uses past simple (knocked)."
+    },
+    {
+      "id": "s89-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the verb tense error.",
+      "flawedSentence": "I were walking to the station when I saw my old neighbor.",
+      "targetSentence": "I was walking to the station when I saw my old neighbor.",
+      "options": [
+        "I was walk to the station when I saw my old neighbor.",
+        "I was walking to the station when I saw my old neighbor.",
+        "I were walking to the station when I saw my old neighbor.",
+        "I was walking to the station when I seeing my old neighbor."
+      ],
+      "correctOption": "I was walking to the station when I saw my old neighbor.",
+      "explanation": "\"I\" always takes \"was\", never \"were\", in past continuous."
+    },
+    {
+      "id": "s89-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "He was washing dishes when his friend surprised him.",
+      "hint": "Listen for \"was washing\" and \"surprised\".",
+      "explanation": "Ongoing action (was washing) interrupted by past simple (surprised)."
+    },
+    {
+      "id": "s89-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this interrupted-action sentence aloud smoothly.",
+      "targetSentence": "We were boarding the ferry when the whistle suddenly blew.",
+      "phoneticTip": "Keep \"were\" weak (/wər/) and stress \"BOARD-ing\" and \"SUD-den-ly\".",
+      "explanation": "Natural rhythm puts weight on the -ing verb and the sudden event."
+    },
+    {
+      "id": "s89-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sedang belajar ketika ibu saya menelepon.",
+      "prompt": "Translate into English: \"Saya sedang belajar ketika ibu saya menelepon.\"",
+      "targetSentence": "I was studying when my mother called.",
+      "options": [
+        "I studied when my mother was calling.",
+        "I was studying when my mother called.",
+        "I am studying when my mother called.",
+        "I were studying when my mother calls."
+      ],
+      "correctOption": "I was studying when my mother called.",
+      "explanation": "\"Sedang belajar\" (past) = was studying; \"ketika ... menelepon\" = when ... called."
+    },
+    {
+      "id": "s89-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"They were watching a movie when the power went out.\"",
+      "targetSentence": "Mereka sedang menonton film ketika listrik padam.",
+      "options": [
+        "Mereka mendengarkan radio ketika telepon berdering.",
+        "Kami akan menonton film setelah hujan berhenti.",
+        "Mereka sedang menonton film ketika listrik padam.",
+        "Mereka selesai menonton film sebelum listrik menyala."
+      ],
+      "correctOption": "Mereka sedang menonton film ketika listrik padam.",
+      "explanation": "\"Were watching\" = sedang menonton; \"the power went out\" = listrik padam."
+    },
+    {
+      "id": "s89-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English word with its Indonesian meaning.",
+      "targetSentence": "Matched four interrupted-action words.",
+      "pairs": [
+        {
+          "left": "rainstorm",
+          "right": "badai hujan"
+        },
+        {
+          "left": "power outage",
+          "right": "pemadaman listrik"
+        },
+        {
+          "left": "suddenly",
+          "right": "tiba-tiba"
+        },
+        {
+          "left": "knock",
+          "right": "mengetuk"
+        }
+      ],
+      "explanation": "Helpful vocabulary for describing unexpected interruptions."
+    },
+    {
+      "id": "s89-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short phone follow-up in order.",
+      "targetSentence": "Maya: Sorry I missed your call—I was driving when you rang! Kevin: No worries, I was just checking if you reached the hotel. Maya: I did, right before the rainstorm started.",
+      "dialogueLines": [
+        {
+          "speaker": "Kevin",
+          "text": "No worries, I was just checking if you reached the hotel."
+        },
+        {
+          "speaker": "Maya",
+          "text": "I did, right before the rainstorm started."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Sorry I missed your call—I was driving when you rang!"
+        }
+      ],
+      "correctOrder": [
+        "Maya: Sorry I missed your call—I was driving when you rang!",
+        "Kevin: No worries, I was just checking if you reached the hotel.",
+        "Maya: I did, right before the rainstorm started."
+      ],
+      "explanation": "Apologize with past continuous -> explain reason for calling -> confirm safe arrival."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s89-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 88,
+      "prompt": "[Review from Stage 88] Complete: \"Where ___ you pick up those fresh pastries?\"",
+      "targetSentence": "Where did you pick up those fresh pastries?",
+      "options": [
+        "were",
+        "do",
+        "are",
+        "did"
+      ],
+      "correctOption": "did",
+      "explanation": "Reviews past simple WH-questions with \"did you\" from Stage 88."
+    },
+    {
+      "id": "s89-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 86,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami pindah ke kota ini lima tahun yang lalu.",
+      "prompt": "[Review from Stage 86] Translate: \"Kami pindah ke kota ini lima tahun yang lalu.\"",
+      "targetSentence": "We moved to this city five years ago.",
+      "options": [
+        "We moved to this city five years ago.",
+        "We move to this city five years before.",
+        "We moved to this city last five years.",
+        "We visited this city five months ago."
+      ],
+      "correctOption": "We moved to this city five years ago.",
+      "explanation": "Reviews \"ago\" time markers from Stage 86."
+    }
+  ],
+  "contentStatus": "authored"
+}

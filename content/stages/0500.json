@@ -1,0 +1,190 @@
+{
+  "stageId": 500,
+  "stageNumber": 500,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Stage 500 Grand Finale: C2 Mastery Roundtable",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Complete C2 mastery across all registers",
+  "vocabTheme": "Global leadership, culture, wit, native flow",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Complete C2 mastery across all registers",
+    "grammarSummary": "Welcome to Stage 500—the capstone roundtable. Across five high-stakes exchanges spanning diplomacy, ethics, innovation, culture, and legacy, shift seamlessly between formal concession (\"Notwithstanding...\"), dry wit (\"hardly\", \"not entirely convinced\"), idiomatic warmth, and decisive rhetorical grace.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding our fierce disagreements on method, we share an unwavering duty to the next generation.",
+      "Be that as it may, I'm not entirely convinced speed alone ever substitutes for wisdom.",
+      "Suffice it to say, true fluency is hardly about sounding complicated—it is about making every word count."
+    ],
+    "indonesianNote": "Selamat datang di Stage 500—puncak perjalanan LinguaPulse! Di meja bundar global ini, kamu memadukan seluruh keterampilan C2+: berpindah register secara luwes antara diplomasi formal, humor cerdas yang halus, idiom alami, dan keteduhan retorika kepemimpinan.",
+    "vocab": [
+      {
+        "word": "equanimity",
+        "pos": "noun",
+        "ipa": "/ˌiːkwəˈnɪmɪti/",
+        "meaningEn": "Calm mental composure and evenness of temper under intense pressure",
+        "glossId": "ketenangan batin di bawah tekanan",
+        "example": "She met the panel's sharpest challenge with disarming equanimity."
+      },
+      {
+        "word": "cosmopolitan",
+        "pos": "adjective",
+        "ipa": "/ˌkɒzməˈpɒlɪtən/",
+        "meaningEn": "At ease across diverse global cultures, perspectives, and registers",
+        "glossId": "berwawasan lintas budaya global",
+        "example": "His cosmopolitan fluency bridged boardrooms from Jakarta to Zurich effortlessly."
+      },
+      {
+        "word": "gravitas",
+        "pos": "noun",
+        "ipa": "/ˈɡrævɪtæs/",
+        "meaningEn": "Quiet dignity, substance, and seriousness that commands respect",
+        "glossId": "wibawa yang tenang dan berbobot",
+        "example": "She didn't raise her voice once, yet her gravitas anchored the entire summit."
+      },
+      {
+        "word": "rapprochement",
+        "pos": "noun",
+        "ipa": "/ˌræprɒʃˈmɒ̃/",
+        "meaningEn": "A thoughtful restoration of cordial dialogue between rival sides",
+        "glossId": "pemulihan hubungan baik yang hangat",
+        "example": "One witty concession opened the door to genuine diplomatic rapprochement."
+      },
+      {
+        "word": "articulacy",
+        "pos": "noun",
+        "ipa": "/ɑːrˈtɪkjʊləsi/",
+        "meaningEn": "Effortless mastery in expressing complex thought clearly and gracefully",
+        "glossId": "kefasihan mengungkapkan gagasan kompleks",
+        "example": "True articulacy unites precision of mind with warmth of human connection."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s500-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are seated at the Global Futures Roundtable in Geneva alongside diplomats, founders, and cultural thinkers. The chair opens with a pointed provocation on AI governance.",
+      "npcLine": "Some delegates argue global AI standards will always lag too far behind innovation to matter—what's your take?",
+      "prompt": "Open with cosmopolitan gravitas and a crisp C2 concession.",
+      "targetSentence": "Notwithstanding the breakneck pace of research, cutting corners on shared guardrails rarely pans out for anyone.",
+      "options": [
+        "Given the pace of current breakthroughs, the international community should enforce a multi-year research moratorium until treaties finalize.",
+        "Because statutory frameworks inevitably trail frontier engineering by years, multilateral governance efforts rarely justify the diplomatic overhead.",
+        "Notwithstanding the breakneck pace of research, cutting corners on shared guardrails rarely pans out for anyone.",
+        "In my view, thoughtful regulations are beneficial while technology evolves quickly, so stakeholders should weigh both considerations carefully."
+      ],
+      "correctOption": "Notwithstanding the breakneck pace of research, cutting corners on shared guardrails rarely pans out for anyone.",
+      "explanation": "Balances realism and principle with formal \"Notwithstanding\" and idiomatic \"cutting corners\" / \"pans out\"."
+    },
+    {
+      "id": "s500-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A tech founder laughs and insists that market competition alone will self-correct every ethical blind spot.",
+      "npcLine": "Come on—won't fierce market competition naturally weed out irresponsible actors faster than treaties?",
+      "prompt": "Counter with dry executive wit and understated C2 skepticism.",
+      "targetSentence": "Be that as it may, I'm not entirely convinced consumers enjoy discovering safety flaws through trial and error.",
+      "options": [
+        "Over time, transparent market competition consistently disciplines irresponsible providers far more efficiently than slow international treaties.",
+        "Venture-backed founders are structurally incentivized to prioritize quarterly valuation growth over long-term public safety considerations.",
+        "I must respectfully disagree with that market-driven premise based on several well-documented economic failures in regulatory history.",
+        "Be that as it may, I'm not entirely convinced consumers enjoy discovering safety flaws through trial and error."
+      ],
+      "correctOption": "Be that as it may, I'm not entirely convinced consumers enjoy discovering safety flaws through trial and error.",
+      "explanation": "Disarms a combative claim with polite litotes and memorable, humane irony."
+    },
+    {
+      "id": "s500-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A cultural historian shifts the conversation to whether global English erases local identity.",
+      "npcLine": "Doesn't mastering global English inevitably flatten the distinct voice of your home culture?",
+      "prompt": "Respond with warmth, inverted concession, and cultural confidence.",
+      "targetSentence": "Try as purists might to pit languages against each other, true articulacy amplifies our roots rather than erasing them.",
+      "options": [
+        "Try as purists might to pit languages against each other, true articulacy amplifies our roots rather than erasing them.",
+        "Operating constantly in global English does gradually erode subtle idioms from one's native tongue, making some cultural flattening unavoidable.",
+        "Fluency in a second language is genuinely rewarding and equips international professionals to collaborate smoothly across diverse borders.",
+        "In an interconnected global economy, regional linguistic distinctions naturally recede as professionals converge on a single shared working standard."
+      ],
+      "correctOption": "Try as purists might to pit languages against each other, true articulacy amplifies our roots rather than erasing them.",
+      "explanation": "Uses fronted \"Try as [subject] might\" to deliver a poised, deeply personal cultural synthesis."
+    },
+    {
+      "id": "s500-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Tensions briefly flare between two delegates over climate financing; the chair turns to you to bridge the impasse.",
+      "npcLine": "We're deadlocked between wealthy donors and developing nations—how do you even spark rapprochement here?",
+      "prompt": "Model diplomatic equanimity with a compact C2 reframing.",
+      "targetSentence": "Suffice it to say, we can hardly solve a shared atmospheric crisis while negotiating as though we live on separate planets.",
+      "options": [
+        "Both blocs are entrenched in repetitive talking points right now and need to show far greater maturity before substantive talks resume.",
+        "Suffice it to say, we can hardly solve a shared atmospheric crisis while negotiating as though we live on separate planets.",
+        "Multilateral climate financing is inherently complex because donor nations and developing economies operate under very different fiscal constraints.",
+        "Given how wide the fiscal gap remains today, the most realistic option is adjourning climate finance discussions until next year's summit."
+      ],
+      "correctOption": "Suffice it to say, we can hardly solve a shared atmospheric crisis while negotiating as though we live on separate planets.",
+      "explanation": "Pairs \"Suffice it to say\" and \"hardly\" with a vivid unifying image that resets the room."
+    },
+    {
+      "id": "s500-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "For the final round, the moderator asks what your own journey from first words to C2+ fluency has taught you about leadership.",
+      "npcLine": "Before we close Stage 500—what is the single lesson this journey to mastery leaves you with?",
+      "prompt": "Deliver a resonant, understated grand-finale reflection.",
+      "targetSentence": "Every worthwhile craft starts as a baptism by fire, albeit one that rewards patient stewardship with lifelong equanimity.",
+      "options": [
+        "Working steadily through five hundred structured stages has been an impressive exercise in consistency and long-term study habits.",
+        "Reaching advanced fluency depends heavily on disciplined vocabulary memorization and systematically drilling obscure idiomatic expressions.",
+        "Once a speaker achieves C2 mastery, the learning curve largely plateaus and the focus shifts purely to maintaining existing polish.",
+        "Every worthwhile craft starts as a baptism by fire, albeit one that rewards patient stewardship with lifelong equanimity."
+      ],
+      "correctOption": "Every worthwhile craft starts as a baptism by fire, albeit one that rewards patient stewardship with lifelong equanimity.",
+      "explanation": "Weaves idiom (\"baptism by fire\"), compact \"albeit\", and capstone vocabulary into a memorable finale."
+    },
+    {
+      "id": "s500-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final Stage 500 toast aloud to close the LinguaPulse C2+ Mastery Roundtable.",
+      "targetSentence": "Here's to speaking with gravitas, listening with equanimity, and carrying our voice across every border with grace.",
+      "phoneticTip": "Pause briefly after \"gravitas\" and \"equanimity\", letting \"grace\" land warmly on a confident downward cadence.",
+      "explanation": "Celebrates full C2+ vocal command—poised, rhythmic, and unmistakably yours."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s500-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 499,
+      "prompt": "[Review from Stage 499] Complete the capstone principle: \"Quiet ___ leaves an institution stronger for the next generation.\"",
+      "targetSentence": "Quiet stewardship leaves an institution stronger for the next generation.",
+      "options": [
+        "solecism",
+        "stewardship",
+        "verbiage",
+        "soundbite"
+      ],
+      "correctOption": "stewardship",
+      "explanation": "\"Stewardship\" denotes responsible, long-term care of a shared legacy."
+    },
+    {
+      "id": "s500-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 496,
+      "prompt": "[Review from Stage 496] Complete the roundtable reflection: \"You can ___ without ever raising your voice.\"",
+      "targetSentence": "You can hold the floor without ever raising your voice.",
+      "options": [
+        "cut corners",
+        "pan out",
+        "hold the floor",
+        "misspeak"
+      ],
+      "correctOption": "hold the floor",
+      "explanation": "\"Hold the floor\" means commanding attention and retaining your speaking turn smoothly."
+    }
+  ],
+  "contentStatus": "authored"
+}

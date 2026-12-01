@@ -1,0 +1,318 @@
+{
+  "stageId": 167,
+  "stageNumber": 167,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Agreeing & Disagreeing Tactfully",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Softeners (\"I see your point, however...\")",
+  "vocabTheme": "Debates, perspectives, compromise",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Diplomatic Softeners in Disagreement",
+    "grammarSummary": "Acknowledge the other speaker's view first with phrases like \"I see your point\" or \"That's fair\", then introduce your counterpoint using \"however\", \"but\", or \"though\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I see your point, but our timeline might not cover extra testing.",
+      "That is a fair perspective; however, smaller branches have tighter budgets.",
+      "I understand what you mean, and maybe we can find a middle ground."
+    ],
+    "indonesianNote": "Dalam diskusi bahasa Inggris, menolak langsung dengan \"You are wrong\" terdengar kasar. Awali dengan pengakuan seperti \"I see your point\" atau \"That makes sense\" sebelum masuk ke \"but\" atau \"however\" agar tetap diplomatis.",
+    "vocab": [
+      {
+        "word": "perspective",
+        "pos": "noun",
+        "ipa": "/pərˈspɛktɪv/",
+        "meaningEn": "A particular way of viewing or judging an issue",
+        "glossId": "sudut pandang",
+        "example": "Hearing a customer's perspective changed how we designed the checkout."
+      },
+      {
+        "word": "compromise",
+        "pos": "noun",
+        "ipa": "/ˈkɑːmprəmaɪz/",
+        "meaningEn": "An agreement where each side gives up something",
+        "glossId": "kompromi",
+        "example": "Both departments reached a fair compromise on the launch date."
+      },
+      {
+        "word": "tactful",
+        "pos": "adjective",
+        "ipa": "/ˈtæktfəl/",
+        "meaningEn": "Careful not to offend others when giving criticism",
+        "glossId": "bijaksana dan sopan",
+        "example": "She offered a tactful reply even though she disagreed strongly."
+      },
+      {
+        "word": "counterpoint",
+        "pos": "noun",
+        "ipa": "/ˈkaʊntərpɔɪnt/",
+        "meaningEn": "An opposing argument raised during a discussion",
+        "glossId": "argumen tandingan",
+        "example": "His counterpoint about maintenance costs made everyone pause."
+      },
+      {
+        "word": "middle ground",
+        "pos": "noun",
+        "ipa": "/ˈmɪdəl ɡraʊnd/",
+        "meaningEn": "A balanced position between two opposing views",
+        "glossId": "jalan tengah",
+        "example": "Let's look for a middle ground that respects both teams."
+      },
+      {
+        "word": "acknowledge",
+        "pos": "verb",
+        "ipa": "/əkˈnɑːlɪdʒ/",
+        "meaningEn": "To admit or recognize the truth of someone's point",
+        "glossId": "mengakui",
+        "example": "Good negotiators acknowledge concerns before suggesting another plan."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s167-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to disagree politely during a team debate.",
+      "targetSentence": "I see your point, but that option exceeds our budget.",
+      "wordTiles": [
+        "i",
+        "see",
+        "your",
+        "point",
+        "but",
+        "that",
+        "option",
+        "exceeds",
+        "our",
+        "budget",
+        "wrong",
+        "never"
+      ],
+      "hint": "Start by validating their idea with \"I see your point\".",
+      "explanation": "Validating first softens the contrast introduced by \"but\"."
+    },
+    {
+      "id": "s167-ex02",
+      "type": "word_bank",
+      "prompt": "Build a tactful response proposing a compromise.",
+      "targetSentence": "I understand your concern, so let us test a smaller pilot.",
+      "wordTiles": [
+        "i",
+        "understand",
+        "your",
+        "concern",
+        "so",
+        "let",
+        "us",
+        "test",
+        "a",
+        "smaller",
+        "pilot",
+        "because",
+        "testing"
+      ],
+      "hint": "Connect the acknowledgment and proposal with \"so\".",
+      "explanation": "\"I understand your concern\" signals empathy before offering a practical compromise."
+    },
+    {
+      "id": "s167-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to express partial agreement politely.",
+      "targetSentence": "That sounds reasonable, and I agree with most of it.",
+      "wordTiles": [
+        "that",
+        "sounds",
+        "reasonable",
+        "and",
+        "i",
+        "agree",
+        "with",
+        "most",
+        "of",
+        "it",
+        "them",
+        "sound"
+      ],
+      "hint": "Start with \"That sounds reasonable\".",
+      "explanation": "Partial agreement keeps discussions collaborative rather than defensive."
+    },
+    {
+      "id": "s167-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the polite disagreement: \"I respect your perspective; ___, we lack enough staff this month.\"",
+      "targetSentence": "I respect your perspective; however, we lack enough staff this month.",
+      "options": [
+        "besides",
+        "however",
+        "therefore",
+        "because"
+      ],
+      "correctOption": "however",
+      "explanation": "\"However\" introduces a formal, polite contrast after a semicolon."
+    },
+    {
+      "id": "s167-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the diplomatic opener: \"___ what you mean, but younger users prefer shorter guides.\"",
+      "targetSentence": "I see what you mean, but younger users prefer shorter guides.",
+      "options": [
+        "I see",
+        "I reject",
+        "I refuse",
+        "I deny"
+      ],
+      "correctOption": "I see",
+      "explanation": "\"I see what you mean\" acknowledges understanding without sounding confrontational."
+    },
+    {
+      "id": "s167-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that corrects the connector punctuation and structure.",
+      "flawedSentence": "I agree partly, however I think we need clearer data.",
+      "targetSentence": "I agree partly, but I think we need clearer data.",
+      "options": [
+        "I agree partly, because however we need clearer data.",
+        "I agree partly, however we needing clearer data.",
+        "I agree partly, but I think we need clearer data.",
+        "I am agree partly, but I think we need clearer data."
+      ],
+      "correctOption": "I agree partly, but I think we need clearer data.",
+      "explanation": "Use coordinating conjunction \"but\" after a comma, and never say \"I am agree\"."
+    },
+    {
+      "id": "s167-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this polite way to raise a counterpoint.",
+      "targetSentence": "That is a valid point, but let us weigh the risks too.",
+      "hint": "Listen for \"valid point\" and \"weigh the risks\".",
+      "explanation": "Acknowledging validity before mentioning risks keeps meetings productive."
+    },
+    {
+      "id": "s167-ex08",
+      "type": "speak_phrase",
+      "prompt": "Speak this diplomatic suggestion aloud in a calm, respectful tone.",
+      "targetSentence": "I hear where you are coming from, and I suggest a middle ground.",
+      "phoneticTip": "Keep your voice warm on \"coming from\" and stress \"middle ground\".",
+      "explanation": "\"I hear where you are coming from\" shows genuine listening in a debate."
+    },
+    {
+      "id": "s167-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya memahami maksudmu, tetapi jadwal itu terlalu ketat untuk kami.",
+      "prompt": "Translate into English: \"Saya memahami maksudmu, tetapi jadwal itu terlalu ketat untuk kami.\"",
+      "targetSentence": "I understand what you mean, but that schedule is too tight for us.",
+      "options": [
+        "I am understanding you, so that schedule is very loose for us.",
+        "I disagree with your words, because we have extra free days.",
+        "You are mistaken completely, and our schedule stays wide open.",
+        "I understand what you mean, but that schedule is too tight for us."
+      ],
+      "correctOption": "I understand what you mean, but that schedule is too tight for us.",
+      "explanation": "\"Saya memahami maksudmu\" maps directly to \"I understand what you mean\"."
+    },
+    {
+      "id": "s167-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Let us find a fair compromise that works for both sides.\"",
+      "targetSentence": "Mari kita cari kompromi yang adil bagi kedua belah pihak.",
+      "options": [
+        "Sebaiknya satu pihak saja yang menentukan hasil rapat ini.",
+        "Mari kita hentikan perdebatan karena semua pihak sudah setuju.",
+        "Kita tidak perlu mendengarkan sudut pandang anggota tim lain.",
+        "Mari kita cari kompromi yang adil bagi kedua belah pihak."
+      ],
+      "correctOption": "Mari kita cari kompromi yang adil bagi kedua belah pihak.",
+      "explanation": "\"Both sides\" is naturally rendered as \"kedua belah pihak\" in Indonesian."
+    },
+    {
+      "id": "s167-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each debate expression with its Indonesian meaning.",
+      "targetSentence": "Matched four debate and compromise terms.",
+      "pairs": [
+        {
+          "left": "perspective",
+          "right": "sudut pandang"
+        },
+        {
+          "left": "compromise",
+          "right": "kompromi"
+        },
+        {
+          "left": "middle ground",
+          "right": "jalan tengah"
+        },
+        {
+          "left": "acknowledge",
+          "right": "mengakui"
+        }
+      ],
+      "explanation": "Key vocabulary for respectful disagreement and negotiation."
+    },
+    {
+      "id": "s167-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this design review exchange into a tactful discussion.",
+      "targetSentence": "Dina: Should we move the launch up by two weeks? Arif: I see your point, but rushing could cause avoidable bugs. Dina: Fair enough, so let us keep one week for testing.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "Fair enough, so let us keep one week for testing."
+        },
+        {
+          "speaker": "Arif",
+          "text": "I see your point, but rushing could cause avoidable bugs."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Should we move the launch up by two weeks?"
+        }
+      ],
+      "correctOrder": [
+        "Dina: Should we move the launch up by two weeks?",
+        "Arif: I see your point, but rushing could cause avoidable bugs.",
+        "Dina: Fair enough, so let us keep one week for testing."
+      ],
+      "explanation": "Proposal -> tactful counterpoint -> compromise agreement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s167-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 166,
+      "prompt": "[Review from Stage 166] Complete the gerund subject: \"___ remotely saves hours of travel each week.\"",
+      "targetSentence": "Working remotely saves hours of travel each week.",
+      "options": [
+        "Working",
+        "Worked",
+        "Works",
+        "Work"
+      ],
+      "correctOption": "Working",
+      "explanation": "Reviews Stage 166: use a gerund (-ing) as the subject of a sentence."
+    },
+    {
+      "id": "s167-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 159,
+      "prompt": "[Review from Stage 159] Choose the best modal for polite advice: \"We ___ prepare a backup plan before Friday.\"",
+      "targetSentence": "We should prepare a backup plan before Friday.",
+      "options": [
+        "mustn't",
+        "didn't",
+        "should",
+        "couldn't"
+      ],
+      "correctOption": "should",
+      "explanation": "Reviews Stage 159: \"should\" gives practical, constructive advice."
+    }
+  ],
+  "contentStatus": "authored"
+}

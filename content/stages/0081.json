@@ -1,0 +1,312 @@
+{
+  "stageId": 81,
+  "stageNumber": 81,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Talking About Yesterday",
+  "focusTag": "past_simple",
+  "grammarFocus": "Past simple of \"to be\" (was/were)",
+  "vocabTheme": "Yesterday, last night, busy, quiet",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past simple of \"to be\" (was/were)",
+    "grammarSummary": "Use \"was\" with I, he, she, and it, and use \"were\" with you, we, and they to describe places, feelings, and situations in the past.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "Yesterday afternoon was surprisingly quiet at the market.",
+      "My cousins were thrilled about the street concert last night.",
+      "Were you tired after your late shift?"
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia kita cukup menambahkan kata \"kemarin\" atau \"tadi malam\" tanpa mengubah kata kerja. Dalam bahasa Inggris, \"am/is\" berubah menjadi \"was\", dan \"are\" berubah menjadi \"were\" untuk waktu lampau.",
+    "vocab": [
+      {
+        "word": "yesterday",
+        "pos": "adverb",
+        "ipa": "/ˈjɛstərdeɪ/",
+        "meaningEn": "On the day before today",
+        "glossId": "kemarin",
+        "example": "The train station was crowded yesterday morning."
+      },
+      {
+        "word": "last night",
+        "pos": "phrase",
+        "ipa": "/læst naɪt/",
+        "meaningEn": "During the evening or night before today",
+        "glossId": "tadi malam",
+        "example": "Our street was peaceful last night after the rain."
+      },
+      {
+        "word": "busy",
+        "pos": "adjective",
+        "ipa": "/ˈbɪzi/",
+        "meaningEn": "Full of activity or people",
+        "glossId": "sibuk",
+        "example": "The bakery downtown was very busy on Sunday."
+      },
+      {
+        "word": "quiet",
+        "pos": "adjective",
+        "ipa": "/ˈkwaɪət/",
+        "meaningEn": "Making very little noise; calm and peaceful",
+        "glossId": "tenang",
+        "example": "The library reading room was quiet all afternoon."
+      },
+      {
+        "word": "exhausted",
+        "pos": "adjective",
+        "ipa": "/ɪɡˈzɔːstɪd/",
+        "meaningEn": "Feeling extremely tired with no energy left",
+        "glossId": "sangat lelah",
+        "example": "Both nurses were exhausted after their twelve-hour shift."
+      },
+      {
+        "word": "crowded",
+        "pos": "adjective",
+        "ipa": "/ˈkraʊdɪd/",
+        "meaningEn": "Packed with too many people in one space",
+        "glossId": "ramai sekali",
+        "example": "The evening ferry was crowded with returning commuters."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s81-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your schedule yesterday.",
+      "targetSentence": "Yesterday was a very busy day at work.",
+      "wordTiles": [
+        "yesterday",
+        "was",
+        "a",
+        "very",
+        "busy",
+        "day",
+        "at",
+        "work",
+        "were",
+        "tomorrow"
+      ],
+      "hint": "Use \"was\" with singular subjects like \"yesterday\".",
+      "explanation": "\"Yesterday\" is singular, so it takes \"was\" instead of \"were\"."
+    },
+    {
+      "id": "s81-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about where your friends were last night.",
+      "targetSentence": "My friends were at the night market last night.",
+      "wordTiles": [
+        "my",
+        "friends",
+        "were",
+        "at",
+        "the",
+        "night",
+        "market",
+        "last",
+        "night",
+        "was",
+        "are"
+      ],
+      "hint": "Plural subjects take \"were\".",
+      "explanation": "\"My friends\" is plural, so pair it with \"were\"."
+    },
+    {
+      "id": "s81-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about a cafe.",
+      "targetSentence": "Was the corner cafe quiet this morning?",
+      "wordTiles": [
+        "was",
+        "the",
+        "corner",
+        "cafe",
+        "quiet",
+        "this",
+        "morning",
+        "were",
+        "did"
+      ],
+      "hint": "Start a yes/no question with \"Was\".",
+      "explanation": "Invert \"was\" before the singular subject \"the corner cafe\" to form a question."
+    },
+    {
+      "id": "s81-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"The downtown streets ___ completely empty after midnight.\"",
+      "targetSentence": "The downtown streets were completely empty after midnight.",
+      "options": [
+        "is",
+        "were",
+        "was",
+        "be"
+      ],
+      "correctOption": "were",
+      "explanation": "\"The downtown streets\" is plural, so use \"were\"."
+    },
+    {
+      "id": "s81-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the negative statement: \"I ___ at home yesterday because my car broke down.\"",
+      "targetSentence": "I wasn't at home yesterday because my car broke down.",
+      "options": [
+        "isn't",
+        "wasn't",
+        "didn't",
+        "weren't"
+      ],
+      "correctOption": "wasn't",
+      "explanation": "With \"I\", the negative past form of \"to be\" is \"wasn't\"."
+    },
+    {
+      "id": "s81-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that corrects the past tense verb.",
+      "flawedSentence": "Both buses was late during the storm yesterday.",
+      "targetSentence": "Both buses were late during the storm yesterday.",
+      "options": [
+        "Both buses did late during the storm yesterday.",
+        "Both buses was lately during the storm yesterday.",
+        "Both buses were late during the storm yesterday.",
+        "Both buses is late during the storm yesterday."
+      ],
+      "correctOption": "Both buses were late during the storm yesterday.",
+      "explanation": "\"Both buses\" is plural and requires \"were\"."
+    },
+    {
+      "id": "s81-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "Were you exhausted after the long flight?",
+      "hint": "Listen for \"Were you\" at the beginning.",
+      "explanation": "Questions with \"you\" in the past simple of \"to be\" start with \"Were you\"."
+    },
+    {
+      "id": "s81-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with natural past-tense rhythm.",
+      "targetSentence": "Our neighborhood was unusually quiet last night.",
+      "phoneticTip": "Keep \"was\" light (/wəz/) and stress \"quiet\" and \"last night\".",
+      "explanation": "Unstressed \"was\" sounds smooth and natural in everyday speech."
+    },
+    {
+      "id": "s81-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kemarin kantor kami sangat sibuk sampai sore.",
+      "prompt": "Translate into English: \"Kemarin kantor kami sangat sibuk sampai sore.\"",
+      "targetSentence": "Yesterday our office was very busy until the afternoon.",
+      "options": [
+        "Yesterday our office were very busy until the afternoon.",
+        "Yesterday our office is very quiet until the afternoon.",
+        "Tomorrow our office was very busy until the evening.",
+        "Yesterday our office was very busy until the afternoon."
+      ],
+      "correctOption": "Yesterday our office was very busy until the afternoon.",
+      "explanation": "\"Kantor kami\" is singular (our office), so it takes \"was\"."
+    },
+    {
+      "id": "s81-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"They weren't happy with the noisy hotel room.\"",
+      "targetSentence": "Mereka tidak senang dengan kamar hotel yang berisik itu.",
+      "options": [
+        "Mereka tidak senang dengan kamar hotel yang berisik itu.",
+        "Dia belum pulang dari kamar hotel tadi malam.",
+        "Mereka sangat senang dengan kamar hotel yang tenang itu.",
+        "Kami tidak tidur di kamar hotel yang besar itu."
+      ],
+      "correctOption": "Mereka tidak senang dengan kamar hotel yang berisik itu.",
+      "explanation": "\"They weren't happy\" translates naturally as \"Mereka tidak senang\"."
+    },
+    {
+      "id": "s81-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English word about yesterday with its Indonesian meaning.",
+      "targetSentence": "Matched four time and state words.",
+      "pairs": [
+        {
+          "left": "yesterday",
+          "right": "kemarin"
+        },
+        {
+          "left": "last night",
+          "right": "tadi malam"
+        },
+        {
+          "left": "quiet",
+          "right": "tenang"
+        },
+        {
+          "left": "exhausted",
+          "right": "sangat lelah"
+        }
+      ],
+      "explanation": "Core vocabulary for describing past days and states."
+    },
+    {
+      "id": "s81-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this morning check-in between two coworkers in order.",
+      "targetSentence": "Sari: How was the client dinner last night? Anton: It was lively, though the restaurant was crowded. Sari: Glad to hear you were back before midnight.",
+      "dialogueLines": [
+        {
+          "speaker": "Anton",
+          "text": "It was lively, though the restaurant was crowded."
+        },
+        {
+          "speaker": "Sari",
+          "text": "Glad to hear you were back before midnight."
+        },
+        {
+          "speaker": "Sari",
+          "text": "How was the client dinner last night?"
+        }
+      ],
+      "correctOrder": [
+        "Sari: How was the client dinner last night?",
+        "Anton: It was lively, though the restaurant was crowded.",
+        "Sari: Glad to hear you were back before midnight."
+      ],
+      "explanation": "Ask about the event, describe how it was, then respond warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s81-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 75,
+      "prompt": "[Review from Stage 75] Complete the question: \"How long ___ you planning to stay in Bali?\"",
+      "targetSentence": "How long are you planning to stay in Bali?",
+      "options": [
+        "are",
+        "am",
+        "do",
+        "is"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews present continuous questions with \"you\"."
+    },
+    {
+      "id": "s81-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 76,
+      "prompt": "[Review from Stage 76] Choose the sentence with the right conjunction.",
+      "flawedSentence": "I brought my umbrella because it was sunny all day.",
+      "targetSentence": "I brought my umbrella because the sky looked dark.",
+      "options": [
+        "I brought my umbrella but the sky looked dark.",
+        "I brought my umbrella or the sky looked dark.",
+        "I brought my umbrella so the sky looked dark.",
+        "I brought my umbrella because the sky looked dark."
+      ],
+      "correctOption": "I brought my umbrella because the sky looked dark.",
+      "explanation": "Reviews using \"because\" to introduce a clear reason."
+    }
+  ],
+  "contentStatus": "authored"
+}

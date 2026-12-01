@@ -1,0 +1,305 @@
+{
+  "stageId": 22,
+  "stageNumber": 22,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Days of the Week & Weekends",
+  "focusTag": "prepositions_time",
+  "grammarFocus": "Preposition \"on\" + days of the week",
+  "vocabTheme": "Monday–Sunday, weekday, weekend",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Preposition \"on\" + days of the week",
+    "grammarSummary": "Always use \"on\" before days of the week (on Monday, on Fridays) and \"at\" for exact times or \"in\" for parts of the day.",
+    "grammarFormula": "at + clock time | on + day/date | in + month/season/morning/afternoon",
+    "grammarExamples": [
+      "Our study club meets on Tuesday and Thursday.",
+      "I visit my grandparents on Sunday morning.",
+      "The bakery stays open late on weekends."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, nama hari selalu diawali huruf kapital (Monday, bukan monday) dan menggunakan preposisi \"on\" (on Wednesday, on weekends), bukan \"in\" atau \"at\".",
+    "vocab": [
+      {
+        "word": "weekday",
+        "pos": "noun",
+        "ipa": "/ˈwiːkdeɪ/",
+        "meaningEn": "Any working day from Monday through Friday",
+        "glossId": "hari kerja",
+        "example": "I commute to the office on weekdays."
+      },
+      {
+        "word": "weekend",
+        "pos": "noun",
+        "ipa": "/ˈwiːkɛnd/",
+        "meaningEn": "Saturday and Sunday, when most people rest",
+        "glossId": "akhir pekan",
+        "example": "We love hiking together on weekends."
+      },
+      {
+        "word": "Wednesday",
+        "pos": "noun",
+        "ipa": "/ˈwɛnzdeɪ/",
+        "meaningEn": "The middle day of the work week",
+        "glossId": "hari Rabu",
+        "example": "Our team call happens on Wednesday."
+      },
+      {
+        "word": "Thursday",
+        "pos": "noun",
+        "ipa": "/ˈθɜːrzdeɪ/",
+        "meaningEn": "The day between Wednesday and Friday",
+        "glossId": "hari Kamis",
+        "example": "She takes piano lessons on Thursday."
+      },
+      {
+        "word": "schedule",
+        "pos": "noun",
+        "ipa": "/ˈskɛdʒuːl/",
+        "meaningEn": "A plan listing days and times for activities",
+        "glossId": "jadwal",
+        "example": "Check your schedule before picking a day."
+      },
+      {
+        "word": "closed",
+        "pos": "adjective",
+        "ipa": "/kloʊzd/",
+        "meaningEn": "Not open for customers or visitors",
+        "glossId": "tutup",
+        "example": "The city museum is closed on Monday."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s22-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state when a class happens.",
+      "targetSentence": "Our English class meets on Monday.",
+      "wordTiles": [
+        "our",
+        "english",
+        "class",
+        "meets",
+        "on",
+        "monday",
+        "in",
+        "at"
+      ],
+      "hint": "Use \"on\" before a day of the week.",
+      "explanation": "Days of the week always take the preposition \"on\"."
+    },
+    {
+      "id": "s22-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about weekend plans.",
+      "targetSentence": "We visit the market on Saturday.",
+      "wordTiles": [
+        "we",
+        "visit",
+        "the",
+        "market",
+        "on",
+        "saturday",
+        "at",
+        "in"
+      ],
+      "hint": "Place \"on Saturday\" at the end of the sentence.",
+      "explanation": "Use \"on\" + Saturday for a specific day."
+    },
+    {
+      "id": "s22-ex03",
+      "type": "word_bank",
+      "prompt": "Put this weekly schedule sentence in order.",
+      "targetSentence": "The gym is busy on weekdays.",
+      "wordTiles": [
+        "the",
+        "gym",
+        "is",
+        "busy",
+        "on",
+        "weekdays",
+        "are",
+        "in"
+      ],
+      "hint": "\"On weekdays\" means Monday through Friday.",
+      "explanation": "Use \"on\" with \"weekdays\" and \"weekends\"."
+    },
+    {
+      "id": "s22-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"The library is closed ___ Sunday.\"",
+      "targetSentence": "The library is closed on Sunday.",
+      "options": [
+        "at",
+        "on",
+        "to",
+        "in"
+      ],
+      "correctOption": "on",
+      "explanation": "Always pair days of the week (Sunday) with \"on\"."
+    },
+    {
+      "id": "s22-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I have a dentist appointment ___ Friday.\"",
+      "targetSentence": "I have a dentist appointment on Friday.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "correctOption": "on",
+      "explanation": "Use \"on Friday\" for appointments on a specific day."
+    },
+    {
+      "id": "s22-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the preposition error.",
+      "flawedSentence": "They play badminton in Wednesday evenings.",
+      "targetSentence": "They play badminton on Wednesday evenings.",
+      "options": [
+        "They play badminton in Wednesday evenings.",
+        "They play badminton to Wednesday evenings.",
+        "They play badminton at Wednesday evenings.",
+        "They play badminton on Wednesday evenings."
+      ],
+      "correctOption": "They play badminton on Wednesday evenings.",
+      "explanation": "Even with \"evenings\", adding a day name (Wednesday) requires \"on\"."
+    },
+    {
+      "id": "s22-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact weekly routine.",
+      "targetSentence": "She cooks family dinner on Sunday.",
+      "hint": "Listen for \"on Sunday\".",
+      "explanation": "Remember to capitalize \"Sunday\" and use \"on\"."
+    },
+    {
+      "id": "s22-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this schedule sentence aloud with clear day pronunciation.",
+      "targetSentence": "I work late on Tuesday and rest on Thursday.",
+      "phoneticTip": "Say \"Tuesday\" (/ˈtuːzdeɪ/) and place your tongue between your teeth for \"Thursday\" (/ˈθɜːrzdeɪ/).",
+      "explanation": "Distinguishing Tuesday and Thursday avoids scheduling mix-ups."
+    },
+    {
+      "id": "s22-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami selalu berolahraga pada hari Rabu.",
+      "prompt": "Translate into English: \"Kami selalu berolahraga pada hari Rabu.\"",
+      "targetSentence": "We always exercise on Wednesday.",
+      "options": [
+        "We never exercise on Sunday.",
+        "We always exercise in Wednesday.",
+        "We always exercise at Thursday.",
+        "We always exercise on Wednesday."
+      ],
+      "correctOption": "We always exercise on Wednesday.",
+      "explanation": "\"Pada hari Rabu\" diterjemahkan menjadi \"on Wednesday\"."
+    },
+    {
+      "id": "s22-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The cafe is very quiet on weekday mornings.\"",
+      "targetSentence": "Kafe itu sangat tenang pada pagi hari kerja.",
+      "options": [
+        "Kafe itu sangat ramai pada malam Minggu.",
+        "Kafe itu sangat tenang pada pagi hari kerja.",
+        "Kafe itu selalu tutup setiap akhir pekan.",
+        "Kafe itu buka sejak pukul lima pagi."
+      ],
+      "correctOption": "Kafe itu sangat tenang pada pagi hari kerja.",
+      "explanation": "\"On weekday mornings\" berarti \"pada pagi hari kerja\" (Senin–Jumat)."
+    },
+    {
+      "id": "s22-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each calendar word with its Indonesian meaning.",
+      "targetSentence": "Matched four days and schedule words.",
+      "pairs": [
+        {
+          "left": "weekday",
+          "right": "hari kerja"
+        },
+        {
+          "left": "weekend",
+          "right": "akhir pekan"
+        },
+        {
+          "left": "Wednesday",
+          "right": "hari Rabu"
+        },
+        {
+          "left": "schedule",
+          "right": "jadwal"
+        }
+      ],
+      "explanation": "Key vocabulary for weekly plans and calendars."
+    },
+    {
+      "id": "s22-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this study group planning chat into natural order.",
+      "targetSentence": "Putri: Are you free on Thursday? Kevin: Sorry, I have a shift on Thursday. Putri: No problem, let's meet on Saturday instead!",
+      "dialogueLines": [
+        {
+          "speaker": "Kevin",
+          "text": "Sorry, I have a shift on Thursday."
+        },
+        {
+          "speaker": "Putri",
+          "text": "No problem, let's meet on Saturday instead!"
+        },
+        {
+          "speaker": "Putri",
+          "text": "Are you free on Thursday?"
+        }
+      ],
+      "correctOrder": [
+        "Putri: Are you free on Thursday?",
+        "Kevin: Sorry, I have a shift on Thursday.",
+        "Putri: No problem, let's meet on Saturday instead!"
+      ],
+      "explanation": "Ask availability -> explain conflict -> propose an alternate day."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s22-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 21,
+      "prompt": "[Review from Stage 21] Complete: \"It is half ___ six right now.\"",
+      "targetSentence": "It is half past six right now.",
+      "options": [
+        "on",
+        "to",
+        "past",
+        "o'clock"
+      ],
+      "correctOption": "past",
+      "explanation": "Reviews Stage 21 clock time phrase \"half past\"."
+    },
+    {
+      "id": "s22-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 10,
+      "prompt": "[Review from Stage 10] Complete the Yes/No question: \"___ the museum open today?\"",
+      "targetSentence": "Is the museum open today?",
+      "options": [
+        "Is",
+        "Are",
+        "Am",
+        "Do"
+      ],
+      "correctOption": "Is",
+      "explanation": "Reviews Stage 10 singular Yes/No question with \"Is\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

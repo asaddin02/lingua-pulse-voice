@@ -1,0 +1,321 @@
+{
+  "stageId": 449,
+  "stageNumber": 449,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Synthesizing Competing Worldviews",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Dialectical framing (thesis, antithesis, synthesis)",
+  "vocabTheme": "Pluralism, trade-offs, perspective",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Dialectical framing (thesis, antithesis, synthesis)",
+    "grammarSummary": "Move past binary polarization by presenting the thesis, weighing the antithesis with C2 concessions (\"Notwithstanding\", \"Be that as it may\", \"albeit\"), and articulating a pragmatic synthesis.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the appeal of radical decentralization, a resilient city still needs coordinated public standards.",
+      "Try as purists might to pit individual liberty against civic cohesion, pluralist societies constantly negotiate both.",
+      "Be that as it may, a durable synthesis rarely satisfies extremists on either side—and that is precisely its strength."
+    ],
+    "indonesianNote": "Kerangka dialektika (tesis–antitesis–sintesis) membantu Anda merangkum pandangan yang bertentangan secara matang. Gunakan \"Notwithstanding\", \"Be that as it may\", dan \"albeit\" untuk menjembatani ketegangan tanpa memaksa kompromi yang dangkal.",
+    "vocab": [
+      {
+        "word": "pluralism",
+        "pos": "noun",
+        "ipa": "/ˈplʊrəlɪzəm/",
+        "meaningEn": "A civic condition where diverse value systems coexist and negotiate",
+        "glossId": "pluralisme nilai",
+        "example": "Healthy pluralism treats disagreement as a permanent feature of democracy, not a bug."
+      },
+      {
+        "word": "dialectical",
+        "pos": "adjective",
+        "ipa": "/ˌdaɪəˈlɛktɪkəl/",
+        "meaningEn": "Investigating truth through the constructive tension of opposing ideas",
+        "glossId": "bersifat dialektis",
+        "example": "A dialectical approach extracts the sharpest insights from rival policy schools."
+      },
+      {
+        "word": "antithesis",
+        "pos": "noun",
+        "ipa": "/ænˈtɪθəsɪs/",
+        "meaningEn": "A direct conceptual opposite or counter-proposition to a thesis",
+        "glossId": "antitesis gagasan",
+        "example": "Austerity emerged as the fiscal antithesis to rapid state-led expansion."
+      },
+      {
+        "word": "irreconcilable",
+        "pos": "adjective",
+        "ipa": "/ɪˌrɛkənˈsaɪləbəl/",
+        "meaningEn": "Too fundamentally opposed to be brought into easy harmony",
+        "glossId": "tak dapat didamaikan",
+        "example": "What first looked like irreconcilable values proved to be a dispute over timing."
+      },
+      {
+        "word": "reconcile",
+        "pos": "verb",
+        "ipa": "/ˈrɛkənsaɪl/",
+        "meaningEn": "To bring competing principles or priorities into workable alignment",
+        "glossId": "menyelaraskan kembali",
+        "example": "Urban planners must reconcile historic preservation with urgent housing density."
+      },
+      {
+        "word": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪd ɔːf/",
+        "meaningEn": "A balanced compromise where gaining one benefit requires yielding another",
+        "glossId": "kompromi timbal balik",
+        "example": "Candid leadership names the trade-off aloud instead of promising effortless wins."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s449-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a dialectical synthesis on urban policy.",
+      "targetSentence": "Notwithstanding deep ideological rifts, cities can reconcile heritage with housing density.",
+      "wordTiles": [
+        "notwithstanding",
+        "deep",
+        "ideological",
+        "rifts",
+        "cities",
+        "can",
+        "reconcile",
+        "heritage",
+        "with",
+        "housing",
+        "density",
+        "despite",
+        "divide"
+      ],
+      "hint": "Start with \"Notwithstanding deep ideological rifts\".",
+      "explanation": "Sets up tension first, then moves cleanly toward a practical synthesis."
+    },
+    {
+      "id": "s449-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted concessive sentence about pluralist trade-offs.",
+      "targetSentence": "Try as ideologues might, real pluralism hardly eliminates painful policy trade-offs.",
+      "wordTiles": [
+        "try",
+        "as",
+        "ideologues",
+        "might",
+        "real",
+        "pluralism",
+        "hardly",
+        "eliminates",
+        "painful",
+        "policy",
+        "trade",
+        "offs",
+        "could",
+        "barely"
+      ],
+      "hint": "Split \"trade-offs\" into two separate tiles (\"trade\", \"offs\").",
+      "explanation": "Uses fronted concession and understated \"hardly\" to reject utopian oversimplification."
+    },
+    {
+      "id": "s449-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express measured doubt about binary framing.",
+      "targetSentence": "I am not entirely convinced these two worldviews are genuinely irreconcilable.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "these",
+        "two",
+        "worldviews",
+        "are",
+        "genuinely",
+        "irreconcilable",
+        "totally",
+        "identical"
+      ],
+      "hint": "Open with \"I am not entirely convinced\".",
+      "explanation": "C2 litotes challenges false polarization without dismissing legitimate differences."
+    },
+    {
+      "id": "s449-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the dialectical transition: \"___ that as it may, the antithesis exposes a blind spot our original thesis overlooked.\"",
+      "targetSentence": "Be that as it may, the antithesis exposes a blind spot our original thesis overlooked.",
+      "options": [
+        "Is",
+        "Being",
+        "Were",
+        "Be"
+      ],
+      "correctOption": "Be",
+      "explanation": "Uses \"Be that as it may\" to pivot constructively from thesis to antithesis."
+    },
+    {
+      "id": "s449-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the concise synthesis: \"A pluralist compromise works well, ___ imperfectly, when every faction retains a voice.\"",
+      "targetSentence": "A pluralist compromise works well, albeit imperfectly, when every faction retains a voice.",
+      "options": [
+        "whereas",
+        "despite",
+        "albeit",
+        "although"
+      ],
+      "correctOption": "albeit",
+      "explanation": "\"Albeit\" fits naturally before a single qualifying adverb like \"imperfectly\"."
+    },
+    {
+      "id": "s449-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the option that corrects the idiom and preposition error.",
+      "flawedSentence": "Suffice it for saying, trying to cut corner on civic dialogue rarely pans out.",
+      "targetSentence": "Suffice it to say, trying to cut corners on civic dialogue rarely pans out.",
+      "options": [
+        "Sufficient it to say, trying to cut corners on civic dialogue rarely pans out.",
+        "Suffice it for say, trying to cut corners on civic dialogue rarely pans out.",
+        "Suffice it to saying, trying to cut corner on civic dialogue rarely pans out.",
+        "Suffice it to say, trying to cut corners on civic dialogue rarely pans out."
+      ],
+      "correctOption": "Suffice it to say, trying to cut corners on civic dialogue rarely pans out.",
+      "explanation": "Both \"Suffice it to say\" and \"cut corners\" (plural) are fixed idiomatic forms."
+    },
+    {
+      "id": "s449-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact dialectical synthesis.",
+      "targetSentence": "Suffice it to say, neither extreme worldview panned out once tested in practice.",
+      "hint": "Listen for \"Suffice it to say\" and \"panned out\".",
+      "explanation": "Combines a high-register discourse marker with natural idiomatic phrasing."
+    },
+    {
+      "id": "s449-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this nuanced reflection aloud with calm, balanced emphasis.",
+      "targetSentence": "Be that as it may, a dialectical lens turns rivalry into sharper public perspective.",
+      "phoneticTip": "Give \"dialectical\" clear stress on -LEC- (/ˌdaɪəˈlɛktɪkəl/).",
+      "explanation": "Clean articulation of academic adjectives anchors persuasive C2 speech."
+    },
+    {
+      "id": "s449-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari berbagai kompromi timbal balik yang rumit, pluralisme nilai tetap mampu menyelaraskan kepentingan warga.",
+      "prompt": "Translate into C2 English: \"Terlepas dari berbagai kompromi timbal balik yang rumit, pluralisme nilai tetap mampu menyelaraskan kepentingan warga.\"",
+      "targetSentence": "Notwithstanding intricate trade-offs, pluralism can still reconcile competing civic interests.",
+      "options": [
+        "Unless trade-offs disappear completely, pluralism cannot function in modern cities.",
+        "Notwithstanding intricate trade-offs, pluralism can still reconcile competing civic interests.",
+        "Because trade-offs are effortless, pluralism erases every civic difference overnight.",
+        "Notwithstanding shared agreement, pluralism prevents citizens from reconciling their interests."
+      ],
+      "correctOption": "Notwithstanding intricate trade-offs, pluralism can still reconcile competing civic interests.",
+      "explanation": "Renders \"kompromi timbal balik\" as \"trade-offs\" and \"menyelaraskan\" as \"reconcile\"."
+    },
+    {
+      "id": "s449-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"A durable synthesis respects the core truth inside each opposing worldview.\"",
+      "targetSentence": "Sintesis yang bertahan lama menghargai kebenaran inti di dalam setiap pandangan dunia yang berseberangan.",
+      "options": [
+        "Sintesis yang bertahan lama menghargai kebenaran inti di dalam setiap pandangan dunia yang berseberangan.",
+        "Kebenaran inti hanya dapat ditemukan jika kita menolak seluruh gagasan yang berbeda.",
+        "Pandangan dunia yang berseberangan tidak pernah memiliki titik temu yang layak dipertimbangkan.",
+        "Sintesis yang kuat selalu memaksa salah satu pihak meninggalkan seluruh prinsip dasarnya."
+      ],
+      "correctOption": "Sintesis yang bertahan lama menghargai kebenaran inti di dalam setiap pandangan dunia yang berseberangan.",
+      "explanation": "\"Durable synthesis\" diterjemahkan secara alami sebagai \"sintesis yang bertahan lama\"."
+    },
+    {
+      "id": "s449-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each dialectical framing term with its Indonesian meaning.",
+      "targetSentence": "Matched four C2 terms on competing worldviews.",
+      "pairs": [
+        {
+          "left": "pluralism",
+          "right": "pluralisme nilai"
+        },
+        {
+          "left": "antithesis",
+          "right": "antitesis gagasan"
+        },
+        {
+          "left": "reconcile",
+          "right": "menyelaraskan kembali"
+        },
+        {
+          "left": "trade-off",
+          "right": "kompromi timbal balik"
+        }
+      ],
+      "explanation": "Core C2 lexicon for synthesizing competing perspectives."
+    },
+    {
+      "id": "s449-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this policy symposium exchange into dialectical order.",
+      "targetSentence": "Amina: Market advocates argue rapid deregulation drives growth faster than any state plan. Lukas: Be that as it may, the social antithesis warns that unchecked markets deepen regional inequality. Amina: Precisely—so our synthesis must reconcile private agility with clear public guardrails.",
+      "dialogueLines": [
+        {
+          "speaker": "Amina",
+          "text": "Precisely—so our synthesis must reconcile private agility with clear public guardrails."
+        },
+        {
+          "speaker": "Amina",
+          "text": "Market advocates argue rapid deregulation drives growth faster than any state plan."
+        },
+        {
+          "speaker": "Lukas",
+          "text": "Be that as it may, the social antithesis warns that unchecked markets deepen regional inequality."
+        }
+      ],
+      "correctOrder": [
+        "Amina: Market advocates argue rapid deregulation drives growth faster than any state plan.",
+        "Lukas: Be that as it may, the social antithesis warns that unchecked markets deepen regional inequality.",
+        "Amina: Precisely—so our synthesis must reconcile private agility with clear public guardrails."
+      ],
+      "explanation": "Follows the exact dialectical arc: thesis -> antithesis -> balanced synthesis."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s449-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 447,
+      "prompt": "[Review from Stage 447] Complete the idiom: \"Chairing that crisis hearing became an unexpected ___ by fire.\"",
+      "targetSentence": "Chairing that crisis hearing became an unexpected baptism by fire.",
+      "options": [
+        "baptism",
+        "journey",
+        "crossing",
+        "lesson"
+      ],
+      "correctOption": "baptism",
+      "explanation": "Reviews Stage 447 idiom \"baptism by fire\"."
+    },
+    {
+      "id": "s449-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 270,
+      "prompt": "[Review from Stage 270] Complete the roadmap alignment statement: \"___ matters most is keeping design and engineering synchronized.\"",
+      "targetSentence": "What matters most is keeping design and engineering synchronized.",
+      "options": [
+        "Which",
+        "What",
+        "Where",
+        "That"
+      ],
+      "correctOption": "What",
+      "explanation": "Reviews B2 cleft emphasis for cross-functional alignment."
+    }
+  ],
+  "contentStatus": "authored"
+}

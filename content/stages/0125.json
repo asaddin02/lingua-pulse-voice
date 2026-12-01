@@ -1,0 +1,200 @@
+{
+  "stageId": 125,
+  "stageNumber": 125,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Inviting & Politely Declining",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "\"I'd love to, but...\" & alternative dates",
+  "vocabTheme": "Dinner, meetup, busy, raincheck",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "\"I'd love to, but...\" & alternative dates",
+    "grammarSummary": "Soften a polite refusal with \"I'd love to, but...\", give a brief reason using \"because\" or \"so\", and suggest another day.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I'd love to join dinner, but I have to pick up my sister at the station.",
+      "Saturday is busy because my cousin is visiting, so how about Sunday?",
+      "Thanks for inviting me, and let's definitely plan it for next week."
+    ],
+    "indonesianNote": "Saat menolak ajakan dalam bahasa Inggris, hindari berkata \"No, I can't\" saja. Mulailah dengan \"I'd love to, but...\" lalu tawarkan waktu pengganti agar terdengar ramah.",
+    "vocab": [
+      {
+        "word": "meetup",
+        "pos": "noun",
+        "ipa": "/ˈmiːtʌp/",
+        "meaningEn": "An informal social gathering with friends or coworkers",
+        "glossId": "acara kumpul santai",
+        "example": "Our college friends planned a Friday meetup near the park."
+      },
+      {
+        "word": "raincheck",
+        "pos": "noun",
+        "ipa": "/ˈreɪntʃɛk/",
+        "meaningEn": "A polite promise to accept an invitation another time",
+        "glossId": "janji lain waktu",
+        "example": "Could I take a raincheck on coffee and meet you Monday?"
+      },
+      {
+        "word": "busy",
+        "pos": "adjective",
+        "ipa": "/ˈbɪzi/",
+        "meaningEn": "Having many tasks or plans with little free time",
+        "glossId": "sibuk",
+        "example": "Thursday evening is really busy for our whole family."
+      },
+      {
+        "word": "dinner",
+        "pos": "noun",
+        "ipa": "/ˈdɪnər/",
+        "meaningEn": "The main evening meal shared with family or friends",
+        "glossId": "makan malam",
+        "example": "We cooked a warm noodle dinner for our neighbors."
+      },
+      {
+        "word": "free",
+        "pos": "adjective",
+        "ipa": "/friː/",
+        "meaningEn": "Not busy and open to making social plans",
+        "glossId": "luang",
+        "example": "I am completely free on Sunday afternoon if you want to chat."
+      },
+      {
+        "word": "alternative",
+        "pos": "noun",
+        "ipa": "/ɔːlˈtɜːrnətɪv/",
+        "meaningEn": "Another choice or option when the first plan fails",
+        "glossId": "pilihan lain",
+        "example": "Let's pick an alternative date that works for everyone."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s125-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your coworker Maya invites you to a seafood dinner right after work on Friday, but you already promised to help your brother move.",
+      "npcLine": "Hey! A few of us are grabbing seafood dinner tonight. Want to come?",
+      "prompt": "Politely decline and explain why you cannot make it.",
+      "targetSentence": "I'd love to come, but I promised to help my brother move tonight.",
+      "options": [
+        "I'd love to come, but I promised to help my brother move tonight.",
+        "Sure, I can join you right after work—what time are we meeting?",
+        "I'd love to come, because I promised to help my brother move tonight.",
+        "No, I'm busy tonight—don't wait for me at the restaurant."
+      ],
+      "correctOption": "I'd love to come, but I promised to help my brother move tonight.",
+      "explanation": "\"I'd love to..., but...\" shows warmth before explaining your conflict."
+    },
+    {
+      "id": "s125-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Maya understands and asks if you have time for a coffee meetup over the weekend.",
+      "npcLine": "That's totally fine! Are you free for a quick coffee meetup tomorrow morning?",
+      "prompt": "Decline Saturday morning politely and propose Sunday afternoon.",
+      "targetSentence": "Saturday morning is tight because I have a class, so could we meet Sunday?",
+      "options": [
+        "Saturday morning sounds great—let's grab coffee before my class starts.",
+        "Saturday morning is tight because I have a class, so could we meet Sunday?",
+        "Saturday morning is tight, but I have a class, so see you Saturday.",
+        "Saturday morning doesn't work for me, and I don't want to meet tomorrow."
+      ],
+      "correctOption": "Saturday morning is tight because I have a class, so could we meet Sunday?",
+      "explanation": "Linking reason (\"because\") and an alternative (\"so could we...\") keeps plans moving."
+    },
+    {
+      "id": "s125-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Maya suggests bringing your friend Rudi along to the Sunday meetup.",
+      "npcLine": "Sunday works great! Should I message Rudi and invite him too?",
+      "prompt": "Agree enthusiastically and mention that Rudi will enjoy seeing her.",
+      "targetSentence": "Yes, please text him because he would really enjoy catching up with you.",
+      "options": [
+        "Yes, please text them because he would really enjoy catching up with you.",
+        "Yes, please text him because he would really enjoy catching up with you.",
+        "Yes, please text he because him would really enjoy catching up with you.",
+        "No thanks, let's just keep it the two of us this Sunday afternoon."
+      ],
+      "correctOption": "Yes, please text him because he would really enjoy catching up with you.",
+      "explanation": "Use the object pronoun \"him\" after the verb \"text\"."
+    },
+    {
+      "id": "s125-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Maya asks whether you prefer the quiet bakery downtown or the rooftop cafe.",
+      "npcLine": "Would you rather try the new bakery or the rooftop cafe?",
+      "prompt": "State your preference clearly with a short reason.",
+      "targetSentence": "I prefer the bakery because it is quieter and easier to park there.",
+      "options": [
+        "I prefer the rooftop cafe because I haven't tried the bakery yet.",
+        "I don't care where we go—just pick one and tell me later.",
+        "I prefer the bakery because it is quieter and easier to park there.",
+        "I prefer the bakery, but it is quieter and easier to park there."
+      ],
+      "correctOption": "I prefer the bakery because it is quieter and easier to park there.",
+      "explanation": "Using \"prefer... because... and...\" gives a clear, helpful preference."
+    },
+    {
+      "id": "s125-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before heading out, Maya asks if she should book a table for three at 2 p.m.",
+      "npcLine": "Should I reserve a table for three at two o'clock?",
+      "prompt": "Confirm the time and offer to confirm with Rudi tonight.",
+      "targetSentence": "Two sounds perfect, and I will check with him before tonight.",
+      "options": [
+        "Two is a bit too early—could we move it to four o'clock instead?",
+        "Go ahead and book it for two, but I probably can't ask Rudi.",
+        "Two sounds perfect, and I will check with he before tonight.",
+        "Two sounds perfect, and I will check with him before tonight."
+      ],
+      "correctOption": "Two sounds perfect, and I will check with him before tonight.",
+      "explanation": "\"Two sounds perfect, and...\" confirms smoothly and shares responsibility."
+    },
+    {
+      "id": "s125-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this warm closing line aloud to wrap up the invitation.",
+      "targetSentence": "Thanks for inviting me, and I can't wait to see you on Sunday!",
+      "phoneticTip": "Lift your tone on \"Thanks\" and stress \"can't wait\" warmly.",
+      "explanation": "Ending with gratitude leaves a positive impression even after declining the first date."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s125-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 124,
+      "prompt": "[Review from Stage 124] Complete the fixed plan: \"We ___ meeting Maya at the bakery on Sunday.\"",
+      "targetSentence": "We are meeting Maya at the bakery on Sunday.",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "do"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews present continuous (\"are meeting\") for a confirmed future arrangement."
+    },
+    {
+      "id": "s125-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 72,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Maukah kamu minum kopi bersama besok sore?",
+      "prompt": "[Review from Stage 72] Translate: \"Maukah kamu minum kopi bersama besok sore?\"",
+      "targetSentence": "Would you like to grab coffee tomorrow afternoon?",
+      "options": [
+        "Did you drink coffee yesterday morning?",
+        "Do you have coffee in your kitchen right now?",
+        "Where did you buy that coffee cup?",
+        "Would you like to grab coffee tomorrow afternoon?"
+      ],
+      "correctOption": "Would you like to grab coffee tomorrow afternoon?",
+      "explanation": "Reviews polite invitations with \"Would you like to...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

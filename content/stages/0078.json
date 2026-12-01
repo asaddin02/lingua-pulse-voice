@@ -1,0 +1,268 @@
+{
+  "stageId": 78,
+  "stageNumber": 78,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Asking Clarification When Stuck",
+  "focusTag": "polite_requests",
+  "grammarFocus": "\"Could you speak slower, please?\"",
+  "vocabTheme": "Repeat, spell, mean, understand",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "\"Could you speak slower, please?\"",
+    "grammarSummary": "When someone speaks too fast or uses an unfamiliar word, stay calm and ask politely with \"Sorry, could you repeat that, please?\" or \"Could you speak slower, please?\"",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Sorry, could you speak a bit slower, please?",
+      "Excuse me, could you repeat that last word?",
+      "Pardon me, what does that sign mean?"
+    ],
+    "indonesianNote": "Jangan ragu meminta lawan bicara mengulang atau memperlambat tempo. Gunakan intonasi naik yang ramah di akhir \"please?\" agar terdengar sopan dan percaya diri.",
+    "vocab": [
+      {
+        "word": "repeat",
+        "pos": "verb",
+        "ipa": "/rɪˈpiːt/",
+        "meaningEn": "To say something one more time clearly",
+        "glossId": "mengulang",
+        "example": "Could you repeat the gate number, please?"
+      },
+      {
+        "word": "slower",
+        "pos": "adverb",
+        "ipa": "/ˈsloʊər/",
+        "meaningEn": "At a calmer, less rapid speaking speed",
+        "glossId": "lebih pelan",
+        "example": "Please speak slower so I can write it down."
+      },
+      {
+        "word": "understand",
+        "pos": "verb",
+        "ipa": "/ˌʌndərˈstænd/",
+        "meaningEn": "To know the meaning of what someone says",
+        "glossId": "mengerti",
+        "example": "Sorry, I do not understand that last phrase."
+      },
+      {
+        "word": "mean",
+        "pos": "verb",
+        "ipa": "/miːn/",
+        "meaningEn": "To express a particular idea or definition",
+        "glossId": "berarti",
+        "example": "Excuse me, what does this notice mean?"
+      },
+      {
+        "word": "pardon",
+        "pos": "interjection",
+        "ipa": "/ˈpɑːrdən/",
+        "meaningEn": "A polite word used when you did not hear clearly",
+        "glossId": "maaf bisa diulang",
+        "example": "Pardon me, could you say your name again?"
+      },
+      {
+        "word": "spell",
+        "pos": "verb",
+        "ipa": "/spɛl/",
+        "meaningEn": "To say each letter of a word one by one",
+        "glossId": "mengeja",
+        "example": "Could you spell that street name for me, please?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s78-ex01",
+      "type": "speak_phrase",
+      "prompt": "Ask someone to slow down with gentle rising intonation.",
+      "targetSentence": "Sorry, could you speak a little slower, please?",
+      "phoneticTip": "Lift your voice gently on \"please?\" and keep \"slower\" unhurried.",
+      "explanation": "Polite rising tone makes clarification requests sound warm and natural."
+    },
+    {
+      "id": "s78-ex02",
+      "type": "speak_phrase",
+      "prompt": "Shadow this polite request to hear a phrase again.",
+      "targetSentence": "Excuse me, could you repeat that last sentence, please?",
+      "phoneticTip": "Stress \"re-PEAT\" on the second syllable and keep /t/ crisp.",
+      "explanation": "Clear stress on \"repeat\" signals immediately what you need."
+    },
+    {
+      "id": "s78-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice asking for spelling when a word is unfamiliar.",
+      "targetSentence": "Could you spell that street name for me, please?",
+      "phoneticTip": "Link \"for me\" lightly and stress \"spell\" and \"street\".",
+      "explanation": "Asking for spelling saves time at hotels, stations, and offices."
+    },
+    {
+      "id": "s78-ex04",
+      "type": "speak_phrase",
+      "prompt": "Ask politely about the meaning of a new word aloud.",
+      "targetSentence": "Pardon me, what does that word mean, please?",
+      "phoneticTip": "Pronounce \"PAR-don\" clearly and hold the long /iː/ in \"mean\".",
+      "explanation": "Direct, polite question whenever you encounter an unfamiliar term."
+    },
+    {
+      "id": "s78-ex05",
+      "type": "speak_phrase",
+      "prompt": "Confirm you did not catch the message and ask kindly.",
+      "targetSentence": "Sorry, I did not understand—could you say it again?",
+      "phoneticTip": "Stress \"un-der-STAND\" on the third syllable and pause briefly at the dash.",
+      "explanation": "Honest, calm phrasing helps native speakers adjust their speed."
+    },
+    {
+      "id": "s78-ex06",
+      "type": "speak_phrase",
+      "prompt": "Thank the speaker warmly once everything is clear.",
+      "targetSentence": "Thank you so much! Now I understand completely.",
+      "phoneticTip": "Keep /θ/ soft in \"Thank\" and lift your tone on \"understand\".",
+      "explanation": "A warm thank-you keeps the conversation friendly after clarifying."
+    },
+    {
+      "id": "s78-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /s/).",
+      "targetSentence": "think",
+      "options": [
+        "sink",
+        "think"
+      ],
+      "correctOption": "think",
+      "minimalPair": {
+        "targetWord": "think",
+        "contrastWord": "sink",
+        "targetIpa": "/θɪŋk/",
+        "contrastIpa": "/sɪŋk/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your teeth for /θ/ in \"think\".",
+      "explanation": "\"Think\" starts with voiceless /θ/, whereas \"sink\" starts with /s/."
+    },
+    {
+      "id": "s78-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "right",
+        "light"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Curl your tongue back without touching the roof for /r/ in \"right\".",
+      "explanation": "Distinguishing /r/ and /l/ prevents misunderstandings in directions."
+    },
+    {
+      "id": "s78-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact clarification request.",
+      "targetSentence": "Could you write down the station name, please?",
+      "hint": "Listen for \"write down\" and \"please\".",
+      "explanation": "Asking someone to write down a tricky name is a smart survival habit."
+    },
+    {
+      "id": "s78-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the polite phrase you hear.",
+      "targetSentence": "Sorry, could you repeat the platform number for me?",
+      "hint": "Listen for \"repeat\" and \"platform number\".",
+      "explanation": "Essential when station announcements or clerks speak quickly."
+    },
+    {
+      "id": "s78-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this ticket counter clarification.",
+      "targetSentence": "Clerk: Your bus leaves from Bay Fourteen at five. Traveler: Sorry, could you repeat that number, please? Clerk: Sure—Bay Fourteen, right over there.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "Sure—Bay Fourteen, right over there."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Your bus leaves from Bay Fourteen at five."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Sorry, could you repeat that number, please?"
+        }
+      ],
+      "correctOrder": [
+        "Clerk: Your bus leaves from Bay Fourteen at five.",
+        "Traveler: Sorry, could you repeat that number, please?",
+        "Clerk: Sure—Bay Fourteen, right over there."
+      ],
+      "explanation": "Clerk gives info -> traveler asks politely to repeat -> clerk confirms clearly."
+    },
+    {
+      "id": "s78-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this polite cafe menu clarification.",
+      "targetSentence": "Guest: Excuse me, what does house special mean? Waiter: That is our fresh daily vegetable soup. Guest: Thank you! I will order a bowl.",
+      "dialogueLines": [
+        {
+          "speaker": "Waiter",
+          "text": "That is our fresh daily vegetable soup."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Thank you! I will order a bowl."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Excuse me, what does house special mean?"
+        }
+      ],
+      "correctOrder": [
+        "Guest: Excuse me, what does house special mean?",
+        "Waiter: That is our fresh daily vegetable soup.",
+        "Guest: Thank you! I will order a bowl."
+      ],
+      "explanation": "Ask meaning politely -> hear plain explanation -> thank and decide."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s78-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 77,
+      "prompt": "[Review from Stage 77] Complete: \"I love those indie songs and play ___ every day.\"",
+      "targetSentence": "I love those indie songs and play them every day.",
+      "options": [
+        "him",
+        "it",
+        "they",
+        "them"
+      ],
+      "correctOption": "them",
+      "explanation": "Reviews Stage 77 plural object pronoun \"them\"."
+    },
+    {
+      "id": "s78-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bolehkah saya duduk di sini?",
+      "prompt": "[Review from Stage 9] Translate: \"Permisi, bolehkah saya duduk di sini?\"",
+      "targetSentence": "Excuse me, may I sit here?",
+      "options": [
+        "Thank you, I am sitting there.",
+        "Sorry, you sit here now.",
+        "Excuse me, may I sit here?",
+        "Please, where is my chair?"
+      ],
+      "correctOption": "Excuse me, may I sit here?",
+      "explanation": "Reviews Stage 9 polite permission with \"Excuse me, may I...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

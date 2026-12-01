@@ -1,0 +1,48 @@
+services:
+  speech-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: linguapulse-speech-engine
+    ports:
+      - "8100:8100"
+    environment:
+      - SPEECH_ENGINE_HOST=0.0.0.0
+      - SPEECH_ENGINE_PORT=8100
+      - CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+      - KOKORO_VOICE_US=af_heart
+      - KOKORO_VOICE_UK=bf_emma
+      - WHISPER_MODEL=base.en
+      - WHISPER_DEVICE=auto
+      - WHISPER_COMPUTE_TYPE=int8
+      - GOP_MODEL=facebook/wav2vec2-lv-60-espeak-cv-ft
+    volumes:
+      - huggingface_cache:/cache/huggingface
+      - piper_models:/models
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8100/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  voice-tutor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: linguapulse-voice-tutor
+    profiles: ["tutor"]
+    depends_on:
+      speech-engine:
+        condition: service_healthy
+    environment:
+      - LOCAL_SPEECH_ENGINE_URL=http://speech-engine:8100
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434/v1}
+      - DAILY_ROOM_URL=${DAILY_ROOM_URL:-}
+      - DAILY_TOKEN=${DAILY_TOKEN:-}
+    command: ["python", "voice_tutor.py", "--transport", "daily"]
+
+volumes:
+  huggingface_cache:
+  piper_models:

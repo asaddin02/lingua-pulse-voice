@@ -1,0 +1,324 @@
+{
+  "stageId": 371,
+  "stageNumber": 371,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Analyzing Regulatory & Policy Impact",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Complex noun phrases & participle modifiers",
+  "vocabTheme": "Enforcement, compliance, liability, grace period",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Complex noun phrases & participle modifiers",
+    "grammarSummary": "Evaluate regulatory risk concisely by combining dense participle modifiers with C1 structures: inverted conditionals (Were enforcement to begin early...), negative inversion (Not only / Rarely), and mandative subjunctive (imperative that...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only does the newly enacted data directive expand cross-border liability, but enforcement penalties double after the grace period.",
+      "Were regional regulators to shorten the grace period, non-compliant vendors would face immediate license suspension.",
+      "It is imperative that counsel map every cross-border liability clause before Q3 enforcement begins."
+    ],
+    "indonesianNote": "Analisis dampak kebijakan di tingkat C1 sering memadukan frasa nomina padat (seperti \"newly enacted enforcement rules\") dengan struktur inversi atau kondisional terbalik untuk menilai paparan liabilitas secara ringkas dan tajam.",
+    "vocab": [
+      {
+        "word": "enforcement",
+        "pos": "noun",
+        "ipa": "/ɪnˈfɔːrsmənt/",
+        "meaningEn": "Active regulatory action imposing penalties for statutory violations",
+        "glossId": "penegakan aturan resmi",
+        "example": "Strict regulatory enforcement begins immediately after the transitional year ends."
+      },
+      {
+        "word": "compliance",
+        "pos": "noun",
+        "ipa": "/kəmˈplaɪəns/",
+        "meaningEn": "Full operational adherence to applicable laws and industry standards",
+        "glossId": "kepatuhan regulasi",
+        "example": "Early compliance turned a statutory hurdle into a commercial advantage."
+      },
+      {
+        "word": "liability",
+        "pos": "noun",
+        "ipa": "/ˌlaɪəˈbɪləti/",
+        "meaningEn": "Legal and financial responsibility for damages or regulatory breaches",
+        "glossId": "tanggung jawab hukum",
+        "example": "Unverified third-party processors can trigger substantial corporate liability."
+      },
+      {
+        "word": "grace period",
+        "pos": "noun phrase",
+        "ipa": "/ɡreɪs ˈpɪəriəd/",
+        "meaningEn": "Temporary transition window allowing firms to comply before penalties apply",
+        "glossId": "masa tenggang penyesuaian",
+        "example": "Regulators granted a twelve-month grace period for legacy infrastructure."
+      },
+      {
+        "word": "jurisdiction",
+        "pos": "noun",
+        "ipa": "/ˌdʒʊərɪsˈdɪkʃən/",
+        "meaningEn": "Geographic or legal territory where a specific regulatory authority applies",
+        "glossId": "wilayah kewenangan hukum",
+        "example": "Each operating jurisdiction enforces distinct data localization thresholds."
+      },
+      {
+        "word": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "meaningEn": "Degree of vulnerability to financial fines or legal sanctions",
+        "glossId": "paparan risiko hukum",
+        "example": "Automated audit logging drastically reduced our cross-border penalty exposure."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s371-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to analyze dual policy risk using negative inversion.",
+      "targetSentence": "Not only does enforcement tighten compliance, but cross-border liability rises sharply.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "enforcement",
+        "tighten",
+        "compliance",
+        "but",
+        "cross",
+        "border",
+        "liability",
+        "rises",
+        "sharply",
+        "do",
+        "tightens"
+      ],
+      "hint": "Split \"cross-border\" into \"cross\" and \"border\", and invert \"does\" after \"Not only\".",
+      "explanation": "Negative inversion pairs tighter enforcement with escalating legal liability."
+    },
+    {
+      "id": "s371-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted conditional assessing an early end to a grace period.",
+      "targetSentence": "Were the grace period to expire early, legacy platforms would face fines.",
+      "wordTiles": [
+        "were",
+        "the",
+        "grace",
+        "period",
+        "to",
+        "expire",
+        "early",
+        "legacy",
+        "platforms",
+        "would",
+        "face",
+        "fines",
+        "was",
+        "faced"
+      ],
+      "hint": "Start with \"Were the grace period to expire early\".",
+      "explanation": "Inverted second conditional evaluates policy-timeline risk concisely."
+    },
+    {
+      "id": "s371-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a mandative subjunctive directive for legal risk mapping.",
+      "targetSentence": "It is imperative that counsel assess every jurisdiction before enforcement starts.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "counsel",
+        "assess",
+        "every",
+        "jurisdiction",
+        "before",
+        "enforcement",
+        "starts",
+        "assesses",
+        "assessed"
+      ],
+      "hint": "Keep \"assess\" uninflected after \"imperative that\".",
+      "explanation": "Mandative subjunctive uses bare infinitive \"assess\" with singular \"counsel\"."
+    },
+    {
+      "id": "s371-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the policy-impact observation: \"___ do multinational firms escape liability simply by outsourcing data storage to third parties.\"",
+      "targetSentence": "Rarely do multinational firms escape liability simply by outsourcing data storage to third parties.",
+      "options": [
+        "Usually",
+        "Rarely",
+        "Often",
+        "Always"
+      ],
+      "correctOption": "Rarely",
+      "explanation": "Fronted \"Rarely\" triggers auxiliary-subject inversion (\"Rarely do...\")."
+    },
+    {
+      "id": "s371-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional compliance safeguard: \"___ that our architecture meets localization rules by August, our penalty exposure drops to zero.\"",
+      "targetSentence": "Provided that our architecture meets localization rules by August, our penalty exposure drops to zero.",
+      "options": [
+        "Despite",
+        "Although",
+        "Unless",
+        "Provided"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" ties zero penalty exposure to timely compliance."
+    },
+    {
+      "id": "s371-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the C1 subjunctive error.",
+      "flawedSentence": "It is essential that every operating subsidiary completes compliance remediation during the grace period.",
+      "targetSentence": "It is essential that every operating subsidiary complete compliance remediation during the grace period.",
+      "options": [
+        "It is essential for every operating subsidiary completes compliance remediation during the grace period.",
+        "It is essential that every operating subsidiary completed compliance remediation during the grace period.",
+        "It is essential that every operating subsidiary complete compliance remediation during the grace period.",
+        "It is essential that every operating subsidiary completing compliance remediation during the grace period."
+      ],
+      "correctOption": "It is essential that every operating subsidiary complete compliance remediation during the grace period.",
+      "explanation": "Mandative subjunctive requires bare infinitive \"complete\" after \"essential that\"."
+    },
+    {
+      "id": "s371-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact regulatory impact assessment.",
+      "targetSentence": "Had we postponed compliance engineering until enforcement opened, remediation costs would have tripled.",
+      "hint": "Notice the inverted third conditional \"Had we postponed\".",
+      "explanation": "Quantifies the financial payoff of proactive regulatory preparation."
+    },
+    {
+      "id": "s371-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this board policy briefing aloud with crisp cadence.",
+      "targetSentence": "Seldom does a newly enacted privacy statute grant an extended grace period without strict reporting milestones.",
+      "phoneticTip": "Stress \"Seldom\", \"newly enacted\", and \"strict reporting milestones\".",
+      "explanation": "Combines a participle modifier (\"newly enacted\") with formal negative inversion."
+    },
+    {
+      "id": "s371-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan seluruh cabang memenuhi syarat kepatuhan selama masa tenggang, paparan risiko hukum kita tetap terkendali.",
+      "prompt": "Translate into C1 policy-analysis English: \"Asalkan seluruh cabang memenuhi syarat kepatuhan selama masa tenggang, paparan risiko hukum kita tetap terkendali.\"",
+      "targetSentence": "Provided that all branches meet compliance requirements during the grace period, our legal exposure stays contained.",
+      "options": [
+        "Provided that all branches meet compliance requirements during the grace period, our legal exposure stays contained.",
+        "Provided that regulators waive compliance permanently, our branches need no legal review.",
+        "Unless all branches ignore compliance requirements during the grace period, our legal exposure grows rapidly.",
+        "Although every branch missed the grace period, our legal exposure disappeared completely."
+      ],
+      "correctOption": "Provided that all branches meet compliance requirements during the grace period, our legal exposure stays contained.",
+      "explanation": "Uses conditional \"Provided that\" with precise regulatory terms."
+    },
+    {
+      "id": "s371-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Revised enforcement guidelines expanding corporate liability take effect across every member jurisdiction next January.\"",
+      "targetSentence": "Pedoman penegakan aturan yang direvisi dan memperluas tanggung jawab hukum perusahaan mulai berlaku di seluruh wilayah kewenangan anggota Januari mendatang.",
+      "options": [
+        "Hanya satu wilayah kewenangan yang mempersempit tanggung jawab hukum perusahaan pada Januari mendatang.",
+        "Pedoman penegakan aturan sebelumnya dicabut tanpa pengganti hingga batas waktu yang belum ditentukan.",
+        "Seluruh perusahaan dibebaskan dari tanggung jawab hukum mulai Januari mendatang di semua wilayah.",
+        "Pedoman penegakan aturan yang direvisi dan memperluas tanggung jawab hukum perusahaan mulai berlaku di seluruh wilayah kewenangan anggota Januari mendatang."
+      ],
+      "correctOption": "Pedoman penegakan aturan yang direvisi dan memperluas tanggung jawab hukum perusahaan mulai berlaku di seluruh wilayah kewenangan anggota Januari mendatang.",
+      "explanation": "Menerjemahkan frasa nomina kompleks dengan participle modifier (\"Revised... expanding...\") secara alami."
+    },
+    {
+      "id": "s371-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each regulatory-impact term with its Indonesian gloss.",
+      "targetSentence": "Matched four regulatory policy-impact terms.",
+      "pairs": [
+        {
+          "left": "enforcement",
+          "right": "penegakan aturan resmi"
+        },
+        {
+          "left": "liability",
+          "right": "tanggung jawab hukum"
+        },
+        {
+          "left": "grace period",
+          "right": "masa tenggang penyesuaian"
+        },
+        {
+          "left": "jurisdiction",
+          "right": "wilayah kewenangan hukum"
+        }
+      ],
+      "explanation": "Essential vocabulary for policy and regulatory risk analysis."
+    },
+    {
+      "id": "s371-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this board policy review between General Counsel and COO.",
+      "targetSentence": "COO: Does the updated regional directive impose immediate fines on existing enterprise deployments? Counsel: Not immediately—regulators granted a nine-month grace period, provided that we file quarterly compliance progress reports. COO: Then let's lock our remediation budget this week so our liability exposure stays minimal.",
+      "dialogueLines": [
+        {
+          "speaker": "COO",
+          "text": "Then let's lock our remediation budget this week so our liability exposure stays minimal."
+        },
+        {
+          "speaker": "COO",
+          "text": "Does the updated regional directive impose immediate fines on existing enterprise deployments?"
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Not immediately—regulators granted a nine-month grace period, provided that we file quarterly compliance progress reports."
+        }
+      ],
+      "correctOrder": [
+        "COO: Does the updated regional directive impose immediate fines on existing enterprise deployments?",
+        "Counsel: Not immediately—regulators granted a nine-month grace period, provided that we file quarterly compliance progress reports.",
+        "COO: Then let's lock our remediation budget this week so our liability exposure stays minimal."
+      ],
+      "explanation": "Impact inquiry -> conditional grace-period briefing -> decisive operational action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s371-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 369,
+      "prompt": "[Review from Stage 369] Complete the compliance statement: \"Not only did we pass quarterly testing, but external ___ confirmed full alignment.\"",
+      "targetSentence": "Not only did we pass quarterly testing, but external attestation confirmed full alignment.",
+      "options": [
+        "hesitation",
+        "attestation",
+        "speculation",
+        "dilution"
+      ],
+      "correctOption": "attestation",
+      "explanation": "Reviews Stage 369 formal compliance term \"attestation\"."
+    },
+    {
+      "id": "s371-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun aturan baru itu menambah beban audit, kepatuhan dini justru memperkuat posisi kami di tender korporasi.",
+      "prompt": "[Review from Stage 269] Translate: \"Meskipun aturan baru itu menambah beban audit, kepatuhan dini justru memperkuat posisi kami di tender korporasi.\"",
+      "targetSentence": "Even though the new rule adds audit overhead, early compliance strengthens our position in enterprise tenders.",
+      "options": [
+        "Despite the new rule adds audit overhead, we delayed compliance indefinitely.",
+        "Early compliance weakened our position because enterprise buyers dislike verified rules.",
+        "Even though the new rule adds audit overhead, early compliance strengthens our position in enterprise tenders.",
+        "Because the new rule removes all audits, we stopped bidding on enterprise tenders."
+      ],
+      "correctOption": "Even though the new rule adds audit overhead, early compliance strengthens our position in enterprise tenders.",
+      "explanation": "Reviews Stage 269 concessive framing (\"Even though...\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,318 @@
+{
+  "stageId": 226,
+  "stageNumber": 226,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Making Logical Guesses Right Now",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Modals of deduction (must be, can't be, might)",
+  "vocabTheme": "Clues, assumptions, observations",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Modals of deduction (must be, can't be, might)",
+    "grammarSummary": "When reasoning from present clues, use \"must be\" when you feel nearly sure something is true, \"can't be\" when you feel sure it is impossible, and \"might/could be\" when an explanation is only possible.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If her umbrella is dripping by the door, it must be raining heavily outside.",
+      "That can't be Daniel's car—he would never park across two spaces.",
+      "The projector might be overheating, or the adapter could be loose."
+    ],
+    "indonesianNote": "Untuk menyimpulkan sesuatu saat ini, lawan kata dari \"must be\" (pasti) adalah \"can't be\" (tidak mungkin), BUKAN \"mustn't be\". Gunakan \"might be\" atau \"could be\" jika Anda baru menduga berdasarkan petunjuk terbatas.",
+    "vocab": [
+      {
+        "word": "clues",
+        "pos": "noun",
+        "ipa": "/kluːz/",
+        "meaningEn": "Small observable facts that help you figure out what happened",
+        "glossId": "petunjuk",
+        "example": "Wet footprints near the entrance gave us clear clues."
+      },
+      {
+        "word": "assumptions",
+        "pos": "noun",
+        "ipa": "/əˈsʌmpʃənz/",
+        "meaningEn": "Beliefs accepted as true without complete direct proof",
+        "glossId": "asumsi",
+        "example": "Check the numbers carefully instead of relying on quick assumptions."
+      },
+      {
+        "word": "observations",
+        "pos": "noun",
+        "ipa": "/ˌɑːbzərˈveɪʃənz/",
+        "meaningEn": "Details noticed by watching or listening attentively",
+        "glossId": "pengamatan",
+        "example": "Her sharp observations helped the mechanic locate the rattle."
+      },
+      {
+        "word": "deduce",
+        "pos": "verb",
+        "ipa": "/dɪˈduːs/",
+        "meaningEn": "To reach a logical conclusion from available evidence",
+        "glossId": "menyimpulkan",
+        "example": "From the dark windows, we deduced the cafe was closed."
+      },
+      {
+        "word": "unlikely",
+        "pos": "adjective",
+        "ipa": "/ʌnˈlaɪkli/",
+        "meaningEn": "Not very probable based on what you already know",
+        "glossId": "kecil kemungkinannya",
+        "example": "It seems unlikely that the parcel will arrive during a storm."
+      },
+      {
+        "word": "plausible",
+        "pos": "adjective",
+        "ipa": "/ˈplɔːzəbəl/",
+        "meaningEn": "Seeming reasonable and believable given the clues",
+        "glossId": "masuk akal",
+        "example": "A brief server reboot is the most plausible explanation."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s226-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to make a strong deduction from a visible clue.",
+      "targetSentence": "If the lights are off, the studio must be empty.",
+      "wordTiles": [
+        "if",
+        "the",
+        "lights",
+        "are",
+        "off",
+        "the",
+        "studio",
+        "must",
+        "be",
+        "empty",
+        "mustn't",
+        "being"
+      ],
+      "hint": "Use \"must be\" for a confident present deduction.",
+      "explanation": "\"Must be\" expresses near certainty based on clear visual evidence."
+    },
+    {
+      "id": "s226-ex02",
+      "type": "word_bank",
+      "prompt": "Build a logical sentence ruling out an impossible assumption.",
+      "targetSentence": "That can't be Maya's desk because she would keep it tidy.",
+      "wordTiles": [
+        "that",
+        "can't",
+        "be",
+        "maya's",
+        "desk",
+        "because",
+        "she",
+        "would",
+        "keep",
+        "it",
+        "tidy",
+        "mustn't",
+        "kept"
+      ],
+      "hint": "Use \"can't be\" to express logical impossibility.",
+      "explanation": "In English deduction, \"can't be\" is the true opposite of \"must be\"."
+    },
+    {
+      "id": "s226-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to express an uncertain possibility.",
+      "targetSentence": "If the bus is late, traffic might be heavy downtown.",
+      "wordTiles": [
+        "if",
+        "the",
+        "bus",
+        "is",
+        "late",
+        "traffic",
+        "might",
+        "be",
+        "heavy",
+        "downtown",
+        "must",
+        "being"
+      ],
+      "hint": "Use \"might be\" when other explanations are still possible.",
+      "explanation": "\"Might be\" shows a plausible guess without claiming certainty."
+    },
+    {
+      "id": "s226-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the logical deduction: \"If she has not eaten since seven a.m., she ___ starving by now.\"",
+      "targetSentence": "If she has not eaten since seven a.m., she must be starving by now.",
+      "options": [
+        "can't be",
+        "must to be",
+        "shouldn't be",
+        "must be"
+      ],
+      "correctOption": "must be",
+      "explanation": "Strong evidence leads to the deduction \"must be\"."
+    },
+    {
+      "id": "s226-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right negative deduction: \"That ___ the final bill—we only ordered two coffees and a pastry.\"",
+      "targetSentence": "That can't be the final bill—we only ordered two coffees and a pastry.",
+      "options": [
+        "don't be",
+        "isn't must be",
+        "can't be",
+        "mustn't be"
+      ],
+      "correctOption": "can't be",
+      "explanation": "Use \"can't be\" (never \"mustn't be\") when a clue makes something seem impossible."
+    },
+    {
+      "id": "s226-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the negative modal of deduction.",
+      "flawedSentence": "If his coat is gone, he mustn't be still in the building.",
+      "targetSentence": "If his coat is gone, he can't be still in the building.",
+      "options": [
+        "If his coat is gone, he mustn't be still in the building.",
+        "If his coat is gone, he can't be still in the building.",
+        "If his coat is gone, he can't being still in the building.",
+        "If his coat is gone, he must not to be still in the building."
+      ],
+      "correctOption": "If his coat is gone, he can't be still in the building.",
+      "explanation": "\"Mustn't\" expresses prohibition, whereas \"can't be\" expresses logical impossibility."
+    },
+    {
+      "id": "s226-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the colleague's observation.",
+      "targetSentence": "Could you tell me if the lobby elevator might be under maintenance?",
+      "hint": "Listen for \"lobby elevator\" and \"under maintenance\".",
+      "explanation": "Combines an indirect question with a cautious deduction."
+    },
+    {
+      "id": "s226-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this logical guess aloud with clear emphasis on the modal.",
+      "targetSentence": "If nobody answered the buzzer, they must be recording in the back room.",
+      "phoneticTip": "Stress \"must\" slightly to signal confident reasoning.",
+      "explanation": "Uses \"must be + verb-ing\" to deduce an ongoing action right now."
+    },
+    {
+      "id": "s226-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika kopinya masih panas, dia pasti baru saja berada di meja ini.",
+      "prompt": "Translate into English: \"Jika kopinya masih panas, dia pasti baru saja berada di meja ini.\"",
+      "targetSentence": "If his coffee is still hot, he must be nearby right now.",
+      "options": [
+        "If his coffee is still hot, he must be nearby right now.",
+        "If his coffee is still hot, he can't be anywhere near the office.",
+        "Because his coffee turned cold, he must be pouring a fresh cup.",
+        "Unless his coffee is hot, he might be living in another city."
+      ],
+      "correctOption": "If his coffee is still hot, he must be nearby right now.",
+      "explanation": "A warm cup is strong present evidence supporting \"must be\"."
+    },
+    {
+      "id": "s226-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"That can't be the right address because the building is a warehouse.\"",
+      "targetSentence": "Itu tidak mungkin alamat yang benar karena bangunannya adalah sebuah gudang.",
+      "options": [
+        "Tidak ada petunjuk yang menjelaskan mengapa toko itu pindah.",
+        "Itu tidak mungkin alamat yang benar karena bangunannya adalah sebuah gudang.",
+        "Itu pasti alamat yang benar karena pintunya sedang terbuka lebar.",
+        "Asumsi kita mungkin salah karena gudangnya baru saja direnovasi."
+      ],
+      "correctOption": "Itu tidak mungkin alamat yang benar karena bangunannya adalah sebuah gudang.",
+      "explanation": "\"That can't be\" diterjemahkan secara alami menjadi \"Itu tidak mungkin\"."
+    },
+    {
+      "id": "s226-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each logical-reasoning term with its Indonesian meaning.",
+      "targetSentence": "Matched four deduction and observation terms.",
+      "pairs": [
+        {
+          "left": "clues",
+          "right": "petunjuk"
+        },
+        {
+          "left": "assumptions",
+          "right": "asumsi"
+        },
+        {
+          "left": "observations",
+          "right": "pengamatan"
+        },
+        {
+          "left": "plausible",
+          "right": "masuk akal"
+        }
+      ],
+      "explanation": "Core terms for evaluating clues and stating logical guesses."
+    },
+    {
+      "id": "s226-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this office clue-solving exchange into natural order.",
+      "targetSentence": "Elena: Why is the conference room door locked before our nine o'clock meeting? Sam: That can't be right—the calendar shows our booking is confirmed. Elena: Look at the wet floor sign; the crew might be finishing a quick clean.",
+      "dialogueLines": [
+        {
+          "speaker": "Elena",
+          "text": "Look at the wet floor sign; the crew might be finishing a quick clean."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Why is the conference room door locked before our nine o'clock meeting?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "That can't be right—the calendar shows our booking is confirmed."
+        }
+      ],
+      "correctOrder": [
+        "Elena: Why is the conference room door locked before our nine o'clock meeting?",
+        "Sam: That can't be right—the calendar shows our booking is confirmed.",
+        "Elena: Look at the wet floor sign; the crew might be finishing a quick clean."
+      ],
+      "explanation": "Observation -> rule out error with \"can't be\" -> plausible guess with \"might be\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s226-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 217,
+      "prompt": "[Review from Stage 217] Complete the cautious note: \"Clearer prompts ___ reduce errors in automated summaries.\"",
+      "targetSentence": "Clearer prompts could reduce errors in automated summaries.",
+      "options": [
+        "could",
+        "were",
+        "did",
+        "could to"
+      ],
+      "correctOption": "could",
+      "explanation": "Reviews Stage 217 modal of possibility \"could + base verb\"."
+    },
+    {
+      "id": "s226-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 81,
+      "prompt": "[Review from Stage 81] Complete the past clue: \"The café lights ___ still on when I walked past at ten.\"",
+      "targetSentence": "The café lights were still on when I walked past at ten.",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "be"
+      ],
+      "correctOption": "were",
+      "explanation": "Reviews Stage 81 plural past simple \"were\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

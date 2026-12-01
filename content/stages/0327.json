@@ -1,0 +1,316 @@
+{
+  "stageId": 327,
+  "stageNumber": 327,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Synthesizing Customer Feedback Themes",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Quantifiers + qualitative evidence",
+  "vocabTheme": "Friction, feature requests, NPS",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Quantifiers + qualitative evidence",
+    "grammarSummary": "Turn raw user interviews and NPS comments into persuasive product insights by pairing calibrated quantifiers (a sizeable share, a recurring minority, nearly two-thirds) with concise qualitative quotes and hedged next steps.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite praising our export speed, nearly two-thirds of enterprise admins flagged permission friction.",
+      "What surfaced most consistently across forty NPS interviews was confusion around seat billing.",
+      "We might want to prioritize bulk user imports, since a sizeable share of mid-market teams requested it."
+    ],
+    "indonesianNote": "Saat merangkum masukan pelanggan, hindari frasa samar seperti \"many users say\". Gabungkan pengukur jumlah yang akurat (nearly two-thirds, a recurring minority, a sizeable share) dengan bukti kutipan kualitatif agar rekomendasi produk lebih meyakinkan.",
+    "vocab": [
+      {
+        "word": "synthesize",
+        "pos": "verb",
+        "ipa": "/ˈsɪnθəsaɪz/",
+        "meaningEn": "To combine scattered findings into coherent themes",
+        "glossId": "merangkum temuan",
+        "example": "We synthesized eighty support tickets into three actionable roadmap themes."
+      },
+      {
+        "word": "detractor",
+        "pos": "noun",
+        "ipa": "/dɪˈtræktər/",
+        "meaningEn": "A dissatisfied customer giving a low NPS loyalty score",
+        "glossId": "pelanggan tidak puas",
+        "example": "Most detractors cited slow CSV imports rather than pricing."
+      },
+      {
+        "word": "recurring",
+        "pos": "adjective",
+        "ipa": "/rɪˈkɜːrɪŋ/",
+        "meaningEn": "Appearing repeatedly across multiple interviews or reports",
+        "glossId": "berulang",
+        "example": "Unclear role permissions emerged as a recurring theme across regions."
+      },
+      {
+        "word": "qualitative",
+        "pos": "adjective",
+        "ipa": "/ˈkwɑːlɪteɪtɪv/",
+        "meaningEn": "Based on descriptive observations and customer stories",
+        "glossId": "kualitatif",
+        "example": "Qualitative interview clips brought the dry NPS chart to life."
+      },
+      {
+        "word": "sentiment",
+        "pos": "noun",
+        "ipa": "/ˈsɛntɪmənt/",
+        "meaningEn": "The overall emotional tone expressed in customer feedback",
+        "glossId": "sentimen pelanggan",
+        "example": "Customer sentiment rebounded sharply after we simplified invoice exports."
+      },
+      {
+        "word": "pain point",
+        "pos": "noun",
+        "ipa": "/ˈpeɪn pɔɪnt/",
+        "meaningEn": "A specific recurring frustration users experience in a workflow",
+        "glossId": "keluhan utama",
+        "example": "Manual seat provisioning remains the top pain point for IT leads."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s327-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to combine positive feedback with a quantified pain point.",
+      "targetSentence": "Despite praising speed, most enterprise buyers flagged billing friction.",
+      "wordTiles": [
+        "despite",
+        "praising",
+        "speed",
+        "most",
+        "enterprise",
+        "buyers",
+        "flagged",
+        "billing",
+        "friction",
+        "praised",
+        "although"
+      ],
+      "hint": "Start with \"Despite praising speed\".",
+      "explanation": "Balancing praise and friction in one sentence prevents feedback summaries from sounding one-sided."
+    },
+    {
+      "id": "s327-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that spotlights the top recurring customer theme.",
+      "targetSentence": "What frustrated respondents most was repeating verification across workspaces.",
+      "wordTiles": [
+        "what",
+        "frustrated",
+        "respondents",
+        "most",
+        "was",
+        "repeating",
+        "verification",
+        "across",
+        "workspaces",
+        "frustrating",
+        "were"
+      ],
+      "hint": "Use \"What frustrated respondents most was...\".",
+      "explanation": "A what-cleft puts the clearest customer pain point directly in focus."
+    },
+    {
+      "id": "s327-ex03",
+      "type": "word_bank",
+      "prompt": "Form a hedged product recommendation backed by NPS evidence.",
+      "targetSentence": "We might want to prioritize bulk imports based on detractor feedback.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "prioritize",
+        "bulk",
+        "imports",
+        "based",
+        "on",
+        "detractor",
+        "feedback",
+        "prioritizing",
+        "must"
+      ],
+      "hint": "Begin with \"We might want to prioritize\".",
+      "explanation": "Grounding a hedged proposal in detractor feedback makes prioritization objective."
+    },
+    {
+      "id": "s327-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the feedback deduction: \"Our latest pricing email ___ confused smaller agencies, judging by thirty NPS comments.\"",
+      "targetSentence": "Our latest pricing email must have confused smaller agencies, judging by thirty NPS comments.",
+      "options": [
+        "must have",
+        "must had",
+        "might has",
+        "could confusing"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" draws a strong conclusion from consistent qualitative evidence."
+    },
+    {
+      "id": "s327-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the balanced synthesis: \"___ a slight dip in overall NPS, sentiment among power users stayed remarkably upbeat.\"",
+      "targetSentence": "In spite of a slight dip in overall NPS, sentiment among power users stayed remarkably upbeat.",
+      "options": [
+        "Although",
+        "In spite of",
+        "Despite of",
+        "Whereas"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" links smoothly to the noun phrase \"a slight dip in overall NPS\"."
+    },
+    {
+      "id": "s327-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the grammatically sound synthesis of customer interviews.",
+      "flawedSentence": "A sizeable share of respondents might has missed the new export shortcut.",
+      "targetSentence": "A sizeable share of respondents might have missed the new export shortcut.",
+      "options": [
+        "A sizeable share of respondents must missing the new export shortcut.",
+        "A sizeable share of respondents might had missed the new export shortcut.",
+        "A sizeable share of respondents might have missed the new export shortcut.",
+        "A sizeable share of respondents might has missed the new export shortcut."
+      ],
+      "correctOption": "A sizeable share of respondents might have missed the new export shortcut.",
+      "explanation": "Modal \"might\" is always followed by \"have + past participle\"."
+    },
+    {
+      "id": "s327-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact customer insight summary.",
+      "targetSentence": "We could have avoided half of those support tickets by surfacing clearer tooltip copy.",
+      "hint": "Listen for \"could have avoided\" and \"tooltip copy\".",
+      "explanation": "Connecting ticket volume to specific UX friction helps teams spot high-ROI fixes."
+    },
+    {
+      "id": "s327-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this research synthesis aloud with clear contrast between quantity and qualitative detail.",
+      "targetSentence": "Despite strong overall sentiment, nearly a third of detractors cited slow search as their main pain point.",
+      "phoneticTip": "Stress \"nearly a third\", \"detractors\", and \"slow search\" cleanly.",
+      "explanation": "Quantifying a qualitative theme gives executives immediate clarity on scale and severity."
+    },
+    {
+      "id": "s327-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun skor kepuasan secara keseluruhan tinggi, keluhan utama yang berulang adalah lambatnya impor data.",
+      "prompt": "Translate into English: \"Meskipun skor kepuasan secara keseluruhan tinggi, keluhan utama yang berulang adalah lambatnya impor data.\"",
+      "targetSentence": "Despite high overall satisfaction scores, a recurring pain point was slow data imports.",
+      "options": [
+        "Because satisfaction scores were low, nobody ever tried importing data.",
+        "Despite slow data imports, customers never mentioned any recurring pain points.",
+        "Satisfaction scores must have dropped because imports were too fast.",
+        "Despite high overall satisfaction scores, a recurring pain point was slow data imports."
+      ],
+      "correctOption": "Despite high overall satisfaction scores, a recurring pain point was slow data imports.",
+      "explanation": "\"Keluhan utama yang berulang\" translates naturally as \"a recurring pain point\"."
+    },
+    {
+      "id": "s327-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What stood out most in qualitative interviews was how strongly teams wanted audit exports.\"",
+      "targetSentence": "Hal yang paling menonjol dalam wawancara kualitatif adalah betapa kuatnya keinginan tim akan ekspor audit.",
+      "options": [
+        "Hal yang paling menonjol dalam wawancara kualitatif adalah betapa kuatnya keinginan tim akan ekspor audit.",
+        "Ekspor audit adalah satu-satunya fitur yang gagal dibahas dalam wawancara.",
+        "Semua tim sudah menonaktifkan fitur ekspor audit sejak kuartal lalu.",
+        "Wawancara kualitatif menunjukkan bahwa tim sama sekali tidak memerlukan ekspor audit."
+      ],
+      "correctOption": "Hal yang paling menonjol dalam wawancara kualitatif adalah betapa kuatnya keinginan tim akan ekspor audit.",
+      "explanation": "\"What stood out most\" = \"Hal yang paling menonjol\"."
+    },
+    {
+      "id": "s327-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each customer-research term with its Indonesian meaning.",
+      "targetSentence": "Matched four customer feedback terms.",
+      "pairs": [
+        {
+          "left": "synthesize",
+          "right": "merangkum temuan"
+        },
+        {
+          "left": "detractor",
+          "right": "pelanggan tidak puas"
+        },
+        {
+          "left": "recurring",
+          "right": "berulang"
+        },
+        {
+          "left": "pain point",
+          "right": "keluhan utama"
+        }
+      ],
+      "explanation": "Clear research vocabulary helps you turn raw feedback into roadmap decisions."
+    },
+    {
+      "id": "s327-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quarterly NPS synthesis discussion.",
+      "targetSentence": "Yuki: Did any single feature request dominate last month's NPS comments? Lucas: Yes, nearly half of mid-market detractors asked for automated PDF invoicing. Yuki: Good to know—we might want to pull that into Q4 ahead of custom themes.",
+      "dialogueLines": [
+        {
+          "speaker": "Lucas",
+          "text": "Yes, nearly half of mid-market detractors asked for automated PDF invoicing."
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Good to know—we might want to pull that into Q4 ahead of custom themes."
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Did any single feature request dominate last month's NPS comments?"
+        }
+      ],
+      "correctOrder": [
+        "Yuki: Did any single feature request dominate last month's NPS comments?",
+        "Lucas: Yes, nearly half of mid-market detractors asked for automated PDF invoicing.",
+        "Yuki: Good to know—we might want to pull that into Q4 ahead of custom themes."
+      ],
+      "explanation": "Ask for the dominant pattern -> quantify the theme -> translate directly into a roadmap adjustment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s327-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 326,
+      "prompt": "[Review from Stage 326] Choose the blameless phrasing for an incident summary.",
+      "targetSentence": "The missing validation check allowed an empty payload to reach production.",
+      "options": [
+        "The night shift ruined our uptime by ignoring obvious errors.",
+        "Someone on the billing squad clearly forgot how to write basic tests.",
+        "The missing validation check allowed an empty payload to reach production.",
+        "Junior engineers carelessly pushed broken code without paying attention."
+      ],
+      "correctOption": "The missing validation check allowed an empty payload to reach production.",
+      "explanation": "Blameless summaries focus on missing system safeguards rather than faulting people."
+    },
+    {
+      "id": "s327-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 285,
+      "prompt": "[Review from Stage 285] Complete the client discovery paraphrase: \"So if I heard you right, your main constraint is ___ before Q1.\"",
+      "targetSentence": "So if I heard you right, your main constraint is onboarding three hundred staff before Q1.",
+      "options": [
+        "to ignored three hundred staff",
+        "onboarding three hundred staff",
+        "for onboard three hundred staff",
+        "onboarded three hundred staff"
+      ],
+      "correctOption": "onboarding three hundred staff",
+      "explanation": "Use a gerund phrase (\"onboarding...\") cleanly after \"is\" to paraphrase a client requirement."
+    }
+  ],
+  "contentStatus": "authored"
+}

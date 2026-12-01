@@ -1,0 +1,190 @@
+{
+  "stageId": 490,
+  "stageNumber": 490,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Improvisational Storytelling & Banter",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Creative agility & idiomatic spark",
+  "vocabTheme": "Unexpected prompts & twists",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Creative agility & idiomatic spark",
+    "grammarSummary": "Great improvisational banter thrives on \"yes, and\" agility: accepting a wild twist, heightening it with dry understatement or vivid idioms, and pivoting smoothly without breaking comedic timing.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, smuggling a runaway espresso machine through customs was hardly on my itinerary.",
+      "Be that as it may, I'm not entirely convinced a talking seagull counts as a reliable tour guide.",
+      "Try as the captain might to keep a straight face, the entire deck erupted before we cleared the pier."
+    ],
+    "indonesianNote": "Dalam improvisasi cerita dan candaan cerdas (banter), kunci level C2 adalah kelincahan menerima kejutan lawan bicara lalu mengangkatnya dengan kontras halus (understatement) dan idiom hidup tanpa terdengar memaksakan lelucon.",
+    "vocab": [
+      {
+        "word": "repartee",
+        "pos": "noun",
+        "ipa": "/ˌrɛpɑːrˈteɪ/",
+        "meaningEn": "Quick, witty back-and-forth conversation",
+        "glossId": "balas-membalas candaan cerdas",
+        "example": "Their effortless repartee kept the midnight storytelling lounge roaring."
+      },
+      {
+        "word": "curveball",
+        "pos": "noun",
+        "ipa": "/ˈkɜːrvbɔːl/",
+        "meaningEn": "An unexpected twist or tricky surprise thrown your way",
+        "glossId": "kejutan tak terduga",
+        "example": "The moderator tossed a wild curveball right in the middle of his story."
+      },
+      {
+        "word": "roll with the punches",
+        "pos": "idiom",
+        "ipa": "/roʊl wɪð ðə ˈpʌntʃɪz/",
+        "meaningEn": "To adapt smoothly and good-humoredly to sudden setbacks",
+        "glossId": "beradaptasi luwes menghadapi kejutan",
+        "example": "Seasoned improvisers roll with the punches whenever a prop vanishes."
+      },
+      {
+        "word": "punchline",
+        "pos": "noun",
+        "ipa": "/ˈpʌntʃlaɪn/",
+        "meaningEn": "The final witty line that delivers the comedic payoff",
+        "glossId": "kalimat pamungkas lelucon",
+        "example": "A half-second pause right before the punchline doubled the laughter."
+      },
+      {
+        "word": "quips",
+        "pos": "noun",
+        "ipa": "/kwɪps/",
+        "meaningEn": "Short, clever, spontaneous remarks tossed into banter",
+        "glossId": "celetukan cerdas spontan",
+        "example": "Her dry quips turned a mundane train delay into an unforgettable tale."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s490-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are on stage at a live storytelling night in Melbourne. The host hands you an envelope with a surprise twist: your character just mistook a diplomatic motorcade for an airport shuttle.",
+      "npcLine": "Alright, twist card one: the tinted doors swing open and you realize it's an ambassador's car. How do you play it?",
+      "prompt": "Accept the twist with dry C2 understatement and comedic poise.",
+      "targetSentence": "Suffice it to say, arriving in flip-flops beside three bodyguards was hardly my smoothest entrance.",
+      "options": [
+        "I politely inform the chauffeur that I reserved a standard hotel transfer, step back onto the curb, and wait for the right van.",
+        "Suffice it to say, arriving in flip-flops beside three bodyguards was hardly my smoothest entrance.",
+        "I pause the story for a second and ask the host to clarify how an airport shuttle could possibly resemble a diplomatic convoy.",
+        "Since diplomatic motorcades rarely idle outside commercial arrival gates, let's adjust the premise so the setup feels more plausible."
+      ],
+      "correctOption": "Suffice it to say, arriving in flip-flops beside three bodyguards was hardly my smoothest entrance.",
+      "explanation": "Uses \"Suffice it to say\" + \"hardly my smoothest entrance\" for classic deadpan escalation."
+    },
+    {
+      "id": "s490-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host jumps into character as the baffled protocol officer sitting across from you.",
+      "npcLine": "Excuse me, sir, your name isn't on the summit manifest—who exactly invited you?",
+      "prompt": "Improvise a quick-witted, diplomatic comeback without breaking character.",
+      "targetSentence": "Be that as it may, I'm not entirely convinced anyone here would turn down a fresh thermos of Javanese coffee.",
+      "options": [
+        "I insist that protocol must have misplaced the revised guest addendum and ask him to verify my credentials with the embassy desk.",
+        "I break character for a moment to remind the audience that we are improvising a comedic scenario on stage in Melbourne.",
+        "I immediately apologize for the security mix-up and offer to step out at the next intersection so the convoy can stay on schedule.",
+        "Be that as it may, I'm not entirely convinced anyone here would turn down a fresh thermos of Javanese coffee."
+      ],
+      "correctOption": "Be that as it may, I'm not entirely convinced anyone here would turn down a fresh thermos of Javanese coffee.",
+      "explanation": "Pairs high-register \"Be that as it may\" with playful \"not entirely convinced\" to charm the character."
+    },
+    {
+      "id": "s490-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The audience laughs, and the host throws another curveball: the ambassador actually takes a sip and asks for your opinion on trade tariffs.",
+      "npcLine": "Remarkable brew! Since you're here, what's your candid take on maritime spice tariffs?",
+      "prompt": "Roll with the curveball using vivid C2 concessive agility.",
+      "targetSentence": "Try as I might to sound like an economist, I'd hardly cut corners on good cinnamon for a two-percent margin.",
+      "options": [
+        "I note that bilateral spice tariffs are governed by regional customs schedules and depend heavily on seasonal export quotas.",
+        "I admit candidly that maritime trade policy is outside my expertise and suggest we enjoy the coffee quietly until the gala.",
+        "Try as I might to sound like an economist, I'd hardly cut corners on good cinnamon for a two-percent margin.",
+        "I joke with the host that introducing macroeconomic trade policy is a bit heavy for an evening comedy storytelling show."
+      ],
+      "correctOption": "Try as I might to sound like an economist, I'd hardly cut corners on good cinnamon for a two-percent margin.",
+      "explanation": "Combines \"Try as I might\" with \"hardly cut corners\" to pivot absurdly yet coherently."
+    },
+    {
+      "id": "s490-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host escalates one more time: the motorcade pulls up to the gala red carpet with cameras flashing.",
+      "npcLine": "The photographers think you're the keynote mystery guest! Do you bolt or own the moment?",
+      "prompt": "Heighten the scene with poised narrative flair.",
+      "targetSentence": "Notwithstanding the sheer absurdity of wearing a crumpled hoodie on a red carpet, I gave a regal wave and strolled right in.",
+      "options": [
+        "Notwithstanding the sheer absurdity of wearing a crumpled hoodie on a red carpet, I gave a regal wave and strolled right in.",
+        "I stay ducked inside the back seat until the protocol team clears the press line so I can slip out through a side entrance.",
+        "I signal the host to wrap the scene right there, since walking onto a diplomatic red carpet stretches the premise a bit far.",
+        "I step out and explain clearly to the assembled reporters that I am simply a stranded traveler caught in an amusing mix-up."
+      ],
+      "correctOption": "Notwithstanding the sheer absurdity of wearing a crumpled hoodie on a red carpet, I gave a regal wave and strolled right in.",
+      "explanation": "Formal \"Notwithstanding\" juxtaposed against \"crumpled hoodie\" creates sharp comic contrast."
+    },
+    {
+      "id": "s490-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks how this wild fictional evening finally wrapped up.",
+      "npcLine": "And how did your accidental diplomatic career end before midnight?",
+      "prompt": "Deliver a witty, idiomatic resolution that ties back to the opening.",
+      "targetSentence": "Let's just say my diplomatic career didn't pan out, albeit I did score a free ride back to the airport.",
+      "options": [
+        "Let's just say my diplomatic career didn't pan out, albeit I did score a free ride back to the airport.",
+        "The ambassador was so charmed by my coffee that he invited me to join the trade delegation for the rest of the summit.",
+        "By the time I sorted out the mix-up, my connecting flight had departed, leaving me with an unexpectedly long hotel stay.",
+        "Eventually the protocol officer verified my boarding pass, thanked me for the coffee, and the evening wound down quietly."
+      ],
+      "correctOption": "Let's just say my diplomatic career didn't pan out, albeit I did score a free ride back to the airport.",
+      "explanation": "Callback punchline using \"pan out\" and \"albeit\" lands the improvisation cleanly."
+    },
+    {
+      "id": "s490-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your playful sign-off aloud to thank the audience and host.",
+      "targetSentence": "When life tosses a curveball like that, rolling with the punches beats a rigid script every time.",
+      "phoneticTip": "Smile lightly through \"rolling with the punches\" and land warmly on \"every time\".",
+      "explanation": "Wraps up the improvisational set with crisp rhythm and idiomatic sparkle."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s490-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 489,
+      "prompt": "[Review from Stage 489] Complete the reflection: \"In ___, that missed train turned out to be a blessing.\"",
+      "targetSentence": "In hindsight, that missed train turned out to be a blessing.",
+      "options": [
+        "prosody",
+        "hindsight",
+        "repartee",
+        "cohesion"
+      ],
+      "correctOption": "hindsight",
+      "explanation": "\"In hindsight\" means looking back with later clarity."
+    },
+    {
+      "id": "s490-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 481,
+      "prompt": "[Review from Stage 481] Complete the idiom: \"Hosting a live improv night without notes was a true ___.\"",
+      "targetSentence": "Hosting a live improv night without notes was a true baptism by fire.",
+      "options": [
+        "grain of salt",
+        "silver lining",
+        "baptism by fire",
+        "second nature"
+      ],
+      "correctOption": "baptism by fire",
+      "explanation": "\"Baptism by fire\" describes an intense, trial-by-action first experience."
+    }
+  ],
+  "contentStatus": "authored"
+}

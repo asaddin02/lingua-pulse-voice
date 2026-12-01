@@ -1,0 +1,320 @@
+{
+  "stageId": 171,
+  "stageNumber": 171,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Imagining Hypothetical Choices",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Second conditional (If I were..., I would...)",
+  "vocabTheme": "Career pivots, windfalls, dilemmas",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Second Conditional for Hypothetical Dilemmas",
+    "grammarSummary": "Use \"If + past simple, would/could + base verb\" to talk about imaginary, unlikely, or hypothetical choices right now or in the future.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If I were offered a job abroad, I would take six months to prepare.",
+      "If she won a sudden windfall, she would pay off her student loan first.",
+      "What would you change if you ran your company for a single week?"
+    ],
+    "indonesianNote": "Untuk pengandaian yang tidak nyata saat ini (second conditional), gunakan past simple setelah \"if\" dan \"would\" pada klausa hasil. Dalam bahasa Inggris baku, \"If I were you\" lebih dianjurkan daripada \"If I was you\".",
+    "vocab": [
+      {
+        "word": "dilemma",
+        "pos": "noun",
+        "ipa": "/dɪˈlɛmə/",
+        "meaningEn": "A difficult choice between two equally challenging options",
+        "glossId": "dilema",
+        "example": "Choosing between a promotion and moving closer to family is a tough dilemma."
+      },
+      {
+        "word": "windfall",
+        "pos": "noun",
+        "ipa": "/ˈwɪndfɔːl/",
+        "meaningEn": "An unexpected sum of money received suddenly",
+        "glossId": "rezeki nomplok",
+        "example": "If I received a windfall, I would save half for emergencies."
+      },
+      {
+        "word": "pivot",
+        "pos": "noun",
+        "ipa": "/ˈpɪvət/",
+        "meaningEn": "A major shift in career direction or business strategy",
+        "glossId": "perubahan arah",
+        "example": "Her career pivot from accounting to UX design took careful planning."
+      },
+      {
+        "word": "sabbatical",
+        "pos": "noun",
+        "ipa": "/səˈbætɪkəl/",
+        "meaningEn": "An extended paid or unpaid break from regular work",
+        "glossId": "cuti panjang belajar",
+        "example": "If my employer offered a sabbatical, I would study architecture in Kyoto."
+      },
+      {
+        "word": "relocate",
+        "pos": "verb",
+        "ipa": "/ˌriːloʊˈkeɪt/",
+        "meaningEn": "To move to a different city or country for work",
+        "glossId": "pindah domisili",
+        "example": "Would you relocate overseas if your dream studio hired you?"
+      },
+      {
+        "word": "entrepreneur",
+        "pos": "noun",
+        "ipa": "/ˌɑːntrəprəˈnɜːr/",
+        "meaningEn": "Someone who starts and runs a new business venture",
+        "glossId": "wirausahawan",
+        "example": "If he had enough savings, he would become a full-time entrepreneur."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s171-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to give advice using \"If I were you\".",
+      "targetSentence": "If I were you, I would negotiate a flexible start date.",
+      "wordTiles": [
+        "if",
+        "i",
+        "were",
+        "you",
+        "i",
+        "would",
+        "negotiate",
+        "a",
+        "flexible",
+        "start",
+        "date",
+        "will",
+        "am"
+      ],
+      "hint": "Use \"were\" after \"If I\" and \"would\" before \"negotiate\".",
+      "explanation": "\"If I were you, I would...\" is the standard polite formula for hypothetical advice."
+    },
+    {
+      "id": "s171-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hypothetical sentence about an unexpected windfall.",
+      "targetSentence": "If we inherited a windfall, we would fund a neighborhood library.",
+      "wordTiles": [
+        "if",
+        "we",
+        "inherited",
+        "a",
+        "windfall",
+        "we",
+        "would",
+        "fund",
+        "a",
+        "neighborhood",
+        "library",
+        "inherit",
+        "will"
+      ],
+      "hint": "Pair past simple \"inherited\" with \"would fund\".",
+      "explanation": "Second conditional uses past simple in the if-clause for imaginary scenarios."
+    },
+    {
+      "id": "s171-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about a career pivot.",
+      "targetSentence": "Would you relocate abroad if a rival firm doubled your salary?",
+      "wordTiles": [
+        "would",
+        "you",
+        "relocate",
+        "abroad",
+        "if",
+        "a",
+        "rival",
+        "firm",
+        "doubled",
+        "your",
+        "salary",
+        "will",
+        "doubles"
+      ],
+      "hint": "Start the question with \"Would you\".",
+      "explanation": "In second conditional questions, invert \"Would + subject + base verb\"."
+    },
+    {
+      "id": "s171-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical choice: \"If she ___ a full year off, she would write a graphic novel.\"",
+      "targetSentence": "If she took a full year off, she would write a graphic novel.",
+      "options": [
+        "will take",
+        "took",
+        "takes",
+        "taking"
+      ],
+      "correctOption": "took",
+      "explanation": "Use past simple \"took\" in the if-clause of a second conditional."
+    },
+    {
+      "id": "s171-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the result clause: \"If my commute were shorter, I ___ join an evening pottery class.\"",
+      "targetSentence": "If my commute were shorter, I would join an evening pottery class.",
+      "options": [
+        "am",
+        "did",
+        "will",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "Pair \"If + past simple\" with \"would + base verb\"."
+    },
+    {
+      "id": "s171-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the second conditional verb error.",
+      "flawedSentence": "If I would have more savings, I would open a cozy bookshop.",
+      "targetSentence": "If I had more savings, I would open a cozy bookshop.",
+      "options": [
+        "If I have more savings, I would opened a cozy bookshop.",
+        "If I had more savings, I would open a cozy bookshop.",
+        "If I having more savings, I would open a cozy bookshop.",
+        "If I would had more savings, I open a cozy bookshop."
+      ],
+      "correctOption": "If I had more savings, I would open a cozy bookshop.",
+      "explanation": "Do not put \"would\" inside the if-clause; use past simple \"had\" instead."
+    },
+    {
+      "id": "s171-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the hypothetical dilemma question.",
+      "targetSentence": "What would you do if your manager offered a sudden sabbatical?",
+      "hint": "Starts with \"What would you do if...\".",
+      "explanation": "Classic second conditional question for exploring hypothetical choices."
+    },
+    {
+      "id": "s171-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this hypothetical career reflection aloud smoothly.",
+      "targetSentence": "If I switched careers today, I would train as a renewable energy engineer.",
+      "phoneticTip": "Link \"If I\" smoothly and reduce \"would\" naturally after \"I\".",
+      "explanation": "Natural phrasing for sharing hypothetical career goals."
+    },
+    {
+      "id": "s171-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika saya jadi kamu, saya akan menerima tawaran beasiswa itu.",
+      "prompt": "Translate into English: \"Jika saya jadi kamu, saya akan menerima tawaran beasiswa itu.\"",
+      "targetSentence": "If I were you, I would accept that scholarship offer.",
+      "options": [
+        "If I were you, I would accept that scholarship offer.",
+        "If I am you, I accepted that scholarship offer yesterday.",
+        "If I will be you, I would rejecting that scholarship offer.",
+        "When I were you, I will accept that scholarship offer."
+      ],
+      "correctOption": "If I were you, I would accept that scholarship offer.",
+      "explanation": "\"Jika saya jadi kamu\" translates idiomatically to \"If I were you\"."
+    },
+    {
+      "id": "s171-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"If he won a windfall, he would launch an independent coffee roastery.\"",
+      "targetSentence": "Jika ia mendapat rezeki nomplok, ia akan membuka tempat sangrai kopi mandiri.",
+      "options": [
+        "Ia selalu menolak tawaran bisnis kopi meskipun punya banyak tabungan.",
+        "Jika ia kehilangan dompet, ia akan bekerja di kantor pemerintahan.",
+        "Jika ia mendapat rezeki nomplok, ia akan membuka tempat sangrai kopi mandiri.",
+        "Karena ia menang lomba lari, ia sudah menutup kedai kopinya tahun lalu."
+      ],
+      "correctOption": "Jika ia mendapat rezeki nomplok, ia akan membuka tempat sangrai kopi mandiri.",
+      "explanation": "\"Windfall\" maps naturally to \"rezeki nomplok\" in Indonesian."
+    },
+    {
+      "id": "s171-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each career-dilemma term with its Indonesian meaning.",
+      "targetSentence": "Matched four hypothetical choice vocabulary terms.",
+      "pairs": [
+        {
+          "left": "dilemma",
+          "right": "dilema"
+        },
+        {
+          "left": "windfall",
+          "right": "rezeki nomplok"
+        },
+        {
+          "left": "relocate",
+          "right": "pindah domisili"
+        },
+        {
+          "left": "entrepreneur",
+          "right": "wirausahawan"
+        }
+      ],
+      "explanation": "Key B1 vocabulary for discussing career pivots and big life choices."
+    },
+    {
+      "id": "s171-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation about a tough job dilemma.",
+      "targetSentence": "Siti: Would you take a lower salary for a four-day workweek? Omar: If the role still covered my rent, I would say yes immediately. Siti: Same here, because extra time for family is priceless.",
+      "dialogueLines": [
+        {
+          "speaker": "Siti",
+          "text": "Same here, because extra time for family is priceless."
+        },
+        {
+          "speaker": "Siti",
+          "text": "Would you take a lower salary for a four-day workweek?"
+        },
+        {
+          "speaker": "Omar",
+          "text": "If the role still covered my rent, I would say yes immediately."
+        }
+      ],
+      "correctOrder": [
+        "Siti: Would you take a lower salary for a four-day workweek?",
+        "Omar: If the role still covered my rent, I would say yes immediately.",
+        "Siti: Same here, because extra time for family is priceless."
+      ],
+      "explanation": "Hypothetical question -> conditional reply -> shared agreement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s171-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 170,
+      "prompt": "[Review from Stage 170] Complete the first conditional: \"If the bus arrives on time, we ___ catch the ferry.\"",
+      "targetSentence": "If the bus arrives on time, we will catch the ferry.",
+      "options": [
+        "would",
+        "were",
+        "did",
+        "will"
+      ],
+      "correctOption": "will",
+      "explanation": "Reviews Stage 170: real future consequences use \"If + present simple, will + verb\"."
+    },
+    {
+      "id": "s171-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 157,
+      "prompt": "[Review from Stage 157] Complete the milestone update: \"She ___ already completed two marathon races.\"",
+      "targetSentence": "She has already completed two marathon races.",
+      "options": [
+        "was",
+        "did",
+        "has",
+        "have"
+      ],
+      "correctOption": "has",
+      "explanation": "Reviews Stage 157 present perfect for life achievements."
+    }
+  ],
+  "contentStatus": "authored"
+}

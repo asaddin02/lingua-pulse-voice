@@ -1,0 +1,198 @@
+{
+  "stageId": 220,
+  "stageNumber": 220,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Comparing Cultural Etiquette Abroad",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Be supposed to / be allowed to",
+  "vocabTheme": "Tipping, punctuality, greetings",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Be supposed to / be allowed to",
+    "grammarSummary": "Use \"be supposed to\" to explain expected social customs (like punctuality or tipping) and \"be allowed to\" to explain what is permitted or restricted in public spaces abroad.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Could you tell me if guests are supposed to remove their shoes at the doorway?",
+      "In Tokyo restaurants, you are not supposed to leave a cash tip on the table.",
+      "If we arrived ten minutes early, we would respect local punctuality norms."
+    ],
+    "indonesianNote": "\"Be supposed to\" berarti \"seharusnya / lazimnya\" menurut adat atau aturan setempat, sedangkan \"be allowed to\" berarti \"diperbolehkan\". Keduanya sangat berguna saat membandingkan sopan santun di luar negeri.",
+    "vocab": [
+      {
+        "word": "tipping",
+        "pos": "noun",
+        "ipa": "/ˈtɪpɪŋ/",
+        "meaningEn": "The custom of leaving extra money for good service",
+        "glossId": "pemberian tip",
+        "example": "Tipping customs differ sharply between North America and East Asia."
+      },
+      {
+        "word": "punctuality",
+        "pos": "noun",
+        "ipa": "/ˌpʌŋktʃuˈæləti/",
+        "meaningEn": "The habit of arriving strictly on time for appointments",
+        "glossId": "ketepatan waktu",
+        "example": "Business hosts in Germany place high value on punctuality."
+      },
+      {
+        "word": "greetings",
+        "pos": "noun",
+        "ipa": "/ˈɡriːtɪŋz/",
+        "meaningEn": "Polite words or gestures used when meeting someone",
+        "glossId": "salam sapaan",
+        "example": "Formal greetings in Japan often include a slight, respectful bow."
+      },
+      {
+        "word": "etiquette",
+        "pos": "noun",
+        "ipa": "/ˈɛtɪkət/",
+        "meaningEn": "Accepted rules of polite behavior in a culture or setting",
+        "glossId": "tata krama",
+        "example": "Learning basic dining etiquette helps travelers avoid awkward moments."
+      },
+      {
+        "word": "host",
+        "pos": "noun",
+        "ipa": "/hoʊst/",
+        "meaningEn": "A person who welcomes and looks after invited guests",
+        "glossId": "tuan rumah",
+        "example": "Always wait until your host begins eating before picking up utensils."
+      },
+      {
+        "word": "custom",
+        "pos": "noun",
+        "ipa": "/ˈkʌstəm/",
+        "meaningEn": "A traditional way of behaving shared by a community",
+        "glossId": "kebiasaan adat",
+        "example": "Handing over a business card with two hands is a thoughtful custom."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s220-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are visiting a colleague in Kyoto for a client dinner and want to double-check local tipping and greeting etiquette beforehand.",
+      "npcLine": "I'm excited to show you my favorite noodle shop tonight. Any questions before we head out?",
+      "prompt": "Ask politely whether tipping is expected at local restaurants.",
+      "targetSentence": "Could you tell me if diners are supposed to leave a tip after dinner here?",
+      "options": [
+        "Could you tell me if diners are supposed to leave a tip after dinner here?",
+        "Could you tell me are diners supposed to leave a tip after dinner here?",
+        "Could you tell me if diners are suppose to leaving a tip after dinner here?",
+        "I usually leave fifteen percent at restaurants, so I will probably do the same tonight."
+      ],
+      "correctOption": "Could you tell me if diners are supposed to leave a tip after dinner here?",
+      "explanation": "Asking with \"Could you tell me if... are supposed to...\" shows cultural curiosity and respect."
+    },
+    {
+      "id": "s220-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your colleague explains that tipping isn't customary in Japan and asks how it compares with Indonesia.",
+      "npcLine": "Actually, you aren't supposed to tip here—service is already included. How does it work back home?",
+      "prompt": "Compare the custom thoughtfully using \"be supposed to\" or \"would\".",
+      "targetSentence": "Back home, a service charge is usually included, though we would sometimes round up for friendly staff.",
+      "options": [
+        "Back home, a service charge is usually including, though we sometimes round up for friendly staff.",
+        "Back home, a service charge is usually included, though we would sometimes round up for friendly staff.",
+        "Back home, diners are not allowed to tip at all, so tipping everywhere else feels strange to me.",
+        "Back home, people always leave twenty percent in cash, so not tipping here seems unfair to staff."
+      ],
+      "correctOption": "Back home, a service charge is usually included, though we would sometimes round up for friendly staff.",
+      "explanation": "Explaining nuances calmly highlights cross-cultural differences without judgment."
+    },
+    {
+      "id": "s220-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You step onto a quiet commuter train heading toward the restaurant district.",
+      "npcLine": "By the way, notice how quiet this train car is right now.",
+      "prompt": "Check what passengers are allowed to do on local trains.",
+      "targetSentence": "Right—are passengers allowed to take phone calls, or are we supposed to keep phones silent?",
+      "options": [
+        "Right—are passengers allowed to take phone calls, or are we supposed to keep phones silent?",
+        "Right—I noticed it is quiet, so I will just step near the doors if I need to answer a quick call.",
+        "Right—are passengers allowing to take phone calls, or are we supposing to keep phones silent?",
+        "Right—are passengers supposed to turn off their phones completely before boarding the train?"
+      ],
+      "correctOption": "Right—are passengers allowed to take phone calls, or are we supposed to keep phones silent?",
+      "explanation": "Contrasts \"allowed to\" (permission) with \"supposed to\" (social expectation)."
+    },
+    {
+      "id": "s220-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You arrive ten minutes before meeting your Japanese client at the restaurant entrance.",
+      "npcLine": "We're ten minutes early, which is great because Mr. Sato values punctuality.",
+      "prompt": "Ask politely about the best greeting when Mr. Sato arrives.",
+      "targetSentence": "If I bow slightly and offer my business card with both hands, would that fit local greetings?",
+      "options": [
+        "If I would bow slightly and offer my business card with both hands, will that fit local greetings?",
+        "If I bowed slightly and hand over my business card with one hand, does that look more casual?",
+        "If I bow slightly and offer my business card with both hands, would that fit local greetings?",
+        "I usually stick to a firm handshake and hand out cards at the end, since that feels more natural."
+      ],
+      "correctOption": "If I bow slightly and offer my business card with both hands, would that fit local greetings?",
+      "explanation": "\"If I..., would that fit...?\" checks etiquette naturally before a formal meeting."
+    },
+    {
+      "id": "s220-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Inside the traditional dining room, you notice low tables and tatami mats.",
+      "npcLine": "We're seated in the tatami room tonight, so let's follow the host's lead.",
+      "prompt": "Confirm the doorway custom politely before stepping inside.",
+      "targetSentence": "Got it—we are supposed to slip off our shoes at the entrance, and outdoor footwear is not allowed inside.",
+      "options": [
+        "Got it—we are allowed to keep our shoes on until we reach our table, as long as we step carefully.",
+        "Got it—we are suppose to slip off our shoes at the entrance, and outdoor footwear does not allow inside.",
+        "Got it—should we wait for the server to bring slippers before we take our shoes off inside the room?",
+        "Got it—we are supposed to slip off our shoes at the entrance, and outdoor footwear is not allowed inside."
+      ],
+      "correctOption": "Got it—we are supposed to slip off our shoes at the entrance, and outdoor footwear is not allowed inside.",
+      "explanation": "Clearly applies both \"supposed to\" and \"not allowed\" in a real dining situation."
+    },
+    {
+      "id": "s220-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your appreciative closing remark aloud to your local colleague.",
+      "targetSentence": "If I had not asked about local etiquette first, I would have made two awkward mistakes tonight.",
+      "phoneticTip": "Link \"had not\" smoothly and stress \"local etiquette\" and \"awkward mistakes\".",
+      "explanation": "Expresses warm gratitude while reinforcing B1+ conditional reflection."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s220-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 150,
+      "prompt": "[Review from Stage 150] Complete the polite dinner offer: \"___ you like me to pour some green tea?\"",
+      "targetSentence": "Would you like me to pour some green tea?",
+      "options": [
+        "Did",
+        "Are",
+        "Would",
+        "Have"
+      ],
+      "correctOption": "Would",
+      "explanation": "Reviews Stage 150 polite host offer \"Would you like me to...?\"."
+    },
+    {
+      "id": "s220-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 219,
+      "prompt": "[Review from Stage 219] Complete the transit update: \"Quiet-zone signs ___ installed in every new train car.\"",
+      "targetSentence": "Quiet-zone signs are being installed in every new train car.",
+      "options": [
+        "are being",
+        "is being",
+        "was being",
+        "are been"
+      ],
+      "correctOption": "are being",
+      "explanation": "Reviews Stage 219 plural present continuous passive."
+    }
+  ],
+  "contentStatus": "authored"
+}

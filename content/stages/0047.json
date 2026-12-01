@@ -1,0 +1,311 @@
+{
+  "stageId": 47,
+  "stageNumber": 47,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Taking a Taxi or Rideshare",
+  "focusTag": "transport_by_on",
+  "grammarFocus": "\"Please drop me off at...\"",
+  "vocabTheme": "Pickup, destination, traffic, receipt",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Please drop me off at...\"",
+    "grammarSummary": "Tell a taxi or rideshare driver where to stop using \"Please drop me off at [place]\" or \"Could you drop me off near [landmark]?\", and confirm your pickup point or receipt.",
+    "grammarFormula": "by + bus/train/subway/taxi | on foot | drop me off at [place]",
+    "grammarExamples": [
+      "Please drop me off at the hotel main entrance.",
+      "I am waiting at the airport pickup zone right now.",
+      "We took a taxi because the morning traffic was heavy."
+    ],
+    "indonesianNote": "Ungkapan \"drop me off at...\" berarti \"turunkan saya di...\" (letakkan \"me\" di antara \"drop\" dan \"off\"). Gunakan frasa ini saat naik taksi atau transportasi daring agar sopir tahu titik berhenti yang tepat.",
+    "vocab": [
+      {
+        "word": "pickup",
+        "pos": "noun",
+        "ipa": "/ˈpɪkʌp/",
+        "meaningEn": "The spot where a driver collects a passenger",
+        "glossId": "titik penjemputan",
+        "example": "Let's walk to the rideshare pickup area outside."
+      },
+      {
+        "word": "destination",
+        "pos": "noun",
+        "ipa": "/ˌdɛstɪˈneɪʃən/",
+        "meaningEn": "The final place you are traveling to",
+        "glossId": "tujuan perjalanan",
+        "example": "Please confirm our destination on the map screen."
+      },
+      {
+        "word": "traffic",
+        "pos": "noun",
+        "ipa": "/ˈtræfɪk/",
+        "meaningEn": "All the cars and buses moving along a road",
+        "glossId": "lalu lintas",
+        "example": "Traffic is slow near the bridge during rush hour."
+      },
+      {
+        "word": "taxi",
+        "pos": "noun",
+        "ipa": "/ˈtæksi/",
+        "meaningEn": "A car with a driver that you pay to ride",
+        "glossId": "taksi",
+        "example": "Let's go to the airport by taxi with our bags."
+      },
+      {
+        "word": "rideshare",
+        "pos": "noun",
+        "ipa": "/ˈraɪdʃɛər/",
+        "meaningEn": "A private car ride booked through a phone app",
+        "glossId": "taksi daring",
+        "example": "My rideshare driver arrives in three minutes."
+      },
+      {
+        "word": "driver",
+        "pos": "noun",
+        "ipa": "/ˈdraɪvər/",
+        "meaningEn": "The person operating the taxi or car",
+        "glossId": "pengemudi",
+        "example": "Tell the driver to stop before the crosswalk."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s47-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to tell your driver where to stop.",
+      "targetSentence": "Please drop me off at the main entrance.",
+      "wordTiles": [
+        "please",
+        "drop",
+        "me",
+        "off",
+        "at",
+        "the",
+        "main",
+        "entrance",
+        "on",
+        "dropping"
+      ],
+      "hint": "Put \"me\" between \"drop\" and \"off\".",
+      "explanation": "\"Drop me off at [place]\" is the natural phrasal verb for getting out of a car."
+    },
+    {
+      "id": "s47-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request for a rideshare stop.",
+      "targetSentence": "Could you drop me off near the corner?",
+      "wordTiles": [
+        "could",
+        "you",
+        "drop",
+        "me",
+        "off",
+        "near",
+        "the",
+        "corner",
+        "drops",
+        "by"
+      ],
+      "hint": "Use \"Could you\" + base verb \"drop\".",
+      "explanation": "Adding \"Could you\" makes a drop-off request extra polite."
+    },
+    {
+      "id": "s47-ex03",
+      "type": "word_bank",
+      "prompt": "Put this airport travel sentence in order.",
+      "targetSentence": "We went to the airport by taxi today.",
+      "wordTiles": [
+        "we",
+        "went",
+        "to",
+        "the",
+        "airport",
+        "by",
+        "taxi",
+        "today",
+        "on",
+        "a"
+      ],
+      "hint": "Use \"by taxi\" with no article.",
+      "explanation": "Just like \"by bus\" and \"by train\", say \"by taxi\" without \"a\"."
+    },
+    {
+      "id": "s47-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the request: \"Please drop me ___ at the south hospital gate.\"",
+      "targetSentence": "Please drop me off at the south hospital gate.",
+      "options": [
+        "on",
+        "off",
+        "out",
+        "in"
+      ],
+      "correctOption": "off",
+      "explanation": "The phrasal verb for letting a passenger out is \"drop [someone] off\"."
+    },
+    {
+      "id": "s47-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the message: \"I am waiting outside the hotel ___ zone.\"",
+      "targetSentence": "I am waiting outside the hotel pickup zone.",
+      "options": [
+        "fare",
+        "receipt",
+        "pickup",
+        "traffic"
+      ],
+      "correctOption": "pickup",
+      "explanation": "A \"pickup zone\" is the designated spot where drivers meet passengers."
+    },
+    {
+      "id": "s47-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the phrasal verb word order.",
+      "flawedSentence": "Please drop off me at the train station.",
+      "targetSentence": "Please drop me off at the train station.",
+      "options": [
+        "Please dropping me off at the train station.",
+        "Please drop me on at the train station.",
+        "Please drop off I at the train station.",
+        "Please drop me off at the train station."
+      ],
+      "correctOption": "Please drop me off at the train station.",
+      "explanation": "Pronouns like \"me\" must go between \"drop\" and \"off\" (\"drop me off\")."
+    },
+    {
+      "id": "s47-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact rideshare request.",
+      "targetSentence": "Could I get a printed receipt for this taxi?",
+      "hint": "Listen for \"printed receipt\" and \"taxi\".",
+      "explanation": "Useful when traveling for work or checking trip charges."
+    },
+    {
+      "id": "s47-ex08",
+      "type": "speak_phrase",
+      "prompt": "Confirm your destination with your driver aloud.",
+      "targetSentence": "Our destination is Harbor Hotel, right past the traffic.",
+      "phoneticTip": "Stress \"des-ti-NA-tion\" and \"Harbor Hotel\" clearly.",
+      "explanation": "Confirming the destination at the start avoids route mistakes."
+    },
+    {
+      "id": "s47-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tolong turunkan saya di depan gerbang taman.",
+      "prompt": "Translate into English: \"Tolong turunkan saya di depan gerbang taman.\"",
+      "targetSentence": "Please drop me off in front of the park gate.",
+      "options": [
+        "The taxi driver is waiting in heavy traffic.",
+        "Please drop me off in front of the park gate.",
+        "We go to the park gate on foot every morning.",
+        "Please pick me up behind the subway platform."
+      ],
+      "correctOption": "Please drop me off in front of the park gate.",
+      "explanation": "\"Tolong turunkan saya di depan...\" = Please drop me off in front of..."
+    },
+    {
+      "id": "s47-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"My rideshare is five minutes away because of traffic.\"",
+      "targetSentence": "Taksi daring saya lima menit lagi tiba karena lalu lintas padat.",
+      "options": [
+        "Taksi daring saya lima menit lagi tiba karena lalu lintas padat.",
+        "Kami lebih suka naik kereta bawah tanah daripada taksi.",
+        "Pengemudi taksi itu sudah menunggu di titik penjemputan.",
+        "Tolong berikan struk pembayaran untuk perjalanan ke bandara."
+      ],
+      "correctOption": "Taksi daring saya lima menit lagi tiba karena lalu lintas padat.",
+      "explanation": "\"Rideshare\" = taksi daring; \"because of traffic\" = karena lalu lintas padat."
+    },
+    {
+      "id": "s47-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each taxi and rideshare word with its Indonesian meaning.",
+      "targetSentence": "Matched four core taxi and rideshare words.",
+      "pairs": [
+        {
+          "left": "pickup",
+          "right": "titik penjemputan"
+        },
+        {
+          "left": "destination",
+          "right": "tujuan perjalanan"
+        },
+        {
+          "left": "traffic",
+          "right": "lalu lintas"
+        },
+        {
+          "left": "driver",
+          "right": "pengemudi"
+        }
+      ],
+      "explanation": "Essential words for booking and riding in taxis or rideshares."
+    },
+    {
+      "id": "s47-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this rideshare arrival exchange in natural order.",
+      "targetSentence": "Driver: Hi, are you going to Harbor Hotel? Guest: Yes! Please drop me off at the side gate. Driver: Sure thing, traffic looks light today.",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "Yes! Please drop me off at the side gate."
+        },
+        {
+          "speaker": "Driver",
+          "text": "Sure thing, traffic looks light today."
+        },
+        {
+          "speaker": "Driver",
+          "text": "Hi, are you going to Harbor Hotel?"
+        }
+      ],
+      "correctOrder": [
+        "Driver: Hi, are you going to Harbor Hotel?",
+        "Guest: Yes! Please drop me off at the side gate.",
+        "Driver: Sure thing, traffic looks light today."
+      ],
+      "explanation": "Driver confirms destination -> rider specifies drop-off spot -> driver replies."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s47-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 46,
+      "prompt": "[Review from Stage 46] Complete: \"She walks to the corner bakery ___ foot.\"",
+      "targetSentence": "She walks to the corner bakery on foot.",
+      "options": [
+        "on",
+        "at",
+        "by",
+        "in"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews Stage 46 fixed phrase \"on foot\"."
+    },
+    {
+      "id": "s47-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Complete: \"___ you help me with this heavy bag, please?\"",
+      "targetSentence": "Could you help me with this heavy bag, please?",
+      "options": [
+        "Am",
+        "Could",
+        "Are",
+        "Does"
+      ],
+      "correctOption": "Could",
+      "explanation": "Reviews Stage 9 polite request \"Could you...?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

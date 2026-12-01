@@ -1,0 +1,305 @@
+{
+  "stageId": 26,
+  "stageNumber": 26,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Talking About Work & Study Days",
+  "focusTag": "present_simple",
+  "grammarFocus": "Present simple 3rd person (-s/-es)",
+  "vocabTheme": "Office, laptop, classes, meetings",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present simple 3rd person (-s/-es)",
+    "grammarSummary": "With he, she, or it in the present simple, add -s (works, checks), add -es after sh/ch/o/x (finishes, goes), or change -y to -ies after a consonant (studies). Use \"has\" for \"have\".",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "My sister works at a design office downtown.",
+      "He studies English and checks his laptop every evening.",
+      "Our manager starts meetings on time and finishes early."
+    ],
+    "indonesianNote": "Jangan lupa akhiran -s/-es pada kata kerja saat subjeknya orang ketiga tunggal (he, she, it, atau satu nama orang): \"She works\", \"He goes\", \"Dewi studies\", dan \"He has\" (bukan \"He have\").",
+    "vocab": [
+      {
+        "word": "office",
+        "pos": "noun",
+        "ipa": "/ˈɔːfɪs/",
+        "meaningEn": "A building or room where people do desk work",
+        "glossId": "kantor",
+        "example": "He walks to his office in fifteen minutes."
+      },
+      {
+        "word": "laptop",
+        "pos": "noun",
+        "ipa": "/ˈlæptɑːp/",
+        "meaningEn": "A small computer you can carry anywhere",
+        "glossId": "laptop",
+        "example": "She opens her laptop as soon as class begins."
+      },
+      {
+        "word": "meeting",
+        "pos": "noun",
+        "ipa": "/ˈmiːtɪŋ/",
+        "meaningEn": "A planned talk where coworkers discuss projects",
+        "glossId": "rapat",
+        "example": "Our team has a short meeting every Monday."
+      },
+      {
+        "word": "class",
+        "pos": "noun",
+        "ipa": "/klæs/",
+        "meaningEn": "A scheduled lesson with a teacher and students",
+        "glossId": "kelas",
+        "example": "Her math class finishes at three o'clock."
+      },
+      {
+        "word": "report",
+        "pos": "noun",
+        "ipa": "/rɪˈpɔːrt/",
+        "meaningEn": "A written summary of work or study findings",
+        "glossId": "laporan",
+        "example": "Budi writes a weekly report every Friday."
+      },
+      {
+        "word": "break",
+        "pos": "noun",
+        "ipa": "/breɪk/",
+        "meaningEn": "A short rest between work or study sessions",
+        "glossId": "istirahat",
+        "example": "She takes a coffee break at half past ten."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s26-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe someone's daily job.",
+      "targetSentence": "She works in a bright office.",
+      "wordTiles": [
+        "she",
+        "works",
+        "in",
+        "a",
+        "bright",
+        "office",
+        "work",
+        "an"
+      ],
+      "hint": "Add -s to \"work\" after \"She\".",
+      "explanation": "Third-person singular \"she\" requires \"works\"."
+    },
+    {
+      "id": "s26-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a student's daily habit.",
+      "targetSentence": "He studies biology at the library.",
+      "wordTiles": [
+        "he",
+        "studies",
+        "biology",
+        "at",
+        "the",
+        "library",
+        "study",
+        "on"
+      ],
+      "hint": "Change the -y in \"study\" to -ies for \"He\".",
+      "explanation": "Verbs ending in consonant + y take -ies: \"study\" -> \"studies\"."
+    },
+    {
+      "id": "s26-ex03",
+      "type": "word_bank",
+      "prompt": "Put this workday schedule sentence in order.",
+      "targetSentence": "Raka finishes his report before five.",
+      "wordTiles": [
+        "raka",
+        "finishes",
+        "his",
+        "report",
+        "before",
+        "five",
+        "finish",
+        "her"
+      ],
+      "hint": "\"Finish\" ends in -sh, so add -es.",
+      "explanation": "Third-person singular verbs ending in -sh take -es (\"finishes\")."
+    },
+    {
+      "id": "s26-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My manager ___ two meetings every morning.\"",
+      "targetSentence": "My manager has two meetings every morning.",
+      "options": [
+        "haves",
+        "has",
+        "have",
+        "having"
+      ],
+      "correctOption": "has",
+      "explanation": "The third-person singular form of \"have\" is irregular: \"has\"."
+    },
+    {
+      "id": "s26-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Maya ___ to campus by train.\"",
+      "targetSentence": "Maya goes to campus by train.",
+      "options": [
+        "gos",
+        "go",
+        "goes",
+        "going"
+      ],
+      "correctOption": "goes",
+      "explanation": "Add -es to \"go\" for he/she/it: \"Maya goes\"."
+    },
+    {
+      "id": "s26-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the third-person verb error.",
+      "flawedSentence": "David check his laptop before every class.",
+      "targetSentence": "David checks his laptop before every class.",
+      "options": [
+        "David checks his laptop before every class.",
+        "David check his laptop before every class.",
+        "David is check his laptop before every class.",
+        "David checking his laptop before every class."
+      ],
+      "correctOption": "David checks his laptop before every class.",
+      "explanation": "Singular subject \"David\" needs -s on the verb: \"checks\"."
+    },
+    {
+      "id": "s26-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact workday sentence.",
+      "targetSentence": "She starts work at eight and takes notes.",
+      "hint": "Listen for the -s endings on \"starts\" and \"takes\".",
+      "explanation": "Both verbs share the singular subject \"She\", so both take -s."
+    },
+    {
+      "id": "s26-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this study routine aloud with clear -s and -es endings.",
+      "targetSentence": "Kenji reads two chapters and finishes his homework.",
+      "phoneticTip": "Say voiced /z/ on \"reads\" and the extra syllable /ɪz/ on \"fin-ish-es\".",
+      "explanation": "Pronouncing third-person -s/-es clearly is essential for accurate A1 speech."
+    },
+    {
+      "id": "s26-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia bekerja dari rumah setiap hari Jumat.",
+      "prompt": "Translate into English: \"Dia bekerja dari rumah setiap hari Jumat.\"",
+      "targetSentence": "He works from home every Friday.",
+      "options": [
+        "They works from office every Friday.",
+        "He work from home every Friday.",
+        "She working at home on Monday.",
+        "He works from home every Friday."
+      ],
+      "correctOption": "He works from home every Friday.",
+      "explanation": "\"Dia bekerja\" memerlukan akhiran -s: \"He works\"."
+    },
+    {
+      "id": "s26-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Her afternoon class starts right after lunch.\"",
+      "targetSentence": "Kelas sorenya mulai tepat setelah makan siang.",
+      "options": [
+        "Dia lupa membawa laptop ke kantor hari ini.",
+        "Rapat paginya selesai sebelum sarapan.",
+        "Kelas sorenya mulai tepat setelah makan siang.",
+        "Kelas malamnya libur setiap akhir pekan."
+      ],
+      "correctOption": "Kelas sorenya mulai tepat setelah makan siang.",
+      "explanation": "\"Starts right after lunch\" diterjemahkan secara alami menjadi \"mulai tepat setelah makan siang\"."
+    },
+    {
+      "id": "s26-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each work or study noun with its Indonesian meaning.",
+      "targetSentence": "Matched four work and study vocabulary words.",
+      "pairs": [
+        {
+          "left": "office",
+          "right": "kantor"
+        },
+        {
+          "left": "meeting",
+          "right": "rapat"
+        },
+        {
+          "left": "report",
+          "right": "laporan"
+        },
+        {
+          "left": "break",
+          "right": "istirahat"
+        }
+      ],
+      "explanation": "Everyday nouns for school and workplace routines."
+    },
+    {
+      "id": "s26-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this coworker chat into natural order.",
+      "targetSentence": "Lisa: Does Tom work in this office? Budi: Yes, he starts at nine every weekday. Lisa: Great, I will catch him after his meeting.",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "Yes, he starts at nine every weekday."
+        },
+        {
+          "speaker": "Lisa",
+          "text": "Great, I will catch him after his meeting."
+        },
+        {
+          "speaker": "Lisa",
+          "text": "Does Tom work in this office?"
+        }
+      ],
+      "correctOrder": [
+        "Lisa: Does Tom work in this office?",
+        "Budi: Yes, he starts at nine every weekday.",
+        "Lisa: Great, I will catch him after his meeting."
+      ],
+      "explanation": "Ask about a coworker -> confirm his schedule -> state your plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s26-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 25,
+      "prompt": "[Review from Stage 25] Complete: \"Let's meet ___ three in the afternoon.\"",
+      "targetSentence": "Let's meet at three in the afternoon.",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "on"
+      ],
+      "correctOption": "at",
+      "explanation": "Reviews Stage 25: clock times take \"at\"."
+    },
+    {
+      "id": "s26-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 24,
+      "prompt": "[Review from Stage 24] Complete: \"I ___ my teeth before leaving home.\"",
+      "targetSentence": "I brush my teeth before leaving home.",
+      "options": [
+        "brushing",
+        "brushes",
+        "brushed",
+        "brush"
+      ],
+      "correctOption": "brush",
+      "explanation": "Reviews Stage 24 base verb after \"I\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

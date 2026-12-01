@@ -1,0 +1,514 @@
+{
+  "testId": 25,
+  "code": "CAM-B1-PET",
+  "title": "Cambridge-Style B1 Preliminary Practice",
+  "category": "Cambridge-Style Practice",
+  "scoringScale": "Estimated Scale 120-170 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t25-read-1",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 1: Short Notice",
+      "prompt": "What does the notice tell swimmers to do?",
+      "scriptOrPassage": "RIVERSIDE SWIMMING POOL — NOTICE: The main locker room floor is being repaired until Friday afternoon. Swimmers should leave their bags in the temporary lockers near the café and bring a one-pound coin, which will be returned after use.",
+      "options": [
+        "Wait until Friday afternoon before using the swimming pool",
+        "Pay a non-refundable one-pound fee at the café counter",
+        "Leave their swimming bags with the receptionist at the entrance",
+        "Use the temporary lockers by the café with a refundable coin"
+      ],
+      "correctOption": "Use the temporary lockers by the café with a refundable coin",
+      "explanation": "The notice instructs swimmers to use the temporary lockers near the café and bring a coin that is returned afterward."
+    },
+    {
+      "id": "t25-read-2",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 1: Text Message",
+      "prompt": "Why has Sam sent this message to Priya?",
+      "scriptOrPassage": "Hi Priya, I'm on the 4:15 bus now, but traffic near the bridge is terrible. Don't wait for me outside the cinema—go ahead and pick up our tickets at the desk so we don't lose our seats. I'll pay you back as soon as I get there. —Sam",
+      "options": [
+        "To ask her to collect the tickets before he arrives",
+        "To remind her to meet him at the bus stop near the bridge",
+        "To check whether she has already paid for the bus fare",
+        "To cancel their cinema plans because of heavy traffic"
+      ],
+      "correctOption": "To ask her to collect the tickets before he arrives",
+      "explanation": "Sam asks Priya not to wait outside and to pick up their tickets at the desk so they keep their seats."
+    },
+    {
+      "id": "t25-read-3",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 1: Shop Sign",
+      "prompt": "What is true about the bicycle shop this Saturday?",
+      "scriptOrPassage": "GREENWHEEL CYCLES — Special Saturday Offer: Free brake and tire safety checks for all customers between 9:00 a.m. and 1:00 p.m. No appointment needed, though replacement parts are charged at standard prices.",
+      "options": [
+        "Customers must book a time slot online before Saturday",
+        "Safety checks cost nothing in the morning, but new parts cost extra",
+        "All new brakes and tires are free until 1:00 p.m.",
+        "The shop is only open for repairs and not for selling parts"
+      ],
+      "correctOption": "Safety checks cost nothing in the morning, but new parts cost extra",
+      "explanation": "The sign states that safety checks are free from 9:00 a.m. to 1:00 p.m., while replacement parts are charged at standard prices."
+    },
+    {
+      "id": "t25-read-4",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 1: Email",
+      "prompt": "What does Mrs. Carter want students to bring to Tuesday's art class?",
+      "scriptOrPassage": "Dear Class 9B, Next Tuesday we will be painting outdoor landscapes in the school courtyard. The school will provide brushes, water jars, and paper, so you only need to bring an old shirt to protect your uniform and a sunhat if the weather is bright. —Mrs. Carter",
+      "options": [
+        "Photographs of landscapes they took over the weekend",
+        "Their own brushes, water jars, and thick painting paper",
+        "A spare shirt to keep their uniform clean and a sunhat if sunny",
+        "A signed permission slip to leave the school grounds"
+      ],
+      "correctOption": "A spare shirt to keep their uniform clean and a sunhat if sunny",
+      "explanation": "Mrs. Carter explains that the school supplies painting materials, so students only need an old shirt and possibly a sunhat."
+    },
+    {
+      "id": "t25-read-5",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 2: Matching",
+      "prompt": "Which weekend cooking course is most suitable for Mateo?",
+      "scriptOrPassage": "Mateo works full-time on weekdays and wants to learn how to make quick, affordable vegetarian dinners. He has very little cooking experience and prefers a small class where ingredients are included in the fee.\n\nA) Chef's Pastry Studio: Saturday afternoons; advanced dessert techniques; students buy their own butter and fruit.\nB) Simple Plant Kitchen: Sunday mornings; designed for complete beginners; focuses on 20-minute meat-free meals under £5; all groceries supplied; maximum 8 learners.\nC) Spice Route Masterclass: Wednesday evenings; traditional slow-cooked curries; suitable for intermediate cooks.\nD) Family Baking Club: Saturday mornings; bread and pizza workshops for parents and young children.",
+      "options": [
+        "Family Baking Club",
+        "Spice Route Masterclass",
+        "Chef's Pastry Studio",
+        "Simple Plant Kitchen"
+      ],
+      "correctOption": "Simple Plant Kitchen",
+      "explanation": "Simple Plant Kitchen matches every requirement: weekend timing, beginner level, quick budget vegetarian meals, included ingredients, and small group size."
+    },
+    {
+      "id": "t25-read-6",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 2: Matching",
+      "prompt": "Which holiday cottage best fits Hannah and her grandfather?",
+      "scriptOrPassage": "Hannah is booking a quiet three-night break with her grandfather, who has trouble climbing stairs. They do not have a car, so they need a place close to a train station and within walking distance of a small grocery store.\n\nA) Hilltop Barn: Two-story stone house with steep wooden stairs; 12 km from the nearest town; ideal for hikers with a car.\nB) Harbour Loft: Top-floor apartment above a lively seafood pub; no elevator; five minutes from the railway station.\nC) Meadow Ground Cottage: Single-level bungalow with no steps; quiet garden; 300 meters from the village station and corner shop.\nD) Pine Forest Cabin: Ground-floor wooden cabin in a peaceful valley; nearest shop and bus stop are a 20-minute drive away.",
+      "options": [
+        "Harbour Loft",
+        "Pine Forest Cabin",
+        "Hilltop Barn",
+        "Meadow Ground Cottage"
+      ],
+      "correctOption": "Meadow Ground Cottage",
+      "explanation": "Meadow Ground Cottage is single-level (no stairs), quiet, and within easy walking distance of both the train station and a shop."
+    },
+    {
+      "id": "t25-read-7",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 3: Reading Comprehension",
+      "prompt": "How did Omar feel during his first week volunteering at the animal shelter?",
+      "scriptOrPassage": "When I signed up to help at Oakwood Animal Shelter last summer, I imagined spending most of my mornings playing with puppies. Instead, my first week was mostly scrubbing bowls, sweeping kennels, and folding dozens of damp towels. My arms ached by lunchtime, yet I was surprised by how cheerful the other volunteers were. Seeing a nervous rescue dog finally eat from my hand on Friday afternoon made all the hard work feel completely worthwhile.",
+      "options": [
+        "He was disappointed that the other volunteers were unfriendly",
+        "He regretted signing up because the tasks were too tiring",
+        "He found the chores physically demanding but ultimately rewarding",
+        "He felt bored because he already knew how to train rescue dogs"
+      ],
+      "correctOption": "He found the chores physically demanding but ultimately rewarding",
+      "explanation": "Omar says his arms ached from cleaning chores, yet helping a nervous dog eat made the hard work feel completely worthwhile."
+    },
+    {
+      "id": "t25-read-8",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 3: Reading Comprehension",
+      "prompt": "Why did the town council decide to keep the night bus running on weekends?",
+      "scriptOrPassage": "Six months ago, the town council started a trial night bus linking the train station, the hospital, and the eastern suburbs on Friday and Saturday nights. At first, only a handful of passengers used it, and some councillors suggested stopping the service to save fuel. However, once hospital nurses and restaurant staff learned about the timetable, passenger numbers tripled. Last week, the council voted to make the weekend route permanent.",
+      "options": [
+        "Usage grew strongly after local shift workers discovered the schedule",
+        "Fuel prices dropped sharply over the six-month trial",
+        "The train station stopped running trains after 8:00 p.m.",
+        "Tourists complained that taxis were unavailable in the suburbs"
+      ],
+      "correctOption": "Usage grew strongly after local shift workers discovered the schedule",
+      "explanation": "Passenger numbers tripled once hospital nurses and restaurant staff learned about the timetable, leading the council to keep the route."
+    },
+    {
+      "id": "t25-read-9",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 3: Reading Comprehension",
+      "prompt": "What advice does the writer give to people starting a balcony vegetable garden?",
+      "scriptOrPassage": "Growing your own food on an apartment balcony does not require expensive equipment or a large space. Many beginners make the mistake of buying ten different seed packets at once and quickly feel overwhelmed when plants need daily watering. A much better approach is to start with two easy crops—such as cherry tomatoes and fresh basil—and check how many hours of direct sunlight your balcony actually receives before choosing pots.",
+      "options": [
+        "Buy automatic watering machines before purchasing any seeds",
+        "Begin with a couple of simple plants and observe the sunlight first",
+        "Plant at least ten varieties so some are guaranteed to survive",
+        "Avoid growing herbs like basil because they need too much shade"
+      ],
+      "correctOption": "Begin with a couple of simple plants and observe the sunlight first",
+      "explanation": "The writer recommends starting with two easy crops and checking how many hours of direct sunlight the balcony gets."
+    },
+    {
+      "id": "t25-read-10",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 3: Reading Comprehension",
+      "prompt": "What surprised Claire most about learning to play the cello as an adult?",
+      "scriptOrPassage": "I started cello lessons at thirty-two, convinced that my fingers would be too stiff to learn an instrument properly. While I definitely needed patience to produce a smooth sound, what caught me off guard was how much the practice improved my concentration at work. Spending twenty minutes every evening focusing strictly on rhythm and posture gave my brain a complete break from emails and phone notifications.",
+      "options": [
+        "How expensive it was to rent a cello for six months",
+        "How easy it was to produce a smooth sound on the first day",
+        "How quickly she was able to join a professional orchestra",
+        "How much her evening practice helped her focus during the workday"
+      ],
+      "correctOption": "How much her evening practice helped her focus during the workday",
+      "explanation": "Claire notes that what 'caught me off guard' (surprised her) was how much practice improved her concentration at work."
+    },
+    {
+      "id": "t25-read-11",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 4: Gapped Text",
+      "prompt": "Choose the best sentence to fill the gap [___] in the text.",
+      "scriptOrPassage": "Every spring, volunteers in our seaside town organize a morning beach clean-up. Last Saturday, over sixty residents met at the pier with gloves and reusable sacks. [___] By noon, we had collected fourteen bags of plastic bottles, fishing rope, and food wrappers, and the local bakery thanked everyone with warm rolls.",
+      "options": [
+        "For this reason, swimming was banned along the entire coastline.",
+        "Even though nobody arrived, the beach looked spotless afterward.",
+        "We split into small teams so that every stretch of sand was covered.",
+        "However, the bakery had already closed for the winter holidays."
+      ],
+      "correctOption": "We split into small teams so that every stretch of sand was covered.",
+      "explanation": "This sentence logically connects the volunteers meeting at the pier with the result of collecting fourteen bags by noon."
+    },
+    {
+      "id": "t25-read-12",
+      "section": "reading",
+      "partLabel": "B1 Reading Part 4: Gapped Text",
+      "prompt": "Choose the best sentence to fill the gap [___] in the text.",
+      "scriptOrPassage": "Buying second-hand textbooks at the start of term is a smart way for students to save money. Before paying for a used copy, however, it is worth checking the edition number on the inside cover. [___] If only the cover picture has changed, the older copy will usually work just as well.",
+      "options": [
+        "Most university libraries refuse to lend books to first-year students.",
+        "Sometimes a newer edition adds extra chapters or changes the page numbers.",
+        "Digital tablets are always heavier to carry than printed encyclopedias.",
+        "Bookshops rarely accept cash payments during the first week of autumn."
+      ],
+      "correctOption": "Sometimes a newer edition adds extra chapters or changes the page numbers.",
+      "explanation": "It explains why checking the edition number matters and sets up the contrast in the next sentence ('If only the cover picture has changed...')."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t25-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 5: Multiple-Choice Cloze",
+      "prompt": "Choose the correct word to complete the sentence: \"If you want to ___ fit without joining a gym, brisk walking for thirty minutes a day is a great start.\"",
+      "options": [
+        "keep",
+        "bring",
+        "make",
+        "hold"
+      ],
+      "correctOption": "keep",
+      "explanation": "'Keep fit' is the standard English collocation for maintaining physical fitness."
+    },
+    {
+      "id": "t25-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 5: Multiple-Choice Cloze",
+      "prompt": "Choose the correct word to complete the sentence: \"Could you ___ me a favor and water my houseplants while I am away this weekend?\"",
+      "options": [
+        "do",
+        "take",
+        "make",
+        "give"
+      ],
+      "correctOption": "do",
+      "explanation": "The natural collocation is 'do someone a favor'."
+    },
+    {
+      "id": "t25-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 5: Multiple-Choice Cloze",
+      "prompt": "Choose the correct phrasal verb: \"Our flight was delayed, so we decided to ___ our hotel reservation until the following evening.\"",
+      "options": [
+        "put up",
+        "put away",
+        "put off",
+        "put on"
+      ],
+      "correctOption": "put off",
+      "explanation": "'Put off' means to postpone or move something to a later time."
+    },
+    {
+      "id": "t25-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 5: Multiple-Choice Cloze",
+      "prompt": "Choose the correct word: \"The museum guide spoke so clearly that everyone in the group could ___ every detail of the tour.\"",
+      "options": [
+        "listen",
+        "follow",
+        "watch",
+        "look"
+      ],
+      "correctOption": "follow",
+      "explanation": "'Follow' means to understand spoken explanations or instructions easily."
+    },
+    {
+      "id": "t25-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 6: Grammar Cloze",
+      "prompt": "Choose the correct word to complete the sentence: \"Daniel has lived in Manchester ___ he finished university six years ago.\"",
+      "options": [
+        "for",
+        "from",
+        "during",
+        "since"
+      ],
+      "correctOption": "since",
+      "explanation": "'Since' introduces a starting point in the past ('he finished university') with the present perfect."
+    },
+    {
+      "id": "t25-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 6: Grammar Cloze",
+      "prompt": "Choose the correct form: \"You ___ bring an umbrella today; the weather forecast says it will be sunny all afternoon.\"",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "haven't",
+        "couldn't"
+      ],
+      "correctOption": "don't have to",
+      "explanation": "'Don't have to' expresses lack of necessity, whereas 'mustn't' expresses prohibition."
+    },
+    {
+      "id": "t25-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 6: Grammar Cloze",
+      "prompt": "Choose the correct relative pronoun: \"That is the small café ___ we met for coffee after the concert.\"",
+      "options": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "correctOption": "where",
+      "explanation": "'Where' is used as a relative adverb referring to a place in which an action happened."
+    },
+    {
+      "id": "t25-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Reading Part 6: Grammar Cloze",
+      "prompt": "Choose the correct verb form: \"While I ___ dinner last night, my cousin called unexpectedly from Dublin.\"",
+      "options": [
+        "have cooked",
+        "cooked",
+        "was cooking",
+        "am cooking"
+      ],
+      "correctOption": "was cooking",
+      "explanation": "The past continuous ('was cooking') describes an ongoing background action interrupted by a past simple event ('called')."
+    },
+    {
+      "id": "t25-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Sentence Transformation",
+      "prompt": "Choose the sentence that has the SAME meaning: \"This suitcase is too heavy for me to lift onto the shelf.\"",
+      "options": [
+        "This suitcase is enough light for me to lift onto the shelf.",
+        "This suitcase is too light for me to lift onto the shelf.",
+        "This suitcase is so light that I can lift it onto the shelf.",
+        "This suitcase is not light enough for me to lift onto the shelf."
+      ],
+      "correctOption": "This suitcase is not light enough for me to lift onto the shelf.",
+      "explanation": "'Too + adjective' transforms to 'not + opposite adjective + enough'."
+    },
+    {
+      "id": "t25-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Sentence Transformation",
+      "prompt": "Choose the sentence that has the SAME meaning: \"Someone painted the community library walls last month.\"",
+      "options": [
+        "The community library walls painted last month.",
+        "The community library walls are being painted last month.",
+        "The community library walls have painted last month.",
+        "The community library walls were painted last month."
+      ],
+      "correctOption": "The community library walls were painted last month.",
+      "explanation": "Past simple passive uses 'was/were + past participle' ('were painted')."
+    },
+    {
+      "id": "t25-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Sentence Transformation",
+      "prompt": "Choose the sentence that has the SAME meaning: \"'I will email you the directions tonight,' Leo told Hannah.\"",
+      "options": [
+        "Leo told Hannah that he would email her the directions that night.",
+        "Leo told to Hannah that he would email her the directions that night.",
+        "Leo said Hannah that he emailed her the directions tonight.",
+        "Leo told Hannah that he will email her the directions last night."
+      ],
+      "correctOption": "Leo told Hannah that he would email her the directions that night.",
+      "explanation": "In reported speech, 'will' shifts to 'would', 'tonight' shifts to 'that night', and 'tell' takes an indirect object without 'to'."
+    },
+    {
+      "id": "t25-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "B1 Sentence Transformation",
+      "prompt": "Choose the sentence that has the SAME meaning: \"When I was a child, I played football in the park every Sunday, but I don't anymore.\"",
+      "options": [
+        "I was used to playing football in the park every Sunday.",
+        "I used to play football in the park every Sunday.",
+        "I use to played football in the park every Sunday.",
+        "I am used to play football in the park every Sunday."
+      ],
+      "correctOption": "I used to play football in the park every Sunday.",
+      "explanation": "'Used to + base verb' expresses a past habit that no longer happens."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t25-spk-1",
+      "partLabel": "B1 Speaking Part 1: Interview",
+      "prompt": "Tell me about your typical weekday morning. What time do you usually wake up, and what do you like to do before starting work or classes?",
+      "bulletPoints": [
+        "Your morning routine and wake-up time",
+        "What you eat or drink for breakfast",
+        "Whether you prefer a calm or busy start to the day"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t25-spk-2",
+      "partLabel": "B1 Speaking Part 1: Interview",
+      "prompt": "Do you prefer spending your free time indoors or outdoors? Tell me about an activity you have enjoyed doing recently.",
+      "bulletPoints": [
+        "Whether you prefer indoor or outdoor activities",
+        "Who you usually do this activity with",
+        "Why it helps you relax"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t25-spk-3",
+      "partLabel": "B1 Speaking Part 1: Interview",
+      "prompt": "Tell me about the neighborhood where you live now. What do you like most about it, and is there anything you would like to change?",
+      "bulletPoints": [
+        "Nearby shops, parks, or transport",
+        "What makes the area pleasant",
+        "One improvement you would welcome"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t25-spk-4",
+      "partLabel": "B1 Speaking Part 2: Extended Photo Description",
+      "prompt": "Imagine you are looking at a photograph of a busy outdoor weekend food market. A family is buying fresh fruit from a smiling vendor under a bright canopy, while two friends sit on a bench sharing noodles. Describe what you can see in detail.",
+      "bulletPoints": [
+        "The people, their clothes, and their expressions",
+        "The objects, food stalls, and background setting",
+        "The weather and overall atmosphere of the market"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t25-spk-5",
+      "partLabel": "B1 Speaking Part 2: Extended Photo Description",
+      "prompt": "Imagine you are looking at a photograph of three teenagers studying together around a large wooden table in a bright public library. Open laptops, notebooks, and colorful highlighters cover the table, and one student is pointing at a map. Describe this scene in detail.",
+      "bulletPoints": [
+        "What each student appears to be doing",
+        "The items on the table and around the library",
+        "How the students might be feeling about their project"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t25-spk-6",
+      "partLabel": "B1 Speaking Part 2: Extended Photo Description",
+      "prompt": "Imagine you are looking at a photograph of a group of cyclists resting beside a quiet mountain lake. Their bicycles are leaning against a wooden fence, and two people are taking photos while another drinks from a water bottle. Describe the scene thoroughly.",
+      "bulletPoints": [
+        "The landscape, water, and sky in the background",
+        "What the cyclists are wearing and doing during their break",
+        "Why this might be a good place to stop on a ride"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t25-spk-7",
+      "partLabel": "B1 Speaking Part 3: Collaborative Decision-Making",
+      "prompt": "Your English class wants to organize a one-day weekend trip to celebrate the end of the course. Talk about the different trip options below and decide which one would be the most enjoyable for everyone.",
+      "bulletPoints": [
+        "A guided walking tour of a historic castle",
+        "A picnic and boat ride at a local lake",
+        "A visit to a modern science museum",
+        "A cooking workshop followed by lunch",
+        "Decide which option is best for a mixed-age class"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t25-spk-8",
+      "partLabel": "B1 Speaking Part 3: Collaborative Decision-Making",
+      "prompt": "A friend is moving into their first small apartment and you want to buy them a useful housewarming gift. Discuss the gift ideas below and agree on which one would be the best choice.",
+      "bulletPoints": [
+        "A potted indoor plant",
+        "A set of coffee mugs and a kettle",
+        "A soft blanket for the sofa",
+        "A cookbook with easy recipes",
+        "Choose the most practical and memorable gift"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t25-spk-9",
+      "partLabel": "B1 Speaking Part 3: Collaborative Decision-Making",
+      "prompt": "Your local community center wants to start a new evening club for young adults. Discuss the club ideas below and decide which one would attract the most new members.",
+      "bulletPoints": [
+        "A beginner photography club",
+        "A weekly board-game night",
+        "A casual running and stretching group",
+        "A film club with short discussions",
+        "Select the club that best helps people make friends"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t25-spk-10",
+      "partLabel": "B1 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Do you think day trips with classmates or colleagues help people get to know each other better than regular meetings? Why or why not?",
+      "bulletPoints": [
+        "How informal settings change conversations",
+        "Possible difficulties when planning group outings",
+        "Your own preference for group vs. solo trips"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t25-spk-11",
+      "partLabel": "B1 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Is it better to give someone a practical gift they need or a surprise gift they would not buy for themselves? Give reasons for your opinion.",
+      "bulletPoints": [
+        "Advantages of useful everyday gifts",
+        "Why surprises can feel special",
+        "Whether asking someone what they want ruins the fun"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t25-spk-12",
+      "partLabel": "B1 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Why do you think community clubs and hobby groups are important in modern towns and cities? How can they welcome shy newcomers?",
+      "bulletPoints": [
+        "How hobbies reduce stress after work or study",
+        "Simple ways clubs can make beginners feel comfortable",
+        "Whether online groups can replace in-person clubs"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    }
+  ],
+  "writingPrompts": []
+}

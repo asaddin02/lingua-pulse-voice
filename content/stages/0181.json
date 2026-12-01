@@ -1,0 +1,318 @@
+{
+  "stageId": 181,
+  "stageNumber": 181,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Reporting What Someone Asked You",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Reported questions (She asked if/where...)",
+  "vocabTheme": "Interviews, customer service, rumors",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Reporting Yes/No and WH-Questions Without Inversion",
+    "grammarSummary": "In reported questions, keep normal statement word order (subject + verb) and drop auxiliary \"do/does/did\". Use \"if\" or \"whether\" for yes/no questions.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "The recruiter asked if I would be open to traveling twice a quarter.",
+      "She asked where my previous team had launched the mobile update.",
+      "Could you tell me where the customer service desk moved this week?"
+    ],
+    "indonesianNote": "Saat melaporkan pertanyaan (reported question), jangan membalik posisi subjek dan kata kerja seperti pertanyaan langsung, dan hapus \"do/does/did\": \"Where do you live?\" menjadi \"He asked where I lived\", bukan \"He asked where did I live\".",
+    "vocab": [
+      {
+        "word": "recruiter",
+        "pos": "noun",
+        "ipa": "/rɪˈkruːtər/",
+        "meaningEn": "A specialist who interviews and hires candidates for roles",
+        "glossId": "perekrut kerja",
+        "example": "The recruiter asked if I could start before the new quarter."
+      },
+      {
+        "word": "rumor",
+        "pos": "noun",
+        "ipa": "/ˈruːmər/",
+        "meaningEn": "An unconfirmed story spreading quickly between people",
+        "glossId": "kabar angin",
+        "example": "A coworker asked whether the rumor about our office move was true."
+      },
+      {
+        "word": "inquire",
+        "pos": "verb",
+        "ipa": "/ɪnˈkwaɪər/",
+        "meaningEn": "To ask formally for information or clarification",
+        "glossId": "menanyakan secara resmi",
+        "example": "Several guests called to inquire if late checkout was available."
+      },
+      {
+        "word": "candidate",
+        "pos": "noun",
+        "ipa": "/ˈkændɪdeɪt/",
+        "meaningEn": "A person applying and interviewing for a job position",
+        "glossId": "kandidat",
+        "example": "The panel asked each candidate how they handled tight deadlines."
+      },
+      {
+        "word": "warranty",
+        "pos": "noun",
+        "ipa": "/ˈwɔːrənti/",
+        "meaningEn": "A written promise to repair or replace a faulty product",
+        "glossId": "garansi",
+        "example": "The technician asked if my laptop warranty had expired."
+      },
+      {
+        "word": "curious",
+        "pos": "adjective",
+        "ipa": "/ˈkjʊriəs/",
+        "meaningEn": "Eager to learn or find out more about something",
+        "glossId": "ingin tahu",
+        "example": "My neighbors were curious whether the corner cafe would reopen soon."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s181-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to report a job interview yes/no question.",
+      "targetSentence": "The recruiter asked if I would consider relocating next year.",
+      "wordTiles": [
+        "the",
+        "recruiter",
+        "asked",
+        "if",
+        "i",
+        "would",
+        "consider",
+        "relocating",
+        "next",
+        "year",
+        "did",
+        "will"
+      ],
+      "hint": "Use \"if I would\" in statement word order (not \"would I\").",
+      "explanation": "Yes/no reported questions use \"if\" + subject + backshifted verb."
+    },
+    {
+      "id": "s181-ex02",
+      "type": "word_bank",
+      "prompt": "Build a reported WH-question from a customer service call.",
+      "targetSentence": "The support agent asked where I had purchased the headphones.",
+      "wordTiles": [
+        "the",
+        "support",
+        "agent",
+        "asked",
+        "where",
+        "i",
+        "had",
+        "purchased",
+        "the",
+        "headphones",
+        "did",
+        "have"
+      ],
+      "hint": "Keep statement order: \"where I had purchased\" (never \"where did I purchase\").",
+      "explanation": "Drop \"did\" and place the subject \"I\" right after \"where\"."
+    },
+    {
+      "id": "s181-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report a polite indirect question.",
+      "targetSentence": "Could you tell me when the repaired tablet will be ready?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "when",
+        "the",
+        "repaired",
+        "tablet",
+        "will",
+        "be",
+        "ready",
+        "is",
+        "does"
+      ],
+      "hint": "Keep statement order after \"when\": \"the repaired tablet will be\".",
+      "explanation": "Polite indirect questions follow the same non-inverted word order as reported questions."
+    },
+    {
+      "id": "s181-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reported question: \"My manager asked ___ I had finished reviewing the quarterly slides.\"",
+      "targetSentence": "My manager asked if I had finished reviewing the quarterly slides.",
+      "options": [
+        "that",
+        "if",
+        "what",
+        "did"
+      ],
+      "correctOption": "if",
+      "explanation": "Use \"if\" (or \"whether\") to report a yes/no question."
+    },
+    {
+      "id": "s181-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right statement word order: \"A colleague asked me why the office rumor ___ spread so quickly.\"",
+      "targetSentence": "A colleague asked me why the office rumor had spread so quickly.",
+      "options": [
+        "did",
+        "was",
+        "does",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Past simple \"spread\" backshifts to past perfect \"had spread\"."
+    },
+    {
+      "id": "s181-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the reported question word order.",
+      "flawedSentence": "The interviewer asked me how long did I work at my previous firm.",
+      "targetSentence": "The interviewer asked me how long I had worked at my previous firm.",
+      "options": [
+        "The interviewer asked me how long I had worked at my previous firm.",
+        "The interviewer asked me how long had I worked at my previous firm.",
+        "The interviewer asked me how long did I worked at my previous firm.",
+        "The interviewer asked me if how long I worked at my previous firm."
+      ],
+      "correctOption": "The interviewer asked me how long I had worked at my previous firm.",
+      "explanation": "Remove \"did\" and keep subject + verb order (\"I had worked\")."
+    },
+    {
+      "id": "s181-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the reported customer-service question.",
+      "targetSentence": "She asked if my warranty covered accidental water damage.",
+      "hint": "Listen for \"asked if my warranty covered\".",
+      "explanation": "Backshifts \"Does your warranty cover...\" to \"if my warranty covered\"."
+    },
+    {
+      "id": "s181-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this reported interview question aloud smoothly.",
+      "targetSentence": "The hiring lead asked if I would mentor junior designers on the team.",
+      "phoneticTip": "Link \"asked if I\" smoothly without inserting an extra pause.",
+      "explanation": "Reports a future-oriented interview question using \"if I would\"."
+    },
+    {
+      "id": "s181-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pewawancara bertanya apakah saya bisa mulai bekerja bulan depan.",
+      "prompt": "Translate into English: \"Pewawancara bertanya apakah saya bisa mulai bekerja bulan depan.\"",
+      "targetSentence": "The interviewer asked if I could start working the following month.",
+      "options": [
+        "The interviewer asked where could I starting work soon.",
+        "The interviewer asked that I will start working last month.",
+        "The interviewer asked if I could start working the following month.",
+        "The interviewer asked can I start working next month?"
+      ],
+      "correctOption": "The interviewer asked if I could start working the following month.",
+      "explanation": "\"Bertanya apakah...\" translates cleanly to \"asked if...\" with \"could\"."
+    },
+    {
+      "id": "s181-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Do you know where the warranty repair counter moved?\"",
+      "targetSentence": "Apakah kamu tahu ke mana loket perbaikan garansi dipindahkan?",
+      "options": [
+        "Mengapa loket perbaikan garansi menolak semua laptop baru?",
+        "Apakah kamu tahu ke mana loket perbaikan garansi dipindahkan?",
+        "Kamu harus membayar biaya garansi di loket pendaftaran utama.",
+        "Saya tidak tahu siapa yang membeli garansi di toko ini."
+      ],
+      "correctOption": "Apakah kamu tahu ke mana loket perbaikan garansi dipindahkan?",
+      "explanation": "Preserves the polite indirect question naturally in Indonesian."
+    },
+    {
+      "id": "s181-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each interview-and-service word with its Indonesian gloss.",
+      "targetSentence": "Matched four reported-question vocabulary terms.",
+      "pairs": [
+        {
+          "left": "recruiter",
+          "right": "perekrut kerja"
+        },
+        {
+          "left": "inquire",
+          "right": "menanyakan secara resmi"
+        },
+        {
+          "left": "warranty",
+          "right": "garansi"
+        },
+        {
+          "left": "curious",
+          "right": "ingin tahu"
+        }
+      ],
+      "explanation": "Core B1 words used when recounting interviews and inquiries."
+    },
+    {
+      "id": "s181-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this post-interview debrief in natural order.",
+      "targetSentence": "Aisha: How did your panel interview with the fintech team go? Lucas: Really well—they asked if I had led a remote launch before. Aisha: Nice, and did they mention when they would share their decision?",
+      "dialogueLines": [
+        {
+          "speaker": "Aisha",
+          "text": "Nice, and did they mention when they would share their decision?"
+        },
+        {
+          "speaker": "Aisha",
+          "text": "How did your panel interview with the fintech team go?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Really well—they asked if I had led a remote launch before."
+        }
+      ],
+      "correctOrder": [
+        "Aisha: How did your panel interview with the fintech team go?",
+        "Lucas: Really well—they asked if I had led a remote launch before.",
+        "Aisha: Nice, and did they mention when they would share their decision?"
+      ],
+      "explanation": "Debrief opener -> reported interview question -> follow-up indirect question."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s181-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 180,
+      "prompt": "[Review from Stage 180] Complete the reported statement: \"The clerk told me my bag ___ arriving on the noon flight.\"",
+      "targetSentence": "The clerk told me my bag was arriving on the noon flight.",
+      "options": [
+        "was",
+        "will",
+        "has",
+        "is"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 180 backshift in reported statements."
+    },
+    {
+      "id": "s181-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 164,
+      "prompt": "[Review from Stage 164] Complete the casual interview reply: \"I usually ___ thirty minutes reading industry blogs each morning.\"",
+      "targetSentence": "I usually spend thirty minutes reading industry blogs each morning.",
+      "options": [
+        "spending",
+        "spend",
+        "spent",
+        "spends"
+      ],
+      "correctOption": "spend",
+      "explanation": "Reviews Stage 164 present-simple habits in interviews."
+    }
+  ],
+  "contentStatus": "authored"
+}

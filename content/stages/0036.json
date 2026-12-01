@@ -1,0 +1,309 @@
+{
+  "stageId": 36,
+  "stageNumber": 36,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Sweet, Salty, Spicy & Sour",
+  "focusTag": "adjective_noun_order",
+  "grammarFocus": "Taste adjectives & \"It tastes...\"",
+  "vocabTheme": "Flavors, hot, cold, fresh, delicious",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Taste adjectives & \"It tastes...\"",
+    "grammarSummary": "Place flavor and temperature adjectives before the food noun (\"spicy red curry\", \"sweet warm tea\") or after \"It tastes\" and \"is\" (\"It tastes fresh and good\").",
+    "grammarFormula": "(Article) + Adjective(s) + Noun / Subject + be + Adjective",
+    "grammarExamples": [
+      "This warm soup tastes salty and really good.",
+      "She loves sweet green mango with a light chili dip.",
+      "The fresh red sauce is spicy, not sour."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, kata sifat rasa seperti sweet, salty, spicy, dan sour diletakkan di depan kata benda (\"spicy soup\", bukan \"soup spicy\") atau langsung setelah \"It tastes...\" (\"It tastes delicious\").",
+    "vocab": [
+      {
+        "word": "sweet",
+        "pos": "adjective",
+        "ipa": "/swiːt/",
+        "meaningEn": "Having a pleasant sugary flavor like honey or ripe fruit",
+        "glossId": "manis",
+        "example": "These fresh strawberries taste sweet and juicy."
+      },
+      {
+        "word": "salty",
+        "pos": "adjective",
+        "ipa": "/ˈsɔːlti/",
+        "meaningEn": "Containing or tasting strongly of salt",
+        "glossId": "asin",
+        "example": "The roasted peanuts are a little salty for me."
+      },
+      {
+        "word": "spicy",
+        "pos": "adjective",
+        "ipa": "/ˈspaɪsi/",
+        "meaningEn": "Seasoned with hot chili peppers or strong spices",
+        "glossId": "pedas",
+        "example": "Do you like spicy red curry for lunch?"
+      },
+      {
+        "word": "sour",
+        "pos": "adjective",
+        "ipa": "/ˈsaʊər/",
+        "meaningEn": "Having a sharp acidic taste like lemon or lime",
+        "glossId": "asam",
+        "example": "This green lime juice tastes very sour."
+      },
+      {
+        "word": "fresh",
+        "pos": "adjective",
+        "ipa": "/frɛʃ/",
+        "meaningEn": "Newly made, picked, or cooked without getting stale",
+        "glossId": "segar",
+        "example": "We bought fresh warm bread from the corner shop."
+      },
+      {
+        "word": "delicious",
+        "pos": "adjective",
+        "ipa": "/dɪˈlɪʃəs/",
+        "meaningEn": "Tasting very pleasant and enjoyable to eat",
+        "glossId": "lezat",
+        "example": "Your homemade noodle soup is truly delicious."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s36-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a hot dish.",
+      "targetSentence": "This warm curry tastes spicy and good.",
+      "wordTiles": [
+        "this",
+        "warm",
+        "curry",
+        "tastes",
+        "spicy",
+        "and",
+        "good",
+        "taste",
+        "are"
+      ],
+      "hint": "Put \"warm\" before \"curry\" and use \"tastes\".",
+      "explanation": "Singular \"This warm curry\" takes \"tastes\" followed by flavor adjectives."
+    },
+    {
+      "id": "s36-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence praising a chilled drink.",
+      "targetSentence": "The cold green tea tastes light and sweet.",
+      "wordTiles": [
+        "the",
+        "cold",
+        "green",
+        "tea",
+        "tastes",
+        "light",
+        "and",
+        "sweet",
+        "are",
+        "salt"
+      ],
+      "hint": "Adjectives come before \"tea\".",
+      "explanation": "Place \"cold\" and \"green\" before the noun \"tea\"."
+    },
+    {
+      "id": "s36-ex03",
+      "type": "word_bank",
+      "prompt": "Put this comment about a fruit snack in order.",
+      "targetSentence": "That small red berry is very sour.",
+      "wordTiles": [
+        "that",
+        "small",
+        "red",
+        "berry",
+        "is",
+        "very",
+        "sour",
+        "are",
+        "salty"
+      ],
+      "hint": "Size comes before color: \"small red berry\".",
+      "explanation": "Place size (\"small\") before color (\"red\") in front of the noun."
+    },
+    {
+      "id": "s36-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"This fresh warm bread ___ delicious.\"",
+      "targetSentence": "This fresh warm bread tastes delicious.",
+      "options": [
+        "tastes",
+        "tasting",
+        "taste",
+        "are"
+      ],
+      "correctOption": "tastes",
+      "explanation": "Uncountable \"bread\" is singular, so use \"tastes\"."
+    },
+    {
+      "id": "s36-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the description: \"The soup has a ___ salty flavor.\"",
+      "targetSentence": "The soup has a nice salty flavor.",
+      "options": [
+        "very",
+        "much",
+        "nice",
+        "nicely"
+      ],
+      "correctOption": "nice",
+      "explanation": "Use an adjective (\"nice\") before another adjective + noun."
+    },
+    {
+      "id": "s36-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence with correct English adjective word order.",
+      "flawedSentence": "I love sauce spicy red on my noodles.",
+      "targetSentence": "I love spicy red sauce on my noodles.",
+      "options": [
+        "I love sauce red spicy on my noodles.",
+        "I love spicy red sauce on my noodles.",
+        "I love spicy sauce red on my noodles.",
+        "I loving spicy red sauce on my noodles."
+      ],
+      "correctOption": "I love spicy red sauce on my noodles.",
+      "explanation": "Both \"spicy\" and \"red\" must come before the noun \"sauce\"."
+    },
+    {
+      "id": "s36-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact flavor description.",
+      "targetSentence": "The new lemon cake is sweet and slightly sour.",
+      "hint": "Listen for \"new lemon cake\" and \"slightly sour\".",
+      "explanation": "Combining two taste adjectives with \"and\" gives a clear flavor picture."
+    },
+    {
+      "id": "s36-ex08",
+      "type": "speak_phrase",
+      "prompt": "Describe this dish aloud with natural emphasis.",
+      "targetSentence": "These fresh fries taste crispy, warm, and salty.",
+      "phoneticTip": "Pause lightly between \"crispy\", \"warm\", and \"salty\".",
+      "explanation": "Use plural \"taste\" (without -s) after plural \"fries\"."
+    },
+    {
+      "id": "s36-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sup hangat ini rasanya pedas dan lezat.",
+      "prompt": "Translate into English: \"Sup hangat ini rasanya pedas dan lezat.\"",
+      "targetSentence": "This warm soup tastes spicy and delicious.",
+      "options": [
+        "This soup warm taste spicy and delicious.",
+        "This salty soup is very old and dry.",
+        "That cold juice tastes sweet and sour.",
+        "This warm soup tastes spicy and delicious."
+      ],
+      "correctOption": "This warm soup tastes spicy and delicious.",
+      "explanation": "\"Sup hangat ini\" = This warm soup; \"rasanya pedas dan lezat\" = tastes spicy and delicious."
+    },
+    {
+      "id": "s36-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"This cold orange juice tastes fresh and sweet.\"",
+      "targetSentence": "Jus jeruk dingin ini rasanya segar dan manis.",
+      "options": [
+        "Jus jeruk dingin ini rasanya segar dan manis.",
+        "Kue cokelat baru ini rasanya pedas sekali.",
+        "Teh hijau panas ini rasanya sangat asin.",
+        "Sup sayur hangat ini tidak terlalu asam."
+      ],
+      "correctOption": "Jus jeruk dingin ini rasanya segar dan manis.",
+      "explanation": "\"Cold orange juice\" = jus jeruk dingin; \"tastes fresh and sweet\" = rasanya segar dan manis."
+    },
+    {
+      "id": "s36-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each taste adjective with its Indonesian meaning.",
+      "targetSentence": "Matched four core taste adjectives.",
+      "pairs": [
+        {
+          "left": "sweet",
+          "right": "manis"
+        },
+        {
+          "left": "salty",
+          "right": "asin"
+        },
+        {
+          "left": "spicy",
+          "right": "pedas"
+        },
+        {
+          "left": "sour",
+          "right": "asam"
+        }
+      ],
+      "explanation": "The four basic flavor adjectives in English."
+    },
+    {
+      "id": "s36-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this dinner table tasting chat in natural order.",
+      "targetSentence": "Lina: How is the new green curry? Bayu: It tastes spicy, warm, and really good. Lina: Great, I will try a spoonful too!",
+      "dialogueLines": [
+        {
+          "speaker": "Bayu",
+          "text": "It tastes spicy, warm, and really good."
+        },
+        {
+          "speaker": "Lina",
+          "text": "Great, I will try a spoonful too!"
+        },
+        {
+          "speaker": "Lina",
+          "text": "How is the new green curry?"
+        }
+      ],
+      "correctOrder": [
+        "Lina: How is the new green curry?",
+        "Bayu: It tastes spicy, warm, and really good.",
+        "Lina: Great, I will try a spoonful too!"
+      ],
+      "explanation": "Ask about the dish -> describe its taste -> respond enthusiastically."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s36-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 35,
+      "prompt": "[Review from Stage 35] Complete: \"Can I pay ___ card, please?\"",
+      "targetSentence": "Can I pay by card, please?",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "by"
+      ],
+      "correctOption": "by",
+      "explanation": "Reviews Stage 35 payment phrase \"pay by card\"."
+    },
+    {
+      "id": "s36-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Complete: \"My brother loves ___ new bicycle.\"",
+      "targetSentence": "My brother loves his new bicycle.",
+      "options": [
+        "her",
+        "his",
+        "their",
+        "our"
+      ],
+      "correctOption": "his",
+      "explanation": "Reviews Stage 11 possessive adjective \"his\" for \"my brother\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,320 @@
+{
+  "stageId": 139,
+  "stageNumber": 139,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Common Everyday Phrasal Verbs",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Get up, look for, turn on, give up",
+  "vocabTheme": "Daily actions & routines",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Get up, look for, turn on, give up",
+    "grammarSummary": "Everyday phrasal verbs pair a simple verb with a particle (get up, look for, turn on, give up). Put short pronouns like \"it\" or \"them\" in the middle of separable verbs (\"turn it on\").",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I get up at six and turn on the kettle before checking my phone.",
+      "She is looking for her house keys because she left them somewhere indoors.",
+      "Learning pronunciation feels tricky at first, but don't give up on it!"
+    ],
+    "indonesianNote": "Pada phrasal verb yang bisa dipisah seperti \"turn on\" atau \"put away\", kata ganti pendek (it/them) harus diletakkan di tengah: katakan \"turn it on\", bukan \"turn on it\".",
+    "vocab": [
+      {
+        "word": "get up",
+        "pos": "phrasal verb",
+        "ipa": "/ɡɛt ʌp/",
+        "meaningEn": "To leave your bed after waking up in the morning",
+        "glossId": "bangun dari tidur",
+        "example": "I get up earlier on weekdays so I never rush."
+      },
+      {
+        "word": "look for",
+        "pos": "phrasal verb",
+        "ipa": "/lʊk fɔːr/",
+        "meaningEn": "To search carefully to find something or someone",
+        "glossId": "mencari",
+        "example": "Could you help me look for my spare charger?"
+      },
+      {
+        "word": "turn on",
+        "pos": "phrasal verb",
+        "ipa": "/tɜːrn ɑːn/",
+        "meaningEn": "To switch on a light, lamp, or electronic device",
+        "glossId": "menyalakan alat",
+        "example": "Turn on the desk lamp because the room is getting dim."
+      },
+      {
+        "word": "give up",
+        "pos": "phrasal verb",
+        "ipa": "/ɡɪv ʌp/",
+        "meaningEn": "To stop trying or quit a habit or challenge",
+        "glossId": "menyerah",
+        "example": "Don't give up on jogging just because week one feels tiring."
+      },
+      {
+        "word": "put away",
+        "pos": "phrasal verb",
+        "ipa": "/pʊt əˈweɪ/",
+        "meaningEn": "To return items to their proper shelf or storage spot",
+        "glossId": "membereskan",
+        "example": "After folding the laundry, I put it away immediately."
+      },
+      {
+        "word": "find out",
+        "pos": "phrasal verb",
+        "ipa": "/faɪnd aʊt/",
+        "meaningEn": "To discover a fact or piece of information",
+        "glossId": "mencari tahu",
+        "example": "Let's call the clinic to find out when they open."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s139-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your morning routine.",
+      "targetSentence": "I get up early and turn on the coffee maker.",
+      "wordTiles": [
+        "i",
+        "get",
+        "up",
+        "early",
+        "and",
+        "turn",
+        "on",
+        "the",
+        "coffee",
+        "maker",
+        "off",
+        "but"
+      ],
+      "hint": "Connect the two morning actions with \"and\".",
+      "explanation": "Pairs two high-frequency routine phrasal verbs cleanly."
+    },
+    {
+      "id": "s139-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence using \"look for\" with a plural object pronoun.",
+      "targetSentence": "He is looking for his glasses because he misplaced them.",
+      "wordTiles": [
+        "he",
+        "is",
+        "looking",
+        "for",
+        "his",
+        "glasses",
+        "because",
+        "he",
+        "misplaced",
+        "them",
+        "it",
+        "on"
+      ],
+      "hint": "Use \"them\" to refer back to plural \"glasses\".",
+      "explanation": "\"Look for\" is inseparable; \"glasses\" takes the plural pronoun \"them\"."
+    },
+    {
+      "id": "s139-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order with the pronoun inside the phrasal verb.",
+      "targetSentence": "The fan is dusty, so wipe it down before you turn it on.",
+      "wordTiles": [
+        "the",
+        "fan",
+        "is",
+        "dusty",
+        "so",
+        "wipe",
+        "it",
+        "down",
+        "before",
+        "you",
+        "turn",
+        "it",
+        "on",
+        "them",
+        "up"
+      ],
+      "hint": "Place \"it\" between \"turn\" and \"on\".",
+      "explanation": "Pronoun objects go between the verb and particle: \"turn it on\"."
+    },
+    {
+      "id": "s139-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the encouragement: \"Baking sourdough takes practice, ___ never give up!\"",
+      "targetSentence": "Baking sourdough takes practice, so never give up!",
+      "options": [
+        "him",
+        "her",
+        "them",
+        "so"
+      ],
+      "correctOption": "so",
+      "explanation": "\"So\" connects the effort required with the encouragement not to quit."
+    },
+    {
+      "id": "s139-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I folded the clean towels and put ___ away in the closet.\"",
+      "targetSentence": "I folded the clean towels and put them away in the closet.",
+      "options": [
+        "it",
+        "her",
+        "them",
+        "him"
+      ],
+      "correctOption": "them",
+      "explanation": "Plural \"towels\" requires \"them\" placed inside \"put them away\"."
+    },
+    {
+      "id": "s139-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that places the pronoun correctly in the phrasal verb.",
+      "flawedSentence": "The porch light is off, so please turn on it for our guests.",
+      "targetSentence": "The porch light is off, so please turn it on for our guests.",
+      "options": [
+        "The porch light is off, so please turn it up for our guests.",
+        "The porch light is off, so please turn it on for our guests.",
+        "The porch light is off, so please turning it on for our guests.",
+        "The porch light is off, so please turn on them for our guests."
+      ],
+      "correctOption": "The porch light is off, so please turn it on for our guests.",
+      "explanation": "Always say \"turn it on\", never \"turn on it\"."
+    },
+    {
+      "id": "s139-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the daily routine sentence.",
+      "targetSentence": "She gets up at six because she likes a quiet house.",
+      "hint": "Listen for \"gets up\" and \"quiet house\".",
+      "explanation": "Third-person singular adds -s to the verb part: \"gets up\"."
+    },
+    {
+      "id": "s139-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this encouraging sentence aloud with steady rhythm.",
+      "targetSentence": "Keep practicing every day and never give up when it feels hard.",
+      "phoneticTip": "Stress \"never\" and \"give UP\" clearly.",
+      "explanation": "Particle \"up\" carries the main stress in \"give up\"."
+    },
+    {
+      "id": "s139-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sedang mencari kunci motor saya, apakah kamu melihatnya?",
+      "prompt": "Translate into English: \"Saya sedang mencari kunci motor saya, apakah kamu melihatnya?\"",
+      "targetSentence": "I am looking for my motorbike keys—have you seen them?",
+      "options": [
+        "I am looking for my motorbike keys—have you seen them?",
+        "I got up late and missed the early bus.",
+        "I gave up riding my motorbike last winter.",
+        "Please turn on the motorbike lights before noon."
+      ],
+      "correctOption": "I am looking for my motorbike keys—have you seen them?",
+      "explanation": "\"Sedang mencari\" = am looking for; \"kunci\" (jamak) = keys / them."
+    },
+    {
+      "id": "s139-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Let's check the website to find out when the museum closes.\"",
+      "targetSentence": "Ayo cek situs webnya untuk mencari tahu jam tutup museum itu.",
+      "options": [
+        "Saya bangun pagi sekali untuk membereskan kamar tidur.",
+        "Kami menyerah mengunjungi museum karena antreannya panjang.",
+        "Ayo menyalakan lampu museum sebelum pengunjung datang.",
+        "Ayo cek situs webnya untuk mencari tahu jam tutup museum itu."
+      ],
+      "correctOption": "Ayo cek situs webnya untuk mencari tahu jam tutup museum itu.",
+      "explanation": "\"Find out\" secara alami diterjemahkan sebagai \"mencari tahu\"."
+    },
+    {
+      "id": "s139-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each everyday phrasal verb with its Indonesian meaning.",
+      "targetSentence": "Matched four everyday phrasal verbs.",
+      "pairs": [
+        {
+          "left": "get up",
+          "right": "bangun dari tidur"
+        },
+        {
+          "left": "look for",
+          "right": "mencari"
+        },
+        {
+          "left": "turn on",
+          "right": "menyalakan alat"
+        },
+        {
+          "left": "give up",
+          "right": "menyerah"
+        }
+      ],
+      "explanation": "Core phrasal verbs used in daily home and work routines."
+    },
+    {
+      "id": "s139-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick morning search at home.",
+      "targetSentence": "Bima: What are you looking for in the kitchen? Lani: My travel mug—I washed it yesterday and can't find it. Bima: Oh, I put it away on the top shelf last night!",
+      "dialogueLines": [
+        {
+          "speaker": "Lani",
+          "text": "My travel mug—I washed it yesterday and can't find it."
+        },
+        {
+          "speaker": "Bima",
+          "text": "Oh, I put it away on the top shelf last night!"
+        },
+        {
+          "speaker": "Bima",
+          "text": "What are you looking for in the kitchen?"
+        }
+      ],
+      "correctOrder": [
+        "Bima: What are you looking for in the kitchen?",
+        "Lani: My travel mug—I washed it yesterday and can't find it.",
+        "Bima: Oh, I put it away on the top shelf last night!"
+      ],
+      "explanation": "Ask what is missing -> name the item -> reveal where it was put away."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s139-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 137,
+      "prompt": "[Review from Stage 137] Complete the plan: \"I ___ going to get up thirty minutes earlier next week.\"",
+      "targetSentence": "I am going to get up thirty minutes earlier next week.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "will"
+      ],
+      "correctOption": "am",
+      "explanation": "Reviews \"am going to + base verb\" for planned routines."
+    },
+    {
+      "id": "s139-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 131,
+      "prompt": "[Review from Stage 131] Choose the right modal: \"You ___ turn off the stove before leaving home.\"",
+      "targetSentence": "You must turn off the stove before leaving home.",
+      "options": [
+        "shouldn't",
+        "must",
+        "has to",
+        "must to"
+      ],
+      "correctOption": "must",
+      "explanation": "Reviews \"must + base verb\" for essential safety rules."
+    }
+  ],
+  "contentStatus": "authored"
+}

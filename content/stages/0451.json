@@ -1,0 +1,324 @@
+{
+  "stageId": 451,
+  "stageNumber": 451,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Vivid Imagery & Sensory Description",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Absolute phrases (\"Hands trembling, she...\")",
+  "vocabTheme": "Atmosphere, cadence, texture, mood",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Absolute phrases (\"Hands trembling, she...\")",
+    "grammarSummary": "Absolute phrases (noun + participle/modifier, e.g., \"Lanterns flickering in the mist\") paint cinematic atmosphere in a single brushstroke, pairing effortlessly with C2 concessions (\"albeit\", \"Notwithstanding\") and understated literary reflection.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Hands trembling against the brass rail, she watched the ferry slip into fog, albeit without a single tear.",
+      "Notwithstanding the drizzle soaking the cobblestones, the night market hummed with clove smoke and warm cadence.",
+      "Try as the painter might to tame the glare, dawn still spilled across the courtyard in silver ribbons."
+    ],
+    "indonesianNote": "Frasa absolut (\"Hands trembling, ...\" atau \"Rain drumming on the tin roof, ...\") langsung menghadirkan suasana visual dan bunyi tanpa perlu kata penghubung panjang. Gabungkan dengan konsesi halus seperti \"albeit\" atau \"hardly\" agar prosa terasa sinematik.",
+    "vocab": [
+      {
+        "word": "atmosphere",
+        "pos": "noun",
+        "ipa": "/ˈætməsfɪr/",
+        "meaningEn": "The pervading emotional tone and sensory feel of a place or scene",
+        "glossId": "nuansa suasana",
+        "example": "Salt air and distant gamelan chimes gave the harbor an unforgettable dusk atmosphere."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The natural rhythmic rise, flow, and fall of spoken or written prose",
+        "glossId": "irama alur kalimat",
+        "example": "Reading the draft aloud revealed where the sentence cadence stumbled."
+      },
+      {
+        "word": "texture",
+        "pos": "noun",
+        "ipa": "/ˈtɛkstʃər/",
+        "meaningEn": "Tactile richness or layered sensory detail that brings writing alive",
+        "glossId": "tekstur indrawi",
+        "example": "Small specifics—peeling teak, humid wind, bitter espresso—give a memoir unmistakable texture."
+      },
+      {
+        "word": "luminous",
+        "pos": "adjective",
+        "ipa": "/ˈluːmɪnəs/",
+        "meaningEn": "Softly glowing with light or radiant emotional clarity",
+        "glossId": "bercahaya lembut",
+        "example": "After the storm cleared, a luminous band of amber lingered over the rice terraces."
+      },
+      {
+        "word": "visceral",
+        "pos": "adjective",
+        "ipa": "/ˈvɪsərəl/",
+        "meaningEn": "Felt deeply in the body and gut rather than through cool intellect",
+        "glossId": "menyentuh naluri",
+        "example": "The smell of wet asphalt triggered a visceral memory of childhood monsoon afternoons."
+      },
+      {
+        "word": "evoke",
+        "pos": "verb",
+        "ipa": "/ɪˈvoʊk/",
+        "meaningEn": "To summon a vivid mood, memory, or sensory image in the reader",
+        "glossId": "membangkitkan bayangan",
+        "example": "Two crisp sensory verbs often evoke more mood than a paragraph of adjectives."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s451-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to combine an absolute phrase with a compact \"albeit\" concession.",
+      "targetSentence": "Shoulders hunched against the sleet, he crossed the plaza, albeit with quiet resolve.",
+      "wordTiles": [
+        "shoulders",
+        "hunched",
+        "against",
+        "the",
+        "sleet",
+        "he",
+        "crossed",
+        "the",
+        "plaza",
+        "albeit",
+        "with",
+        "quiet",
+        "resolve",
+        "although",
+        "despite"
+      ],
+      "hint": "Begin with the absolute phrase \"Shoulders hunched against the sleet\".",
+      "explanation": "Absolute phrases compress bodily posture and weather into one tight introductory brush."
+    },
+    {
+      "id": "s451-ex02",
+      "type": "word_bank",
+      "prompt": "Build a C2 descriptive sentence using \"Notwithstanding\" and \"hardly\".",
+      "targetSentence": "Notwithstanding the neon glare, the quiet alley hardly lost its nocturnal texture.",
+      "wordTiles": [
+        "notwithstanding",
+        "the",
+        "neon",
+        "glare",
+        "the",
+        "quiet",
+        "alley",
+        "hardly",
+        "lost",
+        "its",
+        "nocturnal",
+        "texture",
+        "barely",
+        "while"
+      ],
+      "hint": "Start with \"Notwithstanding the neon glare\".",
+      "explanation": "Pairs formal concession with understated sensory contrast."
+    },
+    {
+      "id": "s451-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a literary observation with \"Try as ... might\".",
+      "targetSentence": "Try as photographers might, lens filters rarely capture the harbor's luminous atmosphere.",
+      "wordTiles": [
+        "try",
+        "as",
+        "photographers",
+        "might",
+        "lens",
+        "filters",
+        "rarely",
+        "capture",
+        "the",
+        "harbor's",
+        "luminous",
+        "atmosphere",
+        "could",
+        "seldom"
+      ],
+      "hint": "Open with \"Try as photographers might\".",
+      "explanation": "Fronted concession highlights the gap between mechanical capture and lived atmosphere."
+    },
+    {
+      "id": "s451-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the narrative reflection: \"___ it to say, the sudden aroma of roasted cloves awakened every visceral memory of home.\"",
+      "targetSentence": "Suffice it to say, the sudden aroma of roasted cloves awakened every visceral memory of home.",
+      "options": [
+        "Supply",
+        "Sufficient",
+        "Suffice",
+        "Sustain"
+      ],
+      "correctOption": "Suffice",
+      "explanation": "\"Suffice it to say\" introduces a warm, understated emotional summary."
+    },
+    {
+      "id": "s451-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the craft critique: \"___ that as it may, overstuffed adjectives still suffocate a paragraph's natural cadence.\"",
+      "targetSentence": "Be that as it may, overstuffed adjectives still suffocate a paragraph's natural cadence.",
+      "options": [
+        "Were",
+        "Is",
+        "Being",
+        "Be"
+      ],
+      "correctOption": "Be",
+      "explanation": "Uses \"Be that as it may\" to pivot toward a concrete prose principle."
+    },
+    {
+      "id": "s451-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the dangling modifier in the opening phrase.",
+      "flawedSentence": "Hands trembling slightly, the porcelain teacup slipped onto the cedar table, albeit unbroken.",
+      "targetSentence": "Her hands trembling slightly, she set the porcelain teacup onto the cedar table, albeit unevenly.",
+      "options": [
+        "Her hands trembling slightly, she set the porcelain teacup onto the cedar table, albeit unevenly.",
+        "With trembling slightly hands, the teacup was set on the cedar table.",
+        "Hands trembling slightly, the cedar table caught the porcelain teacup, albeit unevenly.",
+        "Trembling her hands slightly, the porcelain teacup landed on the cedar table."
+      ],
+      "correctOption": "Her hands trembling slightly, she set the porcelain teacup onto the cedar table, albeit unevenly.",
+      "explanation": "An absolute phrase needs its own clear noun (\"Her hands trembling\") followed by the true human actor (\"she\")."
+    },
+    {
+      "id": "s451-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact descriptive critique.",
+      "targetSentence": "I am not entirely convinced that purple prose evokes genuine sensory atmosphere.",
+      "hint": "Listen for \"not entirely convinced\" and \"evokes\".",
+      "explanation": "Combines C2 litotes with precise literary craft vocabulary."
+    },
+    {
+      "id": "s451-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this sensory sentence aloud, letting the absolute phrase breathe before the main clause.",
+      "targetSentence": "Rain drumming softly on the veranda, the old bookstore hardly felt empty at midnight.",
+      "phoneticTip": "Pause half a beat after \"veranda\" and soften your volume slightly on \"midnight\".",
+      "explanation": "Breath phrasing lets absolute clauses establish mood cleanly."
+    },
+    {
+      "id": "s451-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari dinginnya kabut fajar, cahaya lembut di pelabuhan membangkitkan nuansa tenang yang menyentuh naluri.",
+      "prompt": "Translate into C2 English: \"Terlepas dari dinginnya kabut fajar, cahaya lembut di pelabuhan membangkitkan nuansa tenang yang menyentuh naluri.\"",
+      "targetSentence": "Notwithstanding the chill of dawn mist, the luminous harbor light evoked a visceral stillness.",
+      "options": [
+        "Because the dawn mist was scorching hot, the harbor lost all stillness immediately.",
+        "Notwithstanding the chill of dawn mist, the luminous harbor light evoked a visceral stillness.",
+        "Although the harbor was noisy, dawn mist erased every trace of luminous light.",
+        "Notwithstanding the bright harbor, the mist prevented anyone from feeling calm."
+      ],
+      "correctOption": "Notwithstanding the chill of dawn mist, the luminous harbor light evoked a visceral stillness.",
+      "explanation": "Accurately pairs \"Notwithstanding\" with \"luminous\" and \"visceral\"."
+    },
+    {
+      "id": "s451-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Details of damp cedar and distant rain gave the opening scene unmistakable texture.\"",
+      "targetSentence": "Detail kayu aras yang lembap dan bunyi hujan di kejauhan memberi adegan pembuka itu tekstur indrawi yang tak terbantahkan.",
+      "options": [
+        "Hujan deras merusak seluruh dekorasi panggung sebelum adegan pembuka sempat dimulai.",
+        "Penulis memilih bahasa teknis agar adegan pembuka terbebas dari rincian indrawi apa pun.",
+        "Detail kayu aras yang lembap dan bunyi hujan di kejauhan memberi adegan pembuka itu tekstur indrawi yang tak terbantahkan.",
+        "Adegan pembuka itu terasa hambar karena penulis menghapus seluruh gambaran hujan dan kayu."
+      ],
+      "correctOption": "Detail kayu aras yang lembap dan bunyi hujan di kejauhan memberi adegan pembuka itu tekstur indrawi yang tak terbantahkan.",
+      "explanation": "\"Unmistakable texture\" diterjemahkan secara alami sebagai \"tekstur indrawi yang tak terbantahkan\"."
+    },
+    {
+      "id": "s451-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each literary-craft word with its Indonesian meaning.",
+      "targetSentence": "Matched four C2 sensory prose terms.",
+      "pairs": [
+        {
+          "left": "cadence",
+          "right": "irama alur kalimat"
+        },
+        {
+          "left": "texture",
+          "right": "tekstur indrawi"
+        },
+        {
+          "left": "luminous",
+          "right": "bercahaya lembut"
+        },
+        {
+          "left": "visceral",
+          "right": "menyentuh naluri"
+        }
+      ],
+      "explanation": "Core vocabulary for crafting vivid, atmospheric English prose."
+    },
+    {
+      "id": "s451-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this fiction workshop feedback exchange.",
+      "targetSentence": "Nora: Your opening paragraph tells us the kitchen felt cozy, yet we barely smell or hear anything. Ardi: Fair catch—would an absolute phrase like \"kettle whistling softly, steam fogging the pane\" evoke better texture? Nora: Immediately, because concrete sensory details carry the mood without cutting corners.",
+      "dialogueLines": [
+        {
+          "speaker": "Nora",
+          "text": "Immediately, because concrete sensory details carry the mood without cutting corners."
+        },
+        {
+          "speaker": "Nora",
+          "text": "Your opening paragraph tells us the kitchen felt cozy, yet we barely smell or hear anything."
+        },
+        {
+          "speaker": "Ardi",
+          "text": "Fair catch—would an absolute phrase like \"kettle whistling softly, steam fogging the pane\" evoke better texture?"
+        }
+      ],
+      "correctOrder": [
+        "Nora: Your opening paragraph tells us the kitchen felt cozy, yet we barely smell or hear anything.",
+        "Ardi: Fair catch—would an absolute phrase like \"kettle whistling softly, steam fogging the pane\" evoke better texture?",
+        "Nora: Immediately, because concrete sensory details carry the mood without cutting corners."
+      ],
+      "explanation": "Critique -> concrete revision -> craft validation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s451-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 450,
+      "prompt": "[Review from Stage 450] Complete the debate idiom: \"Raising hypothetical sci-fi plots tonight is a red ___.\"",
+      "targetSentence": "Raising hypothetical sci-fi plots tonight is a red herring.",
+      "options": [
+        "herring",
+        "banner",
+        "signal",
+        "curtain"
+      ],
+      "correctOption": "herring",
+      "explanation": "Reviews Stage 450 debate idiom \"red herring\"."
+    },
+    {
+      "id": "s451-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 446,
+      "prompt": "[Review from Stage 446] Complete the aesthetic sentence: \"The ___ of rough basalt and warm timber anchors the lobby.\"",
+      "targetSentence": "The juxtaposition of rough basalt and warm timber anchors the lobby.",
+      "options": [
+        "causality",
+        "pluralism",
+        "rebuttal",
+        "juxtaposition"
+      ],
+      "correctOption": "juxtaposition",
+      "explanation": "Reviews Stage 446 vocabulary \"juxtaposition\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

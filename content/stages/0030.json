@@ -1,0 +1,198 @@
+{
+  "stageId": 30,
+  "stageNumber": 30,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "A Typical Week Interview",
+  "focusTag": "do_does_questions",
+  "grammarFocus": "WH-questions in present simple",
+  "vocabTheme": "Work-life rhythm, routines, sleep",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "WH-questions in present simple",
+    "grammarSummary": "In a friendly interview about your week, combine WH-words (What, When, Where, How) with \"do/does\" + base verb, and answer clearly using present simple positives and negatives.",
+    "grammarFormula": "(WH-word) + Do / Does + subject + base verb?",
+    "grammarExamples": [
+      "What time do you wake up on weekdays?",
+      "Where do you usually spend your Sunday afternoon?",
+      "I don't work on weekends—how do you relax?"
+    ],
+    "indonesianNote": "Dalam wawancara santai tentang rutinitas mingguan, jawab pertanyaan dengan lugas lalu balik bertanya menggunakan pola \"What do you...\" atau \"How do you...\" agar percakapan mengalir dua arah.",
+    "vocab": [
+      {
+        "word": "typical",
+        "pos": "adjective",
+        "ipa": "/ˈtɪpɪkəl/",
+        "meaningEn": "Usual or normal for most days",
+        "glossId": "biasa atau khas",
+        "example": "What does a typical weekday look like for you?"
+      },
+      {
+        "word": "balance",
+        "pos": "noun",
+        "ipa": "/ˈbæləns/",
+        "meaningEn": "A healthy mix of work and personal rest",
+        "glossId": "keseimbangan",
+        "example": "Good sleep helps me keep a healthy balance."
+      },
+      {
+        "word": "relax",
+        "pos": "verb",
+        "ipa": "/rɪˈlæks/",
+        "meaningEn": "To rest and feel calm after busy work",
+        "glossId": "bersantai",
+        "example": "How do you relax on Saturday evenings?"
+      },
+      {
+        "word": "interview",
+        "pos": "noun",
+        "ipa": "/ˈɪntərvjuː/",
+        "meaningEn": "A conversation where one person asks questions",
+        "glossId": "wawancara",
+        "example": "She answered every question in the short interview."
+      },
+      {
+        "word": "energy",
+        "pos": "noun",
+        "ipa": "/ˈɛnərdʒi/",
+        "meaningEn": "The strength to stay active and focused",
+        "glossId": "energi",
+        "example": "Morning walks give me energy for the whole day."
+      },
+      {
+        "word": "chore",
+        "pos": "noun",
+        "ipa": "/tʃɔːr/",
+        "meaningEn": "A regular home task like laundry or cleaning",
+        "glossId": "pekerjaan rumah",
+        "example": "I do my laundry and chores on Sunday morning."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s30-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "A campus radio host is interviewing you about how students and workers manage a typical week.",
+      "npcLine": "Welcome to the show! First, what time do you usually wake up on weekdays?",
+      "prompt": "Answer clearly and ask the host a natural follow-up question.",
+      "targetSentence": "I wake up at six—what time do you start your day?",
+      "options": [
+        "I wakes up at six—what time does you start your day?",
+        "I wake up at six—what time you start your day?",
+        "I usually wake up at six on weekdays—thanks for asking.",
+        "I wake up at six—what time do you start your day?"
+      ],
+      "correctOption": "I wake up at six—what time do you start your day?",
+      "explanation": "Answer with \"I wake up\" and keep the conversation going with \"what time do you start...?\""
+    },
+    {
+      "id": "s30-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host laughs and says she wakes up at five, then asks about your weekday evenings.",
+      "npcLine": "Five a.m. for the morning show! So, do you work late in the evenings?",
+      "prompt": "Explain that you stop working by six and don't check work emails at night.",
+      "targetSentence": "No, I don't work late, and I don't check emails at night.",
+      "options": [
+        "Yes, I usually stop by six and check my emails at night.",
+        "No, I am not work late, and I not check emails at night.",
+        "No, I doesn't work late, and I doesn't check emails at night.",
+        "No, I don't work late, and I don't check emails at night."
+      ],
+      "correctOption": "No, I don't work late, and I don't check emails at night.",
+      "explanation": "Use \"I don't\" + base verb to clearly explain boundaries in your routine."
+    },
+    {
+      "id": "s30-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks how you stay energized in the middle of a busy week.",
+      "npcLine": "Smart boundary! Where do you go when you need a midday break?",
+      "prompt": "Answer naturally and ask where the host usually goes.",
+      "targetSentence": "I walk in the park—where do you take your breaks?",
+      "options": [
+        "I walking in the park—where you take your breaks?",
+        "I walk in the park—where does you take your breaks?",
+        "I walk in the park—where do you take your breaks?",
+        "I usually take a quick break around noon every day."
+      ],
+      "correctOption": "I walk in the park—where do you take your breaks?",
+      "explanation": "\"Where do you take...?\" follows the exact WH-word + do + subject + base verb pattern."
+    },
+    {
+      "id": "s30-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Next, the host asks about your family or roommate's weekend rhythm.",
+      "npcLine": "That park is lovely. Does your roommate cook dinner on weekends?",
+      "prompt": "Explain that your roommate doesn't cook, so you share chores differently.",
+      "targetSentence": "He doesn't cook much, so he does the laundry instead.",
+      "options": [
+        "He don't cook much, so he do the laundry instead.",
+        "He doesn't cook much, so he does the laundry instead.",
+        "He isn't cook much, so he does the laundry on weekends.",
+        "He doesn't cooks much, so he does the laundry instead."
+      ],
+      "correctOption": "He doesn't cook much, so he does the laundry instead.",
+      "explanation": "Pair \"He doesn't cook\" with \"he does the laundry\" for third-person accuracy."
+    },
+    {
+      "id": "s30-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host wraps up the five-minute interview with one final question about sleep.",
+      "npcLine": "Last question: how do you prepare for good sleep on Sunday night?",
+      "prompt": "Give a clear, relaxed answer about your Sunday bedtime habit.",
+      "targetSentence": "I read a book and don't look at screens after nine.",
+      "options": [
+        "I read a book and don't look at screens after nine.",
+        "I reads a book and doesn't look at screens after nine.",
+        "I read a book and am not look at screens after nine.",
+        "I usually wake up early on Monday after a quiet Sunday."
+      ],
+      "correctOption": "I read a book and don't look at screens after nine.",
+      "explanation": "Combines a positive habit (\"I read\") and a negative habit (\"don't look\") naturally."
+    },
+    {
+      "id": "s30-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this friendly closing question to the host aloud.",
+      "targetSentence": "Thanks for having me—what do you do on Sundays to relax?",
+      "phoneticTip": "Stress \"Thanks\", \"what\", \"Sun-days\", and \"re-LAX\" with a warm downward finish.",
+      "explanation": "Ending an interview by asking \"what do you do...?\" sounds confident and friendly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s30-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 29,
+      "prompt": "[Review from Stage 29] Complete: \"She ___ stay up late before a big meeting.\"",
+      "targetSentence": "She doesn't stay up late before a big meeting.",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "not"
+      ],
+      "correctOption": "doesn't",
+      "explanation": "Reviews Stage 29 third-person negative \"doesn't\" + base verb."
+    },
+    {
+      "id": "s30-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 25,
+      "prompt": "[Review from Stage 25] Complete: \"We usually catch up ___ the afternoon.\"",
+      "targetSentence": "We usually catch up in the afternoon.",
+      "options": [
+        "in",
+        "at",
+        "to",
+        "on"
+      ],
+      "correctOption": "in",
+      "explanation": "Reviews Stage 25: use \"in\" before \"the afternoon\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

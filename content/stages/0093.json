@@ -1,0 +1,266 @@
+{
+  "stageId": 93,
+  "stageNumber": 93,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Polite Restaurant Intonation",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "Rising vs. falling pitch in requests",
+  "vocabTheme": "Menu questions, refills, recommendations",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Rising vs. falling pitch in requests",
+    "grammarSummary": "Use a gentle rising pitch at the end of polite yes/no requests (\"Could I get a water refill, please?\") and a warm falling pitch on WH-questions and clear menu orders (\"What do you recommend?\").",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "Could I have a quick look at the dessert menu, please?",
+      "Excuse me, could we get a water refill when you have a moment?",
+      "I'd like the grilled salmon, and could you bring the dressing on the side?"
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, nada datar di akhir permintaan sering terdengar seperti perintah yang kaku. Naikkan intonasi sedikit pada kata \"please\" di akhir pertanyaan agar terdengar ramah kepada pelayan.",
+    "vocab": [
+      {
+        "word": "refill",
+        "pos": "noun",
+        "ipa": "/ˈriːfɪl/",
+        "meaningEn": "Another serving of a drink in the same glass",
+        "glossId": "isi ulang",
+        "example": "Could I have a refill on my iced tea, please?"
+      },
+      {
+        "word": "recommend",
+        "pos": "verb",
+        "ipa": "/ˌrɛkəˈmɛnd/",
+        "meaningEn": "To suggest something good to try",
+        "glossId": "merekomendasikan",
+        "example": "Which seafood dish do you recommend tonight?"
+      },
+      {
+        "word": "on the side",
+        "pos": "phrase",
+        "ipa": "/ɑːn ðə saɪd/",
+        "meaningEn": "Served in a separate small bowl instead of mixed in",
+        "glossId": "terpisah",
+        "example": "I'd like the spicy sauce on the side, please."
+      },
+      {
+        "word": "check",
+        "pos": "noun",
+        "ipa": "/tʃɛk/",
+        "meaningEn": "The written bill showing what you owe at a restaurant",
+        "glossId": "tagihan",
+        "example": "Could we have the check whenever you're ready?"
+      },
+      {
+        "word": "special",
+        "pos": "noun",
+        "ipa": "/ˈspɛʃəl/",
+        "meaningEn": "A featured dish offered only for that day",
+        "glossId": "menu spesial",
+        "example": "What is the chef's special on the menu today?"
+      },
+      {
+        "word": "napkin",
+        "pos": "noun",
+        "ipa": "/ˈnæpkɪn/",
+        "meaningEn": "A cloth or paper square used to wipe your hands",
+        "glossId": "serbet",
+        "example": "Could you pass an extra napkin, please?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s93-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this polite menu request with a warm rising lift on \"please\".",
+      "targetSentence": "Could I have another look at the menu, please?",
+      "phoneticTip": "Lift your voice gently on \"please\" so the request sounds warm, not demanding.",
+      "explanation": "Rising intonation softens \"Could I have...\" requests at a restaurant."
+    },
+    {
+      "id": "s93-ex02",
+      "type": "speak_phrase",
+      "prompt": "Ask for a drink refill with smooth, polite pitch.",
+      "targetSentence": "Excuse me, could I have a water refill, please?",
+      "phoneticTip": "Link \"Could I\" (/kʊdaɪ/) and rise slightly at the end of \"please\".",
+      "explanation": "\"Excuse me\" plus a gentle rise gets a server's attention politely."
+    },
+    {
+      "id": "s93-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice a WH-question with a friendly falling tone.",
+      "targetSentence": "What would you recommend from the dinner menu tonight?",
+      "phoneticTip": "Stress \"rec-om-MEND\" and let your pitch fall naturally on \"tonight\".",
+      "explanation": "WH-questions sound most natural with a warm falling ending."
+    },
+    {
+      "id": "s93-ex04",
+      "type": "speak_phrase",
+      "prompt": "Order clearly with a polite side request.",
+      "targetSentence": "I'd like the roast chicken with chili sauce on the side.",
+      "phoneticTip": "Contract \"I'd\" smoothly and pause lightly before \"with\".",
+      "explanation": "\"I'd like\" is much more polite than \"I want\" when ordering food."
+    },
+    {
+      "id": "s93-ex05",
+      "type": "speak_phrase",
+      "prompt": "Ask for the bill politely with relaxed pacing.",
+      "targetSentence": "Could we have the check when you have a moment, please?",
+      "phoneticTip": "Keep \"when you have a moment\" smooth and lift lightly on \"please\".",
+      "explanation": "Adding \"when you have a moment\" shows patience in a busy dining room."
+    },
+    {
+      "id": "s93-ex06",
+      "type": "speak_phrase",
+      "prompt": "Make a polite table request aloud.",
+      "targetSentence": "Could you pass the pepper and an extra napkin, please?",
+      "phoneticTip": "Blend \"Could you\" (/kʊdʒu/) and rise gently at the end.",
+      "explanation": "Natural /kʊdʒu/ linking makes polite table requests sound fluent."
+    },
+    {
+      "id": "s93-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "seat",
+      "options": [
+        "seat",
+        "sit"
+      ],
+      "correctOption": "seat",
+      "minimalPair": {
+        "targetWord": "seat",
+        "contrastWord": "sit",
+        "targetIpa": "/siːt/",
+        "contrastIpa": "/sɪt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Stretch your lips wide for the long /iː/ vowel in \"seat\".",
+      "explanation": "\"Seat\" has a tense long /iː/, while \"sit\" has a short relaxed /ɪ/."
+    },
+    {
+      "id": "s93-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/p/ vs /b/).",
+      "targetSentence": "pay",
+      "options": [
+        "bay",
+        "pay"
+      ],
+      "correctOption": "pay",
+      "minimalPair": {
+        "targetWord": "pay",
+        "contrastWord": "bay",
+        "targetIpa": "/peɪ/",
+        "contrastIpa": "/beɪ/",
+        "phonemeContrast": "/p/ vs /b/"
+      },
+      "phoneticTip": "Listen for the clear puff of air on /p/ in \"pay\".",
+      "explanation": "Aspirated /p/ in \"pay\" contrasts with voiced /b/ in \"bay\"."
+    },
+    {
+      "id": "s93-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact restaurant request.",
+      "targetSentence": "Can I have warm tea without sugar, please?",
+      "hint": "Listen for \"Can I have\" and \"without sugar\".",
+      "explanation": "Simple, polite structure for customizing a drink order."
+    },
+    {
+      "id": "s93-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the question about the menu.",
+      "targetSentence": "Does this noodle order come with a side salad?",
+      "hint": "Notice \"come with\" for included sides.",
+      "explanation": "Useful question when checking what is included in a meal."
+    },
+    {
+      "id": "s93-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this polite dinner table exchange in order.",
+      "targetSentence": "Guest: Excuse me, what do you recommend for a light dinner? Server: Our grilled sea bass is tonight's special and very popular. Guest: That sounds great—I'd like that with steamed greens, please.",
+      "dialogueLines": [
+        {
+          "speaker": "Server",
+          "text": "Our grilled sea bass is tonight's special and very popular."
+        },
+        {
+          "speaker": "Guest",
+          "text": "That sounds great—I'd like that with steamed greens, please."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Excuse me, what do you recommend for a light dinner?"
+        }
+      ],
+      "correctOrder": [
+        "Guest: Excuse me, what do you recommend for a light dinner?",
+        "Server: Our grilled sea bass is tonight's special and very popular.",
+        "Guest: That sounds great—I'd like that with steamed greens, please."
+      ],
+      "explanation": "Ask for a recommendation -> hear the special -> place a polite order."
+    },
+    {
+      "id": "s93-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this polite end-of-meal check request.",
+      "targetSentence": "Diner: Could we have the check and a takeaway box, please? Waiter: Of course—would you like to pay by card or cash? Diner: By card, please, and thank you for the lovely service.",
+      "dialogueLines": [
+        {
+          "speaker": "Diner",
+          "text": "By card, please, and thank you for the lovely service."
+        },
+        {
+          "speaker": "Diner",
+          "text": "Could we have the check and a takeaway box, please?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Of course—would you like to pay by card or cash?"
+        }
+      ],
+      "correctOrder": [
+        "Diner: Could we have the check and a takeaway box, please?",
+        "Waiter: Of course—would you like to pay by card or cash?",
+        "Diner: By card, please, and thank you for the lovely service."
+      ],
+      "explanation": "Request the check -> confirm payment method -> thank the server."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s93-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 92,
+      "prompt": "[Review from Stage 92] Complete: \"Add ___ olive oil before frying the garlic.\"",
+      "targetSentence": "Add a little olive oil before frying the garlic.",
+      "options": [
+        "a few",
+        "any",
+        "a little",
+        "many"
+      ],
+      "correctOption": "a little",
+      "explanation": "Reviews uncountable quantifier \"a little\" from Stage 92."
+    },
+    {
+      "id": "s93-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 91,
+      "prompt": "[Review from Stage 91] Complete: \"We don't have ___ sparkling water left in the fridge.\"",
+      "targetSentence": "We don't have much sparkling water left in the fridge.",
+      "options": [
+        "many",
+        "much",
+        "cartons",
+        "few"
+      ],
+      "correctOption": "much",
+      "explanation": "Reviews uncountable \"much\" from Stage 91."
+    }
+  ],
+  "contentStatus": "authored"
+}

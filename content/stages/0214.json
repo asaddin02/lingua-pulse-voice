@@ -1,0 +1,320 @@
+{
+  "stageId": 214,
+  "stageNumber": 214,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Handling a Misunderstanding Gracefully",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Clarifying intent (\"What I meant was...\")",
+  "vocabTheme": "Tone, apology, alignment",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Clarifying intent (\"What I meant was...\")",
+    "grammarSummary": "When a message or remark lands poorly, soften tension with \"What I meant was...\" to restate your intent clearly, paired with \"if\" or \"would\" to apologize constructively and restore alignment.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "What I meant was that we need two more days—I would never rush your review.",
+      "If my email tone sounded abrupt, I owe you a sincere apology.",
+      "Could you tell me how you understood the handoff so we stay in alignment?"
+    ],
+    "indonesianNote": "Ungkapan \"What I meant was...\" (Maksud saya sebenarnya adalah...) sangat efektif untuk meluruskan salah paham tanpa terdengar membela diri. Padukan dengan pengakuan sopan seperti \"If my tone sounded blunt...\" agar hubungan kerja tetap hangat.",
+    "vocab": [
+      {
+        "word": "tone",
+        "pos": "noun",
+        "ipa": "/toʊn/",
+        "meaningEn": "The emotional attitude expressed through voice or word choice",
+        "glossId": "nada bicara",
+        "example": "Short text messages can sound harsh because they hide your tone."
+      },
+      {
+        "word": "apology",
+        "pos": "noun",
+        "ipa": "/əˈpɑːlədʒi/",
+        "meaningEn": "A spoken or written expression of regret for a mistake",
+        "glossId": "permintaan maaf",
+        "example": "A brief, honest apology cleared the tension right away."
+      },
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "Shared agreement on goals, expectations, or next steps",
+        "glossId": "keselarasan",
+        "example": "A five-minute call brought both teams back into alignment."
+      },
+      {
+        "word": "clarify",
+        "pos": "verb",
+        "ipa": "/ˈklærəfaɪ/",
+        "meaningEn": "To make a confusing statement easier to understand",
+        "glossId": "mengklarifikasi",
+        "example": "Let me clarify my earlier comment before we finalize the plan."
+      },
+      {
+        "word": "intent",
+        "pos": "noun",
+        "ipa": "/ɪnˈtɛnt/",
+        "meaningEn": "The true purpose or meaning behind someone's words",
+        "glossId": "maksud sebenarnya",
+        "example": "My intent was to save you time, not criticize your draft."
+      },
+      {
+        "word": "misread",
+        "pos": "verb",
+        "ipa": "/ˌmɪsˈriːd/",
+        "meaningEn": "To interpret a message or situation inaccurately",
+        "glossId": "salah menafsirkan",
+        "example": "I think I misread your note about moving the workshop."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s214-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to clarify your intent gracefully.",
+      "targetSentence": "If my tone sounded rushed, what I meant was thank you.",
+      "wordTiles": [
+        "if",
+        "my",
+        "tone",
+        "sounded",
+        "rushed",
+        "what",
+        "i",
+        "meant",
+        "was",
+        "thank",
+        "you",
+        "meaning",
+        "were"
+      ],
+      "hint": "Pair \"If my tone sounded...\" with \"what I meant was...\".",
+      "explanation": "Acknowledging how your tone came across opens space to restate your true intent."
+    },
+    {
+      "id": "s214-ex02",
+      "type": "word_bank",
+      "prompt": "Order the tiles to offer a constructive apology and reset.",
+      "targetSentence": "I would like to clarify my intent so we reach alignment.",
+      "wordTiles": [
+        "i",
+        "would",
+        "like",
+        "to",
+        "clarify",
+        "my",
+        "intent",
+        "so",
+        "we",
+        "reach",
+        "alignment",
+        "clarifying",
+        "reached"
+      ],
+      "hint": "Use \"I would like to + base verb\" for a calm, polite opening.",
+      "explanation": "Framing clarification around shared alignment keeps the conversation collaborative."
+    },
+    {
+      "id": "s214-ex03",
+      "type": "word_bank",
+      "prompt": "Build a polite check-in question to prevent further confusion.",
+      "targetSentence": "Could you tell me which part of my note seemed unclear?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "which",
+        "part",
+        "of",
+        "my",
+        "note",
+        "seemed",
+        "unclear",
+        "did",
+        "seem"
+      ],
+      "hint": "Keep statement word order after \"which part of my note\".",
+      "explanation": "Inviting the other person's perspective helps pinpoint the misunderstanding quickly."
+    },
+    {
+      "id": "s214-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the clarification: \"___ I meant was that the draft looks strong, though I would trim slide four.\"",
+      "targetSentence": "What I meant was that the draft looks strong, though I would trim slide four.",
+      "options": [
+        "Where",
+        "What",
+        "That",
+        "Which"
+      ],
+      "correctOption": "What",
+      "explanation": "Use the cleft phrase \"What I meant was...\" to highlight your true point."
+    },
+    {
+      "id": "s214-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right verb: \"If I ___ my phrasing earlier, we would have avoided that awkward pause.\"",
+      "targetSentence": "If I had softened my phrasing earlier, we would have avoided that awkward pause.",
+      "options": [
+        "had softened",
+        "soften",
+        "softening",
+        "will soften"
+      ],
+      "correctOption": "had softened",
+      "explanation": "\"If + past perfect, would have + past participle\" reflects gently on a past slip."
+    },
+    {
+      "id": "s214-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the clarification grammar.",
+      "flawedSentence": "What I mean was that I would prefer a quick voice call.",
+      "targetSentence": "What I meant was that I would prefer a quick voice call.",
+      "options": [
+        "What I meant were that I would prefer a quick voice call.",
+        "What I meant was that I would prefer a quick voice call.",
+        "What I mean was that I would prefer a quick voice call.",
+        "Which I meant was that I would prefer a quick voice call."
+      ],
+      "correctOption": "What I meant was that I would prefer a quick voice call.",
+      "explanation": "Keep both verbs in the past tense: \"What I meant was...\"."
+    },
+    {
+      "id": "s214-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the colleague's sincere apology.",
+      "targetSentence": "I owe you an apology if my message sounded overly critical.",
+      "hint": "Listen for \"owe you an apology\" and \"overly critical\".",
+      "explanation": "Owning the impact of your tone builds trust quickly."
+    },
+    {
+      "id": "s214-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this graceful clarification aloud with a warm, calm voice.",
+      "targetSentence": "What I meant was we can split the tasks, not that you fell behind.",
+      "phoneticTip": "Keep your pitch warm on \"split the tasks\" so it sounds supportive.",
+      "explanation": "Explicitly ruling out blame reassures the listener right away."
+    },
+    {
+      "id": "s214-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika saya salah menafsirkan catatan Anda, saya ingin meminta maaf.",
+      "prompt": "Translate into English: \"Jika saya salah menafsirkan catatan Anda, saya ingin meminta maaf.\"",
+      "targetSentence": "If I misread your note, I would like to offer an apology.",
+      "options": [
+        "If I misread your note, I would like to offer an apology.",
+        "Because I ignored your note, we will skip the apology.",
+        "What I meant was that your note had too many mistakes.",
+        "If you misread my note, you owe me an alignment call."
+      ],
+      "correctOption": "If I misread your note, I would like to offer an apology.",
+      "explanation": "\"Jika saya salah menafsirkan\" = \"If I misread\", and \"saya ingin meminta maaf\" = \"I would like to offer an apology\"."
+    },
+    {
+      "id": "s214-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Let us jump on a quick call so we stay in full alignment.\"",
+      "targetSentence": "Mari kita lakukan panggilan singkat agar kita tetap selaras sepenuhnya.",
+      "options": [
+        "Saya tidak sengaja menghapus catatan kita kemarin sore.",
+        "Nada bicara Anda terdengar terlalu pelan saat presentasi tadi.",
+        "Mari kita lakukan panggilan singkat agar kita tetap selaras sepenuhnya.",
+        "Tolong kirim permintaan maaf tertulis sebelum rapat dimulai."
+      ],
+      "correctOption": "Mari kita lakukan panggilan singkat agar kita tetap selaras sepenuhnya.",
+      "explanation": "\"Stay in full alignment\" diterjemahkan secara alami menjadi \"tetap selaras sepenuhnya\"."
+    },
+    {
+      "id": "s214-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each communication term with its Indonesian meaning.",
+      "targetSentence": "Matched four misunderstanding-resolution terms.",
+      "pairs": [
+        {
+          "left": "tone",
+          "right": "nada bicara"
+        },
+        {
+          "left": "apology",
+          "right": "permintaan maaf"
+        },
+        {
+          "left": "alignment",
+          "right": "keselarasan"
+        },
+        {
+          "left": "misread",
+          "right": "salah menafsirkan"
+        }
+      ],
+      "explanation": "Useful vocabulary for repairing miscommunication calmly."
+    },
+    {
+      "id": "s214-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this workplace misunderstanding repair into natural order.",
+      "targetSentence": "Maya: Your last comment sounded like you wanted to drop my design. Arman: Oh, I am sorry—what I meant was we should test both layouts. Maya: Thanks for clarifying; I am glad we are back in alignment.",
+      "dialogueLines": [
+        {
+          "speaker": "Maya",
+          "text": "Thanks for clarifying; I am glad we are back in alignment."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Your last comment sounded like you wanted to drop my design."
+        },
+        {
+          "speaker": "Arman",
+          "text": "Oh, I am sorry—what I meant was we should test both layouts."
+        }
+      ],
+      "correctOrder": [
+        "Maya: Your last comment sounded like you wanted to drop my design.",
+        "Arman: Oh, I am sorry—what I meant was we should test both layouts.",
+        "Maya: Thanks for clarifying; I am glad we are back in alignment."
+      ],
+      "explanation": "Surface the concern -> apologize and clarify intent -> confirm alignment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s214-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 210,
+      "prompt": "[Review from Stage 210] Complete the escalation request: \"Could you tell me ___ a supervisor can call me back?\"",
+      "targetSentence": "Could you tell me when a supervisor can call me back?",
+      "options": [
+        "unless",
+        "however",
+        "that",
+        "when"
+      ],
+      "correctOption": "when",
+      "explanation": "Reviews Stage 210 indirect question structure with \"Could you tell me when...\"."
+    },
+    {
+      "id": "s214-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 125,
+      "prompt": "[Review from Stage 125] Complete the polite decline: \"I'd ___ to join tonight, but I have an early flight.\"",
+      "targetSentence": "I'd love to join tonight, but I have an early flight.",
+      "options": [
+        "loved",
+        "loving",
+        "loves",
+        "love"
+      ],
+      "correctOption": "love",
+      "explanation": "Reviews Stage 125 polite declining formula \"I'd love to, but...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

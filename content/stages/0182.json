@@ -1,0 +1,320 @@
+{
+  "stageId": 182,
+  "stageNumber": 182,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Reporting Advice, Orders & Promises",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Reporting verbs (advised, warned, promised)",
+  "vocabTheme": "Doctors, managers, friends",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Reporting Verbs with Infinitives and Clauses",
+    "grammarSummary": "Replace generic \"said\" with precise verbs: use \"verb + object + (not) to + base verb\" for advice and warnings (advised me to rest, warned us not to rush), and \"promised + to / that + would\" for commitments.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "The doctor advised me to rest for three days if my fever returned.",
+      "Our manager warned us not to skip testing, or bugs would slip out.",
+      "She promised she would review the final draft before noon."
+    ],
+    "indonesianNote": "Kata kerja pelaporan seperti \"advise\", \"warn\", dan \"remind\" membutuhkan objek diikuti \"to + verb\" (atau \"not to + verb\"): katakan \"The doctor advised me to hydrate\", bukan \"The doctor advised to hydrate\".",
+    "vocab": [
+      {
+        "word": "advise",
+        "pos": "verb",
+        "ipa": "/ədˈvaɪz/",
+        "meaningEn": "To recommend the wisest course of action to someone",
+        "glossId": "menyarankan",
+        "example": "The pharmacist advised him to take the tablets after meals."
+      },
+      {
+        "word": "warn",
+        "pos": "verb",
+        "ipa": "/wɔːrn/",
+        "meaningEn": "To alert someone about a possible danger or mistake",
+        "glossId": "memperingatkan",
+        "example": "Our trail guide warned us not to leave the marked ridge."
+      },
+      {
+        "word": "promise",
+        "pos": "verb",
+        "ipa": "/ˈprɑːmɪs/",
+        "meaningEn": "To give someone your firm word that you will do something",
+        "glossId": "berjanji",
+        "example": "He promised he would return my camping stove by Sunday."
+      },
+      {
+        "word": "remind",
+        "pos": "verb",
+        "ipa": "/rɪˈmaɪnd/",
+        "meaningEn": "To help someone remember an important task or deadline",
+        "glossId": "mengingatkan",
+        "example": "My colleague reminded me to back up the presentation slides."
+      },
+      {
+        "word": "prescribe",
+        "pos": "verb",
+        "ipa": "/prɪˈskraɪb/",
+        "meaningEn": "To officially recommend a medicine or treatment plan",
+        "glossId": "meresepkan",
+        "example": "The clinic doctor prescribed gentle stretches instead of strong painkillers."
+      },
+      {
+        "word": "encourage",
+        "pos": "verb",
+        "ipa": "/ɪnˈkɜːrɪdʒ/",
+        "meaningEn": "To give someone confidence and support to try something",
+        "glossId": "menyemangati",
+        "example": "Her mentor encouraged her to apply for the engineering fellowship."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s182-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to report a doctor's advice clearly.",
+      "targetSentence": "The doctor advised me to call if the cough worsened.",
+      "wordTiles": [
+        "the",
+        "doctor",
+        "advised",
+        "me",
+        "to",
+        "call",
+        "if",
+        "the",
+        "cough",
+        "worsened",
+        "advise",
+        "calling"
+      ],
+      "hint": "Use \"advised + object + to + base verb\".",
+      "explanation": "\"Advised me to call\" follows the standard reporting-verb infinitive pattern."
+    },
+    {
+      "id": "s182-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence reporting a manager's promise.",
+      "targetSentence": "Our manager promised she would share the revised schedule by Friday.",
+      "wordTiles": [
+        "our",
+        "manager",
+        "promised",
+        "she",
+        "would",
+        "share",
+        "the",
+        "revised",
+        "schedule",
+        "by",
+        "friday",
+        "will",
+        "sharing"
+      ],
+      "hint": "Backshift \"will\" to \"would\" after \"promised\".",
+      "explanation": "\"Promised (that) she would + base verb\" reports a firm commitment."
+    },
+    {
+      "id": "s182-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report a negative warning from a friend.",
+      "targetSentence": "My friend warned me not to sign if the fees looked unclear.",
+      "wordTiles": [
+        "my",
+        "friend",
+        "warned",
+        "me",
+        "not",
+        "to",
+        "sign",
+        "if",
+        "the",
+        "fees",
+        "looked",
+        "unclear",
+        "to",
+        "don't"
+      ],
+      "hint": "Place \"not\" directly before \"to sign\".",
+      "explanation": "Negative reported warnings always use \"not to + base verb\" (never \"to not\")."
+    },
+    {
+      "id": "s182-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reported promise: \"The contractor promised he ___ finish painting the porch before rain started.\"",
+      "targetSentence": "The contractor promised he would finish painting the porch before rain started.",
+      "options": [
+        "to",
+        "will",
+        "did",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "After past-tense \"promised\", shift \"will\" to \"would\"."
+    },
+    {
+      "id": "s182-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the negative order: \"The nurse reminded us ___ skip breakfast if we took the antibiotics.\"",
+      "targetSentence": "The nurse reminded us not to skip breakfast if we took the antibiotics.",
+      "options": [
+        "no to",
+        "don't to",
+        "not to",
+        "not"
+      ],
+      "correctOption": "not to",
+      "explanation": "\"Remind + object + not to + verb\" reports a negative reminder cleanly."
+    },
+    {
+      "id": "s182-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the reporting-verb pattern.",
+      "flawedSentence": "My mentor encouraged that I would applying for the design grant.",
+      "targetSentence": "My mentor encouraged me to apply if the design grant reopened.",
+      "options": [
+        "My mentor encouraged me applying if the design grant reopened.",
+        "My mentor encouraged that me apply if the design grant reopened.",
+        "My mentor encouraged to apply me if the design grant reopened.",
+        "My mentor encouraged me to apply if the design grant reopened."
+      ],
+      "correctOption": "My mentor encouraged me to apply if the design grant reopened.",
+      "explanation": "Use \"encourage + object + to + base verb\" (\"encouraged me to apply\")."
+    },
+    {
+      "id": "s182-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the manager's warning.",
+      "targetSentence": "Our lead warned us that clients would notice if we rushed the demo.",
+      "hint": "Listen for \"warned us that clients would notice\".",
+      "explanation": "Shows \"warn + object + that-clause\" with \"would\" and \"if\"."
+    },
+    {
+      "id": "s182-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this reported promise aloud with clear, natural pacing.",
+      "targetSentence": "My dentist promised the procedure would feel painless if I stayed relaxed.",
+      "phoneticTip": "Stress \"promised\", \"painless\", and \"relaxed\" while keeping \"would\" light.",
+      "explanation": "Natural way to recount reassuring words from a professional."
+    },
+    {
+      "id": "s182-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dokter menyarankan saya untuk beristirahat selama dua hari penuh.",
+      "prompt": "Translate into English: \"Dokter menyarankan saya untuk beristirahat selama dua hari penuh.\"",
+      "targetSentence": "The doctor advised me to rest for two full days.",
+      "options": [
+        "The doctor advised resting me since two full days.",
+        "The doctor advised me to rest for two full days.",
+        "The doctor warned me not to rest for two full days.",
+        "The doctor promised me to working two full days."
+      ],
+      "correctOption": "The doctor advised me to rest for two full days.",
+      "explanation": "\"Menyarankan saya untuk beristirahat\" maps directly to \"advised me to rest\"."
+    },
+    {
+      "id": "s182-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He warned us not to drive over the mountain pass after dark.\"",
+      "targetSentence": "Ia memperingatkan kami agar tidak menyetir melewati jalur gunung setelah gelap.",
+      "options": [
+        "Ia memperingatkan kami agar tidak menyetir melewati jalur gunung setelah gelap.",
+        "Ia menyuruh kami segera menyetir ke puncak gunung pada tengah malam.",
+        "Ia berjanji akan mengantar kami melewati jalur gunung besok pagi.",
+        "Ia lupa memberi tahu kami bahwa jalan gunung baru saja dibuka."
+      ],
+      "correctOption": "Ia memperingatkan kami agar tidak menyetir melewati jalur gunung setelah gelap.",
+      "explanation": "\"Warned us not to...\" translates naturally as \"memperingatkan kami agar tidak...\"."
+    },
+    {
+      "id": "s182-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each reporting verb with its Indonesian meaning.",
+      "targetSentence": "Matched four reporting verbs.",
+      "pairs": [
+        {
+          "left": "advise",
+          "right": "menyarankan"
+        },
+        {
+          "left": "warn",
+          "right": "memperingatkan"
+        },
+        {
+          "left": "remind",
+          "right": "mengingatkan"
+        },
+        {
+          "left": "encourage",
+          "right": "menyemangati"
+        }
+      ],
+      "explanation": "High-frequency B1 reporting verbs for advice, warnings, and support."
+    },
+    {
+      "id": "s182-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this clinic follow-up chat in logical order.",
+      "targetSentence": "Nadia: What did the physiotherapist say about your sprained ankle? Arif: She advised me to ice it nightly and warned me not to run yet. Nadia: That sounds sensible—at least she promised you would recover quickly.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "That sounds sensible—at least she promised you would recover quickly."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "What did the physiotherapist say about your sprained ankle?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "She advised me to ice it nightly and warned me not to run yet."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: What did the physiotherapist say about your sprained ankle?",
+        "Arif: She advised me to ice it nightly and warned me not to run yet.",
+        "Nadia: That sounds sensible—at least she promised you would recover quickly."
+      ],
+      "explanation": "Question -> reported advice & warning -> encouraging promise recap."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s182-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 181,
+      "prompt": "[Review from Stage 181] Complete the reported question: \"The nurse asked ___ I had any medication allergies.\"",
+      "targetSentence": "The nurse asked if I had any medication allergies.",
+      "options": [
+        "did",
+        "that",
+        "if",
+        "what"
+      ],
+      "correctOption": "if",
+      "explanation": "Reviews Stage 181 yes/no reported questions."
+    },
+    {
+      "id": "s182-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 176,
+      "prompt": "[Review from Stage 176] Complete the past habit: \"I ___ drink four coffees a day before my doctor advised me to cut back.\"",
+      "targetSentence": "I used to drink four coffees a day before my doctor advised me to cut back.",
+      "options": [
+        "use to",
+        "used to",
+        "using to",
+        "am used"
+      ],
+      "correctOption": "used to",
+      "explanation": "Reviews Stage 176 \"used to\" for changed past habits."
+    }
+  ],
+  "contentStatus": "authored"
+}

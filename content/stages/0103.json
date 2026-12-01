@@ -1,0 +1,268 @@
+{
+  "stageId": 103,
+  "stageNumber": 103,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Airport Announcements & Gate Numbers",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Listening for numbers & stressed syllables",
+  "vocabTheme": "Delayed, final call, terminal, carousel",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Listening for numbers & stressed syllables",
+    "grammarSummary": "In airport announcements, stress distinguishes \"thirteen\" (/θɜːrˈtiːn/) from \"thirty\" (/ˈθɜːrti/), and key words like \"delayed\" or \"final call\" carry strong pitch.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Flight three-oh-four is now boarding at Gate thir-TEEN.",
+      "Passengers for Jakarta, please head right to Terminal Three.",
+      "Bags from Singapore will arrive on Carousel Six."
+    ],
+    "indonesianNote": "Di bandara, bedakan tekanan suku kata angka belasan (-TEEN ditekan di akhir, mis. four-TEEN) dan puluhan (-ty ditekan di awal, mis. FOR-ty) agar tidak salah gerbang.",
+    "vocab": [
+      {
+        "word": "delayed",
+        "pos": "adjective",
+        "ipa": "/dɪˈleɪd/",
+        "meaningEn": "Happening later than the scheduled time",
+        "glossId": "tertunda",
+        "example": "Our evening flight is delayed by forty minutes."
+      },
+      {
+        "word": "final call",
+        "pos": "noun",
+        "ipa": "/ˈfaɪnəl kɔːl/",
+        "meaningEn": "The last announcement before a gate closes",
+        "glossId": "panggilan terakhir",
+        "example": "Hurry up, that is the final call for our plane."
+      },
+      {
+        "word": "terminal",
+        "pos": "noun",
+        "ipa": "/ˈtɜːrmɪnəl/",
+        "meaningEn": "A main airport building where flights depart and arrive",
+        "glossId": "gedung terminal",
+        "example": "International flights leave from Terminal Three."
+      },
+      {
+        "word": "carousel",
+        "pos": "noun",
+        "ipa": "/ˌkærəˈsɛl/",
+        "meaningEn": "The moving belt where passengers collect checked luggage",
+        "glossId": "ban berjalan bagasi",
+        "example": "Wait beside carousel four for our green suitcases."
+      },
+      {
+        "word": "departure",
+        "pos": "noun",
+        "ipa": "/dɪˈpɑːrtʃər/",
+        "meaningEn": "The act of leaving an airport on a flight",
+        "glossId": "keberangkatan",
+        "example": "Check the departure screen for any gate changes."
+      },
+      {
+        "word": "announcement",
+        "pos": "noun",
+        "ipa": "/əˈnaʊnsmənt/",
+        "meaningEn": "Spoken public information played over airport speakers",
+        "glossId": "pengumuman",
+        "example": "Did you catch the gate announcement just now?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s103-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this gate announcement with strong stress on \"three\" and \"right\".",
+      "targetSentence": "Terminal Three is right ahead near the departure hall.",
+      "phoneticTip": "Place your tongue between your teeth for /θ/ in \"Three\" and curl it back for /r/ in \"right\".",
+      "explanation": "Clear /θ/ and /r/ sounds keep terminal directions easy to follow."
+    },
+    {
+      "id": "s103-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice stressing the key status word in this update.",
+      "targetSentence": "They said our flight will leave thirty minutes late today.",
+      "phoneticTip": "Stretch the long /iː/ in \"leave\" and stress the first syllable of \"THIR-ty\".",
+      "explanation": "Separating \"leave\" from \"live\" and stressing \"thirty\" avoids confusion."
+    },
+    {
+      "id": "s103-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this boarding reminder aloud with clear vowel length.",
+      "targetSentence": "Please sit in your seat before the doors close.",
+      "phoneticTip": "Keep \"sit\" (/sɪt/) crisp and short, and stretch \"seat\" (/siːt/).",
+      "explanation": "Mastering short /ɪ/ versus long /iː/ makes cabin announcements crisp."
+    },
+    {
+      "id": "s103-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this baggage claim line with clear stress on the final words.",
+      "targetSentence": "Walk back to carousel seven to collect your pack.",
+      "phoneticTip": "Give initial /p/ in \"pack\" a clear puff of air, unlike voiced /b/ in \"back\".",
+      "explanation": "Contrasting /b/ and /p/ keeps instructions unambiguous in noisy halls."
+    },
+    {
+      "id": "s103-ex05",
+      "type": "speak_phrase",
+      "prompt": "Shadow this urgent boarding call with natural rhythm.",
+      "targetSentence": "This is the final call for Gate Fifteen on the right.",
+      "phoneticTip": "Stress the second syllable of \"fif-TEEN\" so it never sounds like \"FIF-ty\".",
+      "explanation": "Final syllable stress on teen numbers is critical when reading gate numbers."
+    },
+    {
+      "id": "s103-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice calm falling pitch on this terminal note.",
+      "targetSentence": "The morning shuttle is full, so wait three minutes.",
+      "phoneticTip": "Keep \"full\" (/fʊl/) short and relaxed, and make \"three\" clear with /θ/.",
+      "explanation": "Clear rhythm helps fellow travelers hear timing updates accurately."
+    },
+    {
+      "id": "s103-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "three",
+        "tree"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Let air pass softly between your tongue and teeth for \"three\".",
+      "explanation": "\"Three\" starts with voiceless /θ/, whereas \"tree\" starts with a crisp stop /t/."
+    },
+    {
+      "id": "s103-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "seat",
+      "options": [
+        "sit",
+        "seat"
+      ],
+      "correctOption": "seat",
+      "minimalPair": {
+        "targetWord": "seat",
+        "contrastWord": "sit",
+        "targetIpa": "/siːt/",
+        "contrastIpa": "/sɪt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Listen for the stretched, tense vowel /iː/ in \"seat\".",
+      "explanation": "\"Seat\" has a long /iː/ vowel, while \"sit\" has a short, relaxed /ɪ/."
+    },
+    {
+      "id": "s103-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact airport announcement.",
+      "targetSentence": "Flight twenty-four is delayed due to heavy rain.",
+      "hint": "Listen for the flight number and \"delayed\".",
+      "explanation": "Recognizing \"delayed\" quickly lets you adjust your waiting plans."
+    },
+    {
+      "id": "s103-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the baggage claim update.",
+      "targetSentence": "Luggage from Penang is now arriving at carousel eight.",
+      "hint": "Spell \"carousel\" carefully.",
+      "explanation": "Baggage announcements pair the departure city with the carousel number."
+    },
+    {
+      "id": "s103-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick conversation near the departure board.",
+      "targetSentence": "Rina: Did the announcement say Gate Thirteen or Thirty? Budi: It said Gate Thirteen, right past the coffee shop. Rina: Great, let's walk there before final call.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "Great, let's walk there before final call."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Did the announcement say Gate Thirteen or Thirty?"
+        },
+        {
+          "speaker": "Budi",
+          "text": "It said Gate Thirteen, right past the coffee shop."
+        }
+      ],
+      "correctOrder": [
+        "Rina: Did the announcement say Gate Thirteen or Thirty?",
+        "Budi: It said Gate Thirteen, right past the coffee shop.",
+        "Rina: Great, let's walk there before final call."
+      ],
+      "explanation": "Verify the gate number -> confirm location -> move toward the gate."
+    },
+    {
+      "id": "s103-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this exchange at baggage claim.",
+      "targetSentence": "Traveler: Excuse me, which carousel is for the Tokyo flight? Staff: Bags from Tokyo come out on carousel five. Traveler: Thank you, I will wait over there.",
+      "dialogueLines": [
+        {
+          "speaker": "Staff",
+          "text": "Bags from Tokyo come out on carousel five."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Thank you, I will wait over there."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Excuse me, which carousel is for the Tokyo flight?"
+        }
+      ],
+      "correctOrder": [
+        "Traveler: Excuse me, which carousel is for the Tokyo flight?",
+        "Staff: Bags from Tokyo come out on carousel five.",
+        "Traveler: Thank you, I will wait over there."
+      ],
+      "explanation": "Ask for the carousel -> get the number -> thank the staff."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s103-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 102,
+      "prompt": "[Review from Stage 102] Complete the polite request: \"___ I have an aisle seat, please?\"",
+      "targetSentence": "Could I have an aisle seat, please?",
+      "options": [
+        "Was",
+        "Could",
+        "Am",
+        "Does"
+      ],
+      "correctOption": "Could",
+      "explanation": "Reviews polite \"Could I\" seat requests from Stage 102."
+    },
+    {
+      "id": "s103-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 25,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pesawat kami berangkat pada pukul tujuh pagi.",
+      "prompt": "[Review from Stage 25] Translate: \"Pesawat kami berangkat pada pukul tujuh pagi.\"",
+      "targetSentence": "Our plane leaves at seven in the morning.",
+      "options": [
+        "Our plane leaves at Sunday morning.",
+        "Our plane leaves on seven in the morning.",
+        "Our plane leaves at seven in the morning.",
+        "Our plane leaves in seven at the morning."
+      ],
+      "correctOption": "Our plane leaves at seven in the morning.",
+      "explanation": "Reviews \"at\" for clock times and \"in\" for parts of the day."
+    }
+  ],
+  "contentStatus": "authored"
+}

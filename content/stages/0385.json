@@ -1,0 +1,198 @@
+{
+  "stageId": 385,
+  "stageNumber": 385,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Executive Conflict & Turnaround Workshop",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Mediation, candor & alignment",
+  "vocabTheme": "Ownership, reset, accountability",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Mediation, candor & alignment",
+    "grammarSummary": "Mediating a fractured leadership team demands candor without blame. Use negative inversion, mandative subjunctives, and conditional commitments to reset norms and lock in shared ownership.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom does finger-pointing fix a missed launch; shared ownership always does.",
+      "It is imperative that Product and Sales agree on one customer handoff metric today.",
+      "Provided that both VPs co-own the recovery plan, the board will back the reset."
+    ],
+    "indonesianNote": "Saat memediasi konflik antar-eksekutif, pisahkan masalah sistem dari serangan pribadi. Gunakan \"It is imperative that...\" untuk menetapkan aturan main baru, dan \"Had we...\" untuk mengakui akar masalah secara kolektif.",
+    "vocab": [
+      {
+        "word": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "meaningEn": "Willingness to own outcomes and follow through on agreed commitments",
+        "glossId": "tanggung jawab penuh",
+        "example": "Clear accountability starts the moment leaders stop trading excuses."
+      },
+      {
+        "word": "reset",
+        "pos": "noun",
+        "ipa": "/ˈriːsɛt/",
+        "meaningEn": "A deliberate fresh start establishing healthier operating norms",
+        "glossId": "penataan ulang kesepakatan",
+        "example": "Both divisions agreed that a structural reset was overdue after Q2."
+      },
+      {
+        "word": "candor",
+        "pos": "noun",
+        "ipa": "/ˈkændər/",
+        "meaningEn": "Direct, respectful honesty about hard operational truths",
+        "glossId": "kejujuran yang lugas",
+        "example": "Without psychological safety, executive candor quickly turns into defensive silence."
+      },
+      {
+        "word": "mediation",
+        "pos": "noun",
+        "ipa": "/ˌmiːdiˈeɪʃən/",
+        "meaningEn": "Structured facilitation to resolve entrenched disputes between parties",
+        "glossId": "mediasi penyelesaian konflik",
+        "example": "Calm mediation uncovered a shared bottleneck neither VP had noticed."
+      },
+      {
+        "word": "ownership",
+        "pos": "noun",
+        "ipa": "/ˈoʊnərʃɪp/",
+        "meaningEn": "Personal commitment to driving a solution from start to finish",
+        "glossId": "rasa memiliki tanggung jawab",
+        "example": "Not only does joint ownership end turf wars, it also accelerates customer recovery."
+      },
+      {
+        "word": "deadlock",
+        "pos": "noun",
+        "ipa": "/ˈdɛdlɑːk/",
+        "meaningEn": "A stubborn standoff where neither side is willing to compromise",
+        "glossId": "kebuntuan kesepakatan",
+        "example": "Were we to leave this workshop in deadlock, enterprise churn would accelerate."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s385-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are facilitating a turnaround workshop between the VP of Engineering and the VP of Sales after two blown enterprise rollouts. Tension is palpable.",
+      "npcLine": "Let's be honest—Sales keeps promising custom integrations we never approved on the roadmap.",
+      "prompt": "De-escalate the accusation and establish a constructive ground rule.",
+      "targetSentence": "It is imperative that we diagnose the handoff gap rather than litigate past emails.",
+      "options": [
+        "It is imperative that we diagnoses the handoff gap rather than litigate past emails.",
+        "Engineering has raised a valid governance concern, so Sales should acknowledge the off-roadmap promises first.",
+        "It is imperative that we diagnose the handoff gap rather than litigate past emails.",
+        "Let's set aside last quarter's rollout misses completely and focus strictly on hitting our Q4 bookings target."
+      ],
+      "correctOption": "It is imperative that we diagnose the handoff gap rather than litigate past emails.",
+      "explanation": "The mandative subjunctive shifts energy from personal blame to systemic diagnosis."
+    },
+    {
+      "id": "s385-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP of Sales pushes back, arguing that Engineering's intake queue takes three weeks just to estimate scope.",
+      "npcLine": "If Engineering takes twenty days to scope a deal, my reps either improvise or lose the client.",
+      "prompt": "Acknowledge the structural root cause with balanced hindsight.",
+      "targetSentence": "Had we set a forty-eight-hour scoping SLA earlier, neither team would have felt cornered.",
+      "options": [
+        "Had we set a forty-eight-hour scoping SLA earlier, neither team would have felt cornered.",
+        "Even when scoping takes three weeks, reps need to hold firm on process rather than improvising commitments.",
+        "Engineering will need to allocate extra weekend sprint hours until the enterprise scoping queue clears.",
+        "Had we set a forty-eight-hour scoping SLA earlier, neither team felt cornered during negotiations."
+      ],
+      "correctOption": "Had we set a forty-eight-hour scoping SLA earlier, neither team would have felt cornered.",
+      "explanation": "\"Had we set...\" names a neutral process failure that validates both sides fairly."
+    },
+    {
+      "id": "s385-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Both leaders soften slightly, but neither wants to give up sign-off authority on custom enterprise terms.",
+      "npcLine": "I'm open to a reset, but who holds final veto power when a flagship client requests custom work?",
+      "prompt": "Propose a clear conditional governance mechanism.",
+      "targetSentence": "Provided that both leads review custom scopes together every Tuesday, single-team vetoes become unnecessary.",
+      "options": [
+        "To keep deals moving quickly, whichever executive sponsors the flagship account should hold final scoping sign-off.",
+        "Provided that both leads review custom scopes together every Tuesday, single-team vetoes become unnecessary.",
+        "Provided that both leads reviewed custom scopes together last quarter, single-team vetoes were unnecessary.",
+        "Whenever Sales and Engineering disagree on custom enterprise terms, let's route the deal directly to the CEO."
+      ],
+      "correctOption": "Provided that both leads review custom scopes together every Tuesday, single-team vetoes become unnecessary.",
+      "explanation": "\"Provided that\" ties joint governance to a concrete recurring cadence."
+    },
+    {
+      "id": "s385-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP of Engineering worries that middle managers will quietly revert to old turf habits once the workshop ends.",
+      "npcLine": "We've signed alignment charters before, yet two weeks later the silos quietly return.",
+      "prompt": "Reinforce the stakes of genuine follow-through using negative inversion.",
+      "targetSentence": "Not only will we publish weekly handoff metrics, we will also review misses together on Fridays.",
+      "options": [
+        "Not only we will publish weekly handoff metrics, we will also review misses together on Fridays.",
+        "Not only will we publish weekly handoff metrics, we will also review misses together on Fridays.",
+        "If silos resurface over the next couple of quarters, we can reconvene for a follow-up alignment workshop.",
+        "Once both VPs sign the updated alignment charter today, we will trust middle managers to uphold the new norms."
+      ],
+      "correctOption": "Not only will we publish weekly handoff metrics, we will also review misses together on Fridays.",
+      "explanation": "\"Not only will we...\" pairs visible metrics with shared weekly accountability."
+    },
+    {
+      "id": "s385-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before closing, the VP of Sales asks how to communicate this turnaround to frustrated account executives and engineers.",
+      "npcLine": "Should each of us brief our own teams separately after lunch?",
+      "prompt": "Recommend visible united leadership using an inverted conditional.",
+      "targetSentence": "Were you two to co-host the briefing tomorrow, both teams would immediately trust the reset.",
+      "options": [
+        "Were you two co-hosting the briefing tomorrow, both teams will immediately trust the reset.",
+        "Let's wait until next month's leadership offsite to communicate the reset once the new workflow settles.",
+        "Were you two to co-host the briefing tomorrow, both teams would immediately trust the reset.",
+        "Having each VP brief their own department separately today will let you tailor messaging to each group."
+      ],
+      "correctOption": "Were you two to co-host the briefing tomorrow, both teams would immediately trust the reset.",
+      "explanation": "\"Were you two to co-host...\" frames joint communication as a decisive trust builder."
+    },
+    {
+      "id": "s385-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing alignment statement aloud with calm, steady conviction.",
+      "targetSentence": "Seldom does a turnaround succeed on memos alone; it succeeds when leaders model ownership publicly.",
+      "phoneticTip": "Pause cleanly on the semicolon and stress \"model\" and \"publicly\".",
+      "explanation": "Closing with \"Seldom does...\" leaves both executives anchored on visible behavior."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s385-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 384,
+      "prompt": "[Review from Stage 384] Complete the panel timekeeping rule: \"It is imperative that every speaker ___ closing remarks under sixty seconds.\"",
+      "targetSentence": "It is imperative that every speaker keep closing remarks under sixty seconds.",
+      "options": [
+        "keeps",
+        "keeping",
+        "kept",
+        "keep"
+      ],
+      "correctOption": "keep",
+      "explanation": "Reviews mandative subjunctive from Stage 384."
+    },
+    {
+      "id": "s385-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the crisp standup update: \"I ___ already patched the webhook bug, and today I'll run integration tests.\"",
+      "targetSentence": "I have already patched the webhook bug, and today I'll run integration tests.",
+      "options": [
+        "have",
+        "had",
+        "am",
+        "did"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews present perfect status framing from Stage 251."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,316 @@
+{
+  "stageId": 229,
+  "stageNumber": 229,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Expressing Certainty & Doubt",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Definitely, probably, I doubt that...",
+  "vocabTheme": "Forecasts, plans, deadlines",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Definitely, probably, I doubt that...",
+    "grammarSummary": "Calibrate how sure you feel about forecasts and deadlines using certainty adverbs (\"will definitely\", \"probably won't\") and polite skepticism (\"I doubt that...\"). Notice word order: \"definitely/probably\" sit AFTER \"will\" but BEFORE \"won't\".",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If the supplier ships tonight, the parts will definitely arrive before Friday.",
+      "I doubt that the committee would approve a major redesign before next quarter.",
+      "We probably won't finish the outdoor shoot if the afternoon forecast turns stormy."
+    ],
+    "indonesianNote": "Perhatikan posisi kata keterangan kepastian: letakkan \"definitely/probably\" SETELAH \"will\" (will definitely finish), tetapi SEBELUM \"won't\" (definitely won't miss). Gunakan \"I doubt that...\" untuk menyatakan keraguan secara sopan.",
+    "vocab": [
+      {
+        "word": "definitely",
+        "pos": "adverb",
+        "ipa": "/ˈdɛfɪnətli/",
+        "meaningEn": "Without any reasonable doubt; completely certain to happen",
+        "glossId": "pasti sekali",
+        "example": "She will definitely join the kickoff call once her flight lands."
+      },
+      {
+        "word": "probably",
+        "pos": "adverb",
+        "ipa": "/ˈprɑːbəbli/",
+        "meaningEn": "Very likely to happen, though not guaranteed",
+        "glossId": "kemungkinan besar",
+        "example": "We will probably wrap up testing by Thursday afternoon."
+      },
+      {
+        "word": "doubt",
+        "pos": "verb",
+        "ipa": "/daʊt/",
+        "meaningEn": "To feel uncertain or unconvinced that something will happen",
+        "glossId": "meragukan",
+        "example": "I doubt that the rain will clear before the evening match."
+      },
+      {
+        "word": "forecast",
+        "pos": "noun",
+        "ipa": "/ˈfɔːrkæst/",
+        "meaningEn": "A projection of upcoming weather, sales, or project outcomes",
+        "glossId": "prakiraan",
+        "example": "The coastal weather forecast predicts gusty winds after sunset."
+      },
+      {
+        "word": "feasible",
+        "pos": "adjective",
+        "ipa": "/ˈfiːzəbəl/",
+        "meaningEn": "Practical and realistically achievable with available resources",
+        "glossId": "layak dicapai",
+        "example": "A two-week pilot feels far more feasible than a full rollout."
+      },
+      {
+        "word": "tentative",
+        "pos": "adjective",
+        "ipa": "/ˈtɛntətɪv/",
+        "meaningEn": "Planned provisionally and still open to later adjustment",
+        "glossId": "masih sementara",
+        "example": "Let us keep Tuesday as a tentative date until everyone confirms."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s229-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a confident conditional plan.",
+      "targetSentence": "If we start early, we will definitely beat the deadline.",
+      "wordTiles": [
+        "if",
+        "we",
+        "start",
+        "early",
+        "we",
+        "will",
+        "definitely",
+        "beat",
+        "the",
+        "deadline",
+        "definite",
+        "beating"
+      ],
+      "hint": "Place \"definitely\" right after \"will\".",
+      "explanation": "Certainty adverbs follow positive auxiliaries: \"will definitely beat\"."
+    },
+    {
+      "id": "s229-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence expressing polite doubt about a tight timeline.",
+      "targetSentence": "I doubt that this tentative plan would survive another delay.",
+      "wordTiles": [
+        "i",
+        "doubt",
+        "that",
+        "this",
+        "tentative",
+        "plan",
+        "would",
+        "survive",
+        "another",
+        "delay",
+        "doubted",
+        "surviving"
+      ],
+      "hint": "Start with \"I doubt that\" followed by a full clause.",
+      "explanation": "\"I doubt that...\" voices realistic skepticism without sounding harsh."
+    },
+    {
+      "id": "s229-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to use \"probably\" correctly with \"won't\".",
+      "targetSentence": "If the forecast worsens, we probably won't travel tonight.",
+      "wordTiles": [
+        "if",
+        "the",
+        "forecast",
+        "worsens",
+        "we",
+        "probably",
+        "won't",
+        "travel",
+        "tonight",
+        "probable",
+        "traveling"
+      ],
+      "hint": "Put \"probably\" BEFORE \"won't\", not after it.",
+      "explanation": "Before negative contractions, English puts the adverb first: \"probably won't\"."
+    },
+    {
+      "id": "s229-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the negative forecast: \"Given the customs backlog, the shipment ___ arrive before Monday.\"",
+      "targetSentence": "Given the customs backlog, the shipment definitely won't arrive before Monday.",
+      "options": [
+        "definitely won't",
+        "won't definitely",
+        "will not definite",
+        "definitely not will"
+      ],
+      "correctOption": "definitely won't",
+      "explanation": "Always place \"definitely\" before \"won't\"."
+    },
+    {
+      "id": "s229-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the natural doubt phrase: \"I ___ that a two-day turnaround would be feasible for a fifty-page report.\"",
+      "targetSentence": "I doubt that a two-day turnaround would be feasible for a fifty-page report.",
+      "options": [
+        "am doubt",
+        "doubting",
+        "doubtful that",
+        "doubt"
+      ],
+      "correctOption": "doubt",
+      "explanation": "\"Doubt\" works directly as a main verb: \"I doubt that...\"."
+    },
+    {
+      "id": "s229-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the word order with \"probably\".",
+      "flawedSentence": "If traffic stalls again, we won't probably reach the venue on time.",
+      "targetSentence": "If traffic stalls again, we probably won't reach the venue on time.",
+      "options": [
+        "If traffic stalls again, we won't probably reach the venue on time.",
+        "If traffic stalls again, we probably won't reaching the venue on time.",
+        "If traffic stalls again, we probably won't reach the venue on time.",
+        "If traffic stalls again, we probable won't reach the venue on time."
+      ],
+      "correctOption": "If traffic stalls again, we probably won't reach the venue on time.",
+      "explanation": "\"Probably\" precedes \"won't\" (\"probably won't\"), whereas it follows \"will\" (\"will probably\")."
+    },
+    {
+      "id": "s229-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the project lead's realistic update.",
+      "targetSentence": "Could you tell me if our tentative launch date still looks feasible?",
+      "hint": "Listen for \"tentative launch date\" and \"feasible\".",
+      "explanation": "Polite check-in for recalibrating schedules before a deadline."
+    },
+    {
+      "id": "s229-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this balanced forecast aloud with calm, measured tone.",
+      "targetSentence": "We will probably finish the first draft tonight, though I doubt we would publish before Friday.",
+      "phoneticTip": "Stress \"probably\" and \"doubt\" lightly to show honest calibration.",
+      "explanation": "Balances optimism with realistic expectation management."
+    },
+    {
+      "id": "s229-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya meragukan bahwa jadwal sementara itu dapat terpenuhi jika hujan terus turun.",
+      "prompt": "Translate into English: \"Saya meragukan bahwa jadwal sementara itu dapat terpenuhi jika hujan terus turun.\"",
+      "targetSentence": "I doubt that the tentative schedule would hold if the rain keeps falling.",
+      "options": [
+        "The tentative deadline was met yesterday despite clear weather.",
+        "I doubt that the tentative schedule would hold if the rain keeps falling.",
+        "We will probably cancel every forecast even if the sun shines.",
+        "I definitely know the rain will stop before our schedule begins."
+      ],
+      "correctOption": "I doubt that the tentative schedule would hold if the rain keeps falling.",
+      "explanation": "\"Saya meragukan bahwa\" = \"I doubt that\" and \"jadwal sementara\" = \"tentative schedule\"."
+    },
+    {
+      "id": "s229-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"They will definitely adjust the forecast once the quarterly figures arrive.\"",
+      "targetSentence": "Mereka pasti akan menyesuaikan prakiraan setelah angka kuartalan tiba.",
+      "options": [
+        "Mereka meragukan bahwa angka kuartalan akan diterbitkan bulan ini.",
+        "Prakiraan cuaca kemungkinan besar tidak akan berubah sampai besok.",
+        "Mereka pasti akan menyesuaikan prakiraan setelah angka kuartalan tiba.",
+        "Rencana sementara itu dibatalkan karena tenggat waktunya terlalu longgar."
+      ],
+      "correctOption": "Mereka pasti akan menyesuaikan prakiraan setelah angka kuartalan tiba.",
+      "explanation": "\"Will definitely adjust\" diterjemahkan secara alami menjadi \"pasti akan menyesuaikan\"."
+    },
+    {
+      "id": "s229-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each certainty and planning term with its Indonesian meaning.",
+      "targetSentence": "Matched four certainty and planning terms.",
+      "pairs": [
+        {
+          "left": "definitely",
+          "right": "pasti sekali"
+        },
+        {
+          "left": "probably",
+          "right": "kemungkinan besar"
+        },
+        {
+          "left": "feasible",
+          "right": "layak dicapai"
+        },
+        {
+          "left": "tentative",
+          "right": "masih sementara"
+        }
+      ],
+      "explanation": "Essential terms for discussing forecasts, schedules, and realistic deadlines."
+    },
+    {
+      "id": "s229-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this project deadline check-in conversation.",
+      "targetSentence": "Raka: Do you think we can ship the beta release by Wednesday noon? Sofia: Honestly, I doubt that Wednesday is feasible—we probably won't finish testing until Thursday. Raka: Thanks for flagging it early; let us set Friday as our tentative launch date.",
+      "dialogueLines": [
+        {
+          "speaker": "Raka",
+          "text": "Thanks for flagging it early; let us set Friday as our tentative launch date."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Do you think we can ship the beta release by Wednesday noon?"
+        },
+        {
+          "speaker": "Sofia",
+          "text": "Honestly, I doubt that Wednesday is feasible—we probably won't finish testing until Thursday."
+        }
+      ],
+      "correctOrder": [
+        "Raka: Do you think we can ship the beta release by Wednesday noon?",
+        "Sofia: Honestly, I doubt that Wednesday is feasible—we probably won't finish testing until Thursday.",
+        "Raka: Thanks for flagging it early; let us set Friday as our tentative launch date."
+      ],
+      "explanation": "Deadline question -> honest doubt with \"probably won't\" -> revised tentative date."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s229-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 227,
+      "prompt": "[Review from Stage 227] Complete the forecast summary: \"If sign-ups stay ___, we will hit our annual target.\"",
+      "targetSentence": "If sign-ups stay steady, we will hit our annual target.",
+      "options": [
+        "steady",
+        "steadied",
+        "steadily",
+        "steadiness"
+      ],
+      "correctOption": "steady",
+      "explanation": "Reviews Stage 227 linking verb phrase \"stay steady\"."
+    },
+    {
+      "id": "s229-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 210,
+      "prompt": "[Review from Stage 210] Complete the polite follow-up: \"Could you tell me ___ we will receive the updated deadline?\"",
+      "targetSentence": "Could you tell me when we will receive the updated deadline?",
+      "options": [
+        "despite",
+        "when",
+        "unless",
+        "however"
+      ],
+      "correctOption": "when",
+      "explanation": "Reviews Stage 210 indirect timing question."
+    }
+  ],
+  "contentStatus": "authored"
+}

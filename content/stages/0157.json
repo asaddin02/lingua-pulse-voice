@@ -1,0 +1,312 @@
+{
+  "stageId": 157,
+  "stageNumber": 157,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Proud Achievements",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect + past simple details",
+  "vocabTheme": "Milestones, exams, projects",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present perfect + past simple details",
+    "grammarSummary": "Announce a proud milestone with present perfect (have/has + past participle), then switch to past simple when adding the exact date, place, or story details.",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "I have just passed my driving exam—I took the road test on Monday.",
+      "She has finished her first marathon; she trained every weekend last autumn.",
+      "We have already launched the community website, and fifty neighbors joined yesterday."
+    ],
+    "indonesianNote": "Gunakan present perfect (have/has + V3) untuk mengumumkan pencapaian tanpa menyebut waktu spesifik, lalu beralih ke past simple (V2) begitu kamu menyebut waktu pastinya (yesterday, last month, in May).",
+    "vocab": [
+      {
+        "word": "achievement",
+        "pos": "noun",
+        "ipa": "/əˈtʃiːvmənt/",
+        "meaningEn": "Something difficult that you successfully accomplished",
+        "glossId": "pencapaian",
+        "example": "Finishing her degree while working full-time was a huge achievement."
+      },
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "An important stage or turning point in progress",
+        "glossId": "tonggak penting",
+        "example": "Reaching one hundred customers is a proud milestone for us."
+      },
+      {
+        "word": "pass",
+        "pos": "verb",
+        "ipa": "/pæs/",
+        "meaningEn": "To succeed in an exam, test, or course",
+        "glossId": "lulus",
+        "example": "He has finally passed the English speaking exam."
+      },
+      {
+        "word": "certificate",
+        "pos": "noun",
+        "ipa": "/sərˈtɪfɪkət/",
+        "meaningEn": "An official paper proving you completed training",
+        "glossId": "sertifikat",
+        "example": "I have earned a design certificate after six months of study."
+      },
+      {
+        "word": "proud",
+        "pos": "adjective",
+        "ipa": "/praʊd/",
+        "meaningEn": "Feeling happy and satisfied about good results",
+        "glossId": "bangga",
+        "example": "My parents felt really proud when I gave my first speech."
+      },
+      {
+        "word": "launch",
+        "pos": "verb",
+        "ipa": "/lɔːntʃ/",
+        "meaningEn": "To start or release a new project publicly",
+        "glossId": "meluncurkan",
+        "example": "Our team has just launched a free study blog."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s157-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to announce a proud exam result.",
+      "targetSentence": "I have just passed my final English exam.",
+      "wordTiles": [
+        "i",
+        "have",
+        "just",
+        "passed",
+        "my",
+        "final",
+        "english",
+        "exam",
+        "has",
+        "passing"
+      ],
+      "hint": "Place \"just\" between \"have\" and \"passed\".",
+      "explanation": "Use \"have just + past participle\" for a very recent achievement."
+    },
+    {
+      "id": "s157-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence announcing a finished team project.",
+      "targetSentence": "She has already completed her first design certificate.",
+      "wordTiles": [
+        "she",
+        "has",
+        "already",
+        "completed",
+        "her",
+        "first",
+        "design",
+        "certificate",
+        "have",
+        "completing"
+      ],
+      "hint": "Singular \"she\" takes \"has already completed\".",
+      "explanation": "\"Has already + past participle\" highlights an accomplishment finished ahead of time."
+    },
+    {
+      "id": "s157-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to pair a milestone with a past simple detail.",
+      "targetSentence": "We have built an app, and it launched yesterday.",
+      "wordTiles": [
+        "we",
+        "have",
+        "built",
+        "an",
+        "app",
+        "and",
+        "it",
+        "launched",
+        "yesterday",
+        "has",
+        "build"
+      ],
+      "hint": "Use present perfect first, then past simple with \"yesterday\".",
+      "explanation": "Specific past time words like \"yesterday\" require past simple (\"launched\")."
+    },
+    {
+      "id": "s157-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the milestone: \"My brother ___ won two local chess trophies.\"",
+      "targetSentence": "My brother has won two local chess trophies.",
+      "options": [
+        "did",
+        "was",
+        "has",
+        "have"
+      ],
+      "correctOption": "has",
+      "explanation": "Third-person singular \"my brother\" takes \"has\" + past participle \"won\"."
+    },
+    {
+      "id": "s157-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the detail: \"I have run a half marathon—I ___ it last April.\"",
+      "targetSentence": "I have run a half marathon—I finished it last April.",
+      "options": [
+        "finished",
+        "finishing",
+        "finish",
+        "have finished"
+      ],
+      "correctOption": "finished",
+      "explanation": "Because \"last April\" is a finished past time, use past simple \"finished\"."
+    },
+    {
+      "id": "s157-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the present perfect tense error.",
+      "flawedSentence": "They have launch their neighborhood bakery last month.",
+      "targetSentence": "They have launched their neighborhood bakery this year.",
+      "options": [
+        "They has launched their neighborhood bakery this year.",
+        "They have launched their neighborhood bakery yesterday.",
+        "They have launching their neighborhood bakery this year.",
+        "They have launched their neighborhood bakery this year."
+      ],
+      "correctOption": "They have launched their neighborhood bakery this year.",
+      "explanation": "Present perfect requires past participle \"launched\" and an unfinished time period (\"this year\")."
+    },
+    {
+      "id": "s157-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact achievement update.",
+      "targetSentence": "I have saved enough money and bought my first bike.",
+      "hint": "Listen for \"have saved\" and past simple \"bought\".",
+      "explanation": "Pairs an ongoing accomplishment with a specific completed purchase."
+    },
+    {
+      "id": "s157-ex08",
+      "type": "speak_phrase",
+      "prompt": "Share this proud milestone aloud with upbeat energy.",
+      "targetSentence": "We've reached a big milestone—we finished the book last Friday!",
+      "phoneticTip": "Contract \"we've\" smoothly and stress \"milestone\" and \"Friday\".",
+      "explanation": "Contraction \"we've\" sounds natural when sharing exciting news."
+    },
+    {
+      "id": "s157-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya baru saja mendapatkan sertifikat memasak pertama saya.",
+      "prompt": "Translate into English: \"Saya baru saja mendapatkan sertifikat memasak pertama saya.\"",
+      "targetSentence": "I have just earned my first cooking certificate.",
+      "options": [
+        "I am going to earn a cooking certificate next year.",
+        "I have just earned my first cooking certificate.",
+        "She earned her cooking certificate three years ago.",
+        "I have never taken any cooking lessons before."
+      ],
+      "correctOption": "I have just earned my first cooking certificate.",
+      "explanation": "\"Baru saja mendapatkan\" = have just earned."
+    },
+    {
+      "id": "s157-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He has written three short stories, and he published one in May.\"",
+      "targetSentence": "Dia telah menulis tiga cerita pendek, dan dia menerbitkan satu pada bulan Mei.",
+      "options": [
+        "Mereka akan menerbitkan majalah kampus pada akhir tahun ini.",
+        "Dia belum menulis cerita pendek apa pun sejak bulan Mei lalu.",
+        "Dia telah menulis tiga cerita pendek, dan dia menerbitkan satu pada bulan Mei.",
+        "Dia sedang membaca tiga buku cerita sebelum ujian minggu depan."
+      ],
+      "correctOption": "Dia telah menulis tiga cerita pendek, dan dia menerbitkan satu pada bulan Mei.",
+      "explanation": "\"Has written\" = telah menulis; \"published one in May\" = menerbitkan satu pada bulan Mei."
+    },
+    {
+      "id": "s157-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each achievement word with its Indonesian meaning.",
+      "targetSentence": "Matched four achievement words.",
+      "pairs": [
+        {
+          "left": "achievement",
+          "right": "pencapaian"
+        },
+        {
+          "left": "milestone",
+          "right": "tonggak penting"
+        },
+        {
+          "left": "certificate",
+          "right": "sertifikat"
+        },
+        {
+          "left": "proud",
+          "right": "bangga"
+        }
+      ],
+      "explanation": "Core vocabulary for celebrating personal and work milestones."
+    },
+    {
+      "id": "s157-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this celebratory chat about an exam into natural order.",
+      "targetSentence": "Nia: Guess what—I have just passed my speaking exam! Budi: Amazing news! When did you take the test? Nia: I took it last Tuesday and got my certificate today.",
+      "dialogueLines": [
+        {
+          "speaker": "Nia",
+          "text": "I took it last Tuesday and got my certificate today."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Amazing news! When did you take the test?"
+        },
+        {
+          "speaker": "Nia",
+          "text": "Guess what—I have just passed my speaking exam!"
+        }
+      ],
+      "correctOrder": [
+        "Nia: Guess what—I have just passed my speaking exam!",
+        "Budi: Amazing news! When did you take the test?",
+        "Nia: I took it last Tuesday and got my certificate today."
+      ],
+      "explanation": "Announce with present perfect -> ask past detail -> reply with past simple."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s157-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 156,
+      "prompt": "[Review from Stage 156] Complete: \"We are ___ to celebrate with a weekend road trip.\"",
+      "targetSentence": "We are going to celebrate with a weekend road trip.",
+      "options": [
+        "gone",
+        "going",
+        "go",
+        "went"
+      ],
+      "correctOption": "going",
+      "explanation": "Use \"are going to\" for decided celebration plans."
+    },
+    {
+      "id": "s157-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 155,
+      "prompt": "[Review from Stage 155] Complete: \"___ the courier deliver your replacement parcel yesterday?\"",
+      "targetSentence": "Did the courier deliver your replacement parcel yesterday?",
+      "options": [
+        "Did",
+        "Does",
+        "Was",
+        "Has"
+      ],
+      "correctOption": "Did",
+      "explanation": "Past simple questions with \"yesterday\" start with \"Did\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

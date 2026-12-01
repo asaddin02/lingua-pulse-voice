@@ -1,0 +1,324 @@
+{
+  "stageId": 417,
+  "stageNumber": 417,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Writing & Delivering a Turnaround Plan",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Diagnosis, hard choices & rallying tone",
+  "vocabTheme": "Focus, execution, accountability",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Writing & Delivering a Turnaround Plan",
+    "grammarSummary": "A credible turnaround plan begins with unflinching diagnosis, names hard cuts without sugarcoating, and rallies teams around focused execution using C1 inversion, mandative subjunctives, and conditional runway milestones.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom does a turnaround succeed when leadership tries to protect every legacy initiative at once.",
+      "It is imperative that every cost reduction be paired with a named owner and a ninety-day metric.",
+      "Provided that we focus engineering on our two profitable lines, cash burn will drop forty percent by Q3."
+    ],
+    "indonesianNote": "Rencana pemulihan bisnis (turnaround plan) yang meyakinkan memadukan diagnosis jujur, keputusan pemangkasan yang tegas, dan seruan eksekusi yang membangkitkan fokus serta akuntabilitas tim.",
+    "vocab": [
+      {
+        "word": "turnaround",
+        "pos": "noun",
+        "ipa": "/ˈtɜːrnəraʊnd/",
+        "meaningEn": "A disciplined operational recovery reversing declining performance",
+        "glossId": "pemulihan kinerja bisnis",
+        "example": "A credible turnaround requires cutting peripheral projects within the first thirty days."
+      },
+      {
+        "word": "diagnosis",
+        "pos": "noun",
+        "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+        "meaningEn": "An honest root-cause analysis of why performance deteriorated",
+        "glossId": "diagnosis akar masalah",
+        "example": "Our board respected the candid diagnosis of why enterprise churn rose."
+      },
+      {
+        "word": "cash burn",
+        "pos": "noun",
+        "ipa": "/kæʃ bɜːrn/",
+        "meaningEn": "The monthly rate at which a company consumes its cash reserves",
+        "glossId": "laju pembakaran kas",
+        "example": "Sunsetting two stalled markets cut monthly cash burn by one third."
+      },
+      {
+        "word": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "meaningEn": "Clear personal ownership for delivering measurable operational results",
+        "glossId": "akuntabilitas hasil",
+        "example": "Weekly scorecard reviews restored crisp accountability across regional leads."
+      },
+      {
+        "word": "rally",
+        "pos": "verb",
+        "ipa": "/ˈræli/",
+        "meaningEn": "To unite and energize a team around a demanding recovery mission",
+        "glossId": "menyatukan semangat tim",
+        "example": "Transparent milestones helped the new COO rally fatigued product squads."
+      },
+      {
+        "word": "divest",
+        "pos": "verb",
+        "ipa": "/daɪˈvɛst/",
+        "meaningEn": "To sell off or exit a non-core business unit to refocus capital",
+        "glossId": "melepas unit non-inti",
+        "example": "Choosing to divest the hardware division extended our cash runway by fourteen months."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s417-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a hard turnaround truth using negative inversion.",
+      "targetSentence": "Seldom does a turnaround succeed without painful cuts to non-core units.",
+      "wordTiles": [
+        "seldom",
+        "does",
+        "a",
+        "turnaround",
+        "succeed",
+        "without",
+        "painful",
+        "cuts",
+        "to",
+        "non",
+        "core",
+        "units",
+        "succeeds",
+        "do"
+      ],
+      "hint": "Split 'non-core' into 'non' and 'core', and pair 'Seldom does' with 'succeed'.",
+      "explanation": "Direct negative inversion frames hard choices candidly."
+    },
+    {
+      "id": "s417-ex02",
+      "type": "word_bank",
+      "prompt": "Build an accountability rule for the ninety-day recovery sprint.",
+      "targetSentence": "It is imperative that every turnaround stream report weekly cash burn openly.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "turnaround",
+        "stream",
+        "report",
+        "weekly",
+        "cash",
+        "burn",
+        "openly",
+        "reports",
+        "reported"
+      ],
+      "hint": "Use bare infinitive 'report' after 'imperative that'.",
+      "explanation": "Mandative subjunctive sets an unambiguous reporting standard."
+    },
+    {
+      "id": "s417-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to show the dual payoff of divesting non-core lines.",
+      "targetSentence": "Not only will divesting legacy tools trim burn, it will also restore focus.",
+      "wordTiles": [
+        "not",
+        "only",
+        "will",
+        "divesting",
+        "legacy",
+        "tools",
+        "trim",
+        "burn",
+        "it",
+        "will",
+        "also",
+        "restore",
+        "focus",
+        "trims",
+        "restoring"
+      ],
+      "hint": "Invert 'will' before 'divesting legacy tools'.",
+      "explanation": "Frames a tough exit as an investment in organizational focus."
+    },
+    {
+      "id": "s417-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the turnaround milestone condition: \"We reach cash-flow breakeven by October ___ that regional attrition stays below eight percent.\"",
+      "targetSentence": "We reach cash-flow breakeven by October provided that regional attrition stays below eight percent.",
+      "options": [
+        "albeit",
+        "provided",
+        "seldom",
+        "rarely"
+      ],
+      "correctOption": "provided",
+      "explanation": "'Provided that' links the recovery target to a clear retention guardrail."
+    },
+    {
+      "id": "s417-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the candid diagnosis: \"___ we confronted our inflated headcount six months sooner, runway pressure would never have become acute.\"",
+      "targetSentence": "Had we confronted our inflated headcount six months sooner, runway pressure would never have become acute.",
+      "options": [
+        "Had",
+        "Were",
+        "Did",
+        "Should"
+      ],
+      "correctOption": "Had",
+      "explanation": "Inverted third conditional ('Had we confronted...') owns past missteps candidly."
+    },
+    {
+      "id": "s417-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the inverted conditional in this recovery memo.",
+      "flawedSentence": "Were leadership delaying the reorganization again, top engineers would leave before Q4.",
+      "targetSentence": "Were leadership to delay the reorganization again, top engineers would leave before Q4.",
+      "options": [
+        "Was leadership to delay the reorganization again, top engineers would leave before Q4.",
+        "Were leadership delay the reorganization again, top engineers would leave before Q4.",
+        "Were leadership to delayed the reorganization again, top engineers would leave before Q4.",
+        "Were leadership to delay the reorganization again, top engineers would leave before Q4."
+      ],
+      "correctOption": "Were leadership to delay the reorganization again, top engineers would leave before Q4.",
+      "explanation": "Inverted second conditional requires 'Were + subject + to + base verb'."
+    },
+    {
+      "id": "s417-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact turnaround leadership line.",
+      "targetSentence": "Rarely has clear accountability rallied a company faster than honest diagnosis paired with decisive action.",
+      "hint": "Listen for 'Rarely has' and 'honest diagnosis'.",
+      "explanation": "Highlights how candor and speed restore morale during a turnaround."
+    },
+    {
+      "id": "s417-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this rallying town-hall commitment aloud with steady warmth and resolve.",
+      "targetSentence": "It is essential that we protect our core product roadmap, cut every distraction, and prove our execution over the next ninety days.",
+      "phoneticTip": "Stress 'core product roadmap', 'every distraction', and 'ninety days' with firm downward cadence.",
+      "explanation": "Combines mandative subjunctive with a crisp rhetorical triad."
+    },
+    {
+      "id": "s417-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan kita melepas unit non-inti bulan ini, laju pembakaran kas akan turun drastis.",
+      "prompt": "Translate into executive turnaround English: \"Asalkan kita melepas unit non-inti bulan ini, laju pembakaran kas akan turun drastis.\"",
+      "targetSentence": "Provided that we divest non-core units this month, monthly cash burn will drop sharply.",
+      "options": [
+        "Had we divested non-core units next month, cash burn drops.",
+        "Provided that we divesting non-core units this month, cash burn drops yesterday.",
+        "Provided that we divest non-core units this month, monthly cash burn will drop sharply.",
+        "Seldom do non-core units reduce monthly cash burn when we keep them."
+      ],
+      "correctOption": "Provided that we divest non-core units this month, monthly cash burn will drop sharply.",
+      "explanation": "Maps 'melepas unit non-inti' to 'divest non-core units' and 'laju pembakaran kas' to 'monthly cash burn'."
+    },
+    {
+      "id": "s417-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"An honest diagnosis of root causes is the only credible start to a turnaround.\"",
+      "targetSentence": "Diagnosis yang jujur atas akar masalah adalah satu-satunya awal yang kredibel bagi pemulihan kinerja.",
+      "options": [
+        "Kredibilitas manajemen meningkat jika seluruh proyek lama tetap dipertahankan.",
+        "Diagnosis yang jujur atas akar masalah adalah satu-satunya awal yang kredibel bagi pemulihan kinerja.",
+        "Pemulihan kinerja sebaiknya dimulai dengan menyembunyikan akar masalah dari karyawan.",
+        "Diagnosis akar masalah hanya diperlukan setelah perusahaan mencapai target tahunan."
+      ],
+      "correctOption": "Diagnosis yang jujur atas akar masalah adalah satu-satunya awal yang kredibel bagi pemulihan kinerja.",
+      "explanation": "Menerjemahkan 'honest diagnosis of root causes' secara lugas dan profesional."
+    },
+    {
+      "id": "s417-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each turnaround-plan term with its Indonesian gloss.",
+      "targetSentence": "Matched four turnaround execution terms.",
+      "pairs": [
+        {
+          "left": "turnaround",
+          "right": "pemulihan kinerja bisnis"
+        },
+        {
+          "left": "cash burn",
+          "right": "laju pembakaran kas"
+        },
+        {
+          "left": "accountability",
+          "right": "akuntabilitas hasil"
+        },
+        {
+          "left": "divest",
+          "right": "melepas unit non-inti"
+        }
+      ],
+      "explanation": "Core vocabulary for corporate recovery and restructuring."
+    },
+    {
+      "id": "s417-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this turnaround steering-committee exchange in logical order.",
+      "targetSentence": "COO: Our diagnosis is simple—we spread engineering across five bets when only two generate real margin. VP Product: So we sunset the three underperforming apps and reallocate forty engineers immediately? COO: Exactly—and every remaining squad gets one clear ninety-day revenue milestone.",
+      "dialogueLines": [
+        {
+          "speaker": "COO",
+          "text": "Exactly—and every remaining squad gets one clear ninety-day revenue milestone."
+        },
+        {
+          "speaker": "COO",
+          "text": "Our diagnosis is simple—we spread engineering across five bets when only two generate real margin."
+        },
+        {
+          "speaker": "VP Product",
+          "text": "So we sunset the three underperforming apps and reallocate forty engineers immediately?"
+        }
+      ],
+      "correctOrder": [
+        "COO: Our diagnosis is simple—we spread engineering across five bets when only two generate real margin.",
+        "VP Product: So we sunset the three underperforming apps and reallocate forty engineers immediately?",
+        "COO: Exactly—and every remaining squad gets one clear ninety-day revenue milestone."
+      ],
+      "explanation": "Root-cause diagnosis -> concrete reallocation -> crisp 90-day accountability."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s417-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 416,
+      "prompt": "[Review from Stage 416] Choose the SaaS metric: \"Shorter onboarding reduced our customer acquisition ___ to ten months.\"",
+      "targetSentence": "Shorter onboarding reduced our customer acquisition payback period to ten months.",
+      "options": [
+        "bear case",
+        "cash burn",
+        "addendum",
+        "payback period"
+      ],
+      "correctOption": "payback period",
+      "explanation": "Reviews 'payback period' from Stage 416."
+    },
+    {
+      "id": "s417-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 406,
+      "prompt": "[Review from Stage 406] Choose the alignment noun: \"Every squad received a clear ___ to simplify enterprise onboarding.\"",
+      "targetSentence": "Every squad received a clear mandate to simplify enterprise onboarding.",
+      "options": [
+        "royalty",
+        "mandate",
+        "premise",
+        "caveat"
+      ],
+      "correctOption": "mandate",
+      "explanation": "Reviews 'mandate' from Stage 406."
+    }
+  ],
+  "contentStatus": "authored"
+}

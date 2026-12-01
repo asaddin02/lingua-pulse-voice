@@ -1,0 +1,198 @@
+{
+  "stageId": 20,
+  "stageNumber": 20,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Lost & Found Counter",
+  "focusTag": "adjective_noun_order",
+  "grammarFocus": "Describing missing personal items",
+  "vocabTheme": "Color, material, brand, location",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Describing missing personal items",
+    "grammarSummary": "At a lost-and-found desk, describe your missing item clearly using size, color, and material before the noun, then mention where you last saw it.",
+    "grammarFormula": "(Article) + Adjective(s) + Noun / Subject + be + Adjective",
+    "grammarExamples": [
+      "I lost a small black leather wallet near Gate Four.",
+      "My missing umbrella is long and dark blue.",
+      "There is a silver keychain inside the front pocket."
+    ],
+    "indonesianNote": "Saat melapor barang hilang, sebutkan ciri barang secara berurutan dari ukuran, warna, lalu bahan sebelum kata benda (misalnya: \"a small black leather wallet\"), baru jelaskan lokasi terakhir barang itu terlihat.",
+    "vocab": [
+      {
+        "word": "leather",
+        "pos": "noun",
+        "ipa": "/ˈlɛðər/",
+        "meaningEn": "Strong material made from treated animal skin",
+        "glossId": "kulit",
+        "example": "My lost bag is made of soft brown leather."
+      },
+      {
+        "word": "plastic",
+        "pos": "noun",
+        "ipa": "/ˈplæstɪk/",
+        "meaningEn": "Light artificial material used for bottles and cases",
+        "glossId": "plastik",
+        "example": "The green phone case is made of hard plastic."
+      },
+      {
+        "word": "brand",
+        "pos": "noun",
+        "ipa": "/brænd/",
+        "meaningEn": "The company name printed on a product",
+        "glossId": "merek",
+        "example": "The staff member asked for the brand of my watch."
+      },
+      {
+        "word": "missing",
+        "pos": "adjective",
+        "ipa": "/ˈmɪsɪŋ/",
+        "meaningEn": "Lost or not in the place it should be",
+        "glossId": "hilang",
+        "example": "Please check if my missing scarf is in the box."
+      },
+      {
+        "word": "pocket",
+        "pos": "noun",
+        "ipa": "/ˈpɑːkɪt/",
+        "meaningEn": "A small sewn pouch inside clothing or a bag",
+        "glossId": "saku",
+        "example": "I kept my train ticket in the side pocket."
+      },
+      {
+        "word": "counter",
+        "pos": "noun",
+        "ipa": "/ˈkaʊntər/",
+        "meaningEn": "A long desk where staff assist visitors",
+        "glossId": "loket",
+        "example": "Wait by the lost-and-found counter for a moment."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s20-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You left your backpack on a commuter train and walk up to the station Lost & Found counter.",
+      "npcLine": "Hello! How can I help you today?",
+      "prompt": "Politely report your missing backpack with clear size and color details.",
+      "targetSentence": "Excuse me, I lost a big blue backpack on the train.",
+      "options": [
+        "I lost a blue big backpack—check your desk right now.",
+        "Excuse me, I lost a big blue backpack on the train.",
+        "Excuse me, I am losing a big blue backpack yesterday.",
+        "Excuse me, I lost a backpack blue big on the train."
+      ],
+      "correctOption": "Excuse me, I lost a big blue backpack on the train.",
+      "explanation": "Use \"Excuse me\" plus size + color + noun (\"a big blue backpack\")."
+    },
+    {
+      "id": "s20-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The station clerk looks at several bags behind the desk and asks for more details.",
+      "npcLine": "We have a few blue bags here. What material or brand is yours?",
+      "prompt": "Describe the material and a distinctive detail on your bag.",
+      "targetSentence": "It is a light canvas bag with a white logo.",
+      "options": [
+        "It is a canvas light bag with a logo white.",
+        "Mine is blue, so please let me look at all of them.",
+        "It is a light canvas bag with a white logo.",
+        "It are a light canvas bag with a white logo."
+      ],
+      "correctOption": "It is a light canvas bag with a white logo.",
+      "explanation": "Weight/feel (\"light\") + material (\"canvas\") + noun (\"bag\") sounds clear and natural."
+    },
+    {
+      "id": "s20-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk pulls out a matching bag and wants to verify ownership.",
+      "npcLine": "Before I hand it over, can you name one item inside the front pocket?",
+      "prompt": "Describe a specific personal item inside the front pocket.",
+      "targetSentence": "There is a small red wallet and a silver pen inside.",
+      "options": [
+        "That is definitely my bag—just hand it over to me.",
+        "There are a red small wallet and a pen silver inside.",
+        "Inside the pocket have a small red wallet and a pen.",
+        "There is a small red wallet and a silver pen inside."
+      ],
+      "correctOption": "There is a small red wallet and a silver pen inside.",
+      "explanation": "Combining size + color (\"a small red wallet\") helps the clerk verify your bag."
+    },
+    {
+      "id": "s20-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk checks the pocket, confirms your wallet, and asks where you left the bag.",
+      "npcLine": "That matches! Just for our log, where did you leave it?",
+      "prompt": "Give the exact location clearly.",
+      "targetSentence": "I left it near the front door of car three.",
+      "options": [
+        "I left it near the front door of car three.",
+        "I am leaving it near the door front of car three.",
+        "I leave it near the front door of car three yesterday.",
+        "I took the morning commuter train into the city."
+      ],
+      "correctOption": "I left it near the front door of car three.",
+      "explanation": "A clear location detail completes the lost-and-found record."
+    },
+    {
+      "id": "s20-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk hands you a short receipt form to sign.",
+      "npcLine": "Everything looks good. Could you sign on this bottom line, please?",
+      "prompt": "Confirm politely and thank the clerk.",
+      "targetSentence": "Of course, thank you so much for your kind help!",
+      "options": [
+        "Sure, thanks! Where is the bottom line on this form?",
+        "Of course, thank you so much for your kind help!",
+        "Okay, I signed it—give me my blue bag now.",
+        "Of course, I am thanking you for your help kind!"
+      ],
+      "correctOption": "Of course, thank you so much for your kind help!",
+      "explanation": "Polite gratitude wraps up a service counter interaction smoothly."
+    },
+    {
+      "id": "s20-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this clear description aloud as if reporting a missing watch.",
+      "targetSentence": "My missing watch has a round black face and a brown strap.",
+      "phoneticTip": "Pause lightly after \"watch\" and stress \"round\", \"black\", and \"brown\".",
+      "explanation": "Grouping adjectives cleanly helps staff picture the exact item."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s20-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 19,
+      "prompt": "[Review from Stage 19] Choose the right order: \"She found a ___ umbrella.\"",
+      "targetSentence": "She found a long green umbrella.",
+      "options": [
+        "umbrella green",
+        "long green",
+        "green long",
+        "longs green"
+      ],
+      "correctOption": "long green",
+      "explanation": "Reviews Stage 19: size/length comes before color."
+    },
+    {
+      "id": "s20-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Complete the polite request: \"___ me, is this the lost and found desk?\"",
+      "targetSentence": "Excuse me, is this the lost and found desk?",
+      "options": [
+        "Thank",
+        "Sorry",
+        "Please",
+        "Excuse"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "Reviews Stage 9 polite attention-getting phrase \"Excuse me\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

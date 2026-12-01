@@ -1,0 +1,314 @@
+{
+  "stageId": 111,
+  "stageNumber": 111,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Describing Symptoms at a Clinic",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect with \"for\" (for three days)",
+  "vocabTheme": "Sore throat, dizziness, rash, ache",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present perfect with \"for\" (for three days)",
+    "grammarSummary": "At a clinic, use \"have / has + past participle + for + duration\" to explain how long a symptom started in the past and is still continuing now.",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "I have had a sore throat for three days.",
+      "She has felt mild dizziness for two mornings.",
+      "He has noticed an itchy rash on his arm since Tuesday."
+    ],
+    "indonesianNote": "Untuk gejala yang mulai beberapa hari lalu dan masih terasa sekarang, gunakan \"have/has + V3 + for [durasi]\" (mis. \"I have had a fever for two days\"), bukan present simple.",
+    "vocab": [
+      {
+        "word": "sore throat",
+        "pos": "noun",
+        "ipa": "/sɔːr θroʊt/",
+        "meaningEn": "Pain or scratchiness inside the back of your throat",
+        "glossId": "sakit tenggorokan",
+        "example": "I have had a sore throat for three days."
+      },
+      {
+        "word": "dizziness",
+        "pos": "noun",
+        "ipa": "/ˈdɪzinəs/",
+        "meaningEn": "A spinning feeling that makes balance hard",
+        "glossId": "pusing berputar",
+        "example": "He has experienced slight dizziness since yesterday."
+      },
+      {
+        "word": "rash",
+        "pos": "noun",
+        "ipa": "/ræʃ/",
+        "meaningEn": "Red, itchy spots appearing on your skin",
+        "glossId": "ruam kulit",
+        "example": "This red rash has stayed on my wrist for a week."
+      },
+      {
+        "word": "ache",
+        "pos": "noun",
+        "ipa": "/eɪk/",
+        "meaningEn": "A steady, dull pain in part of the body",
+        "glossId": "nyeri",
+        "example": "I have felt a dull ache in my lower back."
+      },
+      {
+        "word": "fever",
+        "pos": "noun",
+        "ipa": "/ˈfiːvər/",
+        "meaningEn": "A body temperature higher than normal when sick",
+        "glossId": "demam",
+        "example": "My daughter has had a low fever for two nights."
+      },
+      {
+        "word": "symptom",
+        "pos": "noun",
+        "ipa": "/ˈsɪmptəm/",
+        "meaningEn": "A physical sign showing that you may be ill",
+        "glossId": "gejala",
+        "example": "Tell the doctor every symptom you have noticed."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s111-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to tell the doctor how long your throat has hurt.",
+      "targetSentence": "I have had a sore throat for three days.",
+      "wordTiles": [
+        "i",
+        "have",
+        "had",
+        "a",
+        "sore",
+        "throat",
+        "for",
+        "three",
+        "days",
+        "has",
+        "since"
+      ],
+      "hint": "Use \"have had\" followed by \"for three days\".",
+      "explanation": "\"Have had\" is the present perfect of \"have\", paired with \"for\" + a period of time."
+    },
+    {
+      "id": "s111-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a skin problem to a nurse.",
+      "targetSentence": "She has noticed an itchy rash for four days.",
+      "wordTiles": [
+        "she",
+        "has",
+        "noticed",
+        "an",
+        "itchy",
+        "rash",
+        "for",
+        "four",
+        "days",
+        "have",
+        "notice"
+      ],
+      "hint": "Pair \"She\" with \"has noticed\".",
+      "explanation": "Third-person singular \"she\" takes \"has\" plus the past participle \"noticed\"."
+    },
+    {
+      "id": "s111-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to report a lingering body pain.",
+      "targetSentence": "He has felt a shoulder ache for two weeks.",
+      "wordTiles": [
+        "he",
+        "has",
+        "felt",
+        "a",
+        "shoulder",
+        "ache",
+        "for",
+        "two",
+        "weeks",
+        "feel",
+        "have"
+      ],
+      "hint": "The past participle of \"feel\" is \"felt\".",
+      "explanation": "\"Has felt ... for two weeks\" shows the pain started earlier and still continues."
+    },
+    {
+      "id": "s111-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the patient's answer: \"I have ___ a mild cough for five days.\"",
+      "targetSentence": "I have had a mild cough for five days.",
+      "options": [
+        "having",
+        "had",
+        "have",
+        "has"
+      ],
+      "correctOption": "had",
+      "explanation": "Use past participle \"had\" after \"have\" in present perfect."
+    },
+    {
+      "id": "s111-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the clinic note: \"She ___ experienced dizziness since Monday morning.\"",
+      "targetSentence": "She has experienced dizziness since Monday morning.",
+      "options": [
+        "has",
+        "is",
+        "have",
+        "was"
+      ],
+      "correctOption": "has",
+      "explanation": "Use \"has\" with singular subject \"she\" before \"experienced\"."
+    },
+    {
+      "id": "s111-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the clinic duration error.",
+      "flawedSentence": "I have a fever since three days.",
+      "targetSentence": "I have had a fever for three days.",
+      "options": [
+        "I am having a fever for three days.",
+        "I has had a fever for three days.",
+        "I have had a fever for three days.",
+        "I have had a fever since three days."
+      ],
+      "correctOption": "I have had a fever for three days.",
+      "explanation": "Use \"have had\" with \"for\" before a length of time (\"three days\")."
+    },
+    {
+      "id": "s111-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact symptom description.",
+      "targetSentence": "I have felt tired and dizzy for two days.",
+      "hint": "Listen for \"have felt\".",
+      "explanation": "Combining symptoms with \"for two days\" gives the doctor clear timing."
+    },
+    {
+      "id": "s111-ex08",
+      "type": "speak_phrase",
+      "prompt": "Tell the doctor about your symptom duration aloud.",
+      "targetSentence": "This back ache has bothered me for nearly a week.",
+      "phoneticTip": "Pronounce \"ache\" as /eɪk/ (rhymes with \"cake\").",
+      "explanation": "Clear pronunciation of \"ache\" helps medical staff understand you immediately."
+    },
+    {
+      "id": "s111-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sudah mengalami sakit tenggorokan selama tiga hari.",
+      "prompt": "Translate into English: \"Saya sudah mengalami sakit tenggorokan selama tiga hari.\"",
+      "targetSentence": "I have had a sore throat for three days.",
+      "options": [
+        "I had a sore throat last winter.",
+        "She has bought medicine at the pharmacy.",
+        "We are going to visit the clinic tomorrow.",
+        "I have had a sore throat for three days."
+      ],
+      "correctOption": "I have had a sore throat for three days.",
+      "explanation": "\"Sudah mengalami ... selama tiga hari\" uses present perfect \"have had ... for three days\"."
+    },
+    {
+      "id": "s111-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The red rash has spread since yesterday.\"",
+      "targetSentence": "Ruam merah itu sudah menyebar sejak kemarin.",
+      "options": [
+        "Demam saya sudah turun sejak pagi tadi.",
+        "Ruam merah itu sudah menyebar sejak kemarin.",
+        "Dokter menanyakan semua gejala yang saya rasakan.",
+        "Saya merasa pusing berputar saat berdiri cepat."
+      ],
+      "correctOption": "Ruam merah itu sudah menyebar sejak kemarin.",
+      "explanation": "\"Has spread since yesterday\" berarti \"sudah menyebar sejak kemarin\"."
+    },
+    {
+      "id": "s111-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each health symptom with its Indonesian meaning.",
+      "targetSentence": "Matched four clinic symptom words.",
+      "pairs": [
+        {
+          "left": "sore throat",
+          "right": "sakit tenggorokan"
+        },
+        {
+          "left": "dizziness",
+          "right": "pusing berputar"
+        },
+        {
+          "left": "rash",
+          "right": "ruam kulit"
+        },
+        {
+          "left": "ache",
+          "right": "nyeri"
+        }
+      ],
+      "explanation": "Essential A2 vocabulary for describing symptoms at a clinic."
+    },
+    {
+      "id": "s111-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this doctor-patient checkup exchange.",
+      "targetSentence": "Doctor: How long have you had this sore throat? Patient: I have had it for four days, plus a mild fever. Doctor: Let me check your temperature and look inside.",
+      "dialogueLines": [
+        {
+          "speaker": "Doctor",
+          "text": "Let me check your temperature and look inside."
+        },
+        {
+          "speaker": "Doctor",
+          "text": "How long have you had this sore throat?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "I have had it for four days, plus a mild fever."
+        }
+      ],
+      "correctOrder": [
+        "Doctor: How long have you had this sore throat?",
+        "Patient: I have had it for four days, plus a mild fever.",
+        "Doctor: Let me check your temperature and look inside."
+      ],
+      "explanation": "Doctor asks \"How long have you...?\" -> patient answers with \"for\" -> doctor examines."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s111-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 65,
+      "prompt": "[Review from Stage 65] Complete: \"I have a high fever, ___ I can't come to work today.\"",
+      "targetSentence": "I have a high fever, so I can't come to work today.",
+      "options": [
+        "so",
+        "because",
+        "but",
+        "or"
+      ],
+      "correctOption": "so",
+      "explanation": "Use \"so\" to introduce the result of being sick."
+    },
+    {
+      "id": "s111-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 107,
+      "prompt": "[Review from Stage 107] Complete the advice: \"You ___ drink warm tea for a sore throat.\"",
+      "targetSentence": "You should drink warm tea for a sore throat.",
+      "options": [
+        "were",
+        "have",
+        "are",
+        "should"
+      ],
+      "correctOption": "should",
+      "explanation": "Reviews \"should\" for helpful recommendations."
+    }
+  ],
+  "contentStatus": "authored"
+}

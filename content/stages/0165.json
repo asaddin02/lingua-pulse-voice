@@ -1,0 +1,198 @@
+{
+  "stageId": 165,
+  "stageNumber": 165,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Unit 2 Final Boss: Solo Weekend Trip",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Full A2 synthesis across travel & dining",
+  "vocabTheme": "Flights, hotel, clinic, dining, shopping",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full A2 synthesis across travel & dining",
+    "grammarSummary": "Navigate a full solo weekend trip—from airport boarding and hotel check-in to a quick clinic visit, dinner ordering, and souvenir shopping—by linking clear A2 sentences with \"and\", \"but\", \"because\", \"so\", and natural pronouns.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "My flight landed early, so I took the airport bus and reached the hotel before noon.",
+      "My throat feels sore because the cabin air was dry, so could you recommend lozenges?",
+      "I loved the grilled fish, and I'd like to buy two spice jars to bring home."
+    ],
+    "indonesianNote": "Di tantangan akhir Unit 2 ini, gabungkan seluruh keterampilan A2: meminta dengan sopan, menjelaskan kejadian lampau, menyampaikan keluhan kesehatan ringan, serta membandingkan pilihan belanja secara natural.",
+    "vocab": [
+      {
+        "word": "boarding pass",
+        "pos": "noun",
+        "ipa": "/ˈbɔːrdɪŋ pæs/",
+        "meaningEn": "The ticket allowing you to enter your airplane",
+        "glossId": "kartu naik pesawat",
+        "example": "Please keep your passport and boarding pass ready at the gate."
+      },
+      {
+        "word": "check-in",
+        "pos": "noun",
+        "ipa": "/ˈtʃɛk ɪn/",
+        "meaningEn": "The process of registering at an airport or hotel",
+        "glossId": "pendaftaran masuk",
+        "example": "Hotel check-in starts at two, but they can store my bag."
+      },
+      {
+        "word": "lozenge",
+        "pos": "noun",
+        "ipa": "/ˈlɑːzəndʒ/",
+        "meaningEn": "A small medicated candy that soothes a sore throat",
+        "glossId": "permen pelega tenggorokan",
+        "example": "The clinic nurse recommended honey lozenges and warm tea."
+      },
+      {
+        "word": "specialty",
+        "pos": "noun",
+        "ipa": "/ˈspɛʃəlti/",
+        "meaningEn": "A signature local dish a restaurant is famous for",
+        "glossId": "hidangan khas",
+        "example": "Could you recommend tonight's seafood specialty?"
+      },
+      {
+        "word": "gift wrap",
+        "pos": "verb",
+        "ipa": "/ɡɪft ræp/",
+        "meaningEn": "To cover a purchased item neatly in decorative paper",
+        "glossId": "membungkus kado",
+        "example": "Could you gift wrap these two scarves for my sister?"
+      },
+      {
+        "word": "itinerary",
+        "pos": "noun",
+        "ipa": "/aɪˈtɪnəreri/",
+        "meaningEn": "A planned schedule of places to visit during a trip",
+        "glossId": "rencana perjalanan",
+        "example": "My weekend itinerary includes a museum, a market, and a harbor walk."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s165-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are at the airport gate for your solo weekend trip to Penang. The gate agent scans your phone and offers a seat upgrade choice.",
+      "npcLine": "Welcome aboard! Your boarding pass is ready—would you prefer a window seat or an aisle seat?",
+      "prompt": "Politely choose a window seat because you enjoy watching the landing.",
+      "targetSentence": "I prefer a window seat because I love watching the coast when we land.",
+      "options": [
+        "Give me a window seat right now—I don't like sitting in the aisle.",
+        "I prefer a window seat because I love watching the coast when we land.",
+        "I prefer a window seat, but I love watching the coast when we land.",
+        "I'd rather take an aisle seat so I can stretch my legs during the flight."
+      ],
+      "correctOption": "I prefer a window seat because I love watching the coast when we land.",
+      "explanation": "States your preference clearly and adds a natural personal reason with \"because\"."
+    },
+    {
+      "id": "s165-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "You reach your boutique hotel at 11:30 AM, two hours before standard check-in starts.",
+      "npcLine": "Good morning! Your room will be ready at two o'clock. How can we help while you wait?",
+      "prompt": "Ask politely if you can leave your suitcase at the desk and explore the neighborhood.",
+      "targetSentence": "Could I leave my suitcase here so I can walk around and grab lunch?",
+      "options": [
+        "Hold my suitcase behind the desk right now—I'm going out for lunch.",
+        "Thanks, I'll just wait right here in the lobby until my room is ready.",
+        "Could I leaving my suitcase here so I can walking around for lunch?",
+        "Could I leave my suitcase here so I can walk around and grab lunch?"
+      ],
+      "correctOption": "Could I leave my suitcase here so I can walk around and grab lunch?",
+      "explanation": "Polite request (\"Could I...?\") linked to your plan with \"so\"."
+    },
+    {
+      "id": "s165-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "After a breezy harbor walk, your throat feels scratchy, so you stop by a neighborhood walk-in clinic pharmacy.",
+      "npcLine": "Hello! What symptoms are bothering you today?",
+      "prompt": "Explain that your throat feels sore from the dry flight air and ask for something soothing.",
+      "targetSentence": "My throat feels sore because the flight was dry, so could you recommend some lozenges?",
+      "options": [
+        "My throat feels sore because the flight was dry, so could you recommend some lozenges?",
+        "I'm feeling fine today—I just wanted to pick up some sunscreen for the harbor.",
+        "Give me some throat lozenges right now—my throat hurts from the flight.",
+        "My throat feel sore because the flight were dry, so could you recommending lozenges?"
+      ],
+      "correctOption": "My throat feels sore because the flight was dry, so could you recommend some lozenges?",
+      "explanation": "Combines a clear symptom, cause (\"because\"), and polite request (\"so could you...\")."
+    },
+    {
+      "id": "s165-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Feeling much better by evening, you sit down at a lively local bistro for dinner.",
+      "npcLine": "Good evening! Have you decided what to order, or would you like to hear tonight's specialty?",
+      "prompt": "Ask about the house specialty and mention that you prefer mild spice.",
+      "targetSentence": "I'd love to hear the specialty, and I prefer mild spice because my throat is recovering.",
+      "options": [
+        "I'd love to hear the specialty, but I prefer mild spice so my throat is recovering.",
+        "I'd love to hear the specialty, and I prefer mild spice because my throat is recovering.",
+        "I've already decided—I'll just have a simple vegetable soup and warm water.",
+        "Just bring me the house specialty right away, and make it extra spicy."
+      ],
+      "correctOption": "I'd love to hear the specialty, and I prefer mild spice because my throat is recovering.",
+      "explanation": "Smoothly combines polite ordering with a personal dietary preference."
+    },
+    {
+      "id": "s165-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "On Sunday afternoon, you visit a craft market to pick up small gifts for your family before heading to the airport.",
+      "npcLine": "Those hand-painted ceramic mugs are very popular! Are they gifts?",
+      "prompt": "Confirm they are for your parents and ask if the shop can wrap them safely for your flight.",
+      "targetSentence": "Yes, they're for my parents—could you wrap them safely because I'm flying tonight?",
+      "options": [
+        "Yes, wrap these mugs carefully right now because my flight leaves tonight.",
+        "Yes, they're for my parents—could you wrap it safely because I flying tonight?",
+        "No, they're just for my own apartment, so a regular paper bag is fine.",
+        "Yes, they're for my parents—could you wrap them safely because I'm flying tonight?"
+      ],
+      "correctOption": "Yes, they're for my parents—could you wrap them safely because I'm flying tonight?",
+      "explanation": "Uses \"them\" for plural mugs and gives a practical reason with \"because\"."
+    },
+    {
+      "id": "s165-turn06",
+      "type": "speak_phrase",
+      "prompt": "Share a quick voice reflection on your solo weekend trip as you board your flight home.",
+      "targetSentence": "Traveling solo felt a bit nervous at first, but I handled every stop and loved it!",
+      "phoneticTip": "Stress \"nervous\", \"handled\", and \"loved it\" with warm pride.",
+      "explanation": "Celebrates completing Unit 2 with natural A2+ fluency."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s165-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 164,
+      "prompt": "[Review from Stage 164] Complete: \"I enjoy ___ local markets because I meet friendly makers.\"",
+      "targetSentence": "I enjoy visiting local markets because I meet friendly makers.",
+      "options": [
+        "visited",
+        "visit",
+        "visiting",
+        "to visit"
+      ],
+      "correctOption": "visiting",
+      "explanation": "Always follow \"enjoy\" with a verb-ing form."
+    },
+    {
+      "id": "s165-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 161,
+      "prompt": "[Review from Stage 161] Complete: \"I have ___ of time before boarding, so let's get coffee.\"",
+      "targetSentence": "I have plenty of time before boarding, so let's get coffee.",
+      "options": [
+        "several",
+        "plenty",
+        "few",
+        "many"
+      ],
+      "correctOption": "plenty",
+      "explanation": "\"Plenty of\" works naturally with uncountable \"time\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

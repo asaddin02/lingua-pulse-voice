@@ -1,0 +1,318 @@
+{
+  "stageId": 204,
+  "stageNumber": 204,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Writing a Crisp Follow-Up Email",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Formal vs. semi-formal register",
+  "vocabTheme": "Thank you, takeaways, next steps",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Formal vs. semi-formal register",
+    "grammarSummary": "Send a concise interview follow-up within 24 hours: thank the interviewer by name, reference one specific takeaway from the conversation, and close warmly with next steps using formal or semi-formal register (avoiding slang).",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Thank you for your time today—I would love to contribute to your upcoming redesign.",
+      "If any additional work samples would be helpful, please let me know.",
+      "Could you tell me if you need references before the final review?"
+    ],
+    "indonesianNote": "Pilih tingkat kebahasaan yang sesuai: gunakan gaya semi-formal yang hangat untuk startup (\"Hi Elena, Thanks again for...\") dan gaya formal untuk korporasi atau panel senior (\"Dear Ms. Tan, Thank you for taking the time...\").",
+    "vocab": [
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaningEn": "A key insight or point remembered from a meeting",
+        "glossId": "poin penting",
+        "example": "My biggest takeaway was how closely design and support collaborate."
+      },
+      {
+        "word": "register",
+        "pos": "noun",
+        "ipa": "/ˈrɛdʒɪstər/",
+        "meaningEn": "The level of formality used in speaking or writing",
+        "glossId": "tingkat kebahasaan",
+        "example": "Match your email register to how the hiring manager writes."
+      },
+      {
+        "word": "follow-up",
+        "pos": "noun",
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "meaningEn": "A message sent after a meeting to confirm next steps",
+        "glossId": "pesan tindak lanjut",
+        "example": "Sending a crisp follow-up email shows strong professional habits."
+      },
+      {
+        "word": "appreciate",
+        "pos": "verb",
+        "ipa": "/əˈpriːʃieɪt/",
+        "meaningEn": "To feel and express warm gratitude for someone's effort",
+        "glossId": "menghargai",
+        "example": "I truly appreciate your candid overview of the team roadmap."
+      },
+      {
+        "word": "attached",
+        "pos": "adjective",
+        "ipa": "/əˈtætʃt/",
+        "meaningEn": "Included as a file inside an email message",
+        "glossId": "terlampir",
+        "example": "Please find the updated case study attached for your review."
+      },
+      {
+        "word": "regards",
+        "pos": "noun",
+        "ipa": "/rɪˈɡɑːrdz/",
+        "meaningEn": "A polite closing word expressing warm respect in emails",
+        "glossId": "salam hormat",
+        "example": "Close a semi-formal interview note with \"Warm regards\"."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s204-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to write a polite follow-up offer.",
+      "targetSentence": "If you need extra samples, I would gladly send them.",
+      "wordTiles": [
+        "if",
+        "you",
+        "need",
+        "extra",
+        "samples",
+        "i",
+        "would",
+        "gladly",
+        "send",
+        "them",
+        "sending",
+        "needs"
+      ],
+      "hint": "Keep \"would gladly send\" together in the main clause.",
+      "explanation": "A helpful conditional offer closes a follow-up email on a proactive note."
+    },
+    {
+      "id": "s204-ex02",
+      "type": "word_bank",
+      "prompt": "Build a crisp sentence expressing enthusiasm for the role.",
+      "targetSentence": "I would be thrilled to support your onboarding goals.",
+      "wordTiles": [
+        "i",
+        "would",
+        "be",
+        "thrilled",
+        "to",
+        "support",
+        "your",
+        "onboarding",
+        "goals",
+        "supporting",
+        "was"
+      ],
+      "hint": "Pair \"would be thrilled\" with \"to support\".",
+      "explanation": "Semi-formal yet warm phrasing reinforces interest after the interview."
+    },
+    {
+      "id": "s204-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask politely about next steps.",
+      "targetSentence": "Could you tell me when the team expects to decide?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "when",
+        "the",
+        "team",
+        "expects",
+        "to",
+        "decide",
+        "does",
+        "expect"
+      ],
+      "hint": "No \"does\" is needed inside the indirect question.",
+      "explanation": "Polite indirect phrasing checks on the hiring timeline without sounding impatient."
+    },
+    {
+      "id": "s204-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the best formal closing line: \"___ any further details help your review, please feel free to reach out.\"",
+      "targetSentence": "If any further details help your review, please feel free to reach out.",
+      "options": [
+        "Because",
+        "Although",
+        "If",
+        "Unless"
+      ],
+      "correctOption": "If",
+      "explanation": "\"If any further details help...\" is a standard, courteous closing line."
+    },
+    {
+      "id": "s204-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the semi-formal thank-you note: \"I really ___ your thoughtful insights about our next steps.\"",
+      "targetSentence": "I really appreciate your thoughtful insights about our next steps.",
+      "options": [
+        "am appreciate",
+        "appreciated to",
+        "appreciating",
+        "appreciate"
+      ],
+      "correctOption": "appreciate",
+      "explanation": "Use present simple \"I really appreciate\" directly followed by the noun phrase."
+    },
+    {
+      "id": "s204-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the overly casual register for a follow-up email.",
+      "flawedSentence": "Hey dude, if you got updates, hit me up whenever.",
+      "targetSentence": "Hi Elena, if there are any updates on next steps, I would appreciate hearing from you.",
+      "options": [
+        "Hi Elena, if there are any updates on next steps, I would appreciate hearing from you.",
+        "Dear Elena, if you have updates, text my phone tonight.",
+        "Yo Elena, I am waiting for updates, reply asap please.",
+        "Hey Elena, tell me right away if I got the job or not."
+      ],
+      "correctOption": "Hi Elena, if there are any updates on next steps, I would appreciate hearing from you.",
+      "explanation": "Semi-formal register stays friendly while keeping respectful business tone."
+    },
+    {
+      "id": "s204-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact follow-up sentence.",
+      "targetSentence": "I would love to share the attached outline before Friday.",
+      "hint": "Listen for \"the attached outline\".",
+      "explanation": "Clear follow-up promise referencing an attached file."
+    },
+    {
+      "id": "s204-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this polished email takeaway aloud to check its rhythm and clarity.",
+      "targetSentence": "Thank you again for our conversation—hearing about your roadmap confirmed how excited I would be to join.",
+      "phoneticTip": "Pause gently at the dash and stress \"roadmap\" and \"excited\".",
+      "explanation": "Reading emails aloud helps you spot stiff or wordy phrasing before hitting send."
+    },
+    {
+      "id": "s204-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika Anda memerlukan contoh karya tambahan, saya akan senang mengirimkannya.",
+      "prompt": "Translate into English: \"Jika Anda memerlukan contoh karya tambahan, saya akan senang mengirimkannya.\"",
+      "targetSentence": "If you need additional work samples, I would be happy to send them.",
+      "options": [
+        "Could you send me additional work samples right now?",
+        "Because you need work samples, I am refusing to send them.",
+        "If you need additional work samples, I would be happy to send them.",
+        "If you needed additional work samples, I send them yesterday."
+      ],
+      "correctOption": "If you need additional work samples, I would be happy to send them.",
+      "explanation": "Gunakan \"If you need..., I would be happy to...\" untuk penawaran sopan di email tindak lanjut."
+    },
+    {
+      "id": "s204-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"My favorite takeaway from our chat was your focus on mentorship.\"",
+      "targetSentence": "Poin penting favorit saya dari obrolan kita adalah fokus Anda pada bimbingan kerja.",
+      "options": [
+        "Salam hormat saya sampaikan kepada seluruh pemangku kepentingan perusahaan.",
+        "Poin penting favorit saya dari obrolan kita adalah fokus Anda pada bimbingan kerja.",
+        "Jadwal orientasi kerja karyawan baru akan dimulai pada hari Senin.",
+        "Lampiran dokumen terbaru saya berisi rincian biaya perjalanan minggu lalu."
+      ],
+      "correctOption": "Poin penting favorit saya dari obrolan kita adalah fokus Anda pada bimbingan kerja.",
+      "explanation": "\"My favorite takeaway from our chat\" diterjemahkan menjadi \"Poin penting favorit saya dari obrolan kita\"."
+    },
+    {
+      "id": "s204-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each follow-up email term with its Indonesian meaning.",
+      "targetSentence": "Matched four follow-up email terms.",
+      "pairs": [
+        {
+          "left": "takeaway",
+          "right": "poin penting"
+        },
+        {
+          "left": "follow-up",
+          "right": "pesan tindak lanjut"
+        },
+        {
+          "left": "attached",
+          "right": "terlampir"
+        },
+        {
+          "left": "regards",
+          "right": "salam hormat"
+        }
+      ],
+      "explanation": "Key B1 vocabulary for crisp post-interview emails."
+    },
+    {
+      "id": "s204-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this peer email review into natural order.",
+      "targetSentence": "Lani: Could you check if my follow-up email sounds too stiff? Reza: The opening is great, though I would trim the middle paragraph to one clear takeaway. Lani: Good call—shortening it makes the next steps stand out much better.",
+      "dialogueLines": [
+        {
+          "speaker": "Lani",
+          "text": "Good call—shortening it makes the next steps stand out much better."
+        },
+        {
+          "speaker": "Reza",
+          "text": "The opening is great, though I would trim the middle paragraph to one clear takeaway."
+        },
+        {
+          "speaker": "Lani",
+          "text": "Could you check if my follow-up email sounds too stiff?"
+        }
+      ],
+      "correctOrder": [
+        "Lani: Could you check if my follow-up email sounds too stiff?",
+        "Reza: The opening is great, though I would trim the middle paragraph to one clear takeaway.",
+        "Lani: Good call—shortening it makes the next steps stand out much better."
+      ],
+      "explanation": "Request for register feedback -> concrete edit suggestion -> agreement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s204-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 202,
+      "prompt": "[Review from Stage 202] Complete: \"What ___ success look like during my first ninety days?\"",
+      "targetSentence": "What would success look like during my first ninety days?",
+      "options": [
+        "is",
+        "would",
+        "has",
+        "did"
+      ],
+      "correctOption": "would",
+      "explanation": "Reviews Stage 202 polite probing question with \"would\"."
+    },
+    {
+      "id": "s204-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 199,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya mengirim ringkasan ini agar tim Anda bisa meninjau langkah berikutnya.",
+      "prompt": "[Review from Stage 199] Translate: \"Saya mengirim ringkasan ini agar tim Anda bisa meninjau langkah berikutnya.\"",
+      "targetSentence": "I sent this summary so that your team can review the next steps.",
+      "options": [
+        "I sent this summary so that your team can review the next steps.",
+        "I sent this summary although your team can review next steps.",
+        "I sent this summary in order to your team reviewing next steps.",
+        "I sent this summary because to review next steps."
+      ],
+      "correctOption": "I sent this summary so that your team can review the next steps.",
+      "explanation": "Reviews Stage 199 purpose clause \"so that + subject + can\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

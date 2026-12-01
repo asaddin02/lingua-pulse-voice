@@ -1,0 +1,310 @@
+{
+  "stageId": 127,
+  "stageNumber": 127,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Describing Personalities & Quirks",
+  "focusTag": "adjective_noun_order",
+  "grammarFocus": "Adjectives with -ed vs. -ing (bored/boring)",
+  "vocabTheme": "Outgoing, reliable, creative, patient",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Adjectives with -ed vs. -ing (bored/boring)",
+    "grammarSummary": "Use -ed adjectives (bored, excited, relaxed) for how a person feels, and -ing adjectives (boring, exciting, relaxing) for the person or thing that causes the feeling.",
+    "grammarFormula": "(Article) + Adjective(s) + Noun / Subject + be + Adjective",
+    "grammarExamples": [
+      "Our creative mentor tells really interesting stories during breaks.",
+      "I felt tired after the long train ride, yet my friend stayed energetic.",
+      "She is a patient teacher, so beginners never feel confused in her class."
+    ],
+    "indonesianNote": "Akhiran -ed menjelaskan perasaan seseorang (I am bored = saya merasa bosan), sedangkan akhiran -ing menjelaskan sifat hal atau orang yang menyebabkan perasaan itu (The movie is boring = filmnya membosankan).",
+    "vocab": [
+      {
+        "word": "outgoing",
+        "pos": "adjective",
+        "ipa": "/ˈaʊtɡoʊɪŋ/",
+        "meaningEn": "Friendly, confident, and happy to talk with new people",
+        "glossId": "supel",
+        "example": "My outgoing roommate made five new friends on day one."
+      },
+      {
+        "word": "reliable",
+        "pos": "adjective",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "meaningEn": "Always keeping promises and doing tasks on time",
+        "glossId": "dapat diandalkan",
+        "example": "Budi is a reliable partner who never misses a deadline."
+      },
+      {
+        "word": "creative",
+        "pos": "adjective",
+        "ipa": "/kriˈeɪtɪv/",
+        "meaningEn": "Full of fresh, original ideas and imagination",
+        "glossId": "kreatif",
+        "example": "Her creative ideas turned a plain poster into something memorable."
+      },
+      {
+        "word": "patient",
+        "pos": "adjective",
+        "ipa": "/ˈpeɪʃənt/",
+        "meaningEn": "Able to stay calm while waiting or teaching others",
+        "glossId": "sabar",
+        "example": "A patient coach helps nervous learners feel comfortable."
+      },
+      {
+        "word": "amusing",
+        "pos": "adjective",
+        "ipa": "/əˈmjuːzɪŋ/",
+        "meaningEn": "Funny and entertaining to listen to or watch",
+        "glossId": "menghibur",
+        "example": "He shared an amusing story about his first cooking disaster."
+      },
+      {
+        "word": "relaxed",
+        "pos": "adjective",
+        "ipa": "/rɪˈlækst/",
+        "meaningEn": "Feeling calm and free from stress or worry",
+        "glossId": "tenang",
+        "example": "Everyone felt relaxed around our warm and friendly host."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s127-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a calm, supportive colleague.",
+      "targetSentence": "Dina is a patient and reliable colleague.",
+      "wordTiles": [
+        "dina",
+        "is",
+        "a",
+        "patient",
+        "and",
+        "reliable",
+        "colleague",
+        "are",
+        "bored"
+      ],
+      "hint": "Place the adjectives before \"colleague\".",
+      "explanation": "Adjectives come before the noun they describe: \"a patient and reliable colleague\"."
+    },
+    {
+      "id": "s127-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence using an -ing adjective for an entertaining friend.",
+      "targetSentence": "Our funny neighbor tells amazing travel stories.",
+      "wordTiles": [
+        "our",
+        "funny",
+        "neighbor",
+        "tells",
+        "amazing",
+        "travel",
+        "stories",
+        "amazed",
+        "tell"
+      ],
+      "hint": "Use \"amazing\" because the stories cause amazement.",
+      "explanation": "\"Amazing\" describes the stories; \"amazed\" would describe a person's feeling."
+    },
+    {
+      "id": "s127-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to show how a friendly host makes guests feel.",
+      "targetSentence": "Her warm smile made every nervous guest feel relaxed.",
+      "wordTiles": [
+        "her",
+        "warm",
+        "smile",
+        "made",
+        "every",
+        "nervous",
+        "guest",
+        "feel",
+        "relaxed",
+        "relaxing",
+        "makes"
+      ],
+      "hint": "Use \"relaxed\" for how the guests felt.",
+      "explanation": "Use -ed (\"relaxed\") to describe a person's emotional state."
+    },
+    {
+      "id": "s127-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I was really ___ during that long, quiet lecture.\"",
+      "targetSentence": "I was really bored during that long, quiet lecture.",
+      "options": [
+        "boring",
+        "bores",
+        "bored",
+        "bore"
+      ],
+      "correctOption": "bored",
+      "explanation": "Use \"bored\" to describe your own feeling."
+    },
+    {
+      "id": "s127-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Our smart teammate always pitches ___ new ideas.\"",
+      "targetSentence": "Our smart teammate always pitches exciting new ideas.",
+      "options": [
+        "excited",
+        "excite",
+        "excites",
+        "exciting"
+      ],
+      "correctOption": "exciting",
+      "explanation": "Use \"exciting\" because the ideas create excitement."
+    },
+    {
+      "id": "s127-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the -ed / -ing adjective error.",
+      "flawedSentence": "My friendly cousin is always surprising when we plan a party.",
+      "targetSentence": "My friendly cousin is always surprised when we plan a party.",
+      "options": [
+        "My friendly cousin are always surprised when we plan a party.",
+        "My friendly cousin is always surprised when we plan a party.",
+        "My friendly cousin is always surprise when we plan a party.",
+        "My friendly cousin always surprising when we plan a party."
+      ],
+      "correctOption": "My friendly cousin is always surprised when we plan a party.",
+      "explanation": "Your cousin experiences the feeling of surprise, so use \"surprised\"."
+    },
+    {
+      "id": "s127-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the personality description.",
+      "targetSentence": "Our helpful guide stayed patient even in heavy traffic.",
+      "hint": "Listen for \"helpful\", \"patient\", and \"heavy\".",
+      "explanation": "Describes calm character traits in a stressful moment."
+    },
+    {
+      "id": "s127-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this compliment aloud with genuine warmth.",
+      "targetSentence": "You are such a kind, creative friend to work with.",
+      "phoneticTip": "Stress \"kind\" and \"cre-A-tive\" clearly.",
+      "explanation": "Stacking two positive adjectives before \"friend\" sounds natural and appreciative."
+    },
+    {
+      "id": "s127-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia sangat sabar dan suka membantu rekan baru.",
+      "prompt": "Translate into English: \"Dia sangat sabar dan suka membantu rekan baru.\"",
+      "targetSentence": "She is very patient and helpful with new colleagues.",
+      "options": [
+        "She is very patient and helpful with new colleagues.",
+        "She is very bored and tired with new colleagues.",
+        "He is quiet and shy around old friends.",
+        "She is always late for meetings with new colleagues."
+      ],
+      "correctOption": "She is very patient and helpful with new colleagues.",
+      "explanation": "\"Sabar\" = patient; \"suka membantu\" = helpful."
+    },
+    {
+      "id": "s127-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The workshop was inspiring, so everyone left feeling energized.\"",
+      "targetSentence": "Lokakarya itu menginspirasi, sehingga semua orang pulang dengan bersemangat.",
+      "options": [
+        "Peserta lokakarya merasa bingung karena materinya terlalu panjang.",
+        "Lokakarya itu menginspirasi, sehingga semua orang pulang dengan bersemangat.",
+        "Semua orang datang terlambat ke lokakarya kreatif tersebut.",
+        "Lokakarya itu membosankan, sehingga semua orang pulang lebih awal."
+      ],
+      "correctOption": "Lokakarya itu menginspirasi, sehingga semua orang pulang dengan bersemangat.",
+      "explanation": "\"Inspiring\" (menginspirasi) menggambarkan acara, sedangkan \"energized\" (bersemangat) menggambarkan perasaan peserta."
+    },
+    {
+      "id": "s127-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each personality adjective with its Indonesian meaning.",
+      "targetSentence": "Matched four personality adjectives.",
+      "pairs": [
+        {
+          "left": "outgoing",
+          "right": "supel"
+        },
+        {
+          "left": "reliable",
+          "right": "dapat diandalkan"
+        },
+        {
+          "left": "creative",
+          "right": "kreatif"
+        },
+        {
+          "left": "patient",
+          "right": "sabar"
+        }
+      ],
+      "explanation": "Key A2+ adjectives for describing friends and coworkers."
+    },
+    {
+      "id": "s127-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this chat about a new team member.",
+      "targetSentence": "Tari: What is the new designer like? Ari: He is really outgoing and full of creative ideas. Tari: Great, I am excited to work with him next week!",
+      "dialogueLines": [
+        {
+          "speaker": "Ari",
+          "text": "He is really outgoing and full of creative ideas."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Great, I am excited to work with him next week!"
+        },
+        {
+          "speaker": "Tari",
+          "text": "What is the new designer like?"
+        }
+      ],
+      "correctOrder": [
+        "Tari: What is the new designer like?",
+        "Ari: He is really outgoing and full of creative ideas.",
+        "Tari: Great, I am excited to work with him next week!"
+      ],
+      "explanation": "Ask about personality -> share traits -> react with an -ed feeling adjective."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s127-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 126,
+      "prompt": "[Review from Stage 126] Choose the right verb: \"What ___ your new boss look like?\"",
+      "targetSentence": "What does your new boss look like?",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "does"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews \"What does ... look like?\" for physical appearance."
+    },
+    {
+      "id": "s127-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 124,
+      "prompt": "[Review from Stage 124] Complete the scheduled plan: \"We ___ meeting the creative team at noon.\"",
+      "targetSentence": "We are meeting the creative team at noon.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "am"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews present continuous for confirmed plans."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,323 @@
+{
+  "stageId": 269,
+  "stageNumber": 269,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Handling Skeptical Stakeholder Pushback",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Concessive clauses (even though, granted that)",
+  "vocabTheme": "Risk mitigation, proof points, buy-in",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Concessive clauses (even though, granted that)",
+    "grammarSummary": "Skeptical stakeholders soften when they hear you validate their objection accurately before presenting proof points. Pair concessive clauses (\"Even though...\", \"Granted that...\", \"Despite + -ing\") with \"What matters most is...\" and \"We might want to...\" to earn executive buy-in.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Granted that the migration carries upfront cost, our pilot data proves a four-month payback.",
+      "Despite initial skepticism from finance, our proof points earned full buy-in for Q3.",
+      "We might want to run a two-week regional pilot to validate risk mitigation before scaling."
+    ],
+    "indonesianNote": "Saat menghadapi pemangku kepentingan yang skeptis, akui dulu kekhawatiran mereka secara akurat (\"Granted that...\", \"Even though...\"), lalu sajikan data pembuktian (proof points) dan opsi uji coba kecil agar mereka merasa aman memberi persetujuan (buy-in).",
+    "vocab": [
+      {
+        "word": "buy-in",
+        "pos": "noun",
+        "ipa": "/ˈbaɪɪn/",
+        "meaningEn": "Active agreement and support from stakeholders for a plan",
+        "glossId": "dukungan dan persetujuan penuh",
+        "example": "Early pilot metrics helped us win executive buy-in in one meeting."
+      },
+      {
+        "word": "proof point",
+        "pos": "noun",
+        "ipa": "/pruːf pɔɪnt/",
+        "meaningEn": "Concrete data or customer evidence supporting a business claim",
+        "glossId": "bukti data pendukung",
+        "example": "A twenty-percent drop in churn became our strongest proof point."
+      },
+      {
+        "word": "skeptical",
+        "pos": "adjective",
+        "ipa": "/ˈskɛptɪkəl/",
+        "meaningEn": "Doubtful and requiring solid evidence before agreeing",
+        "glossId": "ragu dan kritis",
+        "example": "Legal stayed skeptical until we walked through our encryption audit."
+      },
+      {
+        "word": "pilot",
+        "pos": "noun",
+        "ipa": "/ˈpaɪlət/",
+        "meaningEn": "A small, low-risk trial run before a company-wide rollout",
+        "glossId": "uji coba terbatas",
+        "example": "Running a two-week pilot in Singapore de-risked the pricing change."
+      },
+      {
+        "word": "risk mitigation",
+        "pos": "noun",
+        "ipa": "/rɪsk ˌmɪtɪˈɡeɪʃən/",
+        "meaningEn": "Concrete safeguards planned in advance to limit potential downsides",
+        "glossId": "langkah pengendalian risiko",
+        "example": "Our proposal opened with a clear risk mitigation plan for billing."
+      },
+      {
+        "word": "concede",
+        "pos": "verb",
+        "ipa": "/kənˈsiːd/",
+        "meaningEn": "To acknowledge that part of an opposing argument is valid",
+        "glossId": "mengakui kebenaran sebagian",
+        "example": "Conceding the onboarding effort first made finance more receptive."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s269-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to win over a skeptical stakeholder with a low-risk pilot.",
+      "targetSentence": "We might want to run a regional pilot to build executive buy in.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "run",
+        "a",
+        "regional",
+        "pilot",
+        "to",
+        "build",
+        "executive",
+        "buy",
+        "in",
+        "running",
+        "must"
+      ],
+      "hint": "Use \"We might want to run\" and end with \"buy in\".",
+      "explanation": "Proposing a bounded pilot lowers perceived risk for skeptical leaders."
+    },
+    {
+      "id": "s269-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that grounds your pitch in verifiable evidence.",
+      "targetSentence": "What matters most is sharing concrete proof points before asking for sign off.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "sharing",
+        "concrete",
+        "proof",
+        "points",
+        "before",
+        "asking",
+        "for",
+        "sign",
+        "off",
+        "shared",
+        "that"
+      ],
+      "hint": "Start with \"What matters most is sharing\".",
+      "explanation": "Evidence-first framing answers skepticism before it hardens into refusal."
+    },
+    {
+      "id": "s269-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to concede upfront cost while showing payback.",
+      "targetSentence": "Despite costing more upfront, this platform cuts annual support tickets.",
+      "wordTiles": [
+        "despite",
+        "costing",
+        "more",
+        "upfront",
+        "this",
+        "platform",
+        "cuts",
+        "annual",
+        "support",
+        "tickets",
+        "costed",
+        "although"
+      ],
+      "hint": "Begin with \"Despite costing more upfront\".",
+      "explanation": "Conceding the obvious objection up front builds credibility immediately."
+    },
+    {
+      "id": "s269-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the concessive response: \"___ that switching vendors takes effort, our risk mitigation plan keeps uptime intact.\"",
+      "targetSentence": "Granted that switching vendors takes effort, our risk mitigation plan keeps uptime intact.",
+      "options": [
+        "Granted",
+        "In spite",
+        "Whereas",
+        "Despite"
+      ],
+      "correctOption": "Granted",
+      "explanation": "\"Granted that + clause\" is a crisp B2/C1 concessive marker for acknowledging a valid objection."
+    },
+    {
+      "id": "s269-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right deduction: \"Past vendor delays ___ made finance understandably skeptical of new timelines.\"",
+      "targetSentence": "Past vendor delays must have made finance understandably skeptical of new timelines.",
+      "options": [
+        "could had",
+        "might making",
+        "must have",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "Showing empathy for why a stakeholder is skeptical lowers defensiveness."
+    },
+    {
+      "id": "s269-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the concessive connector error.",
+      "flawedSentence": "In spite of the VP sounded skeptical, our pilot data won buy-in.",
+      "targetSentence": "Even though the VP sounded skeptical, our pilot data won buy-in.",
+      "options": [
+        "In spite of the VP sounding skeptical, our pilot data winning buy-in.",
+        "Despite the VP sounded skeptical, our pilot data won buy-in.",
+        "Granted of the VP sounded skeptical, our pilot data won buy-in.",
+        "Even though the VP sounded skeptical, our pilot data won buy-in."
+      ],
+      "correctOption": "Even though the VP sounded skeptical, our pilot data won buy-in.",
+      "explanation": "\"Even though\" introduces a full subject-verb clause (\"the VP sounded skeptical\"), whereas \"in spite of\" requires a noun or gerund."
+    },
+    {
+      "id": "s269-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this calm, evidence-backed response to pushback.",
+      "targetSentence": "Even though enterprise migrations carry risk, our two-week pilot gives us solid proof points.",
+      "hint": "Listen for \"Even though\" and \"solid proof points\".",
+      "explanation": "Directly links a stakeholder's concern to your risk-reduction mechanism."
+    },
+    {
+      "id": "s269-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this composed executive response aloud with assured steadiness.",
+      "targetSentence": "In spite of tight Q3 budgets, automating onboarding could have saved forty support hours last month alone.",
+      "phoneticTip": "Stress \"tight Q3 budgets\" lightly, then land firmly on \"forty support hours\".",
+      "explanation": "Quantified proof points turn abstract proposals into concrete ROI."
+    },
+    {
+      "id": "s269-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun biaya awalnya lebih tinggi, uji coba terbatas ini memberi kita bukti data sebelum peluncuran penuh.",
+      "prompt": "Translate into English: \"Meskipun biaya awalnya lebih tinggi, uji coba terbatas ini memberi kita bukti data sebelum peluncuran penuh.\"",
+      "targetSentence": "Even though the upfront cost is higher, this pilot gives us proof points before a full rollout.",
+      "options": [
+        "Despite finishing the full rollout, our pilot has not been approved yet.",
+        "What matters most is skipping the pilot to increase upfront cost.",
+        "Even though the upfront cost is higher, this pilot gives us proof points before a full rollout.",
+        "Because the upfront cost is zero, we do not need any proof points at all."
+      ],
+      "correctOption": "Even though the upfront cost is higher, this pilot gives us proof points before a full rollout.",
+      "explanation": "\"Uji coba terbatas\" = \"pilot\", dan \"bukti data\" = \"proof points\"."
+    },
+    {
+      "id": "s269-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Granted that legal has valid concerns, our risk mitigation checklist addresses every audit item.\"",
+      "targetSentence": "Memang benar tim hukum memiliki kekhawatiran yang berdasar, tetapi daftar pengendalian risiko kami menjawab setiap poin audit.",
+      "options": [
+        "Memang benar tim hukum memiliki kekhawatiran yang berdasar, tetapi daftar pengendalian risiko kami menjawab setiap poin audit.",
+        "Tim hukum tidak memiliki kekhawatiran apa pun terhadap seluruh poin audit kami.",
+        "Daftar pengendalian risiko baru akan disusun setelah tim hukum menolak proyek ini.",
+        "Semua poin audit diabaikan agar tim hukum segera menyetujui proyek."
+      ],
+      "correctOption": "Memang benar tim hukum memiliki kekhawatiran yang berdasar, tetapi daftar pengendalian risiko kami menjawab setiap poin audit.",
+      "explanation": "\"Granted that...\" diterjemahkan alami sebagai \"Memang benar...\" untuk mengakui argumen lawan bicara."
+    },
+    {
+      "id": "s269-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each stakeholder-management term with its Indonesian meaning.",
+      "targetSentence": "Matched four stakeholder-pushback terms.",
+      "pairs": [
+        {
+          "left": "buy-in",
+          "right": "dukungan dan persetujuan penuh"
+        },
+        {
+          "left": "proof point",
+          "right": "bukti data pendukung"
+        },
+        {
+          "left": "skeptical",
+          "right": "ragu dan kritis"
+        },
+        {
+          "left": "risk mitigation",
+          "right": "langkah pengendalian risiko"
+        }
+      ],
+      "explanation": "Core vocabulary for persuading cautious decision-makers."
+    },
+    {
+      "id": "s269-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this executive pushback-handling exchange in logical order.",
+      "targetSentence": "David: I am skeptical about migrating our billing engine right before Q4 peak traffic. Lisa: Granted that timing is tight, we might want to run a five-percent canary pilot with instant rollback. David: That risk mitigation plan is much more reassuring—send me the pilot metrics next Friday.",
+      "dialogueLines": [
+        {
+          "speaker": "David",
+          "text": "That risk mitigation plan is much more reassuring—send me the pilot metrics next Friday."
+        },
+        {
+          "speaker": "David",
+          "text": "I am skeptical about migrating our billing engine right before Q4 peak traffic."
+        },
+        {
+          "speaker": "Lisa",
+          "text": "Granted that timing is tight, we might want to run a five-percent canary pilot with instant rollback."
+        }
+      ],
+      "correctOrder": [
+        "David: I am skeptical about migrating our billing engine right before Q4 peak traffic.",
+        "Lisa: Granted that timing is tight, we might want to run a five-percent canary pilot with instant rollback.",
+        "David: That risk mitigation plan is much more reassuring—send me the pilot metrics next Friday."
+      ],
+      "explanation": "Skeptical objection -> concessive validation + bounded pilot -> stakeholder buy-in."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s269-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 267,
+      "prompt": "[Review from Stage 267] Complete the realistic counter-offer: \"A full launch is not ___ by Friday, so let's ship the MVP.\"",
+      "targetSentence": "A full launch is not feasible by Friday, so let's ship the MVP.",
+      "options": [
+        "skeptical",
+        "feasible",
+        "candid",
+        "intermittent"
+      ],
+      "correctOption": "feasible",
+      "explanation": "Reviews Stage 267 timeline feasibility vocabulary."
+    },
+    {
+      "id": "s269-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 264,
+      "prompt": "[Review from Stage 264] Choose the steering phrase: \"Let's ___ the Q4 pricing debate until next week's sync.\"",
+      "targetSentence": "Let's table the Q4 pricing debate until next week's sync.",
+      "options": [
+        "unblock",
+        "merge",
+        "refactor",
+        "table"
+      ],
+      "correctOption": "table",
+      "explanation": "Reviews Stage 264 \"table\" for postponing secondary topics."
+    }
+  ],
+  "contentStatus": "authored"
+}

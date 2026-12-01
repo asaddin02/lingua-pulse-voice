@@ -1,0 +1,307 @@
+{
+  "stageId": 14,
+  "stageNumber": 14,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Describing Close Friends",
+  "focusTag": "adjective_noun_order",
+  "grammarFocus": "Adjective + noun word order",
+  "vocabTheme": "Kind, funny, tall, quiet, friendly",
+  "stageType": "lesson",
+  "contentStatus": "authored",
+  "tips": {
+    "grammarTitle": "Adjective + noun word order",
+    "grammarSummary": "In English, place describing words (adjectives) BEFORE the noun (a kind friend, a funny story), or after the verb \"to be\" (She is kind).",
+    "grammarFormula": "(Article) + Adjective(s) + Noun / Subject + be + Adjective",
+    "grammarExamples": [
+      "Rizal is a funny friend who makes everyone laugh.",
+      "She has a quiet voice and a warm smile.",
+      "My new neighbors are very friendly."
+    ],
+    "indonesianNote": "Urutan kata sifat dalam bahasa Inggris terbalik dari bahasa Indonesia: \"teman baik\" menjadi \"a kind friend\" (kata sifat dulu, baru kata benda), dan kata sifat tidak pernah ditambah -s untuk bentuk jamak.",
+    "vocab": [
+      {
+        "word": "kind",
+        "pos": "adjective",
+        "ipa": "/kaɪnd/",
+        "meaningEn": "Caring and helpful toward other people",
+        "glossId": "baik hati",
+        "example": "My grandmother is a very kind woman."
+      },
+      {
+        "word": "funny",
+        "pos": "adjective",
+        "ipa": "/ˈfʌni/",
+        "meaningEn": "Making people smile or laugh easily",
+        "glossId": "lucu",
+        "example": "Dani told a funny story at lunch."
+      },
+      {
+        "word": "tall",
+        "pos": "adjective",
+        "ipa": "/tɔːl/",
+        "meaningEn": "Having greater height than average",
+        "glossId": "tinggi",
+        "example": "That tall boy is my basketball partner."
+      },
+      {
+        "word": "quiet",
+        "pos": "adjective",
+        "ipa": "/ˈkwaɪət/",
+        "meaningEn": "Calm and speaking softly without much noise",
+        "glossId": "pendiam",
+        "example": "Nisa is a quiet student who reads a lot."
+      },
+      {
+        "word": "friendly",
+        "pos": "adjective",
+        "ipa": "/ˈfrɛndli/",
+        "meaningEn": "Warm and easy to talk to",
+        "glossId": "ramah",
+        "example": "Everyone at the new school is friendly."
+      },
+      {
+        "word": "helpful",
+        "pos": "adjective",
+        "ipa": "/ˈhɛlpfəl/",
+        "meaningEn": "Willing to assist when someone needs a hand",
+        "glossId": "suka menolong",
+        "example": "Thank you—you are a very helpful friend."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s14-ex01",
+      "type": "word_bank",
+      "prompt": "Put the adjective in the right English order.",
+      "targetSentence": "Sinta is a very kind friend.",
+      "wordTiles": [
+        "sinta",
+        "is",
+        "a",
+        "very",
+        "kind",
+        "friend",
+        "are",
+        "friends"
+      ],
+      "hint": "Adjective comes before \"friend\".",
+      "explanation": "English places \"kind\" before \"friend\"."
+    },
+    {
+      "id": "s14-ex02",
+      "type": "word_bank",
+      "prompt": "Arrange the words to describe a classmate.",
+      "targetSentence": "He is a tall and funny boy.",
+      "wordTiles": [
+        "he",
+        "is",
+        "a",
+        "tall",
+        "and",
+        "funny",
+        "boy",
+        "are",
+        "boys"
+      ],
+      "hint": "Connect two adjectives with \"and\".",
+      "explanation": "Two adjectives before a noun are joined with \"and\"."
+    },
+    {
+      "id": "s14-ex03",
+      "type": "word_bank",
+      "prompt": "Build a sentence with a plural noun and an adjective.",
+      "targetSentence": "We have two friendly neighbors upstairs.",
+      "wordTiles": [
+        "we",
+        "have",
+        "two",
+        "friendly",
+        "neighbors",
+        "upstairs",
+        "friendlies",
+        "is"
+      ],
+      "hint": "Adjectives never take -s.",
+      "explanation": "Adjectives stay singular even before plural nouns."
+    },
+    {
+      "id": "s14-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete: \"Lina is a ___ listener.\"",
+      "targetSentence": "Lina is a quiet listener.",
+      "options": [
+        "more quietly",
+        "quiets",
+        "quietly",
+        "quiet"
+      ],
+      "correctOption": "quiet",
+      "explanation": "Use the adjective \"quiet\" before the noun \"listener\"."
+    },
+    {
+      "id": "s14-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete: \"They are ___ classmates who share notes.\"",
+      "targetSentence": "They are helpful classmates who share notes.",
+      "options": [
+        "help",
+        "helps",
+        "helpful",
+        "helpfully"
+      ],
+      "correctOption": "helpful",
+      "explanation": "Use the adjective \"helpful\" to describe \"classmates\"."
+    },
+    {
+      "id": "s14-ex06",
+      "type": "error_spotter",
+      "prompt": "Fix the adjective placement error.",
+      "flawedSentence": "Budi is a friend funny from school.",
+      "targetSentence": "Budi is a funny friend from school.",
+      "options": [
+        "Budi are a funny friend from school.",
+        "Budi is funny a friend from school.",
+        "Budi is a friend funnies from school.",
+        "Budi is a funny friend from school."
+      ],
+      "correctOption": "Budi is a funny friend from school.",
+      "explanation": "Place \"funny\" directly before \"friend\"."
+    },
+    {
+      "id": "s14-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the description of a friend.",
+      "targetSentence": "My best friend is warm, patient, and very funny.",
+      "hint": "Listen for three adjectives.",
+      "explanation": "Adjectives can also appear in a list after \"is\"."
+    },
+    {
+      "id": "s14-ex08",
+      "type": "speak_phrase",
+      "prompt": "Describe a close friend aloud.",
+      "targetSentence": "She is a quiet person with a warm smile.",
+      "phoneticTip": "Stress \"QUI-et\" and \"warm\" gently.",
+      "explanation": "Natural description combining two adjective + noun pairs."
+    },
+    {
+      "id": "s14-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia adalah teman yang sangat ramah.",
+      "prompt": "Translate into English: \"Dia adalah teman yang sangat ramah.\"",
+      "targetSentence": "She is a very friendly friend.",
+      "options": [
+        "She is a very friendly friend.",
+        "She is a very tall teacher.",
+        "She are a very friendly friend.",
+        "She is a friend very friendly."
+      ],
+      "correctOption": "She is a very friendly friend.",
+      "explanation": "Adjective \"very friendly\" comes before the noun."
+    },
+    {
+      "id": "s14-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He is a tall, quiet student.\"",
+      "targetSentence": "Dia siswa yang tinggi dan pendiam.",
+      "options": [
+        "Mereka anak-anak yang baik hati.",
+        "Dia guru yang lucu dan ramah.",
+        "Dia siswa yang tinggi dan pendiam.",
+        "Dia tetangga baru yang suka menolong."
+      ],
+      "correctOption": "Dia siswa yang tinggi dan pendiam.",
+      "explanation": "\"Tall\" = tinggi; \"quiet\" = pendiam."
+    },
+    {
+      "id": "s14-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each describing word with its Indonesian meaning.",
+      "targetSentence": "Matched four personality adjectives.",
+      "pairs": [
+        {
+          "left": "kind",
+          "right": "baik hati"
+        },
+        {
+          "left": "funny",
+          "right": "lucu"
+        },
+        {
+          "left": "quiet",
+          "right": "pendiam"
+        },
+        {
+          "left": "friendly",
+          "right": "ramah"
+        }
+      ],
+      "explanation": "Everyday adjectives for describing friends."
+    },
+    {
+      "id": "s14-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this chat about a new friend.",
+      "targetSentence": "A: What is your new roommate like? B: He is a quiet, helpful guy from Jogja. A: Sounds like you got lucky!",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "Sounds like you got lucky!"
+        },
+        {
+          "speaker": "A",
+          "text": "What is your new roommate like?"
+        },
+        {
+          "speaker": "B",
+          "text": "He is a quiet, helpful guy from Jogja."
+        }
+      ],
+      "correctOrder": [
+        "A: What is your new roommate like?",
+        "B: He is a quiet, helpful guy from Jogja.",
+        "A: Sounds like you got lucky!"
+      ],
+      "explanation": "Ask about personality -> describe with adjectives -> respond warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s14-rev1",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Fix the possessive word order.",
+      "flawedSentence": "The uncle of Rina is a pilot.",
+      "targetSentence": "Rina's uncle is a pilot.",
+      "options": [
+        "Rina's is uncle a pilot.",
+        "Rina's uncle is a pilot.",
+        "Uncle Rina's is a pilot.",
+        "Rina uncle is a pilot."
+      ],
+      "correctOption": "Rina's uncle is a pilot.",
+      "explanation": "Reviews possessive 's from Stage 12."
+    },
+    {
+      "id": "s14-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Complete: \"Budi is here with ___ wife.\"",
+      "targetSentence": "Budi is here with his wife.",
+      "options": [
+        "him",
+        "he",
+        "her",
+        "his"
+      ],
+      "correctOption": "his",
+      "explanation": "Reviews possessive adjectives from Stage 11."
+    }
+  ]
+}

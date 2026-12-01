@@ -1,0 +1,198 @@
+{
+  "stageId": 155,
+  "stageNumber": 155,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Solving a Delivery Mix-Up by Phone",
+  "focusTag": "past_simple",
+  "grammarFocus": "Explaining order history & next steps",
+  "vocabTheme": "Order ID, address, replacement",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Explaining order history & next steps",
+    "grammarSummary": "When calling customer support about a missing or wrong parcel, state what happened clearly using past simple verbs (ordered, arrived, checked, opened) and ask calmly for a replacement or refund.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "I bought a desk lamp last week, but the wrong item arrived yesterday.",
+      "I checked the shipping label, and the street address wasn't mine.",
+      "Did you already send out the replacement package?"
+    ],
+    "indonesianNote": "Saat menelepon layanan pelanggan, jelaskan kronologi pesanan dengan past simple (bought, arrived, opened, checked) agar petugas segera memahami masalah dan mengirim barang pengganti.",
+    "vocab": [
+      {
+        "word": "parcel",
+        "pos": "noun",
+        "ipa": "/ˈpɑːrsəl/",
+        "meaningEn": "A wrapped box or package sent by courier",
+        "glossId": "paket",
+        "example": "A small brown parcel arrived at my gate yesterday."
+      },
+      {
+        "word": "order number",
+        "pos": "noun",
+        "ipa": "/ˈɔːrdər ˈnʌmbər/",
+        "meaningEn": "A unique code identifying your online purchase",
+        "glossId": "nomor pesanan",
+        "example": "Please keep your order number ready before calling support."
+      },
+      {
+        "word": "replacement",
+        "pos": "noun",
+        "ipa": "/rɪˈpleɪsmənt/",
+        "meaningEn": "A new item sent to exchange a wrong or broken one",
+        "glossId": "barang pengganti",
+        "example": "The store sent a free replacement within two days."
+      },
+      {
+        "word": "shipping label",
+        "pos": "noun",
+        "ipa": "/ˈʃɪpɪŋ ˈleɪbəl/",
+        "meaningEn": "The printed sticker showing the recipient's address",
+        "glossId": "label pengiriman",
+        "example": "I checked the shipping label and saw another customer's name."
+      },
+      {
+        "word": "courier",
+        "pos": "noun",
+        "ipa": "/ˈkʊriər/",
+        "meaningEn": "A person or company that delivers packages",
+        "glossId": "kurir",
+        "example": "The courier left the box with our building guard."
+      },
+      {
+        "word": "damaged",
+        "pos": "adjective",
+        "ipa": "/ˈdæmɪdʒd/",
+        "meaningEn": "Broken, dented, or harmed during transport",
+        "glossId": "rusak",
+        "example": "Luckily, the mug inside was not damaged at all."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s155-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You ordered a silver kettle online last Tuesday, but you just opened the box and found a black toaster instead. You call customer support.",
+      "npcLine": "Hello, HomeGoods Support! How can I help you today?",
+      "prompt": "Explain the delivery mix-up clearly and politely.",
+      "targetSentence": "Hi, I bought a kettle last week, but a toaster arrived yesterday.",
+      "options": [
+        "Hi, I buy a kettle last week, but a toaster arriving yesterday.",
+        "Hi, I bought a toaster last week, and it still hasn't arrived.",
+        "Hi, I bought a kettle last week, but a toaster arrived yesterday.",
+        "Your warehouse messed up my order—fix this right now."
+      ],
+      "correctOption": "Hi, I bought a kettle last week, but a toaster arrived yesterday.",
+      "explanation": "Use past simple \"bought\" and \"arrived\" to state the order mix-up clearly."
+    },
+    {
+      "id": "s155-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The support agent apologizes and asks for your order details to look up the shipment.",
+      "npcLine": "I'm so sorry about that mix-up! Could you share your order number and confirm the shipping label?",
+      "prompt": "Give the order ID and explain what you noticed on the box.",
+      "targetSentence": "My order ID is 4829, and I checked the shipping label—it had my address.",
+      "options": [
+        "I threw away the shipping box, so I don't have the order ID handy.",
+        "My order ID is 4829, and I checked the shipping label—it had my address.",
+        "My order ID is 4829, and the shipping label is having my address.",
+        "My order ID is 4829, and I didn't checked the shipping label yet."
+      ],
+      "correctOption": "My order ID is 4829, and I checked the shipping label—it had my address.",
+      "explanation": "Past simple \"checked\" and \"had\" give the agent exact facts."
+    },
+    {
+      "id": "s155-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent verifies the warehouse error and asks whether the toaster box was opened or damaged.",
+      "npcLine": "I see the warehouse packed the wrong item. Was the toaster damaged when you opened the parcel?",
+      "prompt": "Confirm that the item was fine and you closed the box carefully.",
+      "targetSentence": "No, it wasn't damaged, so I closed the box right away.",
+      "options": [
+        "No, it didn't damaged, so I close the box right away.",
+        "No, it weren't damaged, so I closing the box right away.",
+        "No, it wasn't damaged, so I closed the box right away.",
+        "Yes, the box was dented when the courier dropped it off."
+      ],
+      "correctOption": "No, it wasn't damaged, so I closed the box right away.",
+      "explanation": "Use singular negative \"wasn't\" with \"it\" and past simple \"closed\"."
+    },
+    {
+      "id": "s155-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent offers to send your silver kettle by express courier at no extra cost.",
+      "npcLine": "I can ship your silver kettle today and arrange a free pickup for the toaster. Does that work for you?",
+      "prompt": "Confirm the replacement and verify your apartment number.",
+      "targetSentence": "Yes, that works—please send the replacement to unit 4B, where the courier came.",
+      "options": [
+        "Yes, that works—please sent the replacement to unit 4B, where the courier come.",
+        "Yes, that works—please send the replacement to unit 4B, where the courier came.",
+        "Yes, that works—I'll drop the toaster off at your warehouse tomorrow morning.",
+        "No thanks, I'd rather just cancel the order and get a refund instead."
+      ],
+      "correctOption": "Yes, that works—please send the replacement to unit 4B, where the courier came.",
+      "explanation": "Agreeing politely and confirming the exact unit number avoids another mix-up."
+    },
+    {
+      "id": "s155-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before ending the call, you want to make sure you will get a tracking link by email.",
+      "npcLine": "Everything is updated in our system. Is there anything else I can check for you?",
+      "prompt": "Ask politely if they will email the new tracking link and pickup time.",
+      "targetSentence": "Did you also email the tracking link and courier pickup time?",
+      "options": [
+        "Did you also email the tracking link and courier pickup time?",
+        "Were you email the tracking link and courier pickup time?",
+        "No, that's everything—I don't need any tracking updates by email.",
+        "Did you also emailed the tracking link and courier pickup time?"
+      ],
+      "correctOption": "Did you also email the tracking link and courier pickup time?",
+      "explanation": "Always use base verb \"email\" after \"Did you\"."
+    },
+    {
+      "id": "s155-turn06",
+      "type": "speak_phrase",
+      "prompt": "Thank the support agent warmly before hanging up the phone.",
+      "targetSentence": "Thanks so much—you helped me solve this mix-up quickly!",
+      "phoneticTip": "Stress \"helped\" (ending in crisp /t/) and \"quickly\" with a warm tone.",
+      "explanation": "Ending a support call politely leaves a great impression."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s155-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 154,
+      "prompt": "[Review from Stage 154] Complete: \"The express courier will ___ arrive before noon.\"",
+      "targetSentence": "The express courier will probably arrive before noon.",
+      "options": [
+        "maybe",
+        "probable",
+        "might",
+        "probably"
+      ],
+      "correctOption": "probably",
+      "explanation": "Place \"probably\" between \"will\" and the base verb."
+    },
+    {
+      "id": "s155-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 152,
+      "prompt": "[Review from Stage 152] Complete: \"First, check the label, ___ call support if it is wrong.\"",
+      "targetSentence": "First, check the label, then call support if it is wrong.",
+      "options": [
+        "then",
+        "than",
+        "that",
+        "when"
+      ],
+      "correctOption": "then",
+      "explanation": "Use sequencer \"then\" (with an \"e\") for the next step."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,311 @@
+{
+  "stageId": 64,
+  "stageNumber": 64,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Basic Emergencies & Safety",
+  "focusTag": "health_feelings",
+  "grammarFocus": "Urgent imperatives & clear statements",
+  "vocabTheme": "Hospital, police, pharmacy, lost",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Urgent imperatives & clear statements",
+    "grammarSummary": "In an emergency, use short, direct imperatives (Call, Help, Stop) and clear statements about what hurts or what you need right now.",
+    "grammarFormula": "My [body part] hurts / I have a [fever/headache] / I feel [adj] / Could you help me...?",
+    "grammarExamples": [
+      "Please call an ambulance right now!",
+      "Could you help me find the nearest pharmacy?",
+      "My bag is lost and I need the police."
+    ],
+    "indonesianNote": "Dalam keadaan darurat, gunakan kalimat perintah singkat tanpa subjek (\"Call the police!\", \"Help me!\") atau permintaan sopan tapi cepat (\"Could you help me...?\") agar orang lain langsung paham.",
+    "vocab": [
+      {
+        "word": "hospital",
+        "pos": "noun",
+        "ipa": "/ˈhɑːspɪtəl/",
+        "meaningEn": "A large building where doctors treat sick or injured people",
+        "glossId": "rumah sakit",
+        "example": "Take a taxi to the city hospital immediately."
+      },
+      {
+        "word": "police",
+        "pos": "noun",
+        "ipa": "/pəˈliːs/",
+        "meaningEn": "Officers who keep people safe and enforce laws",
+        "glossId": "polisi",
+        "example": "Call the police if someone steals your wallet."
+      },
+      {
+        "word": "pharmacy",
+        "pos": "noun",
+        "ipa": "/ˈfɑːrməsi/",
+        "meaningEn": "A shop where you buy medicine and bandages",
+        "glossId": "apotek",
+        "example": "The corner pharmacy stays open until midnight."
+      },
+      {
+        "word": "lost",
+        "pos": "adjective",
+        "ipa": "/lɔːst/",
+        "meaningEn": "Unable to find your way or a missing item",
+        "glossId": "tersesat atau hilang",
+        "example": "Excuse me, I am lost near the bus terminal."
+      },
+      {
+        "word": "emergency",
+        "pos": "noun",
+        "ipa": "/ɪˈmɜːrdʒənsi/",
+        "meaningEn": "A sudden serious situation needing immediate help",
+        "glossId": "keadaan darurat",
+        "example": "Press the red button only during an emergency."
+      },
+      {
+        "word": "help",
+        "pos": "verb",
+        "ipa": "/hɛlp/",
+        "meaningEn": "To assist someone who is in trouble or need",
+        "glossId": "menolong",
+        "example": "Could you help my friend sit down safely?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s64-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for urgent medical assistance.",
+      "targetSentence": "Please help me find the nearest hospital.",
+      "wordTiles": [
+        "please",
+        "help",
+        "me",
+        "find",
+        "the",
+        "nearest",
+        "hospital",
+        "park",
+        "helping"
+      ],
+      "hint": "Start with \"Please help me\".",
+      "explanation": "Short, clear imperatives with \"please\" get fast help in urgent situations."
+    },
+    {
+      "id": "s64-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request for help when you cannot find the pharmacy.",
+      "targetSentence": "Could you show me the pharmacy nearby?",
+      "wordTiles": [
+        "could",
+        "you",
+        "show",
+        "me",
+        "the",
+        "pharmacy",
+        "nearby",
+        "ticket",
+        "shows"
+      ],
+      "hint": "Begin with \"Could you\".",
+      "explanation": "\"Could you + base verb\" is clear and polite when asking passersby."
+    },
+    {
+      "id": "s64-ex03",
+      "type": "word_bank",
+      "prompt": "Put this urgent warning into the right order.",
+      "targetSentence": "Call the police because this is an emergency.",
+      "wordTiles": [
+        "call",
+        "the",
+        "police",
+        "because",
+        "this",
+        "is",
+        "an",
+        "emergency",
+        "calling",
+        "are"
+      ],
+      "hint": "Start directly with the imperative verb \"Call\".",
+      "explanation": "Urgent imperatives begin with the base verb, followed by the reason."
+    },
+    {
+      "id": "s64-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the urgent statement: \"My ankle ___ and I need a doctor.\"",
+      "targetSentence": "My ankle hurts and I need a doctor.",
+      "options": [
+        "hurts",
+        "hurt",
+        "is hurt",
+        "hurting"
+      ],
+      "correctOption": "hurts",
+      "explanation": "Singular body parts like \"my ankle\" take the third-person form \"hurts\"."
+    },
+    {
+      "id": "s64-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the request: \"___ you help me? My wallet is lost.\"",
+      "targetSentence": "Could you help me? My wallet is lost.",
+      "options": [
+        "Are",
+        "Does",
+        "Have",
+        "Could"
+      ],
+      "correctOption": "Could",
+      "explanation": "Use \"Could you + base verb\" to ask someone for immediate help."
+    },
+    {
+      "id": "s64-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that uses a clear imperative correctly.",
+      "flawedSentence": "You calling a doctor right now please!",
+      "targetSentence": "Call a doctor right now, please!",
+      "options": [
+        "Calls a doctor right now, please!",
+        "To call a doctor right now, please!",
+        "Called a doctor right now, please!",
+        "Call a doctor right now, please!"
+      ],
+      "correctOption": "Call a doctor right now, please!",
+      "explanation": "Imperatives use the bare base verb (\"Call\"), without \"you\" or \"-ing\"."
+    },
+    {
+      "id": "s64-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the safety request you hear.",
+      "targetSentence": "I feel dizzy, so please take me to the hospital.",
+      "hint": "Listen for \"dizzy\" and \"hospital\".",
+      "explanation": "Describing symptoms clearly helps people direct you to medical care."
+    },
+    {
+      "id": "s64-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this urgent request loudly and clearly.",
+      "targetSentence": "Excuse me, could you help me call the police?",
+      "phoneticTip": "Stress \"help\" and \"po-LICE\" clearly so listeners react quickly.",
+      "explanation": "Calm, stressed keywords ensure people understand an emergency right away."
+    },
+    {
+      "id": "s64-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tolong bantu saya, paspor saya hilang.",
+      "prompt": "Translate into English: \"Tolong bantu saya, paspor saya hilang.\"",
+      "targetSentence": "Please help me, my passport is lost.",
+      "options": [
+        "Please wait here, my passport is new.",
+        "Thank you, I found your passport today.",
+        "Please help me, my passport is lost.",
+        "Could you buy me a lost passport?"
+      ],
+      "correctOption": "Please help me, my passport is lost.",
+      "explanation": "\"Tolong bantu saya\" = Please help me; \"paspor saya hilang\" = my passport is lost."
+    },
+    {
+      "id": "s64-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Is there a pharmacy open near this street?\"",
+      "targetSentence": "Apakah ada apotek yang buka di dekat jalan ini?",
+      "options": [
+        "Rumah sakit itu tutup setiap hari Minggu.",
+        "Apakah ada apotek yang buka di dekat jalan ini?",
+        "Di mana kantor polisi terdekat dari sini?",
+        "Tolong beli obat di apotek besok pagi."
+      ],
+      "correctOption": "Apakah ada apotek yang buka di dekat jalan ini?",
+      "explanation": "\"Is there a pharmacy open\" secara alami diterjemahkan menjadi \"Apakah ada apotek yang buka\"."
+    },
+    {
+      "id": "s64-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each safety word with its Indonesian meaning.",
+      "targetSentence": "Matched four emergency and safety words.",
+      "pairs": [
+        {
+          "left": "hospital",
+          "right": "rumah sakit"
+        },
+        {
+          "left": "pharmacy",
+          "right": "apotek"
+        },
+        {
+          "left": "emergency",
+          "right": "keadaan darurat"
+        },
+        {
+          "left": "police",
+          "right": "polisi"
+        }
+      ],
+      "explanation": "Essential vocabulary for medical and safety situations."
+    },
+    {
+      "id": "s64-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this street safety exchange into natural order.",
+      "targetSentence": "Traveler: Excuse me, could you help me? I am lost. Officer: Stay calm. Where is your hotel? Traveler: It is near the central hospital.",
+      "dialogueLines": [
+        {
+          "speaker": "Traveler",
+          "text": "It is near the central hospital."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Excuse me, could you help me? I am lost."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Stay calm. Where is your hotel?"
+        }
+      ],
+      "correctOrder": [
+        "Traveler: Excuse me, could you help me? I am lost.",
+        "Officer: Stay calm. Where is your hotel?",
+        "Traveler: It is near the central hospital."
+      ],
+      "explanation": "Ask for help -> officer asks for a landmark -> give the location."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s64-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Complete the polite phrase: \"___ me, where is the exit?\"",
+      "targetSentence": "Excuse me, where is the exit?",
+      "options": [
+        "Excuse",
+        "Please",
+        "Sorry",
+        "Thank"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "Reviews Stage 9 \"Excuse me\" to get someone's attention politely."
+    },
+    {
+      "id": "s64-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 8,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Nomor telepon saya nol delapan satu dua.",
+      "prompt": "[Review from Stage 8] Translate: \"Nomor telepon saya nol delapan satu dua.\"",
+      "targetSentence": "My phone number is zero eight one two.",
+      "options": [
+        "Your phone number is one eight zero two.",
+        "My street address is eight one two.",
+        "My phone number is zero eight one two.",
+        "His room number is zero two eight one."
+      ],
+      "correctOption": "My phone number is zero eight one two.",
+      "explanation": "Reviews Stage 8 phone number phrasing."
+    }
+  ],
+  "contentStatus": "authored"
+}

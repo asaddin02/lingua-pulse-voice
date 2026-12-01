@@ -1,0 +1,312 @@
+{
+  "stageId": 69,
+  "stageNumber": 69,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Simple Future with Tomorrow & Tonight",
+  "focusTag": "going_to_future",
+  "grammarFocus": "Going to (basic future intent)",
+  "vocabTheme": "Tonight, tomorrow, next week",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Going to (basic future intent)",
+    "grammarSummary": "Use \"am / is / are + going to + base verb\" to share concrete plans for tonight, tomorrow, or next week.",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "I am going to cook fried rice tonight.",
+      "She is going to visit her grandmother tomorrow.",
+      "We are going to start a new course next week."
+    ],
+    "indonesianNote": "Jangan lupa menyertakan \"am/is/are\" sebelum \"going to\". Tulis \"I am going to study tomorrow\", bukan \"I going to study tomorrow\".",
+    "vocab": [
+      {
+        "word": "tonight",
+        "pos": "adverb",
+        "ipa": "/təˈnaɪt/",
+        "meaningEn": "During the evening or night of today",
+        "glossId": "malam ini",
+        "example": "We are going to bake fresh bread tonight."
+      },
+      {
+        "word": "tomorrow",
+        "pos": "adverb",
+        "ipa": "/təˈmɑːroʊ/",
+        "meaningEn": "On the calendar day right after today",
+        "glossId": "besok",
+        "example": "He is going to buy train tickets tomorrow."
+      },
+      {
+        "word": "next week",
+        "pos": "phrase",
+        "ipa": "/nɛkst wiːk/",
+        "meaningEn": "During the seven days following this week",
+        "glossId": "minggu depan",
+        "example": "My sister is going to move to Bandung next week."
+      },
+      {
+        "word": "plan",
+        "pos": "noun",
+        "ipa": "/plæn/",
+        "meaningEn": "An idea or arrangement for something you will do",
+        "glossId": "rencana",
+        "example": "What is your plan for Saturday afternoon?"
+      },
+      {
+        "word": "soon",
+        "pos": "adverb",
+        "ipa": "/suːn/",
+        "meaningEn": "In a short amount of time from now",
+        "glossId": "segera",
+        "example": "The rain is going to stop very soon."
+      },
+      {
+        "word": "pack",
+        "pos": "verb",
+        "ipa": "/pæk/",
+        "meaningEn": "To put clothes and items into a bag",
+        "glossId": "mengemas",
+        "example": "I am going to pack my suitcase tonight."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s69-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to share your evening cooking plan.",
+      "targetSentence": "I am going to cook soup tonight.",
+      "wordTiles": [
+        "i",
+        "am",
+        "going",
+        "to",
+        "cook",
+        "soup",
+        "tonight",
+        "is",
+        "cooked"
+      ],
+      "hint": "Pair \"I am going to\" with the base verb \"cook\".",
+      "explanation": "Use \"am going to + base verb\" for personal intentions."
+    },
+    {
+      "id": "s69-ex02",
+      "type": "word_bank",
+      "prompt": "Put this morning plan for tomorrow into order.",
+      "targetSentence": "She is going to visit the market tomorrow.",
+      "wordTiles": [
+        "she",
+        "is",
+        "going",
+        "to",
+        "visit",
+        "the",
+        "market",
+        "tomorrow",
+        "are",
+        "visits"
+      ],
+      "hint": "Use \"She is going to\" before \"visit\".",
+      "explanation": "Third-person singular \"she\" takes \"is going to + base verb\"."
+    },
+    {
+      "id": "s69-ex03",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a class starting next week.",
+      "targetSentence": "They are going to start English class next week.",
+      "wordTiles": [
+        "they",
+        "are",
+        "going",
+        "to",
+        "start",
+        "english",
+        "class",
+        "next",
+        "week",
+        "is",
+        "started"
+      ],
+      "hint": "Start with \"They are going to\".",
+      "explanation": "Plural \"they\" takes \"are going to + base verb\"."
+    },
+    {
+      "id": "s69-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the future plan: \"We ___ going to pack our bags tonight.\"",
+      "targetSentence": "We are going to pack our bags tonight.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctOption": "are",
+      "explanation": "\"We\" always takes \"are\" before \"going to\"."
+    },
+    {
+      "id": "s69-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Are you going ___ call your uncle tomorrow?\"",
+      "targetSentence": "Are you going to call your uncle tomorrow?",
+      "options": [
+        "at",
+        "on",
+        "for",
+        "to"
+      ],
+      "correctOption": "to",
+      "explanation": "Always keep \"to\" between \"going\" and the base verb."
+    },
+    {
+      "id": "s69-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that forms \"be going to\" correctly.",
+      "flawedSentence": "He going to clean his room this weekend.",
+      "targetSentence": "He is going to clean his room this weekend.",
+      "options": [
+        "He is going to clean his room this weekend.",
+        "He going to clean his room this weekend.",
+        "He is going clean his room this weekend.",
+        "He are going to clean his room this weekend."
+      ],
+      "correctOption": "He is going to clean his room this weekend.",
+      "explanation": "Include \"is\" with \"he\" and \"to\" before \"clean\"."
+    },
+    {
+      "id": "s69-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact plan you hear.",
+      "targetSentence": "I am going to read a short book tonight.",
+      "hint": "Listen for \"going to read\" and \"tonight\".",
+      "explanation": "Simple statement of an evening plan."
+    },
+    {
+      "id": "s69-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say your weekend plan aloud clearly.",
+      "targetSentence": "We are going to meet our cousins next week.",
+      "phoneticTip": "Stress \"meet\", \"cou-sins\", and \"next week\" clearly.",
+      "explanation": "Natural spoken English often blends \"going to\" smoothly while stressing the main verb."
+    },
+    {
+      "id": "s69-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya akan membeli sepatu baru besok pagi.",
+      "prompt": "Translate into English: \"Saya akan membeli sepatu baru besok pagi.\"",
+      "targetSentence": "I am going to buy new shoes tomorrow morning.",
+      "options": [
+        "I bought new shoes yesterday morning.",
+        "We are selling blue shoes next month.",
+        "I am going to buy new shoes tomorrow morning.",
+        "She is going to wash her old shoes tonight."
+      ],
+      "correctOption": "I am going to buy new shoes tomorrow morning.",
+      "explanation": "\"Saya akan membeli\" = I am going to buy; \"besok pagi\" = tomorrow morning."
+    },
+    {
+      "id": "s69-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What are you going to do tonight?\"",
+      "targetSentence": "Apa yang akan kamu lakukan malam ini?",
+      "options": [
+        "Kapan kereta berangkat minggu depan?",
+        "Siapa yang sedang memasak di dapur?",
+        "Apa yang akan kamu lakukan malam ini?",
+        "Di mana kamu makan siang kemarin?"
+      ],
+      "correctOption": "Apa yang akan kamu lakukan malam ini?",
+      "explanation": "\"What are you going to do tonight?\" = Apa yang akan kamu lakukan malam ini?"
+    },
+    {
+      "id": "s69-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each future time expression with its Indonesian meaning.",
+      "targetSentence": "Matched four future planning words.",
+      "pairs": [
+        {
+          "left": "tonight",
+          "right": "malam ini"
+        },
+        {
+          "left": "tomorrow",
+          "right": "besok"
+        },
+        {
+          "left": "next week",
+          "right": "minggu depan"
+        },
+        {
+          "left": "soon",
+          "right": "segera"
+        }
+      ],
+      "explanation": "Key time phrases used with \"be going to\"."
+    },
+    {
+      "id": "s69-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this weekend planning chat into natural order.",
+      "targetSentence": "Hana: What are you going to do tomorrow? Omar: I am going to pack for my trip. Hana: Nice! Have a safe journey next week.",
+      "dialogueLines": [
+        {
+          "speaker": "Hana",
+          "text": "Nice! Have a safe journey next week."
+        },
+        {
+          "speaker": "Omar",
+          "text": "I am going to pack for my trip."
+        },
+        {
+          "speaker": "Hana",
+          "text": "What are you going to do tomorrow?"
+        }
+      ],
+      "correctOrder": [
+        "Hana: What are you going to do tomorrow?",
+        "Omar: I am going to pack for my trip.",
+        "Hana: Nice! Have a safe journey next week."
+      ],
+      "explanation": "Ask about tomorrow -> share the plan -> respond warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s69-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 68,
+      "prompt": "[Review from Stage 68] Complete: \"They are ___ near the bus stop right now.\"",
+      "targetSentence": "They are waiting near the bus stop right now.",
+      "options": [
+        "waiting",
+        "waited",
+        "waits",
+        "wait"
+      ],
+      "correctOption": "waiting",
+      "explanation": "Reviews Stage 68 present continuous -ing forms."
+    },
+    {
+      "id": "s69-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Choose the correct price question for plural items.",
+      "flawedSentence": "How much is these apples?",
+      "targetSentence": "How much are these apples?",
+      "options": [
+        "How many is these apples?",
+        "How much am these apples?",
+        "How much is these apples?",
+        "How much are these apples?"
+      ],
+      "correctOption": "How much are these apples?",
+      "explanation": "Reviews Stage 7 \"How much are these...\" for plural nouns."
+    }
+  ],
+  "contentStatus": "authored"
+}

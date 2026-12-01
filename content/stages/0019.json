@@ -1,0 +1,306 @@
+{
+  "stageId": 19,
+  "stageNumber": 19,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Colors, Shapes & Sizes",
+  "focusTag": "adjective_noun_order",
+  "grammarFocus": "Multiple basic adjectives (a small red bag)",
+  "vocabTheme": "Colors, big, small, heavy, light",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Multiple basic adjectives (a small red bag)",
+    "grammarSummary": "When using two adjectives before a noun, place size or weight first, shape second, and color closest to the noun (e.g., \"a small round red box\").",
+    "grammarFormula": "(Article) + Adjective(s) + Noun / Subject + be + Adjective",
+    "grammarExamples": [
+      "She bought a small red bag at the weekend market.",
+      "We carried a heavy square box up the stairs.",
+      "He has a light blue jacket for cool evenings."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia kata sifat diletakkan sesudah kata benda (tas merah kecil), sedangkan dalam bahasa Inggris kata sifat selalu berada sebelum kata benda dengan urutan ukuran dulu lalu warna (a small red bag).",
+    "vocab": [
+      {
+        "word": "heavy",
+        "pos": "adjective",
+        "ipa": "/ˈhɛvi/",
+        "meaningEn": "Weighing a lot and hard to lift",
+        "glossId": "berat",
+        "example": "This big black suitcase feels really heavy."
+      },
+      {
+        "word": "light",
+        "pos": "adjective",
+        "ipa": "/laɪt/",
+        "meaningEn": "Not heavy and easy to carry",
+        "glossId": "ringan",
+        "example": "I prefer a light green backpack for hiking."
+      },
+      {
+        "word": "round",
+        "pos": "adjective",
+        "ipa": "/raʊnd/",
+        "meaningEn": "Shaped like a circle or ball",
+        "glossId": "bulat",
+        "example": "They sat around a small round table."
+      },
+      {
+        "word": "square",
+        "pos": "adjective",
+        "ipa": "/skwɛər/",
+        "meaningEn": "Having four equal straight sides and corners",
+        "glossId": "persegi",
+        "example": "She wrapped the gift in a neat square box."
+      },
+      {
+        "word": "size",
+        "pos": "noun",
+        "ipa": "/saɪz/",
+        "meaningEn": "How big or small an object is",
+        "glossId": "ukuran",
+        "example": "What size notebook do you need for class?"
+      },
+      {
+        "word": "shape",
+        "pos": "noun",
+        "ipa": "/ʃeɪp/",
+        "meaningEn": "The outer form or outline of something",
+        "glossId": "bentuk",
+        "example": "That clock has an unusual star shape."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s19-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles with size before color.",
+      "targetSentence": "She carries a small red bag.",
+      "wordTiles": [
+        "she",
+        "carries",
+        "a",
+        "small",
+        "red",
+        "bag",
+        "an",
+        "are"
+      ],
+      "hint": "Put \"small\" (size) before \"red\" (color).",
+      "explanation": "Size adjectives come before color adjectives in English."
+    },
+    {
+      "id": "s19-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a table's size and shape.",
+      "targetSentence": "We have a big round table.",
+      "wordTiles": [
+        "we",
+        "have",
+        "a",
+        "big",
+        "round",
+        "table",
+        "is",
+        "blue"
+      ],
+      "hint": "Place \"big\" (size) before \"round\" (shape).",
+      "explanation": "Use size + shape + noun: \"a big round table\"."
+    },
+    {
+      "id": "s19-ex03",
+      "type": "word_bank",
+      "prompt": "Put this sentence about a luggage item in order.",
+      "targetSentence": "That heavy black case belongs to Ben.",
+      "wordTiles": [
+        "that",
+        "heavy",
+        "black",
+        "case",
+        "belongs",
+        "to",
+        "ben",
+        "these",
+        "light"
+      ],
+      "hint": "Weight (\"heavy\") comes before color (\"black\").",
+      "explanation": "Descriptive adjectives like weight precede color adjectives."
+    },
+    {
+      "id": "s19-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the natural adjective order: \"He wears a ___ jacket.\"",
+      "targetSentence": "He wears a light blue jacket.",
+      "options": [
+        "jacket blue",
+        "light blue",
+        "blue light",
+        "blues light"
+      ],
+      "correctOption": "light blue",
+      "explanation": "\"Light\" modifies the shade or weight before \"blue\"."
+    },
+    {
+      "id": "s19-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the natural phrase: \"Please pass me that ___ box.\"",
+      "targetSentence": "Please pass me that small square box.",
+      "options": [
+        "square small",
+        "smalls square",
+        "box small",
+        "small square"
+      ],
+      "correctOption": "small square",
+      "explanation": "Put size (\"small\") before shape (\"square\"), and never add -s to adjectives."
+    },
+    {
+      "id": "s19-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the adjective order mistake.",
+      "flawedSentence": "I bought a green big umbrella today.",
+      "targetSentence": "I bought a big green umbrella today.",
+      "options": [
+        "I bought a big green umbrella today.",
+        "I bought a bigs green umbrella today.",
+        "I bought an umbrella big green today.",
+        "I bought a green big umbrella today."
+      ],
+      "correctOption": "I bought a big green umbrella today.",
+      "explanation": "Always place size (\"big\") before color (\"green\") and before the noun."
+    },
+    {
+      "id": "s19-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact description.",
+      "targetSentence": "Her new white mug has a round handle.",
+      "hint": "Listen for \"new white mug\" and \"round handle\".",
+      "explanation": "Age (\"new\") comes before color (\"white\")."
+    },
+    {
+      "id": "s19-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this description aloud with natural rhythm.",
+      "targetSentence": "This long green scarf is light and warm.",
+      "phoneticTip": "Stress \"long\", \"green\", \"light\", and \"warm\" evenly.",
+      "explanation": "Adjectives can appear both before a noun and after \"is\"."
+    },
+    {
+      "id": "s19-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia membeli botol minum biru kecil.",
+      "prompt": "Translate into English: \"Dia membeli botol minum biru kecil.\"",
+      "targetSentence": "She bought a small blue water bottle.",
+      "options": [
+        "She bought a blue small water bottle.",
+        "She bought a water bottle blue small.",
+        "She bought a small blue water bottle.",
+        "She buy small blue bottle water."
+      ],
+      "correctOption": "She bought a small blue water bottle.",
+      "explanation": "Urutan bahasa Inggris membalik urutan bahasa Indonesia: size (small) + color (blue) + noun (water bottle)."
+    },
+    {
+      "id": "s19-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"This square wooden tray is surprisingly light.\"",
+      "targetSentence": "Nampan kayu persegi ini ternyata ringan.",
+      "options": [
+        "Nampan kayu persegi ini ternyata ringan.",
+        "Meja makan besar ini berwarna biru tua.",
+        "Tas kerja hitam itu terlalu kecil.",
+        "Kotak plastik bulat itu sangat berat."
+      ],
+      "correctOption": "Nampan kayu persegi ini ternyata ringan.",
+      "explanation": "\"Square wooden tray\" berarti \"nampan kayu persegi\" dan \"light\" berarti \"ringan\"."
+    },
+    {
+      "id": "s19-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each size, weight, or shape word with its Indonesian meaning.",
+      "targetSentence": "Matched four basic shape and weight words.",
+      "pairs": [
+        {
+          "left": "heavy",
+          "right": "berat"
+        },
+        {
+          "left": "light",
+          "right": "ringan"
+        },
+        {
+          "left": "round",
+          "right": "bulat"
+        },
+        {
+          "left": "square",
+          "right": "persegi"
+        }
+      ],
+      "explanation": "Core adjectives for describing everyday objects."
+    },
+    {
+      "id": "s19-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this luggage pickup chat into natural order.",
+      "targetSentence": "Maya: Which suitcase is yours? Leo: Mine is the big red one on the left. Maya: Got it, it looks pretty heavy!",
+      "dialogueLines": [
+        {
+          "speaker": "Leo",
+          "text": "Mine is the big red one on the left."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Got it, it looks pretty heavy!"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Which suitcase is yours?"
+        }
+      ],
+      "correctOrder": [
+        "Maya: Which suitcase is yours?",
+        "Leo: Mine is the big red one on the left.",
+        "Maya: Got it, it looks pretty heavy!"
+      ],
+      "explanation": "Ask which item -> describe size and color -> confirm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s19-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 16,
+      "prompt": "[Review from Stage 16] Complete: \"There is ___ orange notebook on the shelf.\"",
+      "targetSentence": "There is an orange notebook on the shelf.",
+      "options": [
+        "a",
+        "are",
+        "an",
+        "these"
+      ],
+      "correctOption": "an",
+      "explanation": "Reviews Stage 16: \"orange\" starts with a vowel sound, so use \"an\"."
+    },
+    {
+      "id": "s19-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 17,
+      "prompt": "[Review from Stage 17] Complete: \"___ green curtains across the room look lovely.\"",
+      "targetSentence": "Those green curtains across the room look lovely.",
+      "options": [
+        "It",
+        "This",
+        "That",
+        "Those"
+      ],
+      "correctOption": "Those",
+      "explanation": "Reviews Stage 17: plural and far away takes \"those\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,320 @@
+{
+  "stageId": 266,
+  "stageNumber": 266,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Managing Scope Creep Tactfully",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Conditional trade-offs (\"If we add X, Y slips\")",
+  "vocabTheme": "Prioritization, backlog, trade-offs",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Conditional trade-offs (\"If we add X, Y slips\")",
+    "grammarSummary": "When stakeholders add \"one small feature\" mid-sprint, avoid a blunt \"No\". Present explicit conditional trade-offs (\"If we add X, Y slips\") alongside B2 framing (\"What matters most is...\", \"We might want to...\", \"Despite + -ing\") so stakeholders choose the priority consciously.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "If we add custom CSV exports this sprint, our checkout stability work slips into next month.",
+      "We might want to place bulk editing at the top of the Q3 backlog instead of squeezing it in now.",
+      "What matters most is protecting the core May release rather than shipping half-tested extras."
+    ],
+    "indonesianNote": "Saat ada permintaan tambahan di tengah sprint (scope creep), jangan langsung menolak mentah-mentah. Tunjukkan konsekuensi secara objektif (\"If we add X, Y slips\") agar pemangku kepentingan ikut menentukan prioritas secara sadar.",
+    "vocab": [
+      {
+        "word": "scope creep",
+        "pos": "noun",
+        "ipa": "/skoʊp kriːp/",
+        "meaningEn": "Gradual addition of unapproved features that expand a project mid-flight",
+        "glossId": "pelebaran ruang lingkup tak terkendali",
+        "example": "Unchecked scope creep delayed our mobile redesign by three weeks."
+      },
+      {
+        "word": "backlog",
+        "pos": "noun",
+        "ipa": "/ˈbæklɔːɡ/",
+        "meaningEn": "A prioritized queue of future features and fixes awaiting scheduling",
+        "glossId": "daftar antrean fitur",
+        "example": "We captured the client's reporting request in our Q3 backlog."
+      },
+      {
+        "word": "prioritization",
+        "pos": "noun",
+        "ipa": "/praɪˌɔːrətaɪˈzeɪʃən/",
+        "meaningEn": "Ranking competing tasks by business value and urgency",
+        "glossId": "penentuan skala prioritas",
+        "example": "Clear prioritization helped the squad deliver the highest-impact fixes first."
+      },
+      {
+        "word": "deprioritize",
+        "pos": "verb",
+        "ipa": "/ˌdiːpraɪˈɔːrətaɪz/",
+        "meaningEn": "To intentionally move a lower-impact item later to make room",
+        "glossId": "menurunkan urutan prioritas",
+        "example": "To ship dark mode on time, we had to deprioritize custom themes."
+      },
+      {
+        "word": "swap",
+        "pos": "verb",
+        "ipa": "/swɑːp/",
+        "meaningEn": "To trade one planned sprint task for another of equal effort",
+        "glossId": "menukar tugas setara",
+        "example": "We can swap the invoice filter in if we move notifications out."
+      },
+      {
+        "word": "baseline",
+        "pos": "noun",
+        "ipa": "/ˈbeɪslaɪn/",
+        "meaningEn": "The originally agreed scope and timeline used to measure changes",
+        "glossId": "acuan ruang lingkup awal",
+        "example": "Adding SSO shifted our effort twenty percent above baseline."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s266-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to steer a mid-sprint request into the backlog.",
+      "targetSentence": "We might want to log custom filters in the Q3 backlog.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "log",
+        "custom",
+        "filters",
+        "in",
+        "the",
+        "q3",
+        "backlog",
+        "logging",
+        "must"
+      ],
+      "hint": "Start with \"We might want to log\".",
+      "explanation": "Capturing requests in the backlog validates the idea without breaking sprint commitments."
+    },
+    {
+      "id": "s266-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that protects your launch baseline.",
+      "targetSentence": "What matters most is protecting our checkout release from scope creep.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "protecting",
+        "our",
+        "checkout",
+        "release",
+        "from",
+        "scope",
+        "creep",
+        "protected",
+        "which"
+      ],
+      "hint": "Use \"What matters most is\" + gerund.",
+      "explanation": "Framing discipline as protecting the release aligns everyone around the shared goal."
+    },
+    {
+      "id": "s266-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to acknowledge an exciting feature while holding scope firm.",
+      "targetSentence": "Despite loving that export idea, we must deprioritize it until June.",
+      "wordTiles": [
+        "despite",
+        "loving",
+        "that",
+        "export",
+        "idea",
+        "we",
+        "must",
+        "deprioritize",
+        "it",
+        "until",
+        "june",
+        "loved",
+        "although"
+      ],
+      "hint": "Begin with \"Despite loving that export idea\".",
+      "explanation": "Warm appreciation followed by a clear timeline keeps stakeholder relationships strong."
+    },
+    {
+      "id": "s266-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional trade-off: \"If we add audit logs this sprint, mobile onboarding ___ by two weeks.\"",
+      "targetSentence": "If we add audit logs this sprint, mobile onboarding slips by two weeks.",
+      "options": [
+        "slipping",
+        "slips",
+        "slipped",
+        "had slipped"
+      ],
+      "correctOption": "slips",
+      "explanation": "Present-tense conditional (\"If we add X, Y slips\") states a direct, factual trade-off."
+    },
+    {
+      "id": "s266-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right deduction: \"If we had accepted every late tweak, our baseline ___ slipped by a month.\"",
+      "targetSentence": "If we had accepted every late tweak, our baseline would have slipped by a month.",
+      "options": [
+        "would have",
+        "must had",
+        "would has",
+        "will have"
+      ],
+      "correctOption": "would have",
+      "explanation": "Third conditional pairs \"had accepted\" with \"would have slipped\" to show past impact."
+    },
+    {
+      "id": "s266-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the trade-off grammar error.",
+      "flawedSentence": "In spite of the request seems small, it could have double our QA effort.",
+      "targetSentence": "Despite seeming small, the request could have doubled our QA effort.",
+      "options": [
+        "Despite seeming small, the request could have doubled our QA effort.",
+        "Despite of seeming small, the request could have doubled our QA effort.",
+        "In spite of seeming small, the request could have double our QA effort.",
+        "Despite seems small, the request could have doubled our QA effort."
+      ],
+      "correctOption": "Despite seeming small, the request could have doubled our QA effort.",
+      "explanation": "Use \"Despite + gerund\" and \"could have + past participle (doubled)\"."
+    },
+    {
+      "id": "s266-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this tactful one-in-one-out trade-off.",
+      "targetSentence": "We can swap this report into the sprint if we agree which ticket to deprioritize.",
+      "hint": "Listen for \"swap this report\" and \"deprioritize\".",
+      "explanation": "Making trade-offs explicit turns scope creep into collaborative prioritization."
+    },
+    {
+      "id": "s266-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm scope-protection statement aloud.",
+      "targetSentence": "I would rather we shipped three polished features on time than five rushed ones late.",
+      "phoneticTip": "Contrast \"three polished\" with \"five rushed\" using clear stress and a steady close.",
+      "explanation": "Quality-vs-quantity framing resonates immediately with product leaders."
+    },
+    {
+      "id": "s266-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika kita menambahkan ekspor otomatis di sprint ini, pengujian keamanan akan mundur satu minggu.",
+      "prompt": "Translate into English: \"Jika kita menambahkan ekspor otomatis di sprint ini, pengujian keamanan akan mundur satu minggu.\"",
+      "targetSentence": "If we add automated exports this sprint, security testing slips by a week.",
+      "options": [
+        "We already finished automated exports and security testing last week.",
+        "If we add automated exports this sprint, security testing slips by a week.",
+        "What matters most is skipping security testing for automated exports.",
+        "Despite adding automated exports, security testing will finish early."
+      ],
+      "correctOption": "If we add automated exports this sprint, security testing slips by a week.",
+      "explanation": "Struktur kondisional \"If we add X, Y slips\" menyampaikan dampak jadwal secara objektif."
+    },
+    {
+      "id": "s266-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to keep this enhancement in the backlog so our baseline launch stays intact.\"",
+      "targetSentence": "Sebaiknya kita simpan penyempurnaan ini di daftar antrean fitur agar acuan peluncuran awal tetap terjaga.",
+      "options": [
+        "Acuan peluncuran awal sudah dibatalkan demi menambahkan semua fitur baru.",
+        "Kita harus menghapus penyempurnaan ini selamanya dari seluruh rencana produk.",
+        "Daftar antrean fitur terlalu penuh sehingga peluncuran harus ditunda bulan depan.",
+        "Sebaiknya kita simpan penyempurnaan ini di daftar antrean fitur agar acuan peluncuran awal tetap terjaga."
+      ],
+      "correctOption": "Sebaiknya kita simpan penyempurnaan ini di daftar antrean fitur agar acuan peluncuran awal tetap terjaga.",
+      "explanation": "\"Stays intact\" diterjemahkan alami sebagai \"tetap terjaga\"."
+    },
+    {
+      "id": "s266-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each prioritization term with its Indonesian meaning.",
+      "targetSentence": "Matched four scope-management terms.",
+      "pairs": [
+        {
+          "left": "scope creep",
+          "right": "pelebaran ruang lingkup tak terkendali"
+        },
+        {
+          "left": "backlog",
+          "right": "daftar antrean fitur"
+        },
+        {
+          "left": "deprioritize",
+          "right": "menurunkan urutan prioritas"
+        },
+        {
+          "left": "baseline",
+          "right": "acuan ruang lingkup awal"
+        }
+      ],
+      "explanation": "Core vocabulary for handling mid-sprint scope changes gracefully."
+    },
+    {
+      "id": "s266-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this tactful scope-creep negotiation in natural order.",
+      "targetSentence": "Leo: Could we squeeze multi-language PDF invoices into Friday's release too? Zara: We can swap that in, though if we add PDF localization now, tax validation slips to next week. Leo: Good point—what matters most is rock-solid tax validation, so let's log PDFs in the Q3 backlog.",
+      "dialogueLines": [
+        {
+          "speaker": "Leo",
+          "text": "Good point—what matters most is rock-solid tax validation, so let's log PDFs in the Q3 backlog."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Could we squeeze multi-language PDF invoices into Friday's release too?"
+        },
+        {
+          "speaker": "Zara",
+          "text": "We can swap that in, though if we add PDF localization now, tax validation slips to next week."
+        }
+      ],
+      "correctOrder": [
+        "Leo: Could we squeeze multi-language PDF invoices into Friday's release too?",
+        "Zara: We can swap that in, though if we add PDF localization now, tax validation slips to next week.",
+        "Leo: Good point—what matters most is rock-solid tax validation, so let's log PDFs in the Q3 backlog."
+      ],
+      "explanation": "Late request -> transparent conditional trade-off -> stakeholder-owned prioritization."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s266-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 265,
+      "prompt": "[Review from Stage 265] Complete the wrap-up: \"Every action item needs a single ___ and a clear due date.\"",
+      "targetSentence": "Every action item needs a single DRI and a clear due date.",
+      "options": [
+        "ETA",
+        "API",
+        "DRI",
+        "PR"
+      ],
+      "correctOption": "DRI",
+      "explanation": "Reviews Stage 265 Directly Responsible Individual ownership."
+    },
+    {
+      "id": "s266-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 254,
+      "prompt": "[Review from Stage 254] Choose the contrast word: \"In-house hosting lowers fees, ___ managed cloud speeds up launches.\"",
+      "targetSentence": "In-house hosting lowers fees, whereas managed cloud speeds up launches.",
+      "options": [
+        "in spite of",
+        "despite",
+        "because",
+        "whereas"
+      ],
+      "correctOption": "whereas",
+      "explanation": "Reviews Stage 254 side-by-side trade-off comparisons."
+    }
+  ],
+  "contentStatus": "authored"
+}

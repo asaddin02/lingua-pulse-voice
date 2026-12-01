@@ -1,0 +1,321 @@
+{
+  "stageId": 199,
+  "stageNumber": 199,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Explaining Why You Want This Role",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Purpose clauses (in order to, so that)",
+  "vocabTheme": "Mission, growth, impact, team",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Purpose clauses (in order to, so that)",
+    "grammarSummary": "Explain your career motivation cleanly using \"in order to + base verb\" (when both clauses share the same subject) and \"so that + subject + can/could/would\" (when explaining an outcome or involving another person).",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I would love to join your team in order to contribute to your education mission.",
+      "I am applying for this role so that I can create broader customer impact.",
+      "If I joined your squad, I would document workflows so that new hires ramp up faster."
+    ],
+    "indonesianNote": "Gunakan \"in order to + kata kerja dasar\" untuk menyatakan tujuan subjek yang sama (\"agar dapat...\"), dan gunakan \"so that + subjek + can/would\" saat ingin menekankan hasil atau melibatkan pihak lain seperti tim atau pelanggan.",
+    "vocab": [
+      {
+        "word": "mission",
+        "pos": "noun",
+        "ipa": "/ˈmɪʃən/",
+        "meaningEn": "The core purpose and long-term goal of an organization",
+        "glossId": "misi organisasi",
+        "example": "Your mission to widen rural healthcare access inspired my application."
+      },
+      {
+        "word": "impact",
+        "pos": "noun",
+        "ipa": "/ˈɪmpækt/",
+        "meaningEn": "A noticeable positive effect on people or results",
+        "glossId": "dampak nyata",
+        "example": "I want a role where my daily work creates measurable impact."
+      },
+      {
+        "word": "collaborate",
+        "pos": "verb",
+        "ipa": "/kəˈlæbəreɪt/",
+        "meaningEn": "To work closely with others to produce something shared",
+        "glossId": "berkolaborasi",
+        "example": "I am eager to collaborate with product designers and researchers."
+      },
+      {
+        "word": "contribute",
+        "pos": "verb",
+        "ipa": "/kənˈtrɪbjuːt/",
+        "meaningEn": "To add your skills or effort to a shared goal",
+        "glossId": "berkontribusi",
+        "example": "I would bring strong testing habits to contribute from week one."
+      },
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "A close match between your values and a company's goals",
+        "glossId": "keselarasan visi",
+        "example": "I see strong alignment between my background and your roadmap."
+      },
+      {
+        "word": "growth",
+        "pos": "noun",
+        "ipa": "/ɡroʊθ/",
+        "meaningEn": "Steady improvement in skills, scope, or responsibility",
+        "glossId": "pertumbuhan karier",
+        "example": "This role offers clear growth while letting me mentor juniors."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s199-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain your motivation using \"in order to\".",
+      "targetSentence": "I would join this team in order to deepen my impact.",
+      "wordTiles": [
+        "i",
+        "would",
+        "join",
+        "this",
+        "team",
+        "in",
+        "order",
+        "to",
+        "deepen",
+        "my",
+        "impact",
+        "so",
+        "that"
+      ],
+      "hint": "Follow \"in order to\" directly with the base verb \"deepen\".",
+      "explanation": "\"In order to + base verb\" states your personal goal clearly and formally."
+    },
+    {
+      "id": "s199-ex02",
+      "type": "word_bank",
+      "prompt": "Build a purpose clause using \"so that\".",
+      "targetSentence": "If hired, I would simplify guides so that customers succeed.",
+      "wordTiles": [
+        "if",
+        "hired",
+        "i",
+        "would",
+        "simplify",
+        "guides",
+        "so",
+        "that",
+        "customers",
+        "succeed",
+        "in",
+        "order"
+      ],
+      "hint": "Use \"so that\" before a new subject (\"customers\").",
+      "explanation": "When the outcome involves another subject (\"customers\"), use \"so that + subject + verb\"."
+    },
+    {
+      "id": "s199-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to connect your skills to the company mission.",
+      "targetSentence": "I would love to collaborate here in order to support your mission.",
+      "wordTiles": [
+        "i",
+        "would",
+        "love",
+        "to",
+        "collaborate",
+        "here",
+        "in",
+        "order",
+        "to",
+        "support",
+        "your",
+        "mission",
+        "supporting",
+        "that"
+      ],
+      "hint": "Keep \"in order to support\" together near the end.",
+      "explanation": "\"I would love to... in order to...\" sounds enthusiastic and structured."
+    },
+    {
+      "id": "s199-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the purpose clause: \"I want to move into product ops ___ I would work closer to users.\"",
+      "targetSentence": "I want to move into product ops so that I would work closer to users.",
+      "options": [
+        "in order to",
+        "so that",
+        "because to",
+        "for to"
+      ],
+      "correctOption": "so that",
+      "explanation": "Use \"so that\" before a full clause with a subject and modal verb (\"I would work\")."
+    },
+    {
+      "id": "s199-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the motivation answer: \"If I joined, I would automate checks ___ reduce release delays.\"",
+      "targetSentence": "If I joined, I would automate checks in order to reduce release delays.",
+      "options": [
+        "for",
+        "so that",
+        "in order to",
+        "so as"
+      ],
+      "correctOption": "in order to",
+      "explanation": "\"In order to\" connects cleanly to the base verb \"reduce\"."
+    },
+    {
+      "id": "s199-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the purpose clause mistake.",
+      "flawedSentence": "I would like to join this role in order to I can grow faster.",
+      "targetSentence": "I would like to join this role so that I can grow faster.",
+      "options": [
+        "I would like to join this role in order that grow faster.",
+        "I would like to join this role so that I can grow faster.",
+        "I would like to join this role for I can grow faster.",
+        "I would like to join this role to I can grow faster."
+      ],
+      "correctOption": "I would like to join this role so that I can grow faster.",
+      "explanation": "Never place a subject (\"I can\") directly after \"in order to\"; use \"so that\" instead."
+    },
+    {
+      "id": "s199-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact motivation sentence.",
+      "targetSentence": "I would contribute my research skills so that the team ships faster.",
+      "hint": "Listen for \"so that the team ships faster\".",
+      "explanation": "Connects your skill directly to a concrete team outcome."
+    },
+    {
+      "id": "s199-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this answer aloud as if speaking to a hiring manager.",
+      "targetSentence": "I applied because I see real alignment with your mission and clear room for growth.",
+      "phoneticTip": "Stress \"alignment\", \"mission\", and \"growth\" with steady, genuine energy.",
+      "explanation": "Explaining both mission fit and personal growth makes your motivation memorable."
+    },
+    {
+      "id": "s199-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya melamar posisi ini agar saya dapat berkontribusi pada misi pendidikan Anda.",
+      "prompt": "Translate into English: \"Saya melamar posisi ini agar saya dapat berkontribusi pada misi pendidikan Anda.\"",
+      "targetSentence": "I applied for this role so that I can contribute to your education mission.",
+      "options": [
+        "I applied for this role because to contribute your education mission.",
+        "I applied for this role although I can contribute to your education mission.",
+        "I applied for this role in order to I contribute your education mission.",
+        "I applied for this role so that I can contribute to your education mission."
+      ],
+      "correctOption": "I applied for this role so that I can contribute to your education mission.",
+      "explanation": "\"Agar saya dapat berkontribusi\" paling alami memakai \"so that I can contribute\"."
+    },
+    {
+      "id": "s199-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I want to collaborate with senior engineers in order to learn faster.\"",
+      "targetSentence": "Saya ingin berkolaborasi dengan insinyur senior agar bisa belajar lebih cepat.",
+      "options": [
+        "Saya ingin membandingkan gaji bulanan di dua perusahaan berbeda.",
+        "Saya sedang mencari jadwal wawancara baru dengan bagian sumber daya manusia.",
+        "Saya ingin berkolaborasi dengan insinyur senior agar bisa belajar lebih cepat.",
+        "Saya sudah menyelesaikan kontrak kerja lama saya di bulan lalu."
+      ],
+      "correctOption": "Saya ingin berkolaborasi dengan insinyur senior agar bisa belajar lebih cepat.",
+      "explanation": "\"Collaborate ... in order to learn faster\" berarti \"berkolaborasi ... agar bisa belajar lebih cepat\"."
+    },
+    {
+      "id": "s199-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each career motivation word with its Indonesian meaning.",
+      "targetSentence": "Matched four role motivation terms.",
+      "pairs": [
+        {
+          "left": "mission",
+          "right": "misi organisasi"
+        },
+        {
+          "left": "impact",
+          "right": "dampak nyata"
+        },
+        {
+          "left": "collaborate",
+          "right": "berkolaborasi"
+        },
+        {
+          "left": "alignment",
+          "right": "keselarasan visi"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for explaining why a specific role excites you."
+    },
+    {
+      "id": "s199-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this interview motivation exchange into natural order.",
+      "targetSentence": "Manager: Why does this specific role stand out to you right now? Applicant: I would love to join in order to collaborate on tools with direct student impact. Manager: That aligns closely with our goals—we are expanding our learning team this quarter.",
+      "dialogueLines": [
+        {
+          "speaker": "Manager",
+          "text": "That aligns closely with our goals—we are expanding our learning team this quarter."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Why does this specific role stand out to you right now?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "I would love to join in order to collaborate on tools with direct student impact."
+        }
+      ],
+      "correctOrder": [
+        "Manager: Why does this specific role stand out to you right now?",
+        "Applicant: I would love to join in order to collaborate on tools with direct student impact.",
+        "Manager: That aligns closely with our goals—we are expanding our learning team this quarter."
+      ],
+      "explanation": "Motivation question -> specific purpose-clause answer -> manager affirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s199-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 197,
+      "prompt": "[Review from Stage 197] Complete: \"I am good ___ translating complex ideas for non-technical teams.\"",
+      "targetSentence": "I am good at translating complex ideas for non-technical teams.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "with"
+      ],
+      "correctOption": "at",
+      "explanation": "Reviews Stage 197 \"good at + verb-ing\"."
+    },
+    {
+      "id": "s199-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 196,
+      "prompt": "[Review from Stage 196] Pick the sentence that uses past simple correctly for a finished role.",
+      "flawedSentence": "In 2022, I have managed a small customer support squad.",
+      "targetSentence": "In 2022, I managed a small customer support squad.",
+      "options": [
+        "In 2022, I am managing a small customer support squad.",
+        "In 2022, I have been managing a small customer support squad.",
+        "In 2022, I managed a small customer support squad.",
+        "In 2022, I manages a small customer support squad."
+      ],
+      "correctOption": "In 2022, I managed a small customer support squad.",
+      "explanation": "Reviews Stage 196 past simple for finished past dates."
+    }
+  ],
+  "contentStatus": "authored"
+}

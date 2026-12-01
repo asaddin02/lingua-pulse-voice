@@ -1,0 +1,365 @@
+{
+  "testId": 12,
+  "code": "IELTS-READ",
+  "title": "IELTS-Style Academic Reading & Paraphrasing",
+  "category": "IELTS-Style Practice",
+  "scoringScale": "Deterministic MCQ % + Estimated Band Range",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t12-read-1",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (Main Idea)",
+      "prompt": "What is the primary point of this opening paragraph on urban microclimates?",
+      "scriptOrPassage": "When climatologists speak of the urban heat island effect, newspapers often portray an entire metropolis as a uniformly overheated dome. High-resolution thermal mapping, however, tells a far more fragmented story. Within a single square kilometer of a dense city, afternoon air temperatures can vary by more than four degrees Celsius depending on street-canyon geometry, pavement reflectivity, and the continuity of overhead tree canopies. Understanding these fine-grained urban microclimates is increasingly essential for targeting heat-mitigation budgets where residents face the sharpest physiological stress.",
+      "options": [
+        "Urban heat varies sharply across small neighborhoods rather than affecting an entire city uniformly",
+        "Newspaper weather forecasts are always four degrees too low in summer",
+        "Municipal budgets should focus exclusively on planting rural forests outside city limits",
+        "Thermal mapping proves that dense cities are generally cooler than rural countryside"
+      ],
+      "correctOption": "Urban heat varies sharply across small neighborhoods rather than affecting an entire city uniformly",
+      "explanation": "The passage contrasts the simplified 'uniformly overheated dome' image with fine-grained thermal variation within a single square kilometer."
+    },
+    {
+      "id": "t12-read-2",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Narrow street canyons lined with tall buildings always remain cooler than wide boulevards throughout both day and night.",
+      "scriptOrPassage": "Street-canyon geometry—the ratio of building height to street width—plays a paradoxical role in urban temperature regulation. During peak midday sun, deep narrow canyons cast extensive shade over asphalt and sidewalks, keeping pedestrian-level air noticeably cooler than along exposed wide avenues. After sunset, however, those same vertical facades trap outgoing longwave infrared radiation through multiple reflections, slowing nighttime cooling and keeping dense downtown corridors warmer than open suburban streets until dawn.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "False",
+      "explanation": "The text explicitly contradicts 'throughout both day and night': narrow canyons are cooler at midday due to shade, but warmer at night because facades trap outgoing radiation."
+    },
+    {
+      "id": "t12-read-3",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (Detail & Paraphrase)",
+      "prompt": "What unintended drawback did researchers observe when highly reflective 'cool pavements' were applied to unshaded pedestrian plazas?",
+      "scriptOrPassage": "Seeking rapid interventions, several sun-belt municipalities have coated dark asphalt with high-albedo light-colored sealants designed to bounce solar radiation back toward the sky. While surface temperatures of the treated pavement fell by up to eight degrees Celsius, biometeorologists measuring human thermal comfort uncovered a surprising side effect: in wide, unshaded plazas, reflected shortwave glare bounced directly onto pedestrians' faces and torsos, slightly raising perceived heat stress despite the cooler ground beneath their shoes.",
+      "options": [
+        "The sealants dissolved rapidly during light summer rainstorms",
+        "Motorists lost tire traction on dry coated roads",
+        "Ground surface temperatures rose by eight degrees Celsius",
+        "Reflected solar glare increased perceived heat exposure for pedestrians"
+      ],
+      "correctOption": "Reflected solar glare increased perceived heat exposure for pedestrians",
+      "explanation": "Although pavement surface temperatures dropped, reflected shortwave radiation hit pedestrians directly, raising perceived heat stress."
+    },
+    {
+      "id": "t12-read-4",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (Vocabulary in Context)",
+      "prompt": "In the context of this paragraph, what does the word 'mitigated' mean?",
+      "scriptOrPassage": "By contrast, continuous urban tree canopies cool streets through two complementary mechanisms: direct solar interception and evapotranspiration, whereby leaves release moisture vapor that absorbs latent heat from surrounding air. Even modest pocket parks spaced every few hundred meters can create stepping-stone cooling corridors, ensuring that heat spikes along busy transit arterials are substantially mitigated without requiring wholesale demolition of existing blocks.",
+      "options": [
+        "Measured with satellites",
+        "Permanently eliminated",
+        "Reduced in severity",
+        "Shifted to neighboring suburbs"
+      ],
+      "correctOption": "Reduced in severity",
+      "explanation": "Here 'substantially mitigated' means the heat spikes are significantly lessened or eased in intensity."
+    },
+    {
+      "id": "t12-read-5",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Stuttgart's urban ventilation corridors have reduced annual municipal hospital admissions by exactly 18 percent.",
+      "scriptOrPassage": "Airflow design is equally pivotal. In Stuttgart, Germany, municipal planners have protected vegetated hillside 'ventilation corridors' for decades, restricting high-rise construction along key valley slopes so cool katabatic breezes can drain down from surrounding forests into the city basin after dusk. Urban climatologists frequently cite Stuttgart as a benchmark for integrating topography into zoning law rather than fighting local wind regimes with glass towers.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "Not Given",
+      "explanation": "The passage describes Stuttgart's protected ventilation corridors and zoning laws, but mentions nothing about hospital admission statistics."
+    },
+    {
+      "id": "t12-read-6",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (Inference)",
+      "prompt": "What can be inferred about the relationship between neighborhood wealth and urban heat exposure in many cities?",
+      "scriptOrPassage": "Recent socio-ecological audits across North American and European cities reveal that microclimate disparities rarely occur by chance. Districts with historically higher median incomes tend to feature mature street trees, permeable lawns, and lower lot-coverage ratios, whereas industrial-adjacent working-class neighborhoods often contain expansive freight yards, dark warehouse roofs, and sparse greenery—producing persistent summer temperature gaps of three to five degrees between postal codes only minutes apart.",
+      "options": [
+        "Affluent neighborhoods experience higher heat because they have larger houses",
+        "Lower-income districts frequently endure measurably hotter microclimates due to sparser tree cover and denser impervious surfaces",
+        "Industrial freight yards automatically cool surrounding streets at night",
+        "Temperature differences between nearby postal codes are caused solely by elevation"
+      ],
+      "correctOption": "Lower-income districts frequently endure measurably hotter microclimates due to sparser tree cover and denser impervious surfaces",
+      "explanation": "The text links wealthier areas to mature trees and permeable lawns, while working-class areas have dark roofs and sparse greenery, creating a 3–5°C gap."
+    },
+    {
+      "id": "t12-read-7",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Water-permeable paving blocks help cool urban streets partly by allowing retained moisture to evaporate after rainfall.",
+      "scriptOrPassage": "Permeable paving systems—interlocking concrete pavers with gravel-filled joints or porous asphalt mixes—offer a dual hydrologic and thermal advantage. Instead of shedding storm runoff immediately into concrete drains, permeable surfaces hold a fraction of rainwater in their sub-base layers. As sunlight warms the street following a shower, gradual evaporation from those damp pores draws heat away from the pavement surface.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "True",
+      "explanation": "The passage directly confirms that retained rainwater in permeable sub-base layers evaporates in sunlight, drawing heat away from the pavement."
+    },
+    {
+      "id": "t12-read-8",
+      "section": "reading",
+      "partLabel": "Passage 1 — Urban Microclimates (Writer's Conclusion)",
+      "prompt": "What overarching strategy do urban climatologists recommend in the concluding paragraph?",
+      "scriptOrPassage": "No single material swap can rescue an overheated city. Effective adaptation requires layering complementary interventions—pairing high-albedo rooftops with shaded street trees, permeable courtyards, and preserved wind pathways—tailored to each district's specific humidity, sun angle, and building density. Treated as core public infrastructure rather than cosmetic landscaping, microclimate design can meaningfully lower peak cooling demand and safeguard vulnerable residents during prolonged heatwaves.",
+      "options": [
+        "Relocating all dense neighborhoods to forested mountain slopes",
+        "Mandating identical reflective roof coatings across every climate zone",
+        "Combining multiple site-specific cooling measures as core civic infrastructure",
+        "Relying solely on expanded residential air-conditioning rebates"
+      ],
+      "correctOption": "Combining multiple site-specific cooling measures as core civic infrastructure",
+      "explanation": "The conclusion stresses layering complementary, locally tailored interventions and treating microclimate design as core infrastructure."
+    },
+    {
+      "id": "t12-read-9",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (Main Idea)",
+      "prompt": "What misconception about pre-modern Indian Ocean navigation does the author challenge?",
+      "scriptOrPassage": "Older maritime histories often assumed that before the arrival of European square-rigged caravels in the late fifteenth century, Indian Ocean sailors hugged coastlines timidly, reluctant to venture out of sight of land. Excavations of sunken merchant hulls and medieval Arabic navigational treatises overturn that caricature entirely. For more than a millennium, mariners from Arabia, East Africa, Gujarat, and the Malay Archipelago orchestrated predictable open-ocean crossings spanning thousands of kilometers.",
+      "options": [
+        "The belief that pre-modern Indian Ocean sailors avoided open-ocean voyages",
+        "The idea that Arabic navigators kept written records",
+        "The assumption that trade occurred between Gujarat and East Africa",
+        "The claim that European caravels ever entered the Indian Ocean"
+      ],
+      "correctOption": "The belief that pre-modern Indian Ocean sailors avoided open-ocean voyages",
+      "explanation": "The passage explicitly overturns the older assumption that sailors timidly hugged coastlines before the late fifteenth century."
+    },
+    {
+      "id": "t12-read-10",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (Detail & Paraphrase)",
+      "prompt": "How did the seasonal monsoon wind cycle shape the rhythm of Indian Ocean commerce?",
+      "scriptOrPassage": "The engine of this oceanic network was the reliable biannual reversal of the monsoon winds. From November to February, northeast winds propelled vessels smoothly from western India and the Persian Gulf southwestward toward Swahili coast ports like Kilwa and Mombasa. Between April and September, the southwest monsoon reversed direction, carrying laden ships back across the Arabian Sea. Because captains had to wait months for the wind shift, trading crews routinely wintered in foreign ports, fostering cosmopolitan coastal communities and enduring intermarriage.",
+      "options": [
+        "Violent year-round storms forced merchants to ship goods strictly overland",
+        "Unchanging westerly winds allowed ships to complete six round trips every year",
+        "Captains sailed only at night to avoid daytime monsoon gusts",
+        "Predictable wind reversals dictated outbound and return seasons, encouraging long layovers and cultural exchange"
+      ],
+      "correctOption": "Predictable wind reversals dictated outbound and return seasons, encouraging long layovers and cultural exchange",
+      "explanation": "The biannual monsoon reversal structured outbound/return voyages and required multi-month layovers that built cosmopolitan port societies."
+    },
+    {
+      "id": "t12-read-11",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Traditional Indian Ocean stitched-plank hulls were held together with iron nails hammered through teak ribs.",
+      "scriptOrPassage": "Shipwrights across the basin favored an ingenious construction method suited to coral-studded harbors: sewn or stitched-plank hulls. Rather than fastening teak planks with iron nails—which corroded rapidly in warm saline waters and made hulls rigid—builders drilled paired holes along plank edges and lashed them tightly with coconut-husk coir cordage, caulked with tree resin and shark oil. The resulting hull flexed safely over shallow reefs without splitting open.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "False",
+      "explanation": "The passage explicitly states builders avoided iron nails, instead lashing teak planks with coconut-husk coir cordage."
+    },
+    {
+      "id": "t12-read-12",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (Vocabulary in Context)",
+      "prompt": "In this excerpt, what does the word 'entrepôt' refer to?",
+      "scriptOrPassage": "Rather than sailing directly from southern China to the Red Sea in a single perilous voyage, most merchants operated within segmented regional legs linked by bustling entrepôts such as Melaka, Calicut, and Aden. At these strategic transshipment hubs, cargoes of Chinese stoneware, Moluccan cloves, Indian cotton textiles, and East African ivory changed hands, were taxed by local sultans, and reloaded onto vessels optimized for the next leg of the monsoon calendar.",
+      "options": [
+        "A royal tax exemption granted exclusively to foreign ambassadors",
+        "A major port where goods are received, traded, and transferred between ships",
+        "A specialized wooden instrument used to measure star altitude",
+        "A seasonal dry dock used for repairing storm-damaged sails"
+      ],
+      "correctOption": "A major port where goods are received, traded, and transferred between ships",
+      "explanation": "The passage defines entrepôts in context as 'strategic transshipment hubs' where cargoes changed hands and were reloaded."
+    },
+    {
+      "id": "t12-read-13",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (Inference)",
+      "prompt": "Why have archaeologists found far more ceramic shards than silk or spice remnants at ancient Indian Ocean shipwreck sites?",
+      "scriptOrPassage": "Reconstructing the true composition of ancient cargoes requires careful allowance for preservation bias. Underwater excavations—such as the ninth-century Belitung wreck off Indonesia—yield tens of thousands of intact Tang-dynasty Changsha bowls because stoneware survives centuries of immersion intact and doubled as heavy bottom ballast. By contrast, high-value organic commodities like pepper, frankincense, camphor, and fine dyed textiles usually dissolve in warm seawater, leaving researchers to cross-check surviving pottery against medieval customs ledgers.",
+      "options": [
+        "Organic goods floated ashore and were collected by coastal villagers",
+        "Merchants rarely bothered to transport spices or textiles by sea",
+        "Stoneware resists underwater decay far better than organic goods like spices and textiles",
+        "Medieval customs officials confiscated all textiles before ships left port"
+      ],
+      "correctOption": "Stoneware resists underwater decay far better than organic goods like spices and textiles",
+      "explanation": "The passage explains 'preservation bias': stoneware survives immersion intact, whereas spices, resins, and textiles dissolve in warm seawater."
+    },
+    {
+      "id": "t12-read-14",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: The kamal allowed Indian Ocean navigators to determine their exact east-west longitude within two nautical miles.",
+      "scriptOrPassage": "Out of sight of land, navigators relied on celestial altitude measurement using the kamal—a deceptively simple rectangular horn or wooden card threaded at its center with a knotted string. Holding the relevant knot between the teeth and aligning the bottom edge of the card with the sea horizon, a pilot checked whether Polaris or another guide star touched the upper edge. This technique enabled remarkably accurate latitude sailing along fixed east-west parallels toward target harbors.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "False",
+      "explanation": "The text states the kamal enabled accurate latitude sailing (north-south position along parallels), not east-west longitude."
+    },
+    {
+      "id": "t12-read-15",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Written credit notes used by medieval Indian Ocean merchant guilds carried interest rates capped by imperial decree.",
+      "scriptOrPassage": "Long-distance trust rested on remarkably sophisticated commercial institutions. Merchant guilds operating across South India, Yemen, and Cairo circulated written credit instruments—such as the suftaja—that allowed a trader to deposit silver in one port and draw equivalent funds from an associate thousands of kilometers away, sharply reducing the hazard of carrying bullion past coastal pirates.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "Not Given",
+      "explanation": "The passage explains how the suftaja credit note reduced the risk of carrying bullion, but makes no mention of interest rates or imperial caps."
+    },
+    {
+      "id": "t12-read-16",
+      "section": "reading",
+      "partLabel": "Passage 2 — Ancient Maritime Trade (Writer's Purpose)",
+      "prompt": "Why does the author mention the coexistence of multiple legal traditions inside medieval port cities?",
+      "scriptOrPassage": "Perhaps the most striking legacy of this maritime era was its commercial pragmatism. Rulers of thriving entrepôts realized that coercive tariffs or biased courts quickly drove mobile fleets to rival harbors down the coast. Consequently, port authorities often appointed respected foreign merchants as shahbandars—harbor masters who mediated disputes according to the visiting community's own commercial customs—creating an early model of rules-based international trade.",
+      "options": [
+        "To illustrate how competitive port rulers used fair, pragmatic governance to attract mobile maritime commerce",
+        "To prove that tariffs were never collected anywhere in the Indian Ocean",
+        "To show that foreign merchants routinely overthrew local sultans",
+        "To argue that medieval port cities suffered from constant violent legal disputes"
+      ],
+      "correctOption": "To illustrate how competitive port rulers used fair, pragmatic governance to attract mobile maritime commerce",
+      "explanation": "The author cites shahbandars and plural commercial customs to demonstrate the commercial pragmatism that kept fleets returning."
+    },
+    {
+      "id": "t12-read-17",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (Main Idea)",
+      "prompt": "What central model of memory formation does this opening passage explain?",
+      "scriptOrPassage": "Experiencing an event does not instantaneously etch it into permanent neural storage. Instead, freshly encoded memories begin in a fragile, labile state heavily dependent on the hippocampus, a seahorse-shaped structure deep in the temporal lobe. Over hours, days, and sometimes years, a process known as systems consolidation gradually reorganizes those traces, strengthening distributed connections across the neocortex so that long-term recollections can eventually be retrieved even without continuous hippocampal scaffolding.",
+      "options": [
+        "Permanent memories are stored exclusively inside the hippocampus for life",
+        "The neocortex erases all new experiences every twenty-four hours",
+        "Human memory operates identically to an instantaneous digital camera file",
+        "Memories transition gradually from fragile hippocampal dependence to stable neocortical networks"
+      ],
+      "correctOption": "Memories transition gradually from fragile hippocampal dependence to stable neocortical networks",
+      "explanation": "The paragraph outlines systems consolidation: fragile memories start in the hippocampus and gradually stabilize across neocortical networks."
+    },
+    {
+      "id": "t12-read-18",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (Detail & Paraphrase)",
+      "prompt": "What happens during hippocampal 'sharp-wave ripples' in slow-wave sleep?",
+      "scriptOrPassage": "Neuroscientists tracking electrical activity in sleeping brains have found that consolidation is far from passive rest. During deep slow-wave sleep, the hippocampus generates rapid bursts of coordinated firing called sharp-wave ripples, replaying compressed neural sequences from daytime learning at up to twenty times normal waking speed. When these ripples align precisely with slower cortical oscillations known as sleep spindles, synaptic links between related cortical neurons are selectively reinforced.",
+      "options": [
+        "Motor neurons fire at full strength to physically re-enact daytime movements",
+        "Compressed daytime neural sequences replay rapidly and coordinate with sleep spindles to strengthen cortical links",
+        "The brain shuts down all electrical activity across both the hippocampus and cortex",
+        "Recent memories are intentionally scrambled to prevent vivid dreaming"
+      ],
+      "correctOption": "Compressed daytime neural sequences replay rapidly and coordinate with sleep spindles to strengthen cortical links",
+      "explanation": "Sharp-wave ripples replay compressed daytime patterns at up to 20x speed, reinforcing cortical connections when aligned with sleep spindles."
+    },
+    {
+      "id": "t12-read-19",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: According to the synaptic homeostasis hypothesis, sleep strengthens every single synapse formed during the day equally.",
+      "scriptOrPassage": "A complementary theory—the synaptic homeostasis hypothesis—emphasizes that unrestricted learning during wakefulness carries a steep metabolic cost. Because daytime encoding continuously builds and strengthens synapses across the brain, neural circuits would quickly saturate and lose signal clarity if left unchecked. Deep sleep counteracts this overload by globally downscaling synaptic weights: weak, incidental connections fade below threshold, while strongly activated, meaningful pathways survive with a sharper signal-to-noise ratio.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "False",
+      "explanation": "The hypothesis states sleep globally downscales synaptic weights so weak connections fade while only strongly activated pathways survive."
+    },
+    {
+      "id": "t12-read-20",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (Vocabulary in Context)",
+      "prompt": "What does the phrase 'tag-and-capture' refer to in the context of emotional memory?",
+      "scriptOrPassage": "Not all daytime experiences receive equal priority during overnight consolidation. Emotionally arousing events trigger norepinephrine release from the locus coeruleus and engage the amygdala, which signals the hippocampus to mark specific recent traces for preferential stabilization. Intriguingly, behavioral experiments reveal a 'tag-and-capture' effect: even neutral facts learned shortly before a surprising or emotionally vivid experience can piggyback on that neuromodulatory surge and enjoy enhanced retention days later.",
+      "options": [
+        "A mechanism whereby nearby neutral memories benefit from the chemical stabilization triggered by an emotional event",
+        "A conscious mnemonic trick where students highlight textbook pages in yellow",
+        "A laboratory software tool used to label brain scans in alphabetical order",
+        "A forgetting disorder that erases emotionally painful episodes immediately"
+      ],
+      "correctOption": "A mechanism whereby nearby neutral memories benefit from the chemical stabilization triggered by an emotional event",
+      "explanation": "The text explains that neutral facts learned shortly before an emotionally vivid event piggyback on the neuromodulatory surge for better retention."
+    },
+    {
+      "id": "t12-read-21",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (Inference)",
+      "prompt": "What does the phenomenon of 'memory reconsolidation' imply about recalling an old event?",
+      "scriptOrPassage": "For decades, textbook diagrams depicted consolidated long-term memories as immutable archive files once stored in the cortex. Modern reconsolidation research has complicated that picture: retrieving a stable memory briefly returns it to a malleable state, during which newly encountered context or subtly misleading cues can be woven into the original trace before it restabilizes. While this flexibility helps people update outdated knowledge, it also explains why eyewitness accounts can drift unintentionally over repeated retellings.",
+      "options": [
+        "Long-term memories cannot be modified once twenty-four hours have elapsed",
+        "Retrieving an old memory permanently locks it against any future change",
+        "Each act of remembering temporarily reopens the memory to updating or unintentional distortion",
+        "Eyewitness testimony grows more factually exact every time a witness repeats it"
+      ],
+      "correctOption": "Each act of remembering temporarily reopens the memory to updating or unintentional distortion",
+      "explanation": "Reconsolidation returns a retrieved memory to a malleable state, allowing either useful updating or unintentional drift."
+    },
+    {
+      "id": "t12-read-22",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Brief periods of quiet, wakeful rest without smartphone stimulation can support early memory stabilization.",
+      "scriptOrPassage": "Although full nocturnal sleep delivers the deepest consolidation benefits, researchers have also documented measurable gains from 'wakeful rest.' In controlled trials where participants learned unfamiliar word lists or spatial routes, those who sat quietly with their eyes closed for ten minutes immediately afterward retained significantly more detail a week later than peers who spent those same ten minutes scrolling through news feeds or solving unrelated puzzles—suggesting that uninterrupted quiet allows early hippocampal replay to begin before interference arrives.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "True",
+      "explanation": "Participants who rested quietly for ten minutes without scrolling or puzzles retained significantly more detail a week later."
+    },
+    {
+      "id": "t12-read-23",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (True/False/Not Given)",
+      "prompt": "TRUE, FALSE, or NOT GIVEN: Commercial wearable headbands that play rhythmic pink noise during sleep have been approved by medical regulators to cure dementia.",
+      "scriptOrPassage": "Inspired by spindle-ripple coupling, several sleep laboratories have tested acoustic closed-loop stimulation, delivering soft, precisely timed bursts of pink noise synchronized to the peaks of a sleeper's slow brain waves. In small trials with healthy volunteers, the technique modestly enhanced overnight slow-wave amplitude and next-morning word-pair recall, though investigators caution that long-term safety and efficacy in older clinical populations remain under active study.",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "correctOption": "Not Given",
+      "explanation": "The passage mentions small laboratory trials with healthy volunteers and ongoing study in older groups, with no mention of regulatory approval to cure dementia."
+    },
+    {
+      "id": "t12-read-24",
+      "section": "reading",
+      "partLabel": "Passage 3 — Cognitive Memory Consolidation (Argument Evaluation)",
+      "prompt": "What practical educational takeaway follows directly from the research on spaced retrieval and sleep consolidation?",
+      "scriptOrPassage": "Taken together, consolidation science challenges the enduring student habit of marathon overnight cramming. Compressing six hours of study into a single sleep-deprived night floods hippocampal capacity while depriving the brain of the slow-wave replay cycles required to integrate new concepts into existing schemas. Distributing shorter study blocks across several days—interleaved with active self-testing and adequate sleep—consistently produces deeper, more transferable mastery with less total time spent staring at notes.",
+      "options": [
+        "Passive re-reading of notes is more effective than active self-testing",
+        "Sleep only helps physical motor skills and has no effect on academic concepts",
+        "Studying for six continuous hours without sleep maximizes hippocampal integration",
+        "Shorter study sessions spaced across multiple days with self-testing and sleep outperform marathon cramming"
+      ],
+      "correctOption": "Shorter study sessions spaced across multiple days with self-testing and sleep outperform marathon cramming",
+      "explanation": "The final sentence directly concludes that distributed study blocks interleaved with active self-testing and adequate sleep produce deeper mastery."
+    }
+  ],
+  "grammarVocabItems": [],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

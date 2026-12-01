@@ -1,0 +1,322 @@
+{
+  "stageId": 372,
+  "stageNumber": 372,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Defending Ethical AI & Provenance Standards",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Principled argumentation & formal register",
+  "vocabTheme": "Authenticity, C2PA, transparency, trust",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Principled argumentation & formal register",
+    "grammarSummary": "Advocate for ethical AI governance and cryptographic provenance (such as C2PA) with formal C1 precision using mandative subjunctive (imperative that...), negative inversion (Not only / Seldom), and inverted conditionals (Were platforms to strip credentials...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only do C2PA credentials verify media authenticity, but they preserve cryptographic transparency across distribution channels.",
+      "It is imperative that generative platforms embed tamper-evident provenance metadata at creation time.",
+      "Were social networks to strip provenance manifests upon upload, public trust in digital journalism would erode."
+    ],
+    "indonesianNote": "Saat membela standar etika AI dan asal-usul konten digital (seperti C2PA), gunakan register formal yang berprinsip. Struktur subjunktif mandatif (\"It is essential that platforms preserve...\") dan inversi negatif membantu argumen kebijakan Anda terdengar objektif sekaligus meyakinkan.",
+    "vocab": [
+      {
+        "word": "provenance",
+        "pos": "noun",
+        "ipa": "/ˈprɒvənəns/",
+        "meaningEn": "Verifiable origin and edit history of a digital media asset",
+        "glossId": "asal-usul konten terverifikasi",
+        "example": "Cryptographic provenance lets audiences trace how an image was created."
+      },
+      {
+        "word": "authenticity",
+        "pos": "noun",
+        "ipa": "/ˌɔːθɛnˈtɪsəti/",
+        "meaningEn": "Proven genuineness confirming content has not been deceptively altered",
+        "glossId": "keaslian yang dapat dibuktikan",
+        "example": "Newsrooms rely on open authenticity standards to verify field footage."
+      },
+      {
+        "word": "C2PA",
+        "pos": "noun",
+        "ipa": "/ˌsiː tuː piː ˈeɪ/",
+        "meaningEn": "Open technical standard embedding signed provenance manifests inside media files",
+        "glossId": "standar sertifikasi asal konten C2PA",
+        "example": "Embedding C2PA manifests ensures synthetic disclosures survive across platforms."
+      },
+      {
+        "word": "tamper-evident",
+        "pos": "adjective",
+        "ipa": "/ˈtæmpər ˈɛvɪdənt/",
+        "meaningEn": "Designed so any unauthorized modification immediately becomes detectable",
+        "glossId": "mendeteksi perubahan tidak sah",
+        "example": "Cryptographic hashes create a tamper-evident seal around published assets."
+      },
+      {
+        "word": "transparency",
+        "pos": "noun",
+        "ipa": "/trænsˈpærənsi/",
+        "meaningEn": "Open disclosure of synthetic generation and algorithmic decision processes",
+        "glossId": "keterbukaan proses digital",
+        "example": "Meaningful AI transparency empowers readers rather than policing speech."
+      },
+      {
+        "word": "watermarks",
+        "pos": "noun",
+        "ipa": "/ˈwɔːtərmɑːrks/",
+        "meaningEn": "Imperceptible signals embedded inside media to indicate synthetic origin",
+        "glossId": "tanda air digital tersembunyi",
+        "example": "Pairing durable watermarks with signed manifests strengthens media verification."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s372-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to defend cryptographic provenance with negative inversion.",
+      "targetSentence": "Not only does C2PA verify authenticity, but it builds lasting public trust.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "c2pa",
+        "verify",
+        "authenticity",
+        "but",
+        "it",
+        "builds",
+        "lasting",
+        "public",
+        "trust",
+        "do",
+        "verifies"
+      ],
+      "hint": "Place \"does\" before \"C2PA\" and keep \"verify\" in base form.",
+      "explanation": "Negative inversion emphasizes both technical authenticity and audience trust."
+    },
+    {
+      "id": "s372-ex02",
+      "type": "word_bank",
+      "prompt": "Build a mandative subjunctive policy stance on provenance metadata.",
+      "targetSentence": "It is imperative that distribution platforms preserve signed provenance manifests intact.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "distribution",
+        "platforms",
+        "preserve",
+        "signed",
+        "provenance",
+        "manifests",
+        "intact",
+        "preserves",
+        "preserved"
+      ],
+      "hint": "Use bare infinitive \"preserve\" after \"imperative that\".",
+      "explanation": "Mandative subjunctive expresses a principled technical governance requirement."
+    },
+    {
+      "id": "s372-ex03",
+      "type": "word_bank",
+      "prompt": "Construct an inverted conditional warning against stripping metadata.",
+      "targetSentence": "Were networks to strip C2PA credentials, media transparency would collapse rapidly.",
+      "wordTiles": [
+        "were",
+        "networks",
+        "to",
+        "strip",
+        "c2pa",
+        "credentials",
+        "media",
+        "transparency",
+        "would",
+        "collapse",
+        "rapidly",
+        "was",
+        "collapsed"
+      ],
+      "hint": "Open with \"Were networks to strip C2PA credentials\".",
+      "explanation": "Inverted second conditional clarifies the systemic risk of metadata stripping."
+    },
+    {
+      "id": "s372-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the ethical AI principle: \"___ can proprietary detection alone match open cryptographic provenance for verifiable authenticity.\"",
+      "targetSentence": "Seldom can proprietary detection alone match open cryptographic provenance for verifiable authenticity.",
+      "options": [
+        "Seldom",
+        "Often",
+        "Always",
+        "Usually"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "Fronting \"Seldom\" triggers modal inversion (\"Seldom can...\")."
+    },
+    {
+      "id": "s372-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional industry pledge: \"___ that generative studios adopt C2PA signing by default, downstream verification becomes effortless.\"",
+      "targetSentence": "Provided that generative studios adopt C2PA signing by default, downstream verification becomes effortless.",
+      "options": [
+        "Whereas",
+        "Despite",
+        "Provided",
+        "Unless"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" defines the exact adoption condition unlocking ecosystem verification."
+    },
+    {
+      "id": "s372-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive verb error.",
+      "flawedSentence": "It is essential that every synthetic media pipeline embeds tamper-evident watermarks at export.",
+      "targetSentence": "It is essential that every synthetic media pipeline embed tamper-evident watermarks at export.",
+      "options": [
+        "It is essential that every synthetic media pipeline embedding tamper-evident watermarks at export.",
+        "It is essential that every synthetic media pipeline embed tamper-evident watermarks at export.",
+        "It is essential for every synthetic media pipeline embeds tamper-evident watermarks at export.",
+        "It is essential that every synthetic media pipeline embedded tamper-evident watermarks at export."
+      ],
+      "correctOption": "It is essential that every synthetic media pipeline embed tamper-evident watermarks at export.",
+      "explanation": "Mandative subjunctive uses bare infinitive \"embed\" after \"essential that\"."
+    },
+    {
+      "id": "s372-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact provenance defense statement.",
+      "targetSentence": "Had publishers standardized C2PA provenance earlier, synthetic impersonation scams would have faced steeper friction.",
+      "hint": "Notice the inverted third conditional \"Had publishers standardized\".",
+      "explanation": "Frames provenance adoption as practical harm reduction rather than bureaucracy."
+    },
+    {
+      "id": "s372-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this principled policy argument aloud with formal clarity.",
+      "targetSentence": "Rarely does an open technical standard align regulatory compliance, brand safety, and audience trust so cleanly.",
+      "phoneticTip": "Stress \"Rarely\", \"compliance\", \"brand safety\", and \"audience trust\".",
+      "explanation": "Inversion elevates a technical standard into a shared strategic value."
+    },
+    {
+      "id": "s372-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi pengembang AI untuk menjaga keterbukaan proses digital tanpa mengorbankan privasi pencipta konten.",
+      "prompt": "Translate into formal AI-policy English: \"Sangat penting bagi pengembang AI untuk menjaga keterbukaan proses digital tanpa mengorbankan privasi pencipta konten.\"",
+      "targetSentence": "It is imperative that AI developers uphold transparency without compromising creator privacy.",
+      "options": [
+        "It is imperative that AI developers uphold transparency without compromising creator privacy.",
+        "It is optional whether AI developers publish transparency notes after compromising privacy.",
+        "It is imperative that AI developers remove transparency while exposing creator privacy.",
+        "AI developers essentially ignored transparency because creator privacy stopped mattering."
+      ],
+      "correctOption": "It is imperative that AI developers uphold transparency without compromising creator privacy.",
+      "explanation": "Uses mandative subjunctive \"imperative that AI developers uphold\"."
+    },
+    {
+      "id": "s372-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Tamper-evident provenance manifests allow journalists to verify authenticity without relying on opaque black-box detectors.\"",
+      "targetSentence": "Manifes asal-usul yang mendeteksi perubahan tidak sah memungkinkan jurnalis memverifikasi keaslian tanpa bergantung pada detektor tertutup yang tidak transparan.",
+      "options": [
+        "Jurnalis dilarang memverifikasi keaslian gambar kecuali menggunakan detektor tertutup berbayar.",
+        "Detektor tertutup yang tidak transparan jauh lebih diandalkan daripada standar asal-usul terbuka.",
+        "Manifes asal-usul menghapus seluruh informasi suntingan agar publik tidak mengetahui sumber gambar.",
+        "Manifes asal-usul yang mendeteksi perubahan tidak sah memungkinkan jurnalis memverifikasi keaslian tanpa bergantung pada detektor tertutup yang tidak transparan."
+      ],
+      "correctOption": "Manifes asal-usul yang mendeteksi perubahan tidak sah memungkinkan jurnalis memverifikasi keaslian tanpa bergantung pada detektor tertutup yang tidak transparan.",
+      "explanation": "Terjemahan presisi untuk istilah teknis \"tamper-evident provenance manifests\" dan \"black-box detectors\"."
+    },
+    {
+      "id": "s372-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each AI-provenance term with its Indonesian gloss.",
+      "targetSentence": "Matched four ethical AI provenance terms.",
+      "pairs": [
+        {
+          "left": "provenance",
+          "right": "asal-usul konten terverifikasi"
+        },
+        {
+          "left": "authenticity",
+          "right": "keaslian yang dapat dibuktikan"
+        },
+        {
+          "left": "tamper-evident",
+          "right": "mendeteksi perubahan tidak sah"
+        },
+        {
+          "left": "watermarks",
+          "right": "tanda air digital tersembunyi"
+        }
+      ],
+      "explanation": "Core vocabulary for advocating ethical AI and content provenance."
+    },
+    {
+      "id": "s372-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this policy-panel debate on C2PA provenance adoption.",
+      "targetSentence": "Panelist: Won't cryptographic provenance signing slow down creative workflows for small studios? CTO: Not when automated at export—C2PA manifests attach in milliseconds without altering how artists edit. Panelist: That addresses our latency concern while preserving clear authenticity signals for audiences.",
+      "dialogueLines": [
+        {
+          "speaker": "CTO",
+          "text": "Not when automated at export—C2PA manifests attach in milliseconds without altering how artists edit."
+        },
+        {
+          "speaker": "Panelist",
+          "text": "That addresses our latency concern while preserving clear authenticity signals for audiences."
+        },
+        {
+          "speaker": "Panelist",
+          "text": "Won't cryptographic provenance signing slow down creative workflows for small studios?"
+        }
+      ],
+      "correctOrder": [
+        "Panelist: Won't cryptographic provenance signing slow down creative workflows for small studios?",
+        "CTO: Not when automated at export—C2PA manifests attach in milliseconds without altering how artists edit.",
+        "Panelist: That addresses our latency concern while preserving clear authenticity signals for audiences."
+      ],
+      "explanation": "Practical friction objection -> concrete technical reassurance -> consensus on audience value."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s372-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 371,
+      "prompt": "[Review from Stage 371] Complete the policy-impact conditional: \"___ enforcement to begin next quarter, compliant studios would hold a clear lead.\"",
+      "targetSentence": "Were enforcement to begin next quarter, compliant studios would hold a clear lead.",
+      "options": [
+        "Did",
+        "Has",
+        "Were",
+        "Was"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews Stage 371 inverted conditional \"Were + subject + to-infinitive\"."
+    },
+    {
+      "id": "s372-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 369,
+      "prompt": "[Review from Stage 369] Choose the sentence with accurate C1 negative inversion.",
+      "flawedSentence": "Seldom external auditors approve unverified provenance claims without cryptographic logs.",
+      "targetSentence": "Seldom do external auditors approve unverified provenance claims without cryptographic logs.",
+      "options": [
+        "Seldom external auditors do approve unverified provenance claims without cryptographic logs.",
+        "Seldom do external auditors approve unverified provenance claims without cryptographic logs.",
+        "Seldom does external auditors approve unverified provenance claims without cryptographic logs.",
+        "Seldom approved external auditors unverified provenance claims without cryptographic logs."
+      ],
+      "correctOption": "Seldom do external auditors approve unverified provenance claims without cryptographic logs.",
+      "explanation": "Reviews Stage 369 negative inversion with plural subject \"external auditors\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,198 @@
+{
+  "stageId": 115,
+  "stageNumber": 115,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Apartment Hunting & Renting",
+  "focusTag": "comparatives_superlatives",
+  "grammarFocus": "As + adjective + as comparisons",
+  "vocabTheme": "Lease, utilities, deposit, furnished",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "As + adjective + as comparisons",
+    "grammarSummary": "When comparing apartments, use \"as + adjective + as\" to say two places are equal, \"not as + adjective + as\" to show a difference, alongside comparatives like \"brighter than\" or \"more convenient than\".",
+    "grammarFormula": "adj-er / more + adj + than | the + adj-est / the most + adj",
+    "grammarExamples": [
+      "This studio is as bright as the corner unit upstairs.",
+      "The monthly rent is not as expensive as the downtown loft.",
+      "Unit 4B is quieter than the ground floor and closer to the subway."
+    ],
+    "indonesianNote": "Gunakan \"as + kata sifat + as\" untuk membandingkan dua apartemen yang setara, dan \"not as + kata sifat + as\" untuk menyatakan sesuatu tidak se-tinggi/se-mahal pilihan lain.",
+    "vocab": [
+      {
+        "word": "lease",
+        "pos": "noun",
+        "ipa": "/liːs/",
+        "meaningEn": "A signed contract stating how long you rent a home",
+        "glossId": "kontrak sewa",
+        "example": "The standard lease lasts for twelve months."
+      },
+      {
+        "word": "utilities",
+        "pos": "noun",
+        "ipa": "/juːˈtɪlətiz/",
+        "meaningEn": "Basic home services such as water, gas, and electricity",
+        "glossId": "tagihan listrik dan air",
+        "example": "Are water and electricity utilities included in the rent?"
+      },
+      {
+        "word": "deposit",
+        "pos": "noun",
+        "ipa": "/dɪˈpɑːzɪt/",
+        "meaningEn": "Money held by the landlord until you move out safely",
+        "glossId": "uang jaminan sewa",
+        "example": "The security deposit equals one month of rent."
+      },
+      {
+        "word": "furnished",
+        "pos": "adjective",
+        "ipa": "/ˈfɜːrnɪʃt/",
+        "meaningEn": "Already equipped with beds, tables, and chairs",
+        "glossId": "berperabot lengkap",
+        "example": "This furnished apartment is ready for move-in today."
+      },
+      {
+        "word": "landlord",
+        "pos": "noun",
+        "ipa": "/ˈlændlɔːrd/",
+        "meaningEn": "The person who owns and rents out the property",
+        "glossId": "pemilik properti",
+        "example": "Our landlord repairs broken appliances quickly."
+      },
+      {
+        "word": "spacious",
+        "pos": "adjective",
+        "ipa": "/ˈspeɪʃəs/",
+        "meaningEn": "Having plenty of open room to move around",
+        "glossId": "luas dan lega",
+        "example": "The living area feels as spacious as a two-bedroom flat."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s115-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are touring two apartments with a rental agent. You just walked into Unit 5A after seeing Unit 2C downstairs.",
+      "npcLine": "So, how does this fifth-floor unit compare to the one we saw on the second floor?",
+      "prompt": "Compare the brightness and quietness using \"as...as\" or a comparative.",
+      "targetSentence": "This unit is much brighter than the second floor and just as spacious as Unit 2C.",
+      "options": [
+        "This unit is much brighter than the second floor and just as spacious as Unit 2C.",
+        "This unit is more brighter than the second floor and as spacious than Unit 2C.",
+        "Unit 2C was on the second floor, and this building has an elevator.",
+        "This unit is brighter as the second floor and the most spacious of Unit 2C."
+      ],
+      "correctOption": "This unit is much brighter than the second floor and just as spacious as Unit 2C.",
+      "explanation": "\"Brighter than\" and \"as spacious as\" compare two apartments accurately."
+    },
+    {
+      "id": "s115-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "You inspect the sofa, desk, and kitchen appliances and ask about the furniture.",
+      "npcLine": "This unit comes fully furnished, while the cheaper one down the street is empty.",
+      "prompt": "Point out that a furnished unit is more convenient than buying new furniture.",
+      "targetSentence": "A furnished place is definitely more convenient than buying everything myself.",
+      "options": [
+        "The empty apartment down the street is cheaper, so I'll buy new furniture.",
+        "A furnished place is definitely more convenient as buying everything myself.",
+        "A furnished place is definitely convenienter than buying everything myself.",
+        "A furnished place is definitely more convenient than buying everything myself."
+      ],
+      "correctOption": "A furnished place is definitely more convenient than buying everything myself.",
+      "explanation": "Multi-syllable adjectives like \"convenient\" take \"more ... than\"."
+    },
+    {
+      "id": "s115-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent hands you the monthly cost sheet showing rent and utility estimates.",
+      "npcLine": "Water is included in the lease, and electricity is billed separately each month.",
+      "prompt": "Check whether the total monthly cost is still as affordable as the other listing.",
+      "targetSentence": "With utilities added, is the total cost still as affordable as the listing near the park?",
+      "options": [
+        "With utilities added, is the total cost still affordabler than the listing near the park?",
+        "With utilities added, is the total cost still as affordable as the listing near the park?",
+        "With utilities added, is the total cost still as affordable than the listing near the park?",
+        "Is the internet speed here fast enough for working from home every day?"
+      ],
+      "correctOption": "With utilities added, is the total cost still as affordable as the listing near the park?",
+      "explanation": "\"As affordable as\" directly checks whether two total budgets match."
+    },
+    {
+      "id": "s115-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent explains that the landlord asks for a one-month security deposit and a one-year lease.",
+      "npcLine": "The landlord requires a one-month deposit and a twelve-month lease.",
+      "prompt": "Note positively that a one-month deposit is lower than other buildings you checked.",
+      "targetSentence": "That's great—a one-month deposit is not as high as the other buildings I visited.",
+      "options": [
+        "That's great—a one-month deposit is not as higher as the other buildings I visited.",
+        "That's great—a one-month deposit is not more high than the other buildings I visited.",
+        "That's great—a one-month deposit is not as high as the other buildings I visited.",
+        "A twelve-month lease is too long, so I'd rather look for a shorter stay."
+      ],
+      "correctOption": "That's great—a one-month deposit is not as high as the other buildings I visited.",
+      "explanation": "\"Not as high as\" politely highlights a favorable deposit amount."
+    },
+    {
+      "id": "s115-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You check your commute map and see the train station is only four minutes away.",
+      "npcLine": "The train station is right around the corner. Are you ready to apply?",
+      "prompt": "Confirm that this apartment is the best match for your commute.",
+      "targetSentence": "Yes, this is the best location I have seen—it's much closer than my current place.",
+      "options": [
+        "Yes, this is the best location I have seen—it's much closer than my current place.",
+        "Yes, this is the better location I have seen—it's as close than my current place.",
+        "Actually, I'd like to see a few more apartments farther from the station first.",
+        "Yes, this is the goodest location I have seen—it's more close than my current place."
+      ],
+      "correctOption": "Yes, this is the best location I have seen—it's much closer than my current place.",
+      "explanation": "Combine superlative \"the best\" with comparative \"closer than\" naturally."
+    },
+    {
+      "id": "s115-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your closing decision line aloud to the rental agent.",
+      "targetSentence": "This apartment feels as comfortable as home, so I'd like to sign the lease.",
+      "phoneticTip": "Keep \"as comfortable as\" smooth and stress \"comfortable\" and \"lease\".",
+      "explanation": "Natural rhythm on \"as ... as\" sounds confident during lease discussions."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s115-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 100,
+      "prompt": "[Review from Stage 100] Complete: \"This laptop is much lighter ___ my old one.\"",
+      "targetSentence": "This laptop is much lighter than my old one.",
+      "options": [
+        "to",
+        "as",
+        "from",
+        "than"
+      ],
+      "correctOption": "than",
+      "explanation": "Use \"than\" after \"-er\" comparatives like \"lighter\"."
+    },
+    {
+      "id": "s115-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 106,
+      "prompt": "[Review from Stage 106] Complete: \"Tenants ___ to pay a refundable deposit before moving in.\"",
+      "targetSentence": "Tenants have to pay a refundable deposit before moving in.",
+      "options": [
+        "should",
+        "must",
+        "have",
+        "can"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews \"have to + base verb\" for rental terms."
+    }
+  ],
+  "contentStatus": "authored"
+}

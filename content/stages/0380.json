@@ -1,0 +1,199 @@
+{
+  "stageId": 380,
+  "stageNumber": 380,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Running an All-Hands Town Hall",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Inspiring rhetoric + transparent Q&A",
+  "vocabTheme": "Culture, wins, headwinds, mission",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Inspiring rhetoric + transparent Q&A",
+    "grammarSummary": "Strong town-hall leaders balance candor about market headwinds with energizing rhetoric, using negative inversion, mandative subjunctives, and conditional commitments to earn company-wide trust.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only did our regional teams exceed retention targets, they also cut onboarding time in half.",
+      "It is imperative that every department hear the unvarnished numbers before rumors spread.",
+      "Provided that we stay disciplined on cloud spend, our runway remains secure through next year."
+    ],
+    "indonesianNote": "Dalam forum all-hands, hindari optimisme kosong. Gunakan struktur inversi (\"Not only did we...\") untuk merayakan capaian nyata, lalu beralih ke kalimat syarat (\"Provided that...\") saat menjawab pertanyaan sulit tentang tekanan pasar.",
+    "vocab": [
+      {
+        "word": "headwinds",
+        "pos": "noun",
+        "ipa": "/ˈhɛdwɪndz/",
+        "meaningEn": "External economic or market forces slowing business momentum",
+        "glossId": "tantangan pasar eksternal",
+        "example": "Despite macroeconomic headwinds, enterprise renewals rose by fourteen percent."
+      },
+      {
+        "word": "transparent",
+        "pos": "adjective",
+        "ipa": "/trænsˈpærənt/",
+        "meaningEn": "Open, candid, and forthcoming about both progress and setbacks",
+        "glossId": "terbuka dan transparan",
+        "example": "It is essential that leadership remain transparent when hiring plans shift."
+      },
+      {
+        "word": "morale",
+        "pos": "noun",
+        "ipa": "/məˈræl/",
+        "meaningEn": "The collective confidence, energy, and spirit of a workforce",
+        "glossId": "semangat kerja tim",
+        "example": "Seldom does morale recover quickly if tough questions are brushed aside."
+      },
+      {
+        "word": "runway",
+        "pos": "noun",
+        "ipa": "/ˈrʌnweɪ/",
+        "meaningEn": "Months of operating cash remaining before new funding is required",
+        "glossId": "ketahanan kas operasional",
+        "example": "Provided that we trim nonessential software licenses, we extend our runway by six months."
+      },
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "Shared agreement across teams on priorities and strategic direction",
+        "glossId": "keselarasan strategi",
+        "example": "Clear quarterly goals keep engineering and commercial teams in tight alignment."
+      },
+      {
+        "word": "unvarnished",
+        "pos": "adjective",
+        "ipa": "/ʌnˈvɑːrnɪʃt/",
+        "meaningEn": "Plain and direct without softening or concealing uncomfortable facts",
+        "glossId": "apa adanya tanpa polesan",
+        "example": "Employees respect an unvarnished assessment far more than vague reassurance."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s380-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are opening the Q3 All-Hands in front of 400 employees after a tough quarter with mixed results. The host hands you the microphone.",
+      "npcLine": "Welcome everyone! Let's kick off with our CEO's opening remarks on Q3 performance.",
+      "prompt": "Open with inspiring rhetoric that celebrates a real win before addressing challenges.",
+      "targetSentence": "Not only did our support teams achieve record retention, they also rebuilt trust with key accounts.",
+      "options": [
+        "Not only our support teams achieved record retention, they also rebuilt trust with key accounts.",
+        "Not only did our support teams achieve record retention, they also rebuilt trust with key accounts.",
+        "Support delivered strong retention this quarter, though several other departments fell short of their targets.",
+        "Overall Q3 performance landed close to plan, so let's move briskly into our Q4 product roadmap slides."
+      ],
+      "correctOption": "Not only did our support teams achieve record retention, they also rebuilt trust with key accounts.",
+      "explanation": "Proper negative inversion (\"Not only did + subject + base verb\") creates memorable executive rhythm."
+    },
+    {
+      "id": "s380-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "An anonymous Slido question gets 85 upvotes asking why the company paused backfills in two departments.",
+      "npcLine": "Our top-voted question asks: Are the current hiring pauses a sign that layoffs are coming next quarter?",
+      "prompt": "Answer candidly with a conditional reassurance grounded in discipline.",
+      "targetSentence": "Provided that we stay disciplined on discretionary spend, we have no plans for workforce reductions.",
+      "options": [
+        "I want to reassure everyone unconditionally that our headcount will remain completely unchanged regardless of revenue.",
+        "Let's keep today's all-hands focused on Q4 execution rather than speculating about hypothetical staffing scenarios.",
+        "Provided that we stayed disciplined on discretionary spend last quarter, workforce reductions are off the table.",
+        "Provided that we stay disciplined on discretionary spend, we have no plans for workforce reductions."
+      ],
+      "correctOption": "Provided that we stay disciplined on discretionary spend, we have no plans for workforce reductions.",
+      "explanation": "\"Provided that\" pairs honesty with a concrete operational condition instead of an empty promise."
+    },
+    {
+      "id": "s380-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A senior product manager raises her hand to ask about aggressive discounting by a well-funded competitor.",
+      "npcLine": "Rivals are slashing prices by thirty percent—how should we respond without eroding our margins?",
+      "prompt": "Respond with a clear strategic standard using the mandative subjunctive.",
+      "targetSentence": "It is imperative that we compete on reliability rather than enter a destructive price war.",
+      "options": [
+        "It is imperative that we competes on reliability rather than enter a destructive price war.",
+        "Competitor discounting rarely sustains itself for long, so we should hold list prices steady without adjusting our pitch.",
+        "It is imperative that we compete on reliability rather than enter a destructive price war.",
+        "When a flagship account cites a rival's discount, reps should match the thirty-percent cut to protect logo share."
+      ],
+      "correctOption": "It is imperative that we compete on reliability rather than enter a destructive price war.",
+      "explanation": "\"It is imperative that we compete\" sets a decisive, company-wide commercial principle."
+    },
+    {
+      "id": "s380-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A regional lead in Jakarta asks why headquarters delayed the localized billing launch.",
+      "npcLine": "Our Southeast Asia clients have waited six months for local currency invoicing—why the delay?",
+      "prompt": "Own the miss transparently using an inverted third conditional.",
+      "targetSentence": "Had we scoped tax compliance earlier, we would have shipped local invoicing in August.",
+      "options": [
+        "Had we scoped tax compliance earlier, we would have shipped local invoicing in August.",
+        "Localization delays are common during rapid regional expansion, so we appreciate Southeast Asia's continued patience.",
+        "Had we scope tax compliance earlier, we would have shipped local currency invoicing in August.",
+        "The regional leads could have escalated the local tax compliance requirements earlier during Q1 planning."
+      ],
+      "correctOption": "Had we scoped tax compliance earlier, we would have shipped local invoicing in August.",
+      "explanation": "\"Had we scoped...\" demonstrates mature accountability without deflecting blame."
+    },
+    {
+      "id": "s380-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before wrapping up Q&A, an engineer asks how leadership will keep teams aligned while working hybrid.",
+      "npcLine": "With half the company remote, how do we prevent silos from slowing down Q4 execution?",
+      "prompt": "Commit to a clear operating norm using negative inversion.",
+      "targetSentence": "Seldom have weekly written briefs mattered more than during a distributed product push.",
+      "options": [
+        "Some degree of departmental siloing is natural once a hybrid organization scales past four hundred people.",
+        "Seldom have weekly written briefs mattered more than during a distributed product push.",
+        "Adding a short daily sync across remote engineering squads will help prevent cross-functional misalignment.",
+        "Seldom weekly written briefs have mattered more than during a distributed product push."
+      ],
+      "correctOption": "Seldom have weekly written briefs mattered more than during a distributed product push.",
+      "explanation": "\"Seldom have...\" elevates written communication into a clear cultural priority."
+    },
+    {
+      "id": "s380-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing rally line aloud with warmth and steady authority.",
+      "targetSentence": "Were we to measure success solely by easy quarters, we would never discover our resilience.",
+      "phoneticTip": "Pause briefly after \"quarters\" and let your pitch land firmly on \"resilience\".",
+      "explanation": "An inverted conditional closes the town hall on a memorable, grounded note."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s380-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 379,
+      "prompt": "[Review from Stage 379] Complete the formal coaching mandate: \"It is imperative that the team lead ___ routine triage before vacation.\"",
+      "targetSentence": "It is imperative that the team lead delegate routine triage before vacation.",
+      "options": [
+        "delegates",
+        "delegating",
+        "delegate",
+        "delegated"
+      ],
+      "correctOption": "delegate",
+      "explanation": "Reviews mandative subjunctive bare infinitive from Stage 379."
+    },
+    {
+      "id": "s380-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 256,
+      "prompt": "[Review from Stage 256] Pick the most tactful code-review hedging sentence.",
+      "flawedSentence": "You must rewrite this handler because your naming is confusing.",
+      "targetSentence": "We might want to extract this handler so the naming stays clearer.",
+      "options": [
+        "You have to rewriting this handler so the naming stays clearer.",
+        "We might want to extract this handler so the naming stays clearer.",
+        "We might wanting to extract this handler so the naming stays clearer.",
+        "We might want extract this handler so the naming stays clearer."
+      ],
+      "correctOption": "We might want to extract this handler so the naming stays clearer.",
+      "explanation": "Reviews collaborative hedging with \"might want to\" from Stage 256."
+    }
+  ],
+  "contentStatus": "authored"
+}

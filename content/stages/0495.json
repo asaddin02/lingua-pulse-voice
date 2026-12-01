@@ -1,0 +1,190 @@
+{
+  "stageId": 495,
+  "stageNumber": 495,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Masterclass in Concise Executive Wit",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Saying more with half the words",
+  "vocabTheme": "Aphorisms, precision, elegance",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Saying more with half the words",
+    "grammarSummary": "In high-stakes boardrooms and fireside chats, the sharpest voice rarely speaks the longest. Executive wit compresses hard strategic truths into crisp aphorisms, dry litotes, and surgical concessions.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, a strategy nobody can recite in one breath is hardly a strategy.",
+      "Be that as it may, speed without direction just gets you lost faster.",
+      "I'm not entirely convinced adding twelve more slides will rescue a shaky premise."
+    ],
+    "indonesianNote": "Kecerdasan retorika eksekutif (executive wit) terletak pada kepadatan kalimat: menyampaikan kebenaran strategis dalam separuh jumlah kata lewat aforisme tajam, ironi halus, dan konsesi ringkas yang langsung membekas di benak dewan direksi.",
+    "vocab": [
+      {
+        "word": "aphorism",
+        "pos": "noun",
+        "ipa": "/ˈæfərɪzəm/",
+        "meaningEn": "A brief, memorable saying that distills a sharp truth",
+        "glossId": "ungkapan singkat penuh makna",
+        "example": "Her crisp aphorism about focus ended forty minutes of circular debate."
+      },
+      {
+        "word": "laconic",
+        "pos": "adjective",
+        "ipa": "/ləˈkɑːnɪk/",
+        "meaningEn": "Using very few words with cool, pointed precision",
+        "glossId": "ringkas namun menohok",
+        "example": "His laconic reply said more in six words than the entire memo."
+      },
+      {
+        "word": "pithy",
+        "pos": "adjective",
+        "ipa": "/ˈpɪθi/",
+        "meaningEn": "Brief, forceful, and rich in substance",
+        "glossId": "padat dan bernas",
+        "example": "Boards remember a pithy framing long after the spreadsheet fades."
+      },
+      {
+        "word": "verbiage",
+        "pos": "noun",
+        "ipa": "/ˈvɜːrbiɪdʒ/",
+        "meaningEn": "Excessive, bloated wording that obscures a simple point",
+        "glossId": "kata-kata bertele-tele",
+        "example": "Strip away the corporate verbiage and ask whether customers actually care."
+      },
+      {
+        "word": "incisive",
+        "pos": "adjective",
+        "ipa": "/ɪnˈsaɪsɪv/",
+        "meaningEn": "Clear, sharp, and cutting straight to the heart of a matter",
+        "glossId": "tajam langsung ke inti",
+        "example": "One incisive question exposed the flaw in the acquisition model."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s495-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are advising a board in Singapore after a consultant delivers a bloated 90-slide deck promising effortless market dominance.",
+      "npcLine": "So what's your gut read on their ninety-slide transformation roadmap?",
+      "prompt": "Deliver a laconic, memorable C2 verdict without sounding petty.",
+      "targetSentence": "Suffice it to say, when a roadmap needs ninety slides, it's hardly a roadmap—it's a fog machine.",
+      "options": [
+        "Suffice it to say, when a roadmap needs ninety slides, it's hardly a roadmap—it's a fog machine.",
+        "External strategy consultants rarely grasp operational reality, so we should wrap this review early and build the plan in-house.",
+        "A ninety-slide deck does give the board comprehensive documentation to reference throughout the full multi-year transformation.",
+        "Their presentation was noticeably protracted and contained numerous redundant strategic frameworks across several overlapping sections."
+      ],
+      "correctOption": "Suffice it to say, when a roadmap needs ninety slides, it's hardly a roadmap—it's a fog machine.",
+      "explanation": "Compresses critique into a vivid, pithy aphorism anchored by \"Suffice it to say\" and \"hardly\"."
+    },
+    {
+      "id": "s495-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A director pushes back, arguing that rivals are shipping features twice as fast.",
+      "npcLine": "Our competitor shipped four AI features last month—shouldn't we match their velocity immediately?",
+      "prompt": "Counter with crisp executive wit that reframes speed versus durability.",
+      "targetSentence": "Be that as it may, cutting corners to ship faster merely lets customers discover your bugs ahead of schedule.",
+      "options": [
+        "In my extended view, accelerating engineering release cycles prematurely frequently introduces avoidable regressions into production.",
+        "Tracking monthly competitor feature counts distracts from our own roadmap, so we should ignore their launch velocity altogether.",
+        "Be that as it may, cutting corners to ship faster merely lets customers discover your bugs ahead of schedule.",
+        "Matching their release cadence right away is essential for market optics, even if our QA team has to tighten coverage this month."
+      ],
+      "correctOption": "Be that as it may, cutting corners to ship faster merely lets customers discover your bugs ahead of schedule.",
+      "explanation": "Turns \"cut corners\" into a wry, unforgettable boardroom aphorism."
+    },
+    {
+      "id": "s495-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CFO asks whether hiring a famous celebrity spokesperson will fix sluggish enterprise retention.",
+      "npcLine": "Marketing wants a celebrity campaign to boost enterprise renewals—worth the spend?",
+      "prompt": "Respond with understated C2 skepticism and surgical clarity.",
+      "targetSentence": "I'm not entirely convinced celebrity glitter will pan out when clients just want uptime and straight answers.",
+      "options": [
+        "I'm not entirely convinced celebrity glitter will pan out when clients just want uptime and straight answers.",
+        "Before weighing in either way, we should commission a three-month qualitative focus group across our mid-market accounts first.",
+        "High-profile brand ambassadors consistently lift enterprise visibility and can accelerate renewal momentum within a single quarter.",
+        "That proposal shows marketing is completely out of touch with enterprise buyers and warrants reallocating their entire brand budget."
+      ],
+      "correctOption": "I'm not entirely convinced celebrity glitter will pan out when clients just want uptime and straight answers.",
+      "explanation": "Pairs polite litotes (\"not entirely convinced\") with concrete, plain-spoken contrast."
+    },
+    {
+      "id": "s495-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A board member praises the team's optimism despite a flat quarter.",
+      "npcLine": "You have to admire the leadership team's relentless optimism during a tough quarter.",
+      "prompt": "Acknowledge the morale while inserting a razor-sharp concessive realism check.",
+      "targetSentence": "Notwithstanding their admirable grit, optimism is a splendid fuel, albeit a terrible accounting standard.",
+      "options": [
+        "Strong executive conviction is contagious, and that level of energy usually translates naturally into stronger quarterly numbers.",
+        "Notwithstanding their admirable grit, optimism is a splendid fuel, albeit a terrible accounting standard.",
+        "Relentless optimism during a flat quarter can actually mask operational blind spots, so leadership should adopt a stricter tone.",
+        "Traditional quarterly accounting metrics often lag behind cultural momentum and rarely capture how resilient a leadership team is."
+      ],
+      "correctOption": "Notwithstanding their admirable grit, optimism is a splendid fuel, albeit a terrible accounting standard.",
+      "explanation": "Juxtaposes \"splendid fuel\" and \"terrible accounting standard\" via \"Notwithstanding\" and \"albeit\"."
+    },
+    {
+      "id": "s495-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The chair asks you to summarize the whole afternoon's strategy decision in one clean sentence.",
+      "npcLine": "Before we adjourn, give us the one-sentence north star everyone walks out remembering.",
+      "prompt": "Distill the strategy into a pithy, inverted-concession closing line.",
+      "targetSentence": "Try as committees might to chase ten priorities at once, greatness belongs to teams brave enough to pick two.",
+      "options": [
+        "To defend our competitive position across every segment, we should resource all ten strategic initiatives concurrently this year.",
+        "True enterprise strategy involves too many interlocking dependencies to compress honestly into a single closing soundbite.",
+        "For full clarity on our afternoon decisions, please review the detailed prioritization matrix in appendix pages twelve through forty.",
+        "Try as committees might to chase ten priorities at once, greatness belongs to teams brave enough to pick two."
+      ],
+      "correctOption": "Try as committees might to chase ten priorities at once, greatness belongs to teams brave enough to pick two.",
+      "explanation": "Memorable parallel cadence that turns a sprawling board meeting into a crisp mandate."
+    },
+    {
+      "id": "s495-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise executive maxim aloud with calm, unhurried authority.",
+      "targetSentence": "Clear thinking needs half the verbiage—if a point is truly sharp, it doesn't need to shout.",
+      "phoneticTip": "Pause cleanly at the dash and drop your pitch smoothly on \"shout\" for quiet authority.",
+      "explanation": "Models laconic elegance in both wording and vocal pacing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s495-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 494,
+      "prompt": "[Review from Stage 494] Complete the ethical critique: \"Assuming one algorithm solves human trust is pure ___.\"",
+      "targetSentence": "Assuming one algorithm solves human trust is pure hubris.",
+      "options": [
+        "kinship",
+        "lucidity",
+        "hubris",
+        "tact"
+      ],
+      "correctOption": "hubris",
+      "explanation": "\"Hubris\" denotes dangerous overconfidence."
+    },
+    {
+      "id": "s495-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 484,
+      "prompt": "[Review from Stage 484] Complete the idiom: \"She delivered that sharp rebuttal completely ___.\"",
+      "targetSentence": "She delivered that sharp rebuttal completely off the cuff.",
+      "options": [
+        "on the fence",
+        "in the dark",
+        "off the cuff",
+        "out of pocket"
+      ],
+      "correctOption": "off the cuff",
+      "explanation": "\"Off the cuff\" means spontaneously without prior preparation."
+    }
+  ],
+  "contentStatus": "authored"
+}

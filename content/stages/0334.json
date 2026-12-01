@@ -1,0 +1,320 @@
+{
+  "stageId": 334,
+  "stageNumber": 334,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "High-Stakes Client Escalation Call",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Empathy, accountability & recovery plan",
+  "vocabTheme": "SLA breach, root cause, goodwill",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Empathy, accountability & recovery plan",
+    "grammarSummary": "On an enterprise escalation call after an SLA breach, lead with clear accountability (never excuses), explain the verified root cause concisely, and lock in a concrete recovery plan and goodwill credit.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most right now is restoring your billing exports and preventing any recurrence.",
+      "Despite resolving the gateway fault in ninety minutes, we own the SLA breach fully and have issued a goodwill credit.",
+      "We could have communicated status updates faster, so we are assigning a dedicated incident lead to your account."
+    ],
+    "indonesianNote": "Dalam panggilan eskalasi klien berisiko tinggi (seperti pelanggaran SLA), dahulukan empati dan akuntabilitas penuh sebelum menjelaskan akar masalah teknis. Hindari membela diri; tutup dengan rencana pemulihan terukur dan kompensasi itikad baik (goodwill credit).",
+    "vocab": [
+      {
+        "word": "escalation",
+        "pos": "noun",
+        "ipa": "/ˌɛskəˈleɪʃən/",
+        "meaningEn": "Raising an urgent customer issue directly to senior leadership",
+        "glossId": "eskalasi masalah mendesak",
+        "example": "Our VP of Engineering joined the client escalation within twenty minutes."
+      },
+      {
+        "word": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "meaningEn": "Willingness to own a failure openly and deliver the fix",
+        "glossId": "tanggung jawab penuh",
+        "example": "Clear accountability calmed the customer's legal team immediately."
+      },
+      {
+        "word": "breach",
+        "pos": "noun",
+        "ipa": "/briːtʃ/",
+        "meaningEn": "A failure to meet a contracted uptime or security promise",
+        "glossId": "pelanggaran komitmen",
+        "example": "Yesterday's two-hour outage triggered an enterprise SLA breach."
+      },
+      {
+        "word": "goodwill",
+        "pos": "noun",
+        "ipa": "/ˈɡʊdwɪl/",
+        "meaningEn": "Proactive fairness or credit offered to rebuild customer trust",
+        "glossId": "itikad baik",
+        "example": "We applied a fifteen-percent goodwill credit to next month's invoice."
+      },
+      {
+        "word": "recurrence",
+        "pos": "noun",
+        "ipa": "/rɪˈkɜːrəns/",
+        "meaningEn": "The unwanted return of a previously resolved problem",
+        "glossId": "terulangnya insiden",
+        "example": "Automated failover checks eliminate any recurrence of that timeout."
+      },
+      {
+        "word": "remediate",
+        "pos": "verb",
+        "ipa": "/rɪˈmiːdieɪt/",
+        "meaningEn": "To permanently fix an underlying fault and verify stability",
+        "glossId": "memulihkan secara menyeluruh",
+        "example": "Our SRE team will remediate the webhook bottleneck by Thursday."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s334-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open an escalation call with customer-centered accountability.",
+      "targetSentence": "What matters most right now is earning back your team's trust.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "right",
+        "now",
+        "is",
+        "earning",
+        "back",
+        "your",
+        "team's",
+        "trust",
+        "earned",
+        "are"
+      ],
+      "hint": "Start with \"What matters most right now is...\".",
+      "explanation": "Anchoring immediately on customer trust lowers defensiveness and sets an executive tone."
+    },
+    {
+      "id": "s334-ex02",
+      "type": "word_bank",
+      "prompt": "Build an accountable concession that owns an SLA breach cleanly.",
+      "targetSentence": "Despite restoring service quickly, we take full accountability for the breach.",
+      "wordTiles": [
+        "despite",
+        "restoring",
+        "service",
+        "quickly",
+        "we",
+        "take",
+        "full",
+        "accountability",
+        "for",
+        "the",
+        "breach",
+        "restored",
+        "although"
+      ],
+      "hint": "Begin with \"Despite restoring service quickly\".",
+      "explanation": "Refusing to hide behind fast recovery demonstrates genuine enterprise maturity."
+    },
+    {
+      "id": "s334-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a proactive goodwill and follow-up proposal.",
+      "targetSentence": "We might want to review the remediation milestones together on Friday.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "review",
+        "the",
+        "remediation",
+        "milestones",
+        "together",
+        "on",
+        "friday",
+        "reviewing",
+        "must"
+      ],
+      "hint": "Start with \"We might want to review\".",
+      "explanation": "Offering a concrete check-in date gives the client visibility into your recovery plan."
+    },
+    {
+      "id": "s334-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the empathetic acknowledgment: \"That ninety-minute payroll delay ___ created massive pressure for your finance team.\"",
+      "targetSentence": "That ninety-minute payroll delay must have created massive pressure for your finance team.",
+      "options": [
+        "must had",
+        "must have",
+        "could creating",
+        "might has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" validates the customer's real-world business pain empathetically."
+    },
+    {
+      "id": "s334-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the honest accountability statement: \"We ___ posted our first status update fifteen minutes earlier, and we are automating that alert today.\"",
+      "targetSentence": "We could have posted our first status update fifteen minutes earlier, and we are automating that alert today.",
+      "options": [
+        "could have",
+        "will have",
+        "could had",
+        "might has"
+      ],
+      "correctOption": "could have",
+      "explanation": "Owning a communication gap with \"could have + V3\" and pairing it with an immediate fix rebuilds credibility."
+    },
+    {
+      "id": "s334-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the grammatically accurate and accountable escalation promise.",
+      "flawedSentence": "In spite of our goodwill credit, we will remediating every recurrence risk by Monday.",
+      "targetSentence": "In spite of yesterday's SLA breach, our engineering team has remediated every recurrence risk.",
+      "options": [
+        "In spite of our goodwill credit, we will remediating every recurrence risk by Monday.",
+        "In spite yesterday's breach, our team must remediating the recurrence risk.",
+        "In spite of yesterday's SLA breach, our engineering team has remediated every recurrence risk.",
+        "Despite of yesterday's breach, our team have remediated every risk."
+      ],
+      "correctOption": "In spite of yesterday's SLA breach, our engineering team has remediated every recurrence risk.",
+      "explanation": "\"In spite of\" takes a noun phrase, and singular \"team\" takes \"has remediated\"."
+    },
+    {
+      "id": "s334-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact client recovery commitment.",
+      "targetSentence": "Had our alerting threshold triggered sooner, we would have isolated the fault before billing opened.",
+      "hint": "Listen for \"alerting threshold\" and \"would have isolated\".",
+      "explanation": "Transparently explaining what failed and what changed shows systemic rigor."
+    },
+    {
+      "id": "s334-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this escalation recovery statement aloud with sincere, steady poise.",
+      "targetSentence": "We take full accountability for the SLA breach, we have issued a goodwill credit, and our written root-cause report lands by five.",
+      "phoneticTip": "Use rising pitch on \"breach\" and \"credit\", then drop firmly downward on \"by five\".",
+      "explanation": "Combining ownership, goodwill, and a firm timestamp restores executive confidence."
+    },
+    {
+      "id": "s334-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami bertanggung jawab penuh atas pelanggaran komitmen layanan tersebut dan telah menerbitkan kredit itikad baik.",
+      "prompt": "Translate into English: \"Kami bertanggung jawab penuh atas pelanggaran komitmen layanan tersebut dan telah menerbitkan kredit itikad baik.\"",
+      "targetSentence": "We take full accountability for the SLA breach and have issued a goodwill credit.",
+      "options": [
+        "We deny any accountability for the breach and will not issue credits.",
+        "We take full accountability for the SLA breach and have issued a goodwill credit.",
+        "Despite the goodwill credit, your team must have caused the SLA breach.",
+        "We might have avoided the SLA breach if you had emailed us earlier."
+      ],
+      "correctOption": "We take full accountability for the SLA breach and have issued a goodwill credit.",
+      "explanation": "\"Bertanggung jawab penuh\" = \"take full accountability\", and \"kredit itikad baik\" = \"a goodwill credit\"."
+    },
+    {
+      "id": "s334-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What matters most to our leadership is eliminating any recurrence of this outage.\"",
+      "targetSentence": "Yang paling penting bagi pimpinan kami adalah menghilangkan kemungkinan terulangnya gangguan ini.",
+      "options": [
+        "Pimpinan kami tidak terlalu peduli apakah gangguan ini akan terulang bulan depan.",
+        "Yang paling penting adalah menyembunyikan laporan gangguan dari klien.",
+        "Gangguan ini pasti akan terulang lagi meskipun pimpinan kami sudah mengetahuinya.",
+        "Yang paling penting bagi pimpinan kami adalah menghilangkan kemungkinan terulangnya gangguan ini."
+      ],
+      "correctOption": "Yang paling penting bagi pimpinan kami adalah menghilangkan kemungkinan terulangnya gangguan ini.",
+      "explanation": "\"Eliminating any recurrence\" translates naturally as \"menghilangkan kemungkinan terulangnya\"."
+    },
+    {
+      "id": "s334-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each client-escalation term with its Indonesian gloss.",
+      "targetSentence": "Matched four client escalation terms.",
+      "pairs": [
+        {
+          "left": "accountability",
+          "right": "tanggung jawab penuh"
+        },
+        {
+          "left": "breach",
+          "right": "pelanggaran komitmen"
+        },
+        {
+          "left": "goodwill",
+          "right": "itikad baik"
+        },
+        {
+          "left": "recurrence",
+          "right": "terulangnya insiden"
+        }
+      ],
+      "explanation": "Accountable, calm terminology protects enterprise relationships during crises."
+    },
+    {
+      "id": "s334-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this high-stakes client escalation call.",
+      "targetSentence": "Client: Yesterday's two-hour outage stalled our regional invoicing right before month-end close. David: That must have put immense pressure on your finance team, and we take full accountability for the SLA breach. Client: Thank you for owning it—please send the root-cause remediation timeline before Friday.",
+      "dialogueLines": [
+        {
+          "speaker": "Client",
+          "text": "Thank you for owning it—please send the root-cause remediation timeline before Friday."
+        },
+        {
+          "speaker": "Client",
+          "text": "Yesterday's two-hour outage stalled our regional invoicing right before month-end close."
+        },
+        {
+          "speaker": "David",
+          "text": "That must have put immense pressure on your finance team, and we take full accountability for the SLA breach."
+        }
+      ],
+      "correctOrder": [
+        "Client: Yesterday's two-hour outage stalled our regional invoicing right before month-end close.",
+        "David: That must have put immense pressure on your finance team, and we take full accountability for the SLA breach.",
+        "Client: Thank you for owning it—please send the root-cause remediation timeline before Friday."
+      ],
+      "explanation": "Absorb the impact -> validate empathetically and own the breach -> lock in the written recovery timeline."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s334-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 332,
+      "prompt": "[Review from Stage 332] Complete the polished executive opener: \"___ audited every database shard, our SRE team deployed the permanent patch.\"",
+      "targetSentence": "Having audited every database shard, our SRE team deployed the permanent patch.",
+      "options": [
+        "Having",
+        "Had",
+        "Being",
+        "Have"
+      ],
+      "correctOption": "Having",
+      "explanation": "\"Having + past participle\" links a completed audit cleanly to the team's next action."
+    },
+    {
+      "id": "s334-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 290,
+      "prompt": "[Review from Stage 290] Choose the strongest way to address a client objection about SLA guarantees.",
+      "targetSentence": "We back our 99.95 percent SLA with automated credits and dedicated twenty-four-seven escalation.",
+      "options": [
+        "Outages almost never happen, so you should not worry about SLA clauses.",
+        "We back our 99.95 percent SLA with automated credits and dedicated twenty-four-seven escalation.",
+        "No software company actually honors its SLA when servers go down.",
+        "We prefer keeping uptime commitments verbal rather than written."
+      ],
+      "correctOption": "We back our 99.95 percent SLA with automated credits and dedicated twenty-four-seven escalation.",
+      "explanation": "Concrete mechanisms (automated credits + 24/7 escalation) build enterprise confidence."
+    }
+  ],
+  "contentStatus": "authored"
+}

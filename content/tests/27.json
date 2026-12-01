@@ -1,0 +1,514 @@
+{
+  "testId": 27,
+  "code": "CAM-C1-CAE",
+  "title": "Cambridge-Style C1 Advanced Practice",
+  "category": "Cambridge-Style Practice",
+  "scoringScale": "Estimated Scale 160-210 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t27-read-1",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 5: Long Text Comprehension",
+      "prompt": "What reservation does the writer express about deploying machine-learning tools to catalogue museum collections?",
+      "scriptOrPassage": "Digitizing centuries of museum holdings has long been bottlenecked by scarce curatorial funding, so the arrival of computer-vision tagging tools initially looked like a godsend. Within weeks, pilot software classified forty thousand ceramic shards by glaze and motif. Yet conservators soon noticed an insidious side effect: because algorithms reward statistical consensus, anomalous fragments—precisely the hybrid trade wares that overturn accepted chronologies—were quietly filed under generic labels. Far from democratizing research, uncritical automation risks flattening the very irregularities that spark historical breakthroughs.",
+      "options": [
+        "The software is too slow to process large collections of ceramic artifacts.",
+        "Algorithmic classification tends to obscure rare anomalies that drive new scholarship.",
+        "Machine-learning tools cost more to license than hiring human conservators.",
+        "Curators are unwilling to share digitized catalogues with outside historians."
+      ],
+      "correctOption": "Algorithmic classification tends to obscure rare anomalies that drive new scholarship.",
+      "explanation": "The writer warns that algorithms reward statistical consensus and file anomalous hybrid wares under generic labels, flattening irregularities that spark breakthroughs."
+    },
+    {
+      "id": "t27-read-2",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 5: Long Text Comprehension",
+      "prompt": "Why does the author cite the example of upland sheep pastures in the discussion of ecological rewilding?",
+      "scriptOrPassage": "Advocates of large-scale rewilding frequently portray human stewardship as an intrusion to be erased so nature can revert to a pristine baseline. That framing, however, sits uneasily with ecological history across much of Europe. Centuries of low-intensity grazing on upland sheep pastures created sunlit wildflower meadows that now sustain specialized pollinators and ground-nesting birds. Abruptly withdrawing farmers in the name of purity often invites dense scrubland that crowds out those delicate habitats, underscoring that biodiversity sometimes hinges on calibrated partnership rather than total human absence.",
+      "options": [
+        "To argue that commercial sheep farming is always superior to woodland conservation",
+        "To illustrate that certain biodiverse habitats depend on measured human management",
+        "To show that European pollinators have already adapted to dense scrubland",
+        "To prove that ground-nesting birds cannot survive without intensive modern agriculture"
+      ],
+      "correctOption": "To illustrate that certain biodiverse habitats depend on measured human management",
+      "explanation": "The upland pasture example demonstrates that biodiversity sometimes depends on 'calibrated partnership rather than total human absence'."
+    },
+    {
+      "id": "t27-read-3",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 5: Long Text Comprehension",
+      "prompt": "What can be inferred about the architects who designed the renovated civic courtrooms?",
+      "scriptOrPassage": "In nineteenth-century courthouses, soaring stone vaults were engineered to project institutional awe, inadvertently turning spoken testimony into a muddled echo. During the recent restoration of the Northern Civic Hall, acoustic consultants persuaded the lead architects to suspend perforated oak baffles beneath the historic arches. Although purists initially balked at introducing contemporary geometry into a heritage interior, post-occupancy trials revealed that jurors comprehended soft-spoken witnesses with markedly less mental strain—demonstrating that reverence for heritage need not come at the expense of procedural fairness.",
+      "options": [
+        "They were willing to adapt a historic space to serve its contemporary civic function.",
+        "They ignored acoustic consultants until jurors formally complained about echoes.",
+        "They prioritized visual authenticity over the practical needs of courtroom participants.",
+        "They replaced the nineteenth-century stone arches with modern concrete ceilings."
+      ],
+      "correctOption": "They were willing to adapt a historic space to serve its contemporary civic function.",
+      "explanation": "They accepted the acoustic consultants' proposal to install perforated oak baffles, balancing heritage preservation with comprehension and procedural fairness."
+    },
+    {
+      "id": "t27-read-4",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 5: Long Text Comprehension",
+      "prompt": "According to the passage, what is the primary limitation of video-based diagnostic consultations?",
+      "scriptOrPassage": "Telemedicine has undeniably narrowed geographical inequities, enabling rural patients to consult specialists without forfeiting a day's wages to highway travel. Nevertheless, seasoned clinicians emphasize that physical examination extends well beyond verbal checklists. Subtle diagnostic cues—a patient's hesitant gait crossing the threshold, slight palmar perspiration, or the cadence of breathing when unprompted—seldom survive a tightly framed webcam feed. Consequently, video clinics excel at routine follow-ups and medication titration, yet remain an imperfect substitute for initial diagnostic encounters.",
+      "options": [
+        "Specialists are legally prohibited from adjusting medication dosages remotely.",
+        "Clinicians spend too much time completing administrative checklists online.",
+        "Rural patients lack reliable internet bandwidth for scheduled follow-up calls.",
+        "Narrow camera framing filters out subtle non-verbal physical cues vital to initial diagnosis."
+      ],
+      "correctOption": "Narrow camera framing filters out subtle non-verbal physical cues vital to initial diagnosis.",
+      "explanation": "The passage notes that subtle physical cues like gait, perspiration, and unprompted breathing rarely survive a tightly framed webcam feed."
+    },
+    {
+      "id": "t27-read-5",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 6: Cross-Text Multiple Matching",
+      "prompt": "Which critic shares Reviewer A's skepticism about whether transparent peer review genuinely reduces bias?",
+      "scriptOrPassage": "Topic: Open Peer Review in Academic Publishing\nReviewer A: Publishing referees' names alongside manuscripts is championed as an antidote to anonymous hostility, yet it merely trades one distortion for another. Junior scholars rarely dare to dismantle a flawed paper authored by a senior figure who may later sit on their tenure panel.\nReviewer B: Transparency has transformed the tone of scholarly critique. Knowing their commentary will become part of the public record compels referees to substantiate every objection with rigorous citations rather than dismissive generalities.\nReviewer C: While signed reviews curb overt rudeness, they inadvertently entrench academic hierarchies: early-career researchers soften legitimate methodological criticisms to avoid alienating influential editors, leaving bias intact under a politer veneer.\nReviewer D: The real bottleneck in publishing is not anonymity but uncompensated labor; until universities reward thorough refereeing in promotion criteria, neither open nor blind systems will attract diligent reviewers.",
+      "options": [
+        "Reviewer B",
+        "Reviewer D",
+        "Reviewer C",
+        "None of the other reviewers"
+      ],
+      "correctOption": "Reviewer C",
+      "explanation": "Both Reviewer A and Reviewer C argue that signed reviews discourage junior/early-career scholars from criticizing senior or influential figures, keeping bias intact."
+    },
+    {
+      "id": "t27-read-6",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 6: Cross-Text Multiple Matching",
+      "prompt": "Which reviewer argues that the debate over reviewer anonymity misses a more fundamental structural problem?",
+      "scriptOrPassage": "Topic: Open Peer Review in Academic Publishing\nReviewer A: Publishing referees' names alongside manuscripts is championed as an antidote to anonymous hostility, yet it merely trades one distortion for another. Junior scholars rarely dare to dismantle a flawed paper authored by a senior figure who may later sit on their tenure panel.\nReviewer B: Transparency has transformed the tone of scholarly critique. Knowing their commentary will become part of the public record compels referees to substantiate every objection with rigorous citations rather than dismissive generalities.\nReviewer C: While signed reviews curb overt rudeness, they inadvertently entrench academic hierarchies: early-career researchers soften legitimate methodological criticisms to avoid alienating influential editors, leaving bias intact under a politer veneer.\nReviewer D: The real bottleneck in publishing is not anonymity but uncompensated labor; until universities reward thorough refereeing in promotion criteria, neither open nor blind systems will attract diligent reviewers.",
+      "options": [
+        "Reviewer C",
+        "Reviewer D",
+        "Reviewer A",
+        "Reviewer B"
+      ],
+      "correctOption": "Reviewer D",
+      "explanation": "Reviewer D contends that the real issue is uncompensated labor and promotion incentives, rather than whether reviews are open or blind."
+    },
+    {
+      "id": "t27-read-7",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 6: Cross-Text Multiple Matching",
+      "prompt": "Which commentator takes a different view from the others regarding the environmental case for preserving post-war concrete buildings?",
+      "scriptOrPassage": "Topic: Preserving Brutalist Civic Architecture\nCommentator A: Demolishing mid-century concrete libraries to erect glass towers is ecological folly; the embodied carbon already locked in those structural frames dwarfs decades of operational energy savings from a replacement building.\nCommentator B: Even residents who find raw concrete aesthetically severe should recognize that retrofitting existing brutalist shells with modern glazing and insulation is far kinder to the climate than sending thousands of tons of rubble to landfill.\nCommentator C: Although architectural historians romanticize brutalist silhouettes, many poorly poured 1960s structures suffer from irreversible steel corrosion and thermal bridging so acute that keeping them heated indefinitely cancels out their embodied-carbon advantage.\nCommentator D: Adaptive reuse of post-war civic blocks preserves both neighborhood memory and vast reserves of carbon-intensive concrete that we can ill afford to manufacture anew.",
+      "options": [
+        "Commentator D",
+        "Commentator A",
+        "Commentator B",
+        "Commentator C"
+      ],
+      "correctOption": "Commentator C",
+      "explanation": "Commentators A, B, and D all favor preservation/retrofitting on embodied-carbon grounds, whereas Commentator C argues structural decay and heating losses can cancel out that environmental advantage."
+    },
+    {
+      "id": "t27-read-8",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 6: Cross-Text Multiple Matching",
+      "prompt": "Which commentator explicitly acknowledges that public dislike of brutalist aesthetics should not dictate demolition decisions?",
+      "scriptOrPassage": "Topic: Preserving Brutalist Civic Architecture\nCommentator A: Demolishing mid-century concrete libraries to erect glass towers is ecological folly; the embodied carbon already locked in those structural frames dwarfs decades of operational energy savings from a replacement building.\nCommentator B: Even residents who find raw concrete aesthetically severe should recognize that retrofitting existing brutalist shells with modern glazing and insulation is far kinder to the climate than sending thousands of tons of rubble to landfill.\nCommentator C: Although architectural historians romanticize brutalist silhouettes, many poorly poured 1960s structures suffer from irreversible steel corrosion and thermal bridging so acute that keeping them heated indefinitely cancels out their embodied-carbon advantage.\nCommentator D: Adaptive reuse of post-war civic blocks preserves both neighborhood memory and vast reserves of carbon-intensive concrete that we can ill afford to manufacture anew.",
+      "options": [
+        "Commentator B",
+        "Commentator D",
+        "Commentator A",
+        "Commentator C"
+      ],
+      "correctOption": "Commentator B",
+      "explanation": "Commentator B specifically notes that 'Even residents who find raw concrete aesthetically severe' should recognize the climate case for retrofitting rather than demolishing."
+    },
+    {
+      "id": "t27-read-9",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 7: Gapped Text",
+      "prompt": "Choose the sentence that best restores coherence to the gap [___] in the passage.",
+      "scriptOrPassage": "Conventional wisdom holds that breakthrough innovations emerge from isolated geniuses working in fiercely guarded laboratories. Historical records of nineteenth-century textile and steam engineering paint a strikingly different picture. [___] Rather than guarding every incremental tweak behind litigation, competing workshops routinely compared notes on boiler efficiency, accelerating progress across the entire region.",
+      "options": [
+        "Nevertheless, solitary inventors continued to dominate academic physics journals.",
+        "For this reason, steam engines were largely abandoned in favor of waterwheels by 1840.",
+        "In reality, industrial districts thrived on 'collective invention,' where rivals freely circulated technical improvements.",
+        "By contrast, patent attorneys today charge considerably more for international filings."
+      ],
+      "correctOption": "In reality, industrial districts thrived on 'collective invention,' where rivals freely circulated technical improvements.",
+      "explanation": "It unpacks the 'strikingly different picture' and directly motivates the following sentence about competing workshops comparing notes rather than litigating."
+    },
+    {
+      "id": "t27-read-10",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 7: Gapped Text",
+      "prompt": "Choose the sentence that best restores coherence to the gap [___] in the passage.",
+      "scriptOrPassage": "When economists track the spread of contactless payment apps, they often celebrate the frictionless convenience of tapping a phone at checkout. Behavioral researchers, however, point to a subtler psychological shift known as the 'pain of paying.' [___] Without that momentary pause, households frequently underestimate their discretionary monthly outlays by twenty percent or more.",
+      "options": [
+        "By comparison, paper receipts are far more difficult to recycle than plastic cards.",
+        "Even so, most contactless terminals require users to enter a six-digit security code.",
+        "Consequently, commercial banks have begun printing larger denominations for everyday errands.",
+        "Handing over physical banknotes triggers a mild emotional brake that digital taps almost entirely erase."
+      ],
+      "correctOption": "Handing over physical banknotes triggers a mild emotional brake that digital taps almost entirely erase.",
+      "explanation": "'That momentary pause' in the final sentence directly refers back to the 'mild emotional brake' triggered by physical banknotes."
+    },
+    {
+      "id": "t27-read-11",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 8: Multiple Matching",
+      "prompt": "Which professional mentions deliberately withholding a proposed solution so colleagues could develop ownership of it?",
+      "scriptOrPassage": "A) Dr. Sato (Epidemiologist): Explaining uncertainty to journalists requires resisting the temptation to sound definitive; admitting what preliminary data cannot yet prove builds far sturdier public trust.\nB) Claire (Orchestra Conductor): Early in my career I micromanaged every bow stroke, which left the strings sounding tense. Now I occasionally step back during rehearsal and ask the principal cellist how she hears a transition—when musicians shape an interpretation themselves, the performance comes alive.\nC) Henrik (Marine Biologist): Securing multi-year funding for seafloor mapping meant translating arcane sonar graphs into clear coastal-erosion forecasts for local mayors.\nD) Amara (UX Researcher): Watching users struggle silently with a form we considered intuitive was humbling, yet it immediately unified our product and engineering teams around a simpler redesign.",
+      "options": [
+        "Henrik",
+        "Claire",
+        "Dr. Sato",
+        "Amara"
+      ],
+      "correctOption": "Claire",
+      "explanation": "Claire steps back during rehearsal rather than dictating every bow stroke so musicians shape the interpretation themselves."
+    },
+    {
+      "id": "t27-read-12",
+      "section": "reading",
+      "partLabel": "C1 Reading Part 8: Multiple Matching",
+      "prompt": "Which professional describes reframing technical data to persuade non-specialist decision-makers?",
+      "scriptOrPassage": "A) Dr. Sato (Epidemiologist): Explaining uncertainty to journalists requires resisting the temptation to sound definitive; admitting what preliminary data cannot yet prove builds far sturdier public trust.\nB) Claire (Orchestra Conductor): Early in my career I micromanaged every bow stroke, which left the strings sounding tense. Now I occasionally step back during rehearsal and ask the principal cellist how she hears a transition—when musicians shape an interpretation themselves, the performance comes alive.\nC) Henrik (Marine Biologist): Securing multi-year funding for seafloor mapping meant translating arcane sonar graphs into clear coastal-erosion forecasts for local mayors.\nD) Amara (UX Researcher): Watching users struggle silently with a form we considered intuitive was humbling, yet it immediately unified our product and engineering teams around a simpler redesign.",
+      "options": [
+        "Dr. Sato",
+        "Claire",
+        "Henrik",
+        "Amara"
+      ],
+      "correctOption": "Henrik",
+      "explanation": "Henrik translated 'arcane sonar graphs into clear coastal-erosion forecasts for local mayors' to secure multi-year funding."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t27-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the most precise verb: \"Independent laboratory trials later ___ the physicist's controversial hypothesis, silencing her most vocal detractors.\"",
+      "options": [
+        "vindicated",
+        "fabricated",
+        "mitigated",
+        "delegated"
+      ],
+      "correctOption": "vindicated",
+      "explanation": "'Vindicate' means to prove a disputed claim or person right, especially in the face of skepticism."
+    },
+    {
+      "id": "t27-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the best word to complete the collocation: \"Signing a non-compete agreement does not ___ former employees from working in unrelated sectors.\"",
+      "options": [
+        "evade",
+        "abstain",
+        "avert",
+        "preclude"
+      ],
+      "correctOption": "preclude",
+      "explanation": "'Preclude someone from doing something' is a formal C1 collocation meaning to prevent or make impossible."
+    },
+    {
+      "id": "t27-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the best word: \"The treaty's wording was left deliberately ___ so that both delegations could claim diplomatic success at home.\"",
+      "options": [
+        "conspicuous",
+        "ambiguous",
+        "unanimous",
+        "meticulous"
+      ],
+      "correctOption": "ambiguous",
+      "explanation": "'Ambiguous' means open to more than one interpretation, fitting the diplomatic context."
+    },
+    {
+      "id": "t27-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that best completes the sentence: \"No sooner had the central bank announced the rate cut ___ regional equity markets surged.\"",
+      "options": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "correctOption": "than",
+      "explanation": "The correlative inverted structure is 'No sooner + past perfect ... than + past simple'."
+    },
+    {
+      "id": "t27-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that best completes the sentence: \"___ did the expedition team realize that the ice shelf had shifted overnight.\"",
+      "options": [
+        "Little",
+        "Barely",
+        "Scarcely",
+        "Few"
+      ],
+      "correctOption": "Little",
+      "explanation": "'Little did [subject] realize/know' is a fixed negative inversion structure meaning 'not at all'."
+    },
+    {
+      "id": "t27-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the best word: \"The pilot scheme proved valuable ___ as it exposed bottlenecks in our supply chain before full rollout.\"",
+      "options": [
+        "notwithstanding",
+        "wherever",
+        "insofar",
+        "thereby"
+      ],
+      "correctOption": "insofar",
+      "explanation": "'Insofar as' means 'to the extent that' and is the only option that pairs grammatically with 'as'."
+    },
+    {
+      "id": "t27-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Rising housing costs have ___ (PROPORTION) affected essential public-sector workers in coastal capitals.\"",
+      "options": [
+        "disproportionately",
+        "disproportion",
+        "unproportionally",
+        "proportionating"
+      ],
+      "correctOption": "disproportionately",
+      "explanation": "The adverb 'disproportionately' modifies the verb 'affected' to indicate an unequal, excessive impact."
+    },
+    {
+      "id": "t27-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Without archival invoices to ___ (SUBSTANCE) the claim, the auction house declined to authenticate the painting.\"",
+      "options": [
+        "substantively",
+        "substantial",
+        "substantiation",
+        "substantiate"
+      ],
+      "correctOption": "substantiate",
+      "explanation": "After 'to', the verb 'substantiate' (meaning to provide evidence to prove the truth of) is required."
+    },
+    {
+      "id": "t27-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Ecologists warn that draining the peatland would cause ___ (REVERSE) damage to local water tables.\"",
+      "options": [
+        "irreversibly",
+        "irreversible",
+        "reversibility",
+        "unreversible"
+      ],
+      "correctOption": "irreversible",
+      "explanation": "The negative adjective 'irreversible' uses the prefix 'ir-' before 'r' and modifies 'damage'."
+    },
+    {
+      "id": "t27-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word CIRCUMSTANCES: \"You must never share laboratory access credentials with external contractors.\" -> \"Under ___ laboratory access credentials with external contractors.\"",
+      "options": [
+        "no circumstances you should share",
+        "no circumstances must you share",
+        "no circumstances you must share",
+        "any circumstances should you share"
+      ],
+      "correctOption": "no circumstances must you share",
+      "explanation": "Fronted negative adverbials like 'Under no circumstances' trigger auxiliary-subject inversion ('must you share')."
+    },
+    {
+      "id": "t27-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word VERGE: \"The municipal theater was almost forced to close before a grassroots donor campaign intervened.\" -> \"The municipal theater ___ before a grassroots donor campaign intervened.\"",
+      "options": [
+        "had the verge of closing",
+        "was at the verge of closing",
+        "was on the verge of closing",
+        "was on the verge to close"
+      ],
+      "correctOption": "was on the verge of closing",
+      "explanation": "The idiomatic C1 expression is 'be on the verge of + -ing / noun'."
+    },
+    {
+      "id": "t27-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "C1 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word HAD: \"Because she accepted the fellowship in Zurich three years ago, she is fluent in German today.\" -> \"___ the fellowship in Zurich three years ago, she would not be fluent in German today.\"",
+      "options": [
+        "If she had not been accepting",
+        "Did she not accept",
+        "Had she not accept",
+        "Had she not accepted"
+      ],
+      "correctOption": "Had she not accepted",
+      "explanation": "This is an inverted mixed conditional linking a counterfactual past condition ('Had she not accepted') to a present result ('would not be')."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t27-spk-1",
+      "partLabel": "C1 Speaking Part 1: Interview",
+      "prompt": "How far do you think your upbringing or hometown shaped the way you approach risk and uncertainty in adulthood?",
+      "bulletPoints": [
+        "Attitudes toward security vs. experimentation around you",
+        "A specific decision where that influence showed up",
+        "Whether your outlook has shifted in recent years"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t27-spk-2",
+      "partLabel": "C1 Speaking Part 1: Interview",
+      "prompt": "When you encounter a complex subject outside your field, do you prefer diving straight into primary sources or relying on curated summaries? Why?",
+      "bulletPoints": [
+        "Trade-offs between speed and depth of understanding",
+        "How you evaluate whether a summary is trustworthy",
+        "An example of a topic you explored recently"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t27-spk-3",
+      "partLabel": "C1 Speaking Part 1: Interview",
+      "prompt": "Do you think modern professionals benefit more from deep specialization in one discipline or from cultivating transferable skills across several fields?",
+      "bulletPoints": [
+        "Career resilience in fast-changing industries",
+        "Where deep expertise remains irreplaceable",
+        "Which path aligns better with your own goals"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t27-spk-4",
+      "partLabel": "C1 Speaking Part 2: Long Turn (2-of-3 Scenario Comparison)",
+      "prompt": "Choose TWO of these three scenes of people collaborating under pressure: (A) emergency dispatchers monitoring live storm maps in a control room, (B) chefs plating dishes during a packed evening service, (C) a surgical team reviewing scans before an operation. Compare the communication skills required in both, and speculate on which environment causes greater long-term mental fatigue.",
+      "bulletPoints": [
+        "Select and compare two of the three high-stakes settings",
+        "Analyze how precision and clarity of communication differ",
+        "Speculate on the sources of sustained cognitive strain"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t27-spk-5",
+      "partLabel": "C1 Speaking Part 2: Long Turn (2-of-3 Scenario Comparison)",
+      "prompt": "Choose TWO of these three scenes of public cultural engagement: (A) commuters listening to a string quartet performing in a subway station, (B) visitors debating a contemporary installation inside a quiet white-cube gallery, (C) families painting a community mural on a neighborhood underpass. Compare how each setting shapes people's relationship with art, and discuss which is most likely to leave a lasting impression.",
+      "bulletPoints": [
+        "Contrast accidental encounters with deliberate gallery visits",
+        "Discuss how participation vs. observation changes engagement",
+        "Evaluate which experience resonates longest with the public"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t27-spk-6",
+      "partLabel": "C1 Speaking Part 2: Long Turn (2-of-3 Scenario Comparison)",
+      "prompt": "Choose TWO of these three scenes of environmental research: (A) glaciologists drilling ice cores on a windswept plateau, (B) urban ecologists counting bird species on a downtown green roof, (C) marine biologists analyzing coral samples aboard a research vessel. Compare the logistical challenges involved in each, and assess which findings might be hardest to communicate to policymakers.",
+      "bulletPoints": [
+        "Compare field constraints and resource demands",
+        "Consider how proximity to cities affects public visibility",
+        "Evaluate challenges in translating data into policy action"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t27-spk-7",
+      "partLabel": "C1 Speaking Part 3: Collaborative Task",
+      "prompt": "A national ministry of education is reviewing how secondary schools prepare students for an automated economy. Evaluate how influential each factor below is, and decide which ONE reform would yield the greatest long-term benefit.",
+      "bulletPoints": [
+        "Mandatory media literacy and statistical reasoning classes",
+        "Paid vocational apprenticeships alongside academic tracks",
+        "Replacing high-stakes final exams with portfolio assessments",
+        "Greater funding for performing arts and creative problem-solving",
+        "Continuous sabbatical training for teachers in emerging tools"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t27-spk-8",
+      "partLabel": "C1 Speaking Part 3: Collaborative Task",
+      "prompt": "A historic coastal city is struggling with overtourism that has driven up housing rents and strained public infrastructure. Weigh the five interventions below and agree on the TWO most balanced measures to implement first.",
+      "bulletPoints": [
+        "Capping the number of short-term holiday rentals per district",
+        "Introducing a seasonal tourist levy earmarked for local housing",
+        "Restricting cruise ship dockings to off-peak weekdays",
+        "Marketing lesser-known inland heritage towns to disperse crowds",
+        "Requiring timed-entry reservations for iconic landmarks"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t27-spk-9",
+      "partLabel": "C1 Speaking Part 3: Collaborative Task",
+      "prompt": "A regional healthcare network wants to improve preventive care and reduce emergency-room overcrowding. Discuss the feasibility and impact of each proposal below, then decide which ONE should receive priority funding.",
+      "bulletPoints": [
+        "Opening extended-hours neighborhood nurse clinics",
+        "Subsidizing annual preventive screenings for all adults",
+        "Deploying mobile diagnostic vans to remote villages",
+        "Integrating mental-health counselors into primary care practices",
+        "Launching a multilingual digital triage platform"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t27-spk-10",
+      "partLabel": "C1 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Should secondary education focus primarily on equipping young people for the labor market, or does an overly utilitarian curriculum erode civic imagination and critical inquiry?",
+      "bulletPoints": [
+        "Tension between employability and broad intellectual formation",
+        "How rapidly specific technical skills become obsolete",
+        "The role of humanities in navigating ethical dilemmas"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t27-spk-11",
+      "partLabel": "C1 Speaking Part 4: Follow-up Discussion",
+      "prompt": "To what extent can destination cities balance economic reliance on international tourism with preserving authentic everyday life for local residents?",
+      "bulletPoints": [
+        "Who captures the economic gains vs. who bears the social costs",
+        "Whether pricing mechanisms unfairly exclude lower-income travelers",
+        "Examples of sustainable cultural stewardship"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t27-spk-12",
+      "partLabel": "C1 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Why do societies often underinvest in preventive public health even when evidence shows prevention is dramatically cheaper than acute treatment?",
+      "bulletPoints": [
+        "Short political election cycles vs. multi-decade health payoffs",
+        "The invisibility of illnesses that never occur",
+        "Balancing state nudges with individual autonomy"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 90
+    }
+  ],
+  "writingPrompts": []
+}

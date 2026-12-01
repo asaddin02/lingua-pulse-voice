@@ -1,0 +1,198 @@
+{
+  "stageId": 245,
+  "stageNumber": 245,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Solving a Group Project Conflict",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Tactful feedback & proposals",
+  "vocabTheme": "Roles, deadlines, fairness",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Tactful feedback & proposals",
+    "grammarSummary": "Address uneven workloads and missed deadlines calmly by focusing on shared outcomes, using \"I\" statements, and proposing concrete fixes with conditionals (\"If we divided..., we would...\").",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I appreciate your research—if we split the slide formatting evenly, we would finish before Thursday.",
+      "Could you tell me what is blocking your section so we can help?",
+      "If we set a Tuesday checkpoint, nobody would have to pull an all-nighter."
+    ],
+    "indonesianNote": "Saat menyelesaikan konflik kerja kelompok, hindari menyalahkan pribadi secara langsung. Fokus pada jadwal dan pembagian tugas dengan usulan konkret (\"If we reassigned..., it would feel fairer for everyone\").",
+    "vocab": [
+      {
+        "word": "workload",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkloʊd/",
+        "meaningEn": "The total amount of work assigned to one person",
+        "glossId": "beban kerja",
+        "example": "Let's rebalance the workload so no single person carries two sections."
+      },
+      {
+        "word": "checkpoint",
+        "pos": "noun",
+        "ipa": "/ˈtʃɛkpɔɪnt/",
+        "meaningEn": "A scheduled midpoint review to check project progress",
+        "glossId": "titik pengecekan progres",
+        "example": "A midweek checkpoint prevents last-minute surprises before submission."
+      },
+      {
+        "word": "tactful",
+        "pos": "adjective",
+        "ipa": "/ˈtæktfəl/",
+        "meaningEn": "Careful to speak honestly without hurting someone's feelings",
+        "glossId": "bijaksana dan santun",
+        "example": "Her tactful feedback helped the team reset roles without tension."
+      },
+      {
+        "word": "accountable",
+        "pos": "adjective",
+        "ipa": "/əˈkaʊntəbəl/",
+        "meaningEn": "Responsible for delivering what you promised on time",
+        "glossId": "bertanggung jawab",
+        "example": "Writing clear owners beside each task keeps everyone accountable."
+      },
+      {
+        "word": "reallocate",
+        "pos": "verb",
+        "ipa": "/ˌriːˈæləkeɪt/",
+        "meaningEn": "To reassign tasks or resources more fairly across a team",
+        "glossId": "membagi ulang tugas",
+        "example": "We can reallocate the appendix charts if your schedule is packed."
+      },
+      {
+        "word": "fairness",
+        "pos": "noun",
+        "ipa": "/ˈfɛrnəs/",
+        "meaningEn": "Treating every teammate equally and reasonably",
+        "glossId": "keadilan",
+        "example": "Openly listing hours spent protects fairness across the group."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s245-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your university project is due Friday, and one teammate, Leo, has not uploaded his data charts yet, leaving two others stressed.",
+      "npcLine": "Hey, sorry I've been quiet—this week's lab reports totally buried me.",
+      "prompt": "Respond with empathy while asking politely about the blocker.",
+      "targetSentence": "I hear you—could you tell me which part of the charts is blocking you right now?",
+      "options": [
+        "I hear you—could you tell me which part of the charts is it blocking you right now?",
+        "We are all busy this week, so we really need you to finish those charts before tonight.",
+        "Could you tell me why did you wait until Wednesday to mention your lab reports?",
+        "I hear you—could you tell me which part of the charts is blocking you right now?"
+      ],
+      "correctOption": "I hear you—could you tell me which part of the charts is blocking you right now?",
+      "explanation": "Acknowledging his stress first and asking an indirect question opens a constructive fix."
+    },
+    {
+      "id": "s245-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another teammate, Hana, feels she has been doing both the writing and formatting alone.",
+      "npcLine": "Honestly, I feel like I'm carrying half the report while everyone else waits.",
+      "prompt": "Validate Hana's concern and propose rebalancing the workload.",
+      "targetSentence": "That's completely fair—if I took over the formatting, your workload would feel much lighter.",
+      "options": [
+        "Everyone has been busy with other classes, so let's just keep our current sections until Friday.",
+        "That's completely fair—if I took over the formatting, your workload would feel much lighter.",
+        "That's completely fair—if I would take over the formatting, your workload would feel lighter.",
+        "That's completely fair—if I took over the formatting, your workload will feel much lighter."
+      ],
+      "correctOption": "That's completely fair—if I took over the formatting, your workload would feel much lighter.",
+      "explanation": "Validating fairness and offering a concrete conditional trade-off de-escalates tension."
+    },
+    {
+      "id": "s245-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Leo admits he is struggling with the charting software, though he is strong at writing speaker notes.",
+      "npcLine": "I keep getting stuck on the pivot charts, even though I finished my speaker script.",
+      "prompt": "Suggest swapping tasks based on each person's strengths.",
+      "targetSentence": "If we swapped your charts for Hana's speaker notes, everyone would play to their strengths.",
+      "options": [
+        "If we would swap your charts for Hana's speaker notes, everyone would play to their strengths.",
+        "You should probably watch a tutorial tonight and finish the pivot charts yourself before Thursday.",
+        "If we swapped your charts for Hana's speaker notes, everyone will play to their strengths.",
+        "If we swapped your charts for Hana's speaker notes, everyone would play to their strengths."
+      ],
+      "correctOption": "If we swapped your charts for Hana's speaker notes, everyone would play to their strengths.",
+      "explanation": "Reallocating roles around strengths solves the bottleneck without blame."
+    },
+    {
+      "id": "s245-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Now the group wants to make sure the revised plan actually finishes before Friday's noon deadline.",
+      "npcLine": "How do we make sure nothing slips again before Friday?",
+      "prompt": "Propose a clear Wednesday evening checkpoint using a conditional.",
+      "targetSentence": "If we set a Wednesday eight p.m. checkpoint, we would still have Thursday to polish.",
+      "options": [
+        "If we set a checkpoint on Friday afternoon, we would still have time to polish the slides.",
+        "If we set a Wednesday eight p.m. checkpoint, we would still have Thursday to polish.",
+        "If we would set a Wednesday eight p.m. checkpoint, we would still have Thursday to polish.",
+        "If we set a Wednesday checkpoint, everyone will finish early so we do not need to review Thursday."
+      ],
+      "correctOption": "If we set a Wednesday eight p.m. checkpoint, we would still have Thursday to polish.",
+      "explanation": "Building a buffer day into a shared checkpoint keeps accountability concrete."
+    },
+    {
+      "id": "s245-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Everyone agrees to the role swap and Wednesday checkpoint. You want to document owners in the shared chat.",
+      "npcLine": "Should we write down who owns each section so nothing gets confused?",
+      "prompt": "Support documenting clear owners to protect fairness.",
+      "targetSentence": "Yes, putting each name beside a deadline would keep all of us accountable and clear.",
+      "options": [
+        "Yes, putting each name beside a deadline would keep all of us accountable and clear.",
+        "Yes, let's write down Leo's deadline in the chat while the rest of us track our sections informally.",
+        "No, listing everyone's names beside deadlines might feel a bit too formal for a student group.",
+        "Yes, put each name beside a deadline would keep all of us accountable and clear."
+      ],
+      "correctOption": "Yes, putting each name beside a deadline would keep all of us accountable and clear.",
+      "explanation": "Applying the same visibility to every teammate reinforces fairness and trust."
+    },
+    {
+      "id": "s245-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your encouraging closing line aloud with steady, collaborative warmth.",
+      "targetSentence": "If we stick to this updated plan, we would deliver a presentation we can all be proud of.",
+      "phoneticTip": "Stress \"updated plan\", \"deliver\", and \"proud of\" with upbeat tone.",
+      "explanation": "Ending a conflict-resolution talk on shared pride rebuilds team momentum."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s245-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 244,
+      "prompt": "[Review from Stage 244] Complete: \"Let's ___ the status note down to three bullet points.\"",
+      "targetSentence": "Let's trim the status note down to three bullet points.",
+      "options": [
+        "oversleep",
+        "deploy",
+        "trim",
+        "reallocate"
+      ],
+      "correctOption": "trim",
+      "explanation": "Reviews Stage 244 concise editing vocabulary."
+    },
+    {
+      "id": "s245-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 242,
+      "prompt": "[Review from Stage 242] Complete: \"I see your point, ___ clearer boundaries would prevent burnout.\"",
+      "targetSentence": "I see your point, though clearer boundaries would prevent burnout.",
+      "options": [
+        "until",
+        "while of",
+        "though",
+        "because"
+      ],
+      "correctOption": "though",
+      "explanation": "Reviews Stage 242 diplomatic softeners."
+    }
+  ],
+  "contentStatus": "authored"
+}

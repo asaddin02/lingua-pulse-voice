@@ -1,0 +1,317 @@
+{
+  "stageId": 249,
+  "stageNumber": 249,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Simulated Travel Crisis & Insurance Call",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Reported speech, deductions & requests",
+  "vocabTheme": "Flight cancellation, claims, rerouting",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Reported speech, deductions & requests",
+    "grammarSummary": "Handle canceled flights and insurance hotlines calmly by reporting what the airline told you (\"The gate agent said our flight had been canceled\"), making polite indirect requests, and asking conditional coverage questions.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "The gate agent told us that the connecting flight had been rerouted due to fog.",
+      "Could you tell me which receipts I need to upload for an overnight hotel claim?",
+      "If I booked an alternative train ticket tonight, would my policy reimburse the fare?"
+    ],
+    "indonesianNote": "Saat menghubungi layanan asuransi perjalanan, gunakan kalimat tidak langsung (\"The airline said that...\") untuk melaporkan kronologi dan kalimat pengandaian (\"If I booked..., would you reimburse...?\") untuk memastikan cakupan klaim sebelum membayar.",
+    "vocab": [
+      {
+        "word": "reimburse",
+        "pos": "verb",
+        "ipa": "/ˌriːɪmˈbɜːrs/",
+        "meaningEn": "To pay someone back for approved travel expenses",
+        "glossId": "mengganti biaya",
+        "example": "The insurer will reimburse your hotel bill once you submit the invoice."
+      },
+      {
+        "word": "reroute",
+        "pos": "verb",
+        "ipa": "/ˌriːˈraʊt/",
+        "meaningEn": "To assign a passenger onto a different flight path",
+        "glossId": "mengalihkan rute penerbangan",
+        "example": "The airline promised to reroute stranded passengers through Doha."
+      },
+      {
+        "word": "claim",
+        "pos": "noun",
+        "ipa": "/kleɪm/",
+        "meaningEn": "A formal request asking an insurance company for payout",
+        "glossId": "pengajuan klaim",
+        "example": "Keep your boarding pass attached so your delay claim moves smoothly."
+      },
+      {
+        "word": "coverage",
+        "pos": "noun",
+        "ipa": "/ˈkʌvərɪdʒ/",
+        "meaningEn": "The specific problems and costs an insurance policy pays for",
+        "glossId": "cakupan pertanggungan",
+        "example": "Check whether weather delays fall under your standard travel coverage."
+      },
+      {
+        "word": "voucher",
+        "pos": "noun",
+        "ipa": "/ˈvaʊtʃər/",
+        "meaningEn": "An official ticket or credit for meals or a hotel stay",
+        "glossId": "kupon pengganti",
+        "example": "The counter staff issued a meal voucher after the four-hour delay."
+      },
+      {
+        "word": "stranded",
+        "pos": "adjective",
+        "ipa": "/ˈstrændɪd/",
+        "meaningEn": "Stuck at an airport or station with no immediate ride onward",
+        "glossId": "terjebak tanpa transportasi",
+        "example": "Heavy snow left dozens of travelers stranded overnight in Zurich."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s249-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to check insurance reimbursement before booking a room.",
+      "targetSentence": "If I booked a hotel tonight, would you reimburse it?",
+      "wordTiles": [
+        "if",
+        "i",
+        "booked",
+        "a",
+        "hotel",
+        "tonight",
+        "would",
+        "you",
+        "reimburse",
+        "it",
+        "book",
+        "will"
+      ],
+      "hint": "Pair \"If I booked\" with \"would you reimburse it?\".",
+      "explanation": "Asking a conditional question confirms coverage before you spend money."
+    },
+    {
+      "id": "s249-ex02",
+      "type": "word_bank",
+      "prompt": "Build an indirect request asking where to submit claim receipts.",
+      "targetSentence": "Could you tell me where I should upload my claim?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "i",
+        "should",
+        "upload",
+        "my",
+        "claim",
+        "do",
+        "uploading"
+      ],
+      "hint": "Keep statement order \"I should upload\" after \"where\".",
+      "explanation": "Polite indirect questions get faster, clearer answers from hotline agents."
+    },
+    {
+      "id": "s249-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to report what the airline desk announced.",
+      "targetSentence": "The agent said the flight had been canceled by fog.",
+      "wordTiles": [
+        "the",
+        "agent",
+        "said",
+        "the",
+        "flight",
+        "had",
+        "been",
+        "canceled",
+        "by",
+        "fog",
+        "has",
+        "canceling"
+      ],
+      "hint": "Shift present perfect passive to past perfect passive (\"had been canceled\").",
+      "explanation": "Reported speech shifts \"has been canceled\" back to \"had been canceled\"."
+    },
+    {
+      "id": "s249-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reported speech: \"The airline confirmed that they ___ reroute us on the dawn flight.\"",
+      "targetSentence": "The airline confirmed that they would reroute us on the dawn flight.",
+      "options": [
+        "will",
+        "would",
+        "have",
+        "are"
+      ],
+      "correctOption": "would",
+      "explanation": "After past reporting verb \"confirmed\", \"will\" shifts to \"would\"."
+    },
+    {
+      "id": "s249-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the indirect question: \"Do you know ___ the meal voucher covers airport pharmacies too?\"",
+      "targetSentence": "Do you know whether the meal voucher covers airport pharmacies too?",
+      "options": [
+        "whether",
+        "who",
+        "that",
+        "what"
+      ],
+      "correctOption": "whether",
+      "explanation": "Use \"whether\" (or \"if\") to report a yes/no question politely."
+    },
+    {
+      "id": "s249-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the reported speech and conditional error.",
+      "flawedSentence": "Could you tell me how long does it take before my claim would reimbursed?",
+      "targetSentence": "Could you tell me how long it takes before my claim is reimbursed?",
+      "options": [
+        "Could you tell me how long did it takes before my claim is reimbursing?",
+        "Could you tell me how long does it takes before my claim reimbursed?",
+        "Could you tell me how long it takes before my claim is reimbursed?",
+        "Could you tell me how long it take before my claim be reimbursed?"
+      ],
+      "correctOption": "Could you tell me how long it takes before my claim is reimbursed?",
+      "explanation": "Keep statement word order (\"how long it takes\") and proper passive (\"is reimbursed\")."
+    },
+    {
+      "id": "s249-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact travel-insurance request.",
+      "targetSentence": "Could you email me a written confirmation of my policy coverage?",
+      "hint": "Polite request for \"written confirmation\" of \"policy coverage\".",
+      "explanation": "Written confirmation protects your claim if questions come up later."
+    },
+    {
+      "id": "s249-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this calm hotline inquiry aloud with clear, steady articulation.",
+      "targetSentence": "The gate staff said our flight had been delayed six hours, so would coverage apply?",
+      "phoneticTip": "Stress \"six hours\" and lift gently on \"apply?\".",
+      "explanation": "Stating the exact delay length immediately lets the insurer verify eligibility."
+    },
+    {
+      "id": "s249-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Petugas maskapai mengatakan bahwa mereka akan mengalihkan rute kami besok pagi.",
+      "prompt": "Translate into English: \"Petugas maskapai mengatakan bahwa mereka akan mengalihkan rute kami besok pagi.\"",
+      "targetSentence": "The airline agent said that they would reroute us tomorrow morning.",
+      "options": [
+        "The airline agent said that nobody could board any flight again.",
+        "The airline agent promised to cancel our hotel voucher tonight.",
+        "The airline agent asked why we rerouted the plane yesterday.",
+        "The airline agent said that they would reroute us tomorrow morning."
+      ],
+      "correctOption": "The airline agent said that they would reroute us tomorrow morning.",
+      "explanation": "\"Mengatakan bahwa mereka akan mengalihkan rute\" = \"said that they would reroute\"."
+    },
+    {
+      "id": "s249-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Keep every hotel receipt so the insurer can reimburse your overnight stay.\"",
+      "targetSentence": "Simpan setiap struk hotel agar pihak asuransi dapat mengganti biaya menginap Anda.",
+      "options": [
+        "Pihak asuransi tidak pernah mengganti biaya hotel akibat cuaca buruk.",
+        "Buang semua struk hotel sebelum mengajukan klaim perjalanan Anda.",
+        "Simpan setiap struk hotel agar pihak asuransi dapat mengganti biaya menginap Anda.",
+        "Hotel tersebut akan membayar tiket penerbangan pengganti Anda besok."
+      ],
+      "correctOption": "Simpan setiap struk hotel agar pihak asuransi dapat mengganti biaya menginap Anda.",
+      "explanation": "\"Reimburse your overnight stay\" diterjemahkan alami sebagai \"mengganti biaya menginap Anda\"."
+    },
+    {
+      "id": "s249-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each travel-crisis term with its Indonesian meaning.",
+      "targetSentence": "Matched four travel-insurance terms.",
+      "pairs": [
+        {
+          "left": "reimburse",
+          "right": "mengganti biaya"
+        },
+        {
+          "left": "reroute",
+          "right": "mengalihkan rute penerbangan"
+        },
+        {
+          "left": "coverage",
+          "right": "cakupan pertanggungan"
+        },
+        {
+          "left": "stranded",
+          "right": "terjebak tanpa transportasi"
+        }
+      ],
+      "explanation": "Essential vocabulary for resolving flight disruptions and filing claims."
+    },
+    {
+      "id": "s249-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this travel-insurance hotline call into natural order.",
+      "targetSentence": "Traveler: My flight was just canceled, and the airline said the next seat is tomorrow morning. Agent: I am sorry to hear that—your policy covers up to two hundred dollars for an overnight stay. Traveler: Great, could you tell me which documents I should upload for the claim?",
+      "dialogueLines": [
+        {
+          "speaker": "Traveler",
+          "text": "Great, could you tell me which documents I should upload for the claim?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "I am sorry to hear that—your policy covers up to two hundred dollars for an overnight stay."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "My flight was just canceled, and the airline said the next seat is tomorrow morning."
+        }
+      ],
+      "correctOrder": [
+        "Traveler: My flight was just canceled, and the airline said the next seat is tomorrow morning.",
+        "Agent: I am sorry to hear that—your policy covers up to two hundred dollars for an overnight stay.",
+        "Traveler: Great, could you tell me which documents I should upload for the claim?"
+      ],
+      "explanation": "Report the disruption -> confirm coverage limit -> ask exact claim steps."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s249-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 160,
+      "prompt": "[Review from Stage 160] Complete: \"Because the strike halted trains, we requested a hotel ___.\"",
+      "targetSentence": "Because the strike halted trains, we requested a hotel voucher.",
+      "options": [
+        "prototype",
+        "voucher",
+        "cadence",
+        "headline"
+      ],
+      "correctOption": "voucher",
+      "explanation": "Reviews Stage 160 emergency travel support vocabulary."
+    },
+    {
+      "id": "s249-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 235,
+      "prompt": "[Review from Stage 235] Complete the deduction: \"Our luggage ___ have stayed in Frankfurt during the short layover.\"",
+      "targetSentence": "Our luggage must have stayed in Frankfurt during the short layover.",
+      "options": [
+        "used to",
+        "can't",
+        "would",
+        "must"
+      ],
+      "correctOption": "must",
+      "explanation": "Reviews Stage 235 past deduction with \"must have + V3\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

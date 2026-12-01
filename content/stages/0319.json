@@ -1,0 +1,322 @@
+{
+  "stageId": 319,
+  "stageNumber": 319,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Hedging Claims with Precision",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Tend to, appears to, is likely to, arguably",
+  "vocabTheme": "Research findings, market forecasts",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Tend to, appears to, is likely to, arguably",
+    "grammarSummary": "Calibrate analytical claims to match your evidence using precise hedges (tend to, appears to, is likely to, arguably) alongside workplace modals and concessives so forecasts stay credible.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Enterprise buyers tend to renew faster when onboarding takes under two weeks.",
+      "Despite showing early promise, the freemium tier appears to attract mostly casual sign-ups.",
+      "We might want to treat Q4 forecasts cautiously because holiday demand is likely to shift."
+    ],
+    "indonesianNote": "Dalam laporan riset atau proyeksi pasar, hindari klaim mutlak (\"always\", \"proves\") jika data masih terbatas. Gunakan hedging presisi seperti \"tend to\" (cenderung), \"appears to\" (tampaknya), \"is likely to\" (kemungkinan besar), dan \"arguably\" (bisa dibilang).",
+    "vocab": [
+      {
+        "word": "arguably",
+        "pos": "adverb",
+        "ipa": "/ˈɑːrɡjuəbli/",
+        "meaningEn": "Reasonably supported by evidence though open to debate",
+        "glossId": "bisa dibilang",
+        "example": "Retention is arguably the strongest indicator of product-market fit."
+      },
+      {
+        "word": "forecast",
+        "pos": "noun",
+        "ipa": "/ˈfɔːrkæst/",
+        "meaningEn": "A data-based prediction of future trends or revenue",
+        "glossId": "perkiraan",
+        "example": "Our revised Q4 forecast reflects slower European enterprise spending."
+      },
+      {
+        "word": "correlation",
+        "pos": "noun",
+        "ipa": "/ˌkɔːrəˈleɪʃən/",
+        "meaningEn": "A measurable link between two changing variables",
+        "glossId": "keterkaitan data",
+        "example": "There is a clear correlation between setup speed and day-thirty retention."
+      },
+      {
+        "word": "anomaly",
+        "pos": "noun",
+        "ipa": "/əˈnɑːməli/",
+        "meaningEn": "An unusual data point that departs from the normal pattern",
+        "glossId": "kejanggalan data",
+        "example": "Tuesday's sudden traffic spike appears to be a bot-driven anomaly."
+      },
+      {
+        "word": "cohort",
+        "pos": "noun",
+        "ipa": "/ˈkoʊhɔːrt/",
+        "meaningEn": "A group of users tracked together from the same start period",
+        "glossId": "kelompok pengguna",
+        "example": "The May signup cohort tends to upgrade twice as quickly."
+      },
+      {
+        "word": "tentative",
+        "pos": "adjective",
+        "ipa": "/ˈtɛntətɪv/",
+        "meaningEn": "Provisional and subject to confirmation by further data",
+        "glossId": "sementara",
+        "example": "These conversion numbers remain tentative until the full sample closes."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s319-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to hedge a forecast responsibly.",
+      "targetSentence": "Despite encouraging early signals, Q4 revenue is likely to grow modestly.",
+      "wordTiles": [
+        "despite",
+        "encouraging",
+        "early",
+        "signals",
+        "q4",
+        "revenue",
+        "is",
+        "likely",
+        "to",
+        "grow",
+        "modestly",
+        "growing",
+        "must"
+      ],
+      "hint": "Pair \"Despite\" with \"is likely to grow\".",
+      "explanation": "\"Is likely to + base verb\" states a probable outcome without overpromising."
+    },
+    {
+      "id": "s319-ex02",
+      "type": "word_bank",
+      "prompt": "Build a cautious suggestion about interpreting an anomaly.",
+      "targetSentence": "We might want to verify whether seasonality caused that traffic anomaly.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "verify",
+        "whether",
+        "seasonality",
+        "caused",
+        "that",
+        "traffic",
+        "anomaly",
+        "causing",
+        "should"
+      ],
+      "hint": "Start with \"We might want to verify\".",
+      "explanation": "Hedging analytical next steps invites peer verification rather than defensiveness."
+    },
+    {
+      "id": "s319-ex03",
+      "type": "word_bank",
+      "prompt": "Put the tiles in order to highlight the most reliable research finding.",
+      "targetSentence": "What stands out most is that enterprise cohorts tend to renew annually.",
+      "wordTiles": [
+        "what",
+        "stands",
+        "out",
+        "most",
+        "is",
+        "that",
+        "enterprise",
+        "cohorts",
+        "tend",
+        "to",
+        "renew",
+        "annually",
+        "tending",
+        "which"
+      ],
+      "hint": "Use \"What stands out most is that...\" + \"tend to\".",
+      "explanation": "\"Tend to + base verb\" describes a reliable general pattern while allowing for exceptions."
+    },
+    {
+      "id": "s319-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the hedged deduction: \"The pricing banner ___ influenced first-week trial conversions more than expected.\"",
+      "targetSentence": "The pricing banner might have influenced first-week trial conversions more than expected.",
+      "options": [
+        "might have",
+        "tends have",
+        "might has",
+        "appears had"
+      ],
+      "correctOption": "might have",
+      "explanation": "\"Might have + past participle\" expresses a plausible past cause without claiming certainty."
+    },
+    {
+      "id": "s319-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the analytical claim: \"In spite of a small sample, the checkout redesign ___ reduce drop-off significantly.\"",
+      "targetSentence": "In spite of a small sample, the checkout redesign appears to reduce drop-off significantly.",
+      "options": [
+        "appears for",
+        "tending to",
+        "appears to",
+        "likely to"
+      ],
+      "correctOption": "appears to",
+      "explanation": "\"Appears to + base verb\" signals an evidence-based observation that still warrants monitoring."
+    },
+    {
+      "id": "s319-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that hedges a market forecast accurately.",
+      "flawedSentence": "Mid-market buyers are likely renewing earlier despite having tight budgets.",
+      "targetSentence": "Mid-market buyers are likely to renew earlier despite having tight budgets.",
+      "options": [
+        "Mid-market buyers are likely to renewing earlier despite having tight budgets.",
+        "Mid-market buyers are likely to renew earlier despite having tight budgets.",
+        "Mid-market buyers are likely renew earlier despite having tight budgets.",
+        "Mid-market buyers likely to renew earlier despite having tight budgets."
+      ],
+      "correctOption": "Mid-market buyers are likely to renew earlier despite having tight budgets.",
+      "explanation": "The pattern is \"be + likely + to + base verb\" (\"are likely to renew\")."
+    },
+    {
+      "id": "s319-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact research takeaway.",
+      "targetSentence": "Retention is arguably stronger among cohorts that complete guided setup on day one.",
+      "hint": "Listen for \"arguably stronger\" and \"guided setup\".",
+      "explanation": "\"Arguably\" marks a well-supported interpretation while acknowledging other viewpoints."
+    },
+    {
+      "id": "s319-ex08",
+      "type": "speak_phrase",
+      "prompt": "Present this cautious forecast aloud with measured, analytical intonation.",
+      "targetSentence": "Despite showing solid correlation, these tentative findings could have been skewed by holiday promos.",
+      "phoneticTip": "Stress \"correlation\", \"tentative\", and \"skewed\" clearly.",
+      "explanation": "Pairing \"Despite + -ing\" with \"could have been\" demonstrates rigorous data literacy."
+    },
+    {
+      "id": "s319-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun masih bersifat sementara, perkiraan kuartal keempat kemungkinan besar akan melampaui target awal.",
+      "prompt": "Translate into English: \"Meskipun masih bersifat sementara, perkiraan kuartal keempat kemungkinan besar akan melampaui target awal.\"",
+      "targetSentence": "Despite remaining tentative, the Q4 forecast is likely to exceed our initial target.",
+      "options": [
+        "Despite remaining tentative, the Q4 forecast tends to ignore all targets.",
+        "Despite remaining tentative, the Q4 forecast is likely to exceed our initial target.",
+        "Because it is final, the Q4 forecast must have missed our initial target.",
+        "Although tentative, the Q4 forecast will certainly double last year's budget."
+      ],
+      "correctOption": "Despite remaining tentative, the Q4 forecast is likely to exceed our initial target.",
+      "explanation": "\"Bersifat sementara\" = \"tentative\", and \"kemungkinan besar akan\" = \"is likely to\"."
+    },
+    {
+      "id": "s319-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Mobile users tend to abandon forms that require more than three screens.\"",
+      "targetSentence": "Pengguna ponsel cenderung meninggalkan formulir yang membutuhkan lebih dari tiga layar.",
+      "options": [
+        "Pengguna ponsel selalu menyukai formulir yang memiliki lebih dari tiga layar.",
+        "Pengguna ponsel pasti sudah mengisi formulir tiga layar sejak kemarin.",
+        "Pengguna ponsel dilarang membuka formulir yang memiliki tiga layar.",
+        "Pengguna ponsel cenderung meninggalkan formulir yang membutuhkan lebih dari tiga layar."
+      ],
+      "correctOption": "Pengguna ponsel cenderung meninggalkan formulir yang membutuhkan lebih dari tiga layar.",
+      "explanation": "\"Tend to\" translates naturally as \"cenderung\" in Indonesian."
+    },
+    {
+      "id": "s319-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each research-hedging term with its Indonesian meaning.",
+      "targetSentence": "Matched four research and forecasting terms.",
+      "pairs": [
+        {
+          "left": "arguably",
+          "right": "bisa dibilang"
+        },
+        {
+          "left": "forecast",
+          "right": "perkiraan"
+        },
+        {
+          "left": "anomaly",
+          "right": "kejanggalan data"
+        },
+        {
+          "left": "tentative",
+          "right": "sementara"
+        }
+      ],
+      "explanation": "Precise analytical vocabulary keeps your research presentations trustworthy."
+    },
+    {
+      "id": "s319-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this product analytics review conversation.",
+      "targetSentence": "Maya: Does the new pricing page prove higher enterprise conversion? Liam: It appears to lift sign-ups, though holiday discounts might have inflated the numbers. Maya: Good catch, we might want to track one more cohort before updating the forecast.",
+      "dialogueLines": [
+        {
+          "speaker": "Maya",
+          "text": "Good catch, we might want to track one more cohort before updating the forecast."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Does the new pricing page prove higher enterprise conversion?"
+        },
+        {
+          "speaker": "Liam",
+          "text": "It appears to lift sign-ups, though holiday discounts might have inflated the numbers."
+        }
+      ],
+      "correctOrder": [
+        "Maya: Does the new pricing page prove higher enterprise conversion?",
+        "Liam: It appears to lift sign-ups, though holiday discounts might have inflated the numbers.",
+        "Maya: Good catch, we might want to track one more cohort before updating the forecast."
+      ],
+      "explanation": "Question the claim -> hedge with confounding factor -> agree on further validation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s319-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 276,
+      "prompt": "[Review from Stage 276] Distinguish correlation from causation: \"Higher app opens correlate with upgrades, ___ they do not prove direct causation.\"",
+      "targetSentence": "Higher app opens correlate with upgrades, though they do not prove direct causation.",
+      "options": [
+        "though",
+        "because",
+        "therefore",
+        "so"
+      ],
+      "correctOption": "though",
+      "explanation": "Use a contrast conjunction like \"though\" to separate statistical correlation from proof of cause."
+    },
+    {
+      "id": "s319-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 317,
+      "prompt": "[Review from Stage 317] Select the grammatically correct future perfect milestone.",
+      "flawedSentence": "By October first, analytics will has published the cohort benchmark.",
+      "targetSentence": "By October first, analytics will have published the cohort benchmark.",
+      "options": [
+        "By October first, analytics will have publishing the cohort benchmark.",
+        "By October first, analytics have will published the cohort benchmark.",
+        "By October first, analytics will have published the cohort benchmark.",
+        "By October first, analytics will has published the cohort benchmark."
+      ],
+      "correctOption": "By October first, analytics will have published the cohort benchmark.",
+      "explanation": "Future perfect always takes \"will have + past participle\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

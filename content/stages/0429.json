@@ -1,0 +1,318 @@
+{
+  "stageId": 429,
+  "stageNumber": 429,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Register Switching Like a Native",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Shifting seamlessly from boardroom to pub",
+  "vocabTheme": "Formal, consultative, casual, playful",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Shifting seamlessly from boardroom to pub",
+    "grammarSummary": "True C2 agility is calibrated register switching: conveying the same core point with formal precision in a board packet, consultative clarity with a client, and relaxed warmth at a pub table—never sounding robotic at dinner or sloppy in governance.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding quarterly variance, management remains committed to disciplined margin recovery.",
+      "Be that as it may, let's grab a pint and unpack what actually tripped us up.",
+      "Suffice it to say, talking like a legal memo at a pub quiz hardly wins friends."
+    ],
+    "indonesianNote": "Keluwesan C2 terlihat dari kemampuan mengganti ragam bahasa (register) secara mulus: formal dan terukur di rapat direksi, kolaboratif bersama klien, lalu hangat dan santai saat mengobrol selepas kerja—tanpa terasa kaku atau berlebihan.",
+    "vocab": [
+      {
+        "word": "register",
+        "pos": "noun",
+        "ipa": "/ˈrɛdʒɪstər/",
+        "meaningEn": "The level of formality and tone suited to a social setting",
+        "glossId": "tingkat keformalan bahasa",
+        "example": "Matching your register to the audience builds immediate trust."
+      },
+      {
+        "word": "colloquial",
+        "pos": "adjective",
+        "ipa": "/kəˈloʊkwiəl/",
+        "meaningEn": "Belonging to natural, everyday spoken conversation rather than formal prose",
+        "glossId": "ragam percakapan sehari-hari",
+        "example": "A touch of colloquial phrasing can warm up a dry keynote."
+      },
+      {
+        "word": "stilted",
+        "pos": "adjective",
+        "ipa": "/ˈstɪltɪd/",
+        "meaningEn": "Artificially stiff, overly formal, and awkward in delivery",
+        "glossId": "kaku dan terasa dibuat-buat",
+        "example": "Reading word-for-word from a script made his toast sound stilted."
+      },
+      {
+        "word": "consultative",
+        "pos": "adjective",
+        "ipa": "/kənˈsʌltətɪv/",
+        "meaningEn": "Professional yet two-way and approachable, as with colleagues or clients",
+        "glossId": "profesional namun akrab dan terbuka",
+        "example": "Client workshops work best in a calm, consultative register."
+      },
+      {
+        "word": "rapport",
+        "pos": "noun",
+        "ipa": "/ræˈpɔːr/",
+        "meaningEn": "Warm, harmonious mutual understanding between speakers",
+        "glossId": "kedekatan dan keselarasan komunikasi",
+        "example": "Dropping stiff jargon over lunch helped her build instant rapport."
+      },
+      {
+        "word": "jargon",
+        "pos": "noun",
+        "ipa": "/ˈdʒɑːrɡən/",
+        "meaningEn": "Specialized insider terminology that can alienate general listeners",
+        "glossId": "istilah teknis kalangan tertentu",
+        "example": "Translate dense legal jargon into plain speech when briefing founders."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s429-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to critique overly formal speech in casual company.",
+      "targetSentence": "Suffice it to say, stiff jargon hardly builds rapport over dinner.",
+      "wordTiles": [
+        "suffice",
+        "it",
+        "to",
+        "say",
+        "stiff",
+        "jargon",
+        "hardly",
+        "builds",
+        "rapport",
+        "over",
+        "dinner",
+        "barely",
+        "under"
+      ],
+      "hint": "Start with \"Suffice it to say\" and use \"hardly builds rapport\".",
+      "explanation": "Highlights how mismatched register undercuts social warmth."
+    },
+    {
+      "id": "s429-ex02",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a formal boardroom concession.",
+      "targetSentence": "Notwithstanding brief volatility, we remain committed to prudent capital allocation.",
+      "wordTiles": [
+        "notwithstanding",
+        "brief",
+        "volatility",
+        "we",
+        "remain",
+        "committed",
+        "to",
+        "prudent",
+        "capital",
+        "allocation",
+        "despite",
+        "spending"
+      ],
+      "hint": "Open with \"Notwithstanding\" for crisp institutional register.",
+      "explanation": "Models formal governance register suitable for an investor letter."
+    },
+    {
+      "id": "s429-ex03",
+      "type": "word_bank",
+      "prompt": "Build a concessive observation about switching into colloquial speech.",
+      "targetSentence": "Try as outsiders might, forced slang rarely sounds genuinely colloquial.",
+      "wordTiles": [
+        "try",
+        "as",
+        "outsiders",
+        "might",
+        "forced",
+        "slang",
+        "rarely",
+        "sounds",
+        "genuinely",
+        "colloquial",
+        "stilted",
+        "may"
+      ],
+      "hint": "Use \"Try as outsiders might\" followed by \"genuinely colloquial\".",
+      "explanation": "Captures the difference between natural ease and trying too hard."
+    },
+    {
+      "id": "s429-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the right adjective for awkwardly stiff phrasing: \"Be that as it may, calling your neighbor 'esteemed colleague' feels painfully ___.\"",
+      "targetSentence": "Be that as it may, calling your neighbor 'esteemed colleague' feels painfully stilted.",
+      "options": [
+        "playful",
+        "stilted",
+        "colloquial",
+        "relaxed"
+      ],
+      "correctOption": "stilted",
+      "explanation": "\"Stilted\" describes speech that is unnaturally rigid for the setting."
+    },
+    {
+      "id": "s429-ex05",
+      "type": "fill_blank",
+      "prompt": "Select the register term for two-way professional dialogue: \"Client onboarding calls thrive on a calm, ___ tone, albeit backed by clear facts.\"",
+      "targetSentence": "Client onboarding calls thrive on a calm, consultative tone, albeit backed by clear facts.",
+      "options": [
+        "stilted",
+        "hostile",
+        "cryptic",
+        "consultative"
+      ],
+      "correctOption": "consultative",
+      "explanation": "Consultative register sits cleanly between rigid boardroom prose and pub banter."
+    },
+    {
+      "id": "s429-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that maintains a consistent formal register without clashing slang.",
+      "flawedSentence": "Notwithstanding the audit findings, we are totally stoked to fix those super messy ledger bugs ASAP.",
+      "targetSentence": "Notwithstanding the audit findings, we are fully prepared to remediate the ledger discrepancies promptly.",
+      "options": [
+        "Notwithstanding the audit findings, our ledger situation is mega awkward right now.",
+        "Notwithstanding the audit findings, we are totally stoked to fix those super messy ledger bugs ASAP.",
+        "Notwithstanding the audit findings, we are fully prepared to remediate the ledger discrepancies promptly.",
+        "Notwithstanding the audit findings, we gonna chill out and patch the ledger whenever."
+      ],
+      "correctOption": "Notwithstanding the audit findings, we are fully prepared to remediate the ledger discrepancies promptly.",
+      "explanation": "Matches the high formality of \"Notwithstanding\" with disciplined executive vocabulary."
+    },
+    {
+      "id": "s429-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this observation on register agility.",
+      "targetSentence": "I am not entirely convinced that formal prose works well for a casual team podcast.",
+      "hint": "Notice \"not entirely convinced\" and \"formal prose\".",
+      "explanation": "Uses measured skepticism to flag a mismatch between medium and register."
+    },
+    {
+      "id": "s429-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this transition from boardroom to pub with natural warmth.",
+      "targetSentence": "Be that as it may, once the laptops shut, we can drop the jargon and speak like humans.",
+      "phoneticTip": "Let your voice soften warmly on \"speak like humans\" to mirror the shift in register.",
+      "explanation": "Demonstrates how vocal tone reinforces lexical register switching."
+    },
+    {
+      "id": "s429-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari latar belakang teknisnya, ia selalu menghindari istilah rumit saat membangun kedekatan dengan klien.",
+      "prompt": "Translate into polished C2 English: \"Terlepas dari latar belakang teknisnya, ia selalu menghindari istilah rumit saat membangun kedekatan dengan klien.\"",
+      "targetSentence": "Notwithstanding her technical background, she always avoids dense jargon when building rapport with clients.",
+      "options": [
+        "Notwithstanding her technical background, she refuses to meet clients in consultative sessions.",
+        "Suffice it to say, her clients prefer dense legal jargon over warm rapport.",
+        "Because of her technical background, she speaks in stilted jargon during every client dinner.",
+        "Notwithstanding her technical background, she always avoids dense jargon when building rapport with clients."
+      ],
+      "correctOption": "Notwithstanding her technical background, she always avoids dense jargon when building rapport with clients.",
+      "explanation": "\"Istilah rumit\" sepadan dengan \"dense jargon\" dan \"membangun kedekatan\" dengan \"building rapport\"."
+    },
+    {
+      "id": "s429-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"She shifted effortlessly from a formal briefing to colloquial banter, albeit without losing authority.\"",
+      "targetSentence": "Ia beralih dengan mulus dari pemaparan formal ke obrolan santai, kendatipun tanpa kehilangan wibawa.",
+      "options": [
+        "Ia beralih dengan mulus dari pemaparan formal ke obrolan santai, kendatipun tanpa kehilangan wibawa.",
+        "Ia terus memakai bahasa kaku sepanjang makan malam sehingga suasana menjadi canggung.",
+        "Ia kehilangan wibawa karena bercanda terlalu keras di tengah rapat direksi.",
+        "Ia meminta timnya menyiapkan naskah resmi sebelum menghadiri acara santai."
+      ],
+      "correctOption": "Ia beralih dengan mulus dari pemaparan formal ke obrolan santai, kendatipun tanpa kehilangan wibawa.",
+      "explanation": "\"Colloquial banter\" diterjemahkan alami sebagai \"obrolan santai\" dan \"albeit\" sebagai \"kendatipun\"."
+    },
+    {
+      "id": "s429-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each register-switching term with its Indonesian equivalent.",
+      "targetSentence": "Matched four C2 register and tone terms.",
+      "pairs": [
+        {
+          "left": "register",
+          "right": "tingkat keformalan bahasa"
+        },
+        {
+          "left": "colloquial",
+          "right": "ragam percakapan sehari-hari"
+        },
+        {
+          "left": "stilted",
+          "right": "kaku dan terasa dibuat-buat"
+        },
+        {
+          "left": "rapport",
+          "right": "kedekatan dan keselarasan komunikasi"
+        }
+      ],
+      "explanation": "Anchors key sociolinguistic vocabulary for C2 register control."
+    },
+    {
+      "id": "s429-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this mentoring conversation after an investor dinner.",
+      "targetSentence": "Rina: I felt a bit stiff during dinner after presenting to the board all afternoon. Gavin: It happens to everyone—you stayed in formal presentation register instead of shifting into a relaxed colloquial gear. Rina: Next time I will drop the corporate jargon the moment the menus arrive.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "Next time I will drop the corporate jargon the moment the menus arrive."
+        },
+        {
+          "speaker": "Rina",
+          "text": "I felt a bit stiff during dinner after presenting to the board all afternoon."
+        },
+        {
+          "speaker": "Gavin",
+          "text": "It happens to everyone—you stayed in formal presentation register instead of shifting into a relaxed colloquial gear."
+        }
+      ],
+      "correctOrder": [
+        "Rina: I felt a bit stiff during dinner after presenting to the board all afternoon.",
+        "Gavin: It happens to everyone—you stayed in formal presentation register instead of shifting into a relaxed colloquial gear.",
+        "Rina: Next time I will drop the corporate jargon the moment the menus arrive."
+      ],
+      "explanation": "Self-reflection -> register diagnosis -> practical social habit."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s429-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 427,
+      "prompt": "[Review from Stage 427] Complete the term for understated irony: \"Calling a blizzard 'a bit brisk' is classic ___.\"",
+      "targetSentence": "Calling a blizzard 'a bit brisk' is classic understatement.",
+      "options": [
+        "rapport",
+        "jargon",
+        "understatement",
+        "elision"
+      ],
+      "correctOption": "understatement",
+      "explanation": "Reviews \"understatement\" from Stage 427."
+    },
+    {
+      "id": "s429-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 426,
+      "prompt": "[Review from Stage 426] Complete the phrasal verb: \"Everything eventually ___ down to consistent execution.\"",
+      "targetSentence": "Everything eventually boils down to consistent execution.",
+      "options": [
+        "pans",
+        "boils",
+        "irons",
+        "chalks"
+      ],
+      "correctOption": "boils",
+      "explanation": "Reviews \"boils down to\" from Stage 426."
+    }
+  ],
+  "contentStatus": "authored"
+}

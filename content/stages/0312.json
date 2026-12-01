@@ -1,0 +1,323 @@
+{
+  "stageId": 312,
+  "stageNumber": 312,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Wishes & Regrets About Past Decisions",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "I wish / If only + past perfect",
+  "vocabTheme": "Product bets, timing, preparation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "I wish / If only + past perfect",
+    "grammarSummary": "Reflect candidly on missed product bets or timing missteps using \"I wish / If only + past perfect\" alongside past modals, cleft emphasis, and concessive clauses that pivot smoothly toward smarter future preparation.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "I wish we had validated customer willingness to pay before building six months of custom workflows.",
+      "What matters most is turning product regrets into sharper discovery habits for our next bet.",
+      "Despite wishing we had launched mobile offline mode sooner, our web retention stayed remarkably steady."
+    ],
+    "indonesianNote": "Untuk mengungkapkan penyesalan profesional atas keputusan masa lalu, gunakan \"I wish / If only + had + V3\" (bukan \"would have\"). Agar terdengar konstruktif di lingkungan kerja, segera sambungkan penyesalan itu dengan pelajaran ke depan.",
+    "vocab": [
+      {
+        "word": "product bet",
+        "pos": "noun",
+        "ipa": "/ˈprɑːdʌkt bɛt/",
+        "meaningEn": "Calculated investment in a feature or market with uncertain returns",
+        "glossId": "taruhan strategis produk",
+        "example": "Every major product bet deserves a lightweight prototype before full funding."
+      },
+      {
+        "word": "premature",
+        "pos": "adjective",
+        "ipa": "/ˌpriːməˈtʃʊr/",
+        "meaningEn": "Happening too early before proper validation or readiness",
+        "glossId": "terlalu dini",
+        "example": "If only we had avoided premature optimization before confirming user demand."
+      },
+      {
+        "word": "retrospective",
+        "pos": "noun",
+        "ipa": "/ˌrɛtrəˈspɛktɪv/",
+        "meaningEn": "Structured reflection session examining what worked and what to improve",
+        "glossId": "sesi refleksi tim",
+        "example": "Our quarterly retrospective surfaced two assumptions we wish we had tested earlier."
+      },
+      {
+        "word": "foresight",
+        "pos": "noun",
+        "ipa": "/ˈfɔːrsaɪt/",
+        "meaningEn": "Ability to anticipate future risks or needs ahead of time",
+        "glossId": "pandangan ke depan",
+        "example": "She had the foresight to reserve extra staging quota before the keynote."
+      },
+      {
+        "word": "validate",
+        "pos": "verb",
+        "ipa": "/ˈvælɪdeɪt/",
+        "meaningEn": "Verify an assumption with real user evidence before scaling",
+        "glossId": "memvalidasi asumsi",
+        "example": "I wish we had interviewed ten enterprise admins to validate the pricing tier."
+      },
+      {
+        "word": "course-correct",
+        "pos": "verb",
+        "ipa": "/kɔːrs kəˈrɛkt/",
+        "meaningEn": "Adjust direction promptly after discovering an earlier plan is off track",
+        "glossId": "meluruskan arah langkah",
+        "example": "Admitting a missed bet quickly lets leadership course-correct with minimal waste."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s312-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to pivot from regret to future discipline.",
+      "targetSentence": "What matters most is validating risky product bets before committing engineering quarters.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "validating",
+        "risky",
+        "product",
+        "bets",
+        "before",
+        "committing",
+        "engineering",
+        "quarters",
+        "which",
+        "validated"
+      ],
+      "hint": "Start with \"What matters most is validating...\".",
+      "explanation": "Frames a past product regret as a clear discovery principle."
+    },
+    {
+      "id": "s312-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged suggestion to avoid repeating a timing mistake.",
+      "targetSentence": "We might want to run five customer interviews before funding the next bet.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "run",
+        "five",
+        "customer",
+        "interviews",
+        "before",
+        "funding",
+        "the",
+        "next",
+        "bet",
+        "must",
+        "running"
+      ],
+      "hint": "Open with \"We might want to run...\".",
+      "explanation": "Turns regret into a lightweight, actionable team habit."
+    },
+    {
+      "id": "s312-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a balanced retrospective reflection.",
+      "targetSentence": "Despite regretting our premature regional launch, we gained invaluable localization insight.",
+      "wordTiles": [
+        "despite",
+        "regretting",
+        "our",
+        "premature",
+        "regional",
+        "launch",
+        "we",
+        "gained",
+        "invaluable",
+        "localization",
+        "insight",
+        "although",
+        "regretted"
+      ],
+      "hint": "Start with \"Despite regretting...\".",
+      "explanation": "Shows how candid regret coexists with real organizational learning."
+    },
+    {
+      "id": "s312-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the past regret statement: \"I wish our squad ___ tested the onboarding wizard with real users in March.\"",
+      "targetSentence": "I wish our squad had tested the onboarding wizard with real users in March.",
+      "options": [
+        "was",
+        "would have",
+        "has",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Use \"wish + subject + past perfect (had + V3)\" for regrets about past decisions."
+    },
+    {
+      "id": "s312-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the retrospective deduction: \"We ___ saved six weeks of rework if we had killed that unvalidated prototype sooner.\"",
+      "targetSentence": "We could have saved six weeks of rework if we had killed that unvalidated prototype sooner.",
+      "options": [
+        "could have",
+        "can had",
+        "should to",
+        "could has"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have saved\" quantifies the opportunity cost of delayed course-correction."
+    },
+    {
+      "id": "s312-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the past regret grammar error.",
+      "flawedSentence": "If only we would have benchmarked competitor pricing before our enterprise debut.",
+      "targetSentence": "If only we had benchmarked competitor pricing before our enterprise debut.",
+      "options": [
+        "If only we did benchmark competitor pricing before our enterprise debut.",
+        "If only we had benchmarked competitor pricing before our enterprise debut.",
+        "If only we have benchmarked competitor pricing before our enterprise debut.",
+        "If only we would benchmarked competitor pricing before our enterprise debut."
+      ],
+      "correctOption": "If only we had benchmarked competitor pricing before our enterprise debut.",
+      "explanation": "Never use \"would have\" after \"If only\" or \"I wish\"; always use past perfect (\"had benchmarked\")."
+    },
+    {
+      "id": "s312-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact retrospective preference.",
+      "targetSentence": "I'd rather you flagged weak pilot demand early than waited until the quarter closed.",
+      "hint": "Listen for \"I'd rather you flagged\" and \"pilot demand\".",
+      "explanation": "Encourages early truth-telling so teams can course-correct fast."
+    },
+    {
+      "id": "s312-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this honest product retrospective line aloud with calm maturity.",
+      "targetSentence": "Had we possessed the foresight to run a two-week beta, we would have caught the adoption gap immediately.",
+      "phoneticTip": "Stress \"foresight\", \"two-week beta\", and \"adoption gap\" clearly.",
+      "explanation": "Blends past reflection with a clear blueprint for future launches."
+    },
+    {
+      "id": "s312-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Andai saja kami meluruskan arah langkah lebih cepat setelah uji coba pertama menunjukkan minat yang rendah.",
+      "prompt": "Translate into English: \"Andai saja kami meluruskan arah langkah lebih cepat setelah uji coba pertama menunjukkan minat yang rendah.\"",
+      "targetSentence": "If only we had course-corrected sooner after the first pilot showed weak demand.",
+      "options": [
+        "We are glad we ignored the first pilot and spent another year building.",
+        "If only we will course-correct next year after demand disappears completely.",
+        "If only we had course-corrected sooner after the first pilot showed weak demand.",
+        "The first pilot showed strong demand, so we never needed to change direction."
+      ],
+      "correctOption": "If only we had course-corrected sooner after the first pilot showed weak demand.",
+      "explanation": "\"Andai saja kami...\" = \"If only we had + V3\" untuk penyesalan masa lalu."
+    },
+    {
+      "id": "s312-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We must have missed a key pricing signal during discovery, yet our team adapted fast.\"",
+      "targetSentence": "Kami pasti melewatkan sinyal harga yang penting saat riset awal, namun tim kami beradaptasi dengan cepat.",
+      "options": [
+        "Kami akan menghapus tahap riset awal pada seluruh proyek tahun depan.",
+        "Riset awal kami sudah sempurna sehingga harga tidak perlu diubah sedikit pun.",
+        "Tim kami menolak beradaptasi meskipun sinyal harga sudah sangat jelas sejak awal.",
+        "Kami pasti melewatkan sinyal harga yang penting saat riset awal, namun tim kami beradaptasi dengan cepat."
+      ],
+      "correctOption": "Kami pasti melewatkan sinyal harga yang penting saat riset awal, namun tim kami beradaptasi dengan cepat.",
+      "explanation": "\"Must have missed\" = \"pasti melewatkan\", diimbangi dengan pengakuan positif \"namun tim kami beradaptasi dengan cepat\"."
+    },
+    {
+      "id": "s312-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each product-reflection term with its Indonesian meaning.",
+      "targetSentence": "Matched four product reflection terms.",
+      "pairs": [
+        {
+          "left": "product bet",
+          "right": "taruhan strategis produk"
+        },
+        {
+          "left": "premature",
+          "right": "terlalu dini"
+        },
+        {
+          "left": "foresight",
+          "right": "pandangan ke depan"
+        },
+        {
+          "left": "course-correct",
+          "right": "meluruskan arah langkah"
+        }
+      ],
+      "explanation": "Essential vocabulary for honest retrospectives and product strategy reviews."
+    },
+    {
+      "id": "s312-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this product retrospective reflection into natural order.",
+      "targetSentence": "Founder: Looking back at our self-serve analytics bet, what do you wish we had done differently? PM: I wish we had validated export formats with five paying teams before building custom charts. Founder: Agreed—in spite of that miss, we can bake a mandatory two-week validation gate into every Q4 bet.",
+      "dialogueLines": [
+        {
+          "speaker": "Founder",
+          "text": "Agreed—in spite of that miss, we can bake a mandatory two-week validation gate into every Q4 bet."
+        },
+        {
+          "speaker": "Founder",
+          "text": "Looking back at our self-serve analytics bet, what do you wish we had done differently?"
+        },
+        {
+          "speaker": "PM",
+          "text": "I wish we had validated export formats with five paying teams before building custom charts."
+        }
+      ],
+      "correctOrder": [
+        "Founder: Looking back at our self-serve analytics bet, what do you wish we had done differently?",
+        "PM: I wish we had validated export formats with five paying teams before building custom charts.",
+        "Founder: Agreed—in spite of that miss, we can bake a mandatory two-week validation gate into every Q4 bet."
+      ],
+      "explanation": "Invite reflection -> state concrete past wish -> turn the lesson into a repeatable process gate."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s312-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 311,
+      "prompt": "[Review from Stage 311] Choose the right strategy term: \"Trimming cloud waste last winter gave us eight extra months of ___.\"",
+      "targetSentence": "Trimming cloud waste last winter gave us eight extra months of runway.",
+      "options": [
+        "runway",
+        "outage",
+        "shoutout",
+        "colleague"
+      ],
+      "correctOption": "runway",
+      "explanation": "Reviews Stage 311 startup and strategy vocabulary."
+    },
+    {
+      "id": "s312-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 309,
+      "prompt": "[Review from Stage 309] Complete the phrasal verb: \"Stakeholders trust leads who consistently ___ on their commitments.\"",
+      "targetSentence": "Stakeholders trust leads who consistently follow through on their commitments.",
+      "options": [
+        "ramp up",
+        "scale back",
+        "follow through",
+        "phase out"
+      ],
+      "correctOption": "follow through",
+      "explanation": "Reviews Stage 309 workplace phrasal verbs."
+    }
+  ],
+  "contentStatus": "authored"
+}

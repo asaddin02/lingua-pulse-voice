@@ -1,0 +1,323 @@
+{
+  "stageId": 292,
+  "stageNumber": 292,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Talking About Leadership Without Authority",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Participle clauses (\"Having aligned both teams...\")",
+  "vocabTheme": "Influence, consensus, mentorship",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Perfect participle clauses for cross-functional leadership",
+    "grammarSummary": "Describe cross-functional influence cleanly with perfect participle clauses (\"Having aligned both teams...\") paired with B2 framing (\"Despite + -ing\", \"What mattered most was...\", \"could have\") to show leadership without formal authority.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Having aligned design and backend leads around shared latency goals, we unblocked the Q4 release.",
+      "Despite having no direct reports on the project, I built consensus across four departments.",
+      "What mattered most was earning trust through mentorship rather than top-down escalation."
+    ],
+    "indonesianNote": "Klausa partisip sempurna seperti \"Having aligned...\" atau \"Having mentored...\" menunjukkan urutan aksi kepemimpinan yang matang dan ringkas, sangat efektif saat menjelaskan pengaruh lintas tim tanpa jabatan struktural.",
+    "vocab": [
+      {
+        "word": "consensus",
+        "pos": "noun",
+        "ipa": "/kənˈsɛnsəs/",
+        "meaningEn": "General agreement reached through open cross-team discussion",
+        "glossId": "kesepakatan bersama tim",
+        "example": "Having gathered user interviews, she built rapid consensus on the redesign."
+      },
+      {
+        "word": "influence",
+        "pos": "noun",
+        "ipa": "/ˈɪnfluəns/",
+        "meaningEn": "The ability to guide decisions through trust and clear evidence",
+        "glossId": "pengaruh kepemimpinan",
+        "example": "Staff engineers rely on influence and data rather than formal rank."
+      },
+      {
+        "word": "mentorship",
+        "pos": "noun",
+        "ipa": "/ˈmɛntɔːrʃɪp/",
+        "meaningEn": "Ongoing guidance that helps teammates grow skills and confidence",
+        "glossId": "pendampingan pengembangan rekan",
+        "example": "Weekly pairing mentorship helped two junior analysts lead client demos."
+      },
+      {
+        "word": "cross-functional",
+        "pos": "adjective",
+        "ipa": "/ˌkrɔːs ˈfʌŋkʃənəl/",
+        "meaningEn": "Involving people from different departments working toward one goal",
+        "glossId": "lintas fungsi departemen",
+        "example": "She coordinated a cross-functional task force spanning legal, design, and engineering."
+      },
+      {
+        "word": "mediation",
+        "pos": "noun",
+        "ipa": "/ˌmiːdiˈeɪʃən/",
+        "meaningEn": "Helping disagreeing groups find a fair, workable middle ground",
+        "glossId": "mediasi penyelesaian konflik",
+        "example": "Calm mediation resolved the roadmap clash between sales and security."
+      },
+      {
+        "word": "advocacy",
+        "pos": "noun",
+        "ipa": "/ˈædvəkəsi/",
+        "meaningEn": "Active public support for an initiative, standard, or teammate",
+        "glossId": "dukungan aktif inisiatif",
+        "example": "Her consistent advocacy convinced leadership to fund accessibility testing."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s292-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe earning consensus without formal rank.",
+      "targetSentence": "Despite holding no formal authority, I built consensus across three engineering squads.",
+      "wordTiles": [
+        "despite",
+        "holding",
+        "no",
+        "formal",
+        "authority",
+        "i",
+        "built",
+        "consensus",
+        "across",
+        "three",
+        "engineering",
+        "squads",
+        "although",
+        "broke"
+      ],
+      "hint": "Start with \"Despite holding no formal authority\".",
+      "explanation": "Highlights influence through trust rather than job title."
+    },
+    {
+      "id": "s292-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence emphasizing collaborative mentorship over top-down orders.",
+      "targetSentence": "What matters most is earning cross-functional influence through steady mentorship.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "earning",
+        "cross",
+        "functional",
+        "influence",
+        "through",
+        "steady",
+        "mentorship",
+        "forcing",
+        "are"
+      ],
+      "hint": "Open with \"What matters most is earning\" and split \"cross-functional\".",
+      "explanation": "Cleft emphasis clearly articulates a mature leadership philosophy."
+    },
+    {
+      "id": "s292-ex03",
+      "type": "word_bank",
+      "prompt": "Put this collaborative mediation recommendation in order.",
+      "targetSentence": "We might want to host a joint mediation workshop before locking Q4 priorities.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "host",
+        "a",
+        "joint",
+        "mediation",
+        "workshop",
+        "before",
+        "locking",
+        "q4",
+        "priorities",
+        "cancel",
+        "after"
+      ],
+      "hint": "Start with \"We might want to host a joint\".",
+      "explanation": "Proposing a shared forum resolves cross-team friction constructively."
+    },
+    {
+      "id": "s292-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the peer-leadership reflection: \"Escalating straight to executives ___ damaged trust with the partner squad.\"",
+      "targetSentence": "Escalating straight to executives could have damaged trust with the partner squad.",
+      "options": [
+        "must had",
+        "might has",
+        "could has",
+        "could have"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" shows thoughtful judgment about workplace dynamics."
+    },
+    {
+      "id": "s292-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the leadership outcome: \"___ competing quarterly targets, both product managers rallied behind the shared security milestone.\"",
+      "targetSentence": "In spite of competing quarterly targets, both product managers rallied behind the shared security milestone.",
+      "options": [
+        "Unless",
+        "In spite of",
+        "Although",
+        "Because"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" pairs directly with the noun phrase \"competing quarterly targets\"."
+    },
+    {
+      "id": "s292-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the participle and conditional error.",
+      "flawedSentence": "Had we listened to frontline support first, consensus would formed two weeks earlier.",
+      "targetSentence": "Had we listened to frontline support first, consensus would have formed two weeks earlier.",
+      "options": [
+        "Had we listening to frontline support first, consensus would formed two weeks earlier.",
+        "Had we listened to frontline support first, consensus would have formed two weeks earlier.",
+        "Had we listen to frontline support first, consensus would have formed two weeks earlier.",
+        "Had we listened to frontline support first, consensus will have formed two weeks earlier."
+      ],
+      "correctOption": "Had we listened to frontline support first, consensus would have formed two weeks earlier.",
+      "explanation": "Inverted third conditionals require \"would have + past participle\"."
+    },
+    {
+      "id": "s292-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact cross-functional leadership sentence.",
+      "targetSentence": "Having aligned both squads around user data, her advocacy must have shifted the roadmap.",
+      "hint": "Listen for \"Having aligned\" and \"must have shifted\".",
+      "explanation": "Perfect participle clauses cleanly link preparation to strategic influence."
+    },
+    {
+      "id": "s292-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this collaborative leadership preference aloud with calm authority.",
+      "targetSentence": "I'd rather you co-authored the design doc with security than sought approval after coding.",
+      "phoneticTip": "Stress \"co-authored\" and \"after coding\" to contrast early vs. late alignment.",
+      "explanation": "Bringing partner teams in early is the hallmark of influence without authority."
+    },
+    {
+      "id": "s292-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Setelah menyelaraskan kedua tim, saya membangun kesepakatan bersama tanpa wewenang formal.",
+      "prompt": "Translate into English: \"Setelah menyelaraskan kedua tim, saya membangun kesepakatan bersama tanpa wewenang formal.\"",
+      "targetSentence": "Having aligned both teams, I built consensus without formal authority.",
+      "options": [
+        "After aligned both teams, I build consensus without formal authority.",
+        "Having ignored both teams, I forced a decision using formal authority.",
+        "Aligning both teams prevented anyone from reaching consensus.",
+        "Having aligned both teams, I built consensus without formal authority."
+      ],
+      "correctOption": "Having aligned both teams, I built consensus without formal authority.",
+      "explanation": "\"Setelah menyelaraskan\" translates smoothly into the perfect participle \"Having aligned\"."
+    },
+    {
+      "id": "s292-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite lacking a manager title, his mentorship elevated the entire cross-functional squad.\"",
+      "targetSentence": "Meskipun tidak menyandang jabatan manajer, pendampingannya meningkatkan kinerja seluruh tim lintas fungsi.",
+      "options": [
+        "Karena memiliki jabatan manajer senior, ia menolak membantu tim dari departemen lain.",
+        "Tim lintas fungsi dibubarkan sebelum program pendampingan sempat berjalan.",
+        "Meskipun tidak menyandang jabatan manajer, pendampingannya meningkatkan kinerja seluruh tim lintas fungsi.",
+        "Kesepakatan bersama hanya bisa dicapai melalui instruksi langsung dari direktur."
+      ],
+      "correctOption": "Meskipun tidak menyandang jabatan manajer, pendampingannya meningkatkan kinerja seluruh tim lintas fungsi.",
+      "explanation": "Captures both the concessive opener and leadership impact naturally."
+    },
+    {
+      "id": "s292-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each influence and leadership term with its Indonesian meaning.",
+      "targetSentence": "Matched four leadership-without-authority terms.",
+      "pairs": [
+        {
+          "left": "consensus",
+          "right": "kesepakatan bersama tim"
+        },
+        {
+          "left": "mentorship",
+          "right": "pendampingan pengembangan rekan"
+        },
+        {
+          "left": "mediation",
+          "right": "mediasi penyelesaian konflik"
+        },
+        {
+          "left": "advocacy",
+          "right": "dukungan aktif inisiatif"
+        }
+      ],
+      "explanation": "Key B2 vocabulary for describing peer leadership in interviews and reviews."
+    },
+    {
+      "id": "s292-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this leadership-without-authority interview exchange into logical order.",
+      "targetSentence": "Hiring Manager: How did you get finance and engineering to agree when neither team reported to you? Candidate: Having interviewed both leads separately, I surfaced their shared audit risk and proposed one lightweight workflow. Hiring Manager: That mediation must have earned real trust—what happened once both teams adopted it?",
+      "dialogueLines": [
+        {
+          "speaker": "Candidate",
+          "text": "Having interviewed both leads separately, I surfaced their shared audit risk and proposed one lightweight workflow."
+        },
+        {
+          "speaker": "Hiring Manager",
+          "text": "That mediation must have earned real trust—what happened once both teams adopted it?"
+        },
+        {
+          "speaker": "Hiring Manager",
+          "text": "How did you get finance and engineering to agree when neither team reported to you?"
+        }
+      ],
+      "correctOrder": [
+        "Hiring Manager: How did you get finance and engineering to agree when neither team reported to you?",
+        "Candidate: Having interviewed both leads separately, I surfaced their shared audit risk and proposed one lightweight workflow.",
+        "Hiring Manager: That mediation must have earned real trust—what happened once both teams adopted it?"
+      ],
+      "explanation": "Interview question -> perfect participle explanation of influence -> follow-up on impact."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s292-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 291,
+      "prompt": "[Review from Stage 291] Complete the STAR takeaway: \"What matters most is closing your behavioral story with a ___ result.\"",
+      "targetSentence": "What matters most is closing your behavioral story with a measurable result.",
+      "options": [
+        "measurable",
+        "measured",
+        "measuring",
+        "measure"
+      ],
+      "correctOption": "measurable",
+      "explanation": "Reviews Stage 291 adjective \"measurable\" before \"result\"."
+    },
+    {
+      "id": "s292-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 194,
+      "prompt": "[Review from Stage 194] Choose the natural gerund form: \"She suggested ___ a brief cross-functional check-in every Wednesday.\"",
+      "targetSentence": "She suggested holding a brief cross-functional check-in every Wednesday.",
+      "options": [
+        "holding",
+        "to hold",
+        "hold",
+        "held"
+      ],
+      "correctOption": "holding",
+      "explanation": "\"Suggest\" is followed by a gerund (-ing), not \"to + verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,199 @@
+{
+  "stageId": 145,
+  "stageNumber": 145,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Planning a Movie & Dinner Night",
+  "focusTag": "going_to_future",
+  "grammarFocus": "Shall we / Why don't we / How about",
+  "vocabTheme": "Showtimes, seats, popcorn, sushi",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Shall we / Why don't we / How about",
+    "grammarSummary": "Use \"Shall we + base verb\", \"Why don't we + base verb\", and \"How about + -ing/noun\" to suggest plans naturally, alongside \"be going to\" and \"would you like to\" for tonight's schedule.",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "Shall we catch the seven o'clock showtime tonight?",
+      "Why don't we book aisle seats so we can stretch our legs?",
+      "How about grabbing fresh sushi after the movie finishes?"
+    ],
+    "indonesianNote": "Gunakan \"Shall we...?\" dan \"Why don't we...?\" diikuti kata kerja dasar, sedangkan \"How about...?\" diikuti kata benda atau verb-ing (misalnya: \"How about eating sushi?\").",
+    "vocab": [
+      {
+        "word": "showtime",
+        "pos": "noun",
+        "ipa": "/ˈʃoʊtaɪm/",
+        "meaningEn": "The scheduled hour when a movie begins",
+        "glossId": "jam tayang",
+        "example": "The evening showtime starts at half past seven."
+      },
+      {
+        "word": "aisle seat",
+        "pos": "noun",
+        "ipa": "/aɪl siːt/",
+        "meaningEn": "A cinema chair next to the walkway",
+        "glossId": "kursi pinggir",
+        "example": "I prefer an aisle seat so I can leave easily."
+      },
+      {
+        "word": "popcorn",
+        "pos": "noun",
+        "ipa": "/ˈpɑːpkɔːrn/",
+        "meaningEn": "Puffed corn kernels commonly eaten at cinemas",
+        "glossId": "berondong jagung",
+        "example": "Shall we share a large bucket of salted popcorn?"
+      },
+      {
+        "word": "sushi",
+        "pos": "noun",
+        "ipa": "/ˈsuːʃi/",
+        "meaningEn": "Japanese rice rolls topped with fish or vegetables",
+        "glossId": "sushi",
+        "example": "There is a cozy sushi bar right across the street."
+      },
+      {
+        "word": "book",
+        "pos": "verb",
+        "ipa": "/bʊk/",
+        "meaningEn": "To reserve tickets or a table in advance",
+        "glossId": "memesan",
+        "example": "Let's book our seats online before they sell out."
+      },
+      {
+        "word": "snack",
+        "pos": "noun",
+        "ipa": "/snæk/",
+        "meaningEn": "A small portion of food eaten between meals",
+        "glossId": "camilan",
+        "example": "We can buy a quick snack before entering the theater."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s145-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You and your friend Dimas are texting on Friday afternoon to plan a movie and dinner night.",
+      "npcLine": "I'm finally free after six! Which showtime works best for you?",
+      "prompt": "Suggest the 7:15 showtime so you have enough time to arrive.",
+      "targetSentence": "Shall we catch the seven fifteen showtime tonight?",
+      "options": [
+        "Why don't we catching the seven fifteen showtime?",
+        "We caught the seven fifteen showtime yesterday.",
+        "How about to catch the seven fifteen showtime?",
+        "Shall we catch the seven fifteen showtime tonight?"
+      ],
+      "correctOption": "Shall we catch the seven fifteen showtime tonight?",
+      "explanation": "\"Shall we\" is followed by the base verb \"catch\" to make a friendly suggestion."
+    },
+    {
+      "id": "s145-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Dimas opens the cinema booking app and asks where you want to sit.",
+      "npcLine": "The front rows are empty, or there are middle seats in row G. Any preference?",
+      "prompt": "Suggest booking row G seats for a better view.",
+      "targetSentence": "Why don't we book row G because we want to see clearly?",
+      "options": [
+        "Why don't we book row G because we want to see clearly?",
+        "Shall we booking row G for the view?",
+        "Why don't we booked row G right now?",
+        "How about we are going to row G?"
+      ],
+      "correctOption": "Why don't we book row G because we want to see clearly?",
+      "explanation": "\"Why don't we + base verb\" makes a natural, persuasive suggestion."
+    },
+    {
+      "id": "s145-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You both arrive at the cinema lobby fifteen minutes early and pass the snack counter.",
+      "npcLine": "The movie starts in ten minutes. Should we grab something to munch on?",
+      "prompt": "Suggest sharing salted popcorn and two bottles of water.",
+      "targetSentence": "How about sharing salted popcorn? I'm going to get two waters.",
+      "options": [
+        "Why don't we sharing salted popcorn now?",
+        "How about sharing salted popcorn? I'm going to get two waters.",
+        "Shall we to share salted popcorn tonight?",
+        "How about share salted popcorn with me now?"
+      ],
+      "correctOption": "How about sharing salted popcorn? I'm going to get two waters.",
+      "explanation": "Use a gerund (\"sharing\") after \"How about\", and \"going to\" for immediate plans."
+    },
+    {
+      "id": "s145-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The movie ends at nine o'clock and you walk out onto the busy street feeling hungry.",
+      "npcLine": "That ending was awesome! Where should we go for dinner now?",
+      "prompt": "Invite Dimas to try the sushi restaurant across the street.",
+      "targetSentence": "Would you like to try the sushi place tonight?",
+      "options": [
+        "Why don't we to eat sushi right now?",
+        "Would you like trying the sushi place yesterday?",
+        "Would you like to try the sushi place tonight?",
+        "Shall we tried the sushi place across the street?"
+      ],
+      "correctOption": "Would you like to try the sushi place tonight?",
+      "explanation": "\"Would you like to + base verb\" is a warm, polite way to invite a friend."
+    },
+    {
+      "id": "s145-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "At the sushi restaurant, the host says there is a ten-minute wait for a booth, or counter seats are open now.",
+      "npcLine": "Do you mind sitting at the sushi counter, or should we wait for a booth?",
+      "prompt": "Agree to take the counter seats so you can eat sooner.",
+      "targetSentence": "Let's take the counter seats—I'm going to order salmon rolls.",
+      "options": [
+        "Let's take the counter seats—I'm going to order salmon rolls.",
+        "Why don't we took the counter seats instead?",
+        "Let's taking the counter seats right now.",
+        "I going to order salmon rolls at the counter."
+      ],
+      "correctOption": "Let's take the counter seats—I'm going to order salmon rolls.",
+      "explanation": "\"Let's + base verb\" agrees smoothly, followed by \"I'm going to\" for your order plan."
+    },
+    {
+      "id": "s145-turn06",
+      "type": "speak_phrase",
+      "prompt": "Wrap up the evening by suggesting another movie night next week.",
+      "targetSentence": "Next week, shall we try the new comedy and grab dinner?",
+      "phoneticTip": "Use rising intonation on \"comedy\" and a warm lift at the end of the question.",
+      "explanation": "Combining \"next week\" with \"shall we\" sets up future plans naturally."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s145-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 56,
+      "prompt": "[Review from Stage 56] Complete the invitation: \"Would you ___ to join us for lunch?\"",
+      "targetSentence": "Would you like to join us for lunch?",
+      "options": [
+        "liking",
+        "liked",
+        "likes",
+        "like"
+      ],
+      "correctOption": "like",
+      "explanation": "Always use base verb \"like\" after \"would you\"."
+    },
+    {
+      "id": "s145-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 55,
+      "prompt": "[Review from Stage 55] Choose the sentence with correct \"going to\" structure.",
+      "flawedSentence": "We going to watch a movie this Friday.",
+      "targetSentence": "We are going to watch a movie this Friday.",
+      "options": [
+        "We are go to watch a movie this Friday.",
+        "We is going to watch a movie this Friday.",
+        "We are going to watch a movie this Friday.",
+        "We going to watching a movie this Friday."
+      ],
+      "correctOption": "We are going to watch a movie this Friday.",
+      "explanation": "Remember to include \"are\" before \"going to\" with \"we\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,266 @@
+{
+  "stageId": 133,
+  "stageNumber": 133,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Pronouncing Numbers, Percentages & Years",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Distinguishing 15 vs. 50, 14 vs. 40",
+  "vocabTheme": "Discounts, interest rates, dates",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Distinguishing 15 vs. 50, 14 vs. 40",
+    "grammarSummary": "Stress the second syllable in -teen numbers (fif-TEEN, four-TEEN) and the first syllable in -ty tens (FIF-ty, FOR-ty), keeping the final /n/ clear in -teen.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "The jacket is fif-TEEN percent off, not FIF-ty percent off.",
+      "Our savings account pays four-TEEN points—wait, four point five percent.",
+      "Read years like 1998 as nineteen ninety-eight and 2026 as twenty twenty-six."
+    ],
+    "indonesianNote": "Agar 15 (fifteen) tidak tertukar dengan 50 (fifty), tekankan suku kata kedua dan panjangkan bunyi /iːn/ pada fif-TEEN, sedangkan pada FIF-ty tekankan suku kata pertama dengan vokal pendek.",
+    "vocab": [
+      {
+        "word": "discount",
+        "pos": "noun",
+        "ipa": "/ˈdɪskaʊnt/",
+        "meaningEn": "A price reduction offered during a sale or promotion",
+        "glossId": "potongan harga",
+        "example": "Members receive a fifteen percent discount on winter coats."
+      },
+      {
+        "word": "percentage",
+        "pos": "noun",
+        "ipa": "/pərˈsɛntɪdʒ/",
+        "meaningEn": "A number expressed as a fraction out of one hundred",
+        "glossId": "persentase",
+        "example": "What percentage of your monthly income goes to rent?"
+      },
+      {
+        "word": "interest rate",
+        "pos": "noun",
+        "ipa": "/ˈɪntrəst reɪt/",
+        "meaningEn": "The percent charged on a loan or earned on savings",
+        "glossId": "suku bunga",
+        "example": "Compare the annual interest rate before choosing a savings plan."
+      },
+      {
+        "word": "stress",
+        "pos": "noun",
+        "ipa": "/strɛs/",
+        "meaningEn": "Extra vocal emphasis placed on one syllable of a word",
+        "glossId": "tekanan suku kata",
+        "example": "Clear syllable stress separates fourteen from forty immediately."
+      },
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "ipa": "/rɪˈsiːt/",
+        "meaningEn": "A printed or digital record showing the price you paid",
+        "glossId": "struk pembayaran",
+        "example": "Keep your receipt in case the discount did not apply."
+      },
+      {
+        "word": "annual",
+        "pos": "adjective",
+        "ipa": "/ˈænjuəl/",
+        "meaningEn": "Happening or calculated once every calendar year",
+        "glossId": "tahunan",
+        "example": "The bank sends an annual summary every January."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s133-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this discount contrast, stressing fif-TEEN versus FIF-ty.",
+      "targetSentence": "They gave us a fifteen percent discount, not fifty percent! ↘",
+      "phoneticTip": "Lengthen the second syllable in \"fif-TEEN\" and keep \"FIF-ty\" crisp on the first.",
+      "explanation": "Shifting syllable stress prevents costly misunderstandings over prices."
+    },
+    {
+      "id": "s133-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice saying fourteen and forty clearly in one sentence.",
+      "targetSentence": "I think fourteen seats are left on the forty-minute bus.",
+      "phoneticTip": "Say \"four-TEEN\" with a clear final /n/ and \"FOR-ty\" with stress on \"FOR\".",
+      "explanation": "Audible final /n/ and stress placement separate -teen from -ty."
+    },
+    {
+      "id": "s133-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this savings interest rate aloud smoothly.",
+      "targetSentence": "We save more when the annual rate stays at three point five percent.",
+      "phoneticTip": "Use soft /θ/ in \"three\" and voiced /v/ in \"save\" and \"five\".",
+      "explanation": "Decimals in percentages are read with the word \"point\"."
+    },
+    {
+      "id": "s133-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice pronouncing two calendar years cleanly.",
+      "targetSentence": "My parents moved back here in nineteen ninety-eight and opened a shop.",
+      "phoneticTip": "Split four-digit years into two neat pairs: \"nine-teen\" + \"nine-ty-eight\".",
+      "explanation": "Most years before 2000 are spoken as two two-digit numbers."
+    },
+    {
+      "id": "s133-ex05",
+      "type": "speak_phrase",
+      "prompt": "Confirm a price total with clear rising question intonation.",
+      "targetSentence": "Did you say thirteen dollars or thirty dollars right now? ↗",
+      "phoneticTip": "Articulate /θ/ cleanly on both \"thir-TEEN\" and \"THIR-ty\".",
+      "explanation": "Asking for confirmation with stress contrast clears up audio confusion."
+    },
+    {
+      "id": "s133-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice a modern year and date together.",
+      "targetSentence": "The very next sale starts on May sixteenth, twenty twenty-six.",
+      "phoneticTip": "Keep /v/ voiced in \"very\" and pronounce final /θ/ in \"sixteenth\".",
+      "explanation": "Modern years after 2020 are commonly read as \"twenty twenty-six\"."
+    },
+    {
+      "id": "s133-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "save",
+      "options": [
+        "save",
+        "safe"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Notice the longer vowel and voiced /v/ ending in \"save\".",
+      "explanation": "\"Save\" ends with voiced /v/, whereas \"safe\" ends with voiceless /f/."
+    },
+    {
+      "id": "s133-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "fill",
+      "options": [
+        "feel",
+        "fill"
+      ],
+      "correctOption": "fill",
+      "minimalPair": {
+        "targetWord": "fill",
+        "contrastWord": "feel",
+        "targetIpa": "/fɪl/",
+        "contrastIpa": "/fiːl/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Relax your lips for short /ɪ/ in \"fill\" versus stretched /iː/ in \"feel\".",
+      "explanation": "\"Fill\" uses short /ɪ/, while \"feel\" uses long tense /iː/."
+    },
+    {
+      "id": "s133-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact discount sentence you hear.",
+      "targetSentence": "You can save eighteen percent if you pay before Friday.",
+      "hint": "Listen carefully for \"eighteen\" versus \"eighty\".",
+      "explanation": "Recognizing -teen stress helps catch exact promotional rates."
+    },
+    {
+      "id": "s133-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the date and percentage clearly.",
+      "targetSentence": "The store raised its holiday discount to forty percent today.",
+      "hint": "Listen for \"forty\" with first-syllable stress.",
+      "explanation": "Clear stress on \"FOR-ty\" distinguishes it from \"four-TEEN\"."
+    },
+    {
+      "id": "s133-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this checkout counter price check.",
+      "targetSentence": "Shopper: Excuse me, is this sweater fifteen or fifty dollars? Cashier: It is fifteen dollars after the weekend discount. Shopper: Great, I will take it right away!",
+      "dialogueLines": [
+        {
+          "speaker": "Cashier",
+          "text": "It is fifteen dollars after the weekend discount."
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Great, I will take it right away!"
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Excuse me, is this sweater fifteen or fifty dollars?"
+        }
+      ],
+      "correctOrder": [
+        "Shopper: Excuse me, is this sweater fifteen or fifty dollars?",
+        "Cashier: It is fifteen dollars after the weekend discount.",
+        "Shopper: Great, I will take it right away!"
+      ],
+      "explanation": "Clarify number -> confirm discounted price -> decide to buy."
+    },
+    {
+      "id": "s133-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick call about a bank interest rate.",
+      "targetSentence": "Client: Could you repeat the annual interest rate, please? Advisor: Sure, it is four point five percent this year. Client: Thanks, I wrote down the exact percentage.",
+      "dialogueLines": [
+        {
+          "speaker": "Client",
+          "text": "Thanks, I wrote down the exact percentage."
+        },
+        {
+          "speaker": "Client",
+          "text": "Could you repeat the annual interest rate, please?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Sure, it is four point five percent this year."
+        }
+      ],
+      "correctOrder": [
+        "Client: Could you repeat the annual interest rate, please?",
+        "Advisor: Sure, it is four point five percent this year.",
+        "Client: Thanks, I wrote down the exact percentage."
+      ],
+      "explanation": "Ask to repeat -> state decimal percentage clearly -> confirm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s133-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 132,
+      "prompt": "[Review from Stage 132] Complete the budget sentence: \"We spent ___ money during the holiday sale.\"",
+      "targetSentence": "We spent too much money during the holiday sale.",
+      "options": [
+        "few",
+        "too many",
+        "too much",
+        "many"
+      ],
+      "correctOption": "too much",
+      "explanation": "Reviews \"too much\" with uncountable \"money\"."
+    },
+    {
+      "id": "s133-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 131,
+      "prompt": "[Review from Stage 131] Complete the bank rule: \"You ___ keep your receipt for warranty claims.\"",
+      "targetSentence": "You should keep your receipt for warranty claims.",
+      "options": [
+        "has to",
+        "musts",
+        "should to",
+        "should"
+      ],
+      "correctOption": "should",
+      "explanation": "Reviews \"should + base verb\" for practical advice."
+    }
+  ],
+  "contentStatus": "authored"
+}

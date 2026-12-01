@@ -1,0 +1,309 @@
+{
+  "stageId": 2,
+  "stageNumber": 2,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Introducing Your Name Clearly",
+  "focusTag": "contractions_to_be",
+  "grammarFocus": "\"My name is...\" & contractions (I'm)",
+  "vocabTheme": "Names, nice to meet you, polite phrases",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"My name is...\" & contractions (I'm)",
+    "grammarSummary": "In everyday speech, shorten \"I am\" to \"I'm\" and \"My name is\" to \"My name's\" for a relaxed, natural introduction.",
+    "grammarFormula": "My name is / I'm [Name] + Nice to meet you",
+    "grammarExamples": [
+      "Hi, I'm Dimas. Nice to meet you!",
+      "My name's Karina, and I work downstairs.",
+      "Pleased to meet you—please call me Ari."
+    ],
+    "indonesianNote": "Kontraksi seperti \"I'm\" (I am) dan \"name's\" (name is) sangat umum dalam percakapan sehari-hari dan tetap sopan saat berkenalan.",
+    "vocab": [
+      {
+        "word": "nice to meet you",
+        "pos": "phrase",
+        "ipa": "/naɪs tuː miːt juː/",
+        "meaningEn": "A polite phrase when meeting someone for the first time",
+        "glossId": "senang bertemu denganmu",
+        "example": "I'm Fajar—nice to meet you!"
+      },
+      {
+        "word": "first name",
+        "pos": "noun",
+        "ipa": "/fɜːrst neɪm/",
+        "meaningEn": "Your given personal name",
+        "glossId": "nama depan",
+        "example": "My first name is Ratna."
+      },
+      {
+        "word": "nickname",
+        "pos": "noun",
+        "ipa": "/ˈnɪkneɪm/",
+        "meaningEn": "A short or informal name friends use",
+        "glossId": "nama panggilan",
+        "example": "My nickname is Adi, so please call me Adi."
+      },
+      {
+        "word": "pleased",
+        "pos": "adjective",
+        "ipa": "/pliːzd/",
+        "meaningEn": "Happy or glad about something",
+        "glossId": "senang",
+        "example": "I'm pleased to meet your colleague."
+      },
+      {
+        "word": "introduce",
+        "pos": "verb",
+        "ipa": "/ˌɪntrəˈduːs/",
+        "meaningEn": "To tell someone your name or another person's name",
+        "glossId": "memperkenalkan",
+        "example": "Let me introduce my teammate, Bagas."
+      },
+      {
+        "word": "classmate",
+        "pos": "noun",
+        "ipa": "/ˈklæsmeɪt/",
+        "meaningEn": "A student in the same class as you",
+        "glossId": "teman sekelas",
+        "example": "She's my classmate from English class."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s2-ex01",
+      "type": "word_bank",
+      "prompt": "Build a natural introduction using a contraction.",
+      "targetSentence": "Hi, I'm Putri, nice to meet you.",
+      "wordTiles": [
+        "hi",
+        "i'm",
+        "putri",
+        "nice",
+        "to",
+        "meet",
+        "you",
+        "are",
+        "her"
+      ],
+      "hint": "Use \"I'm\" followed by your name.",
+      "explanation": "\"I'm\" is the standard spoken contraction of \"I am\"."
+    },
+    {
+      "id": "s2-ex02",
+      "type": "word_bank",
+      "prompt": "Arrange the words to share your nickname.",
+      "targetSentence": "My name is Hendra, please call me Hen.",
+      "wordTiles": [
+        "my",
+        "name",
+        "is",
+        "hendra",
+        "please",
+        "call",
+        "me",
+        "hen",
+        "am",
+        "your"
+      ],
+      "hint": "Start with \"My name is\".",
+      "explanation": "\"Please call me...\" invites someone to use your preferred name."
+    },
+    {
+      "id": "s2-ex03",
+      "type": "word_bank",
+      "prompt": "Build a polite reply to an introduction.",
+      "targetSentence": "I'm pleased to meet you too.",
+      "wordTiles": [
+        "i'm",
+        "pleased",
+        "to",
+        "meet",
+        "you",
+        "too",
+        "is",
+        "not"
+      ],
+      "hint": "End with \"too\".",
+      "explanation": "Adding \"too\" returns the polite greeting naturally."
+    },
+    {
+      "id": "s2-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the introduction: \"My ___ is Sinta.\"",
+      "targetSentence": "My name is Sinta.",
+      "options": [
+        "name",
+        "called",
+        "call",
+        "meet"
+      ],
+      "correctOption": "name",
+      "explanation": "Use the noun \"name\" after the possessive \"My\"."
+    },
+    {
+      "id": "s2-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the natural contraction: \"Hello, ___ Reza from accounting.\"",
+      "targetSentence": "Hello, I'm Reza from accounting.",
+      "options": [
+        "Me'm",
+        "I'm",
+        "I's",
+        "I're"
+      ],
+      "correctOption": "I'm",
+      "explanation": "\"I am\" contracts to \"I'm\"."
+    },
+    {
+      "id": "s2-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the grammatically correct introduction.",
+      "flawedSentence": "My name am Yoga, nice to meet you.",
+      "targetSentence": "My name is Yoga, nice to meet you.",
+      "options": [
+        "I name is Yoga, nice to meet you.",
+        "My name are Yoga, nice to meet you.",
+        "My name is Yoga, nice to meet you.",
+        "My name be Yoga, nice to meet you."
+      ],
+      "correctOption": "My name is Yoga, nice to meet you.",
+      "explanation": "\"My name\" is singular (it), so it takes \"is\", not \"am\"."
+    },
+    {
+      "id": "s2-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the introduction you hear.",
+      "targetSentence": "My name's Clara, pleased to meet you.",
+      "hint": "Listen for the contraction \"name's\".",
+      "explanation": "\"My name's\" is short for \"My name is\"."
+    },
+    {
+      "id": "s2-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this introduction clearly.",
+      "targetSentence": "Hi, I'm Dani—nice to meet you!",
+      "phoneticTip": "Blend \"nice to\" smoothly and stress \"meet\" slightly.",
+      "explanation": "Natural phrasing uses contractions and warm falling pitch at the end."
+    },
+    {
+      "id": "s2-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Nama saya Rini, senang bertemu denganmu.",
+      "prompt": "Translate into English: \"Nama saya Rini, senang bertemu denganmu.\"",
+      "targetSentence": "My name is Rini, nice to meet you.",
+      "options": [
+        "My name is Rini, nice to meet you.",
+        "My nickname is Rini, see you later.",
+        "Your name is Rini, goodbye to you.",
+        "She is Rini, welcome back home."
+      ],
+      "correctOption": "My name is Rini, nice to meet you.",
+      "explanation": "\"Nama saya\" = My name is; \"senang bertemu denganmu\" = nice to meet you."
+    },
+    {
+      "id": "s2-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Please call me Eko.\"",
+      "targetSentence": "Silakan panggil saya Eko.",
+      "options": [
+        "Eko adalah rekan kerja baru saya.",
+        "Sampai jumpa nanti, Eko.",
+        "Nama lengkap saya bukan Eko.",
+        "Silakan panggil saya Eko."
+      ],
+      "correctOption": "Silakan panggil saya Eko.",
+      "explanation": "\"Please call me...\" translates to \"Silakan panggil saya...\"."
+    },
+    {
+      "id": "s2-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English introduction term with its Indonesian meaning.",
+      "targetSentence": "Matched four introduction terms.",
+      "pairs": [
+        {
+          "left": "first name",
+          "right": "nama depan"
+        },
+        {
+          "left": "nickname",
+          "right": "nama panggilan"
+        },
+        {
+          "left": "classmate",
+          "right": "teman sekelas"
+        },
+        {
+          "left": "introduce",
+          "right": "memperkenalkan"
+        }
+      ],
+      "explanation": "Key vocabulary for polite introductions."
+    },
+    {
+      "id": "s2-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this first meeting at a workshop.",
+      "targetSentence": "Tia: Hi, I'm Tia. What's your name? Omar: My name's Omar, nice to meet you. Tia: Nice to meet you too, Omar!",
+      "dialogueLines": [
+        {
+          "speaker": "Tia",
+          "text": "Nice to meet you too, Omar!"
+        },
+        {
+          "speaker": "Tia",
+          "text": "Hi, I'm Tia. What's your name?"
+        },
+        {
+          "speaker": "Omar",
+          "text": "My name's Omar, nice to meet you."
+        }
+      ],
+      "correctOrder": [
+        "Tia: Hi, I'm Tia. What's your name?",
+        "Omar: My name's Omar, nice to meet you.",
+        "Tia: Nice to meet you too, Omar!"
+      ],
+      "explanation": "Introduce yourself and ask their name, hear their reply, then return \"Nice to meet you too\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s2-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 1,
+      "prompt": "[Review from Stage 1] Complete: \"Hi, I ___ your new neighbor.\"",
+      "targetSentence": "Hi, I am your new neighbor.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "correctOption": "am",
+      "explanation": "\"I\" always pairs with \"am\"."
+    },
+    {
+      "id": "s2-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 1,
+      "prompt": "[Review from Stage 1] Fix the verb error.",
+      "flawedSentence": "Hello, I are ready for the lesson.",
+      "targetSentence": "Hello, I am ready for the lesson.",
+      "options": [
+        "Hello, I be ready for the lesson.",
+        "Hello, me am ready for the lesson.",
+        "Hello, I am ready for the lesson.",
+        "Hello, I is ready for the lesson."
+      ],
+      "correctOption": "Hello, I am ready for the lesson.",
+      "explanation": "Use \"I am\" instead of \"I are\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

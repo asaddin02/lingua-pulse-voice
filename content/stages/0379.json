@@ -1,0 +1,323 @@
+{
+  "stageId": 379,
+  "stageNumber": 379,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Coaching High Performers Through Burnout",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Open reflective questioning & active support",
+  "vocabTheme": "Sustainability, delegation, boundaries",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Open reflective questioning & active support",
+    "grammarSummary": "When coaching exhausted top talent, pair empathetic inquiry with C1 structures—such as negative inversion, mandative subjunctives, and inverted conditionals—to signal urgency and institutional backing for healthier boundaries.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom have I seen a lead engineer sustain this pace without burning out.",
+      "It is imperative that you delegate the vendor audit before Friday.",
+      "Were we to pause the secondary rollout, which workload pressures would ease first?"
+    ],
+    "indonesianNote": "Dalam sesi coaching tingkat eksekutif, gunakan inversi negatif (\"Seldom have I...\") atau subjunktif formal (\"It is imperative that you step back\") untuk menunjukkan bahwa menjaga keberlanjutan kerja adalah prioritas organisasi, bukan kelemahan pribadi.",
+    "vocab": [
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Chronic physical and emotional exhaustion from prolonged workplace stress",
+        "glossId": "kelelahan kerja kronis",
+        "example": "Rarely does silent burnout announce itself before a key leader resigns."
+      },
+      {
+        "word": "delegation",
+        "pos": "noun",
+        "ipa": "/ˌdɛlɪˈɡeɪʃən/",
+        "meaningEn": "Assigning responsibility and authority for tasks to capable teammates",
+        "glossId": "pendelegasian tugas",
+        "example": "Provided that delegation includes clear decision rights, your calendar will breathe again."
+      },
+      {
+        "word": "sustainability",
+        "pos": "noun",
+        "ipa": "/səˌsteɪnəˈbɪləti/",
+        "meaningEn": "The capacity to maintain high performance steadily over the long term",
+        "glossId": "keberlanjutan kinerja",
+        "example": "It is essential that we measure sustainability alongside quarterly delivery speed."
+      },
+      {
+        "word": "boundaries",
+        "pos": "noun",
+        "ipa": "/ˈbaʊndəriz/",
+        "meaningEn": "Clear limits protecting personal recovery time and focused work",
+        "glossId": "batasan kerja sehat",
+        "example": "Not only do firm boundaries prevent exhaustion, they also sharpen strategic judgment."
+      },
+      {
+        "word": "bandwidth",
+        "pos": "noun",
+        "ipa": "/ˈbændwɪdθ/",
+        "meaningEn": "Available mental energy and time to absorb additional responsibilities",
+        "glossId": "kapasitas kerja",
+        "example": "Had we audited your bandwidth in March, we would have rebalanced the roadmap."
+      },
+      {
+        "word": "decompress",
+        "pos": "verb",
+        "ipa": "/ˌdiːkəmˈprɛs/",
+        "meaningEn": "To step away from intense pressure and mentally recover",
+        "glossId": "memulihkan diri dari tekanan",
+        "example": "It is imperative that senior leads decompress after a major platform launch."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s379-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to emphasize the value of protecting recovery time.",
+      "targetSentence": "Not only do clear boundaries prevent burnout, they also sharpen strategic judgment.",
+      "wordTiles": [
+        "not",
+        "only",
+        "do",
+        "clear",
+        "boundaries",
+        "prevent",
+        "burnout",
+        "they",
+        "also",
+        "sharpen",
+        "strategic",
+        "judgment",
+        "does",
+        "prevented"
+      ],
+      "hint": "Invert the auxiliary \"do\" right after \"Not only\".",
+      "explanation": "Negative inversion places \"do\" before the plural subject \"clear boundaries\"."
+    },
+    {
+      "id": "s379-ex02",
+      "type": "word_bank",
+      "prompt": "Build a formal coaching directive using the mandative subjunctive.",
+      "targetSentence": "It is imperative that she delegate routine approvals before taking leave.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "she",
+        "delegate",
+        "routine",
+        "approvals",
+        "before",
+        "taking",
+        "leave",
+        "delegates",
+        "should"
+      ],
+      "hint": "Use the bare infinitive \"delegate\" after \"imperative that she\".",
+      "explanation": "The mandative subjunctive uses the base verb without -s even for third-person singular \"she\"."
+    },
+    {
+      "id": "s379-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional offer of support using \"Provided that\".",
+      "targetSentence": "Provided that we trim two secondary streams, your team can truly decompress.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "trim",
+        "two",
+        "secondary",
+        "streams",
+        "your",
+        "team",
+        "can",
+        "truly",
+        "decompress",
+        "providing",
+        "trimmed"
+      ],
+      "hint": "Open with the formal conditional \"Provided that\".",
+      "explanation": "\"Provided that\" sets a clear operational condition for workload relief."
+    },
+    {
+      "id": "s379-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reflective observation: \"Seldom ___ a principal architect carry three launches simultaneously without fatigue.\"",
+      "targetSentence": "Seldom does a principal architect carry three launches simultaneously without fatigue.",
+      "options": [
+        "is",
+        "does",
+        "did",
+        "has"
+      ],
+      "correctOption": "does",
+      "explanation": "Present-tense negative inversion with singular subject \"a principal architect\" requires \"does\" + base verb \"carry\"."
+    },
+    {
+      "id": "s379-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical coaching question: \"___ we to reassign the compliance audit, which bottleneck would ease first?\"",
+      "targetSentence": "Were we to reassign the compliance audit, which bottleneck would ease first?",
+      "options": [
+        "Had",
+        "Should",
+        "Were",
+        "Was"
+      ],
+      "correctOption": "Were",
+      "explanation": "Inverted second conditional uses \"Were + subject + to + infinitive\" to explore hypothetical workload changes."
+    },
+    {
+      "id": "s379-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the subjunctive verb error.",
+      "flawedSentence": "It is essential that every director protects sustainable pacing across the division.",
+      "targetSentence": "It is essential that every director protect sustainable pacing across the division.",
+      "options": [
+        "It is essential that every director protected sustainable pacing across the division.",
+        "It is essential for every director protects sustainable pacing across the division.",
+        "It is essential that every director protecting sustainable pacing across the division.",
+        "It is essential that every director protect sustainable pacing across the division."
+      ],
+      "correctOption": "It is essential that every director protect sustainable pacing across the division.",
+      "explanation": "After \"It is essential that\", C1 formal English uses the bare infinitive \"protect\"."
+    },
+    {
+      "id": "s379-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact executive coaching reflection.",
+      "targetSentence": "Had we noticed your shrinking bandwidth earlier, we would have paused the migration.",
+      "hint": "Notice the inverted third conditional \"Had we noticed\".",
+      "explanation": "\"Had we + past participle\" concisely expresses retrospective accountability without \"if\"."
+    },
+    {
+      "id": "s379-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this supportive boundary check aloud with calm, unhurried pacing.",
+      "targetSentence": "Rarely do high performers ask for help until their energy reserves are depleted.",
+      "phoneticTip": "Stress \"Rarely\", \"high\", and \"depleted\" with steady downward intonation at the end.",
+      "explanation": "Starting with \"Rarely do\" normalizes the conversation and lowers defensiveness."
+    },
+    {
+      "id": "s379-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar Anda mendelegasikan tinjauan operasional sebelum mengambil cuti.",
+      "prompt": "Translate into formal C1 English: \"Sangat penting agar Anda mendelegasikan tinjauan operasional sebelum mengambil cuti.\"",
+      "targetSentence": "It is imperative that you delegate the operational review before taking leave.",
+      "options": [
+        "It is imperative that you delegate the operational review before taking leave.",
+        "It is imperative that you delegated the operational review before taking leave.",
+        "You might want delegating the operational review before taking leave.",
+        "It is optional that you delegate the operational review after taking leave."
+      ],
+      "correctOption": "It is imperative that you delegate the operational review before taking leave.",
+      "explanation": "\"Sangat penting agar\" maps naturally to \"It is imperative that + bare infinitive\"."
+    },
+    {
+      "id": "s379-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Which commitments are draining your energy without moving the core mission forward?\"",
+      "targetSentence": "Komitmen mana yang menguras energi Anda tanpa mendorong misi utama maju?",
+      "options": [
+        "Komitmen mana yang menguras energi Anda tanpa mendorong misi utama maju?",
+        "Mengapa Anda meninggalkan misi utama demi mengambil komitmen operasional lain?",
+        "Seberapa banyak energi yang dibutuhkan tim untuk memulai misi baru kuartal depan?",
+        "Komitmen baru mana yang menambah energi Anda untuk menyelesaikan proyek tambahan?"
+      ],
+      "correctOption": "Komitmen mana yang menguras energi Anda tanpa mendorong misi utama maju?",
+      "explanation": "\"Draining your energy\" translates idiomatically as \"menguras energi Anda\"."
+    },
+    {
+      "id": "s379-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each executive coaching term with its Indonesian meaning.",
+      "targetSentence": "Matched four C1 coaching and sustainability terms.",
+      "pairs": [
+        {
+          "left": "burnout",
+          "right": "kelelahan kerja kronis"
+        },
+        {
+          "left": "delegation",
+          "right": "pendelegasian tugas"
+        },
+        {
+          "left": "boundaries",
+          "right": "batasan kerja sehat"
+        },
+        {
+          "left": "decompress",
+          "right": "memulihkan diri dari tekanan"
+        }
+      ],
+      "explanation": "Core vocabulary for coaching senior talent through sustained high workload."
+    },
+    {
+      "id": "s379-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this one-on-one coaching check-in into a natural executive flow.",
+      "targetSentence": "VP: Seldom have I seen you look this stretched; what is weighing most heavily on your week? Lead: Honestly, juggling the client escalation alongside architecture reviews leaves zero time to think. VP: Were we to hand the escalation to Maya, would that restore your focus?",
+      "dialogueLines": [
+        {
+          "speaker": "Lead",
+          "text": "Honestly, juggling the client escalation alongside architecture reviews leaves zero time to think."
+        },
+        {
+          "speaker": "VP",
+          "text": "Were we to hand the escalation to Maya, would that restore your focus?"
+        },
+        {
+          "speaker": "VP",
+          "text": "Seldom have I seen you look this stretched; what is weighing most heavily on your week?"
+        }
+      ],
+      "correctOrder": [
+        "VP: Seldom have I seen you look this stretched; what is weighing most heavily on your week?",
+        "Lead: Honestly, juggling the client escalation alongside architecture reviews leaves zero time to think.",
+        "VP: Were we to hand the escalation to Maya, would that restore your focus?"
+      ],
+      "explanation": "Open with an observant reflective question, hear the root strain, then propose concrete delegation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s379-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 266,
+      "prompt": "[Review from Stage 266] Complete the scope trade-off: \"If we add the analytics module now, the security audit ___ by two weeks.\"",
+      "targetSentence": "If we add the analytics module now, the security audit will slip by two weeks.",
+      "options": [
+        "slipped",
+        "would slipping",
+        "had slipped",
+        "will slip"
+      ],
+      "correctOption": "will slip",
+      "explanation": "Reviews first-conditional trade-off framing from Stage 266."
+    },
+    {
+      "id": "s379-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 271,
+      "prompt": "[Review from Stage 271] Choose the sentence with correct cleft emphasis.",
+      "flawedSentence": "What enterprise users struggle with are inconsistent permission screens.",
+      "targetSentence": "What enterprise users struggle with is the inconsistent permission flow.",
+      "options": [
+        "What enterprise users struggle is the inconsistent permission flow.",
+        "That enterprise users struggle with is the inconsistent permission flow.",
+        "What enterprise users struggle with is the inconsistent permission flow.",
+        "What enterprise users struggling with is the inconsistent permission flow."
+      ],
+      "correctOption": "What enterprise users struggle with is the inconsistent permission flow.",
+      "explanation": "Reviews \"What + clause + is...\" cleft framing from Stage 271."
+    }
+  ],
+  "contentStatus": "authored"
+}

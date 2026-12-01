@@ -1,0 +1,323 @@
+{
+  "stageId": 376,
+  "stageNumber": 376,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Delivering High-Candor Executive Feedback",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Empathetic framing & modal perfects (could have)",
+  "vocabTheme": "Blind spots, impact, expectations",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Empathetic framing & modal perfects (could have)",
+    "grammarSummary": "Deliver high-candor feedback to senior peers by separating observable impact from personal intent, pairing modal perfects with C1 counterfactuals (Had we aligned earlier...), mandative subjunctive (essential that...), and negative inversion (Seldom / Not only).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Had you surfaced the staffing bottleneck two weeks earlier, engineering could have rebalanced sprint capacity cleanly.",
+      "It is essential that senior leaders address cross-team blind spots directly rather than softening critical expectations.",
+      "Not only do I value your strategic rigor, but your directness can elevate the whole executive bench when paired with active listening."
+    ],
+    "indonesianNote": "Umpan balik eksekutif yang jujur namun empatik memisahkan dampak perilaku dari niat pribadi. Gunakan kondisional terbalik (\"Had you looped in legal earlier...\") dan subjunktif mandatif (\"essential that expectations stay clear\") agar rekan senior menerima masukan tanpa merasa diserang.",
+    "vocab": [
+      {
+        "word": "blind spots",
+        "pos": "noun phrase",
+        "ipa": "/blaɪnd spɒts/",
+        "meaningEn": "Recurring leadership habits or risks an executive fails to notice",
+        "glossId": "titik buta kepemimpinan",
+        "example": "Candid peer coaching helps senior directors recognize communication blind spots."
+      },
+      {
+        "word": "candor",
+        "pos": "noun",
+        "ipa": "/ˈkændər/",
+        "meaningEn": "Direct, respectful honesty delivered with genuine care for growth",
+        "glossId": "kejujuran yang konstruktif",
+        "example": "High candor paired with empathy prevents minor friction from festering."
+      },
+      {
+        "word": "expectations",
+        "pos": "noun",
+        "ipa": "/ˌɛkspɛkˈteɪʃənz/",
+        "meaningEn": "Explicit performance standards and behavioral norms expected of leaders",
+        "glossId": "standar ekspektasi kinerja",
+        "example": "Setting clear quarterly expectations removes ambiguity during executive reviews."
+      },
+      {
+        "word": "observable impact",
+        "pos": "noun phrase",
+        "ipa": "/əbˈzɜːrvəbəl ˈɪmpækt/",
+        "meaningEn": "Concrete, verifiable effect of a leader's behavior on team outcomes",
+        "glossId": "dampak nyata yang teramati",
+        "example": "Anchor tough feedback in observable impact rather than assumptions about motive."
+      },
+      {
+        "word": "defensiveness",
+        "pos": "noun",
+        "ipa": "/dɪˈfɛnsɪvnəs/",
+        "meaningEn": "Automatic self-protective pushback that blocks learning from critique",
+        "glossId": "sikap defensif terhadap kritik",
+        "example": "Framing shared goals upfront sharply lowers executive defensiveness."
+      },
+      {
+        "word": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkælɪˈbreɪʃən/",
+        "meaningEn": "Ongoing alignment of leadership standards and communication tone",
+        "glossId": "penyelarasan standar eksekutif",
+        "example": "Regular one-on-one calibration keeps senior expectations transparent."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s376-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a constructive past alternative with an inverted conditional.",
+      "targetSentence": "Had you flagged that risk earlier, product could have adjusted scope.",
+      "wordTiles": [
+        "had",
+        "you",
+        "flagged",
+        "that",
+        "risk",
+        "earlier",
+        "product",
+        "could",
+        "have",
+        "adjusted",
+        "scope",
+        "has",
+        "adjust"
+      ],
+      "hint": "Start with \"Had you flagged that risk earlier\".",
+      "explanation": "Combines inverted third conditional with modal perfect \"could have adjusted\" for constructive candor."
+    },
+    {
+      "id": "s376-ex02",
+      "type": "word_bank",
+      "prompt": "Build a C1 negative inversion balancing recognition with a growth expectation.",
+      "targetSentence": "Not only do your teams deliver results, but candid calibration elevates trust.",
+      "wordTiles": [
+        "not",
+        "only",
+        "do",
+        "your",
+        "teams",
+        "deliver",
+        "results",
+        "but",
+        "candid",
+        "calibration",
+        "elevates",
+        "trust",
+        "does",
+        "elevate"
+      ],
+      "hint": "Invert \"do\" before plural \"your teams\" right after \"Not only\".",
+      "explanation": "Negative inversion affirms strengths before highlighting growth expectations."
+    },
+    {
+      "id": "s376-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a mandative subjunctive guideline for executive feedback.",
+      "targetSentence": "It is essential that leadership anchor every critique in observable impact.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "leadership",
+        "anchor",
+        "every",
+        "critique",
+        "in",
+        "observable",
+        "impact",
+        "anchors",
+        "anchored"
+      ],
+      "hint": "Use bare infinitive \"anchor\" after \"essential that\".",
+      "explanation": "Mandative subjunctive establishes objective feedback norms cleanly."
+    },
+    {
+      "id": "s376-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the coaching insight: \"___ do high-performing executives outgrow blind spots without direct, respectful candor from peers.\"",
+      "targetSentence": "Seldom do high-performing executives outgrow blind spots without direct, respectful candor from peers.",
+      "options": [
+        "Often",
+        "Always",
+        "Usually",
+        "Seldom"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "Fronting \"Seldom\" triggers auxiliary-subject inversion (\"Seldom do...\")."
+    },
+    {
+      "id": "s376-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional coaching agreement: \"___ that we keep weekly calibration sessions candid, minor misalignments will never compound.\"",
+      "targetSentence": "Provided that we keep weekly calibration sessions candid, minor misalignments will never compound.",
+      "options": [
+        "Despite",
+        "Whereas",
+        "Provided",
+        "Unless"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" establishes a mutual condition for healthy leadership alignment."
+    },
+    {
+      "id": "s376-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is imperative that a senior VP invites dissenting views before finalizing regional targets.",
+      "targetSentence": "It is imperative that a senior VP invite dissenting views before finalizing regional targets.",
+      "options": [
+        "It is imperative for a senior VP invites dissenting views before finalizing regional targets.",
+        "It is imperative that a senior VP invite dissenting views before finalizing regional targets.",
+        "It is imperative that a senior VP invited dissenting views before finalizing regional targets.",
+        "It is imperative that a senior VP inviting dissenting views before finalizing regional targets."
+      ],
+      "correctOption": "It is imperative that a senior VP invite dissenting views before finalizing regional targets.",
+      "explanation": "Mandative subjunctive requires bare infinitive \"invite\" after \"imperative that\"."
+    },
+    {
+      "id": "s376-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact empathetic coaching statement.",
+      "targetSentence": "Were you to pause for questions before concluding, quieter directors would contribute stronger insights.",
+      "hint": "Notice the inverted second conditional \"Were you to pause\".",
+      "explanation": "Softens a behavioral suggestion into a constructive, forward-looking hypothesis."
+    },
+    {
+      "id": "s376-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this candid yet warm peer-feedback line aloud.",
+      "targetSentence": "Rarely does interrupting analysts in board reviews accelerate alignment—it usually triggers quiet defensiveness.",
+      "phoneticTip": "Keep your tone calm and matter-of-fact on \"Rarely\" and \"quiet defensiveness\".",
+      "explanation": "Focuses on observable impact rather than attacking character."
+    },
+    {
+      "id": "s376-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Andaikan kita menyelaraskan standar ekspektasi lebih awal, tim desain dapat menghindari revisi berulang minggu lalu.",
+      "prompt": "Translate into C1 coaching English: \"Andaikan kita menyelaraskan standar ekspektasi lebih awal, tim desain dapat menghindari revisi berulang minggu lalu.\"",
+      "targetSentence": "Had we aligned expectations earlier, the design team could have avoided repeated revisions last week.",
+      "options": [
+        "Because we aligned expectations early, the design team created extra revisions last week.",
+        "Had we aligned expectations earlier, the design team could have avoided repeated revisions last week.",
+        "Were we aligning expectations yesterday, the design team avoids all revisions tomorrow.",
+        "Had we ignored expectations completely, the design team would have finished revisions faster."
+      ],
+      "correctOption": "Had we aligned expectations earlier, the design team could have avoided repeated revisions last week.",
+      "explanation": "Combines inverted conditional \"Had we aligned\" with modal perfect \"could have avoided\"."
+    },
+    {
+      "id": "s376-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Sharing this blind spot candidly comes from my confidence in your ability to lead our global expansion.\"",
+      "targetSentence": "Saya menyampaikan titik buta ini secara jujur karena saya yakin dengan kemampuan Anda memimpin ekspansi global kita.",
+      "options": [
+        "Titik buta tersebut menunjukkan bahwa Anda belum siap menangani proyek regional maupun global.",
+        "Saya mengungkapkan kelemahan Anda agar peran Anda dalam ekspansi global segera digantikan.",
+        "Saya menyampaikan titik buta ini secara jujur karena saya yakin dengan kemampuan Anda memimpin ekspansi global kita.",
+        "Saya enggan membahas titik buta kepemimpinan karena khawatir memicu perdebatan di tim."
+      ],
+      "correctOption": "Saya menyampaikan titik buta ini secara jujur karena saya yakin dengan kemampuan Anda memimpin ekspansi global kita.",
+      "explanation": "Menerjemahkan pembingkaian empatik (empathetic framing) secara hangat dan profesional."
+    },
+    {
+      "id": "s376-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each executive-feedback term with its Indonesian gloss.",
+      "targetSentence": "Matched four high-candor feedback terms.",
+      "pairs": [
+        {
+          "left": "blind spots",
+          "right": "titik buta kepemimpinan"
+        },
+        {
+          "left": "candor",
+          "right": "kejujuran yang konstruktif"
+        },
+        {
+          "left": "observable impact",
+          "right": "dampak nyata yang teramati"
+        },
+        {
+          "left": "defensiveness",
+          "right": "sikap defensif terhadap kritik"
+        }
+      ],
+      "explanation": "Core vocabulary for high-candor executive coaching."
+    },
+    {
+      "id": "s376-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this high-candor 1:1 feedback exchange between CEO and VP Sales.",
+      "targetSentence": "CEO: Your revenue execution this quarter was outstanding, yet I noticed a blind spot during Tuesday's cross-functional review. VP Sales: I appreciate the candor—what observable impact stood out to you? CEO: Jumping in before product finished explaining constraints made their leads hesitant to raise delivery risks early.",
+      "dialogueLines": [
+        {
+          "speaker": "CEO",
+          "text": "Jumping in before product finished explaining constraints made their leads hesitant to raise delivery risks early."
+        },
+        {
+          "speaker": "CEO",
+          "text": "Your revenue execution this quarter was outstanding, yet I noticed a blind spot during Tuesday's cross-functional review."
+        },
+        {
+          "speaker": "VP Sales",
+          "text": "I appreciate the candor—what observable impact stood out to you?"
+        }
+      ],
+      "correctOrder": [
+        "CEO: Your revenue execution this quarter was outstanding, yet I noticed a blind spot during Tuesday's cross-functional review.",
+        "VP Sales: I appreciate the candor—what observable impact stood out to you?",
+        "CEO: Jumping in before product finished explaining constraints made their leads hesitant to raise delivery risks early."
+      ],
+      "explanation": "Affirmation + direct signal -> open reception -> concrete observable impact."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s376-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 257,
+      "prompt": "[Review from Stage 257] Complete the non-defensive reply: \"Thank you for raising that point; let me ___ the exact next step we should take.\"",
+      "targetSentence": "Thank you for raising that point; let me clarify the exact next step we should take.",
+      "options": [
+        "clarify",
+        "dismiss",
+        "complicate",
+        "ignore"
+      ],
+      "correctOption": "clarify",
+      "explanation": "Reviews Stage 257 professional reception of tough feedback."
+    },
+    {
+      "id": "s376-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 374,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan kita menjaga pagar pengaman yang dapat diverifikasi, kepercayaan tim akan pulih sepenuhnya.",
+      "prompt": "[Review from Stage 374] Translate: \"Asalkan kita menjaga pagar pengaman yang dapat diverifikasi, kepercayaan tim akan pulih sepenuhnya.\"",
+      "targetSentence": "Provided that we maintain verifiable guardrails, team trust will recover fully.",
+      "options": [
+        "Although we abandoned verifiable guardrails, team trust recovered immediately.",
+        "Provided that we hide audit results, team trust will grow faster.",
+        "Unless we remove verifiable guardrails, team trust will recover fully.",
+        "Provided that we maintain verifiable guardrails, team trust will recover fully."
+      ],
+      "correctOption": "Provided that we maintain verifiable guardrails, team trust will recover fully.",
+      "explanation": "Reviews Stage 374 conditional trust commitment with \"Provided that\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

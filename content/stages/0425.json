@@ -1,0 +1,190 @@
+{
+  "stageId": 425,
+  "stageNumber": 425,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Unscripted Idiomatic Storytelling",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Weaving idioms naturally without forcing them",
+  "vocabTheme": "Anecdotes, mishaps, breakthroughs",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Weaving idioms naturally without forcing them",
+    "grammarSummary": "In live storytelling over dinner or at a fireside chat, native speakers drop idioms lightly—as seasoning, never as a checklist. Let vivid concrete detail carry the scene, then land the turning point with an understated concession or crisp idiomatic punchline.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, losing the slide deck ten minutes before the keynote was a baptism by fire.",
+      "Try as I might to look serene, my coffee cup rattled louder than the projector fan.",
+      "Be that as it may, speaking without notes turned out to be the silver lining of the whole trip."
+    ],
+    "indonesianNote": "Saat bercerita spontan dalam bahasa Inggris C2, sisipkan idiom secara wajar sebagai penegas momen klimaks—bukan menumpuk banyak idiom sekaligus—agar kisah terasa hidup, akrab, dan meyakinkan.",
+    "vocab": [
+      {
+        "word": "mishap",
+        "pos": "noun",
+        "ipa": "/ˈmɪshæp/",
+        "meaningEn": "An unlucky, usually minor accident or unexpected snag",
+        "glossId": "insiden kecil tak terduga",
+        "example": "A tiny audio mishap turned into the funniest moment of the conference."
+      },
+      {
+        "word": "improvise",
+        "pos": "verb",
+        "ipa": "/ˈɪmprəvaɪz/",
+        "meaningEn": "To invent or adapt smoothly on the spot without preparation",
+        "glossId": "berimprovisasi secara spontan",
+        "example": "When the demo froze, she improvised a whiteboard walkthrough that won the room."
+      },
+      {
+        "word": "breakthrough",
+        "pos": "noun",
+        "ipa": "/ˈbreɪkθruː/",
+        "meaningEn": "A sudden, decisive discovery or turning point after struggle",
+        "glossId": "terobosan besar",
+        "example": "Our biggest product breakthrough happened during a rainy cab ride in Osaka."
+      },
+      {
+        "word": "serendipity",
+        "pos": "noun",
+        "ipa": "/ˌsɛrənˈdɪpəti/",
+        "meaningEn": "Finding something valuable or fortunate purely by chance",
+        "glossId": "kebetulan yang membawa berkah",
+        "example": "Meeting our co-founder at a delayed ferry terminal was pure serendipity."
+      },
+      {
+        "word": "unravel",
+        "pos": "verb",
+        "ipa": "/ʌnˈrævəl/",
+        "meaningEn": "To fall apart gradually or come undone under pressure",
+        "glossId": "mulai berantakan",
+        "example": "The carefully scripted schedule began to unravel the moment the storm hit."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s425-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are swapping startup war stories over dinner in Singapore with founders and investors.",
+      "npcLine": "Wait—you really launched your first European client with no working laptop? How did that happen?",
+      "prompt": "Open the anecdote with vivid, understated C2 storytelling.",
+      "targetSentence": "Suffice it to say, spilling espresso across my keyboard at Heathrow was quite the baptism by fire.",
+      "options": [
+        "Suffice it to say, spilling espresso across my keyboard at Heathrow was quite the baptism by fire.",
+        "Spilling espresso across my laptop at Heathrow was an unfortunate setback right before our first European pitch.",
+        "Let me bite the bullet, pivot on a dime, and turn that Heathrow espresso spill into a real silver lining for the team.",
+        "Although my laptop suffered water damage at Heathrow, my backup checklists ensured the European launch proceeded seamlessly."
+      ],
+      "correctOption": "Suffice it to say, spilling espresso across my keyboard at Heathrow was quite the baptism by fire.",
+      "explanation": "Uses \"Suffice it to say\" and one well-placed idiom (\"baptism by fire\") without overcrowding the sentence."
+    },
+    {
+      "id": "s425-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Everyone laughs and leans in to hear how you handled the client meeting without your slides.",
+      "npcLine": "No way—did you try to reschedule, or did you walk in completely empty-handed?",
+      "prompt": "Describe the tense moment using a natural inverted concession.",
+      "targetSentence": "Try as I might to borrow a spare adapter, the clock won, so I walked in with a borrowed notepad.",
+      "options": [
+        "I tried very hard to borrow a spare power adapter at the terminal, but time ran out so I brought a paper notepad.",
+        "Once I realized my slides were inaccessible, I asked the client to postpone our session until my replacement arrived.",
+        "Try as I might to borrow a spare adapter, the clock won, so I walked in with a borrowed notepad.",
+        "Without a working laptop, I walked them through our public product pages on my phone rather than improvising on paper."
+      ],
+      "correctOption": "Try as I might to borrow a spare adapter, the clock won, so I walked in with a borrowed notepad.",
+      "explanation": "\"Try as I might\" builds narrative tension cleanly while keeping the phrasing effortless."
+    },
+    {
+      "id": "s425-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "An investor asks how the client reacted when they saw you had no slide deck.",
+      "npcLine": "Their procurement lead is notoriously tough—I bet he looked thrilled when you pulled out paper!",
+      "prompt": "Deliver the reaction with dry, understated humor.",
+      "targetSentence": "At first he looked hardly thrilled, albeit his curiosity kicked in once I sketched their bottleneck live.",
+      "options": [
+        "At first he looked visibly frustrated by the lack of slides and questioned whether we had prepared properly at all.",
+        "I kept my eyes glued to the notepad while sketching, so I honestly missed his initial reaction across the table.",
+        "Surprisingly, he was immediately delighted to see a paper notepad and praised us for skipping corporate decks.",
+        "At first he looked hardly thrilled, albeit his curiosity kicked in once I sketched their bottleneck live."
+      ],
+      "correctOption": "At first he looked hardly thrilled, albeit his curiosity kicked in once I sketched their bottleneck live.",
+      "explanation": "Pairs understated \"hardly thrilled\" with \"albeit\" to pivot smoothly to the turning point."
+    },
+    {
+      "id": "s425-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend asks if improvising on paper actually helped close the deal.",
+      "npcLine": "Hold on—are you telling me ditching the slides actually helped the pitch pan out?",
+      "prompt": "Respond with a poised concession that highlights the breakthrough.",
+      "targetSentence": "Be that as it may, ditching the rehearsed deck forced a real dialogue, and the deal actually panned out.",
+      "options": [
+        "Honestly, I mostly read our pricing metrics off my phone screen while sketching a few rough diagrams on the notepad.",
+        "Be that as it may, ditching the rehearsed deck forced a real dialogue, and the deal actually panned out.",
+        "That experience convinced me that slide decks are largely counterproductive and founders should abandon them completely.",
+        "Unfortunately, improvising on paper left too many technical questions unanswered, so the enterprise deal stalled out."
+      ],
+      "correctOption": "Be that as it may, ditching the rehearsed deck forced a real dialogue, and the deal actually panned out.",
+      "explanation": "Weaves \"Be that as it may\" and \"panned out\" naturally into the resolution."
+    },
+    {
+      "id": "s425-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host jokes that you should spill espresso on your laptop before every major pitch.",
+      "npcLine": "Sounds like you've discovered a secret sales hack—should we pour espresso on your laptop before tomorrow's demo?",
+      "prompt": "Close the story with warm, wry C2 skepticism.",
+      "targetSentence": "I'm not entirely convinced my finance team would endorse that ritual, though the serendipity was unforgettable.",
+      "options": [
+        "I'm not entirely convinced my finance team would endorse that ritual, though the serendipity was unforgettable.",
+        "Finance teams rarely appreciate unorthodox sales rituals, though they certainly have a habit of scrutinizing hardware expenses.",
+        "Joking aside, damaging company hardware intentionally would violate our IT policy and create unnecessary replacement overhead.",
+        "Honestly, if pouring espresso on a laptop guarantees enterprise conversions, we should probably test it before tomorrow's demo."
+      ],
+      "correctOption": "I'm not entirely convinced my finance team would endorse that ritual, though the serendipity was unforgettable.",
+      "explanation": "Matches the table's playful energy with dry litotes (\"not entirely convinced\")."
+    },
+    {
+      "id": "s425-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing storytelling takeaway with warm, conversational cadence.",
+      "targetSentence": "Notwithstanding the initial mishap, improvising in the moment turned a disaster into our best breakthrough.",
+      "phoneticTip": "Pause lightly after \"mishap\" and let your tone brighten on \"best breakthrough\".",
+      "explanation": "Wraps the anecdote in polished C2 narrative symmetry."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s425-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 424,
+      "prompt": "[Review from Stage 424] Choose the exact collocation: \"Clear onboarding guides help ___ early customer confusion.\"",
+      "targetSentence": "Clear onboarding guides help alleviate early customer confusion.",
+      "options": [
+        "staunch",
+        "tacit",
+        "alleviate",
+        "exacerbate"
+      ],
+      "correctOption": "alleviate",
+      "explanation": "Reviews \"alleviate\" for relieving friction or discomfort."
+    },
+    {
+      "id": "s425-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 421,
+      "prompt": "[Review from Stage 421] Complete the idiom: \"We waited too long to expand and nearly ___ the boat.\"",
+      "targetSentence": "We waited too long to expand and nearly missed the boat.",
+      "options": [
+        "bit",
+        "missed",
+        "moved",
+        "cut"
+      ],
+      "correctOption": "missed",
+      "explanation": "Reviews \"miss the boat\" for losing a timely opportunity."
+    }
+  ],
+  "contentStatus": "authored"
+}

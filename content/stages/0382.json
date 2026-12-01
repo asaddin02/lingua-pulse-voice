@@ -1,0 +1,322 @@
+{
+  "stageId": 382,
+  "stageNumber": 382,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Writing Board-Ready Executive Memos",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Cohesive devices & pyramid principle structure",
+  "vocabTheme": "BLUF, recommendation, trade-offs, appendix",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Cohesive devices & pyramid principle structure",
+    "grammarSummary": "Board memos lead with the conclusion first (BLUF / Pyramid Principle), then support it with crisp trade-offs. Use negative inversion, mandative subjunctives, and conditional qualifiers to make every recommendation airtight.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "It is imperative that the board approve the bridge facility before vendor deposits fall due.",
+      "Not only does Option B lower capital burn, it also preserves our enterprise roadmap.",
+      "Provided that we migrate legacy accounts by Q4, gross margin will expand by six points."
+    ],
+    "indonesianNote": "Memo eksekutif untuk dewan direksi menggunakan prinsip piramida: tulis rekomendasi utama di paragraf pertama (BLUF), lalu jelaskan konsekuensi dan syaratnya dengan struktur C1 seperti \"Not only does...\" dan \"Provided that...\".",
+    "vocab": [
+      {
+        "word": "BLUF",
+        "pos": "noun",
+        "ipa": "/blʌf/",
+        "meaningEn": "Bottom Line Up Front: stating the main conclusion first",
+        "glossId": "kesimpulan utama di awal",
+        "example": "Opening the memo with a sharp BLUF saves directors ten minutes of guesswork."
+      },
+      {
+        "word": "trade-offs",
+        "pos": "noun",
+        "ipa": "/ˈtreɪd ɔːfs/",
+        "meaningEn": "Necessary compromises where gaining one advantage means sacrificing another",
+        "glossId": "kompromi dan pengorbanan",
+        "example": "Every strategic recommendation must spell out its operational trade-offs plainly."
+      },
+      {
+        "word": "appendix",
+        "pos": "noun",
+        "ipa": "/əˈpɛndɪks/",
+        "meaningEn": "A supplementary section at the end holding supporting data tables",
+        "glossId": "lampiran data pendukung",
+        "example": "Move the raw sensitivity tables to the appendix so the main memo stays under two pages."
+      },
+      {
+        "word": "recommendation",
+        "pos": "noun",
+        "ipa": "/ˌrɛkəmɛnˈdeɪʃən/",
+        "meaningEn": "A clear, evidence-backed course of action proposed for approval",
+        "glossId": "rekomendasi tindakan",
+        "example": "Seldom does a board endorse a recommendation that hides downside risks."
+      },
+      {
+        "word": "cohesive",
+        "pos": "adjective",
+        "ipa": "/koʊˈhiːsɪv/",
+        "meaningEn": "Logically connected so every paragraph advances one unified argument",
+        "glossId": "padu dan runtut",
+        "example": "Cohesive transitions allow busy directors to scan the argument in three minutes."
+      },
+      {
+        "word": "quantify",
+        "pos": "verb",
+        "ipa": "/ˈkwɑːntɪfaɪ/",
+        "meaningEn": "To express an impact or risk in concrete measurable numbers",
+        "glossId": "mengukur secara kuantitatif",
+        "example": "It is essential that the finance lead quantify switching costs in the appendix."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s382-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a board-level approval deadline.",
+      "targetSentence": "It is imperative that directors review the appendix before Tuesday's vote.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "directors",
+        "review",
+        "the",
+        "appendix",
+        "before",
+        "tuesday's",
+        "vote",
+        "reviewed",
+        "reviews"
+      ],
+      "hint": "Use the base verb \"review\" in the subjunctive clause.",
+      "explanation": "\"It is imperative that + subject + bare infinitive\" sets an unambiguous governance deadline."
+    },
+    {
+      "id": "s382-ex02",
+      "type": "word_bank",
+      "prompt": "Build a concise BLUF sentence comparing two strategic options.",
+      "targetSentence": "Not only does Option B reduce burn, it also protects core margins.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "option",
+        "b",
+        "reduce",
+        "burn",
+        "it",
+        "also",
+        "protects",
+        "core",
+        "margins",
+        "reduces",
+        "do"
+      ],
+      "hint": "Invert \"does\" before \"Option B\" and keep \"reduce\" in base form.",
+      "explanation": "Parallel emphasis with \"Not only does... it also...\" makes memo recommendations punchy."
+    },
+    {
+      "id": "s382-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional projection tying margin gains to migration.",
+      "targetSentence": "Provided that we consolidate billing platforms, annual overhead drops by twelve percent.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "consolidate",
+        "billing",
+        "platforms",
+        "annual",
+        "overhead",
+        "drops",
+        "by",
+        "twelve",
+        "percent",
+        "consolidated",
+        "providing"
+      ],
+      "hint": "Open with \"Provided that we consolidate...\".",
+      "explanation": "Explicit conditional clauses prevent executives from mistaking projections for guarantees."
+    },
+    {
+      "id": "s382-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the pyramid-principle observation: \"Seldom ___ an audit committee approve a capital request lacking quantified trade-offs.\"",
+      "targetSentence": "Seldom does an audit committee approve a capital request lacking quantified trade-offs.",
+      "options": [
+        "has",
+        "does",
+        "is",
+        "were"
+      ],
+      "correctOption": "does",
+      "explanation": "\"Seldom does\" pairs with singular \"an audit committee\" and base verb \"approve\"."
+    },
+    {
+      "id": "s382-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical risk note: \"___ we to defer the server refresh, maintenance costs would double next winter.\"",
+      "targetSentence": "Were we to defer the server refresh, maintenance costs would double next winter.",
+      "options": [
+        "Had",
+        "Was",
+        "Should",
+        "Were"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were we to defer\" concisely frames a downside scenario in an executive brief."
+    },
+    {
+      "id": "s382-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is essential that the executive summary states the final recommendation upfront.",
+      "targetSentence": "It is essential that the executive summary state the final recommendation upfront.",
+      "options": [
+        "It is essential that the executive summary state the final recommendation upfront.",
+        "It is essential for the executive summary states the final recommendation upfront.",
+        "It is essential that the executive summary stating the final recommendation upfront.",
+        "It is essential that the executive summary stated the final recommendation upfront."
+      ],
+      "correctOption": "It is essential that the executive summary state the final recommendation upfront.",
+      "explanation": "Use the bare infinitive \"state\" after \"It is essential that\"."
+    },
+    {
+      "id": "s382-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact memo critique.",
+      "targetSentence": "Had we placed the recommendation on page one, the board would have decided faster.",
+      "hint": "Notice the inverted third conditional \"Had we placed\".",
+      "explanation": "Leading with the recommendation avoids burying the decision under background detail."
+    },
+    {
+      "id": "s382-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this executive memo opener aloud with crisp, decisive pacing.",
+      "targetSentence": "Rarely does a ten-page memo outperform a two-page brief backed by a clean appendix.",
+      "phoneticTip": "Stress \"Rarely\", \"two-page\", and \"appendix\" for clear contrast.",
+      "explanation": "Concise writing with structured appendices signals executive discipline."
+    },
+    {
+      "id": "s382-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar memo ini mencantumkan kompromi anggaran secara eksplisit.",
+      "prompt": "Translate into formal C1 English: \"Sangat penting agar memo ini mencantumkan kompromi anggaran secara eksplisit.\"",
+      "targetSentence": "It is imperative that this memo state the budget trade-offs explicitly.",
+      "options": [
+        "This memo should probably mentioning the budget trade-offs later.",
+        "It is imperative that this memo states the budget trade-offs explicitly.",
+        "It is optional that this memo hides the budget trade-offs in footnotes.",
+        "It is imperative that this memo state the budget trade-offs explicitly."
+      ],
+      "correctOption": "It is imperative that this memo state the budget trade-offs explicitly.",
+      "explanation": "Formal Indonesian \"Sangat penting agar\" corresponds to \"It is imperative that + bare infinitive\"."
+    },
+    {
+      "id": "s382-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Move the raw financial tables to the appendix so the core recommendation stands out.\"",
+      "targetSentence": "Pindahkan tabel keuangan mentah ke lampiran agar rekomendasi utama menonjol.",
+      "options": [
+        "Tambahkan lebih banyak grafik keuangan agar memo terlihat lebih panjang dan rinci.",
+        "Pindahkan tabel keuangan mentah ke lampiran agar rekomendasi utama menonjol.",
+        "Letakkan semua data mentah di halaman pertama sebelum menulis rekomendasi utama.",
+        "Hapus seluruh tabel keuangan dari laporan agar dewan tidak melihat angkanya."
+      ],
+      "correctOption": "Pindahkan tabel keuangan mentah ke lampiran agar rekomendasi utama menonjol.",
+      "explanation": "\"Stands out\" translates idiomatically as \"menonjol\"."
+    },
+    {
+      "id": "s382-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each executive memo term with its Indonesian meaning.",
+      "targetSentence": "Matched four board-memo writing terms.",
+      "pairs": [
+        {
+          "left": "BLUF",
+          "right": "kesimpulan utama di awal"
+        },
+        {
+          "left": "trade-offs",
+          "right": "kompromi dan pengorbanan"
+        },
+        {
+          "left": "appendix",
+          "right": "lampiran data pendukung"
+        },
+        {
+          "left": "quantify",
+          "right": "mengukur secara kuantitatif"
+        }
+      ],
+      "explanation": "Key vocabulary for Pyramid Principle executive writing."
+    },
+    {
+      "id": "s382-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this memo review exchange between a CFO and Chief of Staff in logical order.",
+      "targetSentence": "CFO: Your draft buries our financing recommendation on page four after the market history. Chief of Staff: Should I open with a three-line BLUF and move the charts into an appendix? CFO: Yes—provided that directors see the trade-offs immediately, we can secure sign-off tomorrow.",
+      "dialogueLines": [
+        {
+          "speaker": "Chief of Staff",
+          "text": "Should I open with a three-line BLUF and move the charts into an appendix?"
+        },
+        {
+          "speaker": "CFO",
+          "text": "Yes—provided that directors see the trade-offs immediately, we can secure sign-off tomorrow."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Your draft buries our financing recommendation on page four after the market history."
+        }
+      ],
+      "correctOrder": [
+        "CFO: Your draft buries our financing recommendation on page four after the market history.",
+        "Chief of Staff: Should I open with a three-line BLUF and move the charts into an appendix?",
+        "CFO: Yes—provided that directors see the trade-offs immediately, we can secure sign-off tomorrow."
+      ],
+      "explanation": "Diagnose the structural flaw, propose the Pyramid Principle fix, and confirm the approval upside."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s382-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 381,
+      "prompt": "[Review from Stage 381] Complete the cross-cultural warning: \"Seldom ___ blunt confrontation speed up consensus in high-context boardrooms.\"",
+      "targetSentence": "Seldom does blunt confrontation speed up consensus in high-context boardrooms.",
+      "options": [
+        "does",
+        "is",
+        "do",
+        "has"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews negative inversion from Stage 381."
+    },
+    {
+      "id": "s382-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 286,
+      "prompt": "[Review from Stage 286] Complete the value-anchored pricing frame: \"Our annual tier ___ directly to three-month onboarding savings.\"",
+      "targetSentence": "Our annual tier ties directly to three-month onboarding savings.",
+      "options": [
+        "tying",
+        "tied",
+        "ties",
+        "tie"
+      ],
+      "correctOption": "ties",
+      "explanation": "Reviews confident value-anchored pricing language from Stage 286."
+    }
+  ],
+  "contentStatus": "authored"
+}

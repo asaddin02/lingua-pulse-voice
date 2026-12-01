@@ -1,0 +1,316 @@
+{
+  "stageId": 209,
+  "stageNumber": 209,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Troubleshooting Tech Issues by Phone",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Zero & first conditionals for diagnostics",
+  "vocabTheme": "Restart, error code, router, account",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Zero & first conditionals for diagnostics",
+    "grammarSummary": "Use zero conditionals (if + present simple, present simple) for predictable system behavior, and first conditionals (if + present simple, will/would/can + verb) to explain troubleshooting steps and outcomes on a support call.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If the orange light blinks, the router loses its fiber connection.",
+      "If you restart the modem for thirty seconds, the error code will clear.",
+      "Could you tell me what message appears if you sign in again?"
+    ],
+    "indonesianNote": "Saat menelepon layanan teknis, kalimat pengandaian dengan \"if\" membantu menjelaskan sebab-akibat secara runtut. Gunakan present simple di kedua klausa untuk aturan sistem, dan \"will/would\" di klausa hasil untuk langkah perbaikan yang diharapkan.",
+    "vocab": [
+      {
+        "word": "restart",
+        "pos": "verb",
+        "ipa": "/ˌriːˈstɑːrt/",
+        "meaningEn": "To turn a device off and switch it back on",
+        "glossId": "memulai ulang",
+        "example": "Please restart the modem after unplugging the power cable."
+      },
+      {
+        "word": "error code",
+        "pos": "noun",
+        "ipa": "/ˈɛrər koʊd/",
+        "meaningEn": "A short number or label identifying a technical fault",
+        "glossId": "kode galat",
+        "example": "Write down the error code before closing the warning window."
+      },
+      {
+        "word": "router",
+        "pos": "noun",
+        "ipa": "/ˈraʊtər/",
+        "meaningEn": "A device that shares an internet connection across networks",
+        "glossId": "perute jaringan",
+        "example": "The office router stayed offline after the brief power outage."
+      },
+      {
+        "word": "account",
+        "pos": "noun",
+        "ipa": "/əˈkaʊnt/",
+        "meaningEn": "A registered user profile for accessing an online service",
+        "glossId": "akun pengguna",
+        "example": "Her cloud account locked automatically after five wrong passwords."
+      },
+      {
+        "word": "firmware",
+        "pos": "noun",
+        "ipa": "/ˈfɜːrmwɛər/",
+        "meaningEn": "Built-in software that controls how hardware operates",
+        "glossId": "perangkat tegar",
+        "example": "Updating the router firmware fixed the random Wi-Fi drops."
+      },
+      {
+        "word": "bandwidth",
+        "pos": "noun",
+        "ipa": "/ˈbændwɪdθ/",
+        "meaningEn": "The maximum amount of data a connection can carry",
+        "glossId": "lebar pita",
+        "example": "Streaming four videos at once uses most of our home bandwidth."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s209-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a diagnostic cause and effect.",
+      "targetSentence": "If the router overheats, the connection drops immediately.",
+      "wordTiles": [
+        "if",
+        "the",
+        "router",
+        "overheats",
+        "the",
+        "connection",
+        "drops",
+        "immediately",
+        "dropped",
+        "unless"
+      ],
+      "hint": "Start with \"If\" and keep both verbs in the present simple.",
+      "explanation": "Zero conditionals use present simple in both clauses for consistent technical behavior."
+    },
+    {
+      "id": "s209-ex02",
+      "type": "word_bank",
+      "prompt": "Build a first-conditional troubleshooting instruction.",
+      "targetSentence": "If you restart the router, your account will reconnect quickly.",
+      "wordTiles": [
+        "if",
+        "you",
+        "restart",
+        "the",
+        "router",
+        "your",
+        "account",
+        "will",
+        "reconnect",
+        "quickly",
+        "restarted",
+        "when"
+      ],
+      "hint": "Use \"if + present simple\" followed by \"will + base verb\".",
+      "explanation": "First conditionals predict a likely result after completing a diagnostic step."
+    },
+    {
+      "id": "s209-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask a polite diagnostic question.",
+      "targetSentence": "Could you tell me which error code appears on screen?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "which",
+        "error",
+        "code",
+        "appears",
+        "on",
+        "screen",
+        "does",
+        "appeared"
+      ],
+      "hint": "Use statement word order after \"Could you tell me\".",
+      "explanation": "Indirect questions keep normal subject-verb order after the question word."
+    },
+    {
+      "id": "s209-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the support advice: \"If you clear the browser cache, the login page ___ load normally.\"",
+      "targetSentence": "If you clear the browser cache, the login page will load normally.",
+      "options": [
+        "will",
+        "has",
+        "was",
+        "did"
+      ],
+      "correctOption": "will",
+      "explanation": "First conditionals pair \"if + present simple\" with \"will + base verb\"."
+    },
+    {
+      "id": "s209-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right verb form: \"If the cable ___ loose, the router light turns red.\"",
+      "targetSentence": "If the cable comes loose, the router light turns red.",
+      "options": [
+        "coming",
+        "came",
+        "comes",
+        "will come"
+      ],
+      "correctOption": "comes",
+      "explanation": "In a zero conditional describing a constant rule, use present simple \"comes\"."
+    },
+    {
+      "id": "s209-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the conditional verb error.",
+      "flawedSentence": "If you will restart the laptop, the update finishes faster.",
+      "targetSentence": "If you restart the laptop, the update will finish faster.",
+      "options": [
+        "If you restarted the laptop, the update will finish faster.",
+        "If you will restart the laptop, the update will finish faster.",
+        "If you restarting the laptop, the update finishes faster.",
+        "If you restart the laptop, the update will finish faster."
+      ],
+      "correctOption": "If you restart the laptop, the update will finish faster.",
+      "explanation": "Avoid putting \"will\" inside the \"if\" clause; keep \"will\" in the main result clause."
+    },
+    {
+      "id": "s209-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the technician's instruction.",
+      "targetSentence": "If that error code returns, we would need to replace your router.",
+      "hint": "Listen for \"error code\" and \"replace your router\".",
+      "explanation": "Combines a conditional check with a polite support next step."
+    },
+    {
+      "id": "s209-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this diagnostic update aloud clearly as if speaking to tech support.",
+      "targetSentence": "If I switch to mobile data, my account opens without any delay.",
+      "phoneticTip": "Pause lightly at the comma and stress \"mobile data\" and \"without\".",
+      "explanation": "Helps technicians isolate whether the fault is local Wi-Fi or the account itself."
+    },
+    {
+      "id": "s209-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika Anda memulai ulang perute, koneksi akan kembali stabil.",
+      "prompt": "Translate into English: \"Jika Anda memulai ulang perute, koneksi akan kembali stabil.\"",
+      "targetSentence": "If you restart the router, the connection will become stable again.",
+      "options": [
+        "When you turn off the account, the router becomes stable again.",
+        "If you restart the router, the connection will become stable again.",
+        "If you restarted the router, the connection becomes stable again.",
+        "Unless you restart the router, the connection will stay fast."
+      ],
+      "correctOption": "If you restart the router, the connection will become stable again.",
+      "explanation": "\"Jika Anda memulai ulang\" maps to \"If you restart\" in a first conditional."
+    },
+    {
+      "id": "s209-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Could you tell me if the firmware update finished?\"",
+      "targetSentence": "Bisakah Anda memberi tahu saya apakah pembaruan perangkat tegar sudah selesai?",
+      "options": [
+        "Apakah Anda sudah membeli perute baru minggu lalu?",
+        "Mengapa kode galat itu selalu muncul setiap pagi?",
+        "Tolong hapus akun saya sebelum pembaruan dimulai.",
+        "Bisakah Anda memberi tahu saya apakah pembaruan perangkat tegar sudah selesai?"
+      ],
+      "correctOption": "Bisakah Anda memberi tahu saya apakah pembaruan perangkat tegar sudah selesai?",
+      "explanation": "\"Could you tell me if...\" diterjemahkan secara sopan menjadi \"Bisakah Anda memberi tahu saya apakah...\"."
+    },
+    {
+      "id": "s209-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each tech support term with its Indonesian meaning.",
+      "targetSentence": "Matched four tech troubleshooting terms.",
+      "pairs": [
+        {
+          "left": "restart",
+          "right": "memulai ulang"
+        },
+        {
+          "left": "error code",
+          "right": "kode galat"
+        },
+        {
+          "left": "firmware",
+          "right": "perangkat tegar"
+        },
+        {
+          "left": "bandwidth",
+          "right": "lebar pita"
+        }
+      ],
+      "explanation": "Core vocabulary for diagnosing internet and account issues by phone."
+    },
+    {
+      "id": "s209-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this phone troubleshooting exchange into logical order.",
+      "targetSentence": "Agent: Could you tell me which light is blinking on your router? Caller: The amber internet light keeps flashing slowly. Agent: If you hold the reset button for ten seconds, it should reconnect.",
+      "dialogueLines": [
+        {
+          "speaker": "Agent",
+          "text": "If you hold the reset button for ten seconds, it should reconnect."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Could you tell me which light is blinking on your router?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "The amber internet light keeps flashing slowly."
+        }
+      ],
+      "correctOrder": [
+        "Agent: Could you tell me which light is blinking on your router?",
+        "Caller: The amber internet light keeps flashing slowly.",
+        "Agent: If you hold the reset button for ten seconds, it should reconnect."
+      ],
+      "explanation": "Start by asking for the symptom, hear the caller's observation, then give the conditional fix."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s209-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 155,
+      "prompt": "[Review from Stage 155] Complete the phone explanation: \"My parcel ___ supposed to arrive yesterday.\"",
+      "targetSentence": "My parcel was supposed to arrive yesterday.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "be"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews past expectations with singular subject \"my parcel\" + \"was\"."
+    },
+    {
+      "id": "s209-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 100,
+      "prompt": "[Review from Stage 100] Choose the grammatically correct device comparison.",
+      "flawedSentence": "This router is more faster than the older model.",
+      "targetSentence": "This router is faster than the older model.",
+      "options": [
+        "This router is fastest than the older model.",
+        "This router is more faster than the older model.",
+        "This router is faster than the older model.",
+        "This router is fast than the older model."
+      ],
+      "correctOption": "This router is faster than the older model.",
+      "explanation": "Reviews single-syllable comparatives without doubling \"more\" and \"-er\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

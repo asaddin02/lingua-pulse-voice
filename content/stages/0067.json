@@ -1,0 +1,313 @@
+{
+  "stageId": 67,
+  "stageNumber": 67,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Basic Technology & Phone Use",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Imperatives for simple instructions",
+  "vocabTheme": "Wi-Fi, password, screen, battery",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Imperatives for simple instructions",
+    "grammarSummary": "Give simple tech steps with a base verb (Tap, Open, Type, Plug in) and soften requests with \"please\" or \"Could you...\".",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Please enter the Wi-Fi password carefully.",
+      "Could you turn down the screen brightness, please?",
+      "Can I charge my phone battery here?"
+    ],
+    "indonesianNote": "Untuk instruksi ponsel atau Wi-Fi, gunakan kata kerja dasar (\"Tap\", \"Open\", \"Restart\") dan tambahkan \"please\" di awal atau akhir kalimat agar terdengar ramah.",
+    "vocab": [
+      {
+        "word": "Wi-Fi",
+        "pos": "noun",
+        "ipa": "/ˈwaɪ faɪ/",
+        "meaningEn": "Wireless internet connection for phones and laptops",
+        "glossId": "jaringan nirkabel",
+        "example": "The cafe offers free Wi-Fi for every guest."
+      },
+      {
+        "word": "password",
+        "pos": "noun",
+        "ipa": "/ˈpæswɜːrd/",
+        "meaningEn": "A secret code of letters or numbers for access",
+        "glossId": "kata sandi",
+        "example": "Type the guest password to connect your tablet."
+      },
+      {
+        "word": "screen",
+        "pos": "noun",
+        "ipa": "/skriːn/",
+        "meaningEn": "The flat glass surface that displays pictures and text",
+        "glossId": "layar",
+        "example": "Tap the green button on your phone screen."
+      },
+      {
+        "word": "battery",
+        "pos": "noun",
+        "ipa": "/ˈbætəri/",
+        "meaningEn": "The power cell that keeps a device running",
+        "glossId": "baterai",
+        "example": "My phone battery is almost empty right now."
+      },
+      {
+        "word": "charge",
+        "pos": "verb",
+        "ipa": "/tʃɑːrdʒ/",
+        "meaningEn": "To fill a device battery with electric power",
+        "glossId": "mengisi daya",
+        "example": "I need to charge my laptop before class."
+      },
+      {
+        "word": "restart",
+        "pos": "verb",
+        "ipa": "/ˌriːˈstɑːrt/",
+        "meaningEn": "To turn a device off and back on again",
+        "glossId": "memulai ulang",
+        "example": "Please restart your phone if the app freezes."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s67-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to give a polite phone instruction.",
+      "targetSentence": "Please tap the settings icon on your screen.",
+      "wordTiles": [
+        "please",
+        "tap",
+        "the",
+        "settings",
+        "icon",
+        "on",
+        "your",
+        "screen",
+        "taps",
+        "under"
+      ],
+      "hint": "Begin with \"Please tap\".",
+      "explanation": "Use \"Please + base verb\" to guide someone through a screen step."
+    },
+    {
+      "id": "s67-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite question asking for the internet code.",
+      "targetSentence": "Excuse me, could I get the guest password?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "could",
+        "i",
+        "get",
+        "the",
+        "guest",
+        "password",
+        "gets",
+        "are"
+      ],
+      "hint": "Start with \"Excuse me, could I\".",
+      "explanation": "\"Excuse me, could I get...\" is polite at cafes and hotels."
+    },
+    {
+      "id": "s67-ex03",
+      "type": "word_bank",
+      "prompt": "Put this polite charging request into the right order.",
+      "targetSentence": "Can I charge my phone battery here, please?",
+      "wordTiles": [
+        "can",
+        "i",
+        "charge",
+        "my",
+        "phone",
+        "battery",
+        "here",
+        "please",
+        "charging",
+        "she"
+      ],
+      "hint": "Start with \"Can I charge\" and end with \"please\".",
+      "explanation": "Adding \"please\" at the end keeps a \"Can I...\" request courteous."
+    },
+    {
+      "id": "s67-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the instruction: \"Please ___ your phone if the screen freezes.\"",
+      "targetSentence": "Please restart your phone if the screen freezes.",
+      "options": [
+        "restart",
+        "restarts",
+        "restarted",
+        "restarting"
+      ],
+      "correctOption": "restart",
+      "explanation": "Instructions after \"Please\" always use the base verb \"restart\"."
+    },
+    {
+      "id": "s67-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the polite request: \"___ you share the cafe password, please?\"",
+      "targetSentence": "Could you share the cafe password, please?",
+      "options": [
+        "Does",
+        "Could",
+        "Has",
+        "Is"
+      ],
+      "correctOption": "Could",
+      "explanation": "\"Could you + base verb\" politely asks someone to help you."
+    },
+    {
+      "id": "s67-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that gives a clean negative instruction.",
+      "flawedSentence": "No turn off the router right now, please.",
+      "targetSentence": "Please do not turn off the router right now.",
+      "options": [
+        "Please do not turn off the router right now.",
+        "Please doesn't turn off the router right now.",
+        "Please not turning off the router right now.",
+        "No turn off the router right now, please."
+      ],
+      "correctOption": "Please do not turn off the router right now.",
+      "explanation": "Negative imperatives use \"do not\" (or \"don't\") + base verb, never \"No + verb\"."
+    },
+    {
+      "id": "s67-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact instruction you hear.",
+      "targetSentence": "Please open the menu and choose the guest network.",
+      "hint": "Listen for \"open the menu\" and \"guest network\".",
+      "explanation": "Clear two-step imperative joined by \"and\"."
+    },
+    {
+      "id": "s67-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask politely for a charging outlet aloud.",
+      "targetSentence": "Excuse me, could I plug in my charger near that wall?",
+      "phoneticTip": "Link \"plug in\" smoothly (/plʌɡ ɪn/) and stress \"charger\".",
+      "explanation": "Polite phrasing works well in cafes, airports, and libraries."
+    },
+    {
+      "id": "s67-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bolehkah saya tahu kata sandi Wi-Fi di sini?",
+      "prompt": "Translate into English: \"Permisi, bolehkah saya tahu kata sandi Wi-Fi di sini?\"",
+      "targetSentence": "Excuse me, may I have the Wi-Fi password here?",
+      "options": [
+        "Excuse me, please buy a new Wi-Fi screen today.",
+        "Sorry, I forgot my laptop at the hotel desk.",
+        "Thank you, my phone battery is completely full now.",
+        "Excuse me, may I have the Wi-Fi password here?"
+      ],
+      "correctOption": "Excuse me, may I have the Wi-Fi password here?",
+      "explanation": "\"Permisi, bolehkah saya tahu\" = Excuse me, may I have."
+    },
+    {
+      "id": "s67-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Please charge your battery before the trip.\"",
+      "targetSentence": "Tolong isi daya bateraimu sebelum perjalanan.",
+      "options": [
+        "Baterai laptop saya rusak kemarin sore.",
+        "Kata sandi baru sudah dikirim lewat pesan.",
+        "Tolong isi daya bateraimu sebelum perjalanan.",
+        "Tolong matikan layar ponselmu saat rapat."
+      ],
+      "correctOption": "Tolong isi daya bateraimu sebelum perjalanan.",
+      "explanation": "\"Charge your battery\" = isi daya bateraimu; \"before the trip\" = sebelum perjalanan."
+    },
+    {
+      "id": "s67-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each phone and tech term with its Indonesian meaning.",
+      "targetSentence": "Matched four basic technology words.",
+      "pairs": [
+        {
+          "left": "password",
+          "right": "kata sandi"
+        },
+        {
+          "left": "screen",
+          "right": "layar"
+        },
+        {
+          "left": "battery",
+          "right": "baterai"
+        },
+        {
+          "left": "charge",
+          "right": "mengisi daya"
+        }
+      ],
+      "explanation": "Everyday phone and Wi-Fi terms."
+    },
+    {
+      "id": "s67-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this cafe Wi-Fi conversation into natural order.",
+      "targetSentence": "Guest: Excuse me, what is the Wi-Fi password? Staff: Please type coffee2026 in lowercase letters. Guest: Thank you! It works now.",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "Thank you! It works now."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Excuse me, what is the Wi-Fi password?"
+        },
+        {
+          "speaker": "Staff",
+          "text": "Please type coffee2026 in lowercase letters."
+        }
+      ],
+      "correctOrder": [
+        "Guest: Excuse me, what is the Wi-Fi password?",
+        "Staff: Please type coffee2026 in lowercase letters.",
+        "Guest: Thank you! It works now."
+      ],
+      "explanation": "Ask politely -> receive clear instruction -> thank and confirm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s67-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 66,
+      "prompt": "[Review from Stage 66] Complete: \"Would you like ___ watch a movie tonight?\"",
+      "targetSentence": "Would you like to watch a movie tonight?",
+      "options": [
+        "in",
+        "to",
+        "on",
+        "for"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews Stage 66 \"Would you like to + base verb\"."
+    },
+    {
+      "id": "s67-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Itu adalah tas saudara laki-laki Anna.",
+      "prompt": "[Review from Stage 12] Translate: \"Itu adalah tas saudara laki-laki Anna.\"",
+      "targetSentence": "That is Anna's brother's bag.",
+      "options": [
+        "That is Anna's brother's bag.",
+        "This is my sister's blue jacket.",
+        "Those are Anna's new glasses.",
+        "That is Anna brother bag."
+      ],
+      "correctOption": "That is Anna's brother's bag.",
+      "explanation": "Reviews Stage 12 possessive 's."
+    }
+  ],
+  "contentStatus": "authored"
+}

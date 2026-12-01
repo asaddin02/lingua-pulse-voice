@@ -1,0 +1,266 @@
+{
+  "stageId": 143,
+  "stageNumber": 143,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Word Stress in Media & Tech Terms",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Three-syllable stress (documentary, camera)",
+  "vocabTheme": "Video, editing, audio, creator",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Three-syllable stress (documentary, camera)",
+    "grammarSummary": "In common media and tech words, hit the stressed syllable clearly and keep unstressed syllables light: VI-de-o, E-di-ting, AU-di-o, CAM-er-a, cre-A-tor, doc-u-MEN-ta-ry.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Our cre-A-tor filmed a short VI-de-o with a compact CAM-er-a.",
+      "Clean AU-di-o matters even more than fancy E-di-ting.",
+      "We watched an inspiring doc-u-MEN-ta-ry about ocean wildlife."
+    ],
+    "indonesianNote": "Dalam kata media berbahasa Inggris, penekanan suku kata sangat menentukan kejelasan: ucapkan VI-de-o (bukan vi-DE-o), AU-di-o, CAM-er-a, dan cre-A-tor dengan suku kata tak bertekanan yang ringan.",
+    "vocab": [
+      {
+        "word": "video",
+        "pos": "noun",
+        "ipa": "/ˈvɪdioʊ/",
+        "meaningEn": "A recorded moving clip watched on a phone or computer",
+        "glossId": "video",
+        "example": "She filmed a short travel video with her handheld camera."
+      },
+      {
+        "word": "editing",
+        "pos": "noun",
+        "ipa": "/ˈɛdɪtɪŋ/",
+        "meaningEn": "Cutting, arranging, and polishing video clips or audio tracks",
+        "glossId": "penyuntingan",
+        "example": "Video editing takes less time once you organize your folders."
+      },
+      {
+        "word": "audio",
+        "pos": "noun",
+        "ipa": "/ˈɔːdioʊ/",
+        "meaningEn": "The recorded voice, music, or sound track of a clip",
+        "glossId": "suara rekaman",
+        "example": "Good audio makes viewers stay until the end of your video."
+      },
+      {
+        "word": "creator",
+        "pos": "noun",
+        "ipa": "/kriˈeɪtər/",
+        "meaningEn": "A person who produces and shares digital videos or podcasts",
+        "glossId": "kreator konten",
+        "example": "That local creator films street food tours every weekend."
+      },
+      {
+        "word": "documentary",
+        "pos": "noun",
+        "ipa": "/ˌdɑːkjəˈmɛntəri/",
+        "meaningEn": "A non-fiction film exploring real people, places, or events",
+        "glossId": "film dokumenter",
+        "example": "We streamed a nature documentary about mountain birds last night."
+      },
+      {
+        "word": "camera",
+        "pos": "noun",
+        "ipa": "/ˈkæmrə/",
+        "meaningEn": "A device used to capture photographs or moving footage",
+        "glossId": "kamera",
+        "example": "Pack an extra battery before bringing your camera outdoors."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s143-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, stressing VI-de-o and CAM-er-a on the first syllable.",
+      "targetSentence": "This very compact camera records sharp video in low light! ↘",
+      "phoneticTip": "Hit \"CAM-ra\" (two or three light syllables) and \"VI-de-o\" cleanly on syllable one.",
+      "explanation": "First-syllable stress keeps \"camera\" and \"video\" immediately clear."
+    },
+    {
+      "id": "s143-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice stressing AU-di-o and E-di-ting accurately.",
+      "targetSentence": "Clean audio sound saves three hours during video editing.",
+      "phoneticTip": "Stress \"AU-di-o\" and \"E-di-ting\" on syllable one; keep /θ/ crisp in \"three\".",
+      "explanation": "Clear stress on \"AU-di-o\" and \"E-di-ting\" sounds natural in tech conversations."
+    },
+    {
+      "id": "s143-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice second-syllable stress in cre-A-tor.",
+      "targetSentence": "They think that young creator edits every clip right on her laptop.",
+      "phoneticTip": "Stress \"cre-A-tor\" on the middle syllable /eɪ/ and vibrate /ð/ in \"They\".",
+      "explanation": "\"Creator\" takes primary stress on its second syllable, unlike \"camera\"."
+    },
+    {
+      "id": "s143-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this sentence aloud, hitting doc-u-MEN-ta-ry smoothly.",
+      "targetSentence": "We worked late to finish our short documentary before Friday.",
+      "phoneticTip": "Place main stress on \"MEN\" in \"doc-u-MEN-ta-ry\" and say \"worked\" as one syllable.",
+      "explanation": "Longer media words rely on one clear peak syllable for easy listening."
+    },
+    {
+      "id": "s143-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice clear stress while giving a production tip.",
+      "targetSentence": "Always save a backup copy before you share the final video!",
+      "phoneticTip": "Keep /v/ voiced in \"save\" and smooth /ʃ/ in \"share\".",
+      "explanation": "Clear consonant endings make technical reminders easy to catch."
+    },
+    {
+      "id": "s143-ex06",
+      "type": "speak_phrase",
+      "prompt": "Speak this question with rising pitch and accurate word stress.",
+      "targetSentence": "Did you check the microphone battery and full memory card? ↗",
+      "phoneticTip": "Stress \"MI-cro-phone\" and \"MEM-o-ry\" on their first syllables.",
+      "explanation": "Three-syllable tech nouns like \"microphone\" and \"memory\" stress syllable one."
+    },
+    {
+      "id": "s143-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/t/ vs /ɪd/ past ending).",
+      "targetSentence": "worked",
+      "options": [
+        "wanted",
+        "worked"
+      ],
+      "correctOption": "worked",
+      "minimalPair": {
+        "targetWord": "worked",
+        "contrastWord": "wanted",
+        "targetIpa": "/wɜːrkt/",
+        "contrastIpa": "/ˈwɑːntɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "\"Worked\" is one crisp syllable ending in /t/, while \"wanted\" adds /ɪd/.",
+      "explanation": "Do not add an extra syllable to \"worked\" (/wɜːrkt/)."
+    },
+    {
+      "id": "s143-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "full",
+        "fool"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Keep lips relaxed for short /ʊ/ in \"full\" versus rounded /uː/ in \"fool\".",
+      "explanation": "\"Full\" uses relaxed /ʊ/, contrasting with tense /uː/ in \"fool\"."
+    },
+    {
+      "id": "s143-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the media workflow sentence you hear.",
+      "targetSentence": "She checked the audio level and adjusted the studio light.",
+      "hint": "Listen for \"audio level\" and \"studio light\".",
+      "explanation": "Combines first-syllable stress in \"AU-di-o\" and \"STU-di-o\"."
+    },
+    {
+      "id": "s143-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the documentary note.",
+      "targetSentence": "The creator shared three editing tips on her live stream today.",
+      "hint": "Listen for \"creator\", \"editing\", and \"live stream\".",
+      "explanation": "Everyday vocabulary from online video production."
+    },
+    {
+      "id": "s143-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick conversation before filming an interview.",
+      "targetSentence": "Lucas: Is the camera battery full for our afternoon shoot? Putri: Yes, and I tested the audio sound twice already. Lucas: Awesome, let's start filming right on time!",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "Yes, and I tested the audio sound twice already."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Awesome, let's start filming right on time!"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Is the camera battery full for our afternoon shoot?"
+        }
+      ],
+      "correctOrder": [
+        "Lucas: Is the camera battery full for our afternoon shoot?",
+        "Putri: Yes, and I tested the audio sound twice already.",
+        "Lucas: Awesome, let's start filming right on time!"
+      ],
+      "explanation": "Check gear -> confirm audio test -> launch shoot."
+    },
+    {
+      "id": "s143-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this chat about editing a short travel clip.",
+      "targetSentence": "Kenji: How is the editing going for your Bali video? Dina: Almost done—I just need to balance the background audio. Kenji: Great, share the link once you upload it!",
+      "dialogueLines": [
+        {
+          "speaker": "Kenji",
+          "text": "Great, share the link once you upload it!"
+        },
+        {
+          "speaker": "Kenji",
+          "text": "How is the editing going for your Bali video?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Almost done—I just need to balance the background audio."
+        }
+      ],
+      "correctOrder": [
+        "Kenji: How is the editing going for your Bali video?",
+        "Dina: Almost done—I just need to balance the background audio.",
+        "Kenji: Great, share the link once you upload it!"
+      ],
+      "explanation": "Ask progress -> give final editing step -> ask to share link."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s143-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 142,
+      "prompt": "[Review from Stage 142] Complete the upload schedule: \"Our video creator ___ posts new tutorials on Fridays.\"",
+      "targetSentence": "Our video creator usually posts new tutorials on Fridays.",
+      "options": [
+        "every",
+        "twice",
+        "once",
+        "usually"
+      ],
+      "correctOption": "usually",
+      "explanation": "Reviews placing frequency adverbs before the main verb."
+    },
+    {
+      "id": "s143-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 139,
+      "prompt": "[Review from Stage 139] Complete the phrasal verb: \"Please turn ___ the studio light before recording.\"",
+      "targetSentence": "Please turn on the studio light before recording.",
+      "options": [
+        "on",
+        "for",
+        "up",
+        "away"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews \"turn on\" for switching on lights or equipment."
+    }
+  ],
+  "contentStatus": "authored"
+}

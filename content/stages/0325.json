@@ -1,0 +1,198 @@
+{
+  "stageId": 325,
+  "stageNumber": 325,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Vendor Evaluation & Security Review Call",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Probing questions & compliance terms",
+  "vocabTheme": "SOC2, encryption, SLA, pricing",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Probing questions & compliance terms",
+    "grammarSummary": "During vendor security reviews, probe beyond marketing slides using hedged diligence questions, cleft emphasis on non-negotiable compliance controls, and past modals to test incident history.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most to our infosec team is verifying end-to-end encryption at rest and in transit.",
+      "Despite holding a SOC2 Type I badge, your team might want to share the Type II audit timeline before contract signature.",
+      "Could you walk us through how an unauthorized token could have been revoked during last year's outage?"
+    ],
+    "indonesianNote": "Saat mengevaluasi vendor perangkat lunak, ajukan pertanyaan mendalam secara profesional dan terukur. Gunakan \"What matters most to our compliance team is...\" atau \"We might want to review...\" untuk menguji klaim keamanan seperti SOC2, enkripsi, dan SLA.",
+    "vocab": [
+      {
+        "word": "encryption",
+        "pos": "noun",
+        "ipa": "/ɪnˈkrɪpʃən/",
+        "meaningEn": "Encoding sensitive data so unauthorized parties cannot read it",
+        "glossId": "enkripsi data",
+        "example": "All customer backups require AES-256 encryption before leaving our region."
+      },
+      {
+        "word": "compliance",
+        "pos": "noun",
+        "ipa": "/kəmˈplaɪəns/",
+        "meaningEn": "Adherence to regulatory, legal, and industry security standards",
+        "glossId": "kepatuhan standar",
+        "example": "Annual SOC2 compliance audits are mandatory for enterprise vendors."
+      },
+      {
+        "word": "uptime",
+        "pos": "noun",
+        "ipa": "/ˈʌptaɪm/",
+        "meaningEn": "The percentage of time a service stays reliably operational",
+        "glossId": "waktu aktif layanan",
+        "example": "Our procurement policy requires a 99.95 percent uptime SLA."
+      },
+      {
+        "word": "remediation",
+        "pos": "noun",
+        "ipa": "/rɪˌmiːdiˈeɪʃən/",
+        "meaningEn": "Corrective action taken to fix a discovered security flaw",
+        "glossId": "perbaikan kerentanan",
+        "example": "The vendor committed to forty-eight-hour remediation for critical findings."
+      },
+      {
+        "word": "indemnity",
+        "pos": "noun",
+        "ipa": "/ɪnˈdɛmnəti/",
+        "meaningEn": "Contractual financial protection against third-party claims or breaches",
+        "glossId": "jaminan ganti rugi",
+        "example": "Legal requested stronger data-breach indemnity before approving the order."
+      },
+      {
+        "word": "subprocessor",
+        "pos": "noun",
+        "ipa": "/ˌsʌbˈprɑːsɛsər/",
+        "meaningEn": "A third-party service a vendor uses to process client data",
+        "glossId": "pemroses data pihak ketiga",
+        "example": "Please share your current subprocessor list and notification policy."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s325-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are leading a vendor security evaluation call with an enterprise analytics provider. Their sales engineer claims they are \"fully SOC2 compliant\" without specifying Type I or Type II.",
+      "npcLine": "Rest assured, we passed our SOC2 review earlier this year, so security won't hold up procurement.",
+      "prompt": "Probe politely for the exact audit scope while centering your compliance priority.",
+      "targetSentence": "What matters most to our security team is confirming whether that report covers SOC2 Type II controls.",
+      "options": [
+        "Since you passed your SOC2 review earlier this year, we can treat compliance as cleared and move straight to pricing.",
+        "Before we move forward, our security team needs full administrative access to your production logs to verify SOC2.",
+        "What matters most to our security team is confirming whether that report covers SOC2 Type II controls.",
+        "What mattering most to our security team is confirming whether that report covers SOC2 Type II controls."
+      ],
+      "correctOption": "What matters most to our security team is confirming whether that report covers SOC2 Type II controls.",
+      "explanation": "A what-cleft states the non-negotiable compliance requirement calmly and precisely."
+    },
+    {
+      "id": "s325-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The vendor confirms they encrypt data in transit, but their architecture diagram leaves customer-managed encryption keys vague.",
+      "npcLine": "All traffic runs over TLS 1.3, and our cloud provider handles storage encryption automatically.",
+      "prompt": "Use hedged diligence framing to request concrete key-rotation and subprocessor details.",
+      "targetSentence": "We might want to review your key-rotation schedule and full subprocessor list before moving to legal.",
+      "options": [
+        "We might want to review your key-rotation schedule and full subprocessor list before moving to legal.",
+        "Because TLS 1.3 and cloud-managed storage cover our baseline requirements, legal can review subprocessors post-signature.",
+        "We might wanting to inspect your key-rotation schedule and subprocessor list after legal finishes redlining.",
+        "Your architecture diagram omits critical encryption details, which raises serious doubts about your subprocessor controls."
+      ],
+      "correctOption": "We might want to review your key-rotation schedule and full subprocessor list before moving to legal.",
+      "explanation": "\"We might want to review...\" signals thorough procurement discipline without sounding adversarial."
+    },
+    {
+      "id": "s325-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You notice a four-hour outage on the vendor's public status page from six months ago and ask how their SLA handled it.",
+      "npcLine": "That spring outage affected only a small EU cluster, and we restored dashboards within four hours.",
+      "prompt": "Probe the past incident's root cause and SLA credits objectively.",
+      "targetSentence": "Despite restoring dashboards quickly, a four-hour gap must have triggered SLA credits—how did remediation prevent repeats?",
+      "options": [
+        "Since the outage was confined to a small EU cluster and resolved in four hours, we do not need to revisit SLA credits.",
+        "That spring outage must having triggered SLA credits—could you share whether affected EU accounts requested a post-mortem?",
+        "Despite restoring dashboards quickly, a four-hour gap must have triggered SLA credits—how did remediation prevent repeats?",
+        "Despite restored dashboards in four hours, that outage must have raised serious questions about your failover design."
+      ],
+      "correctOption": "Despite restoring dashboards quickly, a four-hour gap must have triggered SLA credits—how did remediation prevent repeats?",
+      "explanation": "Pairing \"Despite + -ing\" with \"must have triggered\" acknowledges the recovery while pressing for systemic remediation."
+    },
+    {
+      "id": "s325-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The account executive presents annual pricing that bundles an add-on compliance tier at a thirty-percent premium.",
+      "npcLine": "Audit logs and SSO are part of our Enterprise Shield tier, which adds thirty percent to the base seat rate.",
+      "prompt": "Push back constructively on pricing structure while keeping the negotiation open.",
+      "targetSentence": "In spite of liking your core platform, bundling basic SSO at thirty percent could have our CFO pause approval.",
+      "options": [
+        "Charging a thirty-percent premium for standard SSO is out of line with market norms, so we cannot proceed on these terms.",
+        "In spite of liking your core platform, bundling basic SSO at thirty percent could have our CFO pause approval.",
+        "Our security team treats SSO as mandatory, so we will likely absorb the thirty-percent add-on to keep our timeline moving.",
+        "In spite of like your core platform, bundling basic SSO at thirty percent could delay our CFO's final budget sign-off."
+      ],
+      "correctOption": "In spite of liking your core platform, bundling basic SSO at thirty percent could have our CFO pause approval.",
+      "explanation": "Acknowledging product value with \"In spite of + -ing\" before flagging CFO sensitivity gives you clean negotiating leverage."
+    },
+    {
+      "id": "s325-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your legal counsel asks whether the vendor's standard template covers breach notification windows clearly.",
+      "npcLine": "Our standard MSA commits to notifying affected customers promptly once a breach is confirmed.",
+      "prompt": "Ask for a firm, measurable SLA window using a polite preference structure.",
+      "targetSentence": "We'd rather you specified a seventy-two-hour notification cap in the MSA rather than leaving \"promptly\" open-ended.",
+      "options": [
+        "Leaving the breach window worded as 'promptly' suggests your security team is hesitant to commit to formal SLA timelines.",
+        "We'd rather you specifying a seventy-two-hour notification cap in the MSA rather than leaving the timing open-ended.",
+        "Using 'promptly' aligns with standard commercial templates, so our legal counsel should be comfortable keeping that wording.",
+        "We'd rather you specified a seventy-two-hour notification cap in the MSA rather than leaving \"promptly\" open-ended."
+      ],
+      "correctOption": "We'd rather you specified a seventy-two-hour notification cap in the MSA rather than leaving \"promptly\" open-ended.",
+      "explanation": "\"We'd rather you + past simple\" is a sharp, diplomatic way to tighten vague contractual terms."
+    },
+    {
+      "id": "s325-turn06",
+      "type": "speak_phrase",
+      "prompt": "Wrap up the vendor call aloud by summarizing the exact documents needed for sign-off.",
+      "targetSentence": "What matters most before final sign-off is receiving your SOC2 Type II bridge letter, updated SLA terms, and revised enterprise quote.",
+      "phoneticTip": "Use rising intonation on \"bridge letter\" and \"SLA terms\", then drop firmly on \"enterprise quote\".",
+      "explanation": "A crisp three-item wrap-up confirms accountability and keeps procurement moving."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s325-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 324,
+      "prompt": "[Review from Stage 324] Complete the inverted conditional: \"___ we automated backup checks earlier, we would have caught the drift immediately.\"",
+      "targetSentence": "Had we automated backup checks earlier, we would have caught the drift immediately.",
+      "options": [
+        "Had",
+        "Would",
+        "Have",
+        "Did"
+      ],
+      "correctOption": "Had",
+      "explanation": "Inverted third conditional begins with \"Had + subject + past participle\"."
+    },
+    {
+      "id": "s325-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 282,
+      "prompt": "[Review from Stage 282] Pick the best open-ended discovery opener for a vendor technical review.",
+      "targetSentence": "Walk me through how your platform isolates tenant data during batch exports.",
+      "options": [
+        "Can we skip security and look at your logo colors?",
+        "Is your platform secure? Just say yes or no quickly.",
+        "Walk me through how your platform isolates tenant data during batch exports.",
+        "Do you use computers to store our files?"
+      ],
+      "correctOption": "Walk me through how your platform isolates tenant data during batch exports.",
+      "explanation": "\"Walk me through...\" elicits concrete architectural detail instead of surface-level yes/no answers."
+    }
+  ],
+  "contentStatus": "authored"
+}

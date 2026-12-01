@@ -1,0 +1,315 @@
+{
+  "stageId": 244,
+  "stageNumber": 244,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Writing & Speaking Concisely",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Eliminating filler & redundant phrases",
+  "vocabTheme": "Clear summaries & updates",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Eliminating filler & redundant phrases",
+    "grammarSummary": "Replace wordy padding like \"due to the fact that\" or \"at this point in time\" with crisp single-word connectors (\"because\", \"now\") so your emails and status updates land clearly.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If we trimmed wordy intros, teammates would read every weekly update in thirty seconds.",
+      "Instead of saying \"in order to save time\", simply say \"to save time\".",
+      "Could you tell me which redundant section we should cut from the memo?"
+    ],
+    "indonesianNote": "Komunikasi profesional yang kuat tidak harus panjang. Pangkas frasa bertele-tele seperti \"due to the fact that\" menjadi \"because\" atau \"at this point in time\" menjadi \"now\" agar pesan langsung dipahami.",
+    "vocab": [
+      {
+        "word": "concise",
+        "pos": "adjective",
+        "ipa": "/kənˈsaɪs/",
+        "meaningEn": "Giving complete information clearly in very few words",
+        "glossId": "ringkas dan jelas",
+        "example": "A concise status email respects everyone's busy morning."
+      },
+      {
+        "word": "redundant",
+        "pos": "adjective",
+        "ipa": "/rɪˈdʌndənt/",
+        "meaningEn": "Repeating information that has already been stated",
+        "glossId": "berulang dan berlebihan",
+        "example": "Cut redundant phrases like \"advance planning\" or \"free gift\"."
+      },
+      {
+        "word": "filler",
+        "pos": "noun",
+        "ipa": "/ˈfɪlər/",
+        "meaningEn": "Empty words that add length without adding real meaning",
+        "glossId": "kata pengisi kosong",
+        "example": "Removing verbal filler makes your updates sound twice as confident."
+      },
+      {
+        "word": "trim",
+        "pos": "verb",
+        "ipa": "/trɪm/",
+        "meaningEn": "To shorten a text by cutting unnecessary words",
+        "glossId": "memangkas kata",
+        "example": "Let's trim this report down to one clean page."
+      },
+      {
+        "word": "clarity",
+        "pos": "noun",
+        "ipa": "/ˈklærəti/",
+        "meaningEn": "The quality of being easy to read and understand",
+        "glossId": "kejelasan pesan",
+        "example": "Short active sentences bring immediate clarity to project notes."
+      },
+      {
+        "word": "actionable",
+        "pos": "adjective",
+        "ipa": "/ˈækʃənəbəl/",
+        "meaningEn": "Clear enough for someone to act on right away",
+        "glossId": "siap ditindaklanjuti",
+        "example": "End every meeting summary with two actionable next steps."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s244-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to show the benefit of concise writing.",
+      "targetSentence": "If we cut filler, our updates would read faster.",
+      "wordTiles": [
+        "if",
+        "we",
+        "cut",
+        "filler",
+        "our",
+        "updates",
+        "would",
+        "read",
+        "faster",
+        "cutting",
+        "will"
+      ],
+      "hint": "Notice \"cut\" is the past simple form here.",
+      "explanation": "Second conditional highlights the immediate payoff of trimming wordiness."
+    },
+    {
+      "id": "s244-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request asking which lines to shorten.",
+      "targetSentence": "Could you tell me which paragraph needs trimming first?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "which",
+        "paragraph",
+        "needs",
+        "trimming",
+        "first",
+        "does",
+        "trim"
+      ],
+      "hint": "Use \"needs + -ing\" for passive editing meaning.",
+      "explanation": "\"Which paragraph needs trimming\" is concise and idiomatic."
+    },
+    {
+      "id": "s244-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to contrast old wordy habits with concise updates.",
+      "targetSentence": "I used to write long memos before learning clarity.",
+      "wordTiles": [
+        "i",
+        "used",
+        "to",
+        "write",
+        "long",
+        "memos",
+        "before",
+        "learning",
+        "clarity",
+        "writing",
+        "wrote"
+      ],
+      "hint": "Pair \"used to write\" with \"before learning clarity\".",
+      "explanation": "Concise phrasing trims extra clauses while keeping full meaning."
+    },
+    {
+      "id": "s244-ex04",
+      "type": "fill_blank",
+      "prompt": "Replace the wordy phrase \"due to the fact that\": \"We postponed launch ___ two bugs remained.\"",
+      "targetSentence": "We postponed launch because two bugs remained.",
+      "options": [
+        "in order that",
+        "due to the fact",
+        "despite of",
+        "because"
+      ],
+      "correctOption": "because",
+      "explanation": "One word (\"because\") replaces the five-word filler \"due to the fact that\"."
+    },
+    {
+      "id": "s244-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional edit: \"If you replaced passive filler with active verbs, this summary ___ shine.\"",
+      "targetSentence": "If you replaced passive filler with active verbs, this summary would shine.",
+      "options": [
+        "was",
+        "would",
+        "has",
+        "will"
+      ],
+      "correctOption": "would",
+      "explanation": "Match past simple \"replaced\" with \"would shine\"."
+    },
+    {
+      "id": "s244-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the cleanest, non-redundant revision of this wordy sentence.",
+      "flawedSentence": "At this point in time, we need to collaborate together to fix the final end result.",
+      "targetSentence": "Now we need to collaborate to fix the final result.",
+      "options": [
+        "At this point in time, we collaborate together on the end result.",
+        "Currently at this time, we fix the final end result together.",
+        "Now we need to collaborate to fix the final result.",
+        "Now we need to collaborating together to fix the final end result."
+      ],
+      "correctOption": "Now we need to collaborate to fix the final result.",
+      "explanation": "\"Collaborate\" already means \"together\", \"final\" already means \"end\", and \"Now\" replaces \"At this point in time\"."
+    },
+    {
+      "id": "s244-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the crisp, concise status update.",
+      "targetSentence": "The patch is live, and response times dropped thirty percent.",
+      "hint": "Short, direct update with zero filler words.",
+      "explanation": "Leading with the result makes status updates immediately actionable."
+    },
+    {
+      "id": "s244-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise standup update aloud with crisp pacing.",
+      "targetSentence": "If we cut redundant slides, our briefing would take five minutes and stay memorable.",
+      "phoneticTip": "Stress \"cut\", \"redundant\", \"five minutes\", and \"memorable\".",
+      "explanation": "Tight phrasing lets listeners catch your core point on the first listen."
+    },
+    {
+      "id": "s244-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ringkasan yang singkat dan jelas membantu tim mengambil keputusan lebih cepat.",
+      "prompt": "Translate into English: \"Ringkasan yang singkat dan jelas membantu tim mengambil keputusan lebih cepat.\"",
+      "targetSentence": "A concise summary helps the team make decisions faster.",
+      "options": [
+        "Long filler summaries help teams read slower each week.",
+        "A redundant report forces the team to delay every decision.",
+        "Concise summaries stop teams from sharing clear updates.",
+        "A concise summary helps the team make decisions faster."
+      ],
+      "correctOption": "A concise summary helps the team make decisions faster.",
+      "explanation": "\"Singkat dan jelas\" maps cleanly to \"concise\"."
+    },
+    {
+      "id": "s244-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Please trim any redundant details so the update stays actionable.\"",
+      "targetSentence": "Tolong pangkas detail yang berulang agar pembaruan ini tetap siap ditindaklanjuti.",
+      "options": [
+        "Tolong pangkas detail yang berulang agar pembaruan ini tetap siap ditindaklanjuti.",
+        "Jangan mengubah satu kata pun dalam ringkasan mingguan tersebut.",
+        "Detail yang ringkas membuat laporan ini sulit dipahami tim.",
+        "Tolong tambahkan lebih banyak detail panjang ke dalam pembaruan ini."
+      ],
+      "correctOption": "Tolong pangkas detail yang berulang agar pembaruan ini tetap siap ditindaklanjuti.",
+      "explanation": "\"Trim\" = pangkas; \"actionable\" = siap ditindaklanjuti."
+    },
+    {
+      "id": "s244-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each concise-communication word with its Indonesian meaning.",
+      "targetSentence": "Matched four concise-communication terms.",
+      "pairs": [
+        {
+          "left": "concise",
+          "right": "ringkas dan jelas"
+        },
+        {
+          "left": "redundant",
+          "right": "berulang dan berlebihan"
+        },
+        {
+          "left": "trim",
+          "right": "memangkas kata"
+        },
+        {
+          "left": "actionable",
+          "right": "siap ditindaklanjuti"
+        }
+      ],
+      "explanation": "Core vocabulary for editing emails, memos, and verbal updates."
+    },
+    {
+      "id": "s244-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick email-editing conversation.",
+      "targetSentence": "Lia: Could you check whether my client update feels too long? Evan: It has great facts, though cutting the first paragraph would double its clarity. Lia: Good catch—I will lead with the delivery date right at the top.",
+      "dialogueLines": [
+        {
+          "speaker": "Lia",
+          "text": "Good catch—I will lead with the delivery date right at the top."
+        },
+        {
+          "speaker": "Lia",
+          "text": "Could you check whether my client update feels too long?"
+        },
+        {
+          "speaker": "Evan",
+          "text": "It has great facts, though cutting the first paragraph would double its clarity."
+        }
+      ],
+      "correctOrder": [
+        "Lia: Could you check whether my client update feels too long?",
+        "Evan: It has great facts, though cutting the first paragraph would double its clarity.",
+        "Lia: Good catch—I will lead with the delivery date right at the top."
+      ],
+      "explanation": "Ask for conciseness check -> suggest cutting throat-clearing -> lead with key detail."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s244-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 237,
+      "prompt": "[Review from Stage 237] Complete: \"Could you ___ which budget quarter you mean?\"",
+      "targetSentence": "Could you clarify which budget quarter you mean?",
+      "options": [
+        "clarify",
+        "roast",
+        "trim",
+        "oversleep"
+      ],
+      "correctOption": "clarify",
+      "explanation": "Reviews Stage 237 clarification verbs."
+    },
+    {
+      "id": "s244-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 232,
+      "prompt": "[Review from Stage 232] Choose the correct present simple passive sentence.",
+      "flawedSentence": "Every weekly summary are reviewed before Friday noon.",
+      "targetSentence": "Every weekly summary is reviewed before Friday noon.",
+      "options": [
+        "Every weekly summary is reviewing before Friday noon.",
+        "Every weekly summary be reviewed before Friday noon.",
+        "Every weekly summary is reviewed before Friday noon.",
+        "Every weekly summary are review before Friday noon."
+      ],
+      "correctOption": "Every weekly summary is reviewed before Friday noon.",
+      "explanation": "Reviews Stage 232 singular passive agreement (\"Every ... is reviewed\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

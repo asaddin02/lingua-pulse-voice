@@ -1,0 +1,272 @@
+{
+  "stageId": 188,
+  "stageNumber": 188,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Connected Speech: Linking & Elision",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Dropping /t/ and /d/ in fast clusters",
+  "vocabTheme": "Next day, last week, kind of",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Dropping /t/ and /d/ in fast clusters",
+    "grammarSummary": "In natural spoken English, final /t/ and /d/ between two consonants often soften or disappear (elision), while final consonants link smoothly into a following vowel sound.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "The next day sounded much calmer than last week.",
+      "I kind of think they left early on Friday.",
+      "We worked right through lunch to finish the load."
+    ],
+    "indonesianNote": "Penutur asli sering melesapkan bunyi /t/ atau /d/ di tengah gugus konsonan seperti \"next day\" (terdengar \"nex day\") dan \"last week\" (terdengar \"las week\") agar ritme bicara mengalir lancar tanpa tersendat.",
+    "vocab": [
+      {
+        "word": "elision",
+        "pos": "noun",
+        "ipa": "/ɪˈlɪʒən/",
+        "meaningEn": "Dropping a sound in fast natural speech",
+        "glossId": "pelesapan bunyi",
+        "example": "Elision makes phrases like \"next day\" sound smooth."
+      },
+      {
+        "word": "linking",
+        "pos": "noun",
+        "ipa": "/ˈlɪŋkɪŋ/",
+        "meaningEn": "Connecting the end of one word to the next",
+        "glossId": "penyambungan bunyi",
+        "example": "Good linking helps your spoken rhythm sound natural."
+      },
+      {
+        "word": "cluster",
+        "pos": "noun",
+        "ipa": "/ˈklʌstər/",
+        "meaningEn": "Two or more consonant sounds spoken together",
+        "glossId": "gugus konsonan",
+        "example": "Drop the middle /t/ inside a heavy consonant cluster."
+      },
+      {
+        "word": "rhythm",
+        "pos": "noun",
+        "ipa": "/ˈrɪðəm/",
+        "meaningEn": "The regular flow of stressed and unstressed syllables",
+        "glossId": "irama bicara",
+        "example": "Practice reading aloud to build steady English rhythm."
+      },
+      {
+        "word": "syllable",
+        "pos": "noun",
+        "ipa": "/ˈsɪləbəl/",
+        "meaningEn": "A single beat or vowel unit in a word",
+        "glossId": "suku kata",
+        "example": "Keep unstressed syllables quick and relaxed."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The natural rise and fall of spoken sentences",
+        "glossId": "intonasi kalimat",
+        "example": "Her calm cadence made the instructions easy to follow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s188-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, letting the /t/ in \"next\" blend smoothly into \"day\".",
+      "targetSentence": "The next day they took the early train back.",
+      "phoneticTip": "Say \"nex-day\" smoothly without pausing between words.",
+      "explanation": "When /t/ sits between /s/ and /d/, natural speech drops the /t/ for smooth rhythm."
+    },
+    {
+      "id": "s188-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice elision in \"last week\" with relaxed pacing.",
+      "targetSentence": "Last week we worked late to save the schedule.",
+      "phoneticTip": "Soften /t/ in \"last week\" (\"las-week\") and keep \"worked\" crisp with /t/.",
+      "explanation": "Eliding /t/ in \"last week\" prevents a choppy stop before /w/."
+    },
+    {
+      "id": "s188-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say \"kind of\" smoothly as one connected phrase.",
+      "targetSentence": "I kind of think this light rhythm sounds right.",
+      "phoneticTip": "Reduce \"kind of\" to /ˈkaɪndə/ or /ˈkaɪnə/ while stressing \"think\" and \"right\".",
+      "explanation": "Reducing function words like \"of\" preserves natural stress-timed rhythm."
+    },
+    {
+      "id": "s188-ex04",
+      "type": "speak_phrase",
+      "prompt": "Link the final consonant into the following vowel smoothly.",
+      "targetSentence": "Leave it on the right side of the desk.",
+      "phoneticTip": "Connect \"leave-it-on\" as a single flowing group with clear /v/.",
+      "explanation": "Consonant-to-vowel linking avoids awkward glottal stops between short words."
+    },
+    {
+      "id": "s188-ex05",
+      "type": "speak_phrase",
+      "prompt": "Drop the middle /d/ in \"old friend\" while keeping the sentence clear.",
+      "targetSentence": "My old friend sent three very helpful sound clips.",
+      "phoneticTip": "Blend \"old friend\" as \"ol-friend\" and keep voiceless /θ/ in \"three\".",
+      "explanation": "Dropping /d/ between /l/ and /f/ keeps fast consonant clusters comfortable."
+    },
+    {
+      "id": "s188-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this sentence aloud, focusing on smooth syllable rhythm.",
+      "targetSentence": "Most people wanted a full share of the credit.",
+      "phoneticTip": "Soften /t/ in \"most people\" (\"mos-people\") and pronounce \"wanted\" with two clear syllables.",
+      "explanation": "Natural elision on \"most people\" pairs well with clear -ed pronunciation on \"wanted\"."
+    },
+    {
+      "id": "s188-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/θ/ vs /s/).",
+      "targetSentence": "think",
+      "options": [
+        "sink",
+        "think"
+      ],
+      "correctOption": "think",
+      "minimalPair": {
+        "targetWord": "think",
+        "contrastWord": "sink",
+        "targetIpa": "/θɪŋk/",
+        "contrastIpa": "/sɪŋk/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your front teeth for /θ/.",
+      "explanation": "\"Think\" starts with voiceless /θ/, while \"sink\" starts with /s/."
+    },
+    {
+      "id": "s188-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ð/ vs /d/).",
+      "targetSentence": "they",
+      "options": [
+        "they",
+        "day"
+      ],
+      "correctOption": "they",
+      "minimalPair": {
+        "targetWord": "they",
+        "contrastWord": "day",
+        "targetIpa": "/ðeɪ/",
+        "contrastIpa": "/deɪ/",
+        "phonemeContrast": "/ð/ vs /d, z/"
+      },
+      "phoneticTip": "Let air pass continuously with voice for /ð/ in \"they\".",
+      "explanation": "\"They\" uses voiced dental /ð/, whereas \"day\" starts with a stop /d/."
+    },
+    {
+      "id": "s188-ex09",
+      "type": "listen_type",
+      "prompt": "Listen to the connected speech and type every word.",
+      "targetSentence": "She left the best seat near the front row.",
+      "hint": "Notice how \"best seat\" links smoothly in fast speech.",
+      "explanation": "Even when /t/ is elided in speech, you still spell \"best\" in full."
+    },
+    {
+      "id": "s188-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "We found a very quiet road near the bay.",
+      "hint": "Listen for \"found a\" linking smoothly together.",
+      "explanation": "Final /d/ links into \"a\" so it sounds like \"foun-da\"."
+    },
+    {
+      "id": "s188-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this pronunciation coaching dialogue in order.",
+      "targetSentence": "Coach: Try saying last week without pausing on the t. Learner: Last week I worked on my speaking rhythm. Coach: Much smoother, that linked really cleanly!",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Much smoother, that linked really cleanly!"
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try saying last week without pausing on the t."
+        },
+        {
+          "speaker": "Learner",
+          "text": "Last week I worked on my speaking rhythm."
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try saying last week without pausing on the t.",
+        "Learner: Last week I worked on my speaking rhythm.",
+        "Coach: Much smoother, that linked really cleanly!"
+      ],
+      "explanation": "Coaching tip -> learner attempt -> positive feedback."
+    },
+    {
+      "id": "s188-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick office chat into natural order.",
+      "targetSentence": "Dina: Did you hear back from them the next day? Tariq: Yes, they sent a short note right before noon. Dina: Awesome, I kind of expected a longer wait.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "Awesome, I kind of expected a longer wait."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Yes, they sent a short note right before noon."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Did you hear back from them the next day?"
+        }
+      ],
+      "correctOrder": [
+        "Dina: Did you hear back from them the next day?",
+        "Tariq: Yes, they sent a short note right before noon.",
+        "Dina: Awesome, I kind of expected a longer wait."
+      ],
+      "explanation": "Question about timing -> quick confirmation -> relieved reaction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s188-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 187,
+      "prompt": "[Review from Stage 187] Complete: \"We ___ been practicing connected speech all week.\"",
+      "targetSentence": "We have been practicing connected speech all week.",
+      "options": [
+        "were",
+        "are",
+        "have",
+        "has"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews present perfect continuous with plural subject \"We\"."
+    },
+    {
+      "id": "s188-rev2",
+      "type": "minimal_pair_listening",
+      "isReview": true,
+      "reviewFromStage": 153,
+      "prompt": "[Review from Stage 153] Choose the vowel sound you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "bad",
+      "options": [
+        "bad",
+        "bed"
+      ],
+      "correctOption": "bad",
+      "minimalPair": {
+        "targetWord": "bad",
+        "contrastWord": "bed",
+        "targetIpa": "/bæd/",
+        "contrastIpa": "/bɛd/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Drop your jaw wider for /æ/ in \"bad\".",
+      "explanation": "Reviews Stage 153 open /æ/ versus mid /ɛ/."
+    }
+  ],
+  "contentStatus": "authored"
+}

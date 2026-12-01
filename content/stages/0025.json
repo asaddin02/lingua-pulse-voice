@@ -1,0 +1,198 @@
+{
+  "stageId": 25,
+  "stageNumber": 25,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Scheduling a Coffee Catch-Up",
+  "focusTag": "prepositions_time",
+  "grammarFocus": "Prepositions of time (at, on, in)",
+  "vocabTheme": "Times, days, afternoon, evening",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Prepositions of time (at, on, in)",
+    "grammarSummary": "When setting up a meetup, use \"at\" for exact clock times (at 4:30), \"on\" for days and dates (on Friday), and \"in\" for parts of the day or months (in the afternoon).",
+    "grammarFormula": "at + clock time | on + day/date | in + month/season/morning/afternoon",
+    "grammarExamples": [
+      "Are you free in the afternoon on Friday?",
+      "Let's meet at four o'clock near the bookstore.",
+      "I am usually busy in the morning, but free at noon."
+    ],
+    "indonesianNote": "Ingat rumus mudah AT–ON–IN: \"at\" untuk jam tepat (at 3 p.m., at noon), \"on\" untuk hari/tanggal (on Saturday), dan \"in\" untuk bagian hari atau bulan (in the afternoon, in May). Pengecualian penting: gunakan \"at night\".",
+    "vocab": [
+      {
+        "word": "afternoon",
+        "pos": "noun",
+        "ipa": "/ˌæftərˈnuːn/",
+        "meaningEn": "The time of day between noon and evening",
+        "glossId": "sore hari",
+        "example": "Let's grab coffee in the afternoon."
+      },
+      {
+        "word": "evening",
+        "pos": "noun",
+        "ipa": "/ˈiːvnɪŋ/",
+        "meaningEn": "The early part of night after sunset",
+        "glossId": "malam hari",
+        "example": "She finishes her classes in the evening."
+      },
+      {
+        "word": "free",
+        "pos": "adjective",
+        "ipa": "/friː/",
+        "meaningEn": "Not busy and available to meet",
+        "glossId": "luang",
+        "example": "Are you free on Thursday after lunch?"
+      },
+      {
+        "word": "catch up",
+        "pos": "verb",
+        "ipa": "/kætʃ ʌp/",
+        "meaningEn": "To meet a friend and share recent news",
+        "glossId": "bertemu dan mengobrol",
+        "example": "It is great to catch up over iced coffee."
+      },
+      {
+        "word": "busy",
+        "pos": "adjective",
+        "ipa": "/ˈbɪzi/",
+        "meaningEn": "Having many tasks and little spare time",
+        "glossId": "sibuk",
+        "example": "I am busy at nine, so let's meet later."
+      },
+      {
+        "word": "cafe",
+        "pos": "noun",
+        "ipa": "/kæˈfeɪ/",
+        "meaningEn": "A small shop serving coffee, tea, and snacks",
+        "glossId": "kafe",
+        "example": "That corner cafe gets lively in the afternoon."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s25-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You run into your friend Clara after class and want to plan a coffee catch-up this week.",
+      "npcLine": "Hey! It has been ages. When are you free for coffee this week?",
+      "prompt": "Suggest a specific day and part of the day using the right prepositions.",
+      "targetSentence": "I'm free on Thursday in the afternoon.",
+      "options": [
+        "I'm free in Thursday at the afternoon.",
+        "I'm free on Thursday on the afternoon.",
+        "I'm free on Thursday in the afternoon.",
+        "I'm free at Thursday on the afternoon."
+      ],
+      "correctOption": "I'm free on Thursday in the afternoon.",
+      "explanation": "Use \"on\" before days (on Thursday) and \"in\" before parts of the day (in the afternoon)."
+    },
+    {
+      "id": "s25-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Clara checks her calendar and says Thursday afternoon is a bit tight.",
+      "npcLine": "Hmm, I have a meeting on Thursday at three. What about Friday?",
+      "prompt": "Reply that you are busy in the morning, but free at noon.",
+      "targetSentence": "I'm busy in the morning, but I'm free at noon.",
+      "options": [
+        "I'm free in the morning, but I'm busy at noon.",
+        "I'm busy at the morning, but I'm free on noon.",
+        "I'm busy on the morning, but I'm free in noon.",
+        "I'm busy in the morning, but I'm free at noon."
+      ],
+      "correctOption": "I'm busy in the morning, but I'm free at noon.",
+      "explanation": "Pair \"in the morning\" with \"at noon\"."
+    },
+    {
+      "id": "s25-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Clara prefers meeting a little later on Friday so you do not have to rush.",
+      "npcLine": "Noon is a little rushed for me. Could we meet on Friday evening instead?",
+      "prompt": "Accept warmly and propose an exact clock time.",
+      "targetSentence": "Friday works! How about at six in the evening?",
+      "options": [
+        "Friday works! How about at six in the evening?",
+        "Friday works! How about at six on the evening?",
+        "Friday works! How about in six on the evening?",
+        "Friday works! How about on six at the evening?"
+      ],
+      "correctOption": "Friday works! How about at six in the evening?",
+      "explanation": "Use \"at\" for exact times (at six) and \"in\" for \"in the evening\"."
+    },
+    {
+      "id": "s25-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Clara agrees to six o'clock and asks which coffee shop you prefer.",
+      "npcLine": "Six is great! Should we go to Bean Corner or the park cafe?",
+      "prompt": "Recommend Bean Corner and note that the park cafe closes early.",
+      "targetSentence": "Let's go to Bean Corner—the park cafe closes at five.",
+      "options": [
+        "Let's go to Bean Corner—the park cafe closes at five.",
+        "Let's go to Bean Corner—the park cafe closes in five.",
+        "Let's go to Bean Corner—the park cafe closes on five.",
+        "Let's go to the park cafe—Bean Corner closes at five."
+      ],
+      "correctOption": "Let's go to Bean Corner—the park cafe closes at five.",
+      "explanation": "Exact closing times always take \"at\" (at five)."
+    },
+    {
+      "id": "s25-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You both confirm the plan and wrap up the conversation.",
+      "npcLine": "Awesome, Bean Corner on Friday at six it is! See you then!",
+      "prompt": "Give a friendly confirmation and mention your weekend too.",
+      "targetSentence": "See you on Friday! Have a great week until then.",
+      "options": [
+        "See you at Friday! Have a great week until then.",
+        "See you on Friday! Have a great week until then.",
+        "See you in Friday! Have a great week until then.",
+        "See you on Thursday! Have a great week until then."
+      ],
+      "correctOption": "See you on Friday! Have a great week until then.",
+      "explanation": "\"See you on Friday!\" uses the right preposition \"on\" before a day."
+    },
+    {
+      "id": "s25-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this complete meetup confirmation aloud clearly.",
+      "targetSentence": "Let's catch up on Saturday at ten in the morning!",
+      "phoneticTip": "Keep \"on\", \"at\", and \"in\" light and stress \"SAT-ur-day\", \"ten\", and \"MOR-ning\".",
+      "explanation": "Combining on + day, at + time, and in + part of day sounds completely natural."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s25-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 24,
+      "prompt": "[Review from Stage 24] Complete: \"We ___ coffee together every morning.\"",
+      "targetSentence": "We drink coffee together every morning.",
+      "options": [
+        "drinking",
+        "drank",
+        "drink",
+        "drinks"
+      ],
+      "correctOption": "drink",
+      "explanation": "Reviews Stage 24 present simple base verb with \"we\"."
+    },
+    {
+      "id": "s25-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 23,
+      "prompt": "[Review from Stage 23] Complete: \"Her birthday party is on May ___.\"",
+      "targetSentence": "Her birthday party is on May first.",
+      "options": [
+        "once",
+        "one",
+        "a",
+        "first"
+      ],
+      "correctOption": "first",
+      "explanation": "Reviews Stage 23 ordinal numbers for calendar dates."
+    }
+  ],
+  "contentStatus": "authored"
+}

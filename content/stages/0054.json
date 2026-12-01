@@ -1,0 +1,305 @@
+{
+  "stageId": 54,
+  "stageNumber": 54,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Talking About Today's Weather",
+  "focusTag": "weather_seasons",
+  "grammarFocus": "It is + weather adjectives / raining",
+  "vocabTheme": "Sunny, cloudy, humid, chilly, windy",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "It is + weather adjectives / raining",
+    "grammarSummary": "In English, always start weather statements with \"It is\" (or \"It's\") followed by an adjective like \"sunny\" or \"chilly\", or a verb like \"raining\" or \"snowing\".",
+    "grammarFormula": "It is + weather adj / It's raining | Let's + base verb | in spring/summer/autumn/winter",
+    "grammarExamples": [
+      "It is sunny and warm at the park today.",
+      "It's raining heavily, so grab an umbrella.",
+      "It's quite chilly and windy near the coast."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia kita cukup berkata \"Hari ini panas\" atau \"Sedang hujan\", tetapi bahasa Inggris wajib memakai subjek \"It\" di depan: \"It is hot today\" atau \"It is raining\".",
+    "vocab": [
+      {
+        "word": "sunny",
+        "pos": "adjective",
+        "ipa": "/ˈsʌni/",
+        "meaningEn": "Bright with lots of sunlight and clear skies",
+        "glossId": "cerah",
+        "example": "It is bright and sunny outside this morning."
+      },
+      {
+        "word": "cloudy",
+        "pos": "adjective",
+        "ipa": "/ˈklaʊdi/",
+        "meaningEn": "Covered with many gray or white clouds",
+        "glossId": "mendung",
+        "example": "The afternoon sky looks cloudy before the storm."
+      },
+      {
+        "word": "humid",
+        "pos": "adjective",
+        "ipa": "/ˈhjuːmɪd/",
+        "meaningEn": "Warm with heavy moisture in the air",
+        "glossId": "lembap",
+        "example": "It feels very humid after a tropical rain."
+      },
+      {
+        "word": "chilly",
+        "pos": "adjective",
+        "ipa": "/ˈtʃɪli/",
+        "meaningEn": "A little too cold to feel comfortable",
+        "glossId": "agak dingin",
+        "example": "Bring a light sweater because it is chilly tonight."
+      },
+      {
+        "word": "windy",
+        "pos": "adjective",
+        "ipa": "/ˈwɪndi/",
+        "meaningEn": "Having strong moving air blowing outside",
+        "glossId": "berangin",
+        "example": "It is too windy to open an umbrella safely."
+      },
+      {
+        "word": "raining",
+        "pos": "verb",
+        "ipa": "/ˈreɪnɪŋ/",
+        "meaningEn": "Water falling in drops from the clouds",
+        "glossId": "sedang hujan",
+        "example": "Look outside—it's raining again right now."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s54-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a bright morning.",
+      "targetSentence": "It is sunny and warm today.",
+      "wordTiles": [
+        "it",
+        "is",
+        "sunny",
+        "and",
+        "warm",
+        "today",
+        "are",
+        "raining"
+      ],
+      "hint": "Start with \"It is\" before the weather adjectives.",
+      "explanation": "English weather statements always use \"It is\" + adjective."
+    },
+    {
+      "id": "s54-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing active rainfall.",
+      "targetSentence": "It's raining heavily outside right now.",
+      "wordTiles": [
+        "it's",
+        "raining",
+        "heavily",
+        "outside",
+        "right",
+        "now",
+        "rain",
+        "are"
+      ],
+      "hint": "Use \"It's raining\" for rain happening now.",
+      "explanation": "\"It's raining\" uses present continuous for current weather."
+    },
+    {
+      "id": "s54-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to mention cool coastal air.",
+      "targetSentence": "It is chilly and windy tonight.",
+      "wordTiles": [
+        "it",
+        "is",
+        "chilly",
+        "and",
+        "windy",
+        "tonight",
+        "am",
+        "sunny"
+      ],
+      "hint": "Pair \"It is\" with two weather adjectives.",
+      "explanation": "Join two weather adjectives smoothly with \"and\"."
+    },
+    {
+      "id": "s54-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the weather check: \"___ cloudy this afternoon, so bring a jacket.\"",
+      "targetSentence": "It's cloudy this afternoon, so bring a jacket.",
+      "options": [
+        "He's",
+        "Is",
+        "They're",
+        "It's"
+      ],
+      "correctOption": "It's",
+      "explanation": "Weather descriptions always need the subject \"It\" (\"It's\")."
+    },
+    {
+      "id": "s54-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"It is very ___ after the noon rain.\"",
+      "targetSentence": "It is very humid after the noon rain.",
+      "options": [
+        "raining",
+        "humid",
+        "snows",
+        "umbrella"
+      ],
+      "correctOption": "humid",
+      "explanation": "Use the adjective \"humid\" after \"It is very\"."
+    },
+    {
+      "id": "s54-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the missing weather subject.",
+      "flawedSentence": "Today is very windy near the bridge.",
+      "targetSentence": "It is very windy near the bridge today.",
+      "options": [
+        "It are very windy near the bridge today.",
+        "There is very windy near the bridge.",
+        "It is very windy near the bridge today.",
+        "Is very windy near the bridge today."
+      ],
+      "correctOption": "It is very windy near the bridge today.",
+      "explanation": "Use \"It is\" as the subject for weather sentences."
+    },
+    {
+      "id": "s54-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact morning forecast.",
+      "targetSentence": "It is cloudy now, and it might be chilly later.",
+      "hint": "Listen for \"cloudy\" and \"chilly\".",
+      "explanation": "Natural everyday way to share a short weather update."
+    },
+    {
+      "id": "s54-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this weather comment aloud with friendly intonation.",
+      "targetSentence": "It is hot and humid today—let's drink cold water!",
+      "phoneticTip": "Stress \"hot\", \"humid\", and \"cold water\".",
+      "explanation": "Combines weather description with a natural suggestion."
+    },
+    {
+      "id": "s54-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Di luar sedang hujan, bawa payungmu.",
+      "prompt": "Translate into English: \"Di luar sedang hujan, bawa payungmu.\"",
+      "targetSentence": "It's raining outside, take your umbrella.",
+      "options": [
+        "It is windy inside, close your bag.",
+        "It's raining outside, take your umbrella.",
+        "It's chilly tonight, open the window.",
+        "It is sunny outside, wear sunglasses."
+      ],
+      "correctOption": "It's raining outside, take your umbrella.",
+      "explanation": "\"Sedang hujan\" = \"It's raining\"; \"bawa payungmu\" = \"take your umbrella\"."
+    },
+    {
+      "id": "s54-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"It is sunny and windy at the beach.\"",
+      "targetSentence": "Cuaca di pantai cerah dan berangin.",
+      "options": [
+        "Malam ini tenang tanpa angin sama sekali.",
+        "Sore ini mendung dan sangat lembap.",
+        "Di pegunungan sedang hujan deras dan dingin.",
+        "Cuaca di pantai cerah dan berangin."
+      ],
+      "correctOption": "Cuaca di pantai cerah dan berangin.",
+      "explanation": "\"Sunny and windy\" = \"cerah dan berangin\"."
+    },
+    {
+      "id": "s54-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each weather word with its Indonesian meaning.",
+      "targetSentence": "Matched four daily weather adjectives.",
+      "pairs": [
+        {
+          "left": "sunny",
+          "right": "cerah"
+        },
+        {
+          "left": "cloudy",
+          "right": "mendung"
+        },
+        {
+          "left": "humid",
+          "right": "lembap"
+        },
+        {
+          "left": "chilly",
+          "right": "agak dingin"
+        }
+      ],
+      "explanation": "Essential A1+ weather vocabulary."
+    },
+    {
+      "id": "s54-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this morning weather check in natural order.",
+      "targetSentence": "Dina: How is the weather outside right now? Bima: It's cloudy and quite windy along our street. Dina: Thanks, I will grab my light jacket.",
+      "dialogueLines": [
+        {
+          "speaker": "Bima",
+          "text": "It's cloudy and quite windy along our street."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Thanks, I will grab my light jacket."
+        },
+        {
+          "speaker": "Dina",
+          "text": "How is the weather outside right now?"
+        }
+      ],
+      "correctOrder": [
+        "Dina: How is the weather outside right now?",
+        "Bima: It's cloudy and quite windy along our street.",
+        "Dina: Thanks, I will grab my light jacket."
+      ],
+      "explanation": "Ask about the weather -> describe with \"It's...\" -> respond with a plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s54-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 53,
+      "prompt": "[Review from Stage 53] Complete: \"I ___ swim well, so I love the beach.\"",
+      "targetSentence": "I can swim well, so I love the beach.",
+      "options": [
+        "can",
+        "am",
+        "do",
+        "can't"
+      ],
+      "correctOption": "can",
+      "explanation": "Reviews Stage 53 positive ability with \"can\"."
+    },
+    {
+      "id": "s54-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 4,
+      "prompt": "[Review from Stage 4] Complete: \"Where ___ your friend from?\"",
+      "targetSentence": "Where is your friend from?",
+      "options": [
+        "do",
+        "am",
+        "are",
+        "is"
+      ],
+      "correctOption": "is",
+      "explanation": "Reviews Stage 4 singular \"is\" in \"Where is... from?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

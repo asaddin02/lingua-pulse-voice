@@ -1,0 +1,260 @@
+{
+  "stageId": 233,
+  "stageNumber": 233,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Pronouncing Silent Letters Confidently",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Receipt, island, subtle, debt, listen",
+  "vocabTheme": "Commonly mispronounced B1 words",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Pronouncing Silent Letters Confidently",
+    "grammarSummary": "Many everyday English words keep historical spellings with silent consonants—such as the silent p in receipt, silent s in island, silent b in subtle and debt, and silent t in listen.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Please keep your receipt (/rɪˈsiːt/) with a silent P.",
+      "They visited a quiet island (/ˈaɪlənd/) without pronouncing the S.",
+      "Listen closely to the subtle (/ˈsʌtəl/) shift in stress."
+    ],
+    "indonesianNote": "Berbeda dengan bahasa Indonesia yang dibaca sesuai ejaan, banyak kata bahasa Inggris memiliki huruf konsonan bisu (silent letters) seperti p pada \"receipt\", s pada \"island\", b pada \"debt\" dan \"subtle\", serta t pada \"listen\".",
+    "vocab": [
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "ipa": "/rɪˈsiːt/",
+        "meaningEn": "A written record showing you paid for something",
+        "glossId": "struk pembayaran",
+        "example": "Ask the cashier for a printed receipt before leaving."
+      },
+      {
+        "word": "island",
+        "pos": "noun",
+        "ipa": "/ˈaɪlənd/",
+        "meaningEn": "A piece of land completely surrounded by water",
+        "glossId": "pulau",
+        "example": "We took an early ferry across to the small island."
+      },
+      {
+        "word": "subtle",
+        "pos": "adjective",
+        "ipa": "/ˈsʌtəl/",
+        "meaningEn": "Delicate and not immediately obvious",
+        "glossId": "halus dan tidak mencolok",
+        "example": "There is a subtle difference in pitch between those two questions."
+      },
+      {
+        "word": "debt",
+        "pos": "noun",
+        "ipa": "/dɛt/",
+        "meaningEn": "Money that you owe to another person or bank",
+        "glossId": "utang",
+        "example": "They worked hard to pay off their student debt early."
+      },
+      {
+        "word": "honest",
+        "pos": "adjective",
+        "ipa": "/ˈɑːnɪst/",
+        "meaningEn": "Truthful and sincere in speech and actions",
+        "glossId": "jujur",
+        "example": "She gave an honest review of the presentation."
+      },
+      {
+        "word": "schedule",
+        "pos": "noun",
+        "ipa": "/ˈskɛdʒuːl/",
+        "meaningEn": "A planned list of times for events or tasks",
+        "glossId": "jadwal",
+        "example": "Let's double-check our workshop schedule before Thursday."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s233-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, dropping the silent P in \"receipt\".",
+      "targetSentence": "Please keep your receipt so they can verify the sound system warranty.",
+      "phoneticTip": "Say /rɪˈsiːt/ with stress on the second syllable and zero /p/ sound.",
+      "explanation": "The letter \"p\" in \"receipt\" is completely silent in all standard accents."
+    },
+    {
+      "id": "s233-ex02",
+      "type": "speak_phrase",
+      "prompt": "Read aloud clearly with a silent S in \"island\" and silent T in \"listen\".",
+      "targetSentence": "Listen right now to the subtle ocean sound on this quiet island.",
+      "phoneticTip": "Pronounce \"listen\" as /ˈlɪsən/, \"subtle\" as /ˈsʌtəl/, and \"island\" as /ˈaɪlənd/.",
+      "explanation": "Dropping silent t, b, and s keeps your spoken rhythm effortless."
+    },
+    {
+      "id": "s233-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice the silent B in \"debt\" and \"doubt\" with natural stress.",
+      "targetSentence": "I think they worked very hard to clear their student debt without doubt.",
+      "phoneticTip": "Pronounce \"debt\" as /dɛt/ and \"doubt\" as /daʊt/, omitting /b/ in both.",
+      "explanation": "Words ending in \"-bt\" like \"debt\" and \"doubt\" never pronounce the \"b\"."
+    },
+    {
+      "id": "s233-ex04",
+      "type": "speak_phrase",
+      "prompt": "Speak this line smoothly with a silent H in \"honest\" and \"hour\".",
+      "targetSentence": "To be very honest, they waited three hours to pronounce every syllable cleanly.",
+      "phoneticTip": "Start \"honest\" (/ˈɑːnɪst/) and \"hours\" (/ˈaʊərz/) directly on the vowel sound.",
+      "explanation": "Silent initial \"h\" also means we say \"an honest\" and \"an hour\"."
+    },
+    {
+      "id": "s233-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice silent W in \"answer\" and silent K in \"knowledge\".",
+      "targetSentence": "Your right answer shows deep knowledge of syllable stress and pitch.",
+      "phoneticTip": "Drop the /w/ in \"answer\" (/ˈænsər/) and the /k/ in \"knowledge\" (/ˈnɑːlɪdʒ/).",
+      "explanation": "Initial \"kn-\" is always pronounced /n/ in modern English."
+    },
+    {
+      "id": "s233-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this sentence aloud, dropping the silent L in \"calm\" and \"salmon\".",
+      "targetSentence": "Stay calm and share the grilled salmon before we leave at light dusk.",
+      "phoneticTip": "Say \"calm\" as /kɑːm/ and \"salmon\" as /ˈsæmən/ with no /l/ sound.",
+      "explanation": "Silent \"l\" before \"m\" is common in words like \"calm\", \"palm\", and \"salmon\"."
+    },
+    {
+      "id": "s233-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "seat",
+      "options": [
+        "sit",
+        "seat"
+      ],
+      "correctOption": "seat",
+      "minimalPair": {
+        "targetWord": "seat",
+        "contrastWord": "sit",
+        "targetIpa": "/siːt/",
+        "contrastIpa": "/sɪt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Notice the tense, longer /iː/ vowel in \"seat\"—just like the second syllable of \"receipt\".",
+      "explanation": "\"Seat\" (/siːt/) shares the long /iː/ vowel found in \"receipt\" (/rɪˈsiːt/)."
+    },
+    {
+      "id": "s233-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "bed",
+      "options": [
+        "bed",
+        "bad"
+      ],
+      "correctOption": "bed",
+      "minimalPair": {
+        "targetWord": "bed",
+        "contrastWord": "bad",
+        "targetIpa": "/bɛd/",
+        "contrastIpa": "/bæd/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Keep your jaw mid-open for /ɛ/ in \"bed\"—the same crisp vowel as \"debt\" (/dɛt/).",
+      "explanation": "\"Bed\" (/bɛd/) has the short /ɛ/ vowel heard in \"debt\", contrasting with open /æ/ in \"bad\"."
+    },
+    {
+      "id": "s233-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the sentence containing silent-letter words.",
+      "targetSentence": "Did you remember to keep the receipt from the island ferry?",
+      "hint": "Spell \"receipt\" with a p and \"island\" with an s even though they are silent.",
+      "explanation": "Dictation reinforces the link between silent-letter spelling and natural pronunciation."
+    },
+    {
+      "id": "s233-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence you hear.",
+      "targetSentence": "Listen carefully because the subtle rhythm changes the meaning.",
+      "hint": "Include the silent t in \"listen\" and silent b in \"subtle\".",
+      "explanation": "Accurate listening helps you recognize silent-letter words at normal speed."
+    },
+    {
+      "id": "s233-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this pronunciation coaching exchange into natural order.",
+      "targetSentence": "Learner: Do I pronounce the letter B in subtle? Coach: No, keep the B silent and say it like sut-tle. Learner: Got it, that sounds much smoother right away.",
+      "dialogueLines": [
+        {
+          "speaker": "Learner",
+          "text": "Got it, that sounds much smoother right away."
+        },
+        {
+          "speaker": "Learner",
+          "text": "Do I pronounce the letter B in subtle?"
+        },
+        {
+          "speaker": "Coach",
+          "text": "No, keep the B silent and say it like sut-tle."
+        }
+      ],
+      "correctOrder": [
+        "Learner: Do I pronounce the letter B in subtle?",
+        "Coach: No, keep the B silent and say it like sut-tle.",
+        "Learner: Got it, that sounds much smoother right away."
+      ],
+      "explanation": "Question about silent letter -> clear phonetic cue -> immediate confirmation."
+    },
+    {
+      "id": "s233-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this bookstore checkout conversation.",
+      "targetSentence": "Cashier: Would you like a printed receipt for these island maps? Customer: Yes please, I need it for my expense report. Cashier: Here you go, have a pleasant afternoon.",
+      "dialogueLines": [
+        {
+          "speaker": "Cashier",
+          "text": "Here you go, have a pleasant afternoon."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Yes please, I need it for my expense report."
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Would you like a printed receipt for these island maps?"
+        }
+      ],
+      "correctOrder": [
+        "Cashier: Would you like a printed receipt for these island maps?",
+        "Customer: Yes please, I need it for my expense report.",
+        "Cashier: Here you go, have a pleasant afternoon."
+      ],
+      "explanation": "Offer receipt -> confirm need -> hand over and close politely."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s233-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 232,
+      "prompt": "[Review from Stage 232] Complete the passive sentence: \"Fresh orders ___ packed and shipped each afternoon.\"",
+      "targetSentence": "Fresh orders are packed and shipped each afternoon.",
+      "options": [
+        "is",
+        "was",
+        "be",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 232 present simple passive with plural subject."
+    },
+    {
+      "id": "s233-rev2",
+      "type": "speak_phrase",
+      "isReview": true,
+      "reviewFromStage": 105,
+      "prompt": "[Review from Stage 105] Say this polite hotel request aloud.",
+      "targetSentence": "Excuse me, there seems to be a problem with our keycard.",
+      "phoneticTip": "Use polite falling-rising intonation on \"Excuse me\".",
+      "explanation": "Reviews Stage 105 polite problem reporting."
+    }
+  ],
+  "contentStatus": "authored"
+}

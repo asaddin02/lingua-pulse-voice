@@ -1,0 +1,315 @@
+{
+  "stageId": 77,
+  "stageNumber": 77,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Talking About Movies & Music",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Object pronouns (him, her, it, them)",
+  "vocabTheme": "Singer, actor, song, comedy",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Object pronouns (him, her, it, them)",
+    "grammarSummary": "After a verb or preposition, replace repeated nouns with object pronouns: \"him\" (male), \"her\" (female), \"it\" (singular thing), and \"them\" (plural).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "That singer has a warm voice, and I love listening to her.",
+      "This comedy is hilarious—have you watched it yet?",
+      "Those indie songs are great, so I play them every morning."
+    ],
+    "indonesianNote": "Gunakan kata ganti objek setelah kata kerja atau preposisi: \"I like him\" (bukan \"I like he\"), \"I know her\" (bukan \"I know she\"), dan \"I watch them\" (bukan \"I watch they\").",
+    "vocab": [
+      {
+        "word": "singer",
+        "pos": "noun",
+        "ipa": "/ˈsɪŋər/",
+        "meaningEn": "A musician who performs songs with their voice",
+        "glossId": "penyanyi",
+        "example": "My favorite singer released a new album yesterday."
+      },
+      {
+        "word": "actor",
+        "pos": "noun",
+        "ipa": "/ˈæktər/",
+        "meaningEn": "A person who plays characters in films or shows",
+        "glossId": "aktor",
+        "example": "Everyone knows that actor from his funny roles."
+      },
+      {
+        "word": "song",
+        "pos": "noun",
+        "ipa": "/sɔːŋ/",
+        "meaningEn": "A short piece of music with sung lyrics",
+        "glossId": "lagu",
+        "example": "This cheerful song always puts me in a good mood."
+      },
+      {
+        "word": "comedy",
+        "pos": "noun",
+        "ipa": "/ˈkɑːmədi/",
+        "meaningEn": "A funny movie or show meant to make you laugh",
+        "glossId": "komedi",
+        "example": "Let's watch a light comedy after dinner tonight."
+      },
+      {
+        "word": "album",
+        "pos": "noun",
+        "ipa": "/ˈælbəm/",
+        "meaningEn": "A collection of songs released together by an artist",
+        "glossId": "album musik",
+        "example": "I bought her acoustic album and play it daily."
+      },
+      {
+        "word": "band",
+        "pos": "noun",
+        "ipa": "/bænd/",
+        "meaningEn": "A group of musicians who play songs together",
+        "glossId": "grup musik",
+        "example": "That local band sounds amazing live on stage."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s77-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to praise a favorite female singer.",
+      "targetSentence": "I love that singer and listen to her daily.",
+      "wordTiles": [
+        "i",
+        "love",
+        "that",
+        "singer",
+        "and",
+        "listen",
+        "to",
+        "her",
+        "daily",
+        "she",
+        "him"
+      ],
+      "hint": "Use object pronoun \"her\" after \"listen to\".",
+      "explanation": "Use \"her\" (not \"she\") after prepositions like \"to\"."
+    },
+    {
+      "id": "s77-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence reacting to a funny movie.",
+      "targetSentence": "This comedy is funny, so please watch it tonight.",
+      "wordTiles": [
+        "this",
+        "comedy",
+        "is",
+        "funny",
+        "so",
+        "please",
+        "watch",
+        "it",
+        "tonight",
+        "them",
+        "are"
+      ],
+      "hint": "Refer back to \"this comedy\" with \"it\".",
+      "explanation": "Singular things like a movie or song take the object pronoun \"it\"."
+    },
+    {
+      "id": "s77-ex03",
+      "type": "word_bank",
+      "prompt": "Put this sentence about a famous actor into order.",
+      "targetSentence": "He is a great actor, and everyone admires him.",
+      "wordTiles": [
+        "he",
+        "is",
+        "a",
+        "great",
+        "actor",
+        "and",
+        "everyone",
+        "admires",
+        "him",
+        "his",
+        "her"
+      ],
+      "hint": "End with object pronoun \"him\".",
+      "explanation": "Use \"him\" directly after the verb \"admires\"."
+    },
+    {
+      "id": "s77-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Those new songs are catchy—I play ___ in the car.\"",
+      "targetSentence": "Those new songs are catchy—I play them in the car.",
+      "options": [
+        "their",
+        "them",
+        "they",
+        "it"
+      ],
+      "correctOption": "them",
+      "explanation": "Plural \"songs\" takes the object pronoun \"them\" after \"play\"."
+    },
+    {
+      "id": "s77-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Do you know that actress? I saw ___ in a comedy.\"",
+      "targetSentence": "Do you know that actress? I saw her in a comedy.",
+      "options": [
+        "him",
+        "she",
+        "them",
+        "her"
+      ],
+      "correctOption": "her",
+      "explanation": "Use \"her\" as the object of the verb \"saw\"."
+    },
+    {
+      "id": "s77-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that uses the object pronoun correctly.",
+      "flawedSentence": "My friends love this band, and I follow they online.",
+      "targetSentence": "My friends love this band, and I follow them online.",
+      "options": [
+        "My friends love this band, and I follow them online.",
+        "My friends love this band, and I follow their online.",
+        "My friends love this band, and I follow theirs online.",
+        "My friends love this band, and I follow they online."
+      ],
+      "correctOption": "My friends love this band, and I follow them online.",
+      "explanation": "Replace subject pronoun \"they\" with object pronoun \"them\" after \"follow\"."
+    },
+    {
+      "id": "s77-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about the song.",
+      "targetSentence": "That song is wonderful, and I sing it every day.",
+      "hint": "Listen for \"wonderful\" and \"sing it\".",
+      "explanation": "\"It\" cleanly avoids repeating \"that song\"."
+    },
+    {
+      "id": "s77-ex08",
+      "type": "speak_phrase",
+      "prompt": "Recommend a movie aloud with clear stress on the pronoun.",
+      "targetSentence": "My sister loves that actor, and she watches all his comedies.",
+      "phoneticTip": "Stress \"loves\", \"AC-tor\", and \"COM-edies\" cleanly.",
+      "explanation": "Natural phrasing when talking about favorite stars."
+    },
+    {
+      "id": "s77-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya suka lagu itu dan mendengarkannya setiap malam.",
+      "prompt": "Translate into English: \"Saya suka lagu itu dan mendengarkannya setiap malam.\"",
+      "targetSentence": "I like that song and listen to it every night.",
+      "options": [
+        "She wrote that song and sang him at school.",
+        "We watched a comedy because it was sunny.",
+        "I like that song and listen to it every night.",
+        "I like those singers and meet them every morning."
+      ],
+      "correctOption": "I like that song and listen to it every night.",
+      "explanation": "\"Mendengarkannya\" (merujuk pada satu lagu) = listen to it."
+    },
+    {
+      "id": "s77-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"That band is amazing—have you heard them live?\"",
+      "targetSentence": "Grup musik itu luar biasa—apakah kamu pernah mendengar mereka secara langsung?",
+      "options": [
+        "Apakah kamu suka menonton film horor di bioskop?",
+        "Grup musik itu luar biasa—apakah kamu pernah mendengar mereka secara langsung?",
+        "Aktor itu sangat lucu di film komedi kemarin.",
+        "Penyanyi itu menulis lagu baru minggu depan."
+      ],
+      "correctOption": "Grup musik itu luar biasa—apakah kamu pernah mendengar mereka secara langsung?",
+      "explanation": "\"Heard them live\" = mendengar mereka secara langsung."
+    },
+    {
+      "id": "s77-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each entertainment word with its Indonesian meaning.",
+      "targetSentence": "Matched four movies and music words.",
+      "pairs": [
+        {
+          "left": "singer",
+          "right": "penyanyi"
+        },
+        {
+          "left": "actor",
+          "right": "aktor"
+        },
+        {
+          "left": "song",
+          "right": "lagu"
+        },
+        {
+          "left": "comedy",
+          "right": "komedi"
+        }
+      ],
+      "explanation": "Core A1+ vocabulary for discussing entertainment."
+    },
+    {
+      "id": "s77-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this movie chat into natural order.",
+      "targetSentence": "Daniel: Did you watch the new comedy yet? Grace: Yes, I watched it last night with my sister. Daniel: Nice! Did you both enjoy it?",
+      "dialogueLines": [
+        {
+          "speaker": "Daniel",
+          "text": "Nice! Did you both enjoy it?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Did you watch the new comedy yet?"
+        },
+        {
+          "speaker": "Grace",
+          "text": "Yes, I watched it last night with my sister."
+        }
+      ],
+      "correctOrder": [
+        "Daniel: Did you watch the new comedy yet?",
+        "Grace: Yes, I watched it last night with my sister.",
+        "Daniel: Nice! Did you both enjoy it?"
+      ],
+      "explanation": "Ask about the movie -> confirm watching \"it\" -> ask for a reaction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s77-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 76,
+      "prompt": "[Review from Stage 76] Complete: \"I wanted to call you, ___ my battery died.\"",
+      "targetSentence": "I wanted to call you, but my battery died.",
+      "options": [
+        "but",
+        "because",
+        "so",
+        "or"
+      ],
+      "correctOption": "but",
+      "explanation": "Reviews Stage 76 \"but\" for contrasting clauses."
+    },
+    {
+      "id": "s77-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 13,
+      "prompt": "[Review from Stage 13] Choose the natural sentence about a family member's job.",
+      "flawedSentence": "My uncle are a teacher at a local school.",
+      "targetSentence": "My uncle is a teacher at a local school.",
+      "options": [
+        "My uncle be a teacher at a local school.",
+        "My uncle is a teacher at a local school.",
+        "My uncle are a teacher at a local school.",
+        "My uncle am a teacher at a local school."
+      ],
+      "correctOption": "My uncle is a teacher at a local school.",
+      "explanation": "Reviews Stage 13 singular family member + \"is a [job]\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

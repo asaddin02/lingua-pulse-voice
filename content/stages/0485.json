@@ -1,0 +1,190 @@
+{
+  "stageId": 485,
+  "stageNumber": 485,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Explaining Untranslatable Cultural Concepts",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Vivid circumlocution & cultural bridges",
+  "vocabTheme": "Traditions, food, humor, nuance",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Vivid circumlocution & cultural bridges",
+    "grammarSummary": "When explaining culturally specific concepts like \"gotong royong\" or \"sungkan\" to international peers, C2 speakers pair vivid sensory imagery with concessive hedging so the nuance survives translation.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Try as you might to pin down \"sungkan\" with one word, it sits somewhere between deference and warm restraint.",
+      "Be that as it may, calling \"gotong royong\" mere volunteering misses its communal heartbeat.",
+      "Suffice it to say, sharing a late-night angkringan meal is hardly just about grabbing cheap food."
+    ],
+    "indonesianNote": "Menjelaskan konsep khas seperti \"sungkan\", \"gotong royong\", atau \"nongkrong\" kepada penutur asing membutuhkan sirkumlokusi yang hidup—bukan padanan kamus kaku. Gunakan kontras halus (\"hardly just...\", \"albeit...\") agar rasa budayanya tetap utuh.",
+    "vocab": [
+      {
+        "word": "circumlocution",
+        "pos": "noun",
+        "ipa": "/ˌsɜːrkəmloʊˈkjuːʃən/",
+        "meaningEn": "Expressing an idea richly when no single equivalent word exists",
+        "glossId": "penguraian makna secara melingkar",
+        "example": "Skillful circumlocution turns an untranslatable proverb into an unforgettable image."
+      },
+      {
+        "word": "deference",
+        "pos": "noun",
+        "ipa": "/ˈdɛfərəns/",
+        "meaningEn": "Polite, humble respect shown toward someone's standing or wishes",
+        "glossId": "sikap hormat dan segan",
+        "example": "A touch of deference prevents disagreement from sounding confrontational."
+      },
+      {
+        "word": "conviviality",
+        "pos": "noun",
+        "ipa": "/kənˌvɪviˈæləti/",
+        "meaningEn": "Warm, lively friendliness shared over food or conversation",
+        "glossId": "kehangatan kebersamaan",
+        "example": "The street-side coffee stall hummed with unhurried midnight conviviality."
+      },
+      {
+        "word": "reductive",
+        "pos": "adjective",
+        "ipa": "/rɪˈdʌktɪv/",
+        "meaningEn": "Oversimplifying a rich idea until its core nuance vanishes",
+        "glossId": "terlalu menyederhanakan",
+        "example": "Labeling that harvest ritual a mere festival feels overly reductive."
+      },
+      {
+        "word": "kinship",
+        "pos": "noun",
+        "ipa": "/ˈkɪnʃɪp/",
+        "meaningEn": "A deep sense of shared belonging and mutual care",
+        "glossId": "rasa kekerabatan",
+        "example": "Neighbors build quiet kinship long before anyone needs a formal favor."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s485-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are hosting a visiting British documentary producer at a quiet Yogyakarta courtyard cafe. She asks what \"sungkan\" really means after hearing it three times today.",
+      "npcLine": "Everyone keeps mentioning \"sungkan\"—is it basically just shyness or embarrassment?",
+      "prompt": "Bridge the cultural nuance with C2 precision and concessive framing.",
+      "targetSentence": "Try as you might to compress it into shyness, it's really a warm deference that keeps harmony intact.",
+      "options": [
+        "Try as you might to compress it into shyness, it's really a warm deference that keeps harmony intact.",
+        "Yes, at its core it describes a polite form of shyness that makes people hesitant to speak bluntly in formal settings.",
+        "Broadly speaking, it translates closely to social embarrassment, so that gloss works well enough for a brief documentary cue.",
+        "It is one of those deeply local instincts that outsiders rarely grasp fully unless they have lived in Java for many years."
+      ],
+      "correctOption": "Try as you might to compress it into shyness, it's really a warm deference that keeps harmony intact.",
+      "explanation": "Uses \"Try as you might\" to gently reject a reductive gloss while painting the social warmth of the concept."
+    },
+    {
+      "id": "s485-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The producer compares \"gotong royong\" to charity volunteering in London.",
+      "npcLine": "So \"gotong royong\" is essentially neighborhood volunteering on weekends, right?",
+      "prompt": "Refine her comparison gracefully without dismissing her frame of reference.",
+      "targetSentence": "Be that as it may, calling it mere volunteering is a touch reductive—it's reciprocal kinship woven into daily life.",
+      "options": [
+        "Actually, equating it with Western charity volunteering misses the cultural foundation entirely and flattens the concept.",
+        "Be that as it may, calling it mere volunteering is a touch reductive—it's reciprocal kinship woven into daily life.",
+        "That is a very close parallel—at a practical level, it functions much like organized neighborhood volunteering shifts in London.",
+        "The main difference is that formal volunteering operates through registered charities, whereas neighbors simply help informally."
+      ],
+      "correctOption": "Be that as it may, calling it mere volunteering is a touch reductive—it's reciprocal kinship woven into daily life.",
+      "explanation": "Combines \"Be that as it may\" with understated critique (\"a touch reductive\") and vivid redefinition."
+    },
+    {
+      "id": "s485-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A tray of spiced wedang jahe and street snacks arrives. She asks why people linger for hours at humble roadside stalls.",
+      "npcLine": "Why do executives and students alike sit on plastic stools here until midnight?",
+      "prompt": "Capture the spirit of \"nongkrong\" with dry C2 understatement.",
+      "targetSentence": "Suffice it to say, you're hardly coming for the ergonomics—it's the unhurried conviviality that levels every rank.",
+      "options": [
+        "In many Javanese neighborhoods, roadside stalls stay open far later than formal restaurants, making them the most practical option.",
+        "Executives often drop by street stalls late at night simply because the food is inexpensive and far quicker than hotel dining.",
+        "Lingering over spiced ginger tea until midnight is an unwritten local etiquette that hosts expect guests to observe politely.",
+        "Suffice it to say, you're hardly coming for the ergonomics—it's the unhurried conviviality that levels every rank."
+      ],
+      "correctOption": "Suffice it to say, you're hardly coming for the ergonomics—it's the unhurried conviviality that levels every rank.",
+      "explanation": "\"Hardly coming for the ergonomics\" adds wry C2 humor before spotlighting social warmth."
+    },
+    {
+      "id": "s485-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "She wonders whether translating a Javanese proverb literally for her documentary subtitles will preserve its wit.",
+      "npcLine": "If I translate the proverb word for word in the subtitles, will UK viewers get the joke?",
+      "prompt": "Express diplomatic skepticism and suggest a better subtitle strategy.",
+      "targetSentence": "I'm not entirely convinced a literal gloss will pan out—you'd capture far more spark by echoing its dry rhythm.",
+      "options": [
+        "Because wordplay rarely survives translation cleanly, it is usually safer to omit the proverb and summarize the speaker's point.",
+        "Dry Javanese irony often lands differently with UK documentary audiences, so trimming that exchange might keep the pacing tighter.",
+        "I'm not entirely convinced a literal gloss will pan out—you'd capture far more spark by echoing its dry rhythm.",
+        "Keeping the literal phrasing in the subtitles preserves authenticity, and viewers can pick up the cultural nuance from context."
+      ],
+      "correctOption": "I'm not entirely convinced a literal gloss will pan out—you'd capture far more spark by echoing its dry rhythm.",
+      "explanation": "Uses classic C2 litotes (\"not entirely convinced\") and \"pan out\" to give constructive creative direction."
+    },
+    {
+      "id": "s485-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "She asks whether modern tech culture is erasing these subtle traditions among younger Indonesians.",
+      "npcLine": "Do younger founders still care about these unspoken norms, or has startup speed swept them away?",
+      "prompt": "Offer a balanced, nuanced C2 synthesis.",
+      "targetSentence": "Notwithstanding the relentless pace of startup life, those instincts still anchor how trust is earned, albeit more subtly.",
+      "options": [
+        "Notwithstanding the relentless pace of startup life, those instincts still anchor how trust is earned, albeit more subtly.",
+        "Despite rapid digitization, interpersonal etiquette inside Indonesian business has remained virtually unchanged over the past half-century.",
+        "Global venture culture moves so aggressively that younger Indonesian founders have largely left those older social norms behind.",
+        "Once early-stage teams are focused on quarterly growth metrics, traditional cultural instincts tend to fade into the background."
+      ],
+      "correctOption": "Notwithstanding the relentless pace of startup life, those instincts still anchor how trust is earned, albeit more subtly.",
+      "explanation": "Balances high-register \"Notwithstanding\" with the concise qualifier \"albeit more subtly\"."
+    },
+    {
+      "id": "s485-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing toast aloud to sum up the evening's cultural bridge.",
+      "targetSentence": "Some ideas refuse to fit a single dictionary entry, albeit you feel them instantly around a shared table.",
+      "phoneticTip": "Pause lightly before \"albeit\" and warm your tone on \"around a shared table\".",
+      "explanation": "Closes the roleplay with poetic C2 compression and natural prosodic warmth."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s485-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 484,
+      "prompt": "[Review from Stage 484] Complete the idiom: \"Take any oversimplified cultural stereotype with a ___.\"",
+      "targetSentence": "Take any oversimplified cultural stereotype with a grain of salt.",
+      "options": [
+        "spoon of sugar",
+        "grain of salt",
+        "drop of pepper",
+        "pinch of flour"
+      ],
+      "correctOption": "grain of salt",
+      "explanation": "\"Take X with a grain of salt\" means to view a claim with healthy skepticism."
+    },
+    {
+      "id": "s485-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 290,
+      "prompt": "[Review from Stage 290] Complete the diplomatic client paraphrase: \"So if I'm ___ you right, authenticity matters more than polish.\"",
+      "targetSentence": "So if I'm hearing you right, authenticity matters more than polish.",
+      "options": [
+        "listening",
+        "catching",
+        "hearing",
+        "sounding"
+      ],
+      "correctOption": "hearing",
+      "explanation": "\"If I'm hearing you right\" is a classic active-listening check."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,272 @@
+{
+  "stageId": 253,
+  "stageNumber": 253,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Tech Acronyms & Compound Noun Stress",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Stress on API, CI/CD, database, architecture",
+  "vocabTheme": "Kubernetes, latency, throughput, cache",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Stress on API, CI/CD, database, architecture",
+    "grammarSummary": "In English tech acronyms spoken letter-by-letter (API, SLA, CI/CD), place primary stress on the final letter. In compound nouns like \"database\" or \"load balancer\", stress the first element, and keep \"cache\" as a single crisp syllable /kæʃ/.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Stress the final letter in A-P-I (/ˌeɪpiːˈaɪ/) and C-I-C-D (/ˌsiːaɪsiːˈdiː/).",
+      "Stress the first syllable in DA-ta-base (/ˈdeɪtəbeɪs/) and AR-chi-tec-ture (/ˈɑːrkɪtɛktʃər/).",
+      "Pronounce cache (/kæʃ/) like cash, not \"ca-shay\"."
+    ],
+    "indonesianNote": "Banyak penutur Indonesia mengucapkan \"cache\" menjadi dua suku kata atau memberi tekanan datar pada singkatan. Biasakan menekan huruf terakhir pada akronim (A-P-I) dan suku kata pertama pada kata majemuk (DA-ta-base, LA-ten-cy).",
+    "vocab": [
+      {
+        "word": "Kubernetes",
+        "pos": "noun",
+        "ipa": "/ˌkuːbərˈnɛtiːz/",
+        "meaningEn": "An open-source platform for automating container deployment and scaling",
+        "glossId": "orkestrator kontainer",
+        "example": "Our Kubernetes cluster scales automatically during flash sales."
+      },
+      {
+        "word": "latency",
+        "pos": "noun",
+        "ipa": "/ˈleɪtənsi/",
+        "meaningEn": "The time delay between a request and its response",
+        "glossId": "latensi jaringan",
+        "example": "Moving servers closer to Jakarta cut API latency in half."
+      },
+      {
+        "word": "throughput",
+        "pos": "noun",
+        "ipa": "/ˈθruːpʊt/",
+        "meaningEn": "The volume of data or requests processed per second",
+        "glossId": "kapasitas pemrosesan",
+        "example": "Batching database writes doubled our peak throughput."
+      },
+      {
+        "word": "cache",
+        "pos": "noun",
+        "ipa": "/kæʃ/",
+        "meaningEn": "Fast temporary storage used to speed up repeated lookups",
+        "glossId": "memori singgahan",
+        "example": "Clearing the Redis cache resolved the stale pricing bug."
+      },
+      {
+        "word": "architecture",
+        "pos": "noun",
+        "ipa": "/ˈɑːrkɪtɛktʃər/",
+        "meaningEn": "The high-level structural design of a software system",
+        "glossId": "arsitektur sistem",
+        "example": "The event-driven architecture isolates checkout from analytics spikes."
+      },
+      {
+        "word": "pipeline",
+        "pos": "noun",
+        "ipa": "/ˈpaɪplaɪn/",
+        "meaningEn": "An automated sequence of build, test, and deploy stages",
+        "glossId": "jalur otomasi rilis",
+        "example": "Our CI/CD pipeline runs integration tests on every commit."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s253-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, placing final-letter stress on API and clear first-syllable stress on latency.",
+      "targetSentence": "Our public API keeps tail latency under forty milliseconds ↘.",
+      "phoneticTip": "Say /ˌeɪpiːˈaɪ/ with peak pitch on \"I\", then stress LA-ten-cy.",
+      "explanation": "Final-letter stress on lettered acronyms makes technical updates effortless to parse."
+    },
+    {
+      "id": "s253-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice the crisp /θ/ and /ʊ/ vowels in throughput alongside compound noun stress.",
+      "targetSentence": "We doubled database throughput right after tuning the connection pool ↘.",
+      "phoneticTip": "Stress DA-ta-base and THROUGH-put; avoid merging /θ/ into /t/.",
+      "explanation": "Clean /θ/ articulation in \"throughput\" prevents confusion on voice calls."
+    },
+    {
+      "id": "s253-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this CI/CD sentence aloud with crisp rhythm and syllable stress.",
+      "targetSentence": "The CI/CD pipeline worked smoothly once we cleared the build cache ↘.",
+      "phoneticTip": "Pronounce cache as /kæʃ/ (one syllable) and worked as /wɜːrkt/ (one syllable).",
+      "explanation": "Both \"cache\" and \"worked\" are single-syllable words; avoid adding extra vowel endings."
+    },
+    {
+      "id": "s253-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this architecture summary with clear stress on the first syllable of architecture.",
+      "targetSentence": "I think our microservice architecture handles three times the live traffic ↘.",
+      "phoneticTip": "Stress AR-chi-tec-ture (/ˈɑːrkɪtɛktʃər/) and keep the /θ/ clean in \"think\" and \"three\".",
+      "explanation": "Primary stress on \"AR-\" gives \"architecture\" natural executive cadence."
+    },
+    {
+      "id": "s253-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice pronouncing Kubernetes clearly with primary stress on the third syllable.",
+      "targetSentence": "Our Kubernetes cluster will scale back pods automatically at midnight ↘.",
+      "phoneticTip": "Say /ˌkuːbərˈnɛtiːz/ with clear stress on \"-NE-\" and a long /iː/ at the end.",
+      "explanation": "Consistent syllable stress on \"Kubernetes\" builds immediate credibility in infra reviews."
+    },
+    {
+      "id": "s253-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this confirmation question with rising pitch on the final phrase.",
+      "targetSentence": "Did you share the updated SLA metrics before we leave the call ↗?",
+      "phoneticTip": "Stress the final letter \"A\" in SLA and lift your pitch smoothly on \"call\".",
+      "explanation": "Rising intonation signals a genuine yes/no check during remote syncs."
+    },
+    {
+      "id": "s253-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʃ/ vs /tʃ/ — like cache vs catch).",
+      "targetSentence": "cash",
+      "options": [
+        "cash",
+        "catch"
+      ],
+      "correctOption": "cash",
+      "minimalPair": {
+        "targetWord": "cash",
+        "contrastWord": "catch",
+        "targetIpa": "/kæʃ/",
+        "contrastIpa": "/kætʃ/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Notice the smooth airflow of /ʃ/ in \"cash\" (same sound as \"cache\"), without the /t/ stop of \"catch\".",
+      "explanation": "\"Cache\" and \"cash\" share the exact pronunciation /kæʃ/, contrasting with /kætʃ/ in \"catch\"."
+    },
+    {
+      "id": "s253-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /t/ — key for throughput and three).",
+      "targetSentence": "three",
+      "options": [
+        "tree",
+        "three"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your teeth for /θ/ in \"three\".",
+      "explanation": "Clear /θ/ distinguishes \"three\" and \"throughput\" from hard /t/ words like \"tree\"."
+    },
+    {
+      "id": "s253-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact infrastructure sentence you hear.",
+      "targetSentence": "Please check the cache hit rate and database stress before deployment.",
+      "hint": "Listen for \"cache hit rate\" and \"database stress\".",
+      "explanation": "Tests recognition of compound tech nouns spoken at natural speed."
+    },
+    {
+      "id": "s253-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type this performance metric update.",
+      "targetSentence": "High throughput looks very solid, though API latency spiked right after noon.",
+      "hint": "Watch the spelling of \"throughput\" and \"latency\".",
+      "explanation": "Reinforces listening precision for common backend metrics."
+    },
+    {
+      "id": "s253-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short architecture pronunciation and triage exchange in order.",
+      "targetSentence": "Arif: Did the Kubernetes rollout improve our API latency this morning? Chloe: Yes, average response time dropped, and database throughput looks very steady now. Arif: Great—let's share those numbers in the architecture review at three.",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "Great—let's share those numbers in the architecture review at three."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Did the Kubernetes rollout improve our API latency this morning?"
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Yes, average response time dropped, and database throughput looks very steady now."
+        }
+      ],
+      "correctOrder": [
+        "Arif: Did the Kubernetes rollout improve our API latency this morning?",
+        "Chloe: Yes, average response time dropped, and database throughput looks very steady now.",
+        "Arif: Great—let's share those numbers in the architecture review at three."
+      ],
+      "explanation": "Question about rollout impact -> metric confirmation -> next meeting action."
+    },
+    {
+      "id": "s253-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this CI/CD pipeline troubleshooting exchange.",
+      "targetSentence": "Kenji: Why did the CI/CD pipeline fail on the third integration test? Putri: It looks like the build cache held an old schema file from yesterday. Kenji: Good catch—flush the cache and trigger a full rebuild right away.",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "It looks like the build cache held an old schema file from yesterday."
+        },
+        {
+          "speaker": "Kenji",
+          "text": "Good catch—flush the cache and trigger a full rebuild right away."
+        },
+        {
+          "speaker": "Kenji",
+          "text": "Why did the CI/CD pipeline fail on the third integration test?"
+        }
+      ],
+      "correctOrder": [
+        "Kenji: Why did the CI/CD pipeline fail on the third integration test?",
+        "Putri: It looks like the build cache held an old schema file from yesterday.",
+        "Kenji: Good catch—flush the cache and trigger a full rebuild right away."
+      ],
+      "explanation": "Diagnostic question -> root cause -> immediate fix."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s253-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 252,
+      "prompt": "[Review from Stage 252] Choose the tactful hedging phrase: \"We ___ adjust the ETA until the partner API stabilizes.\"",
+      "targetSentence": "We might want to adjust the ETA until the partner API stabilizes.",
+      "options": [
+        "should wanted to",
+        "might want to",
+        "could wanting to",
+        "must forcing to"
+      ],
+      "correctOption": "might want to",
+      "explanation": "Reviews Stage 252 objective hedging for schedule updates."
+    },
+    {
+      "id": "s253-rev2",
+      "type": "minimal_pair_listening",
+      "isReview": true,
+      "reviewFromStage": 243,
+      "prompt": "[Review from Stage 243] Listen and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "live",
+      "options": [
+        "live",
+        "leave"
+      ],
+      "correctOption": "live",
+      "minimalPair": {
+        "targetWord": "live",
+        "contrastWord": "leave",
+        "targetIpa": "/lɪv/",
+        "contrastIpa": "/liːv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Keep /ɪ/ short and relaxed in \"live\".",
+      "explanation": "Reviews Stage 243 vowel length distinction between /ɪ/ and /iː/."
+    }
+  ],
+  "contentStatus": "authored"
+}

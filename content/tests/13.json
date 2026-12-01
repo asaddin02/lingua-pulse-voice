@@ -1,0 +1,415 @@
+{
+  "testId": 13,
+  "code": "IELTS-WRT-1",
+  "title": "IELTS-Style Writing Task 1 Data Summary",
+  "category": "IELTS-Style Practice",
+  "scoringScale": "Estimated Band Range 4.0-9.0 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "simplifiedFormatNote": "Data trends are presented as structured text/JSON tables instead of chart images.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t13-read-1",
+      "section": "reading",
+      "partLabel": "Task 1 Overview Accuracy",
+      "prompt": "Which sentence provides the most accurate IELTS Task 1 overview for the table below?",
+      "scriptOrPassage": "Electricity Generation Share by Source in Nordland (%):\n| Source | 2015 | 2020 | 2025 |\n|---|---|---|---|\n| Coal | 44% | 29% | 12% |\n| Natural Gas | 31% | 33% | 28% |\n| Wind | 15% | 23% | 36% |\n| Solar | 4% | 9% | 18% |\n| Hydro | 6% | 6% | 6% |",
+      "options": [
+        "Overall, natural gas was the largest electricity source in all three years shown in the table.",
+        "Overall, Nordland shifted decisively away from coal toward wind and solar power, while hydro remained unchanged and natural gas fluctuated modestly.",
+        "Overall, every energy source in Nordland grew steadily over the ten-year period, with solar overtaking wind in 2025.",
+        "Overall, coal rose from 12% to 44% while hydro disappeared completely between 2015 and 2025."
+      ],
+      "correctOption": "Overall, Nordland shifted decisively away from coal toward wind and solar power, while hydro remained unchanged and natural gas fluctuated modestly.",
+      "explanation": "Coal fell sharply (44% to 12%), wind (15% to 36%) and solar (4% to 18%) grew substantially, hydro stayed flat at 6%, and gas edged up then down."
+    },
+    {
+      "id": "t13-read-2",
+      "section": "reading",
+      "partLabel": "Task 1 Key Comparison",
+      "prompt": "Based on the commuter data, which comparison is factually accurate?",
+      "scriptOrPassage": "Daily Commuter Mode Share in Metro Harbor (%):\n| Mode | 2016 | 2024 |\n|---|---|---|\n| Private Car | 54% | 39% |\n| Metro Rail | 22% | 34% |\n| Bus | 16% | 14% |\n| Bicycle / E-bike | 5% | 10% |\n| Walking | 3% | 3% |",
+      "options": [
+        "Metro rail overtook private cars as the single most common commuting mode by 2024.",
+        "Private car usage dropped by half over the eight-year period.",
+        "The share of bicycle and e-bike commuters doubled, whereas private car usage fell by 15 percentage points.",
+        "Bus commuting grew at the same pace as walking between 2016 and 2024."
+      ],
+      "correctOption": "The share of bicycle and e-bike commuters doubled, whereas private car usage fell by 15 percentage points.",
+      "explanation": "Cycling doubled from 5% to 10%, and private cars declined from 54% to 39% (a 15-percentage-point drop), though cars still remained slightly ahead of rail (34%)."
+    },
+    {
+      "id": "t13-read-3",
+      "section": "reading",
+      "partLabel": "Task 1 Proportion Analysis",
+      "prompt": "What is the most striking contrast shown in the household water table?",
+      "scriptOrPassage": "Average Daily Household Water Use by Activity (Liters per Person):\n| Activity | Arid City | Coastal City |\n|---|---|---|\n| Garden Irrigation | 42 | 18 |\n| Showers & Baths | 38 | 44 |\n| Laundry | 24 | 26 |\n| Toilet Flushing | 22 | 24 |\n| Kitchen & Drinking | 14 | 16 |",
+      "options": [
+        "Garden irrigation in the arid city was more than double that of the coastal city, despite lower consumption in every indoor category.",
+        "Both cities consumed identical total volumes of water each day.",
+        "Kitchen and drinking water accounted for the largest share of daily consumption in both cities.",
+        "The coastal city used more water for garden irrigation than for showers and baths."
+      ],
+      "correctOption": "Garden irrigation in the arid city was more than double that of the coastal city, despite lower consumption in every indoor category.",
+      "explanation": "Arid City used 42 L vs. 18 L for garden irrigation (more than double), while Coastal City used slightly more in every indoor category."
+    },
+    {
+      "id": "t13-read-4",
+      "section": "reading",
+      "partLabel": "Task 1 Process Sequencing",
+      "prompt": "In the geothermal power generation sequence, what occurs immediately after hot water is pumped to the surface?",
+      "scriptOrPassage": "Geothermal Power Plant Process:\n1. Cold water is pumped down an injection well 4.5 km underground.\n2. Water passes through hot fractured rock in the geothermal zone.\n3. Superheated water is pumped up through a production well to a surface condenser.\n4. Inside the condenser, the hot water flashes into steam.\n5. Pressurized steam drives a turbine connected to an electrical generator.\n6. Electricity is routed to the regional power grid while cooled water returns to the injection well.",
+      "options": [
+        "Cold water is injected 4.5 km underground for the first time.",
+        "The superheated water enters a surface condenser where it is converted into steam.",
+        "The turbine cools the water before it reaches the production well.",
+        "Electricity is distributed directly from the fractured rock to the regional grid."
+      ],
+      "correctOption": "The superheated water enters a surface condenser where it is converted into steam.",
+      "explanation": "Step 3 delivers superheated water to the surface condenser, and Step 4 converts it into steam before driving the turbine."
+    },
+    {
+      "id": "t13-read-5",
+      "section": "reading",
+      "partLabel": "Task 1 Trend Grouping",
+      "prompt": "Which grouping strategy best organizes a Task 1 report on the municipal recycling data?",
+      "scriptOrPassage": "Municipal Recycling Rates by Material (% of Collected Waste):\n| Material | 2014 | 2019 | 2024 |\n|---|---|---|---|\n| Cardboard & Paper | 62% | 71% | 78% |\n| Aluminum Cans | 58% | 66% | 74% |\n| Glass Bottles | 45% | 48% | 51% |\n| Flexible Plastics | 9% | 11% | 14% |\n| Textile Waste | 12% | 10% | 11% |",
+      "options": [
+        "Focus exclusively on aluminum cans and omit textile waste because it declined.",
+        "Speculate on why consumers dislike sorting flexible plastics.",
+        "Describe every cell in chronological order from 2014 to 2024 without comparing any materials.",
+        "Group high-performing rising materials (cardboard, aluminum, glass) in one body paragraph and low-performing stagnant materials (plastics, textiles) in the second."
+      ],
+      "correctOption": "Group high-performing rising materials (cardboard, aluminum, glass) in one body paragraph and low-performing stagnant materials (plastics, textiles) in the second.",
+      "explanation": "IELTS Task 1 rewards logical grouping by performance/trend rather than mechanical lists or personal speculation."
+    },
+    {
+      "id": "t13-read-6",
+      "section": "reading",
+      "partLabel": "Task 1 Outlier Detection",
+      "prompt": "Which faculty represents the clearest exception to the general relationship between employment rate and starting salary?",
+      "scriptOrPassage": "University Graduate Outcomes Six Months After Graduation (2024):\n| Faculty | Employed Full-Time (%) | Median Starting Salary (USD) |\n|---|---|---|\n| Computer Science | 91% | 78,000 |\n| Nursing & Health | 95% | 64,000 |\n| Civil Engineering | 88% | 71,000 |\n| Economics | 82% | 69,000 |\n| Fine Arts | 61% | 41,000 |",
+      "options": [
+        "Fine Arts had a higher starting salary than Civil Engineering.",
+        "Computer Science recorded the lowest employment rate but the highest salary.",
+        "Nursing & Health achieved the highest full-time employment rate (95%) despite ranking fourth in median starting salary.",
+        "Economics graduates earned more than Computer Science graduates."
+      ],
+      "correctOption": "Nursing & Health achieved the highest full-time employment rate (95%) despite ranking fourth in median starting salary.",
+      "explanation": "Nursing & Health led employment at 95%, yet its $64,000 median salary trailed Computer Science, Civil Engineering, and Economics."
+    },
+    {
+      "id": "t13-read-7",
+      "section": "reading",
+      "partLabel": "Task 1 Map Change Summary",
+      "prompt": "Which statement accurately synthesizes the land-use transformation described below?",
+      "scriptOrPassage": "Portview Waterfront Redevelopment (2000 vs. 2025):\n- 2000: Two timber warehouses on the western pier; open-air coal depot in the center; single-lane freight road along the northern edge; rocky beach to the east.\n- 2025: Warehouses converted into a maritime museum and craft market; coal depot replaced by a landscaped public park and amphitheater; freight road widened into a tram-and-cycle boulevard; eastern beach upgraded with a wooden boardwalk and ferry terminal.",
+      "options": [
+        "All original waterfront structures were demolished to make room for expanded coal shipping facilities.",
+        "The eastern side remained completely untouched between 2000 and 2025.",
+        "The northern edge lost all transportation access after the freight road was removed.",
+        "Portview shifted from an industrial freight and storage waterfront into a cultural, recreational, and public-transit district."
+      ],
+      "correctOption": "Portview shifted from an industrial freight and storage waterfront into a cultural, recreational, and public-transit district.",
+      "explanation": "Warehouses, a coal depot, and a freight road were transformed into a museum, market, park, amphitheater, tram boulevard, boardwalk, and ferry terminal."
+    },
+    {
+      "id": "t13-read-8",
+      "section": "reading",
+      "partLabel": "Task 1 Crossover Point",
+      "prompt": "According to the library borrowing table, when did digital checkouts overtake print books?",
+      "scriptOrPassage": "Annual Public Library Checkouts (Thousands):\n| Format | 2018 | 2020 | 2022 | 2024 |\n|---|---|---|---|---|\n| Print Books | 410 | 320 | 295 | 270 |\n| E-Books | 120 | 210 | 250 | 290 |\n| Audiobooks | 45 | 85 | 130 | 175 |",
+      "options": [
+        "Combined digital formats (e-books plus audiobooks) surpassed print books by 2022, while e-books alone overtook print books between 2022 and 2024.",
+        "Print books remained higher than combined digital formats in every year shown.",
+        "Audiobooks alone surpassed print books in 2020.",
+        "E-books overtook print books before 2018."
+      ],
+      "correctOption": "Combined digital formats (e-books plus audiobooks) surpassed print books by 2022, while e-books alone overtook print books between 2022 and 2024.",
+      "explanation": "In 2022, e-books (250k) + audiobooks (130k) = 380k > print (295k); by 2024, e-books alone (290k) exceeded print (270k)."
+    },
+    {
+      "id": "t13-read-9",
+      "section": "reading",
+      "partLabel": "Task 1 Feature Selection",
+      "prompt": "Which detail is LEAST appropriate to include in an IELTS Academic Writing Task 1 report?",
+      "scriptOrPassage": "Chart: Monthly Tourist Arrivals in Alpine Valley (2024)\nPeak months: July (84,000), August (91,000), December (72,000).\nTrough months: April (19,000), November (22,000).",
+      "options": [
+        "Tourist arrivals exhibited a bimodal pattern, peaking in late summer and again in December.",
+        "Hotels should offer 40% discounts in April and November to attract budget travelers.",
+        "August attracted nearly five times as many visitors as April.",
+        "Arrivals dropped sharply during the shoulder months of April and November."
+      ],
+      "correctOption": "Hotels should offer 40% discounts in April and November to attract budget travelers.",
+      "explanation": "Task 1 requires objective reporting of visual/tabular data without giving policy recommendations or personal opinions."
+    },
+    {
+      "id": "t13-read-10",
+      "section": "reading",
+      "partLabel": "Task 1 Cyclic Process Check",
+      "prompt": "What distinguishes the closed-loop glass recycling process from a linear manufacturing process?",
+      "scriptOrPassage": "Closed-Loop Glass Bottle Recycling:\n1. Used bottles are collected from curbside bins and sorted by color (clear, green, amber).\n2. Sorted glass is washed to remove labels and metal caps, then crushed into cullet.\n3. Cullet is melted in a furnace at 1,500°C with minimal raw silica sand.\n4. Molten glass is blown into molds to form new bottles.\n5. New bottles are filled, distributed to retailers, used by consumers, and returned to curbside bins.",
+      "options": [
+        "Color sorting occurs after molten glass is blown into molds.",
+        "Glass bottles can only be melted once before being sent to landfill.",
+        "The final consumer-use stage feeds directly back into curbside collection, creating a continuous cycle.",
+        "Raw silica sand is the sole ingredient in every cycle."
+      ],
+      "correctOption": "The final consumer-use stage feeds directly back into curbside collection, creating a continuous cycle.",
+      "explanation": "Step 5 explicitly returns used bottles to curbside bins, closing the loop."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t13-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Data Trend Prepositions",
+      "prompt": "Choose the accurate preposition pair: 'Solar generation rose ___ 4% in 2015 ___ 18% in 2025, an increase ___ 14 percentage points.'",
+      "options": [
+        "from / by / at",
+        "at / to / by",
+        "by / at / in",
+        "from / to / of"
+      ],
+      "correctOption": "from / to / of",
+      "explanation": "Use 'rise from X to Y' for start and end values, and 'an increase of Z' to specify the magnitude of change."
+    },
+    {
+      "id": "t13-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Percentage vs. Percentage Points",
+      "prompt": "If a country's wind energy share moves from 20% to 30%, which phrasing is mathematically precise?",
+      "options": [
+        "It rose by 10 percentage points, representing a 50% relative increase.",
+        "It rose by 10% and doubled its original share.",
+        "It increased to 10 percentage points overall.",
+        "It grew by 50 percentage points over the decade."
+      ],
+      "correctOption": "It rose by 10 percentage points, representing a 50% relative increase.",
+      "explanation": "30% minus 20% is 10 percentage points, and (30 - 20) / 20 = 50% relative growth."
+    },
+    {
+      "id": "t13-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Paired Data Syntax",
+      "prompt": "Select the sentence that uses 'respectively' accurately.",
+      "options": [
+        "Wind accounted for 36% of electricity, respectively.",
+        "In 2025, wind and solar accounted for 36% and 18% of Nordland's electricity, respectively.",
+        "In 2025, Nordland generated 36% respectively from wind and solar.",
+        "Respectively, wind and solar were the fastest-growing renewable sources."
+      ],
+      "correctOption": "In 2025, wind and solar accounted for 36% and 18% of Nordland's electricity, respectively.",
+      "explanation": "'Respectively' maps two or more listed items in order to corresponding values."
+    },
+    {
+      "id": "t13-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Process Passive Voice",
+      "prompt": "Which sentence uses the appropriate academic passive structure for a manufacturing process?",
+      "options": [
+        "Once they are crushing the washed glass, the furnace melts it by itself.",
+        "Once the washed glass has been crushed into cullet, it is transferred to a furnace heated to 1,500°C.",
+        "The washed glass is crush into cullet before it is transfer to the furnace.",
+        "Once the washed glass crushes into cullet, it transfers to a furnace heating to 1,500°C."
+      ],
+      "correctOption": "Once the washed glass has been crushed into cullet, it is transferred to a furnace heated to 1,500°C.",
+      "explanation": "Industrial processes typically use present passive ('is transferred') and present perfect passive ('has been crushed') to show completed stages."
+    },
+    {
+      "id": "t13-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Contrastive Subordination",
+      "prompt": "Complete the comparison: '___ coal's share plummeted from 44% to 12%, hydropower held steady at 6% throughout the period.'",
+      "options": [
+        "Whereas",
+        "Because of",
+        "Furthermore",
+        "Despite"
+      ],
+      "correctOption": "Whereas",
+      "explanation": "'Whereas' introduces a contrasting finite clause; 'Despite' and 'Because of' require noun phrases."
+    },
+    {
+      "id": "t13-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Proportion Verbs",
+      "prompt": "Which verb phrase best completes the sentence: 'Private cars ___ just over half of all daily commutes in 2016.'?",
+      "options": [
+        "consisted to",
+        "comprised of",
+        "occupied with",
+        "accounted for"
+      ],
+      "correctOption": "accounted for",
+      "explanation": "'Account for' cleanly expresses percentage share; 'comprise' does not take 'of' in active voice, and 'consist' takes 'of'."
+    },
+    {
+      "id": "t13-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Adverb-Verb Collocation",
+      "prompt": "Which collocation accurately describes a slight, gradual upward movement from 45% to 51% over ten years?",
+      "options": [
+        "collapsed marginally",
+        "skyrocketed dramatically",
+        "edged up modestly",
+        "plummeted sharply"
+      ],
+      "correctOption": "edged up modestly",
+      "explanation": "A 6-percentage-point rise over a decade is a modest upward movement, not a surge or collapse."
+    },
+    {
+      "id": "t13-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Map Redevelopment Verbs",
+      "prompt": "Which sentence accurately describes turning old warehouses into a museum?",
+      "options": [
+        "The two timber warehouses expanded from a maritime museum and craft market.",
+        "The two timber warehouses were erected into a maritime museum.",
+        "The two timber warehouses on the western pier were converted into a maritime museum and craft market.",
+        "The two timber warehouses were demolished into a maritime museum and craft market."
+      ],
+      "correctOption": "The two timber warehouses on the western pier were converted into a maritime museum and craft market.",
+      "explanation": "'Converted into' accurately expresses repurposing an existing building without demolishing it."
+    },
+    {
+      "id": "t13-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Participle Clause for Data",
+      "prompt": "Choose the grammatically accurate participle clause: 'Print book checkouts declined steadily, ___ from 410,000 in 2018 to 270,000 in 2024.'",
+      "options": [
+        "falling",
+        "to falling",
+        "fell",
+        "fallen"
+      ],
+      "correctOption": "falling",
+      "explanation": "A present participle ('falling') smoothly adds numerical detail to the main clause."
+    },
+    {
+      "id": "t13-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Approximation Language",
+      "prompt": "Which phrase accurately describes 48.7% in an academic data report?",
+      "options": [
+        "precisely two-thirds",
+        "just under half",
+        "well over half",
+        "roughly a quarter"
+      ],
+      "correctOption": "just under half",
+      "explanation": "48.7% is slightly below 50%, so 'just under half' is both accurate and idiomatic for Task 1."
+    },
+    {
+      "id": "t13-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Comparative Multipliers",
+      "prompt": "If August had 91,000 visitors and April had 19,000 visitors, which comparison is most accurate?",
+      "options": [
+        "August recorded five times fewer visitors than April.",
+        "August recorded exactly twice as many visitors as April.",
+        "April had almost five times more visitors than August.",
+        "August recorded nearly five times as many visitors as April."
+      ],
+      "correctOption": "August recorded nearly five times as many visitors as April.",
+      "explanation": "91,000 / 19,000 ≈ 4.79, which is accurately expressed as 'nearly five times as many'."
+    },
+    {
+      "id": "t13-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Timeframe Tense Control",
+      "prompt": "Which tense is most appropriate when describing projected 2035 energy figures in a Task 1 table?",
+      "options": [
+        "Offshore wind was supplying 42% of total electricity by 2035.",
+        "Offshore wind supplied 42% of total electricity by 2035.",
+        "Offshore wind has been supplying 42% of total electricity in 2035.",
+        "Offshore wind is projected to supply 42% of total electricity by 2035."
+      ],
+      "correctOption": "Offshore wind is projected to supply 42% of total electricity by 2035.",
+      "explanation": "Future forecasts require projection structures such as 'is projected to', 'is forecast to', or 'is expected to'."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": [
+    {
+      "id": "t13-wrt-1",
+      "partLabel": "Task 1: Table (Energy Transition)",
+      "prompt": "The table below shows the percentage share of electricity generated from five energy sources in Nordland between 2015 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "contextText": "Electricity Generation Share in Nordland (% of Total Output):\n| Energy Source | 2015 | 2018 | 2021 | 2025 |\n|---|---|---|---|---|\n| Coal | 44% | 36% | 23% | 12% |\n| Natural Gas | 31% | 34% | 32% | 28% |\n| Wind | 15% | 18% | 27% | 36% |\n| Solar | 4% | 6% | 12% | 18% |\n| Hydropower | 6% | 6% | 6% | 6% |",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-2",
+      "partLabel": "Task 1: Comparative Data (Urban Commuting)",
+      "prompt": "The table compares the primary commuting modes used by residents in two mid-sized cities, Harborview and Oakridge, in 2016 and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "contextText": "Primary Commuting Mode Share (% of Daily Work Trips):\n| Mode | Harborview 2016 | Harborview 2024 | Oakridge 2016 | Oakridge 2024 |\n|---|---|---|---|---|\n| Private Car | 54% | 39% | 68% | 61% |\n| Metro / Light Rail | 22% | 34% | 8% | 15% |\n| Public Bus | 16% | 14% | 15% | 13% |\n| Bicycle / E-bike | 5% | 10% | 4% | 6% |\n| Walking | 3% | 3% | 5% | 5% |",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-3",
+      "partLabel": "Task 1: Breakdown Table (Household Water Use)",
+      "prompt": "The table shows average daily household water consumption per person across five domestic categories in three climate zones in 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "contextText": "Daily Household Water Consumption (Liters per Person, 2024):\n| Category | Arid Inland | Temperate Coastal | Humid Tropical |\n|---|---|---|---|\n| Garden & Outdoor | 48 | 18 | 9 |\n| Showers & Baths | 36 | 42 | 52 |\n| Laundry | 24 | 26 | 30 |\n| Toilet Flushing | 22 | 24 | 23 |\n| Kitchen & Drinking | 15 | 16 | 18 |\n| Total Daily Liters | 145 | 126 | 132 |",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-4",
+      "partLabel": "Task 1: Process Diagram (Geothermal Power)",
+      "prompt": "The process breakdown below illustrates how electricity is produced in a deep geothermal power plant. Summarize the information by selecting and reporting the main features, and explain each stage clearly.",
+      "contextText": "Geothermal Power Generation Process:\n- Stage 1 (Cold Water Storage & Injection): Surface cold water is pumped down a 4.5 km vertical injection well.\n- Stage 2 (Geothermal Heating Zone): Water flows horizontally through porous, fractured hot rock layers heated naturally by Earth's crust.\n- Stage 3 (Production Well): Superheated water is pumped back to the surface through a second 4.5 km production well.\n- Stage 4 (Condenser & Flash Chamber): Pressure drops inside the surface condenser, turning the superheated water into high-pressure steam.\n- Stage 5 (Turbine & Generator): Steam spins a turbine shaft connected to an electrical generator, producing alternating current.\n- Stage 6 (Grid & Closed Loop): Electricity is stepped up via a transformer to the regional power grid, while condensed water is cooled and routed back to the injection well.",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-5",
+      "partLabel": "Task 1: Multi-Year Table (Municipal Recycling)",
+      "prompt": "The table displays the percentage of collected municipal waste recycled across five material categories in a European region from 2014 to 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "contextText": "Municipal Recycling Rates by Material (% of Collected Waste):\n| Material | 2014 | 2019 | 2024 |\n|---|---|---|---|\n| Cardboard & Paper | 62% | 71% | 78% |\n| Aluminum Cans | 58% | 66% | 74% |\n| Glass Bottles | 45% | 48% | 51% |\n| Flexible Plastics | 9% | 11% | 14% |\n| Textile Waste | 12% | 10% | 11% |",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-6",
+      "partLabel": "Task 1: Dual-Metric Table (Graduate Outcomes)",
+      "prompt": "The table compares full-time employment rates, further study rates, and median starting salaries across five university faculties six months after graduation in 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "contextText": "Graduate Outcomes Six Months Post-Graduation (2024):\n| Faculty | Full-Time Employment | Further Study | Median Starting Salary (USD) |\n|---|---|---|---|\n| Nursing & Health | 95% | 3% | 64,000 |\n| Computer Science | 91% | 6% | 78,000 |\n| Civil Engineering | 88% | 8% | 71,000 |\n| Economics | 82% | 14% | 69,000 |\n| Fine Arts | 61% | 22% | 41,000 |",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-7",
+      "partLabel": "Task 1: Process Breakdown (Closed-Loop Glass Recycling)",
+      "prompt": "The diagram breakdown below outlines the closed-loop recycling process for used glass bottles. Summarize the information by selecting and reporting the main features, and describe the sequence of stages.",
+      "contextText": "Closed-Loop Glass Bottle Recycling Stages:\n1. Collection: Consumers place empty glass bottles into neighborhood recycling banks.\n2. Transport & Sorting: Trucks deliver bottles to a treatment plant where optical sensors sort glass into clear, green, and amber streams.\n3. Washing & Crushing: High-pressure water removes paper labels and adhesives; magnets extract metal caps before crushers break glass into small fragments called cullet.\n4. Melting: Cullet is blended with small amounts of silica sand, soda ash, and limestone, then melted in a furnace at 1,500°C.\n5. Molding: Gobs of molten glass are shaped in two-stage blow molds to form new bottles.\n6. Inspection & Refilling: Automated cameras check wall thickness and defects before bottles are filled, sold in supermarkets, and eventually returned to recycling banks.",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-8",
+      "partLabel": "Task 1: Trend Table (Public Library Formats)",
+      "prompt": "The table illustrates annual public library checkouts by media format in a metropolitan library network between 2018 and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "contextText": "Metropolitan Library Annual Checkouts (in Thousands):\n| Media Format | 2018 | 2020 | 2022 | 2024 |\n|---|---|---|---|---|\n| Print Books | 410 | 320 | 295 | 270 |\n| E-Books | 120 | 210 | 250 | 290 |\n| Audiobooks | 45 | 85 | 130 | 175 |\n| DVDs & Physical Media | 95 | 52 | 28 | 12 |\n| Total Checkouts | 670 | 667 | 703 | 747 |",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-9",
+      "partLabel": "Task 1: Site Transformation (Waterfront Redevelopment)",
+      "prompt": "The two site descriptions below compare the layout of the Portview Waterfront in 2000 and after redevelopment in 2025. Summarize the information by selecting and reporting the main changes.",
+      "contextText": "Portview Waterfront Layout Comparison:\n- 2000 Layout:\n  * North edge: Single-lane freight road connecting to a rail siding.\n  * West pier: Two brick timber warehouses and a cargo crane.\n  * Center: Open-air coal storage depot surrounded by chain-link fencing.\n  * East shore: Unpaved rocky shoreline with a small fishing jetty.\n- 2025 Layout:\n  * North edge: Freight road widened into a two-lane tramway and protected cycle boulevard; rail siding removed.\n  * West pier: Warehouses restored and converted into a maritime museum and indoor craft market; cargo crane retained as a heritage sculpture.\n  * Center: Coal depot cleared and replaced by a landscaped public park, playground, and open-air amphitheater.\n  * East shore: Wooden boardwalk constructed along the shoreline; fishing jetty expanded into a passenger ferry terminal.",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    },
+    {
+      "id": "t13-wrt-10",
+      "partLabel": "Task 1: Agricultural Process (Natural Coffee Drying)",
+      "prompt": "The process breakdown below shows how harvested coffee cherries are converted into green export beans using the natural dry-processing method. Summarize the information by selecting and reporting the main stages.",
+      "contextText": "Natural (Dry) Coffee Processing Sequence:\n1. Selective Harvesting: Farmers hand-pick ripe red coffee cherries at peak sugar content.\n2. Sorting & Winnowing: Cherries are placed in water tanks or mesh trays to remove twigs, leaves, and unripe or damaged floaters.\n3. Sun Drying on Raised Beds: Whole cherries are spread in thin layers on elevated mesh tables for 18 to 25 days and raked every few hours to prevent mold.\n4. Moisture Verification: Technicians test dried pods until internal bean moisture drops from ~60% to 11%.\n5. Resting in Silos: Dried cherries rest in breathable silos for 3 to 4 weeks so moisture equalizes.\n6. Hulling & Grading: Mechanical hullers strip the dried husk and parchment layer, leaving green coffee beans that are graded by size and density, then packed into 60 kg jute sacks for export.",
+      "minWords": 150,
+      "recommendedMinutes": 20
+    }
+  ]
+}

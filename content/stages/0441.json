@@ -1,0 +1,322 @@
+{
+  "stageId": 441,
+  "stageNumber": 441,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Debating Free Will, Agency & Determinism",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Advanced concession & rhetorical questioning",
+  "vocabTheme": "Agency, autonomy, causality, nuance",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Advanced concession & rhetorical questioning",
+    "grammarSummary": "At C2, concede complex counterarguments with structures like \"Notwithstanding + NP\", \"Be that as it may\", and \"Try as [subject] might\", then pivot with rhetorical questions or understated skepticism.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding compelling neural data, I am not entirely convinced that human agency is an illusion.",
+      "Try as hard determinists might to erase moral responsibility, our legal institutions still presuppose choice.",
+      "Be that as it may, can a society truly function if we treat every deliberate act as mere chemistry?"
+    ],
+    "indonesianNote": "Pada tingkat C2, hindari sekadar memakai \"although\" atau \"but\" berulang kali. Gunakan konsesi bernuansa seperti \"Notwithstanding...\" (terlepas dari), \"Be that as it may\" (meski demikian), dan \"Try as [subjek] might\" (sekeras apa pun upaya...) untuk terdengar tajam sekaligus elegan dalam debat filosofis.",
+    "vocab": [
+      {
+        "word": "agency",
+        "pos": "noun",
+        "ipa": "/ˈeɪdʒənsi/",
+        "meaningEn": "The capacity of an individual to act independently and choose",
+        "glossId": "daya kehendak",
+        "example": "Even under severe social pressure, people retain a fragile measure of moral agency."
+      },
+      {
+        "word": "determinism",
+        "pos": "noun",
+        "ipa": "/dɪˈtɜːrmɪnɪzəm/",
+        "meaningEn": "The doctrine that every event follows inevitably from prior causes",
+        "glossId": "determinisme",
+        "example": "Strict determinism leaves little room for genuine regret or praise."
+      },
+      {
+        "word": "autonomy",
+        "pos": "noun",
+        "ipa": "/ɔːˈtɑːnəmi/",
+        "meaningEn": "Self-governance and freedom from external control over one's decisions",
+        "glossId": "otonomi diri",
+        "example": "Philosophers still dispute how much personal autonomy survives algorithmic nudging."
+      },
+      {
+        "word": "causality",
+        "pos": "noun",
+        "ipa": "/kɔːˈzæləti/",
+        "meaningEn": "The relationship between an event and the effect it produces",
+        "glossId": "hubungan sebab akibat",
+        "example": "Tracing human choices back to physical causality rarely settles ethical debates."
+      },
+      {
+        "word": "notwithstanding",
+        "pos": "preposition",
+        "ipa": "/ˌnɑːtwɪθˈstændɪŋ/",
+        "meaningEn": "In spite of a stated fact, obstacle, or counterargument",
+        "glossId": "terlepas dari",
+        "example": "Notwithstanding decades of brain imaging, consciousness remains stubbornly elusive."
+      },
+      {
+        "word": "albeit",
+        "pos": "conjunction",
+        "ipa": "/ɔːlˈbiːɪt/",
+        "meaningEn": "Although; introducing a brief qualifying concession within a clause",
+        "glossId": "kendatipun",
+        "example": "We shape our own character, albeit within boundaries set by genetics and upbringing."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s441-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to form a C2 concessive sentence on free will.",
+      "targetSentence": "Notwithstanding compelling brain scans, I am not entirely convinced autonomy is mythical.",
+      "wordTiles": [
+        "notwithstanding",
+        "compelling",
+        "brain",
+        "scans",
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "autonomy",
+        "is",
+        "mythical",
+        "despite",
+        "although"
+      ],
+      "hint": "Begin with \"Notwithstanding\" followed by the noun phrase, then use the understated doubt clause.",
+      "explanation": "\"Notwithstanding + NP\" introduces a formal concession, while \"not entirely convinced\" delivers measured C2 litotes."
+    },
+    {
+      "id": "s441-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted concessive clause about determinism.",
+      "targetSentence": "Try as theorists might, causality hardly explains our sense of regret.",
+      "wordTiles": [
+        "try",
+        "as",
+        "theorists",
+        "might",
+        "causality",
+        "hardly",
+        "explains",
+        "our",
+        "sense",
+        "of",
+        "regret",
+        "may",
+        "barely"
+      ],
+      "hint": "Use the fronted pattern \"Try as [subject] might\".",
+      "explanation": "\"Try as [subject] might\" is a high-register concessive structure meaning \"no matter how hard they try\"."
+    },
+    {
+      "id": "s441-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a nuanced concession with \"albeit\".",
+      "targetSentence": "We exercise real agency, albeit inside constraints we rarely choose ourselves.",
+      "wordTiles": [
+        "we",
+        "exercise",
+        "real",
+        "agency",
+        "albeit",
+        "inside",
+        "constraints",
+        "we",
+        "rarely",
+        "choose",
+        "ourselves",
+        "whereas",
+        "unless"
+      ],
+      "hint": "Place \"albeit\" directly before the prepositional phrase \"inside constraints\".",
+      "explanation": "\"Albeit\" introduces a compact verbless concession without needing a full finite clause."
+    },
+    {
+      "id": "s441-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the philosophical concession: \"___ that as it may, moral accountability cannot simply evaporate overnight.\"",
+      "targetSentence": "Be that as it may, moral accountability cannot simply evaporate overnight.",
+      "options": [
+        "Were",
+        "Being",
+        "Be",
+        "Is"
+      ],
+      "correctOption": "Be",
+      "explanation": "The fixed subjunctive idiom \"Be that as it may\" acknowledges a prior point before pivoting to a stronger counterpoint."
+    },
+    {
+      "id": "s441-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the precise phrase to complete the sentence: \"___ to say, the symposium on determinism grew remarkably heated.\"",
+      "targetSentence": "Suffice it to say, the symposium on determinism grew remarkably heated.",
+      "options": [
+        "Sufficient it",
+        "Enough it",
+        "Suffices that",
+        "Suffice it"
+      ],
+      "correctOption": "Suffice it",
+      "explanation": "\"Suffice it to say\" is an established C2 discourse marker used to summarize a complex situation with understated brevity."
+    },
+    {
+      "id": "s441-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the option that corrects the grammatical error in the concessive clause.",
+      "flawedSentence": "Notwithstanding that the evidence is strong, I am not entirely convinced by strict determinism.",
+      "targetSentence": "Notwithstanding the strength of the evidence, I am not entirely convinced by strict determinism.",
+      "options": [
+        "Notwithstanding the strength of the evidence, I am not entirely convinced by strict determinism.",
+        "Notwithstanding of the strong evidence, I am not entirely convinced by strict determinism.",
+        "Notwithstanding the evidence being is strong, I am not entirely convinced by strict determinism.",
+        "Notwithstanding that strong evidence, I am not entirely convinced by strict determinism."
+      ],
+      "correctOption": "Notwithstanding the strength of the evidence, I am not entirely convinced by strict determinism.",
+      "explanation": "\"Notwithstanding\" functions as a preposition taking a noun phrase, not \"that + clause\" or \"of\"."
+    },
+    {
+      "id": "s441-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact philosophical rebuttal.",
+      "targetSentence": "Be that as it may, determinism can hardly absolve deliberate cruelty.",
+      "hint": "Start with \"Be that as it may\" and listen for \"hardly absolve\".",
+      "explanation": "Combines a formal concessive pivot with the understated adverb \"hardly\"."
+    },
+    {
+      "id": "s441-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this rhetorical question with measured, thoughtful pacing.",
+      "targetSentence": "Try as we might to blame biology, can we truly surrender all moral agency?",
+      "phoneticTip": "Pause lightly after \"biology\" and let your pitch rise gently on \"agency\".",
+      "explanation": "Pairing a fronted concession with a rhetorical question creates persuasive C2 cadence."
+    },
+    {
+      "id": "s441-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari batasan biologis, saya belum sepenuhnya yakin kehendak bebas hanyalah ilusi.",
+      "prompt": "Translate into C2 English: \"Terlepas dari batasan biologis, saya belum sepenuhnya yakin kehendak bebas hanyalah ilusi.\"",
+      "targetSentence": "Notwithstanding biological constraints, I am not entirely convinced free will is merely an illusion.",
+      "options": [
+        "Notwithstanding biological constraints, I have proved free will is completely impossible.",
+        "Because of biological constraints, I fully agree free will is merely an illusion.",
+        "Notwithstanding biological constraints, I am not entirely convinced free will is merely an illusion.",
+        "Despite biological freedom, I am entirely convinced illusions create our choices."
+      ],
+      "correctOption": "Notwithstanding biological constraints, I am not entirely convinced free will is merely an illusion.",
+      "explanation": "\"Terlepas dari\" maps cleanly to \"Notwithstanding\", and \"belum sepenuhnya yakin\" matches \"not entirely convinced\"."
+    },
+    {
+      "id": "s441-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Suffice it to say, pure determinism rarely settles real ethical dilemmas.\"",
+      "targetSentence": "Cukup dikatakan bahwa determinisme murni jarang menuntaskan dilema etis yang nyata.",
+      "options": [
+        "Sebaliknya, dilema etis yang nyata membuktikan bahwa determinisme sepenuhnya keliru.",
+        "Cukup dikatakan bahwa determinisme murni jarang menuntaskan dilema etis yang nyata.",
+        "Harus diakui bahwa determinisme murni selalu menyelesaikan semua dilema etis manusia.",
+        "Singkatnya, etika modern tidak pernah membahas gagasan tentang determinisme murni."
+      ],
+      "correctOption": "Cukup dikatakan bahwa determinisme murni jarang menuntaskan dilema etis yang nyata.",
+      "explanation": "\"Suffice it to say\" diterjemahkan secara alami sebagai \"Cukup dikatakan bahwa\"."
+    },
+    {
+      "id": "s441-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each C2 philosophical term with its natural Indonesian equivalent.",
+      "targetSentence": "Matched four core terms on agency and causality.",
+      "pairs": [
+        {
+          "left": "agency",
+          "right": "daya kehendak"
+        },
+        {
+          "left": "autonomy",
+          "right": "otonomi diri"
+        },
+        {
+          "left": "causality",
+          "right": "hubungan sebab akibat"
+        },
+        {
+          "left": "albeit",
+          "right": "kendatipun"
+        }
+      ],
+      "explanation": "Core C2 vocabulary for debating free will and human autonomy."
+    },
+    {
+      "id": "s441-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this seminar exchange on determinism into logical order.",
+      "targetSentence": "Dr. Lin: Neuroscience shows brain activity firing before we consciously decide. Farah: Be that as it may, does an early neural signal really erase deliberation? Dr. Lin: Perhaps not entirely, albeit it forces us to rethink what autonomy means.",
+      "dialogueLines": [
+        {
+          "speaker": "Dr. Lin",
+          "text": "Perhaps not entirely, albeit it forces us to rethink what autonomy means."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Neuroscience shows brain activity firing before we consciously decide."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Be that as it may, does an early neural signal really erase deliberation?"
+        }
+      ],
+      "correctOrder": [
+        "Dr. Lin: Neuroscience shows brain activity firing before we consciously decide.",
+        "Farah: Be that as it may, does an early neural signal really erase deliberation?",
+        "Dr. Lin: Perhaps not entirely, albeit it forces us to rethink what autonomy means."
+      ],
+      "explanation": "Claim -> concessive rhetorical challenge -> qualified synthesis."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s441-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the standup update: \"I ___ finished the migration script and will run tests next.\"",
+      "targetSentence": "I have finished the migration script and will run tests next.",
+      "options": [
+        "did",
+        "have",
+        "was",
+        "am"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews present perfect for completed standup items with immediate relevance."
+    },
+    {
+      "id": "s441-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 270,
+      "prompt": "[Review from Stage 270] Pick the sentence with correct cleft emphasis.",
+      "flawedSentence": "What matter most right now are aligning engineering and design timelines.",
+      "targetSentence": "What matters most right now is aligning engineering and design timelines.",
+      "options": [
+        "What matters most right now is aligning engineering and design timelines.",
+        "What matter most right now is aligning engineering and design timelines.",
+        "What matters most right now are aligning engineering and design timelines.",
+        "What is mattering most right now is aligning engineering and design timelines."
+      ],
+      "correctOption": "What matters most right now is aligning engineering and design timelines.",
+      "explanation": "Reviews singular verb agreement in \"What matters most... is...\" cleft sentences."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,374 @@
+{
+  "testId": 30,
+  "code": "CAM-LIST",
+  "title": "Cambridge-Style Listening & Attitude Practice",
+  "category": "Cambridge-Style Practice",
+  "scoringScale": "Deterministic MCQ % + Estimated Scale",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t30-list-1",
+      "section": "listening",
+      "partLabel": "Part 1: Short Extract 1 (Agreement)",
+      "prompt": "What do the audio-guide designer and the curator agree about the new exhibition tour?",
+      "scriptOrPassage": "Curator: I loved the voice actor's pacing in the medieval bronze room, though I noticed visitors clustering around the doorway whenever a track ran past three minutes. Designer: True, our heat-map logs showed the exact same bottleneck. I had wondered if the background lute music was too loud, but honestly, trimming the commentary to ninety seconds per stop would keep people moving smoothly without cutting the historical detail. Curator: That's precisely what the gallery floor needs.",
+      "options": [
+        "Shortening each audio track will reduce crowding near gallery entrances",
+        "Removing background music is the top priority",
+        "Visitors want more historical dates added to each stop",
+        "The voice actor spoke too rapidly in the bronze room"
+      ],
+      "correctOption": "Shortening each audio track will reduce crowding near gallery entrances",
+      "explanation": "Both speakers agree that trimming the commentary from over three minutes to ninety seconds will relieve the doorway bottlenecks."
+    },
+    {
+      "id": "t30-list-2",
+      "section": "listening",
+      "partLabel": "Part 1: Short Extract 2 (Speaker Feeling)",
+      "prompt": "Why does the woman feel relieved after speaking with the building manager?",
+      "scriptOrPassage": "Man: Did the strata committee make you remove the hives from the hotel roof? Woman: I braced myself for a flat refusal, especially after that false alarm about wasps on the terrace last month. Instead, the manager just asked us to shift the boxes three metres behind the parapet wall so guests don't see them from the café deck. We don't have to re-home a single colony before autumn.",
+      "options": [
+        "The hotel offered to buy all of her autumn honey",
+        "She found a larger rooftop garden across the street",
+        "The strata committee cancelled its monthly inspection",
+        "The beehives can stay on the roof after a minor relocation"
+      ],
+      "correctOption": "The beehives can stay on the roof after a minor relocation",
+      "explanation": "She expected a refusal, so she is relieved that moving the boxes three metres behind the parapet lets the colonies remain."
+    },
+    {
+      "id": "t30-list-3",
+      "section": "listening",
+      "partLabel": "Part 1: Short Extract 3 (Criticism)",
+      "prompt": "What is the radio reviewer's main criticism of the debut historical novel?",
+      "scriptOrPassage": "Reviewer: You can't fault Elena Morales for her archival research—every shipping manifest and dockyard dialect in nineteenth-century Valparaíso rings utterly authentic. Where the book falters is in its final third: subplots that took two hundred pages to simmer are wrapped up in two brisk letters, leaving the protagonist's hard-won transformation feeling oddly abrupt.",
+      "options": [
+        "The historical setting lacks convincing period detail",
+        "There are too few secondary characters in the plot",
+        "Major storylines are resolved too hastily near the end",
+        "The opening chapters move at an overly rapid pace"
+      ],
+      "correctOption": "Major storylines are resolved too hastily near the end",
+      "explanation": "The reviewer praises the research but criticizes how subplots are wrapped up abruptly in two brisk letters in the final third."
+    },
+    {
+      "id": "t30-list-4",
+      "section": "listening",
+      "partLabel": "Part 1: Short Extract 4 (Cause)",
+      "prompt": "What caused the delay to the theatre's technical dress rehearsal?",
+      "scriptOrPassage": "Tech A: I thought we were held up because the custom rain curtain wasn't draining properly. Tech B: No, stage management sorted the pump out by six. What actually stalled us was a firmware mismatch between the rented LED rigging and our house console—every time we cued Act Two's dawn fade, the balcony bars flickered green.",
+      "options": [
+        "Late arrival of the stage management crew",
+        "An incompatibility between rented lights and the main control board",
+        "A power failure across the upper balcony",
+        "A malfunctioning pump inside the stage rain curtain"
+      ],
+      "correctOption": "An incompatibility between rented lights and the main control board",
+      "explanation": "Tech B clarifies the rain pump was fixed early; the actual stall was a firmware mismatch between the rented LEDs and the house console."
+    },
+    {
+      "id": "t30-list-5",
+      "section": "listening",
+      "partLabel": "Part 1: Short Extract 5 (Emphasis)",
+      "prompt": "What does the ceramicist emphasize about wood-firing her stoneware?",
+      "scriptOrPassage": "Host: People assume wood-fired pottery is prized mainly because it looks rustic. Ceramicist: Rusticity is easy to fake with a brush-on glaze. What draws me to a seventy-hour stoking schedule is relinquishing total control—the way drifting pine ash fuses unpredictably onto whichever shoulder of a vessel faces the flame means no two bowls can ever be replicated.",
+      "options": [
+        "Unpredictable ash patterns give every piece a one-of-a-kind finish",
+        "Exact visual consistency across a dinner set is her primary aim",
+        "Seventy-hour firings are more economical than electric kilns",
+        "Brush-on glazes produce stronger stoneware than wood kilns"
+      ],
+      "correctOption": "Unpredictable ash patterns give every piece a one-of-a-kind finish",
+      "explanation": "She emphasizes giving up total control so drifting pine ash creates unique, unrepeatable markings on each vessel."
+    },
+    {
+      "id": "t30-list-6",
+      "section": "listening",
+      "partLabel": "Part 1: Short Extract 6 (Hesitation)",
+      "prompt": "Why does the man hesitate to reserve rooms at the mountain observatory lodge?",
+      "scriptOrPassage": "Woman: The observatory lodge still has two cabins open for the lunar eclipse weekend, and the nightly rate is surprisingly fair. Man: Oh, the price isn't what's giving me pause—nor is the three-hour drive. It's the valley cloud cover forecast; last October we drove all the way up there and stared at solid grey mist until 2 a.m.",
+      "options": [
+        "He thinks the weekend cabin rate is overpriced",
+        "He worries low clouds could block the view of the eclipse",
+        "He dislikes driving three hours on mountain roads at night",
+        "He prefers to attend an astronomy lecture in the city instead"
+      ],
+      "correctOption": "He worries low clouds could block the view of the eclipse",
+      "explanation": "He rules out cost and driving distance, explaining that his hesitation is the valley cloud cover forecast."
+    },
+    {
+      "id": "t30-list-7",
+      "section": "listening",
+      "partLabel": "Part 2: Monologue Detail (Boat Restoration)",
+      "prompt": "Where does the boatyard obtain most of the curved oak timbers needed for hull ribs?",
+      "scriptOrPassage": "Restoring a century-old wooden cutter begins long before a chisel touches timber. Modern sawmills prefer straight, fast-grown trunks, which are useless when you need natural curves for hull ribs. While people imagine we import exotic hardwood, we actually partner with municipal arborists who alert us whenever winter gales topple mature oak trees in public parks. Letting those storm-felled branches air-dry for three years preserves the wood's natural grain strength.",
+      "options": [
+        "From salvaged beams removed from demolished railway bridges",
+        "From overseas dealers supplying tropical hardwood",
+        "From mature park trees blown down during winter storms",
+        "From commercial sawmills specializing in fast-grown timber"
+      ],
+      "correctOption": "From mature park trees blown down during winter storms",
+      "explanation": "The speaker contrasts common assumptions with their real source: municipal arborists supplying storm-felled mature park oaks."
+    },
+    {
+      "id": "t30-list-8",
+      "section": "listening",
+      "partLabel": "Part 2: Monologue Detail (Bioacoustics)",
+      "prompt": "Why does the wildlife researcher mount her acoustic recorders high in the forest canopy?",
+      "scriptOrPassage": "When we began mapping nocturnal owl territories across the national park, our first instinct was to strap weatherproof microphones to tree trunks at eye level—quick to service and easy to hide from hikers. Yet those ground recordings were drowned out by rushing creek water and leaf-litter rustling. Hoisting the units twenty metres into the upper canopy doubled our battery-change time, but it immediately isolated crisp territorial calls across a two-kilometre radius.",
+      "options": [
+        "To avoid low-level interference from streams and rustling leaves",
+        "To capture daytime songbirds nesting in the treetops",
+        "To make battery replacements faster for field assistants",
+        "To prevent hikers from tampering with the equipment"
+      ],
+      "correctOption": "To avoid low-level interference from streams and rustling leaves",
+      "explanation": "Ground-level recordings were obscured by creek water and rustling leaves, so mounting recorders in the canopy yielded clear owl calls."
+    },
+    {
+      "id": "t30-list-9",
+      "section": "listening",
+      "partLabel": "Part 2: Monologue Detail (Traditional Papermaking)",
+      "prompt": "According to the craftsperson, what is the purpose of soaking mulberry bark in icy river water?",
+      "scriptOrPassage": "Visitors watching traditional washi papermaking in February often shiver on our behalf, wondering why we don't work in heated indoor tanks. In fact, cold water is essential to the chemistry of the craft. Submerging boiled kozo bark in near-freezing river currents naturally bleaches the dark outer fibres without harsh chlorine, while also slowing down the plant mucilage so the fibres suspend evenly when we rock the bamboo screen.",
+      "options": [
+        "It speeds up the boiling process to save firewood",
+        "It adds a faint mineral tint prized by calligraphers",
+        "It softens the bamboo screen so it bends without cracking",
+        "It gently whitens the fibres and keeps them evenly suspended"
+      ],
+      "correctOption": "It gently whitens the fibres and keeps them evenly suspended",
+      "explanation": "The craftsperson explains that near-freezing water naturally bleaches the fibres without chlorine and slows the mucilage for even suspension."
+    },
+    {
+      "id": "t30-list-10",
+      "section": "listening",
+      "partLabel": "Part 2: Monologue Detail (Glacial Hydrology)",
+      "prompt": "What unexpectedly damaged the hydrologist's meltwater monitoring probes?",
+      "scriptOrPassage": "We engineered our pressure sensors to survive sub-zero temperatures and boulders rolling down the glacial riverbed, so we felt fairly confident leaving them bolted to bedrock over the summer. When we retrieved the array in September, three casings were intact, yet every solar cable had been chewed straight through. It turned out alpine marmots had developed a taste for the soy-based insulation coating the wires.",
+      "options": [
+        "Local rodents biting through the plant-based wire insulation",
+        "Sudden freezing temperatures cracking the pressure gauges",
+        "High summer water pressure ripping bolts out of the bedrock",
+        "Heavy boulders colliding with the sensor casings"
+      ],
+      "correctOption": "Local rodents biting through the plant-based wire insulation",
+      "explanation": "While the casings survived cold and boulders, alpine marmots chewed through the soy-based insulation on the solar cables."
+    },
+    {
+      "id": "t30-list-11",
+      "section": "listening",
+      "partLabel": "Part 2: Monologue Detail (Urban Planning)",
+      "prompt": "Which single change produced the largest increase in local foot traffic at the revitalized night market?",
+      "scriptOrPassage": "When the district council redesigned the historic waterfront night market, merchants initially campaigned for discounted parking passes and neon archway signs. Both were installed, yet weekday visitor counts barely budged. Everything shifted once planners converted two adjoining alleys into shaded, car-free dining lanes with shared tables and drinking-water stations—local families suddenly lingered for two hours instead of grabbing takeaway and rushing home.",
+      "options": [
+        "Installing bright neon archways along the waterfront",
+        "Offering half-price parking vouchers to weekday shoppers",
+        "Turning nearby alleys into pedestrian dining zones with seating",
+        "Extending vendor operating hours past midnight"
+      ],
+      "correctOption": "Turning nearby alleys into pedestrian dining zones with seating",
+      "explanation": "Parking discounts and neon signs barely changed foot traffic; shaded, car-free dining lanes with shared tables drove the surge."
+    },
+    {
+      "id": "t30-list-12",
+      "section": "listening",
+      "partLabel": "Part 2: Monologue Detail (Botanical Illustration)",
+      "prompt": "Why does the botanical illustrator say hand-painted plates remain indispensable to seed banks?",
+      "scriptOrPassage": "Students frequently ask why a twenty-first-century seed bank still commissions watercolour plates when macro lenses can capture a blossom in a fraction of a second. A camera, however, only freezes one flawed individual specimen on a single afternoon. In a single composite illustration, I can depict a cross-section of a seed pod, its root hair geometry, and three seasonal leaf stages simultaneously with zero depth-of-field blur.",
+      "options": [
+        "Field botanists are not permitted to carry cameras inside seed vaults",
+        "One drawing can combine multiple growth stages and internal details clearly",
+        "Macro photography cannot accurately reproduce rare flower colours",
+        "Watercolour pigments last longer in digital archives than RAW photo files"
+      ],
+      "correctOption": "One drawing can combine multiple growth stages and internal details clearly",
+      "explanation": "Unlike a photo of one specimen at one moment, a composite illustration shows cross-sections and multiple seasonal stages simultaneously in sharp focus."
+    },
+    {
+      "id": "t30-list-13",
+      "section": "listening",
+      "partLabel": "Part 3: Interview (Attitude & Opinion)",
+      "prompt": "What does the Foley artist imply about using real-world objects to record movie sound effects?",
+      "scriptOrPassage": "Interviewer: Surely recording actual rain on a tin roof is easier than inventing tricks in a studio? Foley Artist: You'd think so, wouldn't you? In reality, raw field audio of real rain often sounds like dull radio static once compressed for cinema speakers. Audiences expect a heightened, hyper-clear version of reality—sometimes slow-simmering bacon grease or dry lentils trickling onto parchment reads as far more convincing rainfall to the human ear than the genuine downpour outside.",
+      "options": [
+        "Audiences can usually tell immediately when a sound effect has been faked",
+        "Studio props are mainly chosen because outdoor microphones are too fragile",
+        "Modern cinema speakers distort studio recordings more than field audio",
+        "Authentic sounds often feel less convincing on screen than stylized substitutes"
+      ],
+      "correctOption": "Authentic sounds often feel less convincing on screen than stylized substitutes",
+      "explanation": "She notes that real rain often sounds like dull static once compressed, whereas stylized studio substitutes read as more convincing to viewers."
+    },
+    {
+      "id": "t30-list-14",
+      "section": "listening",
+      "partLabel": "Part 3: Interview (Professional View)",
+      "prompt": "How does the industrial ergonomist view the trend toward all-touchscreen cockpit interfaces?",
+      "scriptOrPassage": "Interviewer: Sleek glass touchscreens look futuristic and save dashboard weight. Are physical switches finally obsolete? Ergonomist: On a smooth runway, glass looks wonderful. Put a pilot in moderate turbulence wearing flight gloves, though, and hunting for a flat submenu icon eats up precious cognitive bandwidth. Physical toggles with distinct shapes let your fingertips verify a setting without taking your eyes off the horizon—removing them entirely is a step backward for safety.",
+      "options": [
+        "She considers eliminating tactile switches a safety regression under demanding conditions",
+        "She supports full touchscreens provided pilots wear specialized gloves",
+        "She thinks younger pilots adapt effortlessly to flat menu hierarchies",
+        "She believes weight savings outweigh minor usability drawbacks"
+      ],
+      "correctOption": "She considers eliminating tactile switches a safety regression under demanding conditions",
+      "explanation": "She explicitly states that removing physical toggles entirely is a step backward for safety during turbulence and high workload."
+    },
+    {
+      "id": "t30-list-15",
+      "section": "listening",
+      "partLabel": "Part 3: Interview (Opinion)",
+      "prompt": "What surprised the heritage baker most when she reintroduced nineteenth-century wheat varieties?",
+      "scriptOrPassage": "Interviewer: Were customers put off by the darker crumb and denser texture of heritage rye and spelt? Baker: I braced for complaints about the crust, yet diners embraced the nutty flavour immediately. What genuinely caught me off guard was how much I had to unlearn as a baker—commercial flour behaves identically every Tuesday, whereas heritage grain shifts its water absorption with every harvest's rainfall, forcing us to judge dough by feel rather than fixed recipes.",
+      "options": [
+        "How much longer heritage loaves stayed fresh on the shelf",
+        "Having to adapt her baking technique to each harvest's changing hydration",
+        "The difficulty of sourcing stone mills to grind the grain",
+        "Customers rejecting the darker colour and nuttier flavour"
+      ],
+      "correctOption": "Having to adapt her baking technique to each harvest's changing hydration",
+      "explanation": "She notes customers loved the taste, but she was caught off guard by having to unlearn fixed recipes and adjust water absorption by feel."
+    },
+    {
+      "id": "t30-list-16",
+      "section": "listening",
+      "partLabel": "Part 3: Interview (Motivation)",
+      "prompt": "Why does the marine cartographer find deep-sea canyon mapping personally compelling?",
+      "scriptOrPassage": "Interviewer: After fifteen years aboard survey ships, doesn't watching sonar lines scroll across a monitor grow monotonous? Cartographer: Never for a minute. We have higher-resolution maps of the far side of Mars than of our own continental shelves. Watching an uncharted volcanic ridge or an ancient submerged river delta materialize on screen in real time still feels like pulling back a curtain on a hidden planet right beneath our keels.",
+      "options": [
+        "It helps commercial trawlers locate deeper fishing grounds",
+        "It allows her to compare seafloor data directly with Martian geology",
+        "She enjoys the quiet routine of long voyages away from shore",
+        "It offers the thrill of revealing vast, unexplored Earth topography in real time"
+      ],
+      "correctOption": "It offers the thrill of revealing vast, unexplored Earth topography in real time",
+      "explanation": "She compares real-time sonar mapping of uncharted ridges and submerged deltas to revealing a hidden planet."
+    },
+    {
+      "id": "t30-list-17",
+      "section": "listening",
+      "partLabel": "Part 3: Interview (Assessment)",
+      "prompt": "According to the acoustician, why did the concert hall renovation succeed where an earlier attempt failed?",
+      "scriptOrPassage": "Interviewer: The 1990s refurbishment installed expensive velvet drapery, yet orchestral musicians still complained the stage sounded dead. Acoustician: Exactly—they treated symptoms in the audience seats while ignoring the musicians' own hearing. This time, we suspended adjustable timber canopies right above the orchestra so cellists can hear the brass clearly. Once players hear each other naturally, they stop over-playing, and the whole auditorium blooms.",
+      "options": [
+        "It replaced wooden wall panels with heavy velvet curtains",
+        "It added hidden electronic amplifiers beneath the stage floor",
+        "It improved on-stage sound clarity for the musicians themselves",
+        "It reduced the total number of audience seats in the balcony"
+      ],
+      "correctOption": "It improved on-stage sound clarity for the musicians themselves",
+      "explanation": "Suspending adjustable timber canopies let musicians hear one another clearly, stopping them from over-playing."
+    },
+    {
+      "id": "t30-list-18",
+      "section": "listening",
+      "partLabel": "Part 3: Interview (Reflection)",
+      "prompt": "What quality does the wildlife camera operator say matters most when filming snow leopards?",
+      "scriptOrPassage": "Interviewer: Viewers assume you need mountaineering nerves of steel and cutting-edge telephoto lenses. Camera Operator: Fitness and optics help, of course, but neither guarantees a single usable frame. You can sit motionless in a stone blind at four thousand metres for nineteen days seeing nothing but wind-blown shale. The decisive skill is staying emotionally steady during weeks of blank memory cards so you don't fumble the focus in the forty seconds an animal finally steps onto the ridge.",
+      "options": [
+        "Maintaining calm patience through long stretches without sightings",
+        "Moving rapidly between ridges to track fresh paw prints",
+        "Upgrading to the lightest possible telephoto lenses",
+        "Working in large crews to rotate watch shifts every hour"
+      ],
+      "correctOption": "Maintaining calm patience through long stretches without sightings",
+      "explanation": "He identifies staying emotionally steady through weeks of waiting as the decisive skill so he is ready during a brief sighting."
+    },
+    {
+      "id": "t30-list-19",
+      "section": "listening",
+      "partLabel": "Part 4: Multiple Matching — Speaker 1",
+      "prompt": "What was Speaker 1's main reason for leaving corporate law to open a community bicycle co-op?",
+      "scriptOrPassage": "Speaker 1: Friends thought I must have burned out over the sixty-hour billing weeks, or that I was chasing a cycling obsession. Actually, I didn't mind hard work—what hollowed me out was drafting merger clauses for companies I'd never visit and seeing zero tangible difference in my own neighbourhood. Now, when a teenager leaves my workbench riding a bike they helped true and grease themselves, the impact is immediate and unmistakable.",
+      "options": [
+        "A lifelong dream of competing in amateur road racing",
+        "Exhaustion from working sixty-hour weeks at the law firm",
+        "Encouragement from former legal clients to start a retail business",
+        "A desire to see direct, tangible results in his local community"
+      ],
+      "correctOption": "A desire to see direct, tangible results in his local community",
+      "explanation": "He rules out burnout and cycling obsession, emphasizing his need to see immediate, tangible neighbourhood impact."
+    },
+    {
+      "id": "t30-list-20",
+      "section": "listening",
+      "partLabel": "Part 4: Multiple Matching — Speaker 2",
+      "prompt": "What unexpected benefit did Speaker 2 gain from spending a winter as a remote island caretaker?",
+      "scriptOrPassage": "Speaker 2: I signed up for the Hebrides lighthouse post imagining I'd finish a stack of classic novels in total peace. Instead, storm repairs kept me busy from dawn till dusk—I barely read two chapters. Yet living without mobile reception broke my reflex to check notifications every five minutes; even months after returning to Edinburgh, my concentration during long conversations feels noticeably deeper.",
+      "options": [
+        "Finally finishing a long list of classic literature",
+        "A lasting improvement in her everyday focus and attention span",
+        "Building close friendships with neighbouring islanders",
+        "Learning how to repair antique coastal navigation beacons"
+      ],
+      "correctOption": "A lasting improvement in her everyday focus and attention span",
+      "explanation": "Although storm repairs prevented reading, living without mobile reception broke her notification habit and deepened her concentration."
+    },
+    {
+      "id": "t30-list-21",
+      "section": "listening",
+      "partLabel": "Part 4: Multiple Matching — Speaker 3",
+      "prompt": "What was Speaker 3's greatest obstacle when learning the cello in his forties?",
+      "scriptOrPassage": "Speaker 3: Everyone warned me my adult fingers wouldn't stretch across the fingerboard, or that reading bass clef would take years. Honestly, my hands adapted faster than expected. The real hurdle was purely psychological: as a senior architect, I was used to competence, so sitting in a practice room producing scratchy, out-of-tune scales week after week tested my ego far more than my muscles.",
+      "options": [
+        "Finding quiet practice hours around his architecture projects",
+        "Learning to sight-read unfamiliar bass clef notation",
+        "Accepting the discomfort of sounding like a complete beginner",
+        "Developing enough finger flexibility on the neck of the cello"
+      ],
+      "correctOption": "Accepting the discomfort of sounding like a complete beginner",
+      "explanation": "He notes his hands adapted quickly, but coping with his own ego while producing scratchy beginner notes was the true hurdle."
+    },
+    {
+      "id": "t30-list-22",
+      "section": "listening",
+      "partLabel": "Part 4: Multiple Matching — Speaker 4",
+      "prompt": "What surprised Speaker 4 most after shifting her family bakery to a four-day week?",
+      "scriptOrPassage": "Speaker 4: Closing on Mondays and Tuesdays felt like financial madness at first—I braced for a twenty percent revenue drop. Remarkably, regulars simply shifted their sourdough orders to Wednesday mornings, and our staff turnover fell to zero. The biggest shock, though, was how much less flour and butter we wasted: rested bakers stopped misreading oven timers and over-proofing trays.",
+      "options": [
+        "A dramatic reduction in ingredient waste due to fewer tired mistakes",
+        "Difficulty persuading regular customers to change their buying days",
+        "Complaints from staff about longer Wednesday shifts",
+        "A sharp twenty percent decline in weekly revenue"
+      ],
+      "correctOption": "A dramatic reduction in ingredient waste due to fewer tired mistakes",
+      "explanation": "She explicitly names the drop in wasted flour and butter from rested bakers making fewer errors as the biggest shock."
+    },
+    {
+      "id": "t30-list-23",
+      "section": "listening",
+      "partLabel": "Part 4: Multiple Matching — Speaker 5",
+      "prompt": "What does Speaker 5 value most about volunteering as a mountain rescue dog handler?",
+      "scriptOrPassage": "Speaker 5: People picture dramatic helicopter winches, but ninety percent of our callouts end quietly—a lost hiker found cold yet unharmed near a trail junction. What keeps me training in sleet every Sunday isn't adrenaline; it's the unspoken trust you build with your dog, reading the subtlest flick of her ears when she catches an air scent half a kilometre uphill.",
+      "options": [
+        "Public recognition from local hiking associations",
+        "The excitement of flying aboard mountain rescue helicopters",
+        "Staying physically fit through winter weekend treks",
+        "The silent partnership and mutual communication developed with her dog"
+      ],
+      "correctOption": "The silent partnership and mutual communication developed with her dog",
+      "explanation": "She dismisses adrenaline and highlights the unspoken trust and subtle communication with her search dog."
+    },
+    {
+      "id": "t30-list-24",
+      "section": "listening",
+      "partLabel": "Part 4: Multiple Matching — Speaker 6",
+      "prompt": "What nearly caused Speaker 6 to abandon restoring a derelict coastal cinema?",
+      "scriptOrPassage": "Speaker 6: The leaking roof and rotted velvet seats were ugly, sure, but at least you could price them on a spreadsheet. What almost pushed me to walk away in year two was the labyrinth of heritage fire-code sign-offs—every time we satisfied one inspector's exit-width rule, another department objected to altering the 1936 plaster moulding.",
+      "options": [
+        "Rising costs of reupholstering the vintage auditorium seats",
+        "Conflicting regulatory demands between fire safety and heritage preservation",
+        "Unexpected structural collapse in the cinema's timber roof",
+        "Lack of local interest in attending independent film screenings"
+      ],
+      "correctOption": "Conflicting regulatory demands between fire safety and heritage preservation",
+      "explanation": "Physical repairs could be budgeted, whereas contradictory fire-code and heritage-preservation approvals nearly made him quit."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

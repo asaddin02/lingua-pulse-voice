@@ -1,0 +1,198 @@
+{
+  "stageId": 445,
+  "stageNumber": 445,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Steel-Manning an Opposing Viewpoint",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Charitable framing before refutation",
+  "vocabTheme": "Intellectual honesty, synthesis, debate",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Charitable framing before refutation",
+    "grammarSummary": "Steel-manning means articulating your opponent's strongest possible argument before introducing your rebuttal. Pair charitable summaries with C2 pivots like \"Be that as it may\", \"Notwithstanding\", and \"not entirely convinced\".",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "If I state your case in its strongest form, open access accelerates discovery; be that as it may, unchecked misuse remains a real risk.",
+      "Notwithstanding the genuine merits of deregulation, I am not entirely convinced market incentives alone will protect consumers.",
+      "Try as we might to treat these goals as harmonious, a painful trade-off still lurks underneath."
+    ],
+    "indonesianNote": "\"Steel-manning\" adalah kebalikan dari \"straw-manning\": Anda merangkum argumen lawan dalam versi terkuatnya terlebih dahulu agar lawan bicara merasa dipahami, baru kemudian melontarkan sanggahan yang tajam tetapi tetap berwibawa.",
+    "vocab": [
+      {
+        "word": "steel-man",
+        "pos": "verb",
+        "ipa": "/ˈstiːl mæn/",
+        "meaningEn": "To restate an opponent's argument in its strongest, fairest form",
+        "glossId": "memperkuat argumen lawan",
+        "example": "Before rebutting her proposal, he took two minutes to steel-man her core concern."
+      },
+      {
+        "word": "charitable",
+        "pos": "adjective",
+        "ipa": "/ˈtʃærɪtəbəl/",
+        "meaningEn": "Interpreting another person's reasoning in the fairest possible light",
+        "glossId": "beritikad adil",
+        "example": "A charitable reading of the policy memo reveals genuine concern for small clinics."
+      },
+      {
+        "word": "refutation",
+        "pos": "noun",
+        "ipa": "/ˌrɛfjuˈteɪʃən/",
+        "meaningEn": "A reasoned demonstration that a claim or argument is flawed",
+        "glossId": "sanggahan terukur",
+        "example": "Her refutation landed harder precisely because she acknowledged every valid point first."
+      },
+      {
+        "word": "synthesis",
+        "pos": "noun",
+        "ipa": "/ˈsɪnθəsɪs/",
+        "meaningEn": "The integration of competing perspectives into a richer shared view",
+        "glossId": "sintesis gagasan",
+        "example": "Real dialogue aims for intellectual synthesis rather than theatrical point-scoring."
+      },
+      {
+        "word": "concede",
+        "pos": "verb",
+        "ipa": "/kənˈsiːd/",
+        "meaningEn": "To acknowledge that a rival claim holds genuine weight or truth",
+        "glossId": "mengakui secara terbuka",
+        "example": "I readily concede that rapid compliance audits burden fledgling startups."
+      },
+      {
+        "word": "tenable",
+        "pos": "adjective",
+        "ipa": "/ˈtɛnəbəl/",
+        "meaningEn": "Capable of being logically defended against serious objection",
+        "glossId": "dapat dipertahankan",
+        "example": "Without independent oversight, that optimistic assumption is barely tenable."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s445-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are debating university admissions policy at a policy roundtable. Your counterpart argues that standardized exams remain the fairest equalizer for low-income applicants.",
+      "npcLine": "Without objective exams, admissions committees inevitably drift toward subjective privilege.",
+      "prompt": "Steel-man their argument first before signaling a measured reservation.",
+      "targetSentence": "At its strongest, your point protects overlooked talent; be that as it may, single-day scores hardly tell the whole story.",
+      "options": [
+        "Your premise overlooks how heavily test-prep markets distort exam outcomes, which makes standardized scores largely unreliable.",
+        "That is a compelling defense of standardized testing, and honestly I find myself in complete agreement with your conclusion.",
+        "At its strongest, your point protects overlooked talent; be that as it may, single-day scores hardly tell the whole story.",
+        "Framing standardized exams as an equalizer feels like a nostalgic defense of an outdated system that narrows student ambition."
+      ],
+      "correctOption": "At its strongest, your point protects overlooked talent; be that as it may, single-day scores hardly tell the whole story.",
+      "explanation": "Restates the opponent's strongest rationale (\"protects overlooked talent\") before pivoting with \"be that as it may\" and \"hardly\"."
+    },
+    {
+      "id": "s445-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your counterpart presses further, citing research showing that test scores predict first-year academic performance.",
+      "npcLine": "Multiple longitudinal studies confirm that exam scores still correlate strongly with first-year grades.",
+      "prompt": "Acknowledge the empirical strength of their claim while questioning its broader scope.",
+      "targetSentence": "Notwithstanding that robust correlation, I am not entirely convinced first-year grades capture long-term intellectual growth.",
+      "options": [
+        "Notwithstanding those selective statistics, first-year college grades have very little bearing on whether admissions policy is fair.",
+        "Empirical studies in education are notoriously sensitive to sampling design, so I tend to weigh lived classroom context over correlations.",
+        "You are conflating narrow statistical correlation with institutional equity, which renders your defense of testing fundamentally flawed.",
+        "Notwithstanding that robust correlation, I am not entirely convinced first-year grades capture long-term intellectual growth."
+      ],
+      "correctOption": "Notwithstanding that robust correlation, I am not entirely convinced first-year grades capture long-term intellectual growth.",
+      "explanation": "Concedes the empirical finding via \"Notwithstanding\" and introduces a nuanced C2 counter-frame."
+    },
+    {
+      "id": "s445-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A moderator asks whether replacing exams with portfolios might simply create a new advantage for wealthy families who hire coaches.",
+      "npcLine": "Wouldn't holistic portfolios invite even more aggressive coaching from affluent households?",
+      "prompt": "Validate the moderator's concern honestly before proposing a structural safeguard.",
+      "targetSentence": "Try as committees might to level the field, portfolios can indeed be gamed unless evaluated alongside local school context.",
+      "options": [
+        "Try as committees might to level the field, portfolios can indeed be gamed unless evaluated alongside local school context.",
+        "Raising coaching concerns shifts focus away from the core inequities already entrenched inside standardized testing regimes.",
+        "Once admissions committees remove exam bottlenecks, holistic portfolios naturally create a far more equitable evaluation landscape.",
+        "Because authentic creative portfolios reflect years of personal voice, affluent families can rarely manufacture them through coaching."
+      ],
+      "correctOption": "Try as committees might to level the field, portfolios can indeed be gamed unless evaluated alongside local school context.",
+      "explanation": "Conceding a real vulnerability builds credibility and opens space for constructive synthesis."
+    },
+    {
+      "id": "s445-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your counterpart appreciates your candor and asks what a genuinely workable compromise would look like.",
+      "npcLine": "If both pure testing and pure portfolios carry blind spots, what synthesis do you actually find tenable?",
+      "prompt": "Offer a balanced hybrid model with C2 precision.",
+      "targetSentence": "A contextualized benchmark might well serve both aims, albeit only if we pair scores with verified project work.",
+      "options": [
+        "A fully weighted portfolio rubric resolves both blind spots cleanly and eliminates the trade-offs inherent in standardized exams.",
+        "Since every admissions metric introduces distortion, institutions might be better served by a qualified lottery among eligible applicants.",
+        "A contextualized benchmark might well serve both aims, albeit only if we pair scores with verified project work.",
+        "Given the risks of hasty reform, universities should keep standardized exams intact for another decade before piloting alternatives."
+      ],
+      "correctOption": "A contextualized benchmark might well serve both aims, albeit only if we pair scores with verified project work.",
+      "explanation": "Uses \"might well\" + \"albeit\" to propose a realistic, intellectually honest synthesis."
+    },
+    {
+      "id": "s445-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The roundtable is wrapping up, and the moderator invites a concise closing remark on the debate's tone.",
+      "npcLine": "We have thirty seconds left—how would you summarize where we landed today?",
+      "prompt": "Close gracefully, affirming shared goals while summarizing your nuance.",
+      "targetSentence": "Suffice it to say, we share the same goal of fairness, even where we differ on which yardstick proves most reliable.",
+      "options": [
+        "In closing, the longitudinal data presented today leaves standardized assessment as the most defensible baseline for admissions.",
+        "Suffice it to say, examining the evidence closely makes clear that contextualized portfolios outperform single-day testing.",
+        "While both perspectives raised fair points, the gap between testing advocates and portfolio reformers remains largely irreconcilable.",
+        "Suffice it to say, we share the same goal of fairness, even where we differ on which yardstick proves most reliable."
+      ],
+      "correctOption": "Suffice it to say, we share the same goal of fairness, even where we differ on which yardstick proves most reliable.",
+      "explanation": "Ends with diplomatic synthesis and understated C2 elegance."
+    },
+    {
+      "id": "s445-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this final steel-manning summary aloud with warm, composed authority.",
+      "targetSentence": "Be that as it may, a charitable debate always sharpens the synthesis we reach together.",
+      "phoneticTip": "Pause subtly after \"may\" and emphasize \"charitable\" and \"synthesis\".",
+      "explanation": "Reinforces natural spoken rhythm for C2 diplomatic persuasion."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s445-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 444,
+      "prompt": "[Review from Stage 444] Complete the inversion: \"Seldom ___ an editorial sparked such thoughtful debate.\"",
+      "targetSentence": "Seldom has an editorial sparked such thoughtful debate.",
+      "options": [
+        "did",
+        "has",
+        "is",
+        "was"
+      ],
+      "correctOption": "has",
+      "explanation": "Reviews Stage 444 negative adverb inversion with present perfect."
+    },
+    {
+      "id": "s445-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 290,
+      "prompt": "[Review from Stage 290] Complete the diplomatic B2 objection reply: \"___ we lock in annual billing, we can include priority onboarding.\"",
+      "targetSentence": "Provided we lock in annual billing, we can include priority onboarding.",
+      "options": [
+        "Provided",
+        "Whereas",
+        "Despite",
+        "Although"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews conditional bargaining from Unit 4/5."
+    }
+  ],
+  "contentStatus": "authored"
+}

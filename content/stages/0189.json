@@ -1,0 +1,318 @@
+{
+  "stageId": 189,
+  "stageNumber": 189,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Defining People & Tools Precisely",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Defining relative clauses (who, which, where)",
+  "vocabTheme": "Apps, colleagues, neighborhoods",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Defining relative clauses (who, which, where)",
+    "grammarSummary": "Use defining relative clauses with who (people), which/that (things), and where (places) to identify exactly which person, tool, or neighborhood you mean—without commas.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Could you tell me where the colleague who built this app sits?",
+      "I would recommend the tool which tracks expenses automatically.",
+      "If you moved here, you would love the neighborhood where we live."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia kita memakai satu kata \"yang\" untuk semua benda maupun orang, tetapi dalam bahasa Inggris bedakan \"who\" untuk orang, \"which/that\" untuk benda atau aplikasi, dan \"where\" untuk tempat.",
+    "vocab": [
+      {
+        "word": "colleague",
+        "pos": "noun",
+        "ipa": "/ˈkɑːliːɡ/",
+        "meaningEn": "A person you work with in the same organization",
+        "glossId": "rekan kerja",
+        "example": "She is the colleague who trained our new interns."
+      },
+      {
+        "word": "neighborhood",
+        "pos": "noun",
+        "ipa": "/ˈneɪbərhʊd/",
+        "meaningEn": "A local area of a town or city where people live",
+        "glossId": "lingkungan tempat tinggal",
+        "example": "We found a quiet neighborhood where cyclists have wide lanes."
+      },
+      {
+        "word": "feature",
+        "pos": "noun",
+        "ipa": "/ˈfiːtʃər/",
+        "meaningEn": "A useful function or part of a product or app",
+        "glossId": "fitur",
+        "example": "This is the feature which saves our team two hours daily."
+      },
+      {
+        "word": "shortcut",
+        "pos": "noun",
+        "ipa": "/ˈʃɔːrtkʌt/",
+        "meaningEn": "A faster way to finish a task or reach a place",
+        "glossId": "jalan pintas",
+        "example": "He showed me a keyboard shortcut that speeds up editing."
+      },
+      {
+        "word": "reliable",
+        "pos": "adjective",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "meaningEn": "Consistently dependable and working well",
+        "glossId": "andal",
+        "example": "We need a reliable calendar app that syncs offline."
+      },
+      {
+        "word": "commuter",
+        "pos": "noun",
+        "ipa": "/kəˈmjuːtər/",
+        "meaningEn": "Someone who travels regularly between home and work",
+        "glossId": "penglaju",
+        "example": "This map helps every commuter who rides the morning train."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s189-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to define a helpful colleague.",
+      "targetSentence": "I would thank the colleague who fixed our shared folder.",
+      "wordTiles": [
+        "i",
+        "would",
+        "thank",
+        "the",
+        "colleague",
+        "who",
+        "fixed",
+        "our",
+        "shared",
+        "folder",
+        "which",
+        "where"
+      ],
+      "hint": "Use \"who\" when referring to a person.",
+      "explanation": "Defining relative clauses use \"who\" to specify which colleague."
+    },
+    {
+      "id": "s189-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a useful app.",
+      "targetSentence": "If you need speed, try the app which blocks alerts.",
+      "wordTiles": [
+        "if",
+        "you",
+        "need",
+        "speed",
+        "try",
+        "the",
+        "app",
+        "which",
+        "blocks",
+        "alerts",
+        "who",
+        "where"
+      ],
+      "hint": "Use \"which\" to identify a tool or app.",
+      "explanation": "\"The app which blocks alerts\" defines the exact app."
+    },
+    {
+      "id": "s189-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask about a specific neighborhood.",
+      "targetSentence": "Could you tell me where the quiet neighborhood is?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "the",
+        "quiet",
+        "neighborhood",
+        "is",
+        "are",
+        "who"
+      ],
+      "hint": "Keep statement word order after \"where\".",
+      "explanation": "\"Where\" introduces the location clause cleanly."
+    },
+    {
+      "id": "s189-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the defining clause: \"I would choose the neighborhood ___ has a library nearby.\"",
+      "targetSentence": "I would choose the neighborhood which has a library nearby.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whom"
+      ],
+      "correctOption": "which",
+      "explanation": "Use \"which\" (or \"that\") when the place is the subject of the verb \"has\"."
+    },
+    {
+      "id": "s189-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Do you know where the cafe ___ we met last Friday moved?\"",
+      "targetSentence": "Do you know where the cafe where we met last Friday moved?",
+      "options": [
+        "whom",
+        "whose",
+        "where",
+        "who"
+      ],
+      "correctOption": "where",
+      "explanation": "Use \"where\" when something happened in or at that place."
+    },
+    {
+      "id": "s189-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the relative pronoun error.",
+      "flawedSentence": "If you ask me, she is the designer which created this shortcut.",
+      "targetSentence": "If you ask me, she is the designer who created this shortcut.",
+      "options": [
+        "If you ask me, she is the designer whom created this shortcut.",
+        "If you ask me, she is the designer who created this shortcut.",
+        "If you ask me, she is the designer what created this shortcut.",
+        "If you ask me, she is the designer where created this shortcut."
+      ],
+      "correctOption": "If you ask me, she is the designer who created this shortcut.",
+      "explanation": "Use \"who\" (not \"which\") for people as the subject of a relative clause."
+    },
+    {
+      "id": "s189-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "I would install any reliable feature which saves commuter time.",
+      "hint": "Listen for \"reliable feature which\".",
+      "explanation": "\"Which saves commuter time\" specifies the exact kind of feature."
+    },
+    {
+      "id": "s189-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this recommendation aloud with clear phrasing.",
+      "targetSentence": "If you visit Bandung, I would show you the street where I used to live.",
+      "phoneticTip": "Pause lightly after \"Bandung\" and stress \"street\" and \"live\".",
+      "explanation": "Defining \"where I used to live\" identifies the exact street smoothly."
+    },
+    {
+      "id": "s189-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya akan merekomendasikan rekan kerja yang mengerti aplikasi ini.",
+      "prompt": "Translate into English: \"Saya akan merekomendasikan rekan kerja yang mengerti aplikasi ini.\"",
+      "targetSentence": "I would recommend the colleague who understands this app.",
+      "options": [
+        "I would recommend the colleague which understands this app.",
+        "I would recommend the colleague where understands this app.",
+        "I would recommend the colleague what understands this app.",
+        "I would recommend the colleague who understands this app."
+      ],
+      "correctOption": "I would recommend the colleague who understands this app.",
+      "explanation": "Gunakan \"who\" untuk merujuk pada orang (rekan kerja)."
+    },
+    {
+      "id": "s189-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"This is the tool which helps our team organize notes.\"",
+      "targetSentence": "Ini adalah alat yang membantu tim kami mengatur catatan.",
+      "options": [
+        "Ini adalah kantor tempat tim kami mengadakan rapat pagi.",
+        "Ini adalah rekan kerja yang mengirim catatan minggu lalu.",
+        "Ini adalah alat yang membantu tim kami mengatur catatan.",
+        "Ini adalah jadwal baru yang akan dimulai bulan depan."
+      ],
+      "correctOption": "Ini adalah alat yang membantu tim kami mengatur catatan.",
+      "explanation": "\"The tool which helps...\" diterjemahkan menjadi \"alat yang membantu...\"."
+    },
+    {
+      "id": "s189-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English word with its Indonesian meaning.",
+      "targetSentence": "Matched four workplace and neighborhood terms.",
+      "pairs": [
+        {
+          "left": "colleague",
+          "right": "rekan kerja"
+        },
+        {
+          "left": "neighborhood",
+          "right": "lingkungan tempat tinggal"
+        },
+        {
+          "left": "shortcut",
+          "right": "jalan pintas"
+        },
+        {
+          "left": "reliable",
+          "right": "andal"
+        }
+      ],
+      "explanation": "Useful B1 vocabulary for describing people, tools, and places."
+    },
+    {
+      "id": "s189-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this conversation about a productivity app in order.",
+      "targetSentence": "Hana: Could you tell me which app tracks your daily tasks? Leo: I use a lightweight planner which syncs across all devices. Hana: That sounds great—I would love a tool that works offline too.",
+      "dialogueLines": [
+        {
+          "speaker": "Hana",
+          "text": "That sounds great—I would love a tool that works offline too."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Could you tell me which app tracks your daily tasks?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "I use a lightweight planner which syncs across all devices."
+        }
+      ],
+      "correctOrder": [
+        "Hana: Could you tell me which app tracks your daily tasks?",
+        "Leo: I use a lightweight planner which syncs across all devices.",
+        "Hana: That sounds great—I would love a tool that works offline too."
+      ],
+      "explanation": "Ask for the tool -> describe it with \"which\" -> react with an additional preference."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s189-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 187,
+      "prompt": "[Review from Stage 187] Complete: \"Our designer ___ already shipped two app updates this week.\"",
+      "targetSentence": "Our designer has already shipped two app updates this week.",
+      "options": [
+        "have",
+        "has",
+        "was",
+        "is"
+      ],
+      "correctOption": "has",
+      "explanation": "Reviews present perfect simple for completed results."
+    },
+    {
+      "id": "s189-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 151,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Lingkungan ini lebih tenang daripada pusat kota.",
+      "prompt": "[Review from Stage 151] Translate: \"Lingkungan ini lebih tenang daripada pusat kota.\"",
+      "targetSentence": "This neighborhood is quieter than downtown.",
+      "options": [
+        "This neighborhood is quieter than downtown.",
+        "This neighborhood is more quiet as downtown.",
+        "This neighborhood is too quiet than downtown.",
+        "This neighborhood is quietest than downtown."
+      ],
+      "correctOption": "This neighborhood is quieter than downtown.",
+      "explanation": "Reviews comparative adjectives from Stage 151."
+    }
+  ],
+  "contentStatus": "authored"
+}

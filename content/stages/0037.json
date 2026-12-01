@@ -1,0 +1,308 @@
+{
+  "stageId": 37,
+  "stageNumber": 37,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Kitchen Utensils & Tableware",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "\"Could you pass the...\" requests",
+  "vocabTheme": "Fork, spoon, napkin, plate, glass",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Could you pass the...\" requests",
+    "grammarSummary": "At the dining table, ask politely for utensils or tableware with \"Could you pass the [item], please?\" or \"Can I have a clean [item], please?\".",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "Could you pass the salt and a clean spoon, please?",
+      "Can I have an extra napkin and a glass of water?",
+      "Could you hand me that small plate, please?"
+    ],
+    "indonesianNote": "Di meja makan, gunakan \"Could you pass the...\" (Bisa tolong operkan...) untuk meminta barang yang sudah dekat dengan lawan bicara, dan \"Can I have a...\" saat meminta peralatan tambahan kepada pelayan atau tuan rumah.",
+    "vocab": [
+      {
+        "word": "fork",
+        "pos": "noun",
+        "ipa": "/fɔːrk/",
+        "meaningEn": "A utensil with prongs used for picking up food",
+        "glossId": "garpu",
+        "example": "Could you pass me a clean fork, please?"
+      },
+      {
+        "word": "spoon",
+        "pos": "noun",
+        "ipa": "/spuːn/",
+        "meaningEn": "A utensil with a small round bowl for soup",
+        "glossId": "sendok",
+        "example": "I need a metal spoon for this hot soup."
+      },
+      {
+        "word": "napkin",
+        "pos": "noun",
+        "ipa": "/ˈnæpkɪn/",
+        "meaningEn": "A paper or cloth square for wiping your mouth",
+        "glossId": "serbet",
+        "example": "Can I have two extra napkins, please?"
+      },
+      {
+        "word": "plate",
+        "pos": "noun",
+        "ipa": "/pleɪt/",
+        "meaningEn": "A flat round dish used to serve food",
+        "glossId": "piring",
+        "example": "Please put the warm bread on the white plate."
+      },
+      {
+        "word": "glass",
+        "pos": "noun",
+        "ipa": "/ɡlæs/",
+        "meaningEn": "A clear container used for cold drinks",
+        "glossId": "gelas",
+        "example": "Could you pass that glass of cold water?"
+      },
+      {
+        "word": "bowl",
+        "pos": "noun",
+        "ipa": "/boʊl/",
+        "meaningEn": "A deep round dish for soup, rice, or salad",
+        "glossId": "mangkuk",
+        "example": "Set a small bowl beside every guest's plate."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s37-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for a napkin politely.",
+      "targetSentence": "Could you pass the paper napkins, please?",
+      "wordTiles": [
+        "could",
+        "you",
+        "pass",
+        "the",
+        "paper",
+        "napkins",
+        "please",
+        "passing",
+        "are"
+      ],
+      "hint": "Start with \"Could you pass\".",
+      "explanation": "\"Could you pass the..., please?\" is the standard polite table request."
+    },
+    {
+      "id": "s37-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request for a clean spoon.",
+      "targetSentence": "Can I have a clean spoon, please?",
+      "wordTiles": [
+        "can",
+        "i",
+        "have",
+        "a",
+        "clean",
+        "spoon",
+        "please",
+        "has",
+        "an"
+      ],
+      "hint": "Use \"Can I have\" + singular \"a clean spoon\".",
+      "explanation": "Use \"Can I have\" when asking a server or host for an extra utensil."
+    },
+    {
+      "id": "s37-ex03",
+      "type": "word_bank",
+      "prompt": "Put this polite water request in order.",
+      "targetSentence": "Could you pass the glass of water?",
+      "wordTiles": [
+        "could",
+        "you",
+        "pass",
+        "the",
+        "glass",
+        "of",
+        "water",
+        "passed",
+        "is"
+      ],
+      "hint": "Use the base verb \"pass\" after \"Could you\".",
+      "explanation": "Modal \"could\" is always followed by the base verb \"pass\"."
+    },
+    {
+      "id": "s37-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the request: \"Could you ___ the small salad plate, please?\"",
+      "targetSentence": "Could you pass the small salad plate, please?",
+      "options": [
+        "passes",
+        "passed",
+        "pass",
+        "passing"
+      ],
+      "correctOption": "pass",
+      "explanation": "Always use the base verb \"pass\" after \"Could you\"."
+    },
+    {
+      "id": "s37-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the request: \"___ I have an extra fork for my friend?\"",
+      "targetSentence": "Can I have an extra fork for my friend?",
+      "options": [
+        "Is",
+        "Can",
+        "Does",
+        "Am"
+      ],
+      "correctOption": "Can",
+      "explanation": "\"Can I have...\" is a natural polite way to ask for tableware."
+    },
+    {
+      "id": "s37-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the polite request error.",
+      "flawedSentence": "Could you to pass the soup bowl, please?",
+      "targetSentence": "Could you pass the soup bowl, please?",
+      "options": [
+        "Could you pass the soup bowl, please?",
+        "Could you passed the soup bowl, please?",
+        "Could you passes the soup bowl, please?",
+        "Could you passing the soup bowl, please?"
+      ],
+      "correctOption": "Could you pass the soup bowl, please?",
+      "explanation": "Never put \"to\" between \"Could you\" and the base verb \"pass\"."
+    },
+    {
+      "id": "s37-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact table request.",
+      "targetSentence": "I'd like a fresh glass and two napkins, please.",
+      "hint": "Listen for \"I'd like\" and \"two napkins\".",
+      "explanation": "Polite request combining two tableware items."
+    },
+    {
+      "id": "s37-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this dinner table request aloud politely.",
+      "targetSentence": "Excuse me, could you pass the extra plates, please?",
+      "phoneticTip": "Use a gentle rising tone on \"plates\" and \"please\".",
+      "explanation": "Rising intonation makes table requests sound warm and courteous."
+    },
+    {
+      "id": "s37-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bisakah kamu operkan garpu dan serbet itu?",
+      "prompt": "Translate into English: \"Bisakah kamu operkan garpu dan serbet itu?\"",
+      "targetSentence": "Could you pass the fork and napkin?",
+      "options": [
+        "Do you eat with a fork and spoon?",
+        "Can I buy a spoon and glass?",
+        "Could you pass the fork and napkin?",
+        "Could you wash the plate and bowl?"
+      ],
+      "correctOption": "Could you pass the fork and napkin?",
+      "explanation": "\"Bisakah kamu operkan\" = Could you pass; \"garpu dan serbet itu\" = the fork and napkin."
+    },
+    {
+      "id": "s37-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Can I have a clean bowl for the soup, please?\"",
+      "targetSentence": "Bolehkah saya minta mangkuk bersih untuk supnya?",
+      "options": [
+        "Bisakah kamu mencuci piring kotor di dapur?",
+        "Tolong letakkan sendok dan garpu di meja.",
+        "Saya ingin memesan dua gelas teh dingin.",
+        "Bolehkah saya minta mangkuk bersih untuk supnya?"
+      ],
+      "correctOption": "Bolehkah saya minta mangkuk bersih untuk supnya?",
+      "explanation": "\"Can I have a clean bowl...\" secara alami diterjemahkan menjadi \"Bolehkah saya minta mangkuk bersih...\"."
+    },
+    {
+      "id": "s37-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each utensil or tableware word with its Indonesian meaning.",
+      "targetSentence": "Matched four core tableware words.",
+      "pairs": [
+        {
+          "left": "fork",
+          "right": "garpu"
+        },
+        {
+          "left": "spoon",
+          "right": "sendok"
+        },
+        {
+          "left": "napkin",
+          "right": "serbet"
+        },
+        {
+          "left": "plate",
+          "right": "piring"
+        }
+      ],
+      "explanation": "Essential kitchen utensil and tableware vocabulary."
+    },
+    {
+      "id": "s37-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this family dinner table exchange in natural order.",
+      "targetSentence": "Sari: Could you pass the soup spoons, please? Hadi: Sure, here are two clean spoons. Sari: Thank you so much!",
+      "dialogueLines": [
+        {
+          "speaker": "Sari",
+          "text": "Thank you so much!"
+        },
+        {
+          "speaker": "Sari",
+          "text": "Could you pass the soup spoons, please?"
+        },
+        {
+          "speaker": "Hadi",
+          "text": "Sure, here are two clean spoons."
+        }
+      ],
+      "correctOrder": [
+        "Sari: Could you pass the soup spoons, please?",
+        "Hadi: Sure, here are two clean spoons.",
+        "Sari: Thank you so much!"
+      ],
+      "explanation": "Polite request -> hand over item -> thank the person."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s37-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 36,
+      "prompt": "[Review from Stage 36] Complete: \"This fresh mango ___ sweet and juicy.\"",
+      "targetSentence": "This fresh mango tastes sweet and juicy.",
+      "options": [
+        "tasting",
+        "taste",
+        "tastes",
+        "are"
+      ],
+      "correctOption": "tastes",
+      "explanation": "Reviews Stage 36 singular taste verb \"tastes\"."
+    },
+    {
+      "id": "s37-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Complete: \"That is ___ sister's backpack.\"",
+      "targetSentence": "That is Anna's sister's backpack.",
+      "options": [
+        "Anna's",
+        "Anna",
+        "Annas",
+        "Anna is"
+      ],
+      "correctOption": "Anna's",
+      "explanation": "Reviews Stage 12 possessive 's."
+    }
+  ],
+  "contentStatus": "authored"
+}

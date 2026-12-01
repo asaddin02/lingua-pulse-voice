@@ -1,0 +1,190 @@
+{
+  "stageId": 435,
+  "stageNumber": 435,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Podcasting & Unscripted Anecdotes",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Conversational asides, callbacks & pacing",
+  "vocabTheme": "Vivid verbs, sensory detail, flow",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Conversational asides, callbacks & pacing",
+    "grammarSummary": "Great podcast storytellers sound like they are talking to one smart friend across a café table. Anchor each anecdote with sensory verbs, drop brief self-aware asides, and weave callbacks back to the host's opening question.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, recording our pilot episode inside a coat closet was hardly glamorous.",
+      "Try as I might to sound polished on mic, the radiator hissed louder than my intro.",
+      "Be that as it may, listeners loved the raw honesty—and that tiny aside sparked our best callback."
+    ],
+    "indonesianNote": "Saat menjadi narasumber podcast tanpa naskah, gunakan kata kerja visual dan detail indrawi, sisipkan komentar selingan (conversational aside) yang akrab, lalu tautkan kembali ke topik awal host agar cerita mengalir mulus.",
+    "vocab": [
+      {
+        "word": "aside",
+        "pos": "noun",
+        "ipa": "/əˈsaɪd/",
+        "meaningEn": "A brief, intimate side remark dropped inside a longer story",
+        "glossId": "komentar selingan singkat yang akrab",
+        "example": "Her cheeky aside about studio acoustics got an instant laugh from the host."
+      },
+      {
+        "word": "tangent",
+        "pos": "noun",
+        "ipa": "/ˈtændʒənt/",
+        "meaningEn": "A sudden detour away from the main thread of a conversation",
+        "glossId": "obrolan yang melenceng dari topik utama",
+        "example": "Even when he went off on a brief tangent, he landed smoothly back on theme."
+      },
+      {
+        "word": "vivid",
+        "pos": "adjective",
+        "ipa": "/ˈvɪvɪd/",
+        "meaningEn": "Producing sharp, lifelike sensory images in a listener's mind",
+        "glossId": "hidup dan tergambar jelas",
+        "example": "Vivid verbs like \"rattled\" and \"flickered\" beat vague adjectives every time."
+      },
+      {
+        "word": "segue",
+        "pos": "noun",
+        "ipa": "/ˈsɛɡweɪ/",
+        "meaningEn": "A smooth, seamless transition from one topic or story to the next",
+        "glossId": "peralihan topik yang mulus",
+        "example": "She used the host's coffee joke as an effortless segue into her design story."
+      },
+      {
+        "word": "resonance",
+        "pos": "noun",
+        "ipa": "/ˈrɛzənəns/",
+        "meaningEn": "Deep emotional or intellectual echo that stays with listeners",
+        "glossId": "gema emosi yang membekas",
+        "example": "Unpolished vulnerability often carries far more resonance than a rehearsed script."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s435-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are recording an unscripted creative-careers podcast in Austin, and the host asks how you launched your first studio.",
+      "npcLine": "Listeners always imagine a glossy glass office on day one—what did your actual first week look like?",
+      "prompt": "Open with vivid sensory detail and understated C2 storytelling.",
+      "targetSentence": "Suffice it to say, our \"studio\" was a borrowed garage that smelled faintly of cedar sawdust and burnt espresso.",
+      "options": [
+        "Launching our first studio was a deeply rewarding milestone, and I remain grateful to the early stakeholders who supported us.",
+        "We actually started in a modest residential space because downtown commercial office leases were far outside our initial budget.",
+        "To give listeners the full context, let me walk chronologically through our founding timeline and first-quarter lease metrics.",
+        "Suffice it to say, our \"studio\" was a borrowed garage that smelled faintly of cedar sawdust and burnt espresso."
+      ],
+      "correctOption": "Suffice it to say, our \"studio\" was a borrowed garage that smelled faintly of cedar sawdust and burnt espresso.",
+      "explanation": "Immediate sensory detail (sawdust, burnt espresso) paired with dry \"Suffice it to say\" hooks listeners instantly."
+    },
+    {
+      "id": "s435-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host laughs and asks about your first big pitch call from that garage.",
+      "npcLine": "Wait—you pitched a Fortune 500 brand from inside a cedar-scented garage?!",
+      "prompt": "Weave in a lively conversational aside with an inverted concession.",
+      "targetSentence": "Try as I might to sound like a global agency, a neighbor's lawnmower roared straight through my pricing slide.",
+      "options": [
+        "Yes, there was quite a bit of residential background noise outside the garage while I was walking through our pricing tier.",
+        "Actually, I kept my microphone muted between slides and asked my neighbor afterward if he could reschedule his yard work.",
+        "Try as I might to sound like a global agency, a neighbor's lawnmower roared straight through my pricing slide.",
+        "Residential home studios frequently contend with unpredictable acoustic interference during daytime enterprise video calls."
+      ],
+      "correctOption": "Try as I might to sound like a global agency, a neighbor's lawnmower roared straight through my pricing slide.",
+      "explanation": "Vivid verb \"roared\" plus \"Try as I might\" builds comedic momentum naturally."
+    },
+    {
+      "id": "s435-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks how you recovered when the client heard the lawnmower.",
+      "npcLine": "Oh no—did you freeze up, or did you somehow turn that chaos into a moment?",
+      "prompt": "Show natural podcast flow using a calm concession and vivid phrasing.",
+      "targetSentence": "Be that as it may, owning the noise with a quick joke broke the frost, and the pitch actually panned out.",
+      "options": [
+        "Looking back, that moment taught me why every remote founder should invest in proper soundproofing before pitching enterprise.",
+        "I apologized repeatedly for the acoustic disruption and offered to reschedule the pricing walkthrough for a quieter afternoon.",
+        "Be that as it may, owning the noise with a quick joke broke the frost, and the pitch actually panned out.",
+        "I stayed completely stone-faced and acted as though the muffled static were coming from the client's conference room line."
+      ],
+      "correctOption": "Be that as it may, owning the noise with a quick joke broke the frost, and the pitch actually panned out.",
+      "explanation": "Moves the narrative arc smoothly from mishap to warm resolution with \"panned out\"."
+    },
+    {
+      "id": "s435-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You realize you briefly drifted onto a funny tangent about your neighbor's lawn care obsession.",
+      "npcLine": "I love that you still send him holiday muffins—okay, how does that tie back to creative resilience?",
+      "prompt": "Pull back from the tangent with a smooth C2 segue and dry skepticism.",
+      "targetSentence": "I'm not entirely convinced perfection ever wins trust; people remember how calmly you steer when things wobble.",
+      "options": [
+        "In organizational psychology, creative resilience is generally defined as the capacity to maintain composure under operational stress.",
+        "I'm not entirely convinced perfection ever wins trust; people remember how calmly you steer when things wobble.",
+        "My apologies for drifting onto a personal tangent there—your producer can easily trim that neighbor anecdote in post-production.",
+        "Before tying it back, I should mention the specific mulching deck he uses, because his weekend lawn routine is truly fascinating."
+      ],
+      "correctOption": "I'm not entirely convinced perfection ever wins trust; people remember how calmly you steer when things wobble.",
+      "explanation": "Turns a playful tangent into a resonant, quotable podcast takeaway."
+    },
+    {
+      "id": "s435-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host wraps up and asks for one closing line for aspiring creators listening on their commute.",
+      "npcLine": "Before we fade out, what's the one truth you'd leave with someone recording their first project tonight?",
+      "prompt": "Deliver a memorable callback that echoes your opening garage scene.",
+      "targetSentence": "Notwithstanding cramped rooms or noisy neighbors, start before you feel ready—real resonance beats glossy polish every time.",
+      "options": [
+        "Before recording anything public, invest in broadcast-grade microphones and acoustics so listeners take your work seriously.",
+        "My best advice is waiting until you can secure a quiet, professionally treated space so your first release sounds polished.",
+        "Thank you so much for inviting me onto the show today—this has been a genuinely thoughtful and wide-ranging conversation.",
+        "Notwithstanding cramped rooms or noisy neighbors, start before you feel ready—real resonance beats glossy polish every time."
+      ],
+      "correctOption": "Notwithstanding cramped rooms or noisy neighbors, start before you feel ready—real resonance beats glossy polish every time.",
+      "explanation": "Closes the episode with an elegant callback to the opening scene and crisp parallel cadence."
+    },
+    {
+      "id": "s435-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this warm podcast sign-off with natural conversational rhythm.",
+      "targetSentence": "The stories that stay with listeners are hardly the flawless ones—they are the moments you stayed human.",
+      "phoneticTip": "Pause lightly at the dash and let your voice settle warmly on \"stayed human\".",
+      "explanation": "Models understated C2 resonance for spoken media."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s435-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 434,
+      "prompt": "[Review from Stage 434] Choose the right verb: \"Leadership quietly ___ the project after weak pilot numbers.\"",
+      "targetSentence": "Leadership quietly shelved the project after weak pilot numbers.",
+      "options": [
+        "shelved",
+        "hedged",
+        "telegraphed",
+        "riffed"
+      ],
+      "correctOption": "shelved",
+      "explanation": "Reviews \"shelve\" for quietly postponing a plan from Stage 434."
+    },
+    {
+      "id": "s435-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 430,
+      "prompt": "[Review from Stage 430] Complete the storytelling term: \"His clever ___ to the opening joke closed the show cleanly.\"",
+      "targetSentence": "His clever callback to the opening joke closed the show cleanly.",
+      "options": [
+        "jargon",
+        "subtext",
+        "elision",
+        "callback"
+      ],
+      "correctOption": "callback",
+      "explanation": "Reviews \"callback\" from Stage 430."
+    }
+  ],
+  "contentStatus": "authored"
+}

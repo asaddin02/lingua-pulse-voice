@@ -1,0 +1,415 @@
+{
+  "testId": 18,
+  "code": "TOEFL-WRT-DISC",
+  "title": "TOEFL-Style Academic Discussion Writing",
+  "category": "TOEFL-Style Practice",
+  "scoringScale": "Estimated 0-30 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t18-read-1",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 1",
+      "prompt": "How does Claire's contribution in the seminar thread build on Devon's argument?",
+      "scriptOrPassage": "Devon: Requiring every first-year student to complete a data literacy course would improve civic reasoning, because graduates constantly encounter misleading charts in news feeds. Claire: I agree with Devon's goal, yet a standalone general course often feels disconnected from students' majors. Embedding short statistical modules inside history, biology, and journalism classes would produce stronger retention because learners apply the tools to questions they already care about.",
+      "options": [
+        "She claims first-year students already interpret news charts accurately",
+        "She endorses Devon's objective while proposing a discipline-integrated delivery model",
+        "She argues that journalism classes should replace introductory statistics entirely",
+        "She rejects data literacy as irrelevant for humanities majors"
+      ],
+      "correctOption": "She endorses Devon's objective while proposing a discipline-integrated delivery model",
+      "explanation": "Claire explicitly accepts Devon's goal but suggests embedding modules inside existing major courses rather than creating a standalone requirement."
+    },
+    {
+      "id": "t18-read-2",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 2",
+      "prompt": "What unstated assumption in Marco's post does Priya directly challenge?",
+      "scriptOrPassage": "Marco: Municipalities should convert all downtown surface parking lots into mid-rise housing immediately; doing so will lower average rents across the city within two years. Priya: Increasing housing supply certainly helps over time, but Marco overlooks who actually commutes into the historic district. Without simultaneous expansion of late-evening transit routes, eliminating surface parking could push small clinic staff and service workers out of downtown jobs.",
+      "options": [
+        "That removing downtown parking has no negative side effects on commuters who lack transit alternatives",
+        "That municipal governments own every downtown parking structure",
+        "That urban rents never respond to changes in housing supply",
+        "That mid-rise housing is cheaper to construct than single-family homes"
+      ],
+      "correctOption": "That removing downtown parking has no negative side effects on commuters who lack transit alternatives",
+      "explanation": "Priya points out that eliminating parking without expanding late-evening transit could harm clinic and service workers."
+    },
+    {
+      "id": "t18-read-3",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 3",
+      "prompt": "Which sentence would best extend this discussion with an original, non-repetitive contribution?",
+      "scriptOrPassage": "Professor: Should museums charge admission to non-resident tourists while keeping entry free for local residents? Sam: Free entry for residents makes sense because local taxes already subsidize museum upkeep. Elena: Charging tourists could discourage budget-minded students visiting from nearby towns who also benefit from cultural access.",
+      "options": [
+        "I strongly agree with Sam because local taxpayers pay taxes that help fund the museum buildings.",
+        "Both Sam and Elena wrote very clear and thoughtful posts about museum ticket prices.",
+        "Museums contain many historic artifacts that tourists enjoy photographing during their vacations.",
+        "A tiered model offering free entry to residents and discounted student passes for visitors could balance revenue with regional accessibility."
+      ],
+      "correctOption": "A tiered model offering free entry to residents and discounted student passes for visitors could balance revenue with regional accessibility.",
+      "explanation": "A strong Academic Discussion response synthesizes existing views and adds a constructive new angle rather than repeating or praising peers."
+    },
+    {
+      "id": "t18-read-4",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 4",
+      "prompt": "What is the primary weakness of the student's counterargument in the excerpt?",
+      "scriptOrPassage": "Tariq: Peer-reviewed open-access journals accelerate medical research by letting clinicians in low-income regions read new trials without paywalls. Owen: Open-access publishing is a terrible idea because a friend of mine once read a poorly edited blog post online and got confused about nutrition.",
+      "options": [
+        "It fails to mention how much journal subscriptions cost universities",
+        "It cites outdated statistics from medical libraries in low-income regions",
+        "It relies on an irrelevant anecdote about a personal blog rather than addressing peer-reviewed journals",
+        "It agrees too closely with Tariq's point about clinical paywalls"
+      ],
+      "correctOption": "It relies on an irrelevant anecdote about a personal blog rather than addressing peer-reviewed journals",
+      "explanation": "Owen conflates peer-reviewed open-access journals with an unedited personal blog—a straw-man/irrelevant comparison."
+    },
+    {
+      "id": "t18-read-5",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 5",
+      "prompt": "What point of agreement exists between Hannah and Leo despite their opposing conclusions?",
+      "scriptOrPassage": "Hannah: Public universities should cap class sizes in introductory lectures at 60 students, even if that requires hiring more lecturers and raising tuition modestly, because meaningful faculty feedback is essential for retention. Leo: Tuition increases would price out working-class applicants; instead, universities should keep large lectures and invest in trained peer mentors and interactive recitation sections so students still get regular feedback.",
+      "options": [
+        "Both believe large lecture halls prevent any form of student interaction",
+        "Both recognize that regular academic feedback is crucial for first-year students",
+        "Both argue that peer mentors are superior to tenured professors",
+        "Both favor raising undergraduate tuition to hire full-time faculty"
+      ],
+      "correctOption": "Both recognize that regular academic feedback is crucial for first-year students",
+      "explanation": "Hannah and Leo disagree on funding and class size, but both treat regular feedback as essential."
+    },
+    {
+      "id": "t18-read-6",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 6",
+      "prompt": "Why does the author cite the 2022 municipal tree-canopy audit?",
+      "scriptOrPassage": "While cool-roof coatings reflect solar radiation quickly, their benefits are confined to individual rooftops. By contrast, the 2022 municipal tree-canopy audit showed that shaded sidewalks lowered pedestrian heat stress by up to 4 degrees Celsius while simultaneously absorbing stormwater runoff during cloudbursts. Urban planners should therefore treat street trees as dual-purpose climate infrastructure rather than mere beautification.",
+      "options": [
+        "To argue that municipal audits are too expensive for mid-sized towns",
+        "To prove that cool-roof coatings are ineffective in tropical cities",
+        "To provide empirical evidence that street trees deliver multiple climate benefits beyond cooling roofs",
+        "To show that pedestrian walkways cause urban flooding"
+      ],
+      "correctOption": "To provide empirical evidence that street trees deliver multiple climate benefits beyond cooling roofs",
+      "explanation": "The audit backs the claim that street trees serve as dual-purpose infrastructure (heat reduction + stormwater absorption)."
+    },
+    {
+      "id": "t18-read-7",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 7",
+      "prompt": "Which revision best eliminates the logical leap in the student's paragraph?",
+      "scriptOrPassage": "Draft: Companies that adopt transparent salary bands report fewer gender pay gaps. Therefore, publishing every employee's exact individual paycheck on a public website will immediately double workplace productivity.",
+      "options": [
+        "Companies that publish clear salary bands by role often narrow pay disparities, which can strengthen employee trust and retention over time.",
+        "Transparent pay scales eliminate all management disagreements within the first quarter.",
+        "Salary bands are useful, and workplace productivity always doubles whenever employees compare bonuses.",
+        "Because transparent salary bands reduce pay gaps, every private firm should be fined if it refuses to broadcast paychecks."
+      ],
+      "correctOption": "Companies that publish clear salary bands by role often narrow pay disparities, which can strengthen employee trust and retention over time.",
+      "explanation": "The revision avoids the unsupported leap from role-based salary bands to public individual paychecks doubling productivity."
+    },
+    {
+      "id": "t18-read-8",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 8",
+      "prompt": "In this discussion excerpt, what function does the second sentence of Mei's post serve?",
+      "scriptOrPassage": "Mei: Banning short-haul domestic flights where high-speed rail takes under three hours is a sensible climate policy. Granted, frequent business travelers value the flexibility of hourly departures, and regional airports rely on landing fees. However, redirecting those subsidies toward faster rail frequency and baggage check-in at train stations addresses both concerns while cutting emissions sharply.",
+      "options": [
+        "It summarizes a previous classmate's post verbatim",
+        "It acknowledges legitimate counterarguments before proposing a way to mitigate them",
+        "It contradicts her opening thesis and endorses airline expansion",
+        "It introduces unrelated statistics about international aviation"
+      ],
+      "correctOption": "It acknowledges legitimate counterarguments before proposing a way to mitigate them",
+      "explanation": "Beginning with 'Granted,' Mei concedes valid stakeholder concerns before offering a targeted mitigation."
+    },
+    {
+      "id": "t18-read-9",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 9",
+      "prompt": "According to the passage, why do longitudinal studies complicate simple claims about homework?",
+      "scriptOrPassage": "Debates over daily homework often treat all age groups identically. Yet longitudinal education studies reveal a sharp developmental split: in elementary grades, heavy nightly worksheets show almost no correlation with standardized reading gains, whereas in high school, moderate, feedback-rich problem sets—roughly 60 to 90 minutes per evening—consistently predict stronger mastery, with diminishing returns beyond two hours.",
+      "options": [
+        "Longitudinal studies prove that homework should be abolished across all grade levels",
+        "Elementary students benefit more from two-hour nightly worksheets than high schoolers do",
+        "Standardized reading scores are unaffected by teacher feedback at any age",
+        "Homework's academic impact varies significantly by grade level and reaches diminishing returns when excessive"
+      ],
+      "correctOption": "Homework's academic impact varies significantly by grade level and reaches diminishing returns when excessive",
+      "explanation": "The passage contrasts negligible effects in elementary school with positive—but bounded—effects in high school."
+    },
+    {
+      "id": "t18-read-10",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 10",
+      "prompt": "Which detail from the excerpt most directly supports the recommendation for 'right-to-repair' legislation?",
+      "scriptOrPassage": "Consumer electronics manufacturers frequently glue smartphone batteries and restrict diagnostic schematics to authorized service centers. Independent repair guilds report that 70 percent of discarded laptops brought to community clinics require only a $25 battery or charging-port replacement. Mandating modular parts and accessible repair manuals would extend device lifespans without stifling core processor innovation.",
+      "options": [
+        "Consumers prefer thinner laptops even when batteries cannot be removed",
+        "Seven out of ten discarded laptops brought to clinics need only an inexpensive battery or port fix",
+        "Manufacturers release new processor generations every twelve months",
+        "Authorized service centers operate in major metropolitan areas"
+      ],
+      "correctOption": "Seven out of ten discarded laptops brought to clinics need only an inexpensive battery or port fix",
+      "explanation": "The 70% figure for simple $25 repairs directly demonstrates that restricted repairability drives avoidable e-waste."
+    },
+    {
+      "id": "t18-read-11",
+      "section": "reading",
+      "partLabel": "Academic Synthesis 11",
+      "prompt": "What distinction does the professor draw between correlation and policy readiness in urban noise research?",
+      "scriptOrPassage": "Professor: Recent epidemiological papers link chronic highway noise above 65 decibels with elevated stress hormones and disrupted sleep. Still, before a city council spends $40 million on acoustic barrier walls, engineers must check whether low-noise porous asphalt and lower nighttime speed limits achieve comparable decibel reductions at a fraction of the cost.",
+      "options": [
+        "Documenting a health harm does not automatically identify the most cost-effective engineering remedy",
+        "Acoustic barrier walls are completely ineffective at blocking traffic sound",
+        "Highway noise below 65 decibels has no measurable effect on human sleep",
+        "Epidemiological studies cannot measure stress hormones reliably"
+      ],
+      "correctOption": "Documenting a health harm does not automatically identify the most cost-effective engineering remedy",
+      "explanation": "The professor accepts the health link but emphasizes comparing alternative interventions for cost-effectiveness before spending $40 million."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t18-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 1",
+      "prompt": "Choose the most appropriate academic hedge to avoid overgeneralization: \"Extending library hours ___ improve exam readiness among evening-shift commuters.\"",
+      "options": [
+        "is literally forced to",
+        "will undeniably and permanently",
+        "always guarantees to",
+        "is likely to"
+      ],
+      "correctOption": "is likely to",
+      "explanation": "\"Is likely to\" expresses a measured, evidence-appropriate claim without overstating certainty."
+    },
+    {
+      "id": "t18-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 2",
+      "prompt": "Select the transition that accurately signals a concession followed by a rebuttal: \"___ automated grading saves instructors hours each week, it struggles to evaluate nuanced historical reasoning.\"",
+      "options": [
+        "Furthermore",
+        "Because",
+        "While",
+        "Therefore"
+      ],
+      "correctOption": "While",
+      "explanation": "\"While\" introduces a concessive subordinate clause contrasting time savings with limited evaluation depth."
+    },
+    {
+      "id": "t18-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 3",
+      "prompt": "Choose the most concise and formal phrasing to replace the wordy clause: \"Because of the fact that the budget was very small, the clinic postponed hiring.\"",
+      "options": [
+        "Owing to tight budget constraints, the clinic postponed hiring.",
+        "Because the budget had a very small amount of money in it, the clinic postponed hiring.",
+        "With the reason being a small budget, the clinic postponed hiring.",
+        "Due to the fact that there was a smallness of budget, the clinic postponed hiring."
+      ],
+      "correctOption": "Owing to tight budget constraints, the clinic postponed hiring.",
+      "explanation": "\"Owing to tight budget constraints\" eliminates wordy filler while keeping an academic register."
+    },
+    {
+      "id": "t18-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 4",
+      "prompt": "Select the sentence with correct parallel structure:",
+      "options": [
+        "The proposal aims to cut transit wait times, expanding bike lanes, and fare readers modernized.",
+        "The proposal aims to cut transit wait times, expand bike lanes, and modernize fare readers.",
+        "The proposal aims to cut transit wait times, bike lane expansion, and modernizing fare readers.",
+        "The proposal aims at cutting transit wait times, to expand bike lanes, and modernize fare readers."
+      ],
+      "correctOption": "The proposal aims to cut transit wait times, expand bike lanes, and modernize fare readers.",
+      "explanation": "All three coordinated complements share the base infinitive verb form (cut, expand, modernize)."
+    },
+    {
+      "id": "t18-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 5",
+      "prompt": "Choose the most precise verb to complete the argument: \"The pilot data ___ the assumption that remote teams collaborate less effectively.\"",
+      "options": [
+        "underwrites",
+        "underlies",
+        "undertakes",
+        "undermines"
+      ],
+      "correctOption": "undermines",
+      "explanation": "\"Undermines\" means weakens or calls into question an assumption."
+    },
+    {
+      "id": "t18-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 6",
+      "prompt": "Select the sentence that avoids a comma splice:",
+      "options": [
+        "Congestion pricing reduces peak traffic, cities must reinvest the revenue in reliable buses.",
+        "Congestion pricing reduces peak traffic; and however cities must reinvest the revenue in reliable buses.",
+        "Congestion pricing reduces peak traffic; however, cities must reinvest the revenue in reliable buses.",
+        "Congestion pricing reduces peak traffic, however, cities must reinvest the revenue in reliable buses."
+      ],
+      "correctOption": "Congestion pricing reduces peak traffic; however, cities must reinvest the revenue in reliable buses.",
+      "explanation": "Joining two independent clauses with the conjunctive adverb 'however' requires a semicolon before it and a comma after it."
+    },
+    {
+      "id": "t18-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 7",
+      "prompt": "Choose the clearest pronoun reference: \"When universities partner with local clinics, ___ often gain access to broader preventive care.\"",
+      "options": [
+        "they",
+        "those ones",
+        "it",
+        "underserved residents"
+      ],
+      "correctOption": "underserved residents",
+      "explanation": "Naming 'underserved residents' avoids the ambiguous pronoun 'they' (which could refer to universities or clinics)."
+    },
+    {
+      "id": "t18-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 8",
+      "prompt": "Select the accurate formal collocation: \"Scholars must ___ a clear distinction between temporary market volatility and structural decline.\"",
+      "options": [
+        "say",
+        "build",
+        "draw",
+        "do"
+      ],
+      "correctOption": "draw",
+      "explanation": "\"Draw a distinction between X and Y\" is the standard academic collocation."
+    },
+    {
+      "id": "t18-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 9",
+      "prompt": "Choose the sentence that fixes the dangling modifier: \"After reviewing the lab results, the policy was revised by the committee.\"",
+      "options": [
+        "After reviewing the lab results, the committee revised the policy.",
+        "Reviewing the lab results, it was revised by the committee.",
+        "After the lab results being reviewed, the policy was revised.",
+        "After reviewing the lab results, the policy received a revision."
+      ],
+      "correctOption": "After reviewing the lab results, the committee revised the policy.",
+      "explanation": "The logical subject of 'reviewing' is 'the committee,' which must appear immediately after the introductory participial phrase."
+    },
+    {
+      "id": "t18-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 10",
+      "prompt": "Choose the word that best fits the academic context: \"Without stable funding, community arts programs remain ___ to sudden budget cuts.\"",
+      "options": [
+        "viable",
+        "vulnerable",
+        "voluntary",
+        "versatile"
+      ],
+      "correctOption": "vulnerable",
+      "explanation": "\"Vulnerable to\" accurately expresses exposure to sudden cuts or harm."
+    },
+    {
+      "id": "t18-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Writing Clarity 11",
+      "prompt": "Select the best sentence to introduce a nuanced synthesis of two classmates' views:",
+      "options": [
+        "In this essay I will now write my opinion about Maya and Ken's discussion board question.",
+        "Although both Maya and Ken raise valid points, an effective policy would combine Maya's affordability cap with Ken's quality audits.",
+        "Maya is right and Ken is wrong, so we should completely ignore everything Ken said in his post.",
+        "Both Maya and Ken are very smart classmates and I agree 100 percent with both opposite views."
+      ],
+      "correctOption": "Although both Maya and Ken raise valid points, an effective policy would combine Maya's affordability cap with Ken's quality audits.",
+      "explanation": "This sentence establishes a clear, nuanced stance that integrates specific mechanisms from both peers."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": [
+    {
+      "id": "t18-wrt-1",
+      "partLabel": "Academic Discussion Prompt #1: Urban Transit Investment",
+      "prompt": "Respond to Dr. Morales's seminar question on urban transit investment. State whether mid-sized cities should prioritize fare-free municipal bus networks or new commuter rail corridors, support your view with clear reasoning, and build on the class discussion in at least 100 words.",
+      "contextText": "Dr. Morales (Urban Planning): Mid-sized cities facing worsening traffic congestion often have limited capital budgets. Should municipal governments prioritize making existing bus networks fare-free and more frequent, or invest heavily in building new light-rail corridors?\n\nNadia: Upgrading and eliminating fares on existing bus lines delivers immediate relief. Buses can be rerouted as neighborhoods grow, cost a fraction of rail construction, and directly help lower-income shift workers who rely on transit every day.\n\nLucas: Fare-free buses alone rarely persuade car owners to leave their vehicles behind because buses still get stuck in mixed traffic. Dedicated light-rail corridors offer fast, predictable travel times and anchor denser, walkable housing around stations for decades.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-2",
+      "partLabel": "Academic Discussion Prompt #2: AI in Essay Grading",
+      "prompt": "Respond to Dr. Patel's question on using AI tools in university grading. Explain whether departments should allow automated rubric-scoring systems to grade introductory essays or require exclusively human evaluation, contributing an original perspective in at least 100 words.",
+      "contextText": "Dr. Patel (Educational Technology): Several large universities are testing AI-assisted grading tools that score introductory essays against faculty rubrics and return detailed feedback within minutes. Should academic departments adopt AI-assisted essay grading, or keep all written assessment strictly human-led?\n\nSofia: Automated rubric scoring solves a real bottleneck in 400-student survey courses. When students receive structured feedback on thesis clarity and evidence within hours instead of three weeks, they can actually revise their drafts while the assignment is still fresh.\n\nDaniel: Essay writing is not just a mechanical checklist of grammar and keywords. Automated graders struggle to appreciate unconventional arguments, cultural nuance, or subtle irony—and students may start writing formulaic prose just to satisfy an algorithm.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-3",
+      "partLabel": "Academic Discussion Prompt #3: Remote Work and Mentorship",
+      "prompt": "Respond to Dr. Alvarez's discussion prompt on remote work policies. Take a clear stance on whether knowledge-sector employers should preserve fully remote options or mandate structured in-office days to protect early-career mentorship, writing at least 100 words.",
+      "contextText": "Dr. Alvarez (Organizational Psychology): After years of distributed work, many technology and consulting firms are debating whether to keep remote-first policies or require staff to return to the office three days a week. Do structured in-office mandates strengthen workplace learning enough to justify reducing employee flexibility?\n\nAmina: For junior hires, informal learning is irreplaceable. Overhearing how senior colleagues handle a difficult client call or walking over to a whiteboard for five minutes builds professional judgment far faster than scheduling formal video meetings.\n\nOwen: Mandating office attendance penalizes caregivers, rural talent, and employees with disabilities without guaranteeing better mentorship. Strong remote teams mentor effectively through deliberate pairing sessions, documented playbooks, and clear written feedback rather than physical proximity.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-4",
+      "partLabel": "Academic Discussion Prompt #4: Ocean Conservation Zones",
+      "prompt": "Respond to Dr. Lindqvist's seminar question on ocean conservation. Discuss whether coastal nations should expand strict no-take marine reserves or rely on science-based sustainable fishing quotas, supporting your argument in at least 100 words.",
+      "contextText": "Dr. Lindqvist (Marine Policy): To reverse declining fish populations and coral degradation, international coalitions are urging countries to designate 30 percent of coastal waters as strict 'no-take' marine reserves where all commercial fishing is banned. Are strict no-take zones more effective than regulated, quota-based fisheries management?\n\nElena: Decades of marine ecology data show that fully protected reserves allow fish biomass and biodiversity to rebound dramatically, creating a 'spillover effect' that eventually restocks adjacent fishing grounds.\n\nMarcus: Blanket bans can devastate small-scale coastal fishing villages that depend on daily catches for food and income. Co-managed seasonal quotas and gear restrictions protect breeding stocks while keeping local fishers invested in enforcement.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-5",
+      "partLabel": "Academic Discussion Prompt #5: Universal Basic Income",
+      "prompt": "Respond to Dr. Al-Mansoor's economics prompt on universal basic income (UBI). Argue whether governments facing workplace automation should fund unconditional basic income payments or invest instead in targeted retraining and social insurance, in at least 100 words.",
+      "contextText": "Dr. Al-Mansoor (Public Economics): As AI and robotics reshape clerical and manufacturing work, economists are revisiting universal basic income—regular, unconditional cash payments to all adult citizens. Would UBI be a smarter policy response to automation than expanding targeted job retraining and unemployment benefits?\n\nChloe: Traditional welfare systems are expensive to administer and trap workers when earning a modest wage suddenly strips away benefits. A universal cash floor gives displaced workers breathing room to relocate, care for family, or launch small businesses.\n\nRaj: Paying a meaningful monthly stipend to every citizen—including high earners—would require massive tax hikes or cuts to public healthcare and education. Directing public funds toward tuition-free retraining, wage subsidies, and targeted support for low-income households delivers far more impact per dollar.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-6",
+      "partLabel": "Academic Discussion Prompt #6: Future of Public Libraries",
+      "prompt": "Respond to Dr. Chen's civic studies prompt on public library budgets. Express whether cities should reallocate library funding toward digital media, maker labs, and community services or prioritize physical book collections and quiet reading spaces, in at least 100 words.",
+      "contextText": "Dr. Chen (Information Science): Public libraries are transforming rapidly, dedicating more floor space and funding to e-book licenses, 3D-printing labs, job-search workshops, and social-work desks. Should municipal libraries prioritize these broader community services even if it means shrinking physical print collections and quiet study areas?\n\nPriya: For residents without home broadband or quiet workspaces, modern libraries are vital civic lifelines. Expanding digital lending, resume clinics, and tool libraries ensures public tax dollars serve a much wider cross-section of the neighborhood.\n\nSam: Few free, non-commercial quiet spaces remain in modern cities. If libraries scatter their limited budgets across social services and expensive tech equipment, they risk neglecting their core mission of curating deep print archives and providing calm sanctuaries for reading and study.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-7",
+      "partLabel": "Academic Discussion Prompt #7: Four-Day Workweek Policy",
+      "prompt": "Respond to Dr. Takahashi's seminar question on the four-day workweek. Evaluate whether employers should adopt a 32-hour four-day week at full pay or offer flexible daily scheduling across a five-day week, contributing your own reasoning in at least 100 words.",
+      "contextText": "Dr. Takahashi (Labor Economics): Recent pilot trials in the UK and Iceland found that many companies adopting a 32-hour, four-day workweek with no pay cut maintained productivity while sharply reducing burnout. Should more organizations transition to a four-day workweek, or is flexible daily scheduling within a five-day week more practical?\n\nMaya: Cutting a full workday forces teams to eliminate bloated status meetings and focus on high-value output. Employees return rested after a three-day weekend, which lowers costly staff turnover and sick leave.\n\nCarlos: A uniform four-day schedule is hard to implement in hospitals, logistics hubs, and client-facing firms that must operate five to seven days a week. Giving workers flexible start times and compressed shifts on demand offers work-life balance without disrupting continuous operations.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-8",
+      "partLabel": "Academic Discussion Prompt #8: Public Space Funding Priorities",
+      "prompt": "Respond to Dr. Okafor's science policy question on national space budgets. Discuss whether space agencies should continue funding ambitious deep-space exploration missions or concentrate public spending on Earth-observation climate satellites, in at least 100 words.",
+      "contextText": "Dr. Okafor (Science & Public Policy): National space agencies divide their budgets between deep-space exploration—such as Mars sample-return missions and outer-planet probes—and Earth-observation satellites that track wildfires, sea-level rise, and crop droughts. Should governments maintain heavy funding for deep-space missions, or shift the majority of space budgets toward Earth-monitoring programs?\n\nHana: Deep-space missions drive long-horizon breakthroughs in robotics, propulsion, and materials science that later benefit terrestrial industries, while inspiring generations of students to enter STEM fields.\n\nBen: With extreme weather intensifying every year, high-resolution climate and hydrology satellites deliver immediate, life-saving public value. Delaying prestige missions to distant moons so we can expand real-time Earth monitoring is a more responsible use of taxpayer funds.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-9",
+      "partLabel": "Academic Discussion Prompt #9: Museum Digitization vs. Physical Conservation",
+      "prompt": "Respond to Dr. Bennett's art history seminar question on museum digitization. Explain whether major museums should invest heavily in open-access 3D digital archives and virtual tours or prioritize physical artifact conservation and traveling exhibitions, in at least 100 words.",
+      "contextText": "Dr. Bennett (Cultural Heritage Studies): Museums hold millions of artifacts in storage that the public rarely sees. Should institutions allocate a substantial share of their endowments to high-resolution 3D digitization and free online archives, or focus those funds on physical conservation and traveling gallery loans?\n\nGrace: Open-access 3D archives democratize cultural heritage globally. A student or researcher halfway across the world can inspect fragile manuscripts and sculptures in microscopic detail without paying for international airfare—and digital records preserve knowledge if physical items are damaged.\n\nTariq: Digital files require expensive server maintenance and constant format migration, yet they can never replicate the scale, texture, and communal awe of standing before an original artwork. Prioritizing physical restoration and regional loan programs brings real objects to underserved towns.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t18-wrt-10",
+      "partLabel": "Academic Discussion Prompt #10: Clinical Trial Data Transparency",
+      "prompt": "Respond to Dr. Novak's biomedical ethics question on clinical trial transparency. State whether regulators should mandate public release of all anonymized raw trial data—including failed studies—or allow pharmaceutical sponsors to keep proprietary datasets confidential during review, in at least 100 words.",
+      "contextText": "Dr. Novak (Biomedical Ethics): Pharmaceutical trials that show negative or inconclusive results often remain unpublished, leaving independent scientists unable to verify safety margins or avoid repeating failed experiments. Should health regulators require sponsors to publish all anonymized raw clinical trial datasets publicly once a study concludes?\n\nHannah: Full data transparency is essential for patient safety and scientific integrity. Allowing independent statisticians to re-analyze raw outcomes exposes hidden side effects early and prevents other labs from wasting years testing compounds already proven ineffective.\n\nLeo: Releasing raw datasets too early risks compromising patient privacy through re-identification and could let competitors free-ride on a company's multi-million-dollar R&D investment, potentially discouraging firms from funding high-risk drug research.",
+      "minWords": 100,
+      "recommendedMinutes": 10
+    }
+  ]
+}

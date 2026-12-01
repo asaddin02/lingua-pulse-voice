@@ -1,0 +1,323 @@
+{
+  "stageId": 306,
+  "stageNumber": 306,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Discussing AI Governance & Compliance",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Future continuous & future perfect (\"By Q4, we will have...\")",
+  "vocabTheme": "Provenance, audit, transparency, policy",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Future continuous & future perfect (\"By Q4, we will have...\")",
+    "grammarSummary": "Communicate AI governance roadmaps with precision by combining future perfect milestones (\"By Q4, we will have...\") with cleft emphasis, hedging, and concessive trade-off clauses.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "By Q4, we will have embedded cryptographic provenance metadata into every generated media asset.",
+      "What matters most is giving auditors a transparent paper trail before regulatory enforcement begins.",
+      "Despite tightening model review gates, our product velocity stayed steady this quarter."
+    ],
+    "indonesianNote": "Saat membahas tata kelola AI dan kepatuhan regulasi, gunakan \"By [waktu], we will have + V3\" untuk menyatakan target yang sudah tuntas di masa depan, serta \"We might want to...\" saat mengusulkan kebijakan baru secara kolaboratif.",
+    "vocab": [
+      {
+        "word": "provenance",
+        "pos": "noun",
+        "ipa": "/ˈprɑːvənəns/",
+        "meaningEn": "Verifiable record of where digital content originated and how it changed",
+        "glossId": "asal-usul konten digital",
+        "example": "Content provenance tags verify whether an image was edited by AI."
+      },
+      {
+        "word": "transparency",
+        "pos": "noun",
+        "ipa": "/trænsˈpærənsi/",
+        "meaningEn": "Open disclosure of how an AI system works and its limits",
+        "glossId": "keterbukaan sistem",
+        "example": "Clear model cards boost transparency for enterprise procurement teams."
+      },
+      {
+        "word": "compliance",
+        "pos": "noun",
+        "ipa": "/kəmˈplaɪəns/",
+        "meaningEn": "Adherence to legal regulations, industry standards, and internal policies",
+        "glossId": "kepatuhan regulasi",
+        "example": "Automated logging cut our quarterly compliance preparation time in half."
+      },
+      {
+        "word": "disclosure",
+        "pos": "noun",
+        "ipa": "/dɪsˈkloʊʒər/",
+        "meaningEn": "Clear notice informing users when content is AI-generated",
+        "glossId": "pengungkapan informasi",
+        "example": "Every synthetic audio clip now carries a visible disclosure badge."
+      },
+      {
+        "word": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "meaningEn": "Framework of rules and oversight guiding responsible AI deployment",
+        "glossId": "tata kelola kebijakan",
+        "example": "Strong AI governance balances rapid experimentation with legal safety."
+      },
+      {
+        "word": "audit trail",
+        "pos": "noun",
+        "ipa": "/ˈɔːdɪt treɪl/",
+        "meaningEn": "Chronological log proving who approved or modified a model release",
+        "glossId": "jejak audit lengkap",
+        "example": "Regulators expect an immutable audit trail for every production prompt update."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s306-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a top AI compliance priority.",
+      "targetSentence": "What matters most is keeping an immutable audit trail for every model release.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "keeping",
+        "an",
+        "immutable",
+        "audit",
+        "trail",
+        "for",
+        "every",
+        "model",
+        "release",
+        "which",
+        "kept"
+      ],
+      "hint": "Start with \"What matters most is keeping...\".",
+      "explanation": "Cleft emphasis highlights the foundational requirement for enterprise AI audits."
+    },
+    {
+      "id": "s306-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged policy proposal for synthetic media.",
+      "targetSentence": "We might want to attach provenance credentials before publishing synthetic video clips.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "attach",
+        "provenance",
+        "credentials",
+        "before",
+        "publishing",
+        "synthetic",
+        "video",
+        "clips",
+        "must",
+        "attached"
+      ],
+      "hint": "Open with \"We might want to attach...\".",
+      "explanation": "Collaborative hedging helps legal and product teams align on proactive safeguards."
+    },
+    {
+      "id": "s306-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to show governance and speed working together.",
+      "targetSentence": "Despite introducing stricter transparency checks, our weekly release cadence stayed intact.",
+      "wordTiles": [
+        "despite",
+        "introducing",
+        "stricter",
+        "transparency",
+        "checks",
+        "our",
+        "weekly",
+        "release",
+        "cadence",
+        "stayed",
+        "intact",
+        "although",
+        "introduced"
+      ],
+      "hint": "Start with \"Despite introducing...\".",
+      "explanation": "Demonstrates that lightweight compliance automation does not paralyze shipping."
+    },
+    {
+      "id": "s306-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the future perfect milestone: \"By October, our platform ___ completed third-party bias testing across all languages.\"",
+      "targetSentence": "By October, our platform will have completed third-party bias testing across all languages.",
+      "options": [
+        "is have",
+        "would had",
+        "will have",
+        "will has"
+      ],
+      "correctOption": "will have",
+      "explanation": "\"By [future time] + will have + past participle\" marks a milestone finished before a deadline."
+    },
+    {
+      "id": "s306-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the compliance audit deduction: \"The vendor ___ stripped our provenance metadata during image compression.\"",
+      "targetSentence": "The vendor must have stripped our provenance metadata during image compression.",
+      "options": [
+        "could to",
+        "must have",
+        "must has",
+        "might had"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have stripped\" diagnoses a technical metadata loss cleanly."
+    },
+    {
+      "id": "s306-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the future perfect verb form.",
+      "flawedSentence": "By next quarter, we will have deploy automated disclosure labels across every export.",
+      "targetSentence": "By next quarter, we will have deployed automated disclosure labels across every export.",
+      "options": [
+        "By next quarter, we will have deployed automated disclosure labels across every export.",
+        "By next quarter, we will have deploying automated disclosure labels across every export.",
+        "By next quarter, we have will deployed automated disclosure labels across every export.",
+        "By next quarter, we will had deployed automated disclosure labels across every export."
+      ],
+      "correctOption": "By next quarter, we will have deployed automated disclosure labels across every export.",
+      "explanation": "Future perfect always takes \"will have + past participle\" (\"deployed\")."
+    },
+    {
+      "id": "s306-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact governance policy statement.",
+      "targetSentence": "In spite of evolving regional rules, clear user disclosure protects our brand reputation.",
+      "hint": "Listen for \"In spite of evolving\" and \"user disclosure\".",
+      "explanation": "Links regulatory readiness directly to customer trust."
+    },
+    {
+      "id": "s306-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this AI governance roadmap update aloud with calm authority.",
+      "targetSentence": "Had we delayed our data lineage audit until Q4, enterprise procurement would have stalled our launch.",
+      "phoneticTip": "Stress \"data lineage\", \"Q4\", and \"stalled our launch\" steadily.",
+      "explanation": "Shows why early governance work unlocks enterprise sales rather than slowing them."
+    },
+    {
+      "id": "s306-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pada kuartal keempat nanti, kami sudah akan menyelesaikan audit kepatuhan untuk seluruh fitur AI generatif.",
+      "prompt": "Translate into English: \"Pada kuartal keempat nanti, kami sudah akan menyelesaikan audit kepatuhan untuk seluruh fitur AI generatif.\"",
+      "targetSentence": "By Q4, we will have completed compliance audits for all generative AI features.",
+      "options": [
+        "In Q4, we might start thinking about compliance audits for generative AI.",
+        "By Q4, we will have completed compliance audits for all generative AI features.",
+        "We already canceled compliance audits for generative AI features before Q4.",
+        "By Q4, generative AI features will no longer require any compliance policy."
+      ],
+      "correctOption": "By Q4, we will have completed compliance audits for all generative AI features.",
+      "explanation": "\"Pada kuartal keempat nanti, kami sudah akan menyelesaikan\" tepat diterjemahkan dengan future perfect \"By Q4, we will have completed\"."
+    },
+    {
+      "id": "s306-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We could have avoided last month's procurement delay if our model card had documented training sources.\"",
+      "targetSentence": "Kita sebenarnya bisa menghindari keterlambatan pengadaan bulan lalu seandainya kartu model kita mendokumentasikan sumber data latihnya.",
+      "options": [
+        "Sumber data latih akan dihapus dari seluruh dokumentasi pada akhir kuartal.",
+        "Keterlambatan pengadaan bulan lalu disebabkan oleh liburan tim hukum saja.",
+        "Kartu model tidak perlu mencantumkan sumber data latih selama fitur berjalan cepat.",
+        "Kita sebenarnya bisa menghindari keterlambatan pengadaan bulan lalu seandainya kartu model kita mendokumentasikan sumber data latihnya."
+      ],
+      "correctOption": "Kita sebenarnya bisa menghindari keterlambatan pengadaan bulan lalu seandainya kartu model kita mendokumentasikan sumber data latihnya.",
+      "explanation": "\"Model card\" dan \"training sources\" diterjemahkan secara alami sebagai \"kartu model\" dan \"sumber data latih\"."
+    },
+    {
+      "id": "s306-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each AI governance term with its Indonesian meaning.",
+      "targetSentence": "Matched four AI compliance vocabulary items.",
+      "pairs": [
+        {
+          "left": "provenance",
+          "right": "asal-usul konten digital"
+        },
+        {
+          "left": "transparency",
+          "right": "keterbukaan sistem"
+        },
+        {
+          "left": "compliance",
+          "right": "kepatuhan regulasi"
+        },
+        {
+          "left": "audit trail",
+          "right": "jejak audit lengkap"
+        }
+      ],
+      "explanation": "Essential terms for discussing AI compliance with legal and enterprise stakeholders."
+    },
+    {
+      "id": "s306-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this enterprise AI compliance review into natural order.",
+      "targetSentence": "Counsel: Our European enterprise prospect asked how we verify AI-generated visual assets. Product Lead: By the end of September, we will have rolled out cryptographic provenance metadata on every export. Counsel: Great—I'd rather you included a one-page transparency summary in their security packet too.",
+      "dialogueLines": [
+        {
+          "speaker": "Counsel",
+          "text": "Great—I'd rather you included a one-page transparency summary in their security packet too."
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Our European enterprise prospect asked how we verify AI-generated visual assets."
+        },
+        {
+          "speaker": "Product Lead",
+          "text": "By the end of September, we will have rolled out cryptographic provenance metadata on every export."
+        }
+      ],
+      "correctOrder": [
+        "Counsel: Our European enterprise prospect asked how we verify AI-generated visual assets.",
+        "Product Lead: By the end of September, we will have rolled out cryptographic provenance metadata on every export.",
+        "Counsel: Great—I'd rather you included a one-page transparency summary in their security packet too."
+      ],
+      "explanation": "Raise the prospect's compliance question -> give a future-perfect milestone -> add a practical sales packet action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s306-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 305,
+      "prompt": "[Review from Stage 305] Choose the right RFC term: \"Every RFC must capture the ___ behind each rejected alternative.\"",
+      "targetSentence": "Every RFC must capture the rationale behind each rejected alternative.",
+      "options": [
+        "punchline",
+        "salary",
+        "rationale",
+        "tangent"
+      ],
+      "correctOption": "rationale",
+      "explanation": "Reviews Stage 305 architecture documentation vocabulary."
+    },
+    {
+      "id": "s306-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 304,
+      "prompt": "[Review from Stage 304] Complete the escalation rule: \"Always include a clear ___ and state the default path.\"",
+      "targetSentence": "Always include a clear decision deadline and state the default path.",
+      "options": [
+        "decision deadline",
+        "career ladder",
+        "sign-on bonus",
+        "blind spot"
+      ],
+      "correctOption": "decision deadline",
+      "explanation": "Reviews Stage 304 escalation writing principles."
+    }
+  ],
+  "contentStatus": "authored"
+}

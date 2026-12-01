@@ -1,0 +1,319 @@
+{
+  "stageId": 149,
+  "stageNumber": 149,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Sharing a Funny Mistake Story",
+  "focusTag": "past_continuous_when",
+  "grammarFocus": "Past simple + past continuous narrative",
+  "vocabTheme": "Embarrassing moments, laughs",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past simple + past continuous narrative",
+    "grammarSummary": "Set the background action with past continuous (was/were + verb-ing), then introduce the sudden funny interruption with \"when\" + past simple.",
+    "grammarFormula": "Subject + was/were + verb-ing + when + subject + past simple",
+    "grammarExamples": [
+      "I was waving at a stranger when I realized it wasn't my friend.",
+      "We were laughing at the joke when the waiter dropped a spoon.",
+      "She was carrying two coffees when she stepped into a puddle."
+    ],
+    "indonesianNote": "Gunakan past continuous (was/were + verb-ing) untuk kegiatan yang sedang berlangsung di masa lalu, lalu gunakan \"when\" + past simple untuk kejadian mendadak yang memotongnya.",
+    "vocab": [
+      {
+        "word": "embarrassing",
+        "pos": "adjective",
+        "ipa": "/ɪmˈbærəsɪŋ/",
+        "meaningEn": "Causing shyness or awkward laughter at yourself",
+        "glossId": "memalukan",
+        "example": "Calling my teacher Mom in class was so embarrassing."
+      },
+      {
+        "word": "realize",
+        "pos": "verb",
+        "ipa": "/ˈriːəlaɪz/",
+        "meaningEn": "To suddenly understand or notice something",
+        "glossId": "menyadari",
+        "example": "I didn't realize my shirt was inside out until noon."
+      },
+      {
+        "word": "spill",
+        "pos": "verb",
+        "ipa": "/spɪl/",
+        "meaningEn": "To accidentally let liquid flow out of a cup",
+        "glossId": "menumpahkan",
+        "example": "He tripped and spilled iced tea on his notebook."
+      },
+      {
+        "word": "trip",
+        "pos": "verb",
+        "ipa": "/trɪp/",
+        "meaningEn": "To catch your foot and almost fall",
+        "glossId": "tersandung",
+        "example": "I was reading a text when I tripped on the step."
+      },
+      {
+        "word": "giggle",
+        "pos": "verb",
+        "ipa": "/ˈɡɪɡəl/",
+        "meaningEn": "To laugh lightly in a silly or nervous way",
+        "glossId": "terkikik",
+        "example": "Everyone began to giggle when my phone played a duck ringtone."
+      },
+      {
+        "word": "stranger",
+        "pos": "noun",
+        "ipa": "/ˈstreɪndʒər/",
+        "meaningEn": "A person whom you do not know",
+        "glossId": "orang asing",
+        "example": "I accidentally grabbed a stranger's backpack at the cafe."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s149-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to tell a funny hallway mistake.",
+      "targetSentence": "I was texting my friend when I walked into a glass door.",
+      "wordTiles": [
+        "i",
+        "was",
+        "texting",
+        "my",
+        "friend",
+        "when",
+        "i",
+        "walked",
+        "into",
+        "a",
+        "glass",
+        "door",
+        "were",
+        "walking"
+      ],
+      "hint": "Start with \"I was texting\" and add \"when I walked\".",
+      "explanation": "Past continuous (\"was texting\") sets the scene; past simple (\"walked\") shows the sudden bump."
+    },
+    {
+      "id": "s149-ex02",
+      "type": "word_bank",
+      "prompt": "Build a narrative sentence about a coffee mishap.",
+      "targetSentence": "She was holding two lattes when she tripped on a rug.",
+      "wordTiles": [
+        "she",
+        "was",
+        "holding",
+        "two",
+        "lattes",
+        "when",
+        "she",
+        "tripped",
+        "on",
+        "a",
+        "rug",
+        "were",
+        "tripping"
+      ],
+      "hint": "Pair \"she was holding\" with past simple \"tripped\".",
+      "explanation": "Use \"was + -ing\" for the ongoing action and past simple for the sudden trip."
+    },
+    {
+      "id": "s149-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to describe a funny dinner moment.",
+      "targetSentence": "We were telling jokes when the microphone turned on.",
+      "wordTiles": [
+        "we",
+        "were",
+        "telling",
+        "jokes",
+        "when",
+        "the",
+        "microphone",
+        "turned",
+        "on",
+        "was",
+        "turning"
+      ],
+      "hint": "Use \"were\" with plural subject \"we\".",
+      "explanation": "\"We were telling\" describes the ongoing background action interrupted by \"turned on\"."
+    },
+    {
+      "id": "s149-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the story: \"I ___ waving at a stranger when I realized my mistake.\"",
+      "targetSentence": "I was waving at a stranger when I realized my mistake.",
+      "options": [
+        "were",
+        "am",
+        "was",
+        "did"
+      ],
+      "correctOption": "was",
+      "explanation": "Use \"was\" with \"I\" in the past continuous."
+    },
+    {
+      "id": "s149-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the punchline: \"They were giggling quietly when the speaker ___ them.\"",
+      "targetSentence": "They were giggling quietly when the speaker noticed them.",
+      "options": [
+        "notices",
+        "was notice",
+        "noticing",
+        "noticed"
+      ],
+      "correctOption": "noticed",
+      "explanation": "The interrupting event after \"when\" uses past simple (\"noticed\")."
+    },
+    {
+      "id": "s149-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past continuous error.",
+      "flawedSentence": "We was sitting in the wrong car when the driver smiled.",
+      "targetSentence": "We were sitting in the wrong car when the driver smiled.",
+      "options": [
+        "We were sitting in the wrong car when the driver smiled.",
+        "We were sit in the wrong car when the driver smiled.",
+        "We was sat in the wrong car when the driver smiled.",
+        "We are sitting in the wrong car when the driver smiled."
+      ],
+      "correctOption": "We were sitting in the wrong car when the driver smiled.",
+      "explanation": "Plural \"we\" always takes \"were + verb-ing\"."
+    },
+    {
+      "id": "s149-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact funny story.",
+      "targetSentence": "He was pouring tea when he spilled it on his map.",
+      "hint": "Listen for \"was pouring\" and past simple \"spilled\".",
+      "explanation": "Combines past continuous background with past simple interruption."
+    },
+    {
+      "id": "s149-ex08",
+      "type": "speak_phrase",
+      "prompt": "Tell this embarrassing moment aloud with expressive timing.",
+      "targetSentence": "I was wearing mismatched shoes when my coworker pointed down.",
+      "phoneticTip": "Build slight suspense on \"mismatched shoes\" before pausing briefly at \"when\".",
+      "explanation": "Pausing slightly before \"when\" gives funny stories natural comedic timing."
+    },
+    {
+      "id": "s149-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sedang bernyanyi keras saat tetangga mengetuk pintu.",
+      "prompt": "Translate into English: \"Saya sedang bernyanyi keras saat tetangga mengetuk pintu.\"",
+      "targetSentence": "I was singing loudly when my neighbor knocked on the door.",
+      "options": [
+        "I was singing loudly when my neighbor knocked on the door.",
+        "I am singing loudly when my neighbor was knocking.",
+        "I sang loudly while my neighbor knocks on the door.",
+        "I were singing loudly when my neighbor knocked."
+      ],
+      "correctOption": "I was singing loudly when my neighbor knocked on the door.",
+      "explanation": "\"Sedang bernyanyi\" = was singing; \"saat mengetuk\" = when ... knocked."
+    },
+    {
+      "id": "s149-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"It was embarrassing, but we all laughed about it later.\"",
+      "targetSentence": "Itu memalukan, tetapi kami semua menertawakannya nanti.",
+      "options": [
+        "Itu menakutkan, tetapi tidak ada yang menyadarinya.",
+        "Itu membosankan, jadi kami pulang lebih awal kemarin.",
+        "Itu mengejutkan, sehingga mereka langsung berhenti bicara.",
+        "Itu memalukan, tetapi kami semua menertawakannya nanti."
+      ],
+      "correctOption": "Itu memalukan, tetapi kami semua menertawakannya nanti.",
+      "explanation": "\"Embarrassing\" = memalukan; \"laughed about it\" = menertawakannya."
+    },
+    {
+      "id": "s149-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each storytelling word with its Indonesian meaning.",
+      "targetSentence": "Matched four storytelling words.",
+      "pairs": [
+        {
+          "left": "embarrassing",
+          "right": "memalukan"
+        },
+        {
+          "left": "realize",
+          "right": "menyadari"
+        },
+        {
+          "left": "spill",
+          "right": "menumpahkan"
+        },
+        {
+          "left": "stranger",
+          "right": "orang asing"
+        }
+      ],
+      "explanation": "Useful words for sharing funny personal stories."
+    },
+    {
+      "id": "s149-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this funny cafe mix-up story into natural order.",
+      "targetSentence": "Dina: Why were you laughing so hard at lunch? Arif: I was sipping a stranger's coffee when he walked back! Dina: Oh no, how embarrassing—did he laugh too?",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "Oh no, how embarrassing—did he laugh too?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Why were you laughing so hard at lunch?"
+        },
+        {
+          "speaker": "Arif",
+          "text": "I was sipping a stranger's coffee when he walked back!"
+        }
+      ],
+      "correctOrder": [
+        "Dina: Why were you laughing so hard at lunch?",
+        "Arif: I was sipping a stranger's coffee when he walked back!",
+        "Dina: Oh no, how embarrassing—did he laugh too?"
+      ],
+      "explanation": "Ask why -> tell the funny interruption -> react warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s149-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 147,
+      "prompt": "[Review from Stage 147] Complete: \"Pack a raincoat because it ___ storm tonight.\"",
+      "targetSentence": "Pack a raincoat because it will storm tonight.",
+      "options": [
+        "did",
+        "will",
+        "is",
+        "was"
+      ],
+      "correctOption": "will",
+      "explanation": "Use \"will\" + base verb for weather predictions."
+    },
+    {
+      "id": "s149-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 70,
+      "prompt": "[Review from Stage 70] Complete the past simple question: \"___ you enjoy the party last night?\"",
+      "targetSentence": "Did you enjoy the party last night?",
+      "options": [
+        "Were",
+        "Do",
+        "Did",
+        "Was"
+      ],
+      "correctOption": "Did",
+      "explanation": "Past simple yes/no questions with main verbs start with \"Did\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

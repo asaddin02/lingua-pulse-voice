@@ -1,0 +1,324 @@
+{
+  "stageId": 421,
+  "stageNumber": 421,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Everyday American & British Idioms",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Fixed idiomatic expressions in natural context",
+  "vocabTheme": "Ballpark, silver lining, bite the bullet",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Fixed idiomatic expressions in natural context",
+    "grammarSummary": "At C2, American and British idioms work best when woven sparingly into crisp concessions and understatement. Avoid stacking multiple clichés in one breath; pair one exact idiom with measured phrasing like \"Be that as it may\" or \"Suffice it to say\".",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, our first week running the London office was a baptism by fire.",
+      "Be that as it may, we simply have to bite the bullet and renegotiate the lease.",
+      "Notwithstanding the rough estimate, her ballpark figure kept the procurement talks moving."
+    ],
+    "indonesianNote": "Idiom Amerika dan Inggris pada level C2 terdengar alami jika dipakai tepat sasaran—cukup satu ungkapan kuat per kalimat, dipadukan dengan konsesi halus seperti \"Be that as it may\" (meski demikian) atau \"Suffice it to say\" (singkat cerita) agar tidak terasa dipaksakan.",
+    "vocab": [
+      {
+        "word": "ballpark",
+        "pos": "noun",
+        "ipa": "/ˈbɔːlpɑːrk/",
+        "meaningEn": "An approximate numerical range or rough estimate",
+        "glossId": "kisaran perkiraan kasar",
+        "example": "Give me a ballpark figure for the renovation before we call the contractor."
+      },
+      {
+        "word": "silver lining",
+        "pos": "noun phrase",
+        "ipa": "/ˌsɪlvər ˈlaɪnɪŋ/",
+        "meaningEn": "A hopeful or beneficial aspect hidden inside an unfortunate event",
+        "glossId": "hikmah di balik musibah",
+        "example": "The flight cancellation had a silver lining: we met two future clients at the lounge."
+      },
+      {
+        "word": "bite the bullet",
+        "pos": "verb phrase",
+        "ipa": "/baɪt ðə ˈbʊlɪt/",
+        "meaningEn": "To face a painful or unavoidable decision with resolve",
+        "glossId": "memberanikan diri menghadapi kenyataan pahit",
+        "example": "After months of patching legacy servers, engineering decided to bite the bullet and migrate."
+      },
+      {
+        "word": "baptism by fire",
+        "pos": "noun phrase",
+        "ipa": "/ˈbæptɪzəm baɪ ˈfaɪər/",
+        "meaningEn": "A harsh, unforgiving first experience in a demanding role",
+        "glossId": "ujian berat pertama",
+        "example": "Handling a nationwide outage on day two was a genuine baptism by fire."
+      },
+      {
+        "word": "cut corners",
+        "pos": "verb phrase",
+        "ipa": "/kʌt ˈkɔːrnərz/",
+        "meaningEn": "To take shortcuts that sacrifice quality or safety",
+        "glossId": "mengambil jalan pintas asal jadi",
+        "example": "Regulators immediately notice when manufacturers cut corners on battery testing."
+      },
+      {
+        "word": "miss the boat",
+        "pos": "verb phrase",
+        "ipa": "/mɪs ðə boʊt/",
+        "meaningEn": "To act too slowly and lose a valuable opportunity",
+        "glossId": "kehilangan kesempatan emas",
+        "example": "By waiting for flawless market data, the retailer missed the boat on mobile checkout."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s421-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to express a measured C2 verdict using an everyday idiom.",
+      "targetSentence": "Suffice it to say, managing that crisis was a baptism by fire.",
+      "wordTiles": [
+        "suffice",
+        "it",
+        "to",
+        "say",
+        "managing",
+        "that",
+        "crisis",
+        "was",
+        "a",
+        "baptism",
+        "by",
+        "fire",
+        "under",
+        "enough"
+      ],
+      "hint": "Start with \"Suffice it to say\" and end with the fixed phrase \"baptism by fire\".",
+      "explanation": "\"Suffice it to say\" frames the idiom \"baptism by fire\" with dry, understated brevity."
+    },
+    {
+      "id": "s421-ex02",
+      "type": "word_bank",
+      "prompt": "Order the tiles to combine a formal concession with a workplace idiom.",
+      "targetSentence": "Be that as it may, we cannot cut corners on safety inspections.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "we",
+        "cannot",
+        "cut",
+        "corners",
+        "on",
+        "safety",
+        "inspections",
+        "edges",
+        "being"
+      ],
+      "hint": "Open with \"Be that as it may\" before the modal clause.",
+      "explanation": "\"Be that as it may\" concedes a prior point before setting a firm boundary with \"cut corners\"."
+    },
+    {
+      "id": "s421-ex03",
+      "type": "word_bank",
+      "prompt": "Build a concessive sentence expressing skepticism about a rough estimate.",
+      "targetSentence": "Notwithstanding his charm, I am not entirely convinced that ballpark holds up.",
+      "wordTiles": [
+        "notwithstanding",
+        "his",
+        "charm",
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "ballpark",
+        "holds",
+        "up",
+        "despite",
+        "down"
+      ],
+      "hint": "Begin with \"Notwithstanding\" and use \"not entirely convinced\".",
+      "explanation": "Pairs high-register \"Notwithstanding\" with the American idiom \"ballpark\" and polite litotes."
+    },
+    {
+      "id": "s421-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the idiom in this financial review: \"Try as we might to delay the write-down, we eventually had to ___ the bullet.\"",
+      "targetSentence": "Try as we might to delay the write-down, we eventually had to bite the bullet.",
+      "options": [
+        "catch",
+        "bite",
+        "dodge",
+        "chew"
+      ],
+      "correctOption": "bite",
+      "explanation": "The fixed idiom is \"bite the bullet\"—substituting another verb breaks native collocation."
+    },
+    {
+      "id": "s421-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the exact noun phrase to complete the sentence: \"The audit delay was frustrating, albeit with a clear ___ lining for our documentation.\"",
+      "targetSentence": "The audit delay was frustrating, albeit with a clear silver lining for our documentation.",
+      "options": [
+        "golden",
+        "silver",
+        "shining",
+        "bright"
+      ],
+      "correctOption": "silver",
+      "explanation": "\"Silver lining\" is a fixed idiom referring to an unexpected benefit inside a setback."
+    },
+    {
+      "id": "s421-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that uses the British and American idioms accurately.",
+      "flawedSentence": "Suffice to say, our rival cut the corner and missed the ship on European expansion.",
+      "targetSentence": "Suffice it to say, our rival cut corners and missed the boat on European expansion.",
+      "options": [
+        "Suffices it to say, our rival cut corners and missed the boat on European expansion.",
+        "Suffice it to say, our rival cut a corner and missed the ferry on European expansion.",
+        "Suffice to say, our rival cut corners and missed the ship on European expansion.",
+        "Suffice it to say, our rival cut corners and missed the boat on European expansion."
+      ],
+      "correctOption": "Suffice it to say, our rival cut corners and missed the boat on European expansion.",
+      "explanation": "All three fixed forms require exact wording: \"Suffice it to say\", plural \"cut corners\", and \"missed the boat\"."
+    },
+    {
+      "id": "s421-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact C2 idiomatic statement.",
+      "targetSentence": "Try as the vendors might to soften the quote, the ballpark still looks steep.",
+      "hint": "Listen for \"Try as the vendors might\" and \"ballpark\".",
+      "explanation": "Blends formal inverted concession with casual American business idiom."
+    },
+    {
+      "id": "s421-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this candid reflection with calm, conversational poise.",
+      "targetSentence": "It was hardly a smooth launch, albeit the silver lining was how fast the team bonded.",
+      "phoneticTip": "Give light emphasis to \"hardly\" and pause briefly before \"albeit\".",
+      "explanation": "Balances dry understatement (\"hardly\") with the warm idiom \"silver lining\"."
+    },
+    {
+      "id": "s421-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meski demikian, kita harus memberanikan diri menghadapi kenyataan pahit dan memangkas biaya operasional.",
+      "prompt": "Translate into natural C2 English: \"Meski demikian, kita harus memberanikan diri menghadapi kenyataan pahit dan memangkas biaya operasional.\"",
+      "targetSentence": "Be that as it may, we have to bite the bullet and trim operating costs.",
+      "options": [
+        "In addition, we can find a silver lining without changing operating costs.",
+        "Be that as it may, we already missed the boat on reading the cost report.",
+        "Be that as it may, we have to bite the bullet and trim operating costs.",
+        "Because of that, we should cut corners and ignore operating costs altogether."
+      ],
+      "correctOption": "Be that as it may, we have to bite the bullet and trim operating costs.",
+      "explanation": "\"Meski demikian\" maps to \"Be that as it may\" and \"memberanikan diri menghadapi kenyataan pahit\" matches \"bite the bullet\"."
+    },
+    {
+      "id": "s421-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Notwithstanding the rough ballpark, she is not entirely convinced the supplier will deliver on time.\"",
+      "targetSentence": "Terlepas dari perkiraan kasar tersebut, ia belum sepenuhnya yakin pemasok itu akan mengirim tepat waktu.",
+      "options": [
+        "Terlepas dari perkiraan kasar tersebut, ia belum sepenuhnya yakin pemasok itu akan mengirim tepat waktu.",
+        "Meski demikian, pemasok itu baru saja membatalkan seluruh pengiriman tanpa pemberitahuan.",
+        "Karena stadion bisbolnya rusak, ia menolak bekerja sama dengan pemasok mana pun.",
+        "Berkat perkiraan yang sangat rinci itu, ia yakin sekali pemasok pasti mengirim lebih awal."
+      ],
+      "correctOption": "Terlepas dari perkiraan kasar tersebut, ia belum sepenuhnya yakin pemasok itu akan mengirim tepat waktu.",
+      "explanation": "\"Ballpark\" berarti perkiraan kasar, bukan makna harfiah lapangan bisbol."
+    },
+    {
+      "id": "s421-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each everyday idiom with its natural Indonesian meaning.",
+      "targetSentence": "Matched four C2 American and British idioms with Indonesian equivalents.",
+      "pairs": [
+        {
+          "left": "ballpark",
+          "right": "kisaran perkiraan kasar"
+        },
+        {
+          "left": "silver lining",
+          "right": "hikmah di balik musibah"
+        },
+        {
+          "left": "bite the bullet",
+          "right": "memberanikan diri menghadapi kenyataan pahit"
+        },
+        {
+          "left": "cut corners",
+          "right": "mengambil jalan pintas asal jadi"
+        }
+      ],
+      "explanation": "Solidifies high-frequency idioms used across American and British conversations."
+    },
+    {
+      "id": "s421-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this London-New York project call into natural logical flow.",
+      "targetSentence": "Claire: Do you have a ballpark figure for rewriting the checkout module? Dev: Honestly, it is going to be a baptism by fire if we attempt it before peak season. Claire: Be that as it may, if we hesitate another quarter we will miss the boat completely.",
+      "dialogueLines": [
+        {
+          "speaker": "Claire",
+          "text": "Be that as it may, if we hesitate another quarter we will miss the boat completely."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Do you have a ballpark figure for rewriting the checkout module?"
+        },
+        {
+          "speaker": "Dev",
+          "text": "Honestly, it is going to be a baptism by fire if we attempt it before peak season."
+        }
+      ],
+      "correctOrder": [
+        "Claire: Do you have a ballpark figure for rewriting the checkout module?",
+        "Dev: Honestly, it is going to be a baptism by fire if we attempt it before peak season.",
+        "Claire: Be that as it may, if we hesitate another quarter we will miss the boat completely."
+      ],
+      "explanation": "Estimate request -> candid risk warning -> concessive urgency pivot."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s421-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 410,
+      "prompt": "[Review from Stage 410] Complete the negative inversion: \"Seldom ___ the committee endorsed a proposal so unanimously.\"",
+      "targetSentence": "Seldom has the committee endorsed a proposal so unanimously.",
+      "options": [
+        "did",
+        "is",
+        "has",
+        "was"
+      ],
+      "correctOption": "has",
+      "explanation": "Reviews auxiliary inversion after fronted negative adverbs like \"Seldom\"."
+    },
+    {
+      "id": "s421-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 395,
+      "prompt": "[Review from Stage 395] Select the grammatically accurate formal subjunctive sentence.",
+      "flawedSentence": "It is imperative that every regional director submits the compliance memo by noon.",
+      "targetSentence": "It is imperative that every regional director submit the compliance memo by noon.",
+      "options": [
+        "It is imperative that every regional director submitting the compliance memo by noon.",
+        "It is imperative that every regional director submit the compliance memo by noon.",
+        "It is imperative that every regional director submitted the compliance memo by noon.",
+        "It is imperative that every regional director submits the compliance memo by noon."
+      ],
+      "correctOption": "It is imperative that every regional director submit the compliance memo by noon.",
+      "explanation": "Reviews bare infinitive subjunctive after \"It is imperative that\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

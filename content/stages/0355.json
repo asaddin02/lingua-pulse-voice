@@ -1,0 +1,198 @@
+{
+  "stageId": 355,
+  "stageNumber": 355,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Enterprise Contract Final Sign-Off",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Full C1 negotiation & redline resolution",
+  "vocabTheme": "Term sheet, SLA, executive sponsor",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full C1 negotiation & redline resolution",
+    "grammarSummary": "Close a multi-year enterprise agreement across procurement, legal, and the executive sponsor by synthesizing conditional bargaining (\"Provided that...\"), mandative subjunctive (\"It is imperative that...\"), inverted conditionals (\"Were we to...\"), and negative inversion.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that the term sheet locks our three-year floor, we can accept sixty-day non-renewal notice.",
+      "It is imperative that both executive sponsors review the final SLA schedule before countersigning.",
+      "Not only does this final redline protect data residency, it also accelerates regional onboarding."
+    ],
+    "indonesianNote": "Dalam tahap penandatanganan akhir kontrak korporasi, jaga ketenangan saat menyelaraskan masukan pengadaan, legal, dan sponsor eksekutif. Gabungkan seluruh struktur C1 agar klausul final ringkas, adil, dan siap dieksekusi.",
+    "vocab": [
+      {
+        "word": "term sheet",
+        "pos": "noun",
+        "ipa": "/tɜːrm ʃiːt/",
+        "meaningEn": "A concise document summarizing core commercial and legal deal terms",
+        "glossId": "lembar pokok kesepakatan",
+        "example": "Both sponsors initialed the revised term sheet ahead of legal drafting."
+      },
+      {
+        "word": "executive sponsor",
+        "pos": "noun",
+        "ipa": "/ɪɡˈzɛkjətɪv ˈspɑːnsər/",
+        "meaningEn": "The senior leader accountable for championing and approving a strategic contract",
+        "glossId": "sponsor eksekutif proyek",
+        "example": "Our executive sponsor cleared the final procurement escalation in ten minutes."
+      },
+      {
+        "word": "countersign",
+        "pos": "verb",
+        "ipa": "/ˈkaʊntərsaɪn/",
+        "meaningEn": "To add the second binding signature that officially executes an agreement",
+        "glossId": "menandatangani pengesahan akhir",
+        "example": "Once legal clears paragraph nine, both CEOs will countersign today."
+      },
+      {
+        "word": "service credit",
+        "pos": "noun",
+        "ipa": "/ˈsɜːrvɪs ˈkrɛdɪt/",
+        "meaningEn": "A contractual fee rebate issued if guaranteed SLA uptime falls short",
+        "glossId": "kompensasi kredit layanan",
+        "example": "Tiered service credits provide clear accountability under our enterprise SLA."
+      },
+      {
+        "word": "execution copy",
+        "pos": "noun",
+        "ipa": "/ˌɛksɪˈkjuːʃən ˈkɑːpi/",
+        "meaningEn": "The clean, finalized contract version ready for binding signatures",
+        "glossId": "salinan final siap tanda tangan",
+        "example": "Counsel circulated the clean execution copy with all redlines accepted."
+      },
+      {
+        "word": "remedy",
+        "pos": "noun",
+        "ipa": "/ˈrɛmədi/",
+        "meaningEn": "The agreed contractual action taken to resolve a breach or shortfall",
+        "glossId": "upaya pemulihan kontraktual",
+        "example": "Service credits serve as the sole financial remedy for minor downtime."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s355-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are on the final sign-off call with the client's Procurement Lead, General Counsel, and Executive Sponsor. Procurement opens with one last pricing push.",
+      "npcLine": "Before we send the execution copy to our CFO, can you shave another seven percent off year-one fees?",
+      "prompt": "Hold the commercial floor calmly while offering a structured alternative.",
+      "targetSentence": "Were we to reduce year-one unit rates further, we would have to remove our dedicated migration team—instead, we can split billing into two milestone installments.",
+      "options": [
+        "Our pricing committee has already approved our best enterprise rate, so we cannot adjust fees, payment schedules, or migration scope any further.",
+        "We can absorb another seven-percent reduction on year-one fees today as long as your CFO signs the execution copy before close of business.",
+        "Were we to reduce year-one unit rates further, we would have to remove our dedicated migration team—instead, we can split billing into two milestone installments.",
+        "Were we reducing year-one unit rates by seven percent now, we would still need to reopen migration staffing and delay your target go-live date."
+      ],
+      "correctOption": "Were we to reduce year-one unit rates further, we would have to remove our dedicated migration team—instead, we can split billing into two milestone installments.",
+      "explanation": "Protects unit economics with an inverted conditional while offering a cash-flow bridge."
+    },
+    {
+      "id": "s355-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "General Counsel raises the last remaining legal redline regarding SLA downtime remedies.",
+      "npcLine": "We accept the twelve-month liability cap, yet we want explicit termination rights if uptime drops below ninety-nine percent for three consecutive months.",
+      "prompt": "Resolve the SLA redline cleanly using \"Provided that\".",
+      "targetSentence": "Provided that termination applies only after a thirty-day written cure window, we can add that SLA remedy to the term sheet.",
+      "options": [
+        "Provided that termination applies only after a thirty-day written cure window, we can add that SLA remedy to the term sheet.",
+        "Given our historical ninety-nine point nine percent uptime record, formal SLA termination remedies are unnecessary overhead for this term sheet.",
+        "Provided that your team agrees not to invoke SLA remedies during peak quarters, we can insert the termination language as drafted.",
+        "Our legal policy prohibits termination-for-uptime clauses across all enterprise agreements, so we can only offer standard service credits."
+      ],
+      "correctOption": "Provided that termination applies only after a thirty-day written cure window, we can add that SLA remedy to the term sheet.",
+      "explanation": "Adding a standard cure period satisfies legal without exposing the vendor to hair-trigger exits."
+    },
+    {
+      "id": "s355-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Executive Sponsor wants assurance that the onboarding timeline will not slip after signature.",
+      "npcLine": "Once I countersign this execution copy, how do we guarantee our regional rollout starts smoothly next Monday?",
+      "prompt": "Use the mandative subjunctive to establish shared kickoff accountability.",
+      "targetSentence": "It is imperative that both project leads attend Friday's provisioning handover so engineering activates every workspace on schedule.",
+      "options": [
+        "Once the countersigned copy clears legal operations, our engineering lead will reach out as soon as sprint capacity opens next week.",
+        "It is imperative that your regional operations team complete internal workspace configuration independently before our Monday kickoff.",
+        "It is imperative that both project leads attend Friday's provisioning handover so engineering activates every workspace on schedule.",
+        "It is imperative that both project leads attends Friday's provisioning handover so engineering activates every workspace on schedule."
+      ],
+      "correctOption": "It is imperative that both project leads attend Friday's provisioning handover so engineering activates every workspace on schedule.",
+      "explanation": "Correct subjunctive (\"attend\") turns signature directly into operational execution."
+    },
+    {
+      "id": "s355-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Procurement double-checks the renewal clause to make sure there are no hidden surprises in year three.",
+      "npcLine": "Just to confirm for our audit trail, does the execution copy preserve our five-percent renewal uplift cap?",
+      "prompt": "Confirm with crisp negative inversion highlighting both buyer protections.",
+      "targetSentence": "Not only does paragraph twelve lock your five-percent uplift cap, it also embeds a sixty-day renewal reminder.",
+      "options": [
+        "The uplift cap is captured in our commercial summary email, so legal can verify paragraph twelve after countersignature.",
+        "Not only does paragraph twelve lock your five-percent uplift cap, it also embeds a sixty-day renewal reminder.",
+        "Seldom do renewal uplift caps become contentious once both organizations establish a strong multi-year partnership.",
+        "Not only paragraph twelve locks your five-percent uplift cap, it also embeds a sixty-day renewal reminder."
+      ],
+      "correctOption": "Not only does paragraph twelve lock your five-percent uplift cap, it also embeds a sixty-day renewal reminder.",
+      "explanation": "Citing the exact clause with negative inversion builds immediate closing confidence."
+    },
+    {
+      "id": "s355-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "General Counsel confirms the clean execution copy is ready for e-signature and asks for final confirmation.",
+      "npcLine": "Everything matches our redline log—are we aligned to release the execution copy for countersigning this afternoon?",
+      "prompt": "Confirm final sign-off with C1 executive clarity.",
+      "targetSentence": "Completely aligned—it is essential that both sponsors countersign by five so we lock Monday's kickoff slot.",
+      "options": [
+        "Completely aligned—it is essential that both sponsors countersigns by five so we lock Monday's kickoff slot.",
+        "Completely aligned—please circulate the execution copy whenever your CFO's schedule opens up over the next few days.",
+        "Had we kept revising the minor commercial wording, we might have surfaced a cleaner indemnity structure before signing.",
+        "Completely aligned—it is essential that both sponsors countersign by five so we lock Monday's kickoff slot."
+      ],
+      "correctOption": "Completely aligned—it is essential that both sponsors countersign by five so we lock Monday's kickoff slot.",
+      "explanation": "Uses bare infinitive \"countersign\" to tie signature timing cleanly to launch."
+    },
+    {
+      "id": "s355-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing partnership welcome aloud as both sides prepare to sign.",
+      "targetSentence": "Rarely has a complex enterprise contract reached final sign-off with such constructive partnership—welcome aboard.",
+      "phoneticTip": "Pause cleanly at the dash and deliver \"welcome aboard\" with warm falling pitch.",
+      "explanation": "Closes the deal with genuine executive grace and inverted emphasis."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s355-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 354,
+      "prompt": "[Review from Stage 354] Complete the deadlock bridge: \"___ we to adopt milestone payments, upfront cash tension would ease.\"",
+      "targetSentence": "Were we to adopt milestone payments, upfront cash tension would ease.",
+      "options": [
+        "Was",
+        "Did",
+        "Were",
+        "Had"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews Stage 354 inverted conditional third-option framing."
+    },
+    {
+      "id": "s355-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 349,
+      "prompt": "[Review from Stage 349] Complete the SLA statement: \"Not only ___ our SLA guarantee uptime, it also provides service credits.\"",
+      "targetSentence": "Not only does our SLA guarantee uptime, it also provides service credits.",
+      "options": [
+        "does",
+        "do",
+        "has",
+        "is"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews Stage 349 negative inversion with singular subject."
+    }
+  ],
+  "contentStatus": "authored"
+}

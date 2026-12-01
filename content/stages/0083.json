@@ -1,0 +1,267 @@
+{
+  "stageId": 83,
+  "stageNumber": 83,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Mastering Past -ed Endings (/t/, /d/, /ɪd/)",
+  "focusTag": "past_simple",
+  "grammarFocus": "Phonetic rules for -ed pronunciation",
+  "vocabTheme": "Stopped, played, decided, wanted",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Phonetic rules for -ed pronunciation",
+    "grammarSummary": "Regular -ed endings have three sounds: /t/ after voiceless sounds (stopped, worked), /d/ after voiced sounds (played, cleaned), and an extra syllable /ɪd/ ONLY after /t/ or /d/ (wanted, decided).",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "The taxi stopped right outside the main gate (/t/).",
+      "We played badminton for an hour after work (/d/).",
+      "She decided to book the morning train (/ɪd/)."
+    ],
+    "indonesianNote": "Kesalahan paling umum penutur Indonesia adalah menambah suku kata ekstra pada semua akhiran -ed (misalnya membaca \"worked\" menjadi \"work-ed\"). Hanya kata berakhiran bunyi /t/ atau /d/ seperti \"wanted\" dan \"decided\" yang mendapat tambahan suku kata /ɪd/.",
+    "vocab": [
+      {
+        "word": "stopped",
+        "pos": "verb",
+        "ipa": "/stɑːpt/",
+        "meaningEn": "Past tense of stop; ended in /t/ sound",
+        "glossId": "berhenti",
+        "example": "The rain stopped just before we stepped outside."
+      },
+      {
+        "word": "played",
+        "pos": "verb",
+        "ipa": "/pleɪd/",
+        "meaningEn": "Past tense of play; ended in /d/ sound",
+        "glossId": "bermain",
+        "example": "Our kids played chess on the porch all afternoon."
+      },
+      {
+        "word": "decided",
+        "pos": "verb",
+        "ipa": "/dɪˈsaɪdɪd/",
+        "meaningEn": "Past tense of decide; ended in /ɪd/ syllable",
+        "glossId": "memutuskan",
+        "example": "He decided to take the coastal road instead."
+      },
+      {
+        "word": "wanted",
+        "pos": "verb",
+        "ipa": "/ˈwɑːntɪd/",
+        "meaningEn": "Past tense of want; ended in /ɪd/ syllable",
+        "glossId": "ingin",
+        "example": "I wanted a quiet seat near the window."
+      },
+      {
+        "word": "waited",
+        "pos": "verb",
+        "ipa": "/ˈweɪtɪd/",
+        "meaningEn": "Past tense of wait; stayed until something happened",
+        "glossId": "menunggu",
+        "example": "Passengers waited calmly at platform four."
+      },
+      {
+        "word": "asked",
+        "pos": "verb",
+        "ipa": "/æskt/",
+        "meaningEn": "Past tense of ask; ended in /t/ sound",
+        "glossId": "bertanya",
+        "example": "She asked the clerk for a paper receipt."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s83-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence with crisp one-syllable /t/ endings.",
+      "targetSentence": "The driver stopped, checked the map, and laughed.",
+      "phoneticTip": "Say \"stopped\" (/stɑːpt/), \"checked\" (/tʃɛkt/), and \"laughed\" (/læft/) as single syllables.",
+      "explanation": "Voiceless final sounds /p/, /k/, and /f/ take a crisp /t/."
+    },
+    {
+      "id": "s83-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice smooth /d/ endings without adding extra syllables.",
+      "targetSentence": "We played music, called friends, and stayed until nine.",
+      "phoneticTip": "Keep \"played\" (/pleɪd/), \"called\" (/kɔːld/), and \"stayed\" (/steɪd/) smooth and voiced.",
+      "explanation": "Vowels and voiced consonants take a soft /d/ ending."
+    },
+    {
+      "id": "s83-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read aloud with clear extra /ɪd/ syllables.",
+      "targetSentence": "They waited outside and decided to order takeout.",
+      "phoneticTip": "Pronounce two syllables in \"wait-ed\" and three in \"de-cid-ed\".",
+      "explanation": "Base verbs ending in /t/ or /d/ add the /ɪd/ syllable."
+    },
+    {
+      "id": "s83-ex04",
+      "type": "speak_phrase",
+      "prompt": "Contrast /t/ and /ɪd/ endings in one natural sentence.",
+      "targetSentence": "She worked all morning and wanted a cold coffee.",
+      "phoneticTip": "\"Worked\" has one syllable (/wɜːrkt/), while \"wanted\" has two (/ˈwɑːntɪd/).",
+      "explanation": "Hearing the syllable contrast keeps your past tense crystal clear."
+    },
+    {
+      "id": "s83-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice a rapid /t/ cluster in everyday speech.",
+      "targetSentence": "He asked for help and fixed the loose shelf.",
+      "phoneticTip": "Link \"asked for\" smoothly and keep the final /t/ on \"fixed\" (/fɪkst/).",
+      "explanation": "Both \"asked\" and \"fixed\" end in voiceless /t/."
+    },
+    {
+      "id": "s83-ex06",
+      "type": "speak_phrase",
+      "prompt": "Speak this sequence mixing /d/ and /ɪd/ endings.",
+      "targetSentence": "I opened the email and needed five minutes to reply.",
+      "phoneticTip": "\"Opened\" ends in voiced /d/, while \"needed\" adds the /ɪd/ syllable.",
+      "explanation": "Notice how \"open\" ends in voiced /n/, whereas \"need\" ends in /d/."
+    },
+    {
+      "id": "s83-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/t/ vs /ɪd/).",
+      "targetSentence": "worked",
+      "options": [
+        "wanted",
+        "worked"
+      ],
+      "correctOption": "worked",
+      "minimalPair": {
+        "targetWord": "worked",
+        "contrastWord": "wanted",
+        "targetIpa": "/wɜːrkt/",
+        "contrastIpa": "/ˈwɑːntɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "Listen for a single crisp syllable ending in /t/.",
+      "explanation": "\"Worked\" is one syllable (/wɜːrkt/), while \"wanted\" has two (/ˈwɑːntɪd/)."
+    },
+    {
+      "id": "s83-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/t/ vs /ɪd/).",
+      "targetSentence": "waited",
+      "options": [
+        "waited",
+        "watched"
+      ],
+      "correctOption": "waited",
+      "minimalPair": {
+        "targetWord": "waited",
+        "contrastWord": "watched",
+        "targetIpa": "/ˈweɪtɪd/",
+        "contrastIpa": "/wɑːtʃt/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "Listen for the extra /ɪd/ syllable at the end.",
+      "explanation": "\"Waited\" adds /ɪd/ after /t/, while \"watched\" stays one syllable."
+    },
+    {
+      "id": "s83-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "The bus stopped and everyone waited near the curb.",
+      "hint": "Notice the two -ed verbs.",
+      "explanation": "\"Stopped\" ends in /t/ and \"waited\" ends in /ɪd/."
+    },
+    {
+      "id": "s83-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type what the speaker did.",
+      "targetSentence": "We asked the host and moved to a quieter table.",
+      "hint": "Listen for \"asked\" and \"moved\".",
+      "explanation": "\"Asked\" ends in /t/ and \"moved\" ends in /d/."
+    },
+    {
+      "id": "s83-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick travel update into natural order.",
+      "targetSentence": "Tari: Did the rain stop before your ferry left? Reno: Yes, it stopped at noon, so we walked aboard. Tari: Nice, I wanted to make sure you arrived safely.",
+      "dialogueLines": [
+        {
+          "speaker": "Reno",
+          "text": "Yes, it stopped at noon, so we walked aboard."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Nice, I wanted to make sure you arrived safely."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Did the rain stop before your ferry left?"
+        }
+      ],
+      "correctOrder": [
+        "Tari: Did the rain stop before your ferry left?",
+        "Reno: Yes, it stopped at noon, so we walked aboard.",
+        "Tari: Nice, I wanted to make sure you arrived safely."
+      ],
+      "explanation": "Question about the rain -> answer with /t/ endings -> warm closing with /ɪd/."
+    },
+    {
+      "id": "s83-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this brief weekend recap between neighbors.",
+      "targetSentence": "Nia: You played guitar on the balcony yesterday, right? Yoga: Yes, I practiced two new songs after lunch. Nia: It sounded great from downstairs!",
+      "dialogueLines": [
+        {
+          "speaker": "Nia",
+          "text": "It sounded great from downstairs!"
+        },
+        {
+          "speaker": "Nia",
+          "text": "You played guitar on the balcony yesterday, right?"
+        },
+        {
+          "speaker": "Yoga",
+          "text": "Yes, I practiced two new songs after lunch."
+        }
+      ],
+      "correctOrder": [
+        "Nia: You played guitar on the balcony yesterday, right?",
+        "Yoga: Yes, I practiced two new songs after lunch.",
+        "Nia: It sounded great from downstairs!"
+      ],
+      "explanation": "Confirm the activity -> give detail -> offer a compliment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s83-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 82,
+      "prompt": "[Review from Stage 82] Complete: \"My brother ___ dinner before I got home.\"",
+      "targetSentence": "My brother cooked dinner before I got home.",
+      "options": [
+        "cooked",
+        "cook",
+        "cooking",
+        "cooks"
+      ],
+      "correctOption": "cooked",
+      "explanation": "Reviews regular past simple -ed verbs from Stage 82."
+    },
+    {
+      "id": "s83-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 81,
+      "prompt": "[Review from Stage 81] Pick the grammatically correct sentence.",
+      "flawedSentence": "The café were peaceful yesterday morning.",
+      "targetSentence": "The cafe was peaceful yesterday morning.",
+      "options": [
+        "The cafe is peaceful yesterday morning.",
+        "The cafe were peaceful yesterday morning.",
+        "The cafe was peaceful yesterday morning.",
+        "The cafe are peaceful yesterday morning."
+      ],
+      "correctOption": "The cafe was peaceful yesterday morning.",
+      "explanation": "Reviews singular past \"was\" from Stage 81."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,190 @@
+{
+  "stageId": 410,
+  "stageNumber": 410,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Interviewing a VP or C-Level Candidate",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Probing leadership depth & culture fit",
+  "vocabTheme": "Track record, judgment, scale",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Interviewing a VP or C-Level Candidate",
+    "grammarSummary": "When interviewing senior executives, move past rehearsed success stories by using inverted hypotheticals ('Were you to step into...'), past counterfactuals ('Had you spotted...'), and incisive follow-ups that test judgment, candor, and scale.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were you to inherit a divided engineering org on day one, what would you audit first?",
+      "Had you recognized the churn pattern a quarter earlier, which lever would you have pulled?",
+      "It is imperative that our next VP of Sales balance aggressive growth with rigorous forecast hygiene."
+    ],
+    "indonesianNote": "Saat mewawancarai kandidat tingkat VP atau C-level, hindari pertanyaan klise; gunakan skenario kondisional terbalik ('Were you to...', 'Had you...') untuk menguji ketajaman keputusan, kejujuran terhadap kegagalan, dan kesiapan skala.",
+    "vocab": [
+      {
+        "word": "track record",
+        "pos": "noun",
+        "ipa": "/træk ˈrɛkərd/",
+        "meaningEn": "A documented history of measurable achievements and outcomes",
+        "glossId": "rekam jejak",
+        "example": "Her track record scaling enterprise teams from twenty to two hundred stood out."
+      },
+      {
+        "word": "judgment",
+        "pos": "noun",
+        "ipa": "/ˈdʒʌdʒmənt/",
+        "meaningEn": "The ability to make sound decisions under ambiguity and pressure",
+        "glossId": "ketajaman pertimbangan",
+        "example": "Executive hiring prioritizes calm judgment over memorized playbooks."
+      },
+      {
+        "word": "caliber",
+        "pos": "noun",
+        "ipa": "/ˈkælɪbər/",
+        "meaningEn": "The level of capability, integrity, and excellence someone demonstrates",
+        "glossId": "kualitas kapabilitas",
+        "example": "A leader's true caliber shows in the talent they attract and retain."
+      },
+      {
+        "word": "blind spot",
+        "pos": "noun",
+        "ipa": "/blaɪnd spɑːt/",
+        "meaningEn": "A recurring weakness or risk a leader fails to notice",
+        "glossId": "titik buta kelemahan",
+        "example": "Asking about a past blind spot reveals genuine self-awareness."
+      },
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstuːərdʃɪp/",
+        "meaningEn": "Responsible long-term care of a company's culture and capital",
+        "glossId": "tanggung jawab pengelolaan",
+        "example": "Strong stewardship means building systems that outlast any single leader."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s410-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are interviewing a finalist for VP of Engineering. She has just walked through a polished slide of revenue growth at her last company.",
+      "npcLine": "Under my leadership, deployment velocity tripled and enterprise uptime stayed above ninety-nine point nine percent.",
+      "prompt": "Probe beneath the headline metrics to test judgment and candid reflection.",
+      "targetSentence": "Impressive outcomes—had you faced a major missed bet during that hypergrowth phase, how did you diagnose your own blind spot?",
+      "options": [
+        "Impressive outcomes—had you facing a major missed bet during that hypergrowth phase, how did you diagnose your own blind spot?",
+        "Impressive outcomes—had you faced a major missed bet during that hypergrowth phase, how did you diagnose your own blind spot?",
+        "Strong metrics on paper, though deployment velocity is often straightforward to lift when inherited infrastructure is already mature.",
+        "Those deployment and uptime metrics look remarkably strong—let's move straight into your expectations around team scope and compensation."
+      ],
+      "correctOption": "Impressive outcomes—had you faced a major missed bet during that hypergrowth phase, how did you diagnose your own blind spot?",
+      "explanation": "Acknowledges the achievement warmly before using a probing counterfactual to uncover real executive self-awareness."
+    },
+    {
+      "id": "s410-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The candidate admits she once kept an underperforming director in place too long out of loyalty. You now want to test her approach to our live scaling challenge.",
+      "npcLine": "Waiting two extra quarters cost us morale across three squads—I won't make that mistake again.",
+      "prompt": "Use an inverted hypothetical to evaluate how she would handle a real day-one conflict.",
+      "targetSentence": "Were you to join next month and find two senior leads deadlocked over platform architecture, how would you break the impasse?",
+      "options": [
+        "Were you to join next month and find two senior leads deadlocked over platform architecture, how would you break the impasse?",
+        "Our engineering leads generally share a unified architectural philosophy, so you probably won't encounter prolonged leadership impasses here.",
+        "If two senior leads remain deadlocked over platform architecture, would you put the decision to a team vote or let them iterate longer?",
+        "Were you joining next month and finding two senior leads deadlocked over architecture, how will you break the impasse quickly?"
+      ],
+      "correctOption": "Were you to join next month and find two senior leads deadlocked over platform architecture, how would you break the impasse?",
+      "explanation": "'Were you to join...' tests live decision-making mechanics rather than abstract leadership slogans."
+    },
+    {
+      "id": "s410-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "She outlines a structured decision memo process. Now you want to clarify non-negotiable cultural expectations for the role.",
+      "npcLine": "I usually give both leads forty-eight hours to submit written trade-offs before making the final call.",
+      "prompt": "Affirm the method and state a clear cultural mandate using the subjunctive.",
+      "targetSentence": "Not only does that written discipline fit our culture, it is also imperative that our next VP coach directors rather than rescue them.",
+      "options": [
+        "Not only that written discipline fits our culture, it is also imperative that our next VP coaches directors rather than rescue them.",
+        "It is imperative that our next VP steps into critical-path coding alongside directors whenever enterprise release deadlines tighten.",
+        "A forty-eight-hour memo cycle can slow down urgent launches; our VPs typically make final architectural calls directly during standups.",
+        "Not only does that written discipline fit our culture, it is also imperative that our next VP coach directors rather than rescue them."
+      ],
+      "correctOption": "Not only does that written discipline fit our culture, it is also imperative that our next VP coach directors rather than rescue them.",
+      "explanation": "Combines negative inversion ('Not only does...') with subjunctive 'imperative that... coach' to set clear leadership expectations."
+    },
+    {
+      "id": "s410-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The candidate asks how much autonomy she would have to restructure teams during her first ninety days.",
+      "npcLine": "If I spot overlapping charters in the first month, would I have full authority to reorganize immediately?",
+      "prompt": "Grant clear autonomy bounded by an explicit diagnostic condition.",
+      "targetSentence": "You will have full restructuring authority provided that you complete a thirty-day listening audit with product and sales counterparts first.",
+      "options": [
+        "We prefer keeping existing squad charters stable through the full fiscal year before considering any structural reorganization across teams.",
+        "Provided that product and sales leads raise no objections during Q1, you may eventually submit a reorganization proposal to the board.",
+        "You will have full restructuring authority provided that you complete a thirty-day listening audit with product and sales counterparts first.",
+        "You will have complete autonomy to restructure overlapping charters during your first month so you can establish momentum immediately."
+      ],
+      "correctOption": "You will have full restructuring authority provided that you complete a thirty-day listening audit with product and sales counterparts first.",
+      "explanation": "'Provided that...' balances executive empowerment with cross-functional stewardship."
+    },
+    {
+      "id": "s410-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are checking reference strategy and how she evaluates whether a company's culture truly matches her leadership style.",
+      "npcLine": "What distinguishes executives who thrive here from capable hires who end up struggling?",
+      "prompt": "Answer candidly using negative inversion to signal high-trust cultural clarity.",
+      "targetSentence": "Seldom do turf-focused leaders succeed here; executives thrive when they pair strong conviction with low-ego collaboration across functions.",
+      "options": [
+        "Honestly, our executive culture is quite accommodating, so almost every experienced VP settles in smoothly without much organizational friction.",
+        "Seldom do turf-focused leaders succeed here; executives thrive when they pair strong conviction with low-ego collaboration across functions.",
+        "Seldom turf-focused leaders succeeds here; executives thrive when they pair strong conviction with low-ego collaboration across functions.",
+        "Executives who thrive here are primarily those willing to outwork every peer function during our intense quarterly delivery cycles."
+      ],
+      "correctOption": "Seldom do turf-focused leaders succeed here; executives thrive when they pair strong conviction with low-ego collaboration across functions.",
+      "explanation": "Inverted 'Seldom do...' communicates cultural non-negotiables crisply and honestly."
+    },
+    {
+      "id": "s410-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing remark to the C-level candidate aloud with warmth and clarity.",
+      "targetSentence": "Rarely have we met a candidate whose track record and candid stewardship align so closely with our next chapter.",
+      "phoneticTip": "Stress 'track record', 'candid stewardship', and 'next chapter' with warm, genuine downward inflection.",
+      "explanation": "Negative inversion ('Rarely have we met...') closes the interview on an authentic, elevated note."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s410-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 409,
+      "prompt": "[Review from Stage 409] Choose the strategy adjective: \"Slashing core R&D for one quarter's margin boost would be ___.\"",
+      "targetSentence": "Slashing core R&D for one quarter's margin boost would be myopic.",
+      "options": [
+        "lucid",
+        "empirical",
+        "verifiable",
+        "myopic"
+      ],
+      "correctOption": "myopic",
+      "explanation": "Reviews 'myopic' (short-sighted) from Stage 409."
+    },
+    {
+      "id": "s410-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 401,
+      "prompt": "[Review from Stage 401] Complete the formal mandate: \"It is imperative that our briefing's ___ of hiring risks remain objective.\"",
+      "targetSentence": "It is imperative that our briefing's assessment of hiring risks remain objective.",
+      "options": [
+        "assessing",
+        "assessment",
+        "assessed",
+        "assess"
+      ],
+      "correctOption": "assessment",
+      "explanation": "Reviews Stage 401 nominalization inside a mandative subjunctive."
+    }
+  ],
+  "contentStatus": "authored"
+}

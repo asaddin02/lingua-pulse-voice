@@ -1,0 +1,198 @@
+{
+  "stageId": 345,
+  "stageNumber": 345,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Boardroom Strategy Defense",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Inversion, subjunctive & financial precision",
+  "vocabTheme": "Guidance, capital efficiency, moat",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Inversion, subjunctive & financial precision",
+    "grammarSummary": "Defend your annual operating plan under tough board questioning by weaving together negative inversion (\"Not only did...\"), mandative subjunctive (\"It is imperative that...\"), inverted conditionals (\"Had we...\"), and exact financial modifiers.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only did we beat revised guidance, but we also improved capital efficiency substantially.",
+      "Had we chased subsidized consumer volume, our competitive moat would have narrowed.",
+      "It is imperative that we safeguard gross margin while scaling regional enterprise sales."
+    ],
+    "indonesianNote": "Saat menghadapi pertanyaan tajam dari anggota dewan, hindari jawaban defensif. Gunakan inversi negatif, pengandaian \"Had we...\" / \"Were we to...\", dan angka presisi untuk menunjukkan penguasaan strategi secara menyeluruh.",
+    "vocab": [
+      {
+        "word": "guidance",
+        "pos": "noun",
+        "ipa": "/ˈɡaɪdəns/",
+        "meaningEn": "Official forward-looking financial targets communicated to investors",
+        "glossId": "proyeksi kinerja resmi",
+        "example": "Management raised full-year revenue guidance by six percent."
+      },
+      {
+        "word": "capital efficiency",
+        "pos": "noun",
+        "ipa": "/ˈkæpɪtəl ɪˈfɪʃənsi/",
+        "meaningEn": "Generating strong growth for every dollar of invested capital",
+        "glossId": "efisiensi penggunaan modal",
+        "example": "Improving capital efficiency doubled our cash conversion ratio."
+      },
+      {
+        "word": "unit economics",
+        "pos": "noun",
+        "ipa": "/ˈjuːnɪt ˌɛkəˈnɑːmɪks/",
+        "meaningEn": "Direct revenues and costs associated with a single customer account",
+        "glossId": "ekonomi per unit pelanggan",
+        "example": "Healthy unit economics justify accelerating enterprise expansion."
+      },
+      {
+        "word": "downside protection",
+        "pos": "noun",
+        "ipa": "/ˈdaʊnsaɪd prəˈtɛkʃən/",
+        "meaningEn": "Built-in safeguards that limit financial loss during slowdowns",
+        "glossId": "perlindungan terhadap risiko penurunan",
+        "example": "Multi-year contracts provide durable downside protection in downturns."
+      },
+      {
+        "word": "scrutiny",
+        "pos": "noun",
+        "ipa": "/ˈskruːtəni/",
+        "meaningEn": "Close, critical examination of assumptions and performance figures",
+        "glossId": "pengawasan dan pemeriksaan ketat",
+        "example": "Our revised forecast withstood intense board scrutiny."
+      },
+      {
+        "word": "defensible",
+        "pos": "adjective",
+        "ipa": "/dɪˈfɛnsəbəl/",
+        "meaningEn": "Supported by clear evidence and able to withstand challenge",
+        "glossId": "dapat dipertanggungjawabkan",
+        "example": "Every assumption in the Q4 model is thoroughly defensible."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s345-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are defending next year's strategy before the Board of Directors. The Lead Investor challenges your decision to exit low-margin SMB tiers.",
+      "npcLine": "Exiting small-business accounts trims top-line growth by eight percent—why accept that optical slowdown now?",
+      "prompt": "Defend the strategic trade-off using negative inversion and financial precision.",
+      "targetSentence": "Not only did those legacy tiers drag down unit economics, they also consumed forty percent of support capacity.",
+      "options": [
+        "Not only did those legacy tiers drag down unit economics, they also consumed forty percent of support capacity.",
+        "Seldom do small-business accounts sustain healthy margins once customer acquisition costs rise across mature markets.",
+        "Not only those legacy tiers dragged down unit economics, they also consumed forty percent of our support capacity.",
+        "We exited the small-business tiers primarily because our enterprise sales motion generates cleaner quarterly forecasting."
+      ],
+      "correctOption": "Not only did those legacy tiers drag down unit economics, they also consumed forty percent of support capacity.",
+      "explanation": "Pairs negative inversion with concrete resource and unit-economics evidence."
+    },
+    {
+      "id": "s345-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "An independent director questions whether your enterprise moat is strong enough against a well-funded rival.",
+      "npcLine": "A competitor just raised eighty million dollars—what stops them from undercutting our enterprise renewal rates?",
+      "prompt": "Highlight your defensible moat with an inverted conditional.",
+      "targetSentence": "Were a rival to discount aggressively, our embedded compliance workflows would still make switching prohibitively costly.",
+      "options": [
+        "If they undercut our enterprise pricing, our account executives can lean on executive relationships to hold renewal rates.",
+        "Well-funded entrants rarely sustain aggressive enterprise discounting for long, so our current renewal trajectory remains safe.",
+        "Were a rival discounting aggressively next quarter, we would match their pricing selectively to defend logo retention.",
+        "Were a rival to discount aggressively, our embedded compliance workflows would still make switching prohibitively costly."
+      ],
+      "correctOption": "Were a rival to discount aggressively, our embedded compliance workflows would still make switching prohibitively costly.",
+      "explanation": "\"Were a rival to...\" calmly demonstrates structural switching costs rather than dismissiveness."
+    },
+    {
+      "id": "s345-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Audit Committee Chair presses you on cash burn if macro demand cools in Q3.",
+      "npcLine": "Your guidance assumes steady enterprise close rates—what happens to capital efficiency if procurement cycles lengthen?",
+      "prompt": "Show disciplined downside protection using \"Provided that\" or \"Had we\".",
+      "targetSentence": "Provided that close rates soften by even fifteen percent, our variable hiring triggers automatically preserve twenty-four months of runway.",
+      "options": [
+        "We anchored guidance on steady close rates because introducing downside scenarios too early tends to dampen field execution.",
+        "Provided that enterprise close rates soften in Q3, we can tap our credit line or seek an insider bridge to protect growth hiring.",
+        "Provided that close rates soften by even fifteen percent, our variable hiring triggers automatically preserve twenty-four months of runway.",
+        "Our current pipeline coverage ratio is strong enough that macro procurement delays are unlikely to alter our Q3 burn profile."
+      ],
+      "correctOption": "Provided that close rates soften by even fifteen percent, our variable hiring triggers automatically preserve twenty-four months of runway.",
+      "explanation": "Demonstrates pre-built downside triggers tied directly to runway preservation."
+    },
+    {
+      "id": "s345-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another director asks why you postponed an opportunistic tuck-in acquisition last quarter.",
+      "npcLine": "You walked away from the Jakarta analytics acquisition—in hindsight, was that overly cautious?",
+      "prompt": "Reframe the walk-away decision using an inverted third conditional.",
+      "targetSentence": "Had we closed at their inflated valuation, integration drag would have diluted gross margin substantially.",
+      "options": [
+        "Had we close at their inflated valuation, integration drag would have diluted our gross margin substantially.",
+        "Had we closed at their inflated valuation, integration drag would have diluted gross margin substantially.",
+        "We passed for now, though we can easily reopen acquisition talks next year if their asking multiple softens.",
+        "Walking away was mainly a bandwidth decision, since our leadership team did not have capacity for lengthy diligence."
+      ],
+      "correctOption": "Had we closed at their inflated valuation, integration drag would have diluted gross margin substantially.",
+      "explanation": "\"Had we closed...\" concisely justifies capital discipline under scrutiny."
+    },
+    {
+      "id": "s345-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Board Chair signals readiness to vote on your FY operating plan and asks for your final governance commitment.",
+      "npcLine": "Before we call the vote, what reporting cadence will you commit to so the board tracks this plan closely?",
+      "prompt": "Lock in board accountability using the mandative subjunctive.",
+      "targetSentence": "It is imperative that management publish monthly capital-efficiency dashboards alongside quarterly guidance updates.",
+      "options": [
+        "It is imperative that management publish monthly capital-efficiency dashboards alongside quarterly guidance updates.",
+        "Management will share concise narrative updates over email whenever macro variance shifts our quarterly forecast.",
+        "It is imperative that management publishes monthly capital-efficiency dashboards alongside quarterly guidance updates.",
+        "Seldom do operating boards require monthly capital-efficiency tracking once annual guidance and guardrails are ratified."
+      ],
+      "correctOption": "It is imperative that management publish monthly capital-efficiency dashboards alongside quarterly guidance updates.",
+      "explanation": "Correct subjunctive (\"publish\") signals proactive transparency to the board."
+    },
+    {
+      "id": "s345-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing boardroom summary aloud with calm executive authority.",
+      "targetSentence": "Rarely have our unit economics and strategic moat aligned so cleanly—we are ready to execute.",
+      "phoneticTip": "Pause briefly at the dash and drop your pitch firmly on \"execute\".",
+      "explanation": "Closes the defense with inverted confidence and crisp cadence."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s345-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 344,
+      "prompt": "[Review from Stage 344] Complete the M&A caveat: \"___ that due diligence confirms IP ownership, we will proceed to signing.\"",
+      "targetSentence": "Provided that due diligence confirms IP ownership, we will proceed to signing.",
+      "options": [
+        "Providing to",
+        "Provides",
+        "Provided",
+        "Provide"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews Stage 344 conditional bargaining conjunction \"Provided that\"."
+    },
+    {
+      "id": "s345-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 337,
+      "prompt": "[Review from Stage 337] Complete the governance statement: \"It is essential that the committee ___ the revised risk charter today.\"",
+      "targetSentence": "It is essential that the committee ratify the revised risk charter today.",
+      "options": [
+        "ratifying",
+        "ratify",
+        "ratified",
+        "ratifies"
+      ],
+      "correctOption": "ratify",
+      "explanation": "Reviews Stage 337 mandative subjunctive with bare infinitive."
+    }
+  ],
+  "contentStatus": "authored"
+}

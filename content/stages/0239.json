@@ -1,0 +1,322 @@
+{
+  "stageId": 239,
+  "stageNumber": 239,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Third Conditional Introduction",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "If I had known..., I would have...",
+  "vocabTheme": "Past regrets & alternate outcomes",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Third Conditional Introduction",
+    "grammarSummary": "Use the third conditional (If + past perfect, would have + past participle) to imagine how a past situation could have turned out differently or to express regret.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If I had checked the weather forecast, I would have packed my raincoat.",
+      "We wouldn't have missed the ferry if we had left the hotel fifteen minutes earlier.",
+      "If she had backed up the slides, she wouldn't have lost an hour of work."
+    ],
+    "indonesianNote": "Third conditional dipakai untuk pengandaian masa lalu yang sudah tidak bisa diubah (\"Seandainya dulu saya tahu..., saya pasti sudah...\"). Ingat: \"would have\" hanya di klausa hasil, jangan pernah di dalam klausa \"if\".",
+    "vocab": [
+      {
+        "word": "regret",
+        "pos": "noun",
+        "ipa": "/rɪˈɡrɛt/",
+        "meaningEn": "Sadness about a past mistake or missed chance",
+        "glossId": "penyesalan",
+        "example": "My only regret is not booking the direct flight sooner."
+      },
+      {
+        "word": "outcome",
+        "pos": "noun",
+        "ipa": "/ˈaʊtkʌm/",
+        "meaningEn": "The final result of a decision or event",
+        "glossId": "hasil akhir",
+        "example": "A single early phone call could have changed the entire outcome."
+      },
+      {
+        "word": "hindsight",
+        "pos": "noun",
+        "ipa": "/ˈhaɪndsaɪt/",
+        "meaningEn": "Understanding a past event clearly only after it happened",
+        "glossId": "kesadaran setelah kejadian",
+        "example": "In hindsight, we should have reserved seats two weeks ahead."
+      },
+      {
+        "word": "oversleep",
+        "pos": "verb",
+        "ipa": "/ˌoʊvərˈsliːp/",
+        "meaningEn": "To sleep past the time you intended to wake up",
+        "glossId": "kesiangan bangun",
+        "example": "If I hadn't overslept, I would have caught the express train."
+      },
+      {
+        "word": "backup",
+        "pos": "noun",
+        "ipa": "/ˈbækʌp/",
+        "meaningEn": "An extra copy kept safe in case the original fails",
+        "glossId": "salinan cadangan",
+        "example": "Saving a cloud backup prevented any panic during the laptop crash."
+      },
+      {
+        "word": "prevent",
+        "pos": "verb",
+        "ipa": "/prɪˈvɛnt/",
+        "meaningEn": "To stop an unwanted problem from happening",
+        "glossId": "mencegah",
+        "example": "An earlier inspection would have prevented the pipe leak."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s239-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to form a third conditional sentence about travel.",
+      "targetSentence": "If we had booked earlier, we would have saved money.",
+      "wordTiles": [
+        "if",
+        "we",
+        "had",
+        "booked",
+        "earlier",
+        "we",
+        "would",
+        "have",
+        "saved",
+        "money",
+        "book",
+        "saving"
+      ],
+      "hint": "Use \"had booked\" in the if-clause and \"would have saved\" in the result.",
+      "explanation": "Third conditional structure: If + had + V3, would have + V3."
+    },
+    {
+      "id": "s239-ex02",
+      "type": "word_bank",
+      "prompt": "Build a third conditional sentence expressing a past regret.",
+      "targetSentence": "If I had known about the traffic, I would have taken the train.",
+      "wordTiles": [
+        "if",
+        "i",
+        "had",
+        "known",
+        "about",
+        "the",
+        "traffic",
+        "i",
+        "would",
+        "have",
+        "taken",
+        "the",
+        "train",
+        "knew",
+        "took"
+      ],
+      "hint": "Use past participles \"known\" and \"taken\".",
+      "explanation": "Irregular past participles (known, taken) are essential in third conditionals."
+    },
+    {
+      "id": "s239-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to describe an alternate outcome.",
+      "targetSentence": "She would have joined us if she had finished on time.",
+      "wordTiles": [
+        "she",
+        "would",
+        "have",
+        "joined",
+        "us",
+        "if",
+        "she",
+        "had",
+        "finished",
+        "on",
+        "time",
+        "join",
+        "finishing"
+      ],
+      "hint": "Start with the result clause \"She would have joined us\".",
+      "explanation": "When the result clause comes first, no comma is needed before \"if\"."
+    },
+    {
+      "id": "s239-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the third conditional: \"If he ___ saved a backup, he wouldn't have lost the draft.\"",
+      "targetSentence": "If he had saved a backup, he wouldn't have lost the draft.",
+      "options": [
+        "has",
+        "was",
+        "would",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "The if-clause of a third conditional always uses past perfect (\"had + past participle\")."
+    },
+    {
+      "id": "s239-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the result clause: \"If they had checked the map, they would have ___ the shortcut.\"",
+      "targetSentence": "If they had checked the map, they would have noticed the shortcut.",
+      "options": [
+        "notices",
+        "notice",
+        "noticed",
+        "noticing"
+      ],
+      "correctOption": "noticed",
+      "explanation": "Use the past participle \"noticed\" after \"would have\"."
+    },
+    {
+      "id": "s239-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the double-\"would\" mistake.",
+      "flawedSentence": "If I would have set two alarms, I wouldn't have overslept.",
+      "targetSentence": "If I had set two alarms, I wouldn't have overslept.",
+      "options": [
+        "If I had setting two alarms, I wouldn't have overslept.",
+        "If I have set two alarms, I wouldn't overslept.",
+        "If I had set two alarms, I wouldn't have overslept.",
+        "If I would set two alarms, I wouldn't have overslept."
+      ],
+      "correctOption": "If I had set two alarms, I wouldn't have overslept.",
+      "explanation": "Never put \"would have\" inside the if-clause; use \"had set\" instead."
+    },
+    {
+      "id": "s239-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact third conditional sentence.",
+      "targetSentence": "We would have arrived on time if the flight hadn't been delayed.",
+      "hint": "Notice the contraction \"hadn't\" in the second half.",
+      "explanation": "Negative past perfect \"hadn't been delayed\" expresses a past obstacle."
+    },
+    {
+      "id": "s239-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this reflection aloud with smooth linking on \"would have\".",
+      "targetSentence": "If I had asked for feedback sooner, I would have prevented that mistake.",
+      "phoneticTip": "Blend \"would have\" naturally as /wʊdəv/ and stress \"sooner\" and \"prevented\".",
+      "explanation": "Reducing \"would have\" to /wʊdəv/ makes third conditionals sound effortless."
+    },
+    {
+      "id": "s239-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya saya tahu rapatnya dimajukan, saya pasti sudah datang lebih awal.",
+      "prompt": "Translate into English: \"Seandainya saya tahu rapatnya dimajukan, saya pasti sudah datang lebih awal.\"",
+      "targetSentence": "If I had known the meeting moved up, I would have arrived earlier.",
+      "options": [
+        "If I would have known the meeting moved, I arrived earlier.",
+        "If I had knew the meeting moved up, I would arrived earlier.",
+        "If I know the meeting moved up, I will arrive earlier.",
+        "If I had known the meeting moved up, I would have arrived earlier."
+      ],
+      "correctOption": "If I had known the meeting moved up, I would have arrived earlier.",
+      "explanation": "\"Seandainya dulu saya tahu..., saya pasti sudah...\" maps directly to third conditional."
+    },
+    {
+      "id": "s239-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"In hindsight, we would have chosen a closer hotel if we had checked the map.\"",
+      "targetSentence": "Kalau dipikir kembali, kami pasti sudah memilih hotel yang lebih dekat seandainya kami memeriksa peta.",
+      "options": [
+        "Kami sudah memesan hotel yang paling dekat tanpa memeriksa peta.",
+        "Kalau dipikir kembali, kami pasti sudah memilih hotel yang lebih dekat seandainya kami memeriksa peta.",
+        "Seandainya hotel itu penuh, kami tidak akan pergi ke kota.",
+        "Besok kami akan memilih hotel terdekat setelah melihat peta kota."
+      ],
+      "correctOption": "Kalau dipikir kembali, kami pasti sudah memilih hotel yang lebih dekat seandainya kami memeriksa peta.",
+      "explanation": "\"In hindsight\" alami diterjemahkan sebagai \"Kalau dipikir kembali\"."
+    },
+    {
+      "id": "s239-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each reflection word with its Indonesian meaning.",
+      "targetSentence": "Matched four past-reflection terms.",
+      "pairs": [
+        {
+          "left": "regret",
+          "right": "penyesalan"
+        },
+        {
+          "left": "outcome",
+          "right": "hasil akhir"
+        },
+        {
+          "left": "oversleep",
+          "right": "kesiangan bangun"
+        },
+        {
+          "left": "prevent",
+          "right": "mencegah"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing past mistakes and alternate results."
+    },
+    {
+      "id": "s239-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this post-event reflection between two teammates.",
+      "targetSentence": "Budi: Why did the projector fail right before the demo? Maya: The adapter cable was loose—if we had tested it at nine, we would have caught it. Budi: Good point, let's add a tech check to our checklist next time.",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "Good point, let's add a tech check to our checklist next time."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Why did the projector fail right before the demo?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "The adapter cable was loose—if we had tested it at nine, we would have caught it."
+        }
+      ],
+      "correctOrder": [
+        "Budi: Why did the projector fail right before the demo?",
+        "Maya: The adapter cable was loose—if we had tested it at nine, we would have caught it.",
+        "Budi: Good point, let's add a tech check to our checklist next time."
+      ],
+      "explanation": "Ask what went wrong -> reflect with third conditional -> turn regret into a future habit."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s239-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 160,
+      "prompt": "[Review from Stage 160] Complete the rebooking line: \"Because of the train strike, could we request a full ___?\"",
+      "targetSentence": "Because of the train strike, could we request a full refund?",
+      "options": [
+        "refund",
+        "takeaway",
+        "cadence",
+        "hindsight"
+      ],
+      "correctOption": "refund",
+      "explanation": "Reviews Stage 160 emergency travel rebooking vocabulary."
+    },
+    {
+      "id": "s239-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 230,
+      "prompt": "[Review from Stage 230] Choose the sentence that uses \"used to\" correctly.",
+      "flawedSentence": "I am used to wake up early during university.",
+      "targetSentence": "I used to wake up early during university.",
+      "options": [
+        "I used to waking up early during university.",
+        "I was use to wake up early during university.",
+        "I used to wake up early during university.",
+        "I am used to woke up early during university."
+      ],
+      "correctOption": "I used to wake up early during university.",
+      "explanation": "Reviews Stage 230 past habit structure \"used to + base verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

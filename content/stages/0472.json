@@ -1,0 +1,321 @@
+{
+  "stageId": 472,
+  "stageNumber": 472,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Classical Rhetorical Devices in Modern Speech",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Chiasmus, anaphora & antithesis",
+  "vocabTheme": "Memorable soundbites & keynotes",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Chiasmus, anaphora & antithesis",
+    "grammarSummary": "Great modern keynotes borrow classical symmetry—chiasmus (AB-BA mirror reversal), anaphora (repeated openings), and antithesis (sharp contrast)—balanced by C2 concessives so lines sound timeless rather than gimmicky.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "We do not build software to impress machines; we build machines to empower people.",
+      "Notwithstanding the noise, we measure progress not by how fast we ship, but by how deeply we serve.",
+      "Be that as it may, clarity without conviction fades, and conviction without clarity misleads."
+    ],
+    "indonesianNote": "Perangkat retorika klasik seperti kiasmus (pembalikan struktur AB-BA), anafora (pengulangan awal klausa), dan antitesis (kontras tajam) membuat kalimat pidato mudah diingat—asalkan dipakai hemat pada momen klimaks.",
+    "vocab": [
+      {
+        "word": "chiasmus",
+        "pos": "noun",
+        "ipa": "/kaɪˈæzməs/",
+        "meaningEn": "A mirror-like reversal of words or structure in parallel clauses",
+        "glossId": "kiasmus pembalikan frasa",
+        "example": "\"Lead with questions, and question how you lead\" is a crisp modern chiasmus."
+      },
+      {
+        "word": "anaphora",
+        "pos": "noun",
+        "ipa": "/əˈnæfərə/",
+        "meaningEn": "Deliberate repetition of an opening phrase across successive clauses",
+        "glossId": "anafora pengulangan awal",
+        "example": "She used anaphora—repeating \"We chose\" three times—to build emotional momentum."
+      },
+      {
+        "word": "antithesis",
+        "pos": "noun",
+        "ipa": "/ænˈtɪθəsɪs/",
+        "meaningEn": "Placing sharply contrasting ideas side by side in balanced grammar",
+        "glossId": "antitesis kontras seimbang",
+        "example": "Antithesis turns a bland tradeoff into an unforgettable keynote takeaway."
+      },
+      {
+        "word": "tricolon",
+        "pos": "noun",
+        "ipa": "/ˈtraɪkoʊlən/",
+        "meaningEn": "A rhythmic series of three parallel phrases building toward a climax",
+        "glossId": "rangkaian tiga frasa sejajar",
+        "example": "A tight tricolon gives closing remarks unmistakable musical cadence."
+      },
+      {
+        "word": "soundbite",
+        "pos": "noun",
+        "ipa": "/ˈsaʊndbaɪt/",
+        "meaningEn": "A short, vivid spoken line crafted to linger in memory",
+        "glossId": "kutipan pendek berkesan",
+        "example": "Her closing antithesis became the defining soundbite of the entire conference."
+      },
+      {
+        "word": "parallelism",
+        "pos": "noun",
+        "ipa": "/ˈpærəlɛlɪzəm/",
+        "meaningEn": "Matching grammatical forms across clauses to create rhythm and clarity",
+        "glossId": "kesejajaran struktur kalimat",
+        "example": "Clean parallelism makes complex strategic arguments feel effortless to follow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s472-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to craft a balanced C2 antithesis with formal concession.",
+      "targetSentence": "Notwithstanding brief setbacks, we prize lasting trust over fleeting applause.",
+      "wordTiles": [
+        "notwithstanding",
+        "brief",
+        "setbacks",
+        "we",
+        "prize",
+        "lasting",
+        "trust",
+        "over",
+        "fleeting",
+        "applause",
+        "hardly",
+        "noise"
+      ],
+      "hint": "Contrast \"lasting trust\" against \"fleeting applause\" after \"Notwithstanding\".",
+      "explanation": "Balanced adjective-noun pairs (\"lasting trust\" vs. \"fleeting applause\") create crisp antithesis."
+    },
+    {
+      "id": "s472-ex02",
+      "type": "word_bank",
+      "prompt": "Build an understated critique of overused keynote gimmicks.",
+      "targetSentence": "I am not entirely convinced that flashy soundbites replace genuine substance.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "flashy",
+        "soundbites",
+        "replace",
+        "genuine",
+        "substance",
+        "always",
+        "anaphora"
+      ],
+      "hint": "Pair \"not entirely convinced\" with the contrast between \"flashy soundbites\" and \"genuine substance\".",
+      "explanation": "Litotes grounds rhetorical craft in honesty rather than empty polish."
+    },
+    {
+      "id": "s472-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this modern chiasmus framed with a C2 concessive opener.",
+      "targetSentence": "Be that as it may, speed serves craft; craft never bows to speed.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "speed",
+        "serves",
+        "craft",
+        "craft",
+        "never",
+        "bows",
+        "to",
+        "speed",
+        "always",
+        "pauses"
+      ],
+      "hint": "Mirror \"speed ... craft\" into \"craft ... speed\" after \"Be that as it may\".",
+      "explanation": "Classic AB-BA chiasmus turns an engineering principle into a memorable aphorism."
+    },
+    {
+      "id": "s472-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the speechwriting insight: \"___, stuffing three rhetorical devices into a single slide hardly moves a skeptical audience.\"",
+      "targetSentence": "Suffice it to say, stuffing three rhetorical devices into a single slide hardly moves a skeptical audience.",
+      "options": [
+        "Suffice it to say",
+        "Unless",
+        "Albeit",
+        "Whereby"
+      ],
+      "correctOption": "Suffice it to say",
+      "explanation": "Combines \"Suffice it to say\" with \"hardly\" to advocate rhetorical restraint."
+    },
+    {
+      "id": "s472-ex05",
+      "type": "fill_blank",
+      "prompt": "Identify the device creating rhythmic buildup: \"We listen deeply, we build patiently, and we ship boldly—a classic ___.\"",
+      "targetSentence": "We listen deeply, we build patiently, and we ship boldly—a classic tricolon.",
+      "options": [
+        "malapropism",
+        "digression",
+        "tricolon",
+        "litotes"
+      ],
+      "correctOption": "tricolon",
+      "explanation": "Three parallel clauses of matching structure form a tricolon (here combined with anaphora)."
+    },
+    {
+      "id": "s472-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence with crisp, unbroken grammatical parallelism.",
+      "flawedSentence": "Great speakers earn attention through clarity, listening with empathy, and they are concise.",
+      "targetSentence": "Great speakers earn attention through clarity, empathy, and restraint, albeit never through volume alone.",
+      "options": [
+        "Great speakers earn attention through clarity, empathy, and restraint, albeit never through volume alone.",
+        "Great speakers earn attention by clarity, empathize, and to restrain.",
+        "Great speakers earn attention to clarify, empathetic, and being restrained.",
+        "Great speakers earn attention through clarity, listening with empathy, and they are concise."
+      ],
+      "correctOption": "Great speakers earn attention through clarity, empathy, and restraint, albeit never through volume alone.",
+      "explanation": "Matching three abstract nouns (\"clarity, empathy, and restraint\") preserves tight parallelism."
+    },
+    {
+      "id": "s472-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact rhetorical contrast.",
+      "targetSentence": "Try as imitators might to copy the soundbite, authentic cadence cannot be faked.",
+      "hint": "Listen for \"Try as imitators might\" and \"soundbite\".",
+      "explanation": "Shows how delivery and conviction give classical devices real weight."
+    },
+    {
+      "id": "s472-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this chiasmus aloud, pausing briefly at the midpoint for maximum punch.",
+      "targetSentence": "We do not measure tools by their noise; we measure noise against the value of our tools.",
+      "phoneticTip": "Pause half a second after \"noise\" and land steadily on \"value of our tools\".",
+      "explanation": "A brief midpoint pause lets the mirror reversal register with listeners."
+    },
+    {
+      "id": "s472-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Singkat kata, antitesis yang tajam membuat gagasan rumit terasa sederhana tanpa mengambil jalan pintas.",
+      "prompt": "Translate into natural C2 English: \"Singkat kata, antitesis yang tajam membuat gagasan rumit terasa sederhana tanpa mengambil jalan pintas.\"",
+      "targetSentence": "Suffice it to say, a crisp antithesis makes complex ideas feel simple without cutting corners.",
+      "options": [
+        "Complex ideas hardly ever benefit from balanced antithesis in keynotes.",
+        "Suffice it to say, a crisp antithesis makes complex ideas feel simple without cutting corners.",
+        "Notwithstanding simplicity, antithesis always complicates short keynote remarks.",
+        "Suffice it to say, a crisp antithesis hides complex ideas by cutting corners."
+      ],
+      "correctOption": "Suffice it to say, a crisp antithesis makes complex ideas feel simple without cutting corners.",
+      "explanation": "Combines \"Suffice it to say\" with \"without cutting corners\" seamlessly."
+    },
+    {
+      "id": "s472-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Used sparingly, anaphora gives a keynote closing unmistakable rhythm and emotional weight.\"",
+      "targetSentence": "Jika digunakan secukupnya, anafora memberi penutup pidato utama irama yang khas dan bobot emosional.",
+      "options": [
+        "Bobot emosional dalam pidato hanya muncul jika tidak ada kesejajaran kalimat.",
+        "Anafora harus diulang di setiap kalimat agar pidato utama terasa lebih panjang.",
+        "Jika digunakan secukupnya, anafora memberi penutup pidato utama irama yang khas dan bobot emosional.",
+        "Penutup pidato utama sebaiknya menghindari irama agar terdengar lebih kaku."
+      ],
+      "correctOption": "Jika digunakan secukupnya, anafora memberi penutup pidato utama irama yang khas dan bobot emosional.",
+      "explanation": "\"Used sparingly\" diterjemahkan luwes sebagai \"Jika digunakan secukupnya\"."
+    },
+    {
+      "id": "s472-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each classical rhetorical device with its Indonesian description.",
+      "targetSentence": "Matched four classical rhetorical devices.",
+      "pairs": [
+        {
+          "left": "chiasmus",
+          "right": "kiasmus pembalikan frasa"
+        },
+        {
+          "left": "anaphora",
+          "right": "anafora pengulangan awal"
+        },
+        {
+          "left": "antithesis",
+          "right": "antitesis kontras seimbang"
+        },
+        {
+          "left": "parallelism",
+          "right": "kesejajaran struktur kalimat"
+        }
+      ],
+      "explanation": "Foundational classical devices used in modern keynotes and essays."
+    },
+    {
+      "id": "s472-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this keynote rehearsal feedback into logical sequence.",
+      "targetSentence": "Speaker: That closing line still feels flat—how do I make the contrast land? Coach: Try tightening it into an antithesis: \"We built for scale, yet we stayed small enough to listen.\" Speaker: Much sharper—and notwithstanding the symmetry, it still sounds completely like my own voice.",
+      "dialogueLines": [
+        {
+          "speaker": "Speaker",
+          "text": "Much sharper—and notwithstanding the symmetry, it still sounds completely like my own voice."
+        },
+        {
+          "speaker": "Speaker",
+          "text": "That closing line still feels flat—how do I make the contrast land?"
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try tightening it into an antithesis: \"We built for scale, yet we stayed small enough to listen.\""
+        }
+      ],
+      "correctOrder": [
+        "Speaker: That closing line still feels flat—how do I make the contrast land?",
+        "Coach: Try tightening it into an antithesis: \"We built for scale, yet we stayed small enough to listen.\"",
+        "Speaker: Much sharper—and notwithstanding the symmetry, it still sounds completely like my own voice."
+      ],
+      "explanation": "Identify flat ending -> apply crisp antithesis -> verify natural voice."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s472-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 471,
+      "prompt": "[Review from Stage 471] Complete the leadership metaphor: \"Customer reliability remains our ___ whenever quarterly priorities compete.\"",
+      "targetSentence": "Customer reliability remains our north star whenever quarterly priorities compete.",
+      "options": [
+        "waiver",
+        "cure period",
+        "breach",
+        "north star"
+      ],
+      "correctOption": "north star",
+      "explanation": "Reviews Stage 471 coherent guiding-principle metaphor \"north star\"."
+    },
+    {
+      "id": "s472-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 273,
+      "prompt": "[Review from Stage 273] Make a key figure stand out during a demo: \"Slow your ___ slightly before revealing the conversion lift.\"",
+      "targetSentence": "Slow your pace slightly before revealing the conversion lift.",
+      "options": [
+        "cable",
+        "slide",
+        "login",
+        "pace"
+      ],
+      "correctOption": "pace",
+      "explanation": "Reviews Stage 273 vocal pacing before high-impact metrics."
+    }
+  ],
+  "contentStatus": "authored"
+}

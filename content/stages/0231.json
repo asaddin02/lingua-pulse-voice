@@ -1,0 +1,318 @@
+{
+  "stageId": 231,
+  "stageNumber": 231,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Getting Used to New Environments",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Get used to + noun / -ing",
+  "vocabTheme": "Time zones, weather, new workflows",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Get used to + noun / -ing",
+    "grammarSummary": "Use \"get used to + noun or verb-ing\" to describe the gradual process of becoming comfortable with an unfamiliar time zone, climate, or workflow.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "It took me two weeks to get used to the seven-hour time difference.",
+      "If you joined a remote team, you would quickly get used to asynchronous updates.",
+      "Could you tell me how long it took you to get used to working night shifts?"
+    ],
+    "indonesianNote": "\"Get used to\" menekankan proses penyesuaian yang masih berlangsung (mulai terbiasa), dan selalu diikuti kata benda atau verb-ing, bukan kata kerja dasar.",
+    "vocab": [
+      {
+        "word": "time zone",
+        "pos": "noun",
+        "ipa": "/ˈtaɪm zoʊn/",
+        "meaningEn": "A geographic region sharing the same standard clock time",
+        "glossId": "zona waktu",
+        "example": "Coordinating calls across three time zones takes careful scheduling."
+      },
+      {
+        "word": "workflow",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkfloʊ/",
+        "meaningEn": "The sequence of steps used to complete recurring tasks",
+        "glossId": "alur kerja",
+        "example": "Our new design workflow saves hours during weekly reviews."
+      },
+      {
+        "word": "jet lag",
+        "pos": "noun",
+        "ipa": "/ˈdʒɛt læɡ/",
+        "meaningEn": "Tiredness caused by flying rapidly across time zones",
+        "glossId": "kelelahan perbedaan zona waktu",
+        "example": "Drinking plenty of water helps reduce jet lag after long flights."
+      },
+      {
+        "word": "humid",
+        "pos": "adjective",
+        "ipa": "/ˈhjuːmɪd/",
+        "meaningEn": "Containing a high level of warm moisture in the air",
+        "glossId": "lembap",
+        "example": "Visitors gradually get used to the humid coastal evenings."
+      },
+      {
+        "word": "adjust",
+        "pos": "verb",
+        "ipa": "/əˈdʒʌst/",
+        "meaningEn": "To change small habits to fit new conditions",
+        "glossId": "menyesuaikan diri",
+        "example": "New hires usually adjust to the ticketing board within a fortnight."
+      },
+      {
+        "word": "shift",
+        "pos": "noun",
+        "ipa": "/ʃɪft/",
+        "meaningEn": "A scheduled period of work during the day or night",
+        "glossId": "giliran kerja",
+        "example": "She is getting used to starting her morning shift at six."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s231-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe adjusting to a new schedule.",
+      "targetSentence": "I would get used to starting work earlier.",
+      "wordTiles": [
+        "i",
+        "would",
+        "get",
+        "used",
+        "to",
+        "starting",
+        "work",
+        "earlier",
+        "start",
+        "getting"
+      ],
+      "hint": "Follow \"get used to\" with an -ing verb.",
+      "explanation": "\"Get used to\" takes a gerund (\"starting\"), not a bare infinitive."
+    },
+    {
+      "id": "s231-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite indirect question about adapting to a new workflow.",
+      "targetSentence": "Could you tell me how you got used to this workflow?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "how",
+        "you",
+        "got",
+        "used",
+        "to",
+        "this",
+        "workflow",
+        "did",
+        "get"
+      ],
+      "hint": "Use statement word order after \"how\".",
+      "explanation": "Indirect questions keep subject + verb order (\"how you got used to\")."
+    },
+    {
+      "id": "s231-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this conditional sentence about adapting to a new climate.",
+      "targetSentence": "If we lived north, we would get used to snow.",
+      "wordTiles": [
+        "if",
+        "we",
+        "lived",
+        "north",
+        "we",
+        "would",
+        "get",
+        "used",
+        "to",
+        "snow",
+        "will",
+        "living"
+      ],
+      "hint": "Pair \"If + past simple\" with \"would get used to\".",
+      "explanation": "\"Get used to\" can be followed directly by a noun such as \"snow\"."
+    },
+    {
+      "id": "s231-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"If you traveled weekly, you ___ get used to jet lag.\"",
+      "targetSentence": "If you traveled weekly, you would get used to jet lag.",
+      "options": [
+        "are",
+        "will",
+        "have",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "Second conditional pairs \"If you traveled\" with \"would + base verb\"."
+    },
+    {
+      "id": "s231-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Dina is slowly getting used to ___ with clients in Europe.\"",
+      "targetSentence": "Dina is slowly getting used to collaborating with clients in Europe.",
+      "options": [
+        "collaborating",
+        "collaborate",
+        "collaborated",
+        "collaboration"
+      ],
+      "correctOption": "collaborating",
+      "explanation": "After the preposition \"to\" in \"getting used to\", use the -ing form."
+    },
+    {
+      "id": "s231-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the gerund error.",
+      "flawedSentence": "If I took the early shift, I would soon get used to wake up at five.",
+      "targetSentence": "If I took the early shift, I would soon get used to waking up at five.",
+      "options": [
+        "If I took the early shift, I would soon get used to waking up at five.",
+        "If I took the early shift, I will soon get used to woke up at five.",
+        "If I took the early shift, I would soon get use to waking up at five.",
+        "If I take the early shift, I would soon get used to wake up at five."
+      ],
+      "correctOption": "If I took the early shift, I would soon get used to waking up at five.",
+      "explanation": "Replace \"wake up\" with \"waking up\" after \"get used to\"."
+    },
+    {
+      "id": "s231-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about time zones.",
+      "targetSentence": "She quickly got used to checking two time zones every morning.",
+      "hint": "Notice \"got used to\" followed by \"checking\".",
+      "explanation": "Past tense \"got used to\" describes an adaptation that is now complete."
+    },
+    {
+      "id": "s231-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with smooth linking on \"get used to\".",
+      "targetSentence": "If you stay a month, you would easily get used to the humid weather.",
+      "phoneticTip": "Blend \"used to\" into a smooth /juːstə/ and stress \"humid\".",
+      "explanation": "Natural rhythm highlights \"easily\" and \"humid weather\"."
+    },
+    {
+      "id": "s231-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya mulai terbiasa dengan alur kerja jarak jauh yang baru ini.",
+      "prompt": "Translate into English: \"Saya mulai terbiasa dengan alur kerja jarak jauh yang baru ini.\"",
+      "targetSentence": "I am getting used to this new remote workflow.",
+      "options": [
+        "I got used to build this new remote workflow.",
+        "I used to work in this new remote workflow.",
+        "I am getting used to this new remote workflow.",
+        "I am getting use to working this new remote workflow."
+      ],
+      "correctOption": "I am getting used to this new remote workflow.",
+      "explanation": "\"Mulai terbiasa\" maps naturally to \"am getting used to\"."
+    },
+    {
+      "id": "s231-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Could you tell me how you got used to the night shift?\"",
+      "targetSentence": "Bisakah kamu beri tahu bagaimana kamu mulai terbiasa dengan giliran kerja malam?",
+      "options": [
+        "Apakah kamu dulu sering bekerja pada giliran kerja malam?",
+        "Mengapa kamu tidak mau mencoba giliran kerja malam minggu ini?",
+        "Bisakah kamu memindahkan jadwal giliran kerja malam milikku?",
+        "Bisakah kamu beri tahu bagaimana kamu mulai terbiasa dengan giliran kerja malam?"
+      ],
+      "correctOption": "Bisakah kamu beri tahu bagaimana kamu mulai terbiasa dengan giliran kerja malam?",
+      "explanation": "\"Could you tell me how you got used to...\" diterjemahkan secara sopan menjadi \"Bisakah kamu beri tahu bagaimana kamu mulai terbiasa...\"."
+    },
+    {
+      "id": "s231-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each adaptation term with its Indonesian meaning.",
+      "targetSentence": "Matched four adaptation vocabulary items.",
+      "pairs": [
+        {
+          "left": "time zone",
+          "right": "zona waktu"
+        },
+        {
+          "left": "workflow",
+          "right": "alur kerja"
+        },
+        {
+          "left": "humid",
+          "right": "lembap"
+        },
+        {
+          "left": "shift",
+          "right": "giliran kerja"
+        }
+      ],
+      "explanation": "Core vocabulary for adapting to new schedules and climates."
+    },
+    {
+      "id": "s231-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this onboarding conversation into natural order.",
+      "targetSentence": "Manager: How are you adjusting to the London time zone? Raka: Honestly, I am finally getting used to afternoon standups. Manager: Great, let me know if the schedule feels too heavy.",
+      "dialogueLines": [
+        {
+          "speaker": "Manager",
+          "text": "Great, let me know if the schedule feels too heavy."
+        },
+        {
+          "speaker": "Manager",
+          "text": "How are you adjusting to the London time zone?"
+        },
+        {
+          "speaker": "Raka",
+          "text": "Honestly, I am finally getting used to afternoon standups."
+        }
+      ],
+      "correctOrder": [
+        "Manager: How are you adjusting to the London time zone?",
+        "Raka: Honestly, I am finally getting used to afternoon standups.",
+        "Manager: Great, let me know if the schedule feels too heavy."
+      ],
+      "explanation": "Check in on adaptation -> share progress with \"getting used to\" -> offer support."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s231-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 230,
+      "prompt": "[Review from Stage 230] Choose the right verb form: \"I used to ___ to the office before remote work started.\"",
+      "targetSentence": "I used to commute to the office before remote work started.",
+      "options": [
+        "commuting",
+        "commute",
+        "commutes",
+        "commuted"
+      ],
+      "correctOption": "commute",
+      "explanation": "Reviews Stage 230: \"used to\" for past habits takes a base verb."
+    },
+    {
+      "id": "s231-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 125,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya ingin sekali ikut makan malam, tetapi saya harus menyelesaikan laporan dulu.",
+      "prompt": "[Review from Stage 125] Translate: \"Saya ingin sekali ikut makan malam, tetapi saya harus menyelesaikan laporan dulu.\"",
+      "targetSentence": "I'd love to join dinner, but I have to finish a report first.",
+      "options": [
+        "I'd love to cancel dinner, though I have no report.",
+        "I would like dinner, because I must leave the report.",
+        "I'd love to join dinner, but I have to finish a report first.",
+        "I love joining dinner, so I finished the report already."
+      ],
+      "correctOption": "I'd love to join dinner, but I have to finish a report first.",
+      "explanation": "Reviews Stage 125 polite declining with \"I'd love to, but...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

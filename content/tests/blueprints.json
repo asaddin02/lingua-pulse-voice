@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "scoreConversionTable": [
+    { "minPct": 92, "cefr": "C2", "ieltsRange": "8.0–9.0", "toeflRange": "27–30 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 84, "cefr": "C1+", "ieltsRange": "7.5–8.0", "toeflRange": "25–27 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 76, "cefr": "C1", "ieltsRange": "7.0–7.5", "toeflRange": "22–25 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 68, "cefr": "B2+", "ieltsRange": "6.5–7.0", "toeflRange": "20–22 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 58, "cefr": "B2", "ieltsRange": "5.5–6.5", "toeflRange": "17–20 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 48, "cefr": "B1+", "ieltsRange": "5.0–5.5", "toeflRange": "14–17 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 38, "cefr": "B1", "ieltsRange": "4.5–5.0", "toeflRange": "11–14 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 25, "cefr": "A2", "ieltsRange": "4.0–4.5", "toeflRange": "8–11 / 30", "note": "Approximate practice estimate" },
+    { "minPct": 0, "cefr": "A1", "ieltsRange": "Below 4.0", "toeflRange": "0–8 / 30", "note": "Approximate practice estimate" }
+  ],
+  "tests": [
+    { "testId": 1, "code": "CEFR-FULL", "family": "CEFR", "sections": ["listening", "reading", "grammar_vocab", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 2, "code": "CEFR-SPEAK5", "family": "CEFR", "sections": ["listening", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 3, "code": "CEFR-GRAM", "family": "CEFR", "sections": ["grammar_vocab"], "forms": ["A", "B", "C"] },
+    { "testId": 4, "code": "CEFR-LISTEN", "family": "CEFR", "sections": ["listening"], "forms": ["A", "B", "C"] },
+    { "testId": 5, "code": "CEFR-VOCAB", "family": "CEFR", "sections": ["grammar_vocab", "reading"], "forms": ["A", "B", "C"] },
+    { "testId": 6, "code": "CEFR-BIZTECH", "family": "CEFR", "sections": ["listening", "grammar_vocab", "speaking"], "forms": ["A", "B", "C"] },
+
+    { "testId": 7, "code": "IELTS-SPK-FULL", "family": "IELTS", "sections": ["speaking"], "forms": ["A", "B", "C"], "ieltsParts": [1, 2, 3] },
+    { "testId": 8, "code": "IELTS-SPK-P1", "family": "IELTS", "sections": ["speaking"], "forms": ["A", "B", "C"], "ieltsParts": [1] },
+    { "testId": 9, "code": "IELTS-SPK-P2", "family": "IELTS", "sections": ["speaking"], "forms": ["A", "B", "C"], "ieltsParts": [2] },
+    { "testId": 10, "code": "IELTS-SPK-P3", "family": "IELTS", "sections": ["speaking"], "forms": ["A", "B", "C"], "ieltsParts": [3] },
+    { "testId": 11, "code": "IELTS-LIST", "family": "IELTS", "sections": ["listening"], "forms": ["A", "B", "C"] },
+    { "testId": 12, "code": "IELTS-READ", "family": "IELTS", "sections": ["reading"], "forms": ["A", "B", "C"] },
+    { "testId": 13, "code": "IELTS-WRT-1", "family": "IELTS", "sections": ["writing"], "forms": ["A", "B", "C"], "usesDataTable": true, "simplifiedNote": "Data trends are presented as structured text/JSON tables instead of chart images." },
+    { "testId": 14, "code": "IELTS-WRT-2", "family": "IELTS", "sections": ["writing"], "forms": ["A", "B", "C"] },
+
+    { "testId": 15, "code": "TOEFL-SPK-1", "family": "TOEFL", "sections": ["speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 16, "code": "TOEFL-SPK-INT", "family": "TOEFL", "sections": ["reading", "listening", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 17, "code": "TOEFL-LIST", "family": "TOEFL", "sections": ["listening"], "forms": ["A", "B", "C"] },
+    { "testId": 18, "code": "TOEFL-WRT-DISC", "family": "TOEFL", "sections": ["reading", "writing"], "forms": ["A", "B", "C"] },
+    { "testId": 19, "code": "TOEFL-SPK-FULL", "family": "TOEFL", "sections": ["reading", "listening", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 20, "code": "TOEFL-DELIV", "family": "TOEFL", "sections": ["listening", "speaking"], "forms": ["A", "B", "C"] },
+
+    { "testId": 21, "code": "TOEIC-SPK-FULL", "family": "TOEIC", "sections": ["speaking"], "forms": ["A", "B", "C"], "simplifiedNote": "Read-Aloud and workplace solution prompts in text format (no photo prompts)." },
+    { "testId": 22, "code": "TOEIC-LIST", "family": "TOEIC", "sections": ["listening"], "forms": ["A", "B", "C"] },
+    { "testId": 23, "code": "TOEIC-WRT-EMAIL", "family": "TOEIC", "sections": ["writing", "grammar_vocab"], "forms": ["A", "B", "C"] },
+    { "testId": 24, "code": "TOEIC-EXEC", "family": "TOEIC", "sections": ["listening", "speaking"], "forms": ["A", "B", "C"] },
+
+    { "testId": 25, "code": "CAM-B1-PET", "family": "Cambridge", "sections": ["reading", "grammar_vocab", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 26, "code": "CAM-B2-FCE", "family": "Cambridge", "sections": ["reading", "grammar_vocab", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 27, "code": "CAM-C1-CAE", "family": "Cambridge", "sections": ["reading", "grammar_vocab", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 28, "code": "CAM-C2-CPE", "family": "Cambridge", "sections": ["reading", "grammar_vocab", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 29, "code": "CAM-UOE", "family": "Cambridge", "sections": ["grammar_vocab"], "forms": ["A", "B", "C"] },
+    { "testId": 30, "code": "CAM-LIST", "family": "Cambridge", "sections": ["listening"], "forms": ["A", "B", "C"] },
+
+    { "testId": 31, "code": "PTE-SPK", "family": "PTE", "sections": ["listening", "speaking"], "forms": ["A", "B", "C"], "simplifiedNote": "Simplified practice: no proprietary automated acoustic engine." },
+    { "testId": 32, "code": "DET-ADAPT", "family": "DET", "sections": ["listening", "reading", "grammar_vocab", "speaking", "writing"], "forms": ["A", "B", "C"], "simplifiedNote": "Simplified Practice Version: real DET item-response adaptivity cannot be reproduced offline." },
+    { "testId": 33, "code": "OXF-PLACE", "family": "Oxford", "sections": ["listening", "grammar_vocab"], "forms": ["A", "B", "C"] },
+    { "testId": 34, "code": "TECH-STD", "family": "AviationTech", "sections": ["listening", "speaking"], "forms": ["A", "B", "C"] },
+    { "testId": 35, "code": "STARTUP-PITCH", "family": "Business", "sections": ["grammar_vocab", "speaking", "writing"], "forms": ["A", "B", "C"] },
+    { "testId": 36, "code": "PROSODY-C2", "family": "Prosody", "sections": ["listening", "speaking"], "forms": ["A", "B", "C"] }
+  ]
+}

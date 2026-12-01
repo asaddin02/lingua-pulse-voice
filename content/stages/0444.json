@@ -1,0 +1,319 @@
+{
+  "stageId": 444,
+  "stageNumber": 444,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Deconstructing Op-Eds & Longform Essays",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Stylistic inversion & periodic sentences",
+  "vocabTheme": "Polemic, zeitgeist, premise, subtext",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Stylistic inversion & periodic sentences",
+    "grammarSummary": "Longform essayists build rhetorical tension through periodic sentences that withhold the main clause until the end, paired with concessions (\"Notwithstanding\", \"Be that as it may\") and understated critique.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the columnist's dazzling prose, the essay's central premise hardly survives close scrutiny.",
+      "Try as the polemicist might to capture the zeitgeist, the subtext betrays deep nostalgia.",
+      "Be that as it may, seldom has an op-ed provoked such a thoughtful public reckoning."
+    ],
+    "indonesianNote": "Esai panjang dan opini berkualitas sering memakai kalimat periodik—menunda gagasan utama hingga bagian akhir—serta inversi gaya bahasa untuk membangun ketegangan intelektual sebelum menyampaikan kritik halus.",
+    "vocab": [
+      {
+        "word": "polemic",
+        "pos": "noun",
+        "ipa": "/pəˈlɛmɪk/",
+        "meaningEn": "A fierce written or spoken attack on a widely held opinion",
+        "glossId": "tulisan polemik",
+        "example": "What began as a book review quickly spiraled into a blistering cultural polemic."
+      },
+      {
+        "word": "zeitgeist",
+        "pos": "noun",
+        "ipa": "/ˈzaɪtɡaɪst/",
+        "meaningEn": "The defining mood, ideas, and spirit of a particular era",
+        "glossId": "jiwa zaman",
+        "example": "Her magazine profile captured the anxious post-pandemic zeitgeist in three crisp paragraphs."
+      },
+      {
+        "word": "premise",
+        "pos": "noun",
+        "ipa": "/ˈprɛmɪs/",
+        "meaningEn": "An underlying proposition from which a broader argument is built",
+        "glossId": "premis dasar",
+        "example": "Once you question the opening premise, the editorial's entire conclusion unravels."
+      },
+      {
+        "word": "subtext",
+        "pos": "noun",
+        "ipa": "/ˈsʌbtɛkst/",
+        "meaningEn": "An implicit message or attitude running beneath the literal words",
+        "glossId": "makna tersirat",
+        "example": "Read carefully and you will hear an unmistakable political subtext beneath the humor."
+      },
+      {
+        "word": "scrutinize",
+        "pos": "verb",
+        "ipa": "/ˈskruːtənaɪz/",
+        "meaningEn": "To examine an argument or claim closely and critically",
+        "glossId": "menelaah dengan cermat",
+        "example": "Savvy readers scrutinize every footnote before sharing a viral commentary."
+      },
+      {
+        "word": "unravel",
+        "pos": "verb",
+        "ipa": "/ʌnˈrævəl/",
+        "meaningEn": "To come apart or lose coherence under close inspection",
+        "glossId": "terurai runtuh",
+        "example": "A flashy thesis can unravel the moment opposing data enters the conversation."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s444-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to critique an op-ed with formal C2 concession.",
+      "targetSentence": "Notwithstanding the lyrical prose, the central premise hardly holds under scrutiny.",
+      "wordTiles": [
+        "notwithstanding",
+        "the",
+        "lyrical",
+        "prose",
+        "the",
+        "central",
+        "premise",
+        "hardly",
+        "holds",
+        "under",
+        "scrutiny",
+        "whereas",
+        "almost"
+      ],
+      "hint": "Start with \"Notwithstanding the lyrical prose\".",
+      "explanation": "Periodic structure builds respect for the writing style before delivering the understated verdict \"hardly holds\"."
+    },
+    {
+      "id": "s444-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted concessive sentence about an editorial's subtext.",
+      "targetSentence": "Try as the columnist might, the partisan subtext remains unmistakable.",
+      "wordTiles": [
+        "try",
+        "as",
+        "the",
+        "columnist",
+        "might",
+        "the",
+        "partisan",
+        "subtext",
+        "remains",
+        "unmistakable",
+        "should",
+        "could"
+      ],
+      "hint": "Use \"Try as the columnist might\" as the opening clause.",
+      "explanation": "Fronting the verb in \"Try as [subject] might\" elevates essay critique to C2 register."
+    },
+    {
+      "id": "s444-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express measured doubt about a viral polemic.",
+      "targetSentence": "I am not entirely convinced that blistering polemic captures our zeitgeist.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "blistering",
+        "polemic",
+        "captures",
+        "our",
+        "zeitgeist",
+        "fully",
+        "belief"
+      ],
+      "hint": "Begin with \"I am not entirely convinced\".",
+      "explanation": "Understated disagreement sounds far sharper in editorial critique than blunt dismissal."
+    },
+    {
+      "id": "s444-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the essay review: \"___ it to say, the piece relies more on rhetorical heat than fresh reporting.\"",
+      "targetSentence": "Suffice it to say, the piece relies more on rhetorical heat than fresh reporting.",
+      "options": [
+        "Satisfy",
+        "Supply",
+        "Sufficient",
+        "Suffice"
+      ],
+      "correctOption": "Suffice",
+      "explanation": "\"Suffice it to say\" signals a crisp, slightly wry summary of a flawed text."
+    },
+    {
+      "id": "s444-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the periodic sentence: \"___ that as it may, the essay still illuminates a real cultural blind spot.\"",
+      "targetSentence": "Be that as it may, the essay still illuminates a real cultural blind spot.",
+      "options": [
+        "Was",
+        "Be",
+        "Being",
+        "Let"
+      ],
+      "correctOption": "Be",
+      "explanation": "\"Be that as it may\" smoothly balances critique with intellectual fairness."
+    },
+    {
+      "id": "s444-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the faulty stylistic inversion.",
+      "flawedSentence": "Seldom a longform essay has captured the urban zeitgeist with such restraint, albeit briefly.",
+      "targetSentence": "Seldom has a longform essay captured the urban zeitgeist with such restraint, albeit briefly.",
+      "options": [
+        "Seldom has a longform essay captured the urban zeitgeist with such restraint, albeit briefly.",
+        "Seldom did a longform essay has captured the urban zeitgeist with such restraint, albeit briefly.",
+        "Seldom was a longform essay captured the urban zeitgeist with such restraint, albeit briefly.",
+        "Seldom a longform essay captured has the urban zeitgeist with such restraint, albeit briefly."
+      ],
+      "correctOption": "Seldom has a longform essay captured the urban zeitgeist with such restraint, albeit briefly.",
+      "explanation": "Fronted negative adverbs like \"Seldom\" require auxiliary-subject inversion: \"Seldom has a longform essay...\"."
+    },
+    {
+      "id": "s444-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact editorial critique.",
+      "targetSentence": "The essay reads smoothly, albeit its opening premise unravels by page three.",
+      "hint": "Listen for \"albeit\" and \"unravels\".",
+      "explanation": "Shows compact C2 concession linking praise with structural critique."
+    },
+    {
+      "id": "s444-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this periodic critique aloud, holding steady cadence until the final clause.",
+      "targetSentence": "Notwithstanding its witty tone, the column can hardly pass as balanced journalism.",
+      "phoneticTip": "Keep a slight rise at \"tone\" to sustain suspense before dropping on \"journalism\".",
+      "explanation": "Periodic sentences rely on vocal suspension before the concluding verdict."
+    },
+    {
+      "id": "s444-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meski demikian, makna tersirat esai itu pantas ditelaah dengan cermat oleh para pembaca.",
+      "prompt": "Translate into C2 English: \"Meski demikian, makna tersirat esai itu pantas ditelaah dengan cermat oleh para pembaca.\"",
+      "targetSentence": "Be that as it may, the essay's subtext deserves to be scrutinized closely by readers.",
+      "options": [
+        "Because of that, readers should ignore the essay's literal title completely.",
+        "Therefore, the essay's premise has already been accepted without scrutiny.",
+        "Be that as it may, the essay's author refused to publish any subtext.",
+        "Be that as it may, the essay's subtext deserves to be scrutinized closely by readers."
+      ],
+      "correctOption": "Be that as it may, the essay's subtext deserves to be scrutinized closely by readers.",
+      "explanation": "\"Makna tersirat\" = subtext; \"ditelaah dengan cermat\" = scrutinized closely."
+    },
+    {
+      "id": "s444-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Try as the editor might, the polemic could hardly conceal its flawed premise.\"",
+      "targetSentence": "Sekeras apa pun upaya sang editor, tulisan polemik itu nyaris tak mampu menyembunyikan premis dasarnya yang rapuh.",
+      "options": [
+        "Berkat keahlian sang editor, tulisan polemik itu berhasil memperkuat seluruh premis dasarnya dengan sempurna.",
+        "Sekeras apa pun upaya sang editor, tulisan polemik itu nyaris tak mampu menyembunyikan premis dasarnya yang rapuh.",
+        "Karena editornya menolak berkomentar, premis dasar tulisan itu tidak pernah diketahui pembaca.",
+        "Meskipun premisnya sangat kokoh, sang editor memutuskan untuk menghapus tulisan polemik tersebut."
+      ],
+      "correctOption": "Sekeras apa pun upaya sang editor, tulisan polemik itu nyaris tak mampu menyembunyikan premis dasarnya yang rapuh.",
+      "explanation": "\"Try as the editor might\" diterjemahkan secara idiomatis menjadi \"Sekeras apa pun upaya sang editor\"."
+    },
+    {
+      "id": "s444-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each essay-analysis term with its Indonesian equivalent.",
+      "targetSentence": "Matched four core terms for deconstructing essays.",
+      "pairs": [
+        {
+          "left": "polemic",
+          "right": "tulisan polemik"
+        },
+        {
+          "left": "zeitgeist",
+          "right": "jiwa zaman"
+        },
+        {
+          "left": "premise",
+          "right": "premis dasar"
+        },
+        {
+          "left": "subtext",
+          "right": "makna tersirat"
+        }
+      ],
+      "explanation": "Essential vocabulary for high-register reading and commentary."
+    },
+    {
+      "id": "s444-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this newsroom editorial discussion in logical order.",
+      "targetSentence": "Tariq: That Sunday op-ed went viral, yet its opening premise felt shaky to me. Claire: Suffice it to say, readers responded more to its zeitgeist appeal than its data. Tariq: True, and notwithstanding the lively voice, we should still scrutinize the subtext.",
+      "dialogueLines": [
+        {
+          "speaker": "Tariq",
+          "text": "True, and notwithstanding the lively voice, we should still scrutinize the subtext."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "That Sunday op-ed went viral, yet its opening premise felt shaky to me."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Suffice it to say, readers responded more to its zeitgeist appeal than its data."
+        }
+      ],
+      "correctOrder": [
+        "Tariq: That Sunday op-ed went viral, yet its opening premise felt shaky to me.",
+        "Claire: Suffice it to say, readers responded more to its zeitgeist appeal than its data.",
+        "Tariq: True, and notwithstanding the lively voice, we should still scrutinize the subtext."
+      ],
+      "explanation": "Observation -> diagnostic summary -> balanced analytical takeaway."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s444-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 442,
+      "prompt": "[Review from Stage 442] Complete the hedged prediction: \"Collaborative tools ___ prove to be indispensable in newsrooms.\"",
+      "targetSentence": "Collaborative tools might well prove to be indispensable in newsrooms.",
+      "options": [
+        "may ought",
+        "would shall",
+        "might well",
+        "must can"
+      ],
+      "correctOption": "might well",
+      "explanation": "Reviews Stage 442 nuanced modal stacking."
+    },
+    {
+      "id": "s444-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 280,
+      "prompt": "[Review from Stage 280] Complete the executive demo transition: \"___ our latency drop, checkout conversion rose by four percent.\"",
+      "targetSentence": "Following our latency drop, checkout conversion rose by four percent.",
+      "options": [
+        "To follow",
+        "Following",
+        "Followed",
+        "Follow"
+      ],
+      "correctOption": "Following",
+      "explanation": "Reviews concise B2 executive demo framing."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,198 @@
+{
+  "stageId": 185,
+  "stageNumber": 185,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Retelling a Wild Travel Story",
+  "focusTag": "past_simple",
+  "grammarFocus": "Full narrative + reported speech",
+  "vocabTheme": "Detours, strangers, resolutions",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Weaving Narrative Tenses with Reported Speech",
+    "grammarSummary": "Keep your travel story vivid by setting the scene (was/were + -ing), highlighting turning points (past simple), explaining earlier causes (had + V3), and reporting what locals told you.",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "We were driving toward the coast when a landslide blocked the tunnel.",
+      "A local baker told us the ferry had left ten minutes ago, so he gave us a shortcut.",
+      "In the end, we arrived right before sunset and felt grateful for the detour."
+    ],
+    "indonesianNote": "Saat menceritakan kisah perjalanan yang seru, padukan alur kejadian (past simple / continuous / perfect) dengan kalimat tidak langsung untuk melaporkan bantuan atau saran dari orang yang kamu temui di jalan.",
+    "vocab": [
+      {
+        "word": "detour",
+        "pos": "noun",
+        "ipa": "/ˈdiːtʊər/",
+        "meaningEn": "A longer alternative route taken when the main road closes",
+        "glossId": "jalur memutar",
+        "example": "A sudden bridge repair forced our night bus onto a mountain detour."
+      },
+      {
+        "word": "stranger",
+        "pos": "noun",
+        "ipa": "/ˈstreɪndʒər/",
+        "meaningEn": "A person whom you have never met before",
+        "glossId": "orang asing",
+        "example": "A kind stranger walked us two blocks to the hidden train entrance."
+      },
+      {
+        "word": "hospitality",
+        "pos": "noun",
+        "ipa": "/ˌhɑːspɪˈtæləti/",
+        "meaningEn": "Warm, generous welcome offered to travelers and guests",
+        "glossId": "keramahtamahan",
+        "example": "We never forgot the village family's hospitality during that storm."
+      },
+      {
+        "word": "shortcut",
+        "pos": "noun",
+        "ipa": "/ˈʃɔːrtkʌt/",
+        "meaningEn": "A quicker path that saves distance compared to the usual route",
+        "glossId": "jalan pintas",
+        "example": "The postman showed us a hillside shortcut back to the harbor."
+      },
+      {
+        "word": "relieved",
+        "pos": "adjective",
+        "ipa": "/rɪˈliːvd/",
+        "meaningEn": "Feeling happy and calm after a stressful worry ends",
+        "glossId": "lega",
+        "example": "Everyone felt relieved when the spare tire held all the way to town."
+      },
+      {
+        "word": "resolution",
+        "pos": "noun",
+        "ipa": "/ˌrɛzəˈluːʃən/",
+        "meaningEn": "The final outcome that solves a problem in a story",
+        "glossId": "penyelesaian cerita",
+        "example": "The best part of the trip was its heartwarming resolution."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s185-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are swapping travel stories with friends at dinner. One friend asks how your train trip to the northern coast went completely off script.",
+      "npcLine": "Wait—you told me your coastal train trip turned into a wild detour! How did it even start?",
+      "prompt": "Set the opening scene with clear narrative tenses.",
+      "targetSentence": "We were riding through the valley when the conductor announced a fallen tree had blocked the track.",
+      "options": [
+        "We were riding through the valley when the conductor announced a fallen tree has blocked the track.",
+        "We had ridden through the valley while the conductor announced that a tree was falling later.",
+        "We were riding through the valley when the conductor announced a fallen tree had blocked the track.",
+        "We rode through the valley when the conductor was announcing a fallen tree blocks the track."
+      ],
+      "correctOption": "We were riding through the valley when the conductor announced a fallen tree had blocked the track.",
+      "explanation": "Sets the ongoing scene (\"were riding\"), main event (\"announced\"), and earlier cause (\"had blocked\")."
+    },
+    {
+      "id": "s185-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend leans in, curious about what the rail staff told stranded passengers at the tiny rural station.",
+      "npcLine": "Oh no! What did the station staff tell everyone once you stepped off the train?",
+      "prompt": "Report the staff's update using accurate reported speech.",
+      "targetSentence": "The station master told us a replacement bus was coming, but it took two hours to reach us.",
+      "options": [
+        "The station master told that a replacement bus was coming, so we arrived right on schedule.",
+        "The station master said us a replacement bus is coming, but it took two hours to reach us.",
+        "The station master asked us if a replacement bus was coming, and it takes two hours.",
+        "The station master told us a replacement bus was coming, but it took two hours to reach us."
+      ],
+      "correctOption": "The station master told us a replacement bus was coming, but it took two hours to reach us.",
+      "explanation": "Uses \"told us\" + backshifted \"was coming\" alongside past simple \"took\"."
+    },
+    {
+      "id": "s185-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend asks how you handled the two-hour wait in a tiny village with no phone signal.",
+      "npcLine": "Two hours with no signal in a tiny village? Did anyone local help you out?",
+      "prompt": "Describe the helpful stranger and what they offered.",
+      "targetSentence": "A friendly orchard farmer met us outside, asked if we were hungry, and invited us for hot tea.",
+      "options": [
+        "A friendly orchard farmer met us outside, asked were we hungry, and invited us for hot tea.",
+        "A friendly orchard farmer met us outside, asked that we were hungry, and offered hot tea.",
+        "A friendly orchard farmer was meeting us outside and asking if we are hungry for hot tea.",
+        "A friendly orchard farmer met us outside, asked if we were hungry, and invited us for hot tea."
+      ],
+      "correctOption": "A friendly orchard farmer met us outside, asked if we were hungry, and invited us for hot tea.",
+      "explanation": "Combines vivid past-simple verbs (\"met\", \"asked\", \"invited\") with a reported yes/no question."
+    },
+    {
+      "id": "s185-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend laughs and asks how you finally made it to your coastal guesthouse before midnight.",
+      "npcLine": "That is amazing hospitality! How did you actually get to your guesthouse in the end?",
+      "prompt": "Report the farmer's advice and the turning point.",
+      "targetSentence": "He advised us to take a coastal van shortcut, and the driver got us there before our host closed up.",
+      "options": [
+        "He suggested us to take a coastal van shortcut, and the driver got us there before midnight.",
+        "He advised that we took a coastal van shortcut, though the driver had arrived after our host closed.",
+        "He advised us to take a coastal van shortcut, and the driver got us there before our host closed up.",
+        "He advised us taking a coastal van shortcut, and the driver gets us there before closing."
+      ],
+      "correctOption": "He advised us to take a coastal van shortcut, and the driver got us there before our host closed up.",
+      "explanation": "Applies \"advised us to take\" and crisp past simple (\"got\", \"closed\") to advance the story."
+    },
+    {
+      "id": "s185-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend asks how the guesthouse owner reacted when you finally arrived late at night.",
+      "npcLine": "Was the guesthouse owner stressed that you arrived so late?",
+      "prompt": "Share the heartwarming resolution using reported speech.",
+      "targetSentence": "Not at all—she said she had seen the rail alert online and had kept warm soup waiting for us.",
+      "options": [
+        "Not at all—she said she has seen the rail alert online and keeps warm soup waiting for us.",
+        "Not at all—she said she had seen the rail alert online and had kept warm soup waiting for us.",
+        "Not at all—she said she was seeing the rail alert online after we already finished our soup.",
+        "Not at all—she told that she saw the rail alert online and kept warm soup waiting for us."
+      ],
+      "correctOption": "Not at all—she said she had seen the rail alert online and had kept warm soup waiting for us.",
+      "explanation": "Pairs reported speech with past perfect (\"had seen\", \"had kept\") for a warm resolution."
+    },
+    {
+      "id": "s185-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final reflection on the wild detour aloud with warm energy.",
+      "targetSentence": "Even though the detour delayed our plans, the kindness we met made it my favorite trip.",
+      "phoneticTip": "Pause lightly after \"plans\" and stress \"kindness\" and \"favorite\".",
+      "explanation": "Wraps up a complete narrative with an emotional takeaway."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s185-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 184,
+      "prompt": "[Review from Stage 184] Complete the passive news line: \"The mountain rail line ___ reopened early the next morning.\"",
+      "targetSentence": "The mountain rail line was reopened early the next morning.",
+      "options": [
+        "was",
+        "were",
+        "did",
+        "has"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 184 past simple passive."
+    },
+    {
+      "id": "s185-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 181,
+      "prompt": "[Review from Stage 181] Complete the reported question: \"The driver asked ___ our guesthouse was near the pier.\"",
+      "targetSentence": "The driver asked if our guesthouse was near the pier.",
+      "options": [
+        "if",
+        "did",
+        "what",
+        "that"
+      ],
+      "correctOption": "if",
+      "explanation": "Reviews Stage 181 reported yes/no questions."
+    }
+  ],
+  "contentStatus": "authored"
+}

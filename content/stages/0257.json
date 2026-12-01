@@ -1,0 +1,321 @@
+{
+  "stageId": 257,
+  "stageNumber": 257,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Receiving Tough Feedback Professionally",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Acknowledging & clarifying next steps",
+  "vocabTheme": "Alignment, iteration, ownership",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Acknowledging & clarifying next steps",
+    "grammarSummary": "When receiving blunt or critical feedback, avoid immediate defensiveness. Acknowledge the core concern with \"What matters most is...\" or \"I could have...\", clarify expectations, and propose a concrete iteration using \"We might want to...\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Fair point—I could have shared the early draft sooner to get alignment.",
+      "What matters most is making sure the next iteration addresses every stakeholder concern.",
+      "Despite the rough first draft, I appreciate the candid notes and will revise by Thursday."
+    ],
+    "indonesianNote": "Saat menerima kritik tajam di kantor, jangan langsung membela diri. Akui poin intinya secara tenang (\"Fair point, I could have...\"), lalu arahkan percakapan ke langkah perbaikan konkret agar kamu terlihat matang dan bertanggung jawab.",
+    "vocab": [
+      {
+        "word": "alignment",
+        "pos": "noun",
+        "ipa": "/əˈlaɪnmənt/",
+        "meaningEn": "Shared agreement among teammates on goals and approach",
+        "glossId": "keselarasan tujuan",
+        "example": "A brief kickoff call ensured alignment between product and engineering."
+      },
+      {
+        "word": "iteration",
+        "pos": "noun",
+        "ipa": "/ˌɪtəˈreɪʃən/",
+        "meaningEn": "A revised version produced through successive improvements",
+        "glossId": "iterasi perbaikan",
+        "example": "The second iteration of the onboarding flow cut drop-offs sharply."
+      },
+      {
+        "word": "ownership",
+        "pos": "noun",
+        "ipa": "/ˈoʊnərʃɪp/",
+        "meaningEn": "Taking full personal accountability for an outcome and its fixes",
+        "glossId": "rasa tanggung jawab penuh",
+        "example": "Taking ownership of the missed requirement earned the client's trust."
+      },
+      {
+        "word": "candid",
+        "pos": "adjective",
+        "ipa": "/ˈkændɪd/",
+        "meaningEn": "Direct, honest, and transparent without hiding hard truths",
+        "glossId": "jujur dan lugas",
+        "example": "I appreciate your candid feedback on the executive deck."
+      },
+      {
+        "word": "blind spot",
+        "pos": "noun",
+        "ipa": "/blaɪnd spɑːt/",
+        "meaningEn": "An overlooked weakness or assumption you did not notice yourself",
+        "glossId": "titik buta analisis",
+        "example": "Her review exposed a blind spot in our accessibility checklist."
+      },
+      {
+        "word": "follow-through",
+        "pos": "noun",
+        "ipa": "/ˈfɑːloʊ θruː/",
+        "meaningEn": "Consistently completing the actions you promised after feedback",
+        "glossId": "konsistensi tindak lanjut",
+        "example": "Strong follow-through turns a tough review into visible growth."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s257-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to take ownership of an unclear proposal.",
+      "targetSentence": "I could have clarified the rollout risks much earlier in the doc.",
+      "wordTiles": [
+        "i",
+        "could",
+        "have",
+        "clarified",
+        "the",
+        "rollout",
+        "risks",
+        "much",
+        "earlier",
+        "in",
+        "the",
+        "doc",
+        "clarifying",
+        "had"
+      ],
+      "hint": "Start with \"I could have\" + past participle.",
+      "explanation": "\"I could have...\" shows mature ownership without sounding overly apologetic."
+    },
+    {
+      "id": "s257-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that redirects tough feedback into concrete alignment.",
+      "targetSentence": "What matters most is getting full alignment before our next iteration.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "getting",
+        "full",
+        "alignment",
+        "before",
+        "our",
+        "next",
+        "iteration",
+        "got",
+        "that"
+      ],
+      "hint": "Use \"What matters most is\" + gerund.",
+      "explanation": "Anchoring on alignment moves the conversation forward productively."
+    },
+    {
+      "id": "s257-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to propose a quick follow-up check after receiving critique.",
+      "targetSentence": "We might want to review the revised outline together tomorrow morning.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "review",
+        "the",
+        "revised",
+        "outline",
+        "together",
+        "tomorrow",
+        "morning",
+        "reviewing",
+        "must"
+      ],
+      "hint": "Begin with \"We might want to\".",
+      "explanation": "Proposing a concrete checkpoint demonstrates proactive follow-through."
+    },
+    {
+      "id": "s257-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the calm response: \"___ feeling caught off guard, I appreciate how candid your notes were.\"",
+      "targetSentence": "Despite feeling caught off guard, I appreciate how candid your notes were.",
+      "options": [
+        "Whereas",
+        "Although",
+        "Because",
+        "Despite"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite + gerund\" acknowledges an honest reaction while staying professional."
+    },
+    {
+      "id": "s257-ex05",
+      "type": "fill_blank",
+      "prompt": "Select the best phrase: \"My summary ___ sounded vague without concrete adoption metrics.\"",
+      "targetSentence": "My summary must have sounded vague without concrete adoption metrics.",
+      "options": [
+        "must has",
+        "must have",
+        "should had",
+        "might sounding"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have sounded\" validates the reviewer's perspective constructively."
+    },
+    {
+      "id": "s257-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the verb-form error after \"would rather\".",
+      "flawedSentence": "I would rather you flagging blind spots early than waiting until review.",
+      "targetSentence": "I would rather you flagged blind spots early than waited until review.",
+      "options": [
+        "I would rather you to flag blind spots early than wait until review.",
+        "I would rather you flags blind spots early than waits until review.",
+        "I would rather you flagged blind spots early than waited until review.",
+        "I would rather you flagging blind spots early than waited until review."
+      ],
+      "correctOption": "I would rather you flagged blind spots early than waited until review.",
+      "explanation": "\"Would rather + someone + past simple\" expresses a polite preference about another person's action."
+    },
+    {
+      "id": "s257-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this composed response to critical stakeholder feedback.",
+      "targetSentence": "I might have glossed over the support impact, so I will tighten that section today.",
+      "hint": "Listen for \"might have glossed over\" and \"tighten that section\".",
+      "explanation": "Acknowledging a blind spot and naming a deadline builds immediate credibility."
+    },
+    {
+      "id": "s257-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this appreciative, non-defensive reply aloud with warm steadiness.",
+      "targetSentence": "In spite of the extra rework, your candid feedback saved us from a costly blind spot.",
+      "phoneticTip": "Keep your voice level on \"extra rework\" and emphasize \"saved us\".",
+      "explanation": "Framing critique as risk prevention turns tension into partnership."
+    },
+    {
+      "id": "s257-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya seharusnya bisa membagikan draf awal lebih cepat agar keselarasan tim tercapai sejak awal.",
+      "prompt": "Translate into English: \"Saya seharusnya bisa membagikan draf awal lebih cepat agar keselarasan tim tercapai sejak awal.\"",
+      "targetSentence": "I could have shared the early draft sooner so we reached alignment from the start.",
+      "options": [
+        "I could have shared the early draft sooner so we reached alignment from the start.",
+        "What matters most is hiding rough drafts until the whole project ends.",
+        "I must share the final draft next month without asking for alignment.",
+        "Despite sharing the draft early, nobody wanted to join the alignment call."
+      ],
+      "correctOption": "I could have shared the early draft sooner so we reached alignment from the start.",
+      "explanation": "\"Seharusnya bisa membagikan\" = \"could have shared\", menunjukkan kepemilikan penuh atas perbaikan."
+    },
+    {
+      "id": "s257-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Thanks for the candid note—let me verify I captured your top two concerns for the next iteration.\"",
+      "targetSentence": "Terima kasih atas masukan yang jujur—izinkan saya memastikan dua kekhawatiran utama Anda sudah tercakup untuk iterasi berikutnya.",
+      "options": [
+        "Masukan Anda terlalu keras sehingga saya tidak akan mengubah iterasi berikutnya.",
+        "Tolong kirim ulang catatan Anda minggu depan setelah proyek ini ditutup.",
+        "Saya sudah menyelesaikan dua iterasi kemarin tanpa perlu konfirmasi lagi.",
+        "Terima kasih atas masukan yang jujur—izinkan saya memastikan dua kekhawatiran utama Anda sudah tercakup untuk iterasi berikutnya."
+      ],
+      "correctOption": "Terima kasih atas masukan yang jujur—izinkan saya memastikan dua kekhawatiran utama Anda sudah tercakup untuk iterasi berikutnya.",
+      "explanation": "Mengonfirmasi ulang poin utama kritik memastikan tidak ada kesalahpahaman saat revisi."
+    },
+    {
+      "id": "s257-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each professional feedback term with its Indonesian meaning.",
+      "targetSentence": "Matched four feedback-response terms.",
+      "pairs": [
+        {
+          "left": "alignment",
+          "right": "keselarasan tujuan"
+        },
+        {
+          "left": "ownership",
+          "right": "rasa tanggung jawab penuh"
+        },
+        {
+          "left": "candid",
+          "right": "jujur dan lugas"
+        },
+        {
+          "left": "blind spot",
+          "right": "titik buta analisis"
+        }
+      ],
+      "explanation": "Core vocabulary for handling tough feedback with poise."
+    },
+    {
+      "id": "s257-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this manager-to-engineer feedback exchange in constructive order.",
+      "targetSentence": "Elena: To be candid, the Q2 architecture brief felt light on migration risks. Tariq: Fair point—I could have spent more time mapping rollback steps in that first draft. Elena: I appreciate the ownership; send me the updated iteration by Wednesday so we stay aligned.",
+      "dialogueLines": [
+        {
+          "speaker": "Elena",
+          "text": "I appreciate the ownership; send me the updated iteration by Wednesday so we stay aligned."
+        },
+        {
+          "speaker": "Elena",
+          "text": "To be candid, the Q2 architecture brief felt light on migration risks."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Fair point—I could have spent more time mapping rollback steps in that first draft."
+        }
+      ],
+      "correctOrder": [
+        "Elena: To be candid, the Q2 architecture brief felt light on migration risks.",
+        "Tariq: Fair point—I could have spent more time mapping rollback steps in that first draft.",
+        "Elena: I appreciate the ownership; send me the updated iteration by Wednesday so we stay aligned."
+      ],
+      "explanation": "Candid critique -> non-defensive ownership -> clear revision deadline."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s257-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 256,
+      "prompt": "[Review from Stage 256] Complete the code review comment: \"We ___ want to add a guard clause for null inputs.\"",
+      "targetSentence": "We might want to add a guard clause for null inputs.",
+      "options": [
+        "must",
+        "were",
+        "might",
+        "did"
+      ],
+      "correctOption": "might",
+      "explanation": "Reviews Stage 256 polite hedging in peer reviews."
+    },
+    {
+      "id": "s257-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 254,
+      "prompt": "[Review from Stage 254] Choose the right connector: \"___ increasing build time slightly, strict typing prevents runtime crashes.\"",
+      "targetSentence": "Despite increasing build time slightly, strict typing prevents runtime crashes.",
+      "options": [
+        "Despite",
+        "Whereas",
+        "Even though",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "Reviews Stage 254 \"Despite + -ing\" for technical trade-offs."
+    }
+  ],
+  "contentStatus": "authored"
+}

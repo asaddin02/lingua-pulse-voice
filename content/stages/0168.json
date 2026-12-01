@@ -1,0 +1,266 @@
+{
+  "stageId": 168,
+  "stageNumber": 168,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Mastering /θ/ and /ð/ TH Sounds",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Voiceless /θ/ (think) vs. voiced /ð/ (though)",
+  "vocabTheme": "Think, through, weather, although",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Voiceless /θ/ vs. Voiced /ð/ Articulation",
+    "grammarSummary": "Place your tongue tip gently between your front teeth for both TH sounds: push only air for voiceless /θ/ (think, three, path) and vibrate your vocal cords for voiced /ð/ (they, weather, although).",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "I think three thoughtful hikers took the northern path.",
+      "Although the weather shifted, they gathered with their brother.",
+      "Breathe smoothly through the rhythm of both phrases."
+    ],
+    "indonesianNote": "Bahasa Indonesia tidak memiliki bunyi /θ/ dan /ð/, sehingga penutur sering menggantinya dengan /t/, /s/, atau /d/. Sentuh ringan ujung lidah di antara gigi depan agar \"think\" tidak terdengar seperti \"sink\" dan \"they\" tidak terdengar seperti \"day\".",
+    "vocab": [
+      {
+        "word": "thoughtful",
+        "pos": "adjective",
+        "ipa": "/ˈθɔːtfəl/",
+        "meaningEn": "Showing careful consideration for other people",
+        "glossId": "penuh perhatian",
+        "example": "She wrote a thoughtful note after our community workshop."
+      },
+      {
+        "word": "although",
+        "pos": "conjunction",
+        "ipa": "/ɔːlˈðoʊ/",
+        "meaningEn": "Even though or in spite of the fact that",
+        "glossId": "meskipun",
+        "example": "Although the weather turned windy, the outdoor market stayed busy."
+      },
+      {
+        "word": "breathe",
+        "pos": "verb",
+        "ipa": "/briːð/",
+        "meaningEn": "To draw air into your lungs and let it out",
+        "glossId": "bernapas",
+        "example": "Pause to breathe calmly before speaking to a large room."
+      },
+      {
+        "word": "thorough",
+        "pos": "adjective",
+        "ipa": "/ˈθɜːroʊ/",
+        "meaningEn": "Complete and careful with every small detail",
+        "glossId": "menyeluruh dan teliti",
+        "example": "The mechanic gave our scooter a thorough inspection before touring."
+      },
+      {
+        "word": "rhythm",
+        "pos": "noun",
+        "ipa": "/ˈrɪðəm/",
+        "meaningEn": "A regular repeated pattern of beats or speech flow",
+        "glossId": "irama",
+        "example": "Practicing short phrases aloud improves your natural English rhythm."
+      },
+      {
+        "word": "weather",
+        "pos": "noun",
+        "ipa": "/ˈwɛðər/",
+        "meaningEn": "The daily conditions of sun, wind, rain, or temperature",
+        "glossId": "cuaca",
+        "example": "Check the coastal weather before booking the morning ferry."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s168-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this voiceless /θ/ sentence without turning TH into /t/ or /s/.",
+      "targetSentence": "I think three thoughtful athletes ran along the north path.",
+      "phoneticTip": "Keep airflow steady across /θ/ in \"think\", \"three\", \"thoughtful\", \"north\", and \"path\".",
+      "explanation": "Chains five voiceless /θ/ words in initial, medial, and final positions."
+    },
+    {
+      "id": "s168-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice voiced /ð/ smoothly without stopping airflow with a hard /d/.",
+      "targetSentence": "Although the weather changed, they gathered with their brother.",
+      "phoneticTip": "Place your fingers on your throat to feel vibration on \"although\", \"weather\", \"they\", and \"brother\".",
+      "explanation": "Builds muscle memory for voiced /ð/ across common function and content words."
+    },
+    {
+      "id": "s168-ex03",
+      "type": "speak_phrase",
+      "prompt": "Alternate between voiceless /θ/ and voiced /ð/ in one breath.",
+      "targetSentence": "Thank you for checking both methods with them before Thursday.",
+      "phoneticTip": "Keep \"thank\", \"both\", and \"Thursday\" voiceless /θ/, while vibrating \"them\".",
+      "explanation": "Switching rapidly between /θ/ and /ð/ reflects real B1 conversational speed."
+    },
+    {
+      "id": "s168-ex04",
+      "type": "speak_phrase",
+      "prompt": "Focus on smooth final voiced /ð/ and relaxed speech rhythm.",
+      "targetSentence": "Breathe slowly and keep a steady rhythm when they read.",
+      "phoneticTip": "Do not cut \"breathe\" short into \"breed\"—let the voiced /ð/ hum briefly.",
+      "explanation": "Final /ð/ lengthens the preceding vowel slightly compared to /θ/."
+    },
+    {
+      "id": "s168-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read this sentence aloud, keeping /θ/ crisp in \"thorough\" and \"through\".",
+      "targetSentence": "We walked through three narrow paths to reach the theater.",
+      "phoneticTip": "Round your lips right after /θ/ for the /θr/ cluster in \"through\" and \"three\".",
+      "explanation": "The /θr/ cluster is a classic B1 fluency milestone."
+    },
+    {
+      "id": "s168-ex06",
+      "type": "speak_phrase",
+      "prompt": "Contrast /θ/ and /s/ clearly inside one everyday sentence.",
+      "targetSentence": "I think the kitchen sink needs a thorough scrub today.",
+      "phoneticTip": "Extend your tongue slightly for \"think\", then pull it back behind the teeth for \"sink\".",
+      "explanation": "Direct side-by-side contrast sharpens tongue placement."
+    },
+    {
+      "id": "s168-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /s/).",
+      "targetSentence": "think",
+      "options": [
+        "think",
+        "sink"
+      ],
+      "correctOption": "think",
+      "minimalPair": {
+        "targetWord": "think",
+        "contrastWord": "sink",
+        "targetIpa": "/θɪŋk/",
+        "contrastIpa": "/sɪŋk/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Listen for the soft, airy interdental friction of /θ/ rather than sharp /s/.",
+      "explanation": "\"Think\" starts with voiceless /θ/, while \"sink\" starts with alveolar /s/."
+    },
+    {
+      "id": "s168-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ð/ vs /d/).",
+      "targetSentence": "they",
+      "options": [
+        "day",
+        "they"
+      ],
+      "correctOption": "they",
+      "minimalPair": {
+        "targetWord": "they",
+        "contrastWord": "day",
+        "targetIpa": "/ðeɪ/",
+        "contrastIpa": "/deɪ/",
+        "phonemeContrast": "/ð/ vs /d, z/"
+      },
+      "phoneticTip": "Notice the continuous buzzing airflow of /ð/ versus the clean stop burst of /d/.",
+      "explanation": "\"They\" begins with voiced /ð/, contrasting with the hard stop /d/ in \"day\"."
+    },
+    {
+      "id": "s168-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence with both TH sounds.",
+      "targetSentence": "They think the northern weather will clear by Thursday.",
+      "hint": "Watch the spelling of \"northern\" and \"Thursday\".",
+      "explanation": "Trains auditory recognition of /ð/ and /θ/ at natural pace."
+    },
+    {
+      "id": "s168-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the pronunciation reminder.",
+      "targetSentence": "Follow the forest path and breathe through the steep climb.",
+      "hint": "Listen for \"path\" (/θ/) and \"breathe\" (/ð/).",
+      "explanation": "Distinguishes final /θ/ in \"path\" from final /ð/ in \"breathe\"."
+    },
+    {
+      "id": "s168-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this pronunciation coaching dialogue into natural order.",
+      "targetSentence": "Coach: Try saying think and sink back to back. Maya: I think I finally feel my tongue touching my teeth! Coach: Much clearer—keep that same light breath on three.",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Much clearer—keep that same light breath on three."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try saying think and sink back to back."
+        },
+        {
+          "speaker": "Maya",
+          "text": "I think I finally feel my tongue touching my teeth!"
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try saying think and sink back to back.",
+        "Maya: I think I finally feel my tongue touching my teeth!",
+        "Coach: Much clearer—keep that same light breath on three."
+      ],
+      "explanation": "Drill cue -> learner feedback -> targeted reinforcement."
+    },
+    {
+      "id": "s168-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick conversation about weekend weather plans.",
+      "targetSentence": "Nadia: Do they think the weather will hold this Thursday? Leo: Although the morning looks cloudy, the afternoon should stay dry. Nadia: Great, then we can hike the southern path together.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "Great, then we can hike the southern path together."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Although the morning looks cloudy, the afternoon should stay dry."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Do they think the weather will hold this Thursday?"
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Do they think the weather will hold this Thursday?",
+        "Leo: Although the morning looks cloudy, the afternoon should stay dry.",
+        "Nadia: Great, then we can hike the southern path together."
+      ],
+      "explanation": "Weather question -> forecast reply -> hiking plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s168-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 167,
+      "prompt": "[Review from Stage 167] Choose the polite softener: \"___ your point, but we need more data first.\"",
+      "targetSentence": "I see your point, but we need more data first.",
+      "options": [
+        "I stop",
+        "I see",
+        "I push",
+        "I break"
+      ],
+      "correctOption": "I see",
+      "explanation": "Reviews Stage 167 diplomatic disagreement openers."
+    },
+    {
+      "id": "s168-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 163,
+      "prompt": "[Review from Stage 163] Which regular past verb adds an extra /ɪd/ syllable?",
+      "targetSentence": "She waited ten minutes outside the studio.",
+      "options": [
+        "fixed",
+        "worked",
+        "asked",
+        "waited"
+      ],
+      "correctOption": "waited",
+      "explanation": "Reviews Stage 163: verbs ending in /t/ or /d/ add an extra /ɪd/ syllable."
+    }
+  ],
+  "contentStatus": "authored"
+}

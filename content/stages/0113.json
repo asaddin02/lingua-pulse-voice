@@ -1,0 +1,266 @@
+{
+  "stageId": 113,
+  "stageNumber": 113,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Clear Consonant Clusters in Health Words",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Pronouncing st-, tr-, pr-, -sk clusters",
+  "vocabTheme": "Prescription, stress, stretch, stomach",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Pronouncing st-, tr-, pr-, -sk clusters",
+    "grammarSummary": "In English health words, glide smoothly through initial clusters like st- (stomach), str- (stretch, stress), pr- (prescription), and final -sk (desk, mask) without adding an extra vowel between consonants.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Stretch your stiff back carefully after sitting at a desk all day.",
+      "Pick up your printed prescription before closing time.",
+      "Deep breathing lowers daily stress and relaxes your stomach."
+    ],
+    "indonesianNote": "Hindari menyisipkan vokal tambahan di depan atau di tengah gugus konsonan (mis. ucapkan \"stress\" langsung /strɛs/, bukan \"es-te-res\", dan \"prescription\" langsung /prɪˈskrɪpʃən/).",
+    "vocab": [
+      {
+        "word": "prescription",
+        "pos": "noun",
+        "ipa": "/prɪˈskrɪpʃən/",
+        "meaningEn": "A doctor's written order for specific medicine",
+        "glossId": "resep dokter",
+        "example": "Bring this signed prescription to the corner pharmacy."
+      },
+      {
+        "word": "stress",
+        "pos": "noun",
+        "ipa": "/strɛs/",
+        "meaningEn": "Mental worry or tension from work or life",
+        "glossId": "tekanan pikiran",
+        "example": "Evening walks help me reduce work stress."
+      },
+      {
+        "word": "stretch",
+        "pos": "verb",
+        "ipa": "/strɛtʃ/",
+        "meaningEn": "To lengthen your muscles gently before or after exercise",
+        "glossId": "meregangkan otot",
+        "example": "Stretch your shoulders every hour at work."
+      },
+      {
+        "word": "stomach",
+        "pos": "noun",
+        "ipa": "/ˈstʌmək/",
+        "meaningEn": "The organ inside your belly that digests food",
+        "glossId": "perut atau lambung",
+        "example": "Take these pills after food to protect your stomach."
+      },
+      {
+        "word": "treatment",
+        "pos": "noun",
+        "ipa": "/ˈtriːtmənt/",
+        "meaningEn": "Medical care given to heal an illness or injury",
+        "glossId": "pengobatan",
+        "example": "Early treatment helped her ankle recover quickly."
+      },
+      {
+        "word": "mask",
+        "pos": "noun",
+        "ipa": "/mæsk/",
+        "meaningEn": "A protective covering worn over your nose and mouth",
+        "glossId": "masker pelindung",
+        "example": "Wear a clean mask inside the waiting room."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s113-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this cluster drill without adding any vowel before \"st-\" or \"str-\".",
+      "targetSentence": "Stretch your back slowly after sitting in a stiff seat all day.",
+      "phoneticTip": "Glide straight from /s/ to /t/ and /r/ in \"stretch\"; keep \"seat\" long (/siːt/).",
+      "explanation": "Smooth initial clusters make health advice sound fluent and clear."
+    },
+    {
+      "id": "s113-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice crisp \"str-\" and \"st-\" sounds in this calm reminder.",
+      "targetSentence": "High stress can upset your stomach and ruin your sleep rhythm.",
+      "phoneticTip": "Pronounce \"stomach\" with final /k/ (/ˈstʌmək/), never /tʃ/.",
+      "explanation": "Clear /st/ and /str/ clusters prevent hesitation in clinic conversations."
+    },
+    {
+      "id": "s113-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this pharmacy sentence aloud with clean \"pr-\" and \"-sk\" endings.",
+      "targetSentence": "Ask at the front desk right away for your printed prescription.",
+      "phoneticTip": "Finish both /s/ and /k/ clearly in \"ask\" and \"desk\" without dropping /k/.",
+      "explanation": "Pronouncing final -sk clusters keeps your speech crisp and intelligible."
+    },
+    {
+      "id": "s113-ex04",
+      "type": "speak_phrase",
+      "prompt": "Shadow this \"tr-\" cluster sentence with steady syllable timing.",
+      "targetSentence": "Try three short breathing breaks during a busy workday.",
+      "phoneticTip": "Keep /θ/ in \"three\" distinct from /tr/ in \"try\".",
+      "explanation": "Separating \"try\" and \"three\" sharpens tongue-tip control."
+    },
+    {
+      "id": "s113-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice \"pr-\" and \"-sk\" in this clinic safety instruction.",
+      "targetSentence": "Please pack a spare mask before visiting the treatment room.",
+      "phoneticTip": "Release /p/ with a clear puff in \"pack\" and finish the /sk/ in \"mask\".",
+      "explanation": "Clear /p/ aspiration and final -sk make health instructions easy to catch."
+    },
+    {
+      "id": "s113-ex06",
+      "type": "speak_phrase",
+      "prompt": "Say this recovery sentence aloud with clear consonant clusters.",
+      "targetSentence": "Proper rest and a full glass of water help your voice sound strong.",
+      "phoneticTip": "Keep \"pr-\" in \"proper\" and \"str-\" in \"strong\" tight without extra syllables.",
+      "explanation": "Tight consonant clusters improve natural speaking flow."
+    },
+    {
+      "id": "s113-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "tree",
+        "three"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Listen for soft friction between the teeth in \"three\" instead of a /t/ burst.",
+      "explanation": "\"Three\" begins with /θr/, contrasting with the /tr/ cluster in \"tree\"."
+    },
+    {
+      "id": "s113-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "wash",
+      "options": [
+        "wash",
+        "watch"
+      ],
+      "correctOption": "wash",
+      "minimalPair": {
+        "targetWord": "wash",
+        "contrastWord": "watch",
+        "targetIpa": "/wɒʃ/",
+        "contrastIpa": "/wɒtʃ/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "\"Wash\" ends in smooth airflow /ʃ/ without the sharp /t/ stop in \"watch\".",
+      "explanation": "Distinguishing /ʃ/ and /tʃ/ keeps hygiene phrases like \"wash your hands\" clear."
+    },
+    {
+      "id": "s113-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact clinic instruction.",
+      "targetSentence": "Show your prescription at the desk and wait three minutes.",
+      "hint": "Spell \"prescription\" and \"desk\" carefully.",
+      "explanation": "Recognizing cluster words quickly helps at clinic reception."
+    },
+    {
+      "id": "s113-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact wellness tip.",
+      "targetSentence": "Stand up and stretch your legs to lower daily stress.",
+      "hint": "Listen for \"stretch\" and \"stress\".",
+      "explanation": "Both \"stretch\" and \"stress\" start with the crisp /str/ cluster."
+    },
+    {
+      "id": "s113-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this clinic waiting room conversation.",
+      "targetSentence": "Nurse: Please wear a fresh mask during your treatment today. Patient: Sure, should I also hand my prescription to the front desk? Nurse: Yes, leave it right there and take a seat.",
+      "dialogueLines": [
+        {
+          "speaker": "Nurse",
+          "text": "Yes, leave it right there and take a seat."
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Please wear a fresh mask during your treatment today."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Sure, should I also hand my prescription to the front desk?"
+        }
+      ],
+      "correctOrder": [
+        "Nurse: Please wear a fresh mask during your treatment today.",
+        "Patient: Sure, should I also hand my prescription to the front desk?",
+        "Nurse: Yes, leave it right there and take a seat."
+      ],
+      "explanation": "Clinic safety request -> prescription question -> seating direction."
+    },
+    {
+      "id": "s113-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick chat about managing neck tension.",
+      "targetSentence": "Colleague: My shoulders feel tight from sitting at my desk all day. Friend: Try a slow stretch every hour to release that stress. Colleague: Good idea, my back already feels better when I stand.",
+      "dialogueLines": [
+        {
+          "speaker": "Friend",
+          "text": "Try a slow stretch every hour to release that stress."
+        },
+        {
+          "speaker": "Colleague",
+          "text": "Good idea, my back already feels better when I stand."
+        },
+        {
+          "speaker": "Colleague",
+          "text": "My shoulders feel tight from sitting at my desk all day."
+        }
+      ],
+      "correctOrder": [
+        "Colleague: My shoulders feel tight from sitting at my desk all day.",
+        "Friend: Try a slow stretch every hour to release that stress.",
+        "Colleague: Good idea, my back already feels better when I stand."
+      ],
+      "explanation": "Describe discomfort -> suggest stretch -> agree with the tip."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s113-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 112,
+      "prompt": "[Review from Stage 112] Complete: \"You ___ drive after taking sleepy cough syrup.\"",
+      "targetSentence": "You shouldn't drive after taking sleepy cough syrup.",
+      "options": [
+        "should",
+        "shouldn't",
+        "must",
+        "have to"
+      ],
+      "correctOption": "shouldn't",
+      "explanation": "Reviews pharmacy safety warnings with \"shouldn't\"."
+    },
+    {
+      "id": "s113-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 111,
+      "prompt": "[Review from Stage 111] Complete: \"He has had a stomach ache ___ two days.\"",
+      "targetSentence": "He has had a stomach ache for two days.",
+      "options": [
+        "for",
+        "in",
+        "since",
+        "at"
+      ],
+      "correctOption": "for",
+      "explanation": "Use \"for\" before a duration like \"two days\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,322 @@
+{
+  "stageId": 457,
+  "stageNumber": 457,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Using Metaphor & Analogy to Clarify",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Concrete anchors for abstract concepts",
+  "vocabTheme": "Explainers, science, design",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Concrete anchors for abstract concepts",
+    "grammarSummary": "Master explainers anchor abstract science or design principles in concrete everyday analogies, then immediately mark where the metaphor stops—using C2 concessions (\"albeit\", \"Notwithstanding\", \"not entirely convinced\") to keep explanations intellectually honest.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Think of encryption keys as tamper-evident wax seals, albeit ones forged from prime-number math.",
+      "Notwithstanding the elegance of that plumbing analogy, I am not entirely convinced it explains quantum tunneling accurately.",
+      "Try as science communicators might to avoid metaphor, concrete anchors remain how human memory grasps invisible systems."
+    ],
+    "indonesianNote": "Analogi dan metafora yang kuat menjembatani konsep abstrak (seperti kriptografi atau arsitektur sistem) dengan benda nyata yang akrab. Namun pada level C2, Anda juga perlu menandai batas analogi tersebut dengan halus (misalnya memakai \"albeit\" atau \"hardly\") agar penjelasan tetap akurat secara ilmiah.",
+    "vocab": [
+      {
+        "word": "analogy",
+        "pos": "noun",
+        "ipa": "/əˈnælədʒi/",
+        "meaningEn": "A structural comparison clarifying an unfamiliar idea through a familiar one",
+        "glossId": "analogi pembanding",
+        "example": "Comparing network bandwidth to highway lanes gives newcomers instant intuition."
+      },
+      {
+        "word": "concrete",
+        "pos": "adjective",
+        "ipa": "/ˈkɑːŋkriːt/",
+        "meaningEn": "Tangible, specific, and immediately imaginable through the senses",
+        "glossId": "nyata dan terbayang",
+        "example": "Every abstract design principle lands faster when paired with one concrete example."
+      },
+      {
+        "word": "illuminate",
+        "pos": "verb",
+        "ipa": "/ɪˈluːmɪneɪt/",
+        "meaningEn": "To make a complex or obscure mechanism suddenly clear to understand",
+        "glossId": "menerangi pemahaman",
+        "example": "Her origami metaphor illuminated protein folding for an audience of non-biologists."
+      },
+      {
+        "word": "stretch",
+        "pos": "verb",
+        "ipa": "/strɛtʃ/",
+        "meaningEn": "To push a comparison past the point where it remains accurate",
+        "glossId": "memaksakan melampaui batas",
+        "example": "Even the sharpest metaphor breaks down once you stretch it too far."
+      },
+      {
+        "word": "scaffolding",
+        "pos": "noun",
+        "ipa": "/ˈskæfəldɪŋ/",
+        "meaningEn": "A temporary conceptual support that helps learners climb toward rigor",
+        "glossId": "kerangka penopang belajar",
+        "example": "Good analogies act as mental scaffolding until technical precision takes over."
+      },
+      {
+        "word": "distort",
+        "pos": "verb",
+        "ipa": "/dɪˈstɔːrt/",
+        "meaningEn": "To twist or misrepresent an underlying mechanism through oversimplification",
+        "glossId": "membelokkan makna",
+        "example": "A sloppy analogy can distort how students think about electrical current."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s457-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to qualify a scientific metaphor with \"albeit\".",
+      "targetSentence": "A browser cache acts like a workbench, albeit one that clears overnight.",
+      "wordTiles": [
+        "a",
+        "browser",
+        "cache",
+        "acts",
+        "like",
+        "a",
+        "workbench",
+        "albeit",
+        "one",
+        "that",
+        "clears",
+        "overnight",
+        "though",
+        "unless"
+      ],
+      "hint": "Anchor the concept with \"acts like a workbench\", then qualify with \"albeit\".",
+      "explanation": "Pairs a concrete physical anchor with a crisp boundary condition."
+    },
+    {
+      "id": "s457-ex02",
+      "type": "word_bank",
+      "prompt": "Build a C2 caution about overextended analogies.",
+      "targetSentence": "Notwithstanding its charm, a stretched metaphor hardly illuminates quantum behavior.",
+      "wordTiles": [
+        "notwithstanding",
+        "its",
+        "charm",
+        "a",
+        "stretched",
+        "metaphor",
+        "hardly",
+        "illuminates",
+        "quantum",
+        "behavior",
+        "despite",
+        "barely"
+      ],
+      "hint": "Start with \"Notwithstanding its charm\".",
+      "explanation": "Balances appreciation for clarity with scientific rigor via \"hardly\"."
+    },
+    {
+      "id": "s457-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express measured doubt about a technical comparison.",
+      "targetSentence": "I am not entirely convinced comparing human memory to hard drives pans out.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "comparing",
+        "human",
+        "memory",
+        "to",
+        "hard",
+        "drives",
+        "pans",
+        "out",
+        "fully",
+        "turns"
+      ],
+      "hint": "Use \"not entirely convinced\" and finish with \"pans out\".",
+      "explanation": "Challenges a popular yet misleading computer metaphor with polite C2 understatement."
+    },
+    {
+      "id": "s457-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the explainer principle: \"___ as purists might to ban analogies, novices still need concrete scaffolding first.\"",
+      "targetSentence": "Try as purists might to ban analogies, novices still need concrete scaffolding first.",
+      "options": [
+        "Trying",
+        "Tried",
+        "Try",
+        "Tries"
+      ],
+      "correctOption": "Try",
+      "explanation": "Uses the inverted concessive opener \"Try as [subject] might\"."
+    },
+    {
+      "id": "s457-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the design critique: \"___ it to say, comparing typography hierarchy to city signage clicked with the client instantly.\"",
+      "targetSentence": "Suffice it to say, comparing typography hierarchy to city signage clicked with the client instantly.",
+      "options": [
+        "Support",
+        "Supply",
+        "Sufficient",
+        "Suffice"
+      ],
+      "correctOption": "Suffice",
+      "explanation": "Succinct C2 summary highlighting an effective real-world analogy."
+    },
+    {
+      "id": "s457-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mixed metaphor and broken concession.",
+      "flawedSentence": "Be that as it is, cutting corner on conceptual scaffolding will distort the bridge we sail.",
+      "targetSentence": "Be that as it may, cutting corners on conceptual scaffolding can distort how learners grasp the mechanism.",
+      "options": [
+        "Be that as it may, cutting corners on conceptual scaffolding can distort how learners grasp the mechanism.",
+        "Be that as it might, cutting corners on conceptual scaffolding are distorting learners.",
+        "Being that as it may, cutting corner on conceptual scaffolding distorts the mechanism.",
+        "Be that as it is, cutting corners on conceptual scaffolding will sail the bridge."
+      ],
+      "correctOption": "Be that as it may, cutting corners on conceptual scaffolding can distort how learners grasp the mechanism.",
+      "explanation": "Fixes both the idiom (\"Be that as it may\", \"cutting corners\") and eliminates the clashing mixed metaphor (\"sail a bridge\")."
+    },
+    {
+      "id": "s457-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact science-communication tip.",
+      "targetSentence": "Be that as it may, every vivid analogy eventually reaches a boundary you must name.",
+      "hint": "Listen for \"vivid analogy\" and \"boundary\".",
+      "explanation": "Encapsulates disciplined C2 explanation craft."
+    },
+    {
+      "id": "s457-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concrete design explanation aloud with warm clarity.",
+      "targetSentence": "Suffice it to say, good visual hierarchy works like street lighting—guiding your eye before you notice it.",
+      "phoneticTip": "Pause lightly at the dash and keep \"guiding your eye\" smooth and conversational.",
+      "explanation": "Models effortless spoken metaphor with clean rhythmic contrast."
+    },
+    {
+      "id": "s457-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari kesederhanaannya, analogi yang nyata dan terbayang itu langsung menerangi pemahaman audiens awam.",
+      "prompt": "Translate into C2 English: \"Terlepas dari kesederhanaannya, analogi yang nyata dan terbayang itu langsung menerangi pemahaman audiens awam.\"",
+      "targetSentence": "Notwithstanding its simplicity, that concrete analogy immediately illuminated the topic for lay audiences.",
+      "options": [
+        "Notwithstanding its confusion, lay audiences refused to hear any concrete analogy.",
+        "Although it lacked simplicity, the analogy distorted every concept for lay audiences.",
+        "Notwithstanding its simplicity, that concrete analogy immediately illuminated the topic for lay audiences.",
+        "Because it was overly complex, that analogy confused lay audiences immediately."
+      ],
+      "correctOption": "Notwithstanding its simplicity, that concrete analogy immediately illuminated the topic for lay audiences.",
+      "explanation": "Renders \"menerangi pemahaman\" cleanly as \"illuminated\"."
+    },
+    {
+      "id": "s457-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Pushing a tidy analogy too far can quietly distort the underlying physics.\"",
+      "targetSentence": "Memaksakan analogi yang tampak rapi terlalu jauh dapat diam-diam membelokkan makna fisika yang mendasarinya.",
+      "options": [
+        "Semakin jauh sebuah analogi dipaksakan, semakin akurat penjelasan ilmiah yang dihasilkannya.",
+        "Analogi yang rapi selalu mampu menggantikan seluruh persamaan fisika secara sempurna.",
+        "Fisika dasar tidak pernah dapat dijelaskan kepada siapa pun tanpa membelokkan seluruh maknanya.",
+        "Memaksakan analogi yang tampak rapi terlalu jauh dapat diam-diam membelokkan makna fisika yang mendasarinya."
+      ],
+      "correctOption": "Memaksakan analogi yang tampak rapi terlalu jauh dapat diam-diam membelokkan makna fisika yang mendasarinya.",
+      "explanation": "\"Quietly distort\" diterjemahkan secara akurat menjadi \"diam-diam membelokkan makna\"."
+    },
+    {
+      "id": "s457-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each explainer-craft term with its Indonesian equivalent.",
+      "targetSentence": "Matched four C2 metaphor and analogy terms.",
+      "pairs": [
+        {
+          "left": "analogy",
+          "right": "analogi pembanding"
+        },
+        {
+          "left": "illuminate",
+          "right": "menerangi pemahaman"
+        },
+        {
+          "left": "scaffolding",
+          "right": "kerangka penopang belajar"
+        },
+        {
+          "left": "distort",
+          "right": "membelokkan makna"
+        }
+      ],
+      "explanation": "Core vocabulary for explaining complex science and design ideas clearly."
+    },
+    {
+      "id": "s457-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this science explainer brainstorm into natural order.",
+      "targetSentence": "Dr. Patel: How do we explain cryptographic provenance to non-engineers without drowning them in jargon? Lani: What if we compare it to a tamper-evident passport stamp that breaks visibly whenever altered? Dr. Patel: That illuminates the trust model immediately—just add a line noting where the analogy stops.",
+      "dialogueLines": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "That illuminates the trust model immediately—just add a line noting where the analogy stops."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "How do we explain cryptographic provenance to non-engineers without drowning them in jargon?"
+        },
+        {
+          "speaker": "Lani",
+          "text": "What if we compare it to a tamper-evident passport stamp that breaks visibly whenever altered?"
+        }
+      ],
+      "correctOrder": [
+        "Dr. Patel: How do we explain cryptographic provenance to non-engineers without drowning them in jargon?",
+        "Lani: What if we compare it to a tamper-evident passport stamp that breaks visibly whenever altered?",
+        "Dr. Patel: That illuminates the trust model immediately—just add a line noting where the analogy stops."
+      ],
+      "explanation": "Communication challenge -> concrete anchor -> precision boundary check."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s457-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 456,
+      "prompt": "[Review from Stage 456] Complete the scripting verb: \"Good podcast hosts ___ every major topic pivot.\"",
+      "targetSentence": "Good podcast hosts signpost every major topic pivot.",
+      "options": [
+        "concede",
+        "signpost",
+        "bookend",
+        "trudge"
+      ],
+      "correctOption": "signpost",
+      "explanation": "Reviews Stage 456 audio-scripting verb \"signpost\"."
+    },
+    {
+      "id": "s457-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 290,
+      "prompt": "[Review from Stage 290] Complete the B2 proposal line: \"___ we finalize the scope by Friday, delivery stays on schedule.\"",
+      "targetSentence": "Provided we finalize the scope by Friday, delivery stays on schedule.",
+      "options": [
+        "Provided",
+        "Notwithstanding",
+        "Despite",
+        "Albeit"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews Unit 4/5 conditional framing."
+    }
+  ],
+  "contentStatus": "authored"
+}

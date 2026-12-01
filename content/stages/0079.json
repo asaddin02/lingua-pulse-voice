@@ -1,0 +1,315 @@
+{
+  "stageId": 79,
+  "stageNumber": 79,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Preparing Your 1-Minute Self Intro",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Putting name, job, hobbies & goals together",
+  "vocabTheme": "Personal bio & friendly sign-off",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Putting name, job, hobbies & goals together",
+    "grammarSummary": "Build a smooth 1-minute self-introduction by connecting your name, hometown, job, hobbies, and goals with \"and\", \"but\", \"because\", and \"so\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Hi, I am Dina from Surabaya, and I work as a designer.",
+      "In my free time I enjoy cooking and cycling with friends.",
+      "I am studying English because I want to travel and work abroad."
+    ],
+    "indonesianNote": "Susun perkenalan diri 1 menit dalam urutan yang mudah diingat: (1) nama & asal, (2) pekerjaan/studi, (3) hobi, (4) tujuan belajar bahasa Inggris, lalu tutup dengan kalimat ramah seperti \"Nice to meet you!\".",
+    "vocab": [
+      {
+        "word": "introduce",
+        "pos": "verb",
+        "ipa": "/ˌɪntrəˈduːs/",
+        "meaningEn": "To tell someone your name and basic background",
+        "glossId": "memperkenalkan",
+        "example": "Let me introduce myself before we begin class."
+      },
+      {
+        "word": "hobby",
+        "pos": "noun",
+        "ipa": "/ˈhɑːbi/",
+        "meaningEn": "An activity you enjoy doing in your spare time",
+        "glossId": "hobi",
+        "example": "My favorite weekend hobby is baking banana bread."
+      },
+      {
+        "word": "goal",
+        "pos": "noun",
+        "ipa": "/ɡoʊl/",
+        "meaningEn": "Something important you hope to achieve soon",
+        "glossId": "tujuan",
+        "example": "My main goal is speaking English comfortably at work."
+      },
+      {
+        "word": "background",
+        "pos": "noun",
+        "ipa": "/ˈbækɡraʊnd/",
+        "meaningEn": "Your past education, hometown, and work experience",
+        "glossId": "latar belakang",
+        "example": "She shared a short summary of her design background."
+      },
+      {
+        "word": "abroad",
+        "pos": "adverb",
+        "ipa": "/əˈbrɔːd/",
+        "meaningEn": "In or to a foreign country outside your homeland",
+        "glossId": "di luar negeri",
+        "example": "He hopes to study abroad next year."
+      },
+      {
+        "word": "pleased",
+        "pos": "adjective",
+        "ipa": "/pliːzd/",
+        "meaningEn": "Happy and polite when meeting someone new",
+        "glossId": "senang",
+        "example": "I am very pleased to meet everyone today."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s79-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open your self-introduction smoothly.",
+      "targetSentence": "Hi, I am Reza and I live in Surabaya.",
+      "wordTiles": [
+        "hi",
+        "i",
+        "am",
+        "reza",
+        "and",
+        "i",
+        "live",
+        "in",
+        "surabaya",
+        "but",
+        "is"
+      ],
+      "hint": "Join your name and city with \"and\".",
+      "explanation": "A friendly greeting + name + city makes a strong opening line."
+    },
+    {
+      "id": "s79-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence linking your job and your hobby.",
+      "targetSentence": "I work in sales, and I love photography.",
+      "wordTiles": [
+        "i",
+        "work",
+        "in",
+        "sales",
+        "and",
+        "i",
+        "love",
+        "photography",
+        "works",
+        "because"
+      ],
+      "hint": "Connect the two clauses with \"and\".",
+      "explanation": "Keep both clauses in simple present when sharing job and hobby."
+    },
+    {
+      "id": "s79-ex03",
+      "type": "word_bank",
+      "prompt": "Put this English-learning goal into the right order.",
+      "targetSentence": "I practice daily because I want to travel abroad.",
+      "wordTiles": [
+        "i",
+        "practice",
+        "daily",
+        "because",
+        "i",
+        "want",
+        "to",
+        "travel",
+        "abroad",
+        "but",
+        "wants"
+      ],
+      "hint": "Use \"because\" to explain why you practice.",
+      "explanation": "\"Because\" links your current habit to your future goal."
+    },
+    {
+      "id": "s79-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the bio line: \"My work is busy, ___ I always find time for reading.\"",
+      "targetSentence": "My work is busy, but I always find time for reading.",
+      "options": [
+        "but",
+        "because",
+        "or",
+        "so"
+      ],
+      "correctOption": "but",
+      "explanation": "Use \"but\" to contrast a busy job with making time for a hobby."
+    },
+    {
+      "id": "s79-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the goal: \"My goal is fluency, ___ I speak English with friends.\"",
+      "targetSentence": "My goal is fluency, so I speak English with friends.",
+      "options": [
+        "or",
+        "so",
+        "but",
+        "because"
+      ],
+      "correctOption": "so",
+      "explanation": "\"So\" connects your goal to the action you take to reach it."
+    },
+    {
+      "id": "s79-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the self-introduction sentence with clean grammar.",
+      "flawedSentence": "I enjoy swimming and cook, because it is fun.",
+      "targetSentence": "I enjoy swimming and cooking because it is fun.",
+      "options": [
+        "I enjoying swimming and cooking because it is fun.",
+        "I enjoy to swim and cooking because it is fun.",
+        "I enjoy swimming and cooking because it is fun.",
+        "I enjoy swimming and cook, because it is fun."
+      ],
+      "correctOption": "I enjoy swimming and cooking because it is fun.",
+      "explanation": "After \"enjoy\", keep both hobbies in -ing form (\"swimming and cooking\")."
+    },
+    {
+      "id": "s79-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact introduction line.",
+      "targetSentence": "I am a student, and my main hobby is drawing.",
+      "hint": "Listen for \"main hobby\" and \"drawing\".",
+      "explanation": "Clear, natural A1+ sentence for a short personal bio."
+    },
+    {
+      "id": "s79-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this friendly sign-off aloud with a warm smile.",
+      "targetSentence": "Thank you for listening, and I am pleased to meet you!",
+      "phoneticTip": "Stress \"Thank you\", \"pleased\", and \"meet\" with warm falling pitch.",
+      "explanation": "A polite sign-off gives your 1-minute intro a polished finish."
+    },
+    {
+      "id": "s79-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya belajar bahasa Inggris karena saya ingin bekerja di luar negeri.",
+      "prompt": "Translate into English: \"Saya belajar bahasa Inggris karena saya ingin bekerja di luar negeri.\"",
+      "targetSentence": "I study English because I want to work abroad.",
+      "options": [
+        "We met our new manager at the airport yesterday.",
+        "She wants to buy a house in my hometown.",
+        "I teach English, but I never travel abroad.",
+        "I study English because I want to work abroad."
+      ],
+      "correctOption": "I study English because I want to work abroad.",
+      "explanation": "\"Karena saya ingin bekerja di luar negeri\" = because I want to work abroad."
+    },
+    {
+      "id": "s79-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Let me introduce myself briefly before we start.\"",
+      "targetSentence": "Izinkan saya memperkenalkan diri secara singkat sebelum kita mulai.",
+      "options": [
+        "Izinkan saya memperkenalkan diri secara singkat sebelum kita mulai.",
+        "Hobi favorit saya adalah bermain gitar di rumah.",
+        "Saya sangat senang bisa tinggal di kota baru ini.",
+        "Tolong ulangi nama lengkapmu sebelum kelas selesai."
+      ],
+      "correctOption": "Izinkan saya memperkenalkan diri secara singkat sebelum kita mulai.",
+      "explanation": "\"Introduce myself briefly\" = memperkenalkan diri secara singkat."
+    },
+    {
+      "id": "s79-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each self-intro word with its Indonesian meaning.",
+      "targetSentence": "Matched four self-introduction words.",
+      "pairs": [
+        {
+          "left": "introduce",
+          "right": "memperkenalkan"
+        },
+        {
+          "left": "hobby",
+          "right": "hobi"
+        },
+        {
+          "left": "goal",
+          "right": "tujuan"
+        },
+        {
+          "left": "abroad",
+          "right": "di luar negeri"
+        }
+      ],
+      "explanation": "Key vocabulary for a confident 1-minute introduction."
+    },
+    {
+      "id": "s79-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this three-part self-introduction into natural order.",
+      "targetSentence": "Arif: Hi everyone, I am Arif from Bandung. Arif: I work as an engineer, and I love cycling. Arif: Thanks for listening, and nice to meet you all!",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "Thanks for listening, and nice to meet you all!"
+        },
+        {
+          "speaker": "Arif",
+          "text": "Hi everyone, I am Arif from Bandung."
+        },
+        {
+          "speaker": "Arif",
+          "text": "I work as an engineer, and I love cycling."
+        }
+      ],
+      "correctOrder": [
+        "Arif: Hi everyone, I am Arif from Bandung.",
+        "Arif: I work as an engineer, and I love cycling.",
+        "Arif: Thanks for listening, and nice to meet you all!"
+      ],
+      "explanation": "Name & hometown -> job & hobby -> friendly sign-off."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s79-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 78,
+      "prompt": "[Review from Stage 78] Complete: \"Sorry, could you ___ that last word, please?\"",
+      "targetSentence": "Sorry, could you repeat that last word, please?",
+      "options": [
+        "repeating",
+        "repeated",
+        "repeat",
+        "repeats"
+      ],
+      "correctOption": "repeat",
+      "explanation": "Reviews Stage 78 \"could you + base verb\"."
+    },
+    {
+      "id": "s79-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 72,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia ingin menjadi desainer web.",
+      "prompt": "[Review from Stage 72] Translate: \"Dia ingin menjadi desainer web.\"",
+      "targetSentence": "She wants to become a web designer.",
+      "options": [
+        "She is becoming web designer yesterday.",
+        "She wants to become a web designer.",
+        "She want to become a web designer.",
+        "Her wants to become a web designer."
+      ],
+      "correctOption": "She wants to become a web designer.",
+      "explanation": "Reviews Stage 72 \"wants to + base verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

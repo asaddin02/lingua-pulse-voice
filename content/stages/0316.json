@@ -1,0 +1,318 @@
+{
+  "stageId": 316,
+  "stageNumber": 316,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Reporting Complex Multi-Party Discussions",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Distancing & summarizing viewpoints",
+  "vocabTheme": "Consensus, dissent, compromise",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Distancing & summarizing viewpoints",
+    "grammarSummary": "When recapping heated or multi-team meetings, use neutral reporting verbs, cleft focus, and concessive clauses to represent every perspective fairly without taking sides prematurely.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite raising valid privacy concerns, legal agreed to pilot the analytics export with anonymized IDs.",
+      "What stood out most was how strongly both design and support favored a simpler onboarding flow.",
+      "Finance might have underestimated the migration savings, while engineering flagged short-term staffing risks."
+    ],
+    "indonesianNote": "Saat merangkum rapat lintas tim, gunakan kata kerja pelaporan netral (raised, cautioned, noted, concurred) dan pola \"Despite + -ing\" agar perbedaan pendapat terdengar objektif dan profesional, bukan personal.",
+    "vocab": [
+      {
+        "word": "consensus",
+        "pos": "noun",
+        "ipa": "/kənˈsɛnsəs/",
+        "meaningEn": "General agreement reached among all members of a group",
+        "glossId": "kesepakatan bersama",
+        "example": "After two workshops, the committee reached consensus on the pricing tiers."
+      },
+      {
+        "word": "dissent",
+        "pos": "noun",
+        "ipa": "/dɪˈsɛnt/",
+        "meaningEn": "Strong disagreement with an official or majority view",
+        "glossId": "perbedaan pendapat",
+        "example": "Healthy dissent during architecture reviews often prevents costly outages."
+      },
+      {
+        "word": "compromise",
+        "pos": "noun",
+        "ipa": "/ˈkɑːmprəmaɪz/",
+        "meaningEn": "A settlement where each side concedes part of its demand",
+        "glossId": "kompromi",
+        "example": "Launching in two markets first proved to be a workable compromise."
+      },
+      {
+        "word": "caution",
+        "pos": "verb",
+        "ipa": "/ˈkɔːʃən/",
+        "meaningEn": "To warn someone carefully about a potential risk",
+        "glossId": "memperingatkan dengan hati-hati",
+        "example": "Security cautioned against storing session tokens in browser local storage."
+      },
+      {
+        "word": "distancing",
+        "pos": "noun",
+        "ipa": "/ˈdɪstənsɪŋ/",
+        "meaningEn": "Neutral phrasing that attributes a claim to its source",
+        "glossId": "penjagaan jarak netral",
+        "example": "Using distancing language keeps executive summaries fair and diplomatic."
+      },
+      {
+        "word": "reconcile",
+        "pos": "verb",
+        "ipa": "/ˈrɛkənsaɪl/",
+        "meaningEn": "To bring conflicting viewpoints or figures into harmony",
+        "glossId": "menyelaraskan",
+        "example": "Our lead PM helped reconcile opposing timelines from sales and engineering."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s316-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to summarize a multi-team compromise neutrally.",
+      "targetSentence": "Despite holding different views, both teams reached a workable compromise.",
+      "wordTiles": [
+        "despite",
+        "holding",
+        "different",
+        "views",
+        "both",
+        "teams",
+        "reached",
+        "a",
+        "workable",
+        "compromise",
+        "although",
+        "held"
+      ],
+      "hint": "Start with \"Despite\" followed by an -ing verb.",
+      "explanation": "\"Despite + verb-ing\" summarizes differing viewpoints cleanly in a single subordinate phrase."
+    },
+    {
+      "id": "s316-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that highlights the core theme of the meeting.",
+      "targetSentence": "What mattered most to legal was protecting customer consent records.",
+      "wordTiles": [
+        "what",
+        "mattered",
+        "most",
+        "to",
+        "legal",
+        "was",
+        "protecting",
+        "customer",
+        "consent",
+        "records",
+        "that",
+        "were"
+      ],
+      "hint": "Use a what-cleft structure: \"What mattered most...\"",
+      "explanation": "A what-cleft puts a stakeholder's central priority right at the front of the recap."
+    },
+    {
+      "id": "s316-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a hedged suggestion for documenting open dissent.",
+      "targetSentence": "We might want to log the dissenting notes before closing consensus.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "log",
+        "the",
+        "dissenting",
+        "notes",
+        "before",
+        "closing",
+        "consensus",
+        "must",
+        "logged"
+      ],
+      "hint": "Start with \"We might want to\".",
+      "explanation": "\"We might want to\" frames a process improvement collaboratively rather than prescriptively."
+    },
+    {
+      "id": "s316-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the neutral deduction: \"The regional leads ___ misunderstood the revised rollout schedule during Tuesday's call.\"",
+      "targetSentence": "The regional leads might have misunderstood the revised rollout schedule during Tuesday's call.",
+      "options": [
+        "should had",
+        "might have",
+        "must having",
+        "might has"
+      ],
+      "correctOption": "might have",
+      "explanation": "Use \"might have + past participle\" to suggest a possible past misunderstanding tactfully."
+    },
+    {
+      "id": "s316-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the concessive summary: \"___ the initial dissent from finance, the steering group approved the pilot.\"",
+      "targetSentence": "In spite of the initial dissent from finance, the steering group approved the pilot.",
+      "options": [
+        "Whereas",
+        "Even though",
+        "In spite of",
+        "Although of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" takes a noun phrase (\"the initial dissent from finance\")."
+    },
+    {
+      "id": "s316-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the grammatically accurate summary of a past disagreement.",
+      "flawedSentence": "Despite they cautioned against rushing, the committee finalized the charter.",
+      "targetSentence": "Despite cautioning against rushing, the committee finalized the charter.",
+      "options": [
+        "Despite cautioning against rushing, the committee finalized the charter.",
+        "Despite they cautioning against rushing, the committee finalized the charter.",
+        "In spite cautioning against rushing, the committee finalized the charter.",
+        "Despite of cautioning against rushing, the committee finalized the charter."
+      ],
+      "correctOption": "Despite cautioning against rushing, the committee finalized the charter.",
+      "explanation": "\"Despite\" never takes \"of\" or a finite subject-verb clause; pair it with a gerund (\"cautioning\") or noun phrase."
+    },
+    {
+      "id": "s316-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact meeting summary sentence.",
+      "targetSentence": "Product must have aligned with design before circulating the compromise draft.",
+      "hint": "Listen for \"must have aligned\" and \"compromise draft\".",
+      "explanation": "\"Must have + past participle\" states a strong logical conclusion based on visible evidence."
+    },
+    {
+      "id": "s316-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this balanced recap aloud with steady, impartial pacing.",
+      "targetSentence": "What emerged most clearly was a shared desire to reconcile both roadmaps.",
+      "phoneticTip": "Stress \"emerged\", \"clearly\", and \"reconcile\" while keeping your tone even.",
+      "explanation": "Neutral intonation reinforces the objectivity of your reporting language."
+    },
+    {
+      "id": "s316-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun menghadapi perbedaan pendapat di awal, kedua divisi akhirnya mencapai kesepakatan bersama.",
+      "prompt": "Translate into English: \"Meskipun menghadapi perbedaan pendapat di awal, kedua divisi akhirnya mencapai kesepakatan bersama.\"",
+      "targetSentence": "Despite facing early dissent, both divisions eventually reached consensus.",
+      "options": [
+        "Although facing early consensus, both divisions kept arguing.",
+        "Despite facing early dissent, both divisions eventually reached consensus.",
+        "Because of facing early dissent, both divisions rejected consensus.",
+        "Despite faced early dissent, both divisions eventually agreed to split."
+      ],
+      "correctOption": "Despite facing early dissent, both divisions eventually reached consensus.",
+      "explanation": "\"Meskipun menghadapi\" maps naturally to \"Despite facing\", and \"kesepakatan bersama\" translates to \"consensus\"."
+    },
+    {
+      "id": "s316-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to summarize every viewpoint before proposing a compromise.\"",
+      "targetSentence": "Sebaiknya kita merangkum setiap sudut pandang sebelum mengusulkan kompromi.",
+      "options": [
+        "Kita terpaksa menolak semua sudut pandang setelah menyepakati kompromi.",
+        "Mereka sudah merangkum hasil rapat tanpa meminta kompromi siapa pun.",
+        "Sebaiknya kita menunda rapat sampai semua sudut pandang sama persis.",
+        "Sebaiknya kita merangkum setiap sudut pandang sebelum mengusulkan kompromi."
+      ],
+      "correctOption": "Sebaiknya kita merangkum setiap sudut pandang sebelum mengusulkan kompromi.",
+      "explanation": "\"We might want to\" translates naturally as \"Sebaiknya kita\" in polite Indonesian workplace speech."
+    },
+    {
+      "id": "s316-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each meeting-summary term with its natural Indonesian meaning.",
+      "targetSentence": "Matched four multi-party discussion terms.",
+      "pairs": [
+        {
+          "left": "consensus",
+          "right": "kesepakatan bersama"
+        },
+        {
+          "left": "dissent",
+          "right": "perbedaan pendapat"
+        },
+        {
+          "left": "caution",
+          "right": "memperingatkan dengan hati-hati"
+        },
+        {
+          "left": "reconcile",
+          "right": "menyelaraskan"
+        }
+      ],
+      "explanation": "Accurate reporting vocabulary helps you capture nuanced multi-team debates."
+    },
+    {
+      "id": "s316-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this cross-functional recap exchange into logical order.",
+      "targetSentence": "Nadia: How did the pricing workshop go between sales and legal? Raka: Despite heated debate on discounts, they reached a solid compromise. Nadia: Great, let's circulate the summary while the consensus is fresh.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "Great, let's circulate the summary while the consensus is fresh."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "How did the pricing workshop go between sales and legal?"
+        },
+        {
+          "speaker": "Raka",
+          "text": "Despite heated debate on discounts, they reached a solid compromise."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: How did the pricing workshop go between sales and legal?",
+        "Raka: Despite heated debate on discounts, they reached a solid compromise.",
+        "Nadia: Great, let's circulate the summary while the consensus is fresh."
+      ],
+      "explanation": "Ask for the outcome -> deliver a balanced concessive recap -> confirm the follow-up action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s316-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 315,
+      "prompt": "[Review from Stage 315] Add emphatic conviction: \"We ___ need to resolve the sync bug before the enterprise demo.\"",
+      "targetSentence": "We do need to resolve the sync bug before the enterprise demo.",
+      "options": [
+        "do",
+        "does",
+        "are",
+        "done"
+      ],
+      "correctOption": "do",
+      "explanation": "With plural subject \"we\", use emphatic \"do\" before the base verb \"need\"."
+    },
+    {
+      "id": "s316-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 270,
+      "prompt": "[Review from Stage 270] Choose the best phrase for roadmap alignment: \"Before we lock Q4 milestones, let's verify all cross-team ___.\"",
+      "targetSentence": "Before we lock Q4 milestones, let's verify all cross-team dependencies.",
+      "options": [
+        "greetings",
+        "decorations",
+        "dependencies",
+        "holidays"
+      ],
+      "correctOption": "dependencies",
+      "explanation": "Checking cross-team dependencies ensures engineering, product, and design milestones align."
+    }
+  ],
+  "contentStatus": "authored"
+}

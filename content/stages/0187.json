@@ -1,0 +1,311 @@
+{
+  "stageId": 187,
+  "stageNumber": 187,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Result vs. Duration in Present Perfect",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect simple vs. continuous",
+  "vocabTheme": "Progress, drafts, milestones",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present perfect simple vs. continuous",
+    "grammarSummary": "Use present perfect simple (have/has + past participle) to highlight completed results or counts, and present perfect continuous (have/has been + -ing) to emphasize how long an ongoing activity has lasted.",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "I have finished three chapters of the proposal this week.",
+      "She has been editing the budget draft since nine o'clock.",
+      "We have already hit our first quarterly milestone."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia keduanya sering diterjemahkan dengan \"sudah\", tetapi dalam bahasa Inggris gunakan \"have/has + V3\" untuk hasil yang sudah tuntas (mis. menulis 3 draf) dan \"have/has been + V-ing\" untuk menonjolkan durasi proses yang masih berlangsung.",
+    "vocab": [
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "An important stage or achievement in a project",
+        "glossId": "tonggak pencapaian",
+        "example": "Our design team has reached a major milestone ahead of schedule."
+      },
+      {
+        "word": "draft",
+        "pos": "noun",
+        "ipa": "/dræft/",
+        "meaningEn": "An early version of a written document",
+        "glossId": "draf awal",
+        "example": "Rina has been revising the second draft all afternoon."
+      },
+      {
+        "word": "progress",
+        "pos": "noun",
+        "ipa": "/ˈprɑːɡrɛs/",
+        "meaningEn": "Forward movement toward finishing a task or goal",
+        "glossId": "kemajuan",
+        "example": "You have made impressive progress on the client report."
+      },
+      {
+        "word": "revise",
+        "pos": "verb",
+        "ipa": "/rɪˈvaɪz/",
+        "meaningEn": "To review and improve written work or plans",
+        "glossId": "merevisi",
+        "example": "They have revised the timeline twice since Monday."
+      },
+      {
+        "word": "duration",
+        "pos": "noun",
+        "ipa": "/dʊˈreɪʃən/",
+        "meaningEn": "The length of time an activity continues",
+        "glossId": "durasi",
+        "example": "We tracked the duration of each testing session carefully."
+      },
+      {
+        "word": "outline",
+        "pos": "noun",
+        "ipa": "/ˈaʊtlaɪn/",
+        "meaningEn": "A brief plan showing the main points of a work",
+        "glossId": "kerangka tulisan",
+        "example": "He has already sent the outline to the editor."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s187-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight a completed result.",
+      "targetSentence": "Maya has written four drafts this month.",
+      "wordTiles": [
+        "maya",
+        "has",
+        "written",
+        "four",
+        "drafts",
+        "this",
+        "month",
+        "writing",
+        "have"
+      ],
+      "hint": "Use \"has + past participle\" when counting completed items.",
+      "explanation": "Present perfect simple emphasizes the finished count of four drafts."
+    },
+    {
+      "id": "s187-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence emphasizing how long the activity has continued.",
+      "targetSentence": "We have been tracking project progress since April.",
+      "wordTiles": [
+        "we",
+        "have",
+        "been",
+        "tracking",
+        "project",
+        "progress",
+        "since",
+        "april",
+        "tracked",
+        "for"
+      ],
+      "hint": "Pair \"have been + -ing\" with \"since\" for a starting point.",
+      "explanation": "Present perfect continuous stresses ongoing duration from April until now."
+    },
+    {
+      "id": "s187-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to report a finished milestone.",
+      "targetSentence": "The engineers have already completed the second milestone.",
+      "wordTiles": [
+        "the",
+        "engineers",
+        "have",
+        "already",
+        "completed",
+        "the",
+        "second",
+        "milestone",
+        "been",
+        "completing"
+      ],
+      "hint": "Place \"already\" between \"have\" and \"completed\".",
+      "explanation": "\"Have already completed\" focuses on a finished milestone."
+    },
+    {
+      "id": "s187-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the duration sentence: \"Arif ___ revising the slides for three hours.\"",
+      "targetSentence": "Arif has been revising the slides for three hours.",
+      "options": [
+        "has",
+        "is been",
+        "have been",
+        "has been"
+      ],
+      "correctOption": "has been",
+      "explanation": "Use \"has been\" with singular subject \"Arif\" before the -ing verb."
+    },
+    {
+      "id": "s187-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the result sentence: \"They ___ sent the final outline to management.\"",
+      "targetSentence": "They have just sent the final outline to management.",
+      "options": [
+        "have just",
+        "has just",
+        "have been",
+        "are just"
+      ],
+      "correctOption": "have just",
+      "explanation": "\"Have just sent\" reports a recently completed action."
+    },
+    {
+      "id": "s187-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the present perfect mistake.",
+      "flawedSentence": "She has been finishing five client reports since Tuesday.",
+      "targetSentence": "She has finished five client reports since Tuesday.",
+      "options": [
+        "She is finishing five client reports since Tuesday.",
+        "She has finished five client reports since Tuesday.",
+        "She have finished five client reports since Tuesday.",
+        "She has finish five client reports since Tuesday."
+      ],
+      "correctOption": "She has finished five client reports since Tuesday.",
+      "explanation": "When stating a completed number (five reports), use present perfect simple, not continuous."
+    },
+    {
+      "id": "s187-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "I have been reviewing our quarterly milestones all morning.",
+      "hint": "Listen for \"have been reviewing\" and \"all morning\".",
+      "explanation": "Continuous form highlights uninterrupted effort throughout the morning."
+    },
+    {
+      "id": "s187-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this status update aloud with clear rhythm.",
+      "targetSentence": "We have reached our target, and we have been testing new ideas.",
+      "phoneticTip": "Link \"we've\" or keep \"have\" light; stress \"reached\", \"target\", and \"testing\".",
+      "explanation": "Contrasting result (have reached) with ongoing work (have been testing) sounds natural in updates."
+    },
+    {
+      "id": "s187-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sudah merevisi draf laporan ini selama dua jam.",
+      "prompt": "Translate into English: \"Saya sudah merevisi draf laporan ini selama dua jam.\"",
+      "targetSentence": "I have been revising this report draft for two hours.",
+      "options": [
+        "I have revise this report draft during two hours.",
+        "I revised this report draft since two hours.",
+        "I have been revising this report draft for two hours.",
+        "I am revising this report draft for two hours ago."
+      ],
+      "correctOption": "I have been revising this report draft for two hours.",
+      "explanation": "Use \"have been revising ... for two hours\" to express duration up to now."
+    },
+    {
+      "id": "s187-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We have already met two key milestones.\"",
+      "targetSentence": "Kami sudah mencapai dua tonggak pencapaian utama.",
+      "options": [
+        "Kami akan menunda dua jadwal pengiriman besok.",
+        "Kami sudah mencapai dua tonggak pencapaian utama.",
+        "Kami sedang menulis dua kerangka tulisan baru.",
+        "Kami belum memulai rapat proyek minggu ini."
+      ],
+      "correctOption": "Kami sudah mencapai dua tonggak pencapaian utama.",
+      "explanation": "\"Have already met two key milestones\" bermakna \"sudah mencapai dua tonggak pencapaian utama\"."
+    },
+    {
+      "id": "s187-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each project progress term with its Indonesian meaning.",
+      "targetSentence": "Matched four project progress terms.",
+      "pairs": [
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian"
+        },
+        {
+          "left": "draft",
+          "right": "draf awal"
+        },
+        {
+          "left": "revise",
+          "right": "merevisi"
+        },
+        {
+          "left": "outline",
+          "right": "kerangka tulisan"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for reporting work results and ongoing progress."
+    },
+    {
+      "id": "s187-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this project check-in into natural order.",
+      "targetSentence": "Nadia: How is the launch proposal coming along today? Bima: I have been polishing the budget section since breakfast. Nadia: Great, have you finished the executive summary yet?",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "Great, have you finished the executive summary yet?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "How is the launch proposal coming along today?"
+        },
+        {
+          "speaker": "Bima",
+          "text": "I have been polishing the budget section since breakfast."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: How is the launch proposal coming along today?",
+        "Bima: I have been polishing the budget section since breakfast.",
+        "Nadia: Great, have you finished the executive summary yet?"
+      ],
+      "explanation": "Start with the progress question, answer with ongoing duration, then check on a finished result."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s187-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 162,
+      "prompt": "[Review from Stage 162] Choose the right signal word: \"Have you checked the schedule ___?\"",
+      "targetSentence": "Have you checked the schedule yet?",
+      "options": [
+        "yet",
+        "ago",
+        "since",
+        "for"
+      ],
+      "correctOption": "yet",
+      "explanation": "Use \"yet\" at the end of present perfect questions and negatives."
+    },
+    {
+      "id": "s187-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 157,
+      "prompt": "[Review from Stage 157] Pick the sentence that mixes present perfect and past simple correctly.",
+      "flawedSentence": "I have joined the club last September.",
+      "targetSentence": "I joined the club last September.",
+      "options": [
+        "I have been joining the club last September.",
+        "I am joining the club last September.",
+        "I had join the club last September.",
+        "I joined the club last September."
+      ],
+      "correctOption": "I joined the club last September.",
+      "explanation": "Specific finished past times like \"last September\" require past simple."
+    }
+  ],
+  "contentStatus": "authored"
+}

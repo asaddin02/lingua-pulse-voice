@@ -1,0 +1,199 @@
+{
+  "stageId": 230,
+  "stageNumber": 230,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Comparing Past & Present Lifestyles",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Used to vs. be used to + -ing",
+  "vocabTheme": "Adapting to new cities & routines",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Used to vs. be used to + -ing",
+    "grammarSummary": "Use \"used to + base verb\" for past habits that no longer happen, and \"be used to + noun/-ing\" for routines that feel normal and familiar now.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I used to drive everywhere in Bandung, but now I'm used to taking the subway.",
+      "If you moved to a colder city, would you get used to waking up in the dark?",
+      "She isn't used to eating dinner so late, even though she used to stay up past midnight."
+    ],
+    "indonesianNote": "Jangan tertukar antara \"used to + verb dasar\" (dulu terbiasa, sekarang tidak lagi) dengan \"be used to + verb-ing/kata benda\" (sudah terbiasa dengan keadaan sekarang).",
+    "vocab": [
+      {
+        "word": "commute",
+        "pos": "noun",
+        "ipa": "/kəˈmjuːt/",
+        "meaningEn": "The regular journey between home and work",
+        "glossId": "perjalanan pulang-pergi kerja",
+        "example": "My morning commute used to take ninety minutes before I moved downtown."
+      },
+      {
+        "word": "adapt",
+        "pos": "verb",
+        "ipa": "/əˈdæpt/",
+        "meaningEn": "To adjust gradually to a new situation",
+        "glossId": "beradaptasi",
+        "example": "It took two winters for me to adapt to icy sidewalks."
+      },
+      {
+        "word": "pace",
+        "pos": "noun",
+        "ipa": "/peɪs/",
+        "meaningEn": "The speed at which daily life or work happens",
+        "glossId": "ritme kehidupan",
+        "example": "I'm finally used to the fast pace of Singapore's financial district."
+      },
+      {
+        "word": "suburb",
+        "pos": "noun",
+        "ipa": "/ˈsʌbɜːrb/",
+        "meaningEn": "A residential area just outside a main city",
+        "glossId": "pinggiran kota",
+        "example": "We used to rent a quiet house in a leafy suburb."
+      },
+      {
+        "word": "relocate",
+        "pos": "verb",
+        "ipa": "/ˌriːloʊˈkeɪt/",
+        "meaningEn": "To move to a new city or country for work",
+        "glossId": "pindah tempat tinggal",
+        "example": "Would you relocate abroad if your company offered full housing?"
+      },
+      {
+        "word": "homesick",
+        "pos": "adjective",
+        "ipa": "/ˈhoʊmsɪk/",
+        "meaningEn": "Feeling sad because you miss your home and family",
+        "glossId": "rindu rumah",
+        "example": "He felt homesick during his first autumn away from Surabaya."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s230-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are catching up with an old university friend at a Melbourne cafe six months after relocating from Jakarta.",
+      "npcLine": "You seem so relaxed on the tram! Didn't you drive everywhere back home?",
+      "prompt": "Contrast your old driving habit with your current public-transit routine.",
+      "targetSentence": "I used to drive everywhere, but now I'm used to taking the tram.",
+      "options": [
+        "I used to driving everywhere before I moved to Melbourne.",
+        "I am used to drive everywhere, and now I used to take the tram.",
+        "I am use to taking the tram back in Jakarta.",
+        "I used to drive everywhere, but now I'm used to taking the tram."
+      ],
+      "correctOption": "I used to drive everywhere, but now I'm used to taking the tram.",
+      "explanation": "\"Used to + base verb\" describes a past habit, while \"be used to + -ing\" expresses current familiarity."
+    },
+    {
+      "id": "s230-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend asks how you handled the chilly southern winter after growing up in the tropics.",
+      "npcLine": "Was the sudden drop in temperature hard to handle at first?",
+      "prompt": "Explain that mornings felt tough initially, though you would not trade the crisp air now.",
+      "targetSentence": "I wasn't used to freezing mornings, though I wouldn't trade this crisp air now.",
+      "options": [
+        "I used to get used to freezing mornings, though I didn't trade this crisp air now.",
+        "I wasn't used to freezing mornings, though I wouldn't trade this crisp air now.",
+        "I wasn't used to freeze in the morning, though I wouldn't trade this crisp air now.",
+        "I didn't used to freezing mornings when I first arrived here."
+      ],
+      "correctOption": "I wasn't used to freezing mornings, though I wouldn't trade this crisp air now.",
+      "explanation": "Use \"wasn't used to + noun phrase\" for something unfamiliar in the past, paired with \"wouldn't\" for preference."
+    },
+    {
+      "id": "s230-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The conversation turns to weekend habits and cooking at home.",
+      "npcLine": "Do you still order street food every night like we did in college?",
+      "prompt": "Contrast your old takeaway habit with cooking at home now.",
+      "targetSentence": "I used to order takeaway every night, yet now I'm used to cooking my own meals.",
+      "options": [
+        "I used to ordering takeaway every night when we were students.",
+        "I'm used to cook my own meals since last semester.",
+        "I am used to order takeaway every night, but I cook now.",
+        "I used to order takeaway every night, yet now I'm used to cooking my own meals."
+      ],
+      "correctOption": "I used to order takeaway every night, yet now I'm used to cooking my own meals.",
+      "explanation": "\"Used to order\" shows a discontinued past habit; \"I'm used to cooking\" shows a comfortable new routine."
+    },
+    {
+      "id": "s230-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend mentions thinking about relocating to a smaller coastal town.",
+      "npcLine": "If you had to move to a quiet suburb again, how would you feel?",
+      "prompt": "Give a balanced hypothetical response comparing past and present preferences.",
+      "targetSentence": "If I moved back to a quiet suburb, I would miss walking to neighborhood cafes.",
+      "options": [
+        "If I moved back to a quiet suburb, I would miss walking to neighborhood cafes.",
+        "If I move back to a quiet suburb, I missed walking to cafes.",
+        "If I would move back to a quiet suburb, I would miss walking to neighborhood cafes.",
+        "If I moved back to a quiet suburb, I will miss walking to neighborhood cafes."
+      ],
+      "correctOption": "If I moved back to a quiet suburb, I would miss walking to neighborhood cafes.",
+      "explanation": "Second conditional uses \"If + past simple, would + base verb\" for hypothetical lifestyle choices."
+    },
+    {
+      "id": "s230-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before leaving the cafe, your friend asks about your work-life balance in the new office.",
+      "npcLine": "People here leave the office right at five. Did that surprise you?",
+      "prompt": "Compare your old late-night office hours with your new schedule.",
+      "targetSentence": "I used to stay past eight, so leaving at five felt strange at first.",
+      "options": [
+        "I used to staying past eight before I relocated here.",
+        "Did you used to leaving at five in your old office?",
+        "I used to stay past eight, so leaving at five felt strange at first.",
+        "I'm used to stay past eight, so I leave at five now."
+      ],
+      "correctOption": "I used to stay past eight, so leaving at five felt strange at first.",
+      "explanation": "\"Used to stay\" accurately describes a past routine that changed after relocating."
+    },
+    {
+      "id": "s230-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing reflection aloud with steady rhythm and warm intonation.",
+      "targetSentence": "I used to feel homesick every Sunday, but now this city truly feels like home.",
+      "phoneticTip": "Link \"used to\" smoothly as /juːstə/ and stress \"truly\" and \"home\".",
+      "explanation": "Pronouncing \"used to\" with reduced /tə/ makes lifestyle comparisons sound natural and fluent."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s230-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 115,
+      "prompt": "[Review from Stage 115] Complete the comparison: \"This studio isn't ___ spacious as my previous apartment.\"",
+      "targetSentence": "This studio isn't as spacious as my previous apartment.",
+      "options": [
+        "more",
+        "as",
+        "than",
+        "so"
+      ],
+      "correctOption": "as",
+      "explanation": "Reviews Stage 115 equality comparisons using \"as + adjective + as\"."
+    },
+    {
+      "id": "s230-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 85,
+      "prompt": "[Review from Stage 85] Choose the grammatically correct past simple question.",
+      "flawedSentence": "Did you went to the acoustic concert last Saturday?",
+      "targetSentence": "Did you go to the acoustic concert last Saturday?",
+      "options": [
+        "Did you gone to the acoustic concert last Saturday?",
+        "Did you going to the acoustic concert last Saturday?",
+        "Did you go to the acoustic concert last Saturday?",
+        "Were you go to the acoustic concert last Saturday?"
+      ],
+      "correctOption": "Did you go to the acoustic concert last Saturday?",
+      "explanation": "Reviews Stage 85: use base verb \"go\" after auxiliary \"Did\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

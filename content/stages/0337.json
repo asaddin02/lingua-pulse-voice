@@ -1,0 +1,317 @@
+{
+  "stageId": 337,
+  "stageNumber": 337,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Opening a Board Meeting with Authority",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Fronting for executive focus",
+  "vocabTheme": "Agenda, headline metrics, governance",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Fronting for executive focus",
+    "grammarSummary": "Open board meetings by fronting critical governance priorities, subjunctive directives, and inverted highlights so directors grasp the headline metrics within seconds.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "It is essential that every committee chair review the governance charter before the vote.",
+      "Rarely have our headline metrics aligned so cleanly with annual guidance.",
+      "Had we delayed the audit briefing, the board would have lacked quorum clarity."
+    ],
+    "indonesianNote": "Saat membuka rapat dewan komisaris, bahasa Inggris C1 sering mengedepankan urgensi dengan struktur \"It is imperative/essential that + kata kerja dasar\" atau inversi \"Had we...\" agar nada pembukaan tegas dan terstruktur.",
+    "vocab": [
+      {
+        "word": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "meaningEn": "The framework of rules and oversight directing a company",
+        "glossId": "tata kelola perusahaan",
+        "example": "Strong governance reassures institutional shareholders during rapid growth."
+      },
+      {
+        "word": "headline metrics",
+        "pos": "noun",
+        "ipa": "/ˈhɛdlaɪn ˈmɛtrɪks/",
+        "meaningEn": "The top-level performance figures summarizing overall results",
+        "glossId": "indikator kinerja utama",
+        "example": "Let us anchor today's discussion on three headline metrics."
+      },
+      {
+        "word": "quorum",
+        "pos": "noun",
+        "ipa": "/ˈkwɔːrəm/",
+        "meaningEn": "The minimum number of voting members needed for valid decisions",
+        "glossId": "kuorum rapat",
+        "example": "With seven directors present, we have a full quorum."
+      },
+      {
+        "word": "ratify",
+        "pos": "verb",
+        "ipa": "/ˈrætɪfaɪ/",
+        "meaningEn": "To formally approve an agreement or resolution by vote",
+        "glossId": "mengesahkan secara resmi",
+        "example": "The board will ratify the updated risk charter this afternoon."
+      },
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstjuːərdʃɪp/",
+        "meaningEn": "Responsible management of resources entrusted by stakeholders",
+        "glossId": "tanggung jawab pengelolaan",
+        "example": "Capital stewardship remains our primary duty to long-term investors."
+      },
+      {
+        "word": "agenda",
+        "pos": "noun",
+        "ipa": "/əˈdʒɛndə/",
+        "meaningEn": "The structured sequence of topics scheduled for a meeting",
+        "glossId": "agenda",
+        "example": "We have streamlined the agenda to prioritize capital decisions."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s337-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open with a formal governance directive.",
+      "targetSentence": "It is essential that the committee ratify the charter today.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "the",
+        "committee",
+        "ratify",
+        "the",
+        "charter",
+        "today",
+        "ratifies",
+        "ratified"
+      ],
+      "hint": "Use the bare infinitive \"ratify\" after \"essential that\".",
+      "explanation": "The mandative subjunctive requires base verb \"ratify\" even with singular \"the committee\"."
+    },
+    {
+      "id": "s337-ex02",
+      "type": "word_bank",
+      "prompt": "Build an authoritative opening highlighting quarterly discipline.",
+      "targetSentence": "Seldom have our headline metrics exceeded guidance across every region.",
+      "wordTiles": [
+        "seldom",
+        "have",
+        "our",
+        "headline",
+        "metrics",
+        "exceeded",
+        "guidance",
+        "across",
+        "every",
+        "region",
+        "has",
+        "exceeding"
+      ],
+      "hint": "Invert \"have\" right after \"Seldom\".",
+      "explanation": "Fronting \"Seldom\" creates formal emphasis by placing \"have\" before the plural subject."
+    },
+    {
+      "id": "s337-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to set a firm condition for advancing the agenda.",
+      "targetSentence": "Provided that quorum is confirmed, we shall address governance first.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "quorum",
+        "is",
+        "confirmed",
+        "we",
+        "shall",
+        "address",
+        "governance",
+        "first",
+        "was",
+        "confirming"
+      ],
+      "hint": "Start with \"Provided that\" followed by the passive condition.",
+      "explanation": "\"Provided that\" introduces a crisp prerequisite for formal boardroom proceedings."
+    },
+    {
+      "id": "s337-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the chair's opening remark: \"It is imperative that every director ___ the audit annex before voting.\"",
+      "targetSentence": "It is imperative that every director review the audit annex before voting.",
+      "options": [
+        "review",
+        "reviewed",
+        "reviews",
+        "reviewing"
+      ],
+      "correctOption": "review",
+      "explanation": "\"It is imperative that\" triggers the mandative subjunctive bare infinitive \"review\"."
+    },
+    {
+      "id": "s337-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the inverted counterfactual: \"___ we circulated the board deck earlier, today's Q&A would be far brisker.\"",
+      "targetSentence": "Had we circulated the board deck earlier, today's Q&A would be far brisker.",
+      "options": [
+        "Were",
+        "Have",
+        "Did",
+        "Had"
+      ],
+      "correctOption": "Had",
+      "explanation": "\"Had we + past participle\" forms a concise C1 inverted conditional replacing \"If we had\"."
+    },
+    {
+      "id": "s337-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the subjunctive error.",
+      "flawedSentence": "It is imperative that the treasurer submits the stewardship report before noon.",
+      "targetSentence": "It is imperative that the treasurer submit the stewardship report before noon.",
+      "options": [
+        "It is imperative that the treasurer submitted the stewardship report before noon.",
+        "It is imperative that the treasurer submit the stewardship report before noon.",
+        "It is imperative for the treasurer submits the stewardship report before noon.",
+        "It is imperative that the treasurer submitting the stewardship report before noon."
+      ],
+      "correctOption": "It is imperative that the treasurer submit the stewardship report before noon.",
+      "explanation": "Drop the third-person -s in mandative subjunctive clauses: \"that the treasurer submit\"."
+    },
+    {
+      "id": "s337-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this boardroom opening line.",
+      "targetSentence": "Not only did we hit every headline metric, we also tightened governance controls.",
+      "hint": "Listen for the inverted opening \"Not only did we\".",
+      "explanation": "Combining negative inversion with governance updates signals strong executive control."
+    },
+    {
+      "id": "s337-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this board opening with calm authority.",
+      "targetSentence": "Were the board to ratify this charter today, implementation could begin Monday.",
+      "phoneticTip": "Keep \"Were the board to\" smooth and emphasize \"ratify\" and \"Monday\".",
+      "explanation": "\"Were + subject + to + verb\" frames formal hypothetical proposals with polish."
+    },
+    {
+      "id": "s337-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi dewan untuk mengesahkan agenda tata kelola sebelum pemungutan suara.",
+      "prompt": "Translate into formal C1 English: \"Sangat penting bagi dewan untuk mengesahkan agenda tata kelola sebelum pemungutan suara.\"",
+      "targetSentence": "It is imperative that the board ratify the governance agenda before the vote.",
+      "options": [
+        "Provided that the board delays the vote, governance stays optional.",
+        "It is imperative that the board ratifies the governance agenda after the vote.",
+        "Seldom does the board ratify the governance agenda before the vote.",
+        "It is imperative that the board ratify the governance agenda before the vote."
+      ],
+      "correctOption": "It is imperative that the board ratify the governance agenda before the vote.",
+      "explanation": "\"Sangat penting bagi... untuk...\" aligns with the C1 subjunctive \"It is imperative that... ratify\"."
+    },
+    {
+      "id": "s337-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural formal Indonesian: \"Had we skipped the headline metrics, directors would have questioned our stewardship.\"",
+      "targetSentence": "Seandainya kita melewatkan indikator kinerja utama, para direktur pasti mempertanyakan tanggung jawab pengelolaan kita.",
+      "options": [
+        "Meskipun kita membahas tata kelola, para direktur tetap menolak agenda hari ini.",
+        "Seandainya kita melewatkan indikator kinerja utama, para direktur pasti mempertanyakan tanggung jawab pengelolaan kita.",
+        "Karena kita selalu menyajikan indikator kinerja utama, para direktur tidak pernah bertanya.",
+        "Jika kita menunda rapat besok, indikator kinerja utama akan segera disahkan."
+      ],
+      "correctOption": "Seandainya kita melewatkan indikator kinerja utama, para direktur pasti mempertanyakan tanggung jawab pengelolaan kita.",
+      "explanation": "Inverted past conditional \"Had we skipped...\" corresponds to \"Seandainya kita melewatkan...\"."
+    },
+    {
+      "id": "s337-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each boardroom governance term with its Indonesian equivalent.",
+      "targetSentence": "Matched four board governance terms with Indonesian glosses.",
+      "pairs": [
+        {
+          "left": "governance",
+          "right": "tata kelola perusahaan"
+        },
+        {
+          "left": "quorum",
+          "right": "kuorum rapat"
+        },
+        {
+          "left": "ratify",
+          "right": "mengesahkan secara resmi"
+        },
+        {
+          "left": "stewardship",
+          "right": "tanggung jawab pengelolaan"
+        }
+      ],
+      "explanation": "Accurate governance vocabulary builds credibility with board members."
+    },
+    {
+      "id": "s337-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this board meeting opening in the right order.",
+      "targetSentence": "Chair: Welcome, everyone; provided that quorum is verified, I call this session to order. Secretary: All nine directors are logged in, so we have full quorum. Chair: Excellent—it is essential that we review headline metrics before ratifying the charter.",
+      "dialogueLines": [
+        {
+          "speaker": "Chair",
+          "text": "Excellent—it is essential that we review headline metrics before ratifying the charter."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "All nine directors are logged in, so we have full quorum."
+        },
+        {
+          "speaker": "Chair",
+          "text": "Welcome, everyone; provided that quorum is verified, I call this session to order."
+        }
+      ],
+      "correctOrder": [
+        "Chair: Welcome, everyone; provided that quorum is verified, I call this session to order.",
+        "Secretary: All nine directors are logged in, so we have full quorum.",
+        "Chair: Excellent—it is essential that we review headline metrics before ratifying the charter."
+      ],
+      "explanation": "Formal board openings verify quorum first, then transition directly into headline metrics."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s337-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 336,
+      "prompt": "[Review from Stage 336] Complete the inverted opening: \"Rarely ___ our regional moat looked stronger.\"",
+      "targetSentence": "Rarely has our regional moat looked stronger.",
+      "options": [
+        "has",
+        "did",
+        "was",
+        "is"
+      ],
+      "correctOption": "has",
+      "explanation": "Reviews Stage 336 negative inversion with present perfect \"Rarely has... looked\"."
+    },
+    {
+      "id": "s337-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 261,
+      "prompt": "[Review from Stage 261] Complete the agenda signposting: \"Today we ___ covering Q3 cash flow and hiring velocity.\"",
+      "targetSentence": "Today we will be covering Q3 cash flow and hiring velocity.",
+      "options": [
+        "have been",
+        "would been",
+        "will be",
+        "were be"
+      ],
+      "correctOption": "will be",
+      "explanation": "Reviews Stage 261 future continuous for polite meeting signposting."
+    }
+  ],
+  "contentStatus": "authored"
+}

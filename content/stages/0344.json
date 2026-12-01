@@ -1,0 +1,316 @@
+{
+  "stageId": 344,
+  "stageNumber": 344,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Evaluating M&A & Partnership Synergies",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Complex noun phrases & conditional caveats",
+  "vocabTheme": "Due diligence, integration, valuation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Complex noun phrases & conditional caveats",
+    "grammarSummary": "Evaluate mergers and strategic partnerships rigorously by combining dense executive noun phrases with conditional caveats (\"Provided that due diligence confirms...\") and inverted hypotheses (\"Were post-merger integration to stall...\").",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that technical due diligence confirms clean IP ownership, the valuation multiple is defensible.",
+      "Were post-merger integration to drag beyond two quarters, projected cost synergies would evaporate.",
+      "It is imperative that our deal team validate customer overlap before signing exclusivity."
+    ],
+    "indonesianNote": "Dalam evaluasi merger dan akuisisi (M&A), jangan hanya menyatakan potensi keuntungan; selalu pasang syarat kehati-hatian seperti \"Provided that...\" dan pengandaian inversi \"Were ... to ...\" untuk menjaga objektivitas valuasi.",
+    "vocab": [
+      {
+        "word": "due diligence",
+        "pos": "noun",
+        "ipa": "/duː ˈdɪlɪdʒəns/",
+        "meaningEn": "A thorough legal, financial, and technical audit before closing a deal",
+        "glossId": "uji tuntas menyeluruh",
+        "example": "Financial due diligence uncovered two unrecorded tax liabilities."
+      },
+      {
+        "word": "valuation",
+        "pos": "noun",
+        "ipa": "/ˌvæljuˈeɪʃən/",
+        "meaningEn": "The estimated fair economic worth of an acquisition target",
+        "glossId": "penilaian valuasi perusahaan",
+        "example": "The seller's valuation assumes forty percent annual recurring growth."
+      },
+      {
+        "word": "integration",
+        "pos": "noun",
+        "ipa": "/ˌɪntɪˈɡreɪʃən/",
+        "meaningEn": "Merging two organizations' systems, teams, and processes after closing",
+        "glossId": "integrasi pasca-akuisisi",
+        "example": "Post-merger integration determines whether projected synergies actually materialize."
+      },
+      {
+        "word": "accretive",
+        "pos": "adjective",
+        "ipa": "/əˈkriːtɪv/",
+        "meaningEn": "Directly increasing earnings per share after an acquisition closes",
+        "glossId": "menambah laba per saham",
+        "example": "The tuck-in deal turns earnings accretive within eighteen months."
+      },
+      {
+        "word": "caveat",
+        "pos": "noun",
+        "ipa": "/ˈkæviæt/",
+        "meaningEn": "A formal warning or limiting condition attached to an assessment",
+        "glossId": "catatan syarat kehati-hatian",
+        "example": "Our endorsement carries one caveat regarding key-person retention."
+      },
+      {
+        "word": "exclusivity",
+        "pos": "noun",
+        "ipa": "/ˌɛkskluːˈsɪvəti/",
+        "meaningEn": "A binding period where a seller negotiates solely with one buyer",
+        "glossId": "periode eksklusivitas negosiasi",
+        "example": "We requested a forty-five-day exclusivity window to complete audits."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s344-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to attach a strict due-diligence caveat to valuation.",
+      "targetSentence": "Provided that due diligence validates margins, this valuation remains accretive.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "due",
+        "diligence",
+        "validates",
+        "margins",
+        "this",
+        "valuation",
+        "remains",
+        "accretive",
+        "validated",
+        "remaining"
+      ],
+      "hint": "Start with \"Provided that\" followed by singular \"due diligence validates\".",
+      "explanation": "\"Provided that\" anchors deal approval to verified audit findings."
+    },
+    {
+      "id": "s344-ex02",
+      "type": "word_bank",
+      "prompt": "Build a cautionary M&A scenario using an inverted conditional.",
+      "targetSentence": "Were integration to slip badly, projected synergies would vanish.",
+      "wordTiles": [
+        "were",
+        "integration",
+        "to",
+        "slip",
+        "badly",
+        "projected",
+        "synergies",
+        "would",
+        "vanish",
+        "was",
+        "will"
+      ],
+      "hint": "Use \"Were integration to slip\" to express a formal risk scenario.",
+      "explanation": "Inverted conditionals communicate execution risk crisply in investment memos."
+    },
+    {
+      "id": "s344-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a mandatory pre-signing safeguard.",
+      "targetSentence": "It is imperative that counsel verify exclusivity terms before closing.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "counsel",
+        "verify",
+        "exclusivity",
+        "terms",
+        "before",
+        "closing",
+        "verifies",
+        "verified"
+      ],
+      "hint": "Use the bare infinitive \"verify\" after \"imperative that counsel\".",
+      "explanation": "Mandative subjunctive keeps legal instructions formal and unambiguous."
+    },
+    {
+      "id": "s344-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the investment committee note: \"Seldom ___ cross-border mergers achieve full cost integration on schedule.\"",
+      "targetSentence": "Seldom do cross-border mergers achieve full cost integration on schedule.",
+      "options": [
+        "do",
+        "have",
+        "does",
+        "are"
+      ],
+      "correctOption": "do",
+      "explanation": "Plural \"cross-border mergers\" pairs with auxiliary \"do\" and base verb \"achieve\"."
+    },
+    {
+      "id": "s344-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the partnership review: \"Had we ___ technical due diligence earlier, the integration caveat would have surfaced sooner.\"",
+      "targetSentence": "Had we begun technical due diligence earlier, the integration caveat would have surfaced sooner.",
+      "options": [
+        "began",
+        "beginning",
+        "begin",
+        "begun"
+      ],
+      "correctOption": "begun",
+      "explanation": "Inverted past conditional \"Had we...\" requires the past participle \"begun\"."
+    },
+    {
+      "id": "s344-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that corrects the negative inversion error.",
+      "flawedSentence": "Not only the partnership lowers distribution cost, it also strengthens our valuation.",
+      "targetSentence": "Not only does the partnership lower distribution cost, it also strengthens our valuation.",
+      "options": [
+        "Not only do the partnership lower distribution cost, it also strengthens our valuation.",
+        "Not only does the partnership lower distribution cost, it also strengthens our valuation.",
+        "Not only is the partnership lower distribution cost, it also strengthens our valuation.",
+        "Not only does the partnership lowers distribution cost, it also strengthens our valuation."
+      ],
+      "correctOption": "Not only does the partnership lower distribution cost, it also strengthens our valuation.",
+      "explanation": "Singular \"the partnership\" requires \"does\" plus bare infinitive \"lower\"."
+    },
+    {
+      "id": "s344-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this M&A diligence caveat.",
+      "targetSentence": "Rarely does an aggressive valuation survive scrutiny without verified revenue synergies.",
+      "hint": "Listen for \"Rarely does\" and \"verified revenue synergies\".",
+      "explanation": "Negative inversion sharpens skepticism during acquisition reviews."
+    },
+    {
+      "id": "s344-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this boardroom M&A recommendation with calm rigor.",
+      "targetSentence": "It is essential that we tie twenty percent of valuation to post-merger integration milestones.",
+      "phoneticTip": "Stress \"essential\", \"twenty percent\", and \"integration milestones\".",
+      "explanation": "Subjunctive phrasing frames earn-out protections as standard governance."
+    },
+    {
+      "id": "s344-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan uji tuntas mengonfirmasi pendapatan bersih, akuisisi ini akan menambah laba per saham.",
+      "prompt": "Translate into C1 M&A English: \"Asalkan uji tuntas mengonfirmasi pendapatan bersih, akuisisi ini akan menambah laba per saham.\"",
+      "targetSentence": "Provided that due diligence confirms net revenue, this acquisition will be accretive.",
+      "options": [
+        "Had due diligence confirmed net revenue, we would reject the valuation.",
+        "Provided that due diligence ignores net revenue, this acquisition will be accretive.",
+        "Provided that due diligence confirms net revenue, this acquisition will be accretive.",
+        "Rarely does due diligence confirm net revenue before closing."
+      ],
+      "correctOption": "Provided that due diligence confirms net revenue, this acquisition will be accretive.",
+      "explanation": "\"Asalkan uji tuntas mengonfirmasi...\" maps directly to \"Provided that due diligence confirms...\"."
+    },
+    {
+      "id": "s344-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural executive Indonesian: \"Were key engineers to depart during integration, our valuation thesis would weaken.\"",
+      "targetSentence": "Seandainya para insinyur kunci hengkang selama integrasi, tesis valuasi kita akan melemah.",
+      "options": [
+        "Karena para insinyur kunci bertahan selama integrasi, valuasi kita langsung turun.",
+        "Para insinyur kunci jarang terlibat dalam proses uji tuntas akuisisi.",
+        "Meskipun integrasi berjalan mulus, tesis valuasi tetap harus dibatalkan.",
+        "Seandainya para insinyur kunci hengkang selama integrasi, tesis valuasi kita akan melemah."
+      ],
+      "correctOption": "Seandainya para insinyur kunci hengkang selama integrasi, tesis valuasi kita akan melemah.",
+      "explanation": "Inverted hypothetical \"Were key engineers to depart...\" translates naturally as \"Seandainya para insinyur kunci hengkang...\"."
+    },
+    {
+      "id": "s344-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each M&A evaluation term with its Indonesian meaning.",
+      "targetSentence": "Matched four M&A evaluation terms with Indonesian glosses.",
+      "pairs": [
+        {
+          "left": "due diligence",
+          "right": "uji tuntas menyeluruh"
+        },
+        {
+          "left": "valuation",
+          "right": "penilaian valuasi perusahaan"
+        },
+        {
+          "left": "accretive",
+          "right": "menambah laba per saham"
+        },
+        {
+          "left": "caveat",
+          "right": "catatan syarat kehati-hatian"
+        }
+      ],
+      "explanation": "Precise M&A terminology keeps board diligence discussions unambiguous."
+    },
+    {
+      "id": "s344-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this investment committee diligence exchange in order.",
+      "targetSentence": "Partner: Does the target's recurring revenue justify a six-times valuation multiple? CorpDev: Provided that due diligence confirms ninety-two percent renewal rates, the deal is accretive by year two. Partner: Agreed, though it is imperative that we lock key founders into a three-year integration earn-out.",
+      "dialogueLines": [
+        {
+          "speaker": "Partner",
+          "text": "Agreed, though it is imperative that we lock key founders into a three-year integration earn-out."
+        },
+        {
+          "speaker": "Partner",
+          "text": "Does the target's recurring revenue justify a six-times valuation multiple?"
+        },
+        {
+          "speaker": "CorpDev",
+          "text": "Provided that due diligence confirms ninety-two percent renewal rates, the deal is accretive by year two."
+        }
+      ],
+      "correctOrder": [
+        "Partner: Does the target's recurring revenue justify a six-times valuation multiple?",
+        "CorpDev: Provided that due diligence confirms ninety-two percent renewal rates, the deal is accretive by year two.",
+        "Partner: Agreed, though it is imperative that we lock key founders into a three-year integration earn-out."
+      ],
+      "explanation": "Valuation challenge -> conditional defense -> retention safeguard."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s344-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 340,
+      "prompt": "[Review from Stage 340] Complete the executive trade-off: \"It is essential that both divisions ___ on a shared payback hurdle.\"",
+      "targetSentence": "It is essential that both divisions agree on a shared payback hurdle.",
+      "options": [
+        "agreed",
+        "agrees",
+        "agree",
+        "agreeing"
+      ],
+      "correctOption": "agree",
+      "explanation": "Reviews Stage 340 mandative subjunctive alignment language."
+    },
+    {
+      "id": "s344-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 286,
+      "prompt": "[Review from Stage 286] Complete the value-anchored statement: \"Our platform ___ measurable ROI within the first ninety days.\"",
+      "targetSentence": "Our platform delivers measurable ROI within the first ninety days.",
+      "options": [
+        "is deliver",
+        "delivers",
+        "deliver",
+        "delivering"
+      ],
+      "correctOption": "delivers",
+      "explanation": "Reviews Stage 286 confident value-anchored phrasing."
+    }
+  ],
+  "contentStatus": "authored"
+}

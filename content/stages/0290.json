@@ -1,0 +1,198 @@
+{
+  "stageId": 290,
+  "stageNumber": 290,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "B2B Proposal Walkthrough & Q&A",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Full client pitch & objection handling",
+  "vocabTheme": "Scope, SLA, onboarding, sign-off",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Leading an end-to-end B2B proposal walkthrough & executive Q&A",
+    "grammarSummary": "Guide senior buyers from scope and SLA guarantees through pricing and onboarding milestones, using B2 emphasis (\"What matters most is...\"), hedging (\"We might want to...\", \"must have\"), and concessive reframing (\"Despite + -ing\") to earn final sign-off.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is guaranteeing a ninety-nine point nine percent uptime SLA across all regional hubs.",
+      "Despite tightening our onboarding schedule to four weeks, every department receives live role-based training.",
+      "We might want to review the SLA credit terms with your legal counsel before Friday sign-off."
+    ],
+    "indonesianNote": "Dalam simulasi presentasi proposal B2B ini, satukan keterampilan menyajikan nilai, menjaga batasan scope dan SLA, menanggapi keberatan harga/jadwal dengan tenang, serta menutup rapat menuju persetujuan resmi (sign-off).",
+    "vocab": [
+      {
+        "word": "SLA",
+        "pos": "noun",
+        "ipa": "/ˌɛs ɛl ˈeɪ/",
+        "meaningEn": "A service-level agreement guaranteeing uptime and response speed",
+        "glossId": "perjanjian tingkat layanan",
+        "example": "Our enterprise SLA commits to a fifteen-minute critical incident response."
+      },
+      {
+        "word": "proposal",
+        "pos": "noun",
+        "ipa": "/prəˈpoʊzəl/",
+        "meaningEn": "A formal commercial offer detailing scope, pricing, and timeline",
+        "glossId": "dokumen proposal komersial",
+        "example": "The revised proposal aligned tightly with their CFO's payback target."
+      },
+      {
+        "word": "redline",
+        "pos": "noun",
+        "ipa": "/ˈrɛdlaɪn/",
+        "meaningEn": "Tracked legal edits proposed during contract review",
+        "glossId": "revisi klausul kontrak",
+        "example": "Legal returned only two minor redlines on the data retention clause."
+      },
+      {
+        "word": "procurement",
+        "pos": "noun",
+        "ipa": "/prəˈkjʊrmənt/",
+        "meaningEn": "The corporate department that vets vendors and approves contracts",
+        "glossId": "tim pengadaan perusahaan",
+        "example": "Sharing our SOC 2 report early sped up procurement approval."
+      },
+      {
+        "word": "renewal",
+        "pos": "noun",
+        "ipa": "/rɪˈnuːəl/",
+        "meaningEn": "Extending an existing subscription contract for another term",
+        "glossId": "perpanjangan kontrak",
+        "example": "Locking a two-year term capped annual renewal increases at four percent."
+      },
+      {
+        "word": "enablement",
+        "pos": "noun",
+        "ipa": "/ɪˈneɪbəlmənt/",
+        "meaningEn": "Hands-on training and resources helping teams adopt new tools",
+        "glossId": "pelatihan pemberdayaan tim",
+        "example": "Structured onboarding enablement boosted first-month usage to eighty percent."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s290-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are walking the VP of Operations and Head of Procurement through your final B2B proposal.",
+      "npcLine": "Before we dig into pricing, summarize how your scope protects our peak-season launch.",
+      "prompt": "Lead with the headline outcome and core SLA commitment.",
+      "targetSentence": "What matters most is launching core dispatch in four weeks backed by a ninety-nine point nine percent uptime SLA.",
+      "options": [
+        "What matters most is launching core dispatch in four weeks backed by a ninety-nine point nine percent uptime SLA.",
+        "We expect to launch core dispatch in roughly four weeks, and we can finalize our formal uptime SLA after onboarding.",
+        "Before reviewing the rollout timeline, let's walk through the legal redlines so procurement has clarity on contract terms.",
+        "What matter most is deploying the core dispatch module in four weeks with reliable uptime across peak season."
+      ],
+      "correctOption": "What matters most is launching core dispatch in four weeks backed by a ninety-nine point nine percent uptime SLA.",
+      "explanation": "Anchors the walkthrough on speed to value and measurable service guarantees."
+    },
+    {
+      "id": "s290-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Procurement pushes back on the annual retainer compared to a cheaper point tool.",
+      "npcLine": "Another vendor quoted fifteen percent less for basic licensing. Why is your proposal higher?",
+      "prompt": "Reframe around bundled onboarding enablement and total cost of ownership without apologizing.",
+      "targetSentence": "Despite quoting a slightly higher base fee, our proposal bundles full enablement and lowers your two-year total cost.",
+      "options": [
+        "If the fifteen-percent gap is blocking procurement today, we can discount our base retainer right away to match their quote.",
+        "In spite of the higher base fee, we price onboarding enablement separately so your team only pays for hours it uses.",
+        "Despite quoting a slightly higher base fee, our proposal bundles full enablement and lowers your two-year total cost.",
+        "Despite we quote a slightly higher base fee, our platform is significantly more reliable than lower-priced competitors."
+      ],
+      "correctOption": "Despite quoting a slightly higher base fee, our proposal bundles full enablement and lowers your two-year total cost.",
+      "explanation": "Holds firm on value by highlighting what is bundled versus hidden add-on costs."
+    },
+    {
+      "id": "s290-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP of Operations raises a concern about past vendors missing onboarding milestones.",
+      "npcLine": "Our last software rollout dragged on for five months because training kept slipping.",
+      "prompt": "Acknowledge their past frustration and explain how your milestone structure prevents it.",
+      "targetSentence": "That five-month drag must have frustrated your managers, which is why we assign a dedicated onboarding lead with weekly checkpoints.",
+      "options": [
+        "Previous rollouts often slip when internal managers cannot attend every training call, so strong client attendance is essential.",
+        "That five-month drag must have frustrated your managers, which is why we assign a dedicated onboarding lead with weekly checkpoints.",
+        "That five-month drag must has frustrated your managers, which is why we share self-serve training videos during week one.",
+        "We prefer keeping onboarding flexible without rigid weekly checkpoints so your operations managers are not overloaded with meetings."
+      ],
+      "correctOption": "That five-month drag must have frustrated your managers, which is why we assign a dedicated onboarding lead with weekly checkpoints.",
+      "explanation": "Empathetic deduction paired with a concrete governance mechanism builds trust."
+    },
+    {
+      "id": "s290-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Procurement mentions that legal redlines could delay full annual sign-off by ten days.",
+      "npcLine": "Legal redlines on the indemnity clause usually take ten business days on our side.",
+      "prompt": "Propose a constructive path so onboarding prep does not stall while legal reviews.",
+      "targetSentence": "We might want to send our standard redline memo to legal today while kicking off technical sandbox prep in parallel.",
+      "options": [
+        "We might wanting to pause technical sandbox preparation until both legal teams finalize the indemnity language next week.",
+        "If procurement could expedite the indemnity review to forty-eight hours, we would avoid any risk to your launch window.",
+        "Because our Q3 pricing expires Friday, we will need the indemnity clause cleared before we can hold your onboarding slot.",
+        "We might want to send our standard redline memo to legal today while kicking off technical sandbox prep in parallel."
+      ],
+      "correctOption": "We might want to send our standard redline memo to legal today while kicking off technical sandbox prep in parallel.",
+      "explanation": "Parallelizing legal review and sandbox setup keeps launch timelines intact."
+    },
+    {
+      "id": "s290-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP asks whether to include an optional warehouse analytics add-on right now or after onboarding.",
+      "npcLine": "Should we fold the custom warehouse analytics add-on into this initial statement of work?",
+      "prompt": "Protect Phase 1 focus with polite B2 preference framing.",
+      "targetSentence": "I'd rather you locked the core dispatch SLA first and added warehouse analytics once your teams clear onboarding.",
+      "options": [
+        "Our implementation policy does not allow discussing analytics add-ons until your first annual contract renewal cycle.",
+        "We can include the custom warehouse analytics add-on in Phase 1 as well, even if it pushes onboarding out by a few weeks.",
+        "I'd rather you locked the core dispatch SLA first and added warehouse analytics once your teams clear onboarding.",
+        "I'd rather you locking the core dispatch SLA now and revisiting warehouse analytics after your teams finish onboarding."
+      ],
+      "correctOption": "I'd rather you locked the core dispatch SLA first and added warehouse analytics once your teams clear onboarding.",
+      "explanation": "\"I'd rather you + past simple\" keeps scope disciplined and customer-centric."
+    },
+    {
+      "id": "s290-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your confident closing line aloud to confirm the path to sign-off.",
+      "targetSentence": "What counts most this week is aligning legal on our two redlines so onboarding kicks off Monday.",
+      "phoneticTip": "Keep steady falling pitch on \"kicks off Monday\"—no uptalk.",
+      "explanation": "A clear, grounded closing turns verbal agreement into concrete execution."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s290-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Complete the proactive risk note: \"What matters most is flagging the ___ early alongside a concrete mitigation plan.\"",
+      "targetSentence": "What matters most is flagging the slippage early alongside a concrete mitigation plan.",
+      "options": [
+        "slippage",
+        "slipped",
+        "slips",
+        "slipping"
+      ],
+      "correctOption": "slippage",
+      "explanation": "Reviews Stage 289 noun \"slippage\" for schedule shifts."
+    },
+    {
+      "id": "s290-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 286,
+      "prompt": "[Review from Stage 286] Complete the value-anchored pitch: \"Despite carrying a higher retainer, our Enterprise tier reaches ___ within five months.\"",
+      "targetSentence": "Despite carrying a higher retainer, our Enterprise tier reaches payback within five months.",
+      "options": [
+        "pays",
+        "payback",
+        "paying",
+        "paid"
+      ],
+      "correctOption": "payback",
+      "explanation": "Reviews Stage 286 commercial term \"payback\" for cost recovery."
+    }
+  ],
+  "contentStatus": "authored"
+}

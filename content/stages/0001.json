@@ -1,0 +1,272 @@
+{
+  "stageId": 1,
+  "stageNumber": 1,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "First Greetings & Saying Hello",
+  "focusTag": "verb_to_be",
+  "grammarFocus": "Verb \"to be\" (I am / You are)",
+  "vocabTheme": "Hello, hi, good morning, goodbye",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Verb \"to be\" (I am / You are)",
+    "grammarSummary": "In English, use \"am\" after I and \"are\" after you when greeting people or stating who you are.",
+    "grammarFormula": "Subject (I / You / He / She / We / They) + am / is / are + complement",
+    "grammarExamples": [
+      "Good morning! I am Tari, your new neighbor.",
+      "Hello! You are right on time for class.",
+      "Hi everyone, we are glad to see you."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, kata kerja \"to be\" (am/is/are) harus selalu ditulis untuk menghubungkan subjek dengan identitas atau keadaan, tidak seperti bahasa Indonesia yang cukup mengatakan \"Saya siswa\" tanpa kata penghubung.",
+    "vocab": [
+      {
+        "word": "hello",
+        "pos": "interjection",
+        "ipa": "/həˈloʊ/",
+        "meaningEn": "A friendly greeting when meeting someone",
+        "glossId": "halo",
+        "example": "Hello, welcome to our English study group!"
+      },
+      {
+        "word": "good morning",
+        "pos": "phrase",
+        "ipa": "/ɡʊd ˈmɔːrnɪŋ/",
+        "meaningEn": "A polite greeting spoken before noon",
+        "glossId": "selamat pagi",
+        "example": "Good morning, Ibu Sari, how are you today?"
+      },
+      {
+        "word": "goodbye",
+        "pos": "interjection",
+        "ipa": "/ɡʊdˈbaɪ/",
+        "meaningEn": "A polite word spoken when leaving",
+        "glossId": "selamat tinggal",
+        "example": "Goodbye, have a safe trip home tonight."
+      },
+      {
+        "word": "neighbor",
+        "pos": "noun",
+        "ipa": "/ˈneɪbər/",
+        "meaningEn": "Someone who lives near your home",
+        "glossId": "tetangga",
+        "example": "You are my friendly neighbor across the hall."
+      },
+      {
+        "word": "welcome",
+        "pos": "interjection",
+        "ipa": "/ˈwɛlkəm/",
+        "meaningEn": "A warm greeting to someone arriving",
+        "glossId": "selamat datang",
+        "example": "Welcome! We are happy you could join us."
+      },
+      {
+        "word": "ready",
+        "pos": "adjective",
+        "ipa": "/ˈrɛdi/",
+        "meaningEn": "Prepared to begin an activity",
+        "glossId": "siap",
+        "example": "I am ready for my first English lesson."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s1-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to introduce yourself.",
+      "targetSentence": "Hello, I am a new student.",
+      "wordTiles": [
+        "hello",
+        "i",
+        "am",
+        "a",
+        "new",
+        "student",
+        "are",
+        "is"
+      ],
+      "hint": "Pair \"I\" with \"am\".",
+      "explanation": "Use \"am\" whenever the subject is \"I\"."
+    },
+    {
+      "id": "s1-ex02",
+      "type": "word_bank",
+      "prompt": "Build a warm welcome sentence.",
+      "targetSentence": "Good morning, you are very early.",
+      "wordTiles": [
+        "good",
+        "morning",
+        "you",
+        "are",
+        "very",
+        "early",
+        "am",
+        "is"
+      ],
+      "hint": "Pair \"you\" with \"are\".",
+      "explanation": "The subject \"you\" always takes \"are\" in the present simple."
+    },
+    {
+      "id": "s1-ex03",
+      "type": "word_bank",
+      "prompt": "Put the farewell greeting in order.",
+      "targetSentence": "Goodbye, I am glad we met.",
+      "wordTiles": [
+        "goodbye",
+        "i",
+        "am",
+        "glad",
+        "we",
+        "met",
+        "is",
+        "you"
+      ],
+      "hint": "Start with \"Goodbye\".",
+      "explanation": "\"I am glad\" expresses polite warmth when saying goodbye."
+    },
+    {
+      "id": "s1-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the greeting: \"Hi, I ___ your new neighbor.\"",
+      "targetSentence": "Hi, I am your new neighbor.",
+      "options": [
+        "be",
+        "are",
+        "am",
+        "is"
+      ],
+      "correctOption": "am",
+      "explanation": "\"I\" always takes \"am\", never \"is\" or \"are\"."
+    },
+    {
+      "id": "s1-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"You ___ welcome in our class.\"",
+      "targetSentence": "You are welcome in our class.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctOption": "are",
+      "explanation": "Use \"are\" with \"you\"."
+    },
+    {
+      "id": "s1-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the verb error.",
+      "flawedSentence": "Hello, I are ready for the lesson.",
+      "targetSentence": "Hello, I am ready for the lesson.",
+      "options": [
+        "Hello, I am ready for the lesson.",
+        "Hello, I is ready for the lesson.",
+        "Hello, I be ready for the lesson.",
+        "Hello, me am ready for the lesson."
+      ],
+      "correctOption": "Hello, I am ready for the lesson.",
+      "explanation": "Replace \"I are\" with \"I am\"."
+    },
+    {
+      "id": "s1-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact greeting.",
+      "targetSentence": "Good morning, I am happy to see you.",
+      "hint": "Listen for \"Good morning\" and \"I am\".",
+      "explanation": "Standard polite morning greeting."
+    },
+    {
+      "id": "s1-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this greeting aloud with a friendly tone.",
+      "targetSentence": "Hello, I am ready to start today.",
+      "phoneticTip": "Lift your voice slightly on \"Hello\" and stress \"ready\".",
+      "explanation": "Clear stress on \"ready\" and \"start\" makes greetings sound natural."
+    },
+    {
+      "id": "s1-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Selamat pagi, saya tetangga barumu.",
+      "prompt": "Translate into English: \"Selamat pagi, saya tetangga barumu.\"",
+      "targetSentence": "Good morning, I am your new neighbor.",
+      "options": [
+        "Good morning, you are my new neighbor.",
+        "Goodbye, she is your new neighbor.",
+        "Good evening, I am your old neighbor.",
+        "Good morning, I am your new neighbor."
+      ],
+      "correctOption": "Good morning, I am your new neighbor.",
+      "explanation": "\"Selamat pagi\" = Good morning, \"saya\" = I am, \"tetangga barumu\" = your new neighbor."
+    },
+    {
+      "id": "s1-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Goodbye, see you tomorrow morning!\"",
+      "targetSentence": "Sampai jumpa besok pagi!",
+      "options": [
+        "Selamat pagi, senang bertemu hari ini!",
+        "Halo, saya siap belajar sekarang!",
+        "Selamat malam, terima kasih banyak!",
+        "Sampai jumpa besok pagi!"
+      ],
+      "correctOption": "Sampai jumpa besok pagi!",
+      "explanation": "\"See you tomorrow morning!\" secara alami diterjemahkan menjadi \"Sampai jumpa besok pagi!\"."
+    },
+    {
+      "id": "s1-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English greeting word with its Indonesian meaning.",
+      "targetSentence": "Matched four core greeting words.",
+      "pairs": [
+        {
+          "left": "hello",
+          "right": "halo"
+        },
+        {
+          "left": "good morning",
+          "right": "selamat pagi"
+        },
+        {
+          "left": "goodbye",
+          "right": "selamat tinggal"
+        },
+        {
+          "left": "ready",
+          "right": "siap"
+        }
+      ],
+      "explanation": "Core A1 greeting vocabulary."
+    },
+    {
+      "id": "s1-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this morning corridor greeting into natural order.",
+      "targetSentence": "Bima: Good morning! Are you the new neighbor? Lani: Yes, I am! Hello, I just moved in. Bima: Welcome to the building!",
+      "dialogueLines": [
+        {
+          "speaker": "Lani",
+          "text": "Yes, I am! Hello, I just moved in."
+        },
+        {
+          "speaker": "Bima",
+          "text": "Welcome to the building!"
+        },
+        {
+          "speaker": "Bima",
+          "text": "Good morning! Are you the new neighbor?"
+        }
+      ],
+      "correctOrder": [
+        "Bima: Good morning! Are you the new neighbor?",
+        "Lani: Yes, I am! Hello, I just moved in.",
+        "Bima: Welcome to the building!"
+      ],
+      "explanation": "Start with the greeting question, confirm with \"Yes, I am\", then offer a welcome."
+    }
+  ],
+  "reviewExercises": [],
+  "contentStatus": "authored"
+}

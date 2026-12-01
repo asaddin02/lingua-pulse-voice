@@ -1,0 +1,268 @@
+{
+  "stageId": 3,
+  "stageNumber": 3,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Pronouncing the English Alphabet",
+  "focusTag": "alphabet_spelling",
+  "grammarFocus": "Spelling names & emails aloud",
+  "vocabTheme": "Letters A–Z, dot, underscore, at-sign",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Spelling names & emails aloud",
+    "grammarSummary": "When spelling aloud, pause slightly between letter groups, say \"double\" for repeated letters, and read email symbols as \"at\", \"dot\", and \"underscore\".",
+    "grammarFormula": "How do you spell [word]? / It is [L-E-T-T-E-R-S] / [user] at [domain] dot [com]",
+    "grammarExamples": [
+      "My surname is spelled W-I-J-A-Y-A.",
+      "My email is rina dot putro at mail dot com.",
+      "That has a double L: B-E-L-L-A."
+    ],
+    "indonesianNote": "Hati-hati membedakan bunyi huruf bahasa Inggris yang sering tertukar bagi penutur Indonesia: A (/eɪ/), E (/iː/), I (/aɪ/), serta G (/dʒiː/) vs J (/dʒeɪ/) dan B (/biː/) vs V (/viː/).",
+    "vocab": [
+      {
+        "word": "spell",
+        "pos": "verb",
+        "ipa": "/spɛl/",
+        "meaningEn": "To say or write the letters of a word in order",
+        "glossId": "mengeja",
+        "example": "Could you spell your last name for the form?"
+      },
+      {
+        "word": "surname",
+        "pos": "noun",
+        "ipa": "/ˈsɜːrneɪm/",
+        "meaningEn": "Your family name or last name",
+        "glossId": "nama keluarga",
+        "example": "Her surname starts with the letter K."
+      },
+      {
+        "word": "dot",
+        "pos": "noun",
+        "ipa": "/dɑːt/",
+        "meaningEn": "The period symbol used in web and email addresses",
+        "glossId": "titik",
+        "example": "Type my email with a dot between my two names."
+      },
+      {
+        "word": "underscore",
+        "pos": "noun",
+        "ipa": "/ˈʌndərskɔːr/",
+        "meaningEn": "The low horizontal line symbol (_)",
+        "glossId": "garis bawah",
+        "example": "My username uses an underscore after my initials."
+      },
+      {
+        "word": "capital letter",
+        "pos": "noun",
+        "ipa": "/ˈkæpɪtəl ˈlɛtər/",
+        "meaningEn": "An uppercase letter like A, B, or C",
+        "glossId": "huruf kapital",
+        "example": "Start every city name with a capital letter."
+      },
+      {
+        "word": "double",
+        "pos": "adjective",
+        "ipa": "/ˈdʌbəl/",
+        "meaningEn": "Two identical letters appearing side by side",
+        "glossId": "ganda",
+        "example": "Anna is spelled A, double N, A."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s3-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this spelling request with clear rising intonation.",
+      "targetSentence": "How do you spell your surname?",
+      "phoneticTip": "Stress \"spell\" and \"sur-\"; keep the /s/ crisp.",
+      "explanation": "Standard polite way to ask for someone's spelling."
+    },
+    {
+      "id": "s3-ex02",
+      "type": "speak_phrase",
+      "prompt": "Read this email address aloud smoothly.",
+      "targetSentence": "My email is rina dot santoso at mail dot com.",
+      "phoneticTip": "Pause briefly before \"at\" and \"dot\" so the listener catches each part.",
+      "explanation": "Say \"dot\" for periods and \"at\" for the @ symbol."
+    },
+    {
+      "id": "s3-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice saying a repeated letter clearly.",
+      "targetSentence": "It is spelled with a double L and a final A.",
+      "phoneticTip": "Pronounce \"double\" clearly and hold the /l/ tongue tip on the ridge.",
+      "explanation": "Saying \"double\" prevents listeners from missing repeated letters."
+    },
+    {
+      "id": "s3-ex04",
+      "type": "speak_phrase",
+      "prompt": "Speak this username aloud, emphasizing the underscore.",
+      "targetSentence": "The handle is budi underscore dev at inbox dot org.",
+      "phoneticTip": "Stress the first syllable of \"UN-der-score\".",
+      "explanation": "Technical usernames often include underscores and hyphens."
+    },
+    {
+      "id": "s3-ex05",
+      "type": "speak_phrase",
+      "prompt": "Confirm a tricky letter contrast aloud.",
+      "targetSentence": "That is V as in victory, not B as in boy.",
+      "phoneticTip": "Touch upper teeth to lower lip for /v/; close both lips for /b/.",
+      "explanation": "Giving an example word avoids confusion on the phone."
+    },
+    {
+      "id": "s3-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice spelling a short name with clear vowel letters.",
+      "targetSentence": "My first name is spelled A-R-I-F, capital A.",
+      "phoneticTip": "Keep A (/eɪ/) distinct from I (/aɪ/).",
+      "explanation": "Clear vowel letter names prevent common A/E/I mix-ups."
+    },
+    {
+      "id": "s3-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "very",
+      "options": [
+        "very",
+        "ferry"
+      ],
+      "correctOption": "very",
+      "minimalPair": {
+        "targetWord": "very",
+        "contrastWord": "ferry",
+        "targetIpa": "/ˈvɛri/",
+        "contrastIpa": "/ˈfɛri/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Feel vocal cord vibration for /v/ in \"very\".",
+      "explanation": "\"Very\" begins with voiced /v/, whereas \"ferry\" begins with voiceless /f/."
+    },
+    {
+      "id": "s3-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/p/ vs /b/).",
+      "targetSentence": "pack",
+      "options": [
+        "back",
+        "pack"
+      ],
+      "correctOption": "pack",
+      "minimalPair": {
+        "targetWord": "pack",
+        "contrastWord": "back",
+        "targetIpa": "/pæk/",
+        "contrastIpa": "/bæk/",
+        "phonemeContrast": "/p/ vs /b/"
+      },
+      "phoneticTip": "Listen for the clear puff of air on initial /p/.",
+      "explanation": "\"Pack\" starts with aspirated /p/, contrasting with voiced /b/ in \"back\"."
+    },
+    {
+      "id": "s3-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact spelling instruction.",
+      "targetSentence": "Please spell your surname with a capital letter.",
+      "hint": "Listen for \"surname\" and \"capital letter\".",
+      "explanation": "Useful at hotel desks and registration counters."
+    },
+    {
+      "id": "s3-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the email phrasing you hear.",
+      "targetSentence": "Send the receipt to maya dot lim at mail dot com.",
+      "hint": "Write \"dot\" and \"at\" as spoken.",
+      "explanation": "Dictating emails clearly speeds up check-in."
+    },
+    {
+      "id": "s3-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this reception desk spelling check.",
+      "targetSentence": "Clerk: Could you spell your surname, please? Guest: Sure, it is H-A-K-I-M. Clerk: Got it, thank you!",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "Got it, thank you!"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Sure, it is H-A-K-I-M."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Could you spell your surname, please?"
+        }
+      ],
+      "correctOrder": [
+        "Clerk: Could you spell your surname, please?",
+        "Guest: Sure, it is H-A-K-I-M.",
+        "Clerk: Got it, thank you!"
+      ],
+      "explanation": "Request -> spell letter by letter -> confirm."
+    },
+    {
+      "id": "s3-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this email confirmation exchange.",
+      "targetSentence": "Host: Is there a dot in your email? Visitor: No, it is an underscore between my names. Host: Thanks, I just sent the invite.",
+      "dialogueLines": [
+        {
+          "speaker": "Visitor",
+          "text": "No, it is an underscore between my names."
+        },
+        {
+          "speaker": "Host",
+          "text": "Is there a dot in your email?"
+        },
+        {
+          "speaker": "Host",
+          "text": "Thanks, I just sent the invite."
+        }
+      ],
+      "correctOrder": [
+        "Host: Is there a dot in your email?",
+        "Visitor: No, it is an underscore between my names.",
+        "Host: Thanks, I just sent the invite."
+      ],
+      "explanation": "Clarifying dot vs. underscore prevents bounced emails."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s3-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 2,
+      "prompt": "[Review from Stage 2] Choose the natural contraction: \"Hello, ___ Reza from accounting.\"",
+      "targetSentence": "Hello, I'm Reza from accounting.",
+      "options": [
+        "I'm",
+        "Me'm",
+        "I's",
+        "I're"
+      ],
+      "correctOption": "I'm",
+      "explanation": "\"I am\" contracts to \"I'm\"."
+    },
+    {
+      "id": "s3-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 1,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Selamat pagi, saya tetangga barumu.",
+      "prompt": "[Review from Stage 1] Translate: \"Selamat pagi, saya tetangga barumu.\"",
+      "targetSentence": "Good morning, I am your new neighbor.",
+      "options": [
+        "Good morning, you are my new neighbor.",
+        "Good morning, I am your new neighbor.",
+        "Goodbye, she is your new neighbor.",
+        "Good evening, I am your old neighbor."
+      ],
+      "correctOption": "Good morning, I am your new neighbor.",
+      "explanation": "Reviews Stage 1 \"I am\" and morning greeting."
+    }
+  ],
+  "contentStatus": "authored"
+}

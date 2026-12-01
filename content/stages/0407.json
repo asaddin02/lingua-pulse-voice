@@ -1,0 +1,323 @@
+{
+  "stageId": 407,
+  "stageNumber": 407,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Negotiating a Strategic Joint Venture",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Complex conditional structures & governance",
+  "vocabTheme": "IP, revenue share, exit clauses",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Negotiating a Strategic Joint Venture",
+    "grammarSummary": "Joint-venture negotiations demand airtight conditional clauses ('Provided that...', 'Were either party to...', 'Had we structured...') and mandative subjunctives to define intellectual property ownership, revenue tiers, and exit triggers cleanly.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that foreground IP remains jointly licensed, we can contribute our proprietary inference engine.",
+      "Were either partner to miss two consecutive funding calls, voting control would shift proportionally.",
+      "It is imperative that the exit clause specify an independent valuation method before signing."
+    ],
+    "indonesianNote": "Dalam negosiasi usaha patungan (joint venture), klausa bersyarat formal seperti 'Provided that...' dan 'Were either partner to...' memastikan hak kekayaan intelektual (HAKI), bagi hasil, dan klausul keluar diatur tanpa celah ambigu.",
+    "vocab": [
+      {
+        "word": "joint venture",
+        "pos": "noun",
+        "ipa": "/dʒɔɪnt ˈvɛntʃər/",
+        "meaningEn": "A shared business entity formed by two organizations for one goal",
+        "glossId": "usaha patungan",
+        "example": "The regional joint venture pairs our software with their distribution network."
+      },
+      {
+        "word": "foreground IP",
+        "pos": "noun",
+        "ipa": "/ˈfɔːrɡraʊnd aɪˈpiː/",
+        "meaningEn": "New intellectual property created jointly during a partnership",
+        "glossId": "HAKI hasil kolaborasi",
+        "example": "Both legal teams agreed that foreground IP will be co-owned equally."
+      },
+      {
+        "word": "deadlock",
+        "pos": "noun",
+        "ipa": "/ˈdɛdlɑːk/",
+        "meaningEn": "A stalemate where equal voting partners cannot pass a decision",
+        "glossId": "kebuntuan suara",
+        "example": "Our governance charter includes a mediation step to resolve board deadlock."
+      },
+      {
+        "word": "buyout",
+        "pos": "noun",
+        "ipa": "/ˈbaɪaʊt/",
+        "meaningEn": "The purchase of a partner's entire equity stake under agreed terms",
+        "glossId": "pengambilalihan saham",
+        "example": "A fair buyout formula protects both sides if strategic priorities diverge."
+      },
+      {
+        "word": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "meaningEn": "The formal rules and board structure overseeing an organization",
+        "glossId": "tata kelola",
+        "example": "Clear governance prevents operational friction once the venture begins hiring."
+      },
+      {
+        "word": "royalty",
+        "pos": "noun",
+        "ipa": "/ˈrɔɪəlti/",
+        "meaningEn": "An ongoing fee paid for licensing patented technology or content",
+        "glossId": "royalti lisensi",
+        "example": "The licensing schedule sets a tiered royalty once annual revenue passes ten million."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s407-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to stipulate an IP licensing condition.",
+      "targetSentence": "Provided that background patents remain ours, we will license the core engine.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "background",
+        "patents",
+        "remain",
+        "ours",
+        "we",
+        "will",
+        "license",
+        "the",
+        "core",
+        "engine",
+        "remains",
+        "unless"
+      ],
+      "hint": "Start with 'Provided that' followed by plural 'background patents'.",
+      "explanation": "Clearly separates pre-existing background patents from the licensed venture engine."
+    },
+    {
+      "id": "s407-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted hypothetical clause addressing board deadlock.",
+      "targetSentence": "Were a voting deadlock to persist, an independent mediator would intervene.",
+      "wordTiles": [
+        "were",
+        "a",
+        "voting",
+        "deadlock",
+        "to",
+        "persist",
+        "an",
+        "independent",
+        "mediator",
+        "would",
+        "intervene",
+        "was",
+        "persisting"
+      ],
+      "hint": "Use 'Were + subject + to + base verb'.",
+      "explanation": "Inverted second conditional frames contingency clauses crisply in contract discussions."
+    },
+    {
+      "id": "s407-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a strict exit-clause requirement.",
+      "targetSentence": "It is imperative that the buyout clause define an objective valuation floor.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "the",
+        "buyout",
+        "clause",
+        "define",
+        "an",
+        "objective",
+        "valuation",
+        "floor",
+        "defines",
+        "defined"
+      ],
+      "hint": "Use bare infinitive 'define' after 'imperative that'.",
+      "explanation": "Subjunctive 'define' signals a mandatory legal safeguard."
+    },
+    {
+      "id": "s407-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the governance reflection: \"Not only ___ clear governance protect minority partners, it also accelerates annual budgeting.\"",
+      "targetSentence": "Not only does clear governance protect minority partners, it also accelerates annual budgeting.",
+      "options": [
+        "do",
+        "is",
+        "does",
+        "has"
+      ],
+      "correctOption": "does",
+      "explanation": "Uncountable singular 'clear governance' takes inverted auxiliary 'does'."
+    },
+    {
+      "id": "s407-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the retrospective deal lesson: \"___ both parties defined revenue tiers upfront, the Q3 royalty dispute would never have arisen.\"",
+      "targetSentence": "Had both parties defined revenue tiers upfront, the Q3 royalty dispute would never have arisen.",
+      "options": [
+        "Did",
+        "Should",
+        "Had",
+        "Were"
+      ],
+      "correctOption": "Had",
+      "explanation": "Inverted third conditional ('Had + subject + past participle') reflects on a preventable past dispute."
+    },
+    {
+      "id": "s407-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the subjunctive error in this joint-venture clause.",
+      "flawedSentence": "It is essential that every quarterly royalty statement undergoes external verification.",
+      "targetSentence": "It is essential that every quarterly royalty statement undergo external verification.",
+      "options": [
+        "It is essential that every quarterly royalty statement undergo external verification.",
+        "It is essential that every quarterly royalty statement undergoing external verification.",
+        "It is essential that every quarterly royalty statement underwent external verification.",
+        "It is essential that every quarterly royalty statement to undergo external verification."
+      ],
+      "correctOption": "It is essential that every quarterly royalty statement undergo external verification.",
+      "explanation": "Mandative subjunctive uses bare infinitive 'undergo' instead of 'undergoes'."
+    },
+    {
+      "id": "s407-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact joint-venture negotiation point.",
+      "targetSentence": "Seldom do fifty-fifty equity splits survive without a pre-agreed tiebreaker mechanism.",
+      "hint": "Notice 'Seldom do' and 'tiebreaker mechanism'.",
+      "explanation": "Negative inversion highlights a classic joint-venture governance risk."
+    },
+    {
+      "id": "s407-ex08",
+      "type": "speak_phrase",
+      "prompt": "State this revenue-share boundary aloud with calm negotiation poise.",
+      "targetSentence": "We are prepared to increase your regional revenue share provided that minimum distribution volumes are guaranteed.",
+      "phoneticTip": "Pause subtly before 'provided that' and stress 'minimum distribution volumes' firmly.",
+      "explanation": "Links a commercial concession directly to a verifiable performance commitment."
+    },
+    {
+      "id": "s407-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan tata kelola usaha patungan tetap seimbang, kami siap menanamkan modal tahap kedua.",
+      "prompt": "Translate into formal negotiation English: \"Asalkan tata kelola usaha patungan tetap seimbang, kami siap menanamkan modal tahap kedua.\"",
+      "targetSentence": "Provided that joint venture governance remains balanced, we are ready to deploy the second capital tranche.",
+      "options": [
+        "Seldom is joint venture governance balanced when we deploy the second tranche.",
+        "Had joint venture governance stayed balanced, we will deploy capital next week.",
+        "Provided that joint venture governance remaining balanced, we deploy capital immediately.",
+        "Provided that joint venture governance remains balanced, we are ready to deploy the second capital tranche."
+      ],
+      "correctOption": "Provided that joint venture governance remains balanced, we are ready to deploy the second capital tranche.",
+      "explanation": "'Asalkan...' translates cleanly to 'Provided that...' in formal investment terms."
+    },
+    {
+      "id": "s407-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Clear exit clauses protect both partners if market priorities diverge.\"",
+      "targetSentence": "Klausul keluar yang jelas melindungi kedua mitra apabila prioritas pasar mulai berbeda.",
+      "options": [
+        "Prioritas pasar yang sama membuat perjanjian keluar tidak lagi diperlukan.",
+        "Klausul keluar yang jelas melindungi kedua mitra apabila prioritas pasar mulai berbeda.",
+        "Klausul keluar hanya menguntungkan pemegang saham mayoritas saat negosiasi berakhir.",
+        "Kedua mitra wajib membubarkan usaha patungan setiap kali pasar berubah."
+      ],
+      "correctOption": "Klausul keluar yang jelas melindungi kedua mitra apabila prioritas pasar mulai berbeda.",
+      "explanation": "Menerjemahkan 'exit clauses' dan 'priorities diverge' secara alami dan akurat."
+    },
+    {
+      "id": "s407-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each joint-venture term with its Indonesian gloss.",
+      "targetSentence": "Matched four joint-venture governance terms.",
+      "pairs": [
+        {
+          "left": "joint venture",
+          "right": "usaha patungan"
+        },
+        {
+          "left": "deadlock",
+          "right": "kebuntuan suara"
+        },
+        {
+          "left": "buyout",
+          "right": "pengambilalihan saham"
+        },
+        {
+          "left": "governance",
+          "right": "tata kelola"
+        }
+      ],
+      "explanation": "Solidifies core C1+ legal and corporate structuring terms."
+    },
+    {
+      "id": "s407-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this joint-venture term-sheet discussion in natural sequence.",
+      "targetSentence": "Partner: Who retains ownership of algorithms built inside the joint venture? Counsel: Foreground IP would be co-owned, while each side keeps its pre-existing patents. Partner: That works for us, provided that neither partner can sublicense our core code to rivals.",
+      "dialogueLines": [
+        {
+          "speaker": "Partner",
+          "text": "That works for us, provided that neither partner can sublicense our core code to rivals."
+        },
+        {
+          "speaker": "Partner",
+          "text": "Who retains ownership of algorithms built inside the joint venture?"
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Foreground IP would be co-owned, while each side keeps its pre-existing patents."
+        }
+      ],
+      "correctOrder": [
+        "Partner: Who retains ownership of algorithms built inside the joint venture?",
+        "Counsel: Foreground IP would be co-owned, while each side keeps its pre-existing patents.",
+        "Partner: That works for us, provided that neither partner can sublicense our core code to rivals."
+      ],
+      "explanation": "IP question -> background vs. foreground split -> conditional non-sublicense safeguard."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s407-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 406,
+      "prompt": "[Review from Stage 406] Choose the strategy-offsite noun: \"Every annual plan requires naming at least one explicit ___.\"",
+      "targetSentence": "Every annual plan requires naming at least one explicit trade-off.",
+      "options": [
+        "premise",
+        "jargon",
+        "trade-off",
+        "deadlock"
+      ],
+      "correctOption": "trade-off",
+      "explanation": "Reviews 'trade-off' from Stage 406 on executive strategy alignment."
+    },
+    {
+      "id": "s407-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 404,
+      "prompt": "[Review from Stage 404] Select the sentence that fixes the conditional inversion.",
+      "flawedSentence": "Were we accepting unverified claims, our board credibility would erode.",
+      "targetSentence": "Were we to accept unverified claims, our board credibility would erode.",
+      "options": [
+        "Were we accept unverified claims, our board credibility would erode.",
+        "Was we to accept unverified claims, our board credibility would erode.",
+        "Were we to accepted unverified claims, our board credibility would erode.",
+        "Were we to accept unverified claims, our board credibility would erode."
+      ],
+      "correctOption": "Were we to accept unverified claims, our board credibility would erode.",
+      "explanation": "Reviews 'Were + subject + to + base verb' from Stage 404."
+    }
+  ],
+  "contentStatus": "authored"
+}

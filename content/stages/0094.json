@@ -1,0 +1,317 @@
+{
+  "stageId": 94,
+  "stageNumber": 94,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Ordering a 3-Course Dinner",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "Would like vs. like; ordering for others",
+  "vocabTheme": "Appetizer, main course, dessert, tip",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Would like vs. like; ordering for others",
+    "grammarSummary": "Use \"like\" for general food tastes (\"I like spicy soup\") and \"would like\" / \"'d like\" for what you want to order right now (\"I'd like the mushroom soup as an appetizer\"). Use \"She'd like...\" or \"For my friend, ...\" when ordering for someone else.",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "I like seafood in general, so tonight I'd like the grilled prawns.",
+      "We'd like to share the spring rolls as an appetizer, please.",
+      "For his main course, my brother would like the beef stew."
+    ],
+    "indonesianNote": "Bedakan \"I like\" (suka secara umum) dengan \"I'd like\" / \"I would like\" (ingin memesan saat ini). Mengatakan \"I want\" kepada pelayan terdengar kurang sopan—selalu gunakan \"I'd like\" atau \"Can I have\".",
+    "vocab": [
+      {
+        "word": "appetizer",
+        "pos": "noun",
+        "ipa": "/ˈæpətaɪzər/",
+        "meaningEn": "A small dish served before the main meal",
+        "glossId": "hidangan pembuka",
+        "example": "We ordered garlic bread as an appetizer to share."
+      },
+      {
+        "word": "main course",
+        "pos": "noun",
+        "ipa": "/meɪn kɔːrs/",
+        "meaningEn": "The largest and central dish of a meal",
+        "glossId": "hidangan utama",
+        "example": "For my main course, I'd like the roasted duck."
+      },
+      {
+        "word": "dessert",
+        "pos": "noun",
+        "ipa": "/dɪˈzɜːrt/",
+        "meaningEn": "A sweet dish eaten at the end of a meal",
+        "glossId": "hidangan penutup",
+        "example": "Would you like to see the dessert menu?"
+      },
+      {
+        "word": "tip",
+        "pos": "noun",
+        "ipa": "/tɪp/",
+        "meaningEn": "Extra money left to thank a server for good service",
+        "glossId": "uang tip",
+        "example": "They left a generous tip because the waiter was attentive."
+      },
+      {
+        "word": "share",
+        "pos": "verb",
+        "ipa": "/ʃɛər/",
+        "meaningEn": "To divide one dish among two or more people",
+        "glossId": "berbagi",
+        "example": "Let's share the fruit tart after dinner."
+      },
+      {
+        "word": "sparkling water",
+        "pos": "noun",
+        "ipa": "/ˈspɑːrklɪŋ ˈwɔːtər/",
+        "meaningEn": "Drinking water with light carbonation bubbles",
+        "glossId": "air soda tawar",
+        "example": "Could we start with a bottle of sparkling water?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s94-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to order a starter politely.",
+      "targetSentence": "I'd like the tomato soup as an appetizer.",
+      "wordTiles": [
+        "i'd",
+        "like",
+        "the",
+        "tomato",
+        "soup",
+        "as",
+        "an",
+        "appetizer",
+        "want",
+        "a"
+      ],
+      "hint": "Use \"I'd like\" and \"an\" before \"appetizer\".",
+      "explanation": "\"I'd like\" is polite for ordering right now, and \"appetizer\" begins with a vowel sound."
+    },
+    {
+      "id": "s94-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence ordering a main course for your friend.",
+      "targetSentence": "My friend would like the grilled fish for her main course.",
+      "wordTiles": [
+        "my",
+        "friend",
+        "would",
+        "like",
+        "the",
+        "grilled",
+        "fish",
+        "for",
+        "her",
+        "main",
+        "course",
+        "likes",
+        "his"
+      ],
+      "hint": "Use \"would like\" for ordering on someone's behalf.",
+      "explanation": "\"Would like\" stays the same for all subjects (he/she/they would like)."
+    },
+    {
+      "id": "s94-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to request dessert politely.",
+      "targetSentence": "Can I have the chocolate cake for dessert please?",
+      "wordTiles": [
+        "can",
+        "i",
+        "have",
+        "the",
+        "chocolate",
+        "cake",
+        "for",
+        "dessert",
+        "please",
+        "desert",
+        "having"
+      ],
+      "hint": "Remember \"dessert\" has two S's.",
+      "explanation": "\"Can I have ..., please?\" is friendly and natural for ordering dessert."
+    },
+    {
+      "id": "s94-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the contrast: \"I ___ spicy curries, so tonight I'd like the green curry.\"",
+      "targetSentence": "I like spicy curries, so tonight I'd like the green curry.",
+      "options": [
+        "like",
+        "would like",
+        "liking",
+        "liked"
+      ],
+      "correctOption": "like",
+      "explanation": "Use \"like\" (without \"would\") to express a general food preference."
+    },
+    {
+      "id": "s94-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the polite offer: \"___ you like still or sparkling water for the table?\"",
+      "targetSentence": "Would you like still or sparkling water for the table?",
+      "options": [
+        "Would",
+        "Have",
+        "Are",
+        "Do"
+      ],
+      "correctOption": "Would",
+      "explanation": "\"Would you like...?\" is the polite way to offer food or drinks."
+    },
+    {
+      "id": "s94-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the ordering phrase.",
+      "flawedSentence": "She likes to order the roast lamb for her main course tonight.",
+      "targetSentence": "She would like to order the roast lamb for her main course tonight.",
+      "options": [
+        "She likes to order the roast lamb for her main course tonight.",
+        "She would likes to order the roast lamb tonight.",
+        "She would like to order the roast lamb for her main course tonight.",
+        "She liking to order the roast lamb tonight."
+      ],
+      "correctOption": "She would like to order the roast lamb for her main course tonight.",
+      "explanation": "Use \"would like\" (never \"would likes\") for a specific meal order tonight."
+    },
+    {
+      "id": "s94-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the dinner order.",
+      "targetSentence": "Could I have two spoons so we can share the dessert?",
+      "hint": "Listen for \"Could I have\" and \"share\".",
+      "explanation": "\"Could I have...?\" politely requests extra tableware."
+    },
+    {
+      "id": "s94-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this complete dinner order aloud clearly.",
+      "targetSentence": "We'd like to start with the dumplings, please.",
+      "phoneticTip": "Pronounce \"We'd\" (/wiːd/) smoothly and pause lightly before \"please\".",
+      "explanation": "\"We'd like to start with...\" is a natural phrase for appetizers."
+    },
+    {
+      "id": "s94-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Untuk hidangan utama, saya ingin memesan steak daging sapi.",
+      "prompt": "Translate into English: \"Untuk hidangan utama, saya ingin memesan steak daging sapi.\"",
+      "targetSentence": "For the main course, I'd like to order the beef steak.",
+      "options": [
+        "For the dessert, I want the beef steak right now.",
+        "For the appetizer, I like eating beef steak every day.",
+        "After the tip, I ordered a chicken steak.",
+        "For the main course, I'd like to order the beef steak."
+      ],
+      "correctOption": "For the main course, I'd like to order the beef steak.",
+      "explanation": "\"Hidangan utama\" = main course; \"saya ingin memesan\" = I'd like to order."
+    },
+    {
+      "id": "s94-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Is the service tip already included on the bill?\"",
+      "targetSentence": "Apakah uang tip layanan sudah termasuk di dalam tagihan?",
+      "options": [
+        "Bolehkah kami membayar tagihan di pintu masuk?",
+        "Apakah uang tip layanan sudah termasuk di dalam tagihan?",
+        "Apakah hidangan penutup sudah habis malam ini?",
+        "Berapa harga air soda tawar di menu ini?"
+      ],
+      "correctOption": "Apakah uang tip layanan sudah termasuk di dalam tagihan?",
+      "explanation": "\"Included on the bill\" = termasuk di dalam tagihan."
+    },
+    {
+      "id": "s94-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each 3-course dining term with its Indonesian meaning.",
+      "targetSentence": "Matched four restaurant dining words.",
+      "pairs": [
+        {
+          "left": "appetizer",
+          "right": "hidangan pembuka"
+        },
+        {
+          "left": "main course",
+          "right": "hidangan utama"
+        },
+        {
+          "left": "dessert",
+          "right": "hidangan penutup"
+        },
+        {
+          "left": "tip",
+          "right": "uang tip"
+        }
+      ],
+      "explanation": "Essential terms for full-service restaurants."
+    },
+    {
+      "id": "s94-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this three-course ordering conversation in natural order.",
+      "targetSentence": "Waiter: Are you ready to order your dinner tonight? Guest: Yes—we'd like the spring rolls to share, and I'd like the grilled salmon for my main course. Waiter: Wonderful choice, and would you like any drinks to start?",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "Yes—we'd like the spring rolls to share, and I'd like the grilled salmon for my main course."
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Wonderful choice, and would you like any drinks to start?"
+        },
+        {
+          "speaker": "Waiter",
+          "text": "Are you ready to order your dinner tonight?"
+        }
+      ],
+      "correctOrder": [
+        "Waiter: Are you ready to order your dinner tonight?",
+        "Guest: Yes—we'd like the spring rolls to share, and I'd like the grilled salmon for my main course.",
+        "Waiter: Wonderful choice, and would you like any drinks to start?"
+      ],
+      "explanation": "Server asks if ready -> guest orders appetizer and main -> server asks about drinks."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s94-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 93,
+      "prompt": "[Review from Stage 93] Complete: \"Could I have the dressing ___ the side, please?\"",
+      "targetSentence": "Could I have the dressing on the side, please?",
+      "options": [
+        "on",
+        "in",
+        "to",
+        "at"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews restaurant phrase \"on the side\" from Stage 93."
+    },
+    {
+      "id": "s94-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 92,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami tidak punya tepung di lemari dapur.",
+      "prompt": "[Review from Stage 92] Translate: \"Kami tidak punya tepung di lemari dapur.\"",
+      "targetSentence": "We don't have any flour in the kitchen cupboard.",
+      "options": [
+        "We have a few flour in the kitchen cupboard.",
+        "We don't have any flour in the kitchen cupboard.",
+        "We didn't bought any flour yesterday.",
+        "We don't have some flour in the kitchen cupboard."
+      ],
+      "correctOption": "We don't have any flour in the kitchen cupboard.",
+      "explanation": "Reviews negative \"any\" with uncountable nouns from Stage 92."
+    }
+  ],
+  "contentStatus": "authored"
+}

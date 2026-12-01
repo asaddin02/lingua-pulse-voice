@@ -1,0 +1,326 @@
+{
+  "stageId": 384,
+  "stageNumber": 384,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Moderating an Industry Panel Discussion",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Ellipsis, substitution & lively bridging",
+  "vocabTheme": "Panelists, synthesis, audience Q&A",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Ellipsis, substitution & lively bridging",
+    "grammarSummary": "Skilled moderators keep panels brisk by synthesizing views with crisp ellipsis (\"so does Maya\", \"if so\") while using C1 inversion, subjunctives, and conditionals to steer debates and protect Q&A time.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom do two regulators agree on AI liability, yet both panelists do on audit trails.",
+      "It is imperative that every speaker keep closing remarks under sixty seconds.",
+      "Were we to open the floor now, which audience question should we tackle first?"
+    ],
+    "indonesianNote": "Moderator panel yang cekatan menghindari pengulangan kata yang bertele-tele dengan memakai substitusi (\"so do\", \"if so\") serta mengarahkan jalannya diskusi secara tegas lewat inversi (\"Seldom do...\") dan syarat waktu (\"Provided that...\").",
+    "vocab": [
+      {
+        "word": "panelist",
+        "pos": "noun",
+        "ipa": "/ˈpænəlɪst/",
+        "meaningEn": "An invited expert sharing viewpoints during a moderated stage discussion",
+        "glossId": "pembicara panel",
+        "example": "Each panelist brought a distinct regulatory lens to the energy transition debate."
+      },
+      {
+        "word": "synthesis",
+        "pos": "noun",
+        "ipa": "/ˈsɪnθəsɪs/",
+        "meaningEn": "Distilling multiple viewpoints into a single clear, unified takeaway",
+        "glossId": "sintesis gagasan",
+        "example": "A crisp mid-panel synthesis helps the audience track where experts actually diverge."
+      },
+      {
+        "word": "bridging",
+        "pos": "noun",
+        "ipa": "/ˈbrɪdʒɪŋ/",
+        "meaningEn": "Smoothly connecting one speaker's point to the next panelist's question",
+        "glossId": "teknik menjembatani topik",
+        "example": "Natural bridging turns four separate monologues into a lively conversation."
+      },
+      {
+        "word": "interject",
+        "pos": "verb",
+        "ipa": "/ˌɪntərˈdʒɛkt/",
+        "meaningEn": "To step in politely to redirect or balance a long answer",
+        "glossId": "menyela dengan sopan",
+        "example": "Great moderators interject warmly before one speaker dominates the microphone."
+      },
+      {
+        "word": "rebuttal",
+        "pos": "noun",
+        "ipa": "/rɪˈbʌtəl/",
+        "meaningEn": "A focused counter-argument responding directly to another speaker's claim",
+        "glossId": "sanggahan terarah",
+        "example": "Provided that we allow a brief rebuttal, the debate stays sharp and fair."
+      },
+      {
+        "word": "floor",
+        "pos": "noun",
+        "ipa": "/flɔːr/",
+        "meaningEn": "The audience section invited to ask questions during open Q&A",
+        "glossId": "sesi tanya jawab audiens",
+        "example": "With ten minutes left, let's open the floor to questions from the back rows."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s384-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight rare agreement between competing panelists.",
+      "targetSentence": "Seldom do rival founders agree on pricing, yet both panelists certainly do today.",
+      "wordTiles": [
+        "seldom",
+        "do",
+        "rival",
+        "founders",
+        "agree",
+        "on",
+        "pricing",
+        "yet",
+        "both",
+        "panelists",
+        "certainly",
+        "do",
+        "today",
+        "does",
+        "agreed"
+      ],
+      "hint": "Use \"do\" twice: once inverted after \"Seldom\", and once as substitution at the end.",
+      "explanation": "\"Seldom do...\" pairs negative inversion with crisp verbal substitution (\"certainly do\")."
+    },
+    {
+      "id": "s384-ex02",
+      "type": "word_bank",
+      "prompt": "Build a moderator's timekeeping rule using the mandative subjunctive.",
+      "targetSentence": "It is imperative that each panelist keep closing remarks under one minute.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "each",
+        "panelist",
+        "keep",
+        "closing",
+        "remarks",
+        "under",
+        "one",
+        "minute",
+        "keeps",
+        "keeping"
+      ],
+      "hint": "Keep the base verb \"keep\" after \"each panelist\".",
+      "explanation": "The mandative subjunctive conveys polite firmness when setting stage ground rules."
+    },
+    {
+      "id": "s384-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional bridging promise to protect audience Q&A.",
+      "targetSentence": "Provided that we wrap this round briskly, we can take four floor questions.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "wrap",
+        "this",
+        "round",
+        "briskly",
+        "we",
+        "can",
+        "take",
+        "four",
+        "floor",
+        "questions",
+        "wrapped",
+        "unless"
+      ],
+      "hint": "Open with \"Provided that we wrap...\".",
+      "explanation": "\"Provided that\" gently nudges speakers toward brevity without sounding abrupt."
+    },
+    {
+      "id": "s384-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the moderator's synthesis: \"Not only ___ Elena challenge the cost forecast, she also offered a sharper benchmark.\"",
+      "targetSentence": "Not only did Elena challenge the cost forecast, she also offered a sharper benchmark.",
+      "options": [
+        "was",
+        "had",
+        "does",
+        "did"
+      ],
+      "correctOption": "did",
+      "explanation": "Past-tense negative inversion requires \"did\" + base verb \"challenge\" to match \"offered\"."
+    },
+    {
+      "id": "s384-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical stage pivot: \"___ we to test that policy in emerging markets, how quickly would adoption shift?\"",
+      "targetSentence": "Were we to test that policy in emerging markets, how quickly would adoption shift?",
+      "options": [
+        "Had",
+        "Were",
+        "Should",
+        "Did"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were we to test...\" bridges a theoretical comment into a lively real-world hypothetical."
+    },
+    {
+      "id": "s384-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is essential that the moderator bridges contrasting views without taking sides.",
+      "targetSentence": "It is essential that the moderator bridge contrasting views without taking sides.",
+      "options": [
+        "It is essential that the moderator bridged contrasting views without taking sides.",
+        "It is essential that the moderator bridge contrasting views without taking sides.",
+        "It is essential that the moderator bridging contrasting views without taking sides.",
+        "It is essential for the moderator bridges contrasting views without taking sides."
+      ],
+      "correctOption": "It is essential that the moderator bridge contrasting views without taking sides.",
+      "explanation": "Use bare infinitive \"bridge\" after \"It is essential that\"."
+    },
+    {
+      "id": "s384-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact post-panel reflection.",
+      "targetSentence": "Had we opened the floor ten minutes earlier, the compliance debate would have sparked faster.",
+      "hint": "Listen for the inverted conditional \"Had we opened\".",
+      "explanation": "Inverted third conditionals express sharp post-event feedback."
+    },
+    {
+      "id": "s384-ex08",
+      "type": "speak_phrase",
+      "prompt": "Practice this energetic bridging line aloud as if moderating on stage.",
+      "targetSentence": "Rarely does an audience hear two regulators disagree so candidly—let's hear your rebuttal.",
+      "phoneticTip": "Pause lightly on the em-dash before inviting the rebuttal with rising warmth.",
+      "explanation": "Enthusiastic framing turns polite disagreement into the highlight of a panel."
+    },
+    {
+      "id": "s384-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan kita menjaga jawaban tetap ringkas, masih ada waktu untuk pertanyaan audiens.",
+      "prompt": "Translate into formal C1 English: \"Asalkan kita menjaga jawaban tetap ringkas, masih ada waktu untuk pertanyaan audiens.\"",
+      "targetSentence": "Provided that we keep answers concise, there will still be time for audience questions.",
+      "options": [
+        "Seldom do we keep answers concise when the audience asks long questions.",
+        "Provided that we kept answers concise, there was never time for audience questions.",
+        "Provided that we keep answers concise, there will still be time for audience questions.",
+        "Unless we keep answers concise, there will still be plenty of time for audience questions."
+      ],
+      "correctOption": "Provided that we keep answers concise, there will still be time for audience questions.",
+      "explanation": "\"Asalkan\" translates cleanly into formal \"Provided that\"."
+    },
+    {
+      "id": "s384-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Building on Tariq's point on grid capacity, how does your utility plan to respond?\"",
+      "targetSentence": "Melanjutkan poin Tariq tentang kapasitas jaringan, bagaimana rencana perusahaan utilitas Anda meresponsnya?",
+      "options": [
+        "Melanjutkan poin Tariq tentang kapasitas jaringan, bagaimana rencana perusahaan utilitas Anda meresponsnya?",
+        "Selain menyetujui Tariq, kapan perusahaan utilitas Anda akan menutup sesi tanya jawab?",
+        "Sebelum Tariq selesai berbicara, tolong jelaskan sejarah jaringan listrik di kota ini.",
+        "Membantah seluruh argumen Tariq, mengapa perusahaan Anda tidak membahas kapasitas jaringan?"
+      ],
+      "correctOption": "Melanjutkan poin Tariq tentang kapasitas jaringan, bagaimana rencana perusahaan utilitas Anda meresponsnya?",
+      "explanation": "\"Building on X's point\" maps naturally to \"Melanjutkan poin X\"."
+    },
+    {
+      "id": "s384-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each panel moderation term with its Indonesian meaning.",
+      "targetSentence": "Matched four panel moderation terms.",
+      "pairs": [
+        {
+          "left": "panelist",
+          "right": "pembicara panel"
+        },
+        {
+          "left": "synthesis",
+          "right": "sintesis gagasan"
+        },
+        {
+          "left": "interject",
+          "right": "menyela dengan sopan"
+        },
+        {
+          "left": "rebuttal",
+          "right": "sanggahan terarah"
+        }
+      ],
+      "explanation": "Core vocabulary for moderating live industry panels."
+    },
+    {
+      "id": "s384-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this live panel bridging sequence into natural stage order.",
+      "targetSentence": "Panelist A: Smaller banks cannot absorb compliance automation costs without shared infrastructure. Moderator: That raises a sharp challenge—Nadia, do regional fintechs face the same hurdle? Panelist B: They certainly do, and if so, open-source auditing standards become essential.",
+      "dialogueLines": [
+        {
+          "speaker": "Moderator",
+          "text": "That raises a sharp challenge—Nadia, do regional fintechs face the same hurdle?"
+        },
+        {
+          "speaker": "Panelist B",
+          "text": "They certainly do, and if so, open-source auditing standards become essential."
+        },
+        {
+          "speaker": "Panelist A",
+          "text": "Smaller banks cannot absorb compliance automation costs without shared infrastructure."
+        }
+      ],
+      "correctOrder": [
+        "Panelist A: Smaller banks cannot absorb compliance automation costs without shared infrastructure.",
+        "Moderator: That raises a sharp challenge—Nadia, do regional fintechs face the same hurdle?",
+        "Panelist B: They certainly do, and if so, open-source auditing standards become essential."
+      ],
+      "explanation": "Hear the claim, bridge directly to the second panelist, and follow up with crisp substitution (\"They certainly do, and if so...\")."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s384-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 381,
+      "prompt": "[Review from Stage 381] Complete the diplomatic hypothetical: \"___ we to bypass the regional chair, consensus would unravel quickly.\"",
+      "targetSentence": "Were we to bypass the regional chair, consensus would unravel quickly.",
+      "options": [
+        "Was",
+        "Had",
+        "Did",
+        "Were"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews inverted hypothetical \"Were we to...\" from Stage 381."
+    },
+    {
+      "id": "s384-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 276,
+      "prompt": "[Review from Stage 276] Pick the sentence that distinguishes correlation from causation accurately.",
+      "flawedSentence": "Because mobile signups rose alongside TV ads, the ads definitely proved causation.",
+      "targetSentence": "Although mobile signups rose alongside TV ads, correlation alone does not establish causation.",
+      "options": [
+        "Although mobile signups rising alongside TV ads, causation does not establish correlation.",
+        "Although mobile signups rose alongside TV ads, correlation alone proving causation.",
+        "Despite mobile signups rose alongside TV ads, correlation alone does not establish causation.",
+        "Although mobile signups rose alongside TV ads, correlation alone does not establish causation."
+      ],
+      "correctOption": "Although mobile signups rose alongside TV ads, correlation alone does not establish causation.",
+      "explanation": "Reviews objective A/B analysis framing from Stage 276."
+    }
+  ],
+  "contentStatus": "authored"
+}

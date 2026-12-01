@@ -1,0 +1,320 @@
+{
+  "stageId": 322,
+  "stageNumber": 322,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Onboarding a New Remote Teammate",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Clear step-by-step explanations & empathy",
+  "vocabTheme": "Repos, rituals, culture, expectations",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Clear step-by-step explanations & empathy",
+    "grammarSummary": "When onboarding a remote teammate, combine warm reassurance with structured sequencing, cleft emphasis on what matters in week one, and gentle hedging so newcomers feel safe asking questions.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most during your first week is getting comfortable with our pull-request rituals.",
+      "We might want to pair on your first repository setup so you don't hit hidden environment snags.",
+      "Despite working across three time zones, our team keeps daily async check-ins remarkably warm."
+    ],
+    "indonesianNote": "Saat membimbing rekan kerja baru secara jarak jauh (remote), jelaskan ekspektasi secara bertahap dan penuh empati. Kalimat seperti \"What matters most in week one is...\" membantu mereka fokus tanpa merasa kewalahan.",
+    "vocab": [
+      {
+        "word": "repository",
+        "pos": "noun",
+        "ipa": "/rɪˈpɑːzətɔːri/",
+        "meaningEn": "A central storage location holding project code and history",
+        "glossId": "repositori kode",
+        "example": "Clone the core repository first and run the local setup script."
+      },
+      {
+        "word": "ritual",
+        "pos": "noun",
+        "ipa": "/ˈrɪtʃuəl/",
+        "meaningEn": "A recurring team habit such as standups or demos",
+        "glossId": "kebiasaan rutin tim",
+        "example": "Friday lightning demos are my favorite weekly engineering ritual."
+      },
+      {
+        "word": "shadow",
+        "pos": "verb",
+        "ipa": "/ˈʃædoʊ/",
+        "meaningEn": "To observe an experienced teammate perform a workflow",
+        "glossId": "mengamati langsung",
+        "example": "You can shadow Aria during Tuesday's incident triage rotation."
+      },
+      {
+        "word": "ramp-up",
+        "pos": "noun",
+        "ipa": "/ˈræmpʌp/",
+        "meaningEn": "The initial period of learning systems before full speed",
+        "glossId": "masa adaptasi awal",
+        "example": "We budget a full thirty-day ramp-up for every new backend hire."
+      },
+      {
+        "word": "handbook",
+        "pos": "noun",
+        "ipa": "/ˈhændbʊk/",
+        "meaningEn": "A written guide documenting team norms and workflows",
+        "glossId": "buku panduan tim",
+        "example": "Our remote handbook explains response-time norms for Slack and email."
+      },
+      {
+        "word": "async",
+        "pos": "adjective",
+        "ipa": "/ˈeɪsɪŋk/",
+        "meaningEn": "Communicating without requiring everyone online simultaneously",
+        "glossId": "tidak serempak",
+        "example": "Clear async handoffs let distributed teammates protect deep-work blocks."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s322-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to set reassuring week-one expectations.",
+      "targetSentence": "What matters most this week is learning our core repository workflows.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "this",
+        "week",
+        "is",
+        "learning",
+        "our",
+        "core",
+        "repository",
+        "workflows",
+        "learned",
+        "are"
+      ],
+      "hint": "Start with \"What matters most this week is...\".",
+      "explanation": "A what-cleft removes ambiguity so a new hire knows where to spend their energy first."
+    },
+    {
+      "id": "s322-ex02",
+      "type": "word_bank",
+      "prompt": "Build an empathetic offer to pair on local setup.",
+      "targetSentence": "We might want to pair briefly before you run the setup script.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "pair",
+        "briefly",
+        "before",
+        "you",
+        "run",
+        "the",
+        "setup",
+        "script",
+        "pairing",
+        "ran"
+      ],
+      "hint": "Begin with \"We might want to pair briefly\".",
+      "explanation": "\"We might want to\" makes help feel natural rather than patronizing."
+    },
+    {
+      "id": "s322-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a sentence describing how remote culture stays connected.",
+      "targetSentence": "Despite working remotely, we keep our weekly team rituals lively.",
+      "wordTiles": [
+        "despite",
+        "working",
+        "remotely",
+        "we",
+        "keep",
+        "our",
+        "weekly",
+        "team",
+        "rituals",
+        "lively",
+        "worked",
+        "although"
+      ],
+      "hint": "Use \"Despite working remotely\".",
+      "explanation": "\"Despite + -ing\" highlights how team culture thrives across distance."
+    },
+    {
+      "id": "s322-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reassuring remark: \"That handbook page ___ looked overwhelming on day one, so feel free to ask anything.\"",
+      "targetSentence": "That handbook page must have looked overwhelming on day one, so feel free to ask anything.",
+      "options": [
+        "might has",
+        "could having",
+        "must have",
+        "must had"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" expresses warm empathy for a newcomer's first impression."
+    },
+    {
+      "id": "s322-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the gentle troubleshooting note: \"IT ___ forgotten to grant your staging access before Monday morning.\"",
+      "targetSentence": "IT might have forgotten to grant your staging access before Monday morning.",
+      "options": [
+        "must forgetting",
+        "might have",
+        "should had",
+        "might has"
+      ],
+      "correctOption": "might have",
+      "explanation": "\"Might have + past participle\" diagnoses an onboarding permission snag calmly."
+    },
+    {
+      "id": "s322-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that expresses a clear preference politely during onboarding.",
+      "flawedSentence": "I'd rather you asking questions early than stay stuck all afternoon.",
+      "targetSentence": "I'd rather you asked questions early than stayed stuck all afternoon.",
+      "options": [
+        "I'd rather you to ask questions early than staying stuck all afternoon.",
+        "I'd rather you asking questions early than stay stuck all afternoon.",
+        "I'd rather you asked questions early than stayed stuck all afternoon.",
+        "I'd rather you will ask questions early than stayed stuck all afternoon."
+      ],
+      "correctOption": "I'd rather you asked questions early than stayed stuck all afternoon.",
+      "explanation": "\"I'd rather + someone + past simple\" is the standard B2+ structure for stating a polite preference about another person's action."
+    },
+    {
+      "id": "s322-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact onboarding guidance.",
+      "targetSentence": "In spite of our busy sprint, your thirty-day ramp-up stays completely protected.",
+      "hint": "Listen for \"In spite of\" and \"ramp-up\".",
+      "explanation": "Reassuring new hires that ramp-up time is protected prevents early burnout."
+    },
+    {
+      "id": "s322-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this welcoming onboarding tip aloud with a friendly, steady cadence.",
+      "targetSentence": "We might want to have you shadow one code review before shipping your first pull request.",
+      "phoneticTip": "Stress \"shadow\", \"code review\", and \"first pull request\" warmly.",
+      "explanation": "Step-by-step pacing makes remote expectations concrete and approachable."
+    },
+    {
+      "id": "s322-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya lebih senang jika kamu bertanya lebih awal daripada terjebak sendirian sepanjang sore.",
+      "prompt": "Translate into English: \"Saya lebih senang jika kamu bertanya lebih awal daripada terjebak sendirian sepanjang sore.\"",
+      "targetSentence": "I'd rather you asked early than stayed stuck alone all afternoon.",
+      "options": [
+        "I'd rather you asked early than stayed stuck alone all afternoon.",
+        "You should never ask questions during our busy afternoon hours.",
+        "I'd rather you stay quiet until every ticket is finished alone.",
+        "Despite asking early, you must have stayed stuck all afternoon."
+      ],
+      "correctOption": "I'd rather you asked early than stayed stuck alone all afternoon.",
+      "explanation": "\"Saya lebih senang jika kamu...\" maps naturally to \"I'd rather you + past simple\"."
+    },
+    {
+      "id": "s322-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite working asynchronously, our team reviews pull requests within four hours.\"",
+      "targetSentence": "Meskipun bekerja secara tidak serempak, tim kami meninjau permintaan kode dalam empat jam.",
+      "options": [
+        "Karena bekerja bersama di kantor, tim kami menunda tinjauan kode selama empat hari.",
+        "Tim kami tidak pernah meninjau permintaan kode ketika bekerja jarak jauh.",
+        "Meskipun rapat berlangsung empat jam, tidak ada kode yang ditinjau.",
+        "Meskipun bekerja secara tidak serempak, tim kami meninjau permintaan kode dalam empat jam."
+      ],
+      "correctOption": "Meskipun bekerja secara tidak serempak, tim kami meninjau permintaan kode dalam empat jam.",
+      "explanation": "\"Despite working asynchronously\" translates naturally as \"Meskipun bekerja secara tidak serempak\"."
+    },
+    {
+      "id": "s322-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each remote-onboarding term with its Indonesian meaning.",
+      "targetSentence": "Matched four remote onboarding terms.",
+      "pairs": [
+        {
+          "left": "repository",
+          "right": "repositori kode"
+        },
+        {
+          "left": "ritual",
+          "right": "kebiasaan rutin tim"
+        },
+        {
+          "left": "ramp-up",
+          "right": "masa adaptasi awal"
+        },
+        {
+          "left": "handbook",
+          "right": "buku panduan tim"
+        }
+      ],
+      "explanation": "Clear onboarding vocabulary helps remote engineers integrate smoothly."
+    },
+    {
+      "id": "s322-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this day-one remote check-in into natural order.",
+      "targetSentence": "Putri: Welcome aboard! Did your local repository setup run cleanly this morning? Noah: Mostly yes, though I might have missed one environment variable for the database. Putri: No worries at all—let's pair for ten minutes after lunch and sort it out together.",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "No worries at all—let's pair for ten minutes after lunch and sort it out together."
+        },
+        {
+          "speaker": "Putri",
+          "text": "Welcome aboard! Did your local repository setup run cleanly this morning?"
+        },
+        {
+          "speaker": "Noah",
+          "text": "Mostly yes, though I might have missed one environment variable for the database."
+        }
+      ],
+      "correctOrder": [
+        "Putri: Welcome aboard! Did your local repository setup run cleanly this morning?",
+        "Noah: Mostly yes, though I might have missed one environment variable for the database.",
+        "Putri: No worries at all—let's pair for ten minutes after lunch and sort it out together."
+      ],
+      "explanation": "Warm check-in -> candid status -> immediate, low-pressure pairing offer."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s322-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 321,
+      "prompt": "[Review from Stage 321] Choose the diplomatic critique phrase: \"___ looking polished, the settings panel hides the timezone toggle.\"",
+      "targetSentence": "Despite looking polished, the settings panel hides the timezone toggle.",
+      "options": [
+        "Because",
+        "Despite",
+        "Whereas",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "Use \"Despite\" before a gerund (\"looking polished\")."
+    },
+    {
+      "id": "s322-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the crisp standup update: \"I ___ merged the auth fix and will review Noah's PR next.\"",
+      "targetSentence": "I have merged the auth fix and will review Noah's PR next.",
+      "options": [
+        "was",
+        "have",
+        "did",
+        "am"
+      ],
+      "correctOption": "have",
+      "explanation": "Present perfect (\"have merged\") concisely states completed recent progress."
+    }
+  ],
+  "contentStatus": "authored"
+}

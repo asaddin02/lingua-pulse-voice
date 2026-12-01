@@ -1,0 +1,324 @@
+{
+  "stageId": 317,
+  "stageNumber": 317,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Future Perfect for Project Milestones",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Will have + past participle by [date]",
+  "vocabTheme": "Q3 launch, migration, hiring goals",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Will have + past participle by [date]",
+    "grammarSummary": "Use the future perfect (will have + past participle) with \"by [deadline]\" to commit to completed milestones, often paired with hedging or concessive clauses when timelines are tight.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "By the end of September, the platform team will have migrated every legacy database.",
+      "Despite starting recruitment late, we will have onboarded four senior engineers by Q3 launch.",
+      "What matters most is that QA will have completed regression checks by Friday afternoon."
+    ],
+    "indonesianNote": "Future perfect (\"will have + V3\") digunakan untuk menyatakan bahwa suatu target proyek PASTI sudah selesai sebelum batas waktu tertentu (\"by + tanggal/momen\"), setara dengan \"sudah akan selesai pada...\" dalam bahasa Indonesia.",
+    "vocab": [
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "A significant checkpoint marking progress in a project",
+        "glossId": "tonggak pencapaian",
+        "example": "Completing the security audit is our most critical Q3 milestone."
+      },
+      {
+        "word": "migration",
+        "pos": "noun",
+        "ipa": "/maɪˈɡreɪʃən/",
+        "meaningEn": "Moving data or services from one system to another",
+        "glossId": "pemindahan sistem",
+        "example": "The cloud migration will finish before peak holiday traffic begins."
+      },
+      {
+        "word": "rollout",
+        "pos": "noun",
+        "ipa": "/ˈroʊlaʊt/",
+        "meaningEn": "The planned release of a new product or feature",
+        "glossId": "peluncuran bertahap",
+        "example": "A regional rollout reduces risk while we monitor error rates."
+      },
+      {
+        "word": "headcount",
+        "pos": "noun",
+        "ipa": "/ˈhɛdkaʊnt/",
+        "meaningEn": "The total number of employees approved for a team",
+        "glossId": "jumlah tenaga kerja",
+        "example": "We will have filled our approved engineering headcount by August."
+      },
+      {
+        "word": "cutover",
+        "pos": "noun",
+        "ipa": "/ˈkʌtoʊvər/",
+        "meaningEn": "The exact moment operations switch to a new system",
+        "glossId": "peralihan sistem",
+        "example": "All billing scripts must pass dry runs before the midnight cutover."
+      },
+      {
+        "word": "contingency",
+        "pos": "noun",
+        "ipa": "/kənˈtɪndʒənsi/",
+        "meaningEn": "A backup plan prepared for unexpected disruptions",
+        "glossId": "rencana cadangan",
+        "example": "Every launch checklist includes a rollback contingency for payment failures."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s317-ex01",
+      "type": "word_bank",
+      "prompt": "Build a milestone commitment combining a concessive phrase with future perfect.",
+      "targetSentence": "Despite facing vendor delays, we will have finished the migration by October.",
+      "wordTiles": [
+        "despite",
+        "facing",
+        "vendor",
+        "delays",
+        "we",
+        "will",
+        "have",
+        "finished",
+        "the",
+        "migration",
+        "by",
+        "october",
+        "finish",
+        "until"
+      ],
+      "hint": "Use \"will have finished\" with \"by October\".",
+      "explanation": "Future perfect (\"will have + past participle\") pairs naturally with \"by\" to signal completion before a deadline."
+    },
+    {
+      "id": "s317-ex02",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to emphasize the key hiring milestone.",
+      "targetSentence": "What matters most is that we will have met our hiring target.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "that",
+        "we",
+        "will",
+        "have",
+        "met",
+        "our",
+        "hiring",
+        "target",
+        "meet",
+        "are"
+      ],
+      "hint": "Start with \"What matters most is that...\".",
+      "explanation": "Combining a what-cleft with future perfect puts spotlight emphasis on an upcoming deliverable."
+    },
+    {
+      "id": "s317-ex03",
+      "type": "word_bank",
+      "prompt": "Form a hedged timeline check for the Q3 launch.",
+      "targetSentence": "We might want to verify whether ops will have tested the cutover.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "verify",
+        "whether",
+        "ops",
+        "will",
+        "have",
+        "tested",
+        "the",
+        "cutover",
+        "testing",
+        "has"
+      ],
+      "hint": "Pair \"We might want to verify\" with \"will have tested\".",
+      "explanation": "Hedging with \"We might want to\" keeps readiness checks collaborative."
+    },
+    {
+      "id": "s317-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the project forecast: \"In spite of a tighter budget, our squad ___ deployed the new billing engine by Q3.\"",
+      "targetSentence": "In spite of a tighter budget, our squad will have deployed the new billing engine by Q3.",
+      "options": [
+        "will has",
+        "will have",
+        "is having",
+        "would had"
+      ],
+      "correctOption": "will have",
+      "explanation": "Future perfect always uses \"will have\" regardless of whether the subject is singular or plural."
+    },
+    {
+      "id": "s317-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the deduction about a missed milestone: \"Recruiting ___ misread the headcount freeze memo last week.\"",
+      "targetSentence": "Recruiting must have misread the headcount freeze memo last week.",
+      "options": [
+        "might been",
+        "must had",
+        "will has",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" expresses a strong deduction about why a past schedule slip occurred."
+    },
+    {
+      "id": "s317-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that uses future perfect and \"by\" correctly.",
+      "flawedSentence": "By next Monday, we will have complete the contingency drill for Europe.",
+      "targetSentence": "By next Monday, we will have completed the contingency drill for Europe.",
+      "options": [
+        "By next Monday, we will has completed the contingency drill for Europe.",
+        "Until next Monday, we will have completing the contingency drill for Europe.",
+        "By next Monday, we will have completed the contingency drill for Europe.",
+        "By next Monday, we have will completed the contingency drill for Europe."
+      ],
+      "correctOption": "By next Monday, we will have completed the contingency drill for Europe.",
+      "explanation": "Always pair \"will have\" with the past participle (\"completed\"), not the base verb or -ing form."
+    },
+    {
+      "id": "s317-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact milestone update.",
+      "targetSentence": "Despite trimming scope, engineering will have shipped every core milestone by August.",
+      "hint": "Listen for \"trimming scope\" and \"will have shipped\".",
+      "explanation": "Concise milestone updates pair scope context with a clear future-perfect deadline."
+    },
+    {
+      "id": "s317-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this launch readiness commitment aloud with confident pacing.",
+      "targetSentence": "By the Q3 launch window, we will have migrated ninety percent of active tenants.",
+      "phoneticTip": "Link \"will have\" smoothly as /wɪləv/ and stress \"migrated\" and \"ninety\".",
+      "explanation": "Natural reduction of \"will have\" makes spoken milestone updates sound fluent rather than robotic."
+    },
+    {
+      "id": "s317-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Menjelang akhir kuartal ketiga, kami sudah akan menyelesaikan seluruh pemindahan sistem.",
+      "prompt": "Translate into English: \"Menjelang akhir kuartal ketiga, kami sudah akan menyelesaikan seluruh pemindahan sistem.\"",
+      "targetSentence": "By the end of Q3, we will have completed the entire system migration.",
+      "options": [
+        "By the end of Q3, we will have completed the entire system migration.",
+        "Since the start of Q3, we had cancelled the entire system migration.",
+        "During Q3, we might have paused the entire system migration.",
+        "By the end of Q3, we are starting to discuss the system migration."
+      ],
+      "correctOption": "By the end of Q3, we will have completed the entire system migration.",
+      "explanation": "\"Sudah akan menyelesaikan menjelang...\" maps directly to \"By..., we will have completed...\"."
+    },
+    {
+      "id": "s317-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What matters most is that we will have secured a solid contingency plan before launch.\"",
+      "targetSentence": "Yang paling penting adalah kita sudah akan menyiapkan rencana cadangan yang matang sebelum peluncuran.",
+      "options": [
+        "Kita mungkin lupa menyiapkan rencana cadangan saat peluncuran kemarin.",
+        "Hal yang kurang penting adalah menunda rencana cadangan sampai setelah peluncuran.",
+        "Yang paling penting adalah kita sudah akan menyiapkan rencana cadangan yang matang sebelum peluncuran.",
+        "Peluncuran harus dibatalkan karena rencana cadangan belum pernah dibuat."
+      ],
+      "correctOption": "Yang paling penting adalah kita sudah akan menyiapkan rencana cadangan yang matang sebelum peluncuran.",
+      "explanation": "\"What matters most is\" = \"Yang paling penting adalah\", and \"will have secured\" = \"sudah akan menyiapkan\"."
+    },
+    {
+      "id": "s317-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each project-milestone term with its Indonesian gloss.",
+      "targetSentence": "Matched four project milestone terms.",
+      "pairs": [
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian"
+        },
+        {
+          "left": "headcount",
+          "right": "jumlah tenaga kerja"
+        },
+        {
+          "left": "cutover",
+          "right": "peralihan sistem"
+        },
+        {
+          "left": "contingency",
+          "right": "rencana cadangan"
+        }
+      ],
+      "explanation": "Core vocabulary for tracking launch schedules and operational readiness."
+    },
+    {
+      "id": "s317-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this Q3 migration checkpoint conversation.",
+      "targetSentence": "Hana: Will infra have finished the database migration before our September launch? Omar: Yes, despite two schema changes, we will have completed cutover by August twentieth. Hana: Perfect, we might want to schedule the final load test right after.",
+      "dialogueLines": [
+        {
+          "speaker": "Omar",
+          "text": "Yes, despite two schema changes, we will have completed cutover by August twentieth."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Perfect, we might want to schedule the final load test right after."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Will infra have finished the database migration before our September launch?"
+        }
+      ],
+      "correctOrder": [
+        "Hana: Will infra have finished the database migration before our September launch?",
+        "Omar: Yes, despite two schema changes, we will have completed cutover by August twentieth.",
+        "Hana: Perfect, we might want to schedule the final load test right after."
+      ],
+      "explanation": "Ask about milestone completion -> confirm with exact date -> propose the immediate follow-up step."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s317-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 316,
+      "prompt": "[Review from Stage 316] Choose the accurate reporting verb: \"Security ___ against exposing raw user tokens in client logs.\"",
+      "targetSentence": "Security cautioned against exposing raw user tokens in client logs.",
+      "options": [
+        "invented",
+        "cautioned",
+        "guessed",
+        "celebrated"
+      ],
+      "correctOption": "cautioned",
+      "explanation": "\"Caution against + -ing\" reports a formal warning neutrally."
+    },
+    {
+      "id": "s317-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 261,
+      "prompt": "[Review from Stage 261] Pick the correct future continuous agenda opener.",
+      "flawedSentence": "Today we will be cover Q3 hiring goals and budget updates.",
+      "targetSentence": "Today we will be covering Q3 hiring goals and budget updates.",
+      "options": [
+        "Today we will covering Q3 hiring goals and budget updates.",
+        "Today we will be covered Q3 hiring goals and budget updates.",
+        "Today we be covering Q3 hiring goals and budget updates.",
+        "Today we will be covering Q3 hiring goals and budget updates."
+      ],
+      "correctOption": "Today we will be covering Q3 hiring goals and budget updates.",
+      "explanation": "Future continuous requires \"will be + verb-ing\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

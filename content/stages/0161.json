@@ -1,0 +1,317 @@
+{
+  "stageId": 161,
+  "stageNumber": 161,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Reviewing Uncountable & Quantifiers",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Much, many, few, little, plenty",
+  "vocabTheme": "Groceries, time, money, advice",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Much, many, few, little, plenty",
+    "grammarSummary": "Pair countable nouns (apples, coins, hours) with \"many\" and \"a few\", uncountable nouns (rice, time, money, advice) with \"much\" and \"a little\", and use \"plenty of\" for both.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "We don't have much milk left, so let's buy a carton and a few eggs.",
+      "She gave me helpful advice, and I still have plenty of time to review it.",
+      "How many oranges do we need, and how much sugar should we add?"
+    ],
+    "indonesianNote": "Kata benda tak terhitung seperti \"advice\", \"information\", \"money\", dan \"time\" tidak pernah memakai akhiran -s atau \"many\". Gunakan \"much\", \"a little\", atau \"plenty of\" untuk keduanya.",
+    "vocab": [
+      {
+        "word": "groceries",
+        "pos": "noun",
+        "ipa": "/ˈɡroʊsəriz/",
+        "meaningEn": "Food and household supplies bought at a market",
+        "glossId": "bahan belanjaan",
+        "example": "We carry reusable bags whenever we buy weekly groceries."
+      },
+      {
+        "word": "advice",
+        "pos": "noun",
+        "ipa": "/ədˈvaɪs/",
+        "meaningEn": "Helpful suggestions about what someone should do",
+        "glossId": "nasihat",
+        "example": "My mentor shared a little advice before my interview."
+      },
+      {
+        "word": "plenty",
+        "pos": "pronoun",
+        "ipa": "/ˈplɛnti/",
+        "meaningEn": "More than enough of something",
+        "glossId": "banyak sekali",
+        "example": "Don't rush—we still have plenty of time before boarding."
+      },
+      {
+        "word": "spare change",
+        "pos": "noun",
+        "ipa": "/spɛər tʃeɪndʒ/",
+        "meaningEn": "Small coins left over in your pocket or wallet",
+        "glossId": "uang receh",
+        "example": "Keep a little spare change ready for the parking meter."
+      },
+      {
+        "word": "loaf",
+        "pos": "noun",
+        "ipa": "/loʊf/",
+        "meaningEn": "A shaped block of baked bread before slicing",
+        "glossId": "potong roti utuh",
+        "example": "Could you pick up one loaf of whole-grain bread?"
+      },
+      {
+        "word": "jar",
+        "pos": "noun",
+        "ipa": "/dʒɑːr/",
+        "meaningEn": "A wide glass container with a tight lid",
+        "glossId": "stoples",
+        "example": "There is only a little honey left in the jar."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s161-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about grocery supplies.",
+      "targetSentence": "We have plenty of rice, but not much cooking oil.",
+      "wordTiles": [
+        "we",
+        "have",
+        "plenty",
+        "of",
+        "rice",
+        "but",
+        "not",
+        "much",
+        "cooking",
+        "oil",
+        "many",
+        "few"
+      ],
+      "hint": "Use \"much\" with uncountable \"cooking oil\".",
+      "explanation": "\"Plenty of\" works with uncountable \"rice\", and \"much\" fits negative uncountable \"oil\"."
+    },
+    {
+      "id": "s161-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence using \"a few\" with a countable noun.",
+      "targetSentence": "I bought a few fresh limes and washed them carefully.",
+      "wordTiles": [
+        "i",
+        "bought",
+        "a",
+        "few",
+        "fresh",
+        "limes",
+        "and",
+        "washed",
+        "them",
+        "carefully",
+        "little",
+        "it"
+      ],
+      "hint": "Pair plural \"limes\" with \"a few\" and pronoun \"them\".",
+      "explanation": "Countable plural nouns take \"a few\" and \"them\"."
+    },
+    {
+      "id": "s161-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to talk about time and preparation.",
+      "targetSentence": "We have a little time left, so let's check it.",
+      "wordTiles": [
+        "we",
+        "have",
+        "a",
+        "little",
+        "time",
+        "left",
+        "so",
+        "let's",
+        "check",
+        "it",
+        "few",
+        "many"
+      ],
+      "hint": "Uncountable \"time\" takes \"a little\".",
+      "explanation": "\"A little time\" means a small but useful amount of time."
+    },
+    {
+      "id": "s161-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"How ___ bottles of water did you pack for us?\"",
+      "targetSentence": "How many bottles of water did you pack for us?",
+      "options": [
+        "plenty",
+        "much",
+        "little",
+        "many"
+      ],
+      "correctOption": "many",
+      "explanation": "\"Bottles\" is countable plural, so use \"How many\"."
+    },
+    {
+      "id": "s161-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My aunt gave me great ___ before I moved abroad.\"",
+      "targetSentence": "My aunt gave me great advice before I moved abroad.",
+      "options": [
+        "an advice",
+        "advices",
+        "many advices",
+        "advice"
+      ],
+      "correctOption": "advice",
+      "explanation": "\"Advice\" is uncountable in English—never add -s or \"an\"."
+    },
+    {
+      "id": "s161-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the quantifier error.",
+      "flawedSentence": "He doesn't have many money left, so he cooks at home.",
+      "targetSentence": "He doesn't have much money left, so he cooks at home.",
+      "options": [
+        "He doesn't have much money left, so he cooks at home.",
+        "He doesn't have many moneys left, so he cooks at home.",
+        "He doesn't have few money left, so he cooks at home.",
+        "He doesn't have a few money left, so he cooks at home."
+      ],
+      "correctOption": "He doesn't have much money left, so he cooks at home.",
+      "explanation": "\"Money\" is uncountable, so negative sentences use \"much money\"."
+    },
+    {
+      "id": "s161-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact kitchen check.",
+      "targetSentence": "There is only a little honey in the jar, so buy more.",
+      "hint": "Listen for \"a little honey\" and \"in the jar\".",
+      "explanation": "Uncountable \"honey\" uses \"is\" and \"a little\"."
+    },
+    {
+      "id": "s161-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this friendly shopping reminder aloud.",
+      "targetSentence": "We need a few apples and a loaf of bread because guests arrive soon.",
+      "phoneticTip": "Link \"a loaf of\" smoothly and stress \"apples\", \"bread\", and \"soon\".",
+      "explanation": "Using containers like \"a loaf of\" makes uncountable bread easy to count."
+    },
+    {
+      "id": "s161-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami masih punya banyak waktu, tetapi hanya sedikit uang receh.",
+      "prompt": "Translate into English: \"Kami masih punya banyak waktu, tetapi hanya sedikit uang receh.\"",
+      "targetSentence": "We still have plenty of time, but only a little spare change.",
+      "options": [
+        "We don't have much time, and we have many coins.",
+        "We still have plenty of time, but only a little spare change.",
+        "We have a few times left, but plenty of paper bills.",
+        "They spent all their time shopping for groceries yesterday."
+      ],
+      "correctOption": "We still have plenty of time, but only a little spare change.",
+      "explanation": "\"Banyak waktu\" = plenty of time; \"sedikit uang receh\" = a little spare change."
+    },
+    {
+      "id": "s161-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She gave me useful advice, and I wrote it down right away.\"",
+      "targetSentence": "Dia memberi saya nasihat yang berguna, dan saya langsung mencatatnya.",
+      "options": [
+        "Dia meminjamkan beberapa buku, lalu saya membacanya semalam.",
+        "Dia membeli banyak bahan belanjaan dan menyimpannya di dapur.",
+        "Dia memberi saya nasihat yang berguna, dan saya langsung mencatatnya.",
+        "Kami tidak punya cukup waktu untuk mendiskusikan rencana itu."
+      ],
+      "correctOption": "Dia memberi saya nasihat yang berguna, dan saya langsung mencatatnya.",
+      "explanation": "\"Useful advice\" = nasihat yang berguna; \"wrote it down\" = mencatatnya."
+    },
+    {
+      "id": "s161-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each shopping and quantifier word with its Indonesian meaning.",
+      "targetSentence": "Matched four shopping and quantifier words.",
+      "pairs": [
+        {
+          "left": "groceries",
+          "right": "bahan belanjaan"
+        },
+        {
+          "left": "advice",
+          "right": "nasihat"
+        },
+        {
+          "left": "spare change",
+          "right": "uang receh"
+        },
+        {
+          "left": "jar",
+          "right": "stoples"
+        }
+      ],
+      "explanation": "Useful nouns for practicing countable and uncountable patterns."
+    },
+    {
+      "id": "s161-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this supermarket list check into natural order.",
+      "targetSentence": "Rina: Do we need much sugar for the cake? Yoga: No, we have plenty of sugar, but please grab a few lemons. Rina: Got it—I'll pick them up right now.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "Got it—I'll pick them up right now."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Do we need much sugar for the cake?"
+        },
+        {
+          "speaker": "Yoga",
+          "text": "No, we have plenty of sugar, but please grab a few lemons."
+        }
+      ],
+      "correctOrder": [
+        "Rina: Do we need much sugar for the cake?",
+        "Yoga: No, we have plenty of sugar, but please grab a few lemons.",
+        "Rina: Got it—I'll pick them up right now."
+      ],
+      "explanation": "Ask with uncountable \"much\" -> reply with \"plenty\" and \"a few\" -> confirm with \"them\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s161-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 160,
+      "prompt": "[Review from Stage 160] Complete: \"The rail desk gave me a full ___ after the strike.\"",
+      "targetSentence": "The rail desk gave me a full refund after the strike.",
+      "options": [
+        "strike",
+        "coach",
+        "refund",
+        "rebook"
+      ],
+      "correctOption": "refund",
+      "explanation": "\"Refund\" is money returned when a paid service does not run."
+    },
+    {
+      "id": "s161-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 159,
+      "prompt": "[Review from Stage 159] Complete: \"You ___ bring extra snacks; we have plenty here.\"",
+      "targetSentence": "You don't have to bring extra snacks; we have plenty here.",
+      "options": [
+        "don't have to",
+        "mustn't",
+        "hasn't to",
+        "aren't have to"
+      ],
+      "correctOption": "don't have to",
+      "explanation": "\"Don't have to\" shows something is unnecessary."
+    }
+  ],
+  "contentStatus": "authored"
+}

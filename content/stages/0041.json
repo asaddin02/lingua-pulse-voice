@@ -1,0 +1,310 @@
+{
+  "stageId": 41,
+  "stageNumber": 41,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Places Around Town",
+  "focusTag": "there_is_are",
+  "grammarFocus": "There is / There are (singular & plural)",
+  "vocabTheme": "Bank, pharmacy, park, bakery, gym",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "There is / There are (singular & plural)",
+    "grammarSummary": "Use \"There is a...\" (or \"There's a...\") for one place in your neighborhood and \"There are...\" for two or more places.",
+    "grammarFormula": "There is (isn't) + a/an + singular noun | There are (aren't) + plural noun",
+    "grammarExamples": [
+      "There is a quiet park near my apartment.",
+      "There are two bakeries and a pharmacy on Main Street.",
+      "Is there a gym close to the train station?"
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia, \"ada\" dipakai untuk tunggal maupun jamak, tetapi bahasa Inggris membedakannya: gunakan \"There is\" untuk satu tempat (\"There is a bank\") dan \"There are\" untuk lebih dari satu tempat (\"There are three parks\").",
+    "vocab": [
+      {
+        "word": "bank",
+        "pos": "noun",
+        "ipa": "/bæŋk/",
+        "meaningEn": "A building where people keep or withdraw money",
+        "glossId": "bank",
+        "example": "There is a local bank near the bus stop."
+      },
+      {
+        "word": "pharmacy",
+        "pos": "noun",
+        "ipa": "/ˈfɑːrməsi/",
+        "meaningEn": "A shop that sells medicine and health supplies",
+        "glossId": "apotek",
+        "example": "There is a late-night pharmacy across the road."
+      },
+      {
+        "word": "park",
+        "pos": "noun",
+        "ipa": "/pɑːrk/",
+        "meaningEn": "A public green area with trees and walking paths",
+        "glossId": "taman kota",
+        "example": "There is a sunny park where kids play."
+      },
+      {
+        "word": "bakery",
+        "pos": "noun",
+        "ipa": "/ˈbeɪkəri/",
+        "meaningEn": "A shop where fresh bread and cakes are made",
+        "glossId": "toko roti",
+        "example": "There is a small bakery on our block."
+      },
+      {
+        "word": "gym",
+        "pos": "noun",
+        "ipa": "/dʒɪm/",
+        "meaningEn": "A fitness center with exercise machines and weights",
+        "glossId": "pusat kebugaran",
+        "example": "There is a clean gym beside the office tower."
+      },
+      {
+        "word": "library",
+        "pos": "noun",
+        "ipa": "/ˈlaɪbrəri/",
+        "meaningEn": "A quiet building where people borrow and read books",
+        "glossId": "perpustakaan",
+        "example": "There is a modern library near the town square."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s41-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe one nearby shop.",
+      "targetSentence": "There is a small bakery near my home.",
+      "wordTiles": [
+        "there",
+        "is",
+        "a",
+        "small",
+        "bakery",
+        "near",
+        "my",
+        "home",
+        "are",
+        "an"
+      ],
+      "hint": "Use \"There is\" for one bakery.",
+      "explanation": "Singular \"a small bakery\" takes \"There is\"."
+    },
+    {
+      "id": "s41-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about multiple places on one street.",
+      "targetSentence": "There are two quiet parks in our town.",
+      "wordTiles": [
+        "there",
+        "are",
+        "two",
+        "quiet",
+        "parks",
+        "in",
+        "our",
+        "town",
+        "is",
+        "a"
+      ],
+      "hint": "Use \"There are\" with plural \"two quiet parks\".",
+      "explanation": "Plural nouns require \"There are\"."
+    },
+    {
+      "id": "s41-ex03",
+      "type": "word_bank",
+      "prompt": "Put this neighborhood question in order.",
+      "targetSentence": "Is there a pharmacy open on Sunday?",
+      "wordTiles": [
+        "is",
+        "there",
+        "a",
+        "pharmacy",
+        "open",
+        "on",
+        "sunday",
+        "are",
+        "do"
+      ],
+      "hint": "Invert \"There is\" to \"Is there\" for a question.",
+      "explanation": "Singular existence questions begin with \"Is there a...?\"."
+    },
+    {
+      "id": "s41-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"___ a new gym across from the station.\"",
+      "targetSentence": "There is a new gym across from the station.",
+      "options": [
+        "They are",
+        "There is",
+        "It has",
+        "There are"
+      ],
+      "correctOption": "There is",
+      "explanation": "\"A new gym\" is singular, so use \"There is\"."
+    },
+    {
+      "id": "s41-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"___ three busy banks along this avenue.\"",
+      "targetSentence": "There are three busy banks along this avenue.",
+      "options": [
+        "There are",
+        "Is there",
+        "There is",
+        "There isn't"
+      ],
+      "correctOption": "There are",
+      "explanation": "\"Three busy banks\" is plural, so use \"There are\"."
+    },
+    {
+      "id": "s41-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the singular/plural mistake.",
+      "flawedSentence": "There is four coffee shops beside the library.",
+      "targetSentence": "There are four coffee shops beside the library.",
+      "options": [
+        "There am four coffee shops beside the library.",
+        "There has four coffee shops beside the library.",
+        "There are four coffee shops beside the library.",
+        "There is four coffee shop beside the library."
+      ],
+      "correctOption": "There are four coffee shops beside the library.",
+      "explanation": "Use \"There are\" (not \"There is\") before plural \"four coffee shops\"."
+    },
+    {
+      "id": "s41-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact neighborhood description.",
+      "targetSentence": "There is a public library beside the green park.",
+      "hint": "Listen for \"library\" and \"green park\".",
+      "explanation": "Singular \"a public library\" pairs with \"There is\"."
+    },
+    {
+      "id": "s41-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask about nearby places aloud clearly.",
+      "targetSentence": "Are there any good bakeries near this hotel?",
+      "phoneticTip": "Lift your intonation at the end of the yes/no question.",
+      "explanation": "Use \"Are there any...\" to ask about plural places."
+    },
+    {
+      "id": "s41-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ada sebuah apotek di dekat taman kota.",
+      "prompt": "Translate into English: \"Ada sebuah apotek di dekat taman kota.\"",
+      "targetSentence": "There is a pharmacy near the park.",
+      "options": [
+        "There is a pharmacy near the park.",
+        "There is a bank inside the gym.",
+        "There are a pharmacy near the park.",
+        "Is there a bakery near the library?"
+      ],
+      "correctOption": "There is a pharmacy near the park.",
+      "explanation": "\"Ada sebuah apotek\" = There is a pharmacy; \"di dekat taman kota\" = near the park."
+    },
+    {
+      "id": "s41-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"There are two gyms and a bakery on this street.\"",
+      "targetSentence": "Ada dua pusat kebugaran dan satu toko roti di jalan ini.",
+      "options": [
+        "Taman kota itu berada jauh dari stasiun kereta.",
+        "Tidak ada bank yang buka pada hari Minggu pagi.",
+        "Ada satu apotek besar di belakang perpustakaan kota.",
+        "Ada dua pusat kebugaran dan satu toko roti di jalan ini."
+      ],
+      "correctOption": "Ada dua pusat kebugaran dan satu toko roti di jalan ini.",
+      "explanation": "\"There are two gyms and a bakery\" = Ada dua pusat kebugaran dan satu toko roti."
+    },
+    {
+      "id": "s41-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each town place with its Indonesian meaning.",
+      "targetSentence": "Matched four core town place words.",
+      "pairs": [
+        {
+          "left": "pharmacy",
+          "right": "apotek"
+        },
+        {
+          "left": "bakery",
+          "right": "toko roti"
+        },
+        {
+          "left": "gym",
+          "right": "pusat kebugaran"
+        },
+        {
+          "left": "library",
+          "right": "perpustakaan"
+        }
+      ],
+      "explanation": "Everyday places around a neighborhood."
+    },
+    {
+      "id": "s41-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hotel neighborhood inquiry in natural order.",
+      "targetSentence": "Guest: Is there a pharmacy close to the hotel? Clerk: Yes, there is one right beside the bank. Guest: Wonderful, I will walk over now.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "Yes, there is one right beside the bank."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Wonderful, I will walk over now."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Is there a pharmacy close to the hotel?"
+        }
+      ],
+      "correctOrder": [
+        "Guest: Is there a pharmacy close to the hotel?",
+        "Clerk: Yes, there is one right beside the bank.",
+        "Guest: Wonderful, I will walk over now."
+      ],
+      "explanation": "Ask with \"Is there\" -> confirm with \"there is\" -> thank and go."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s41-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 40,
+      "prompt": "[Review from Stage 40] Complete: \"Could we ___ the bill evenly, please?\"",
+      "targetSentence": "Could we split the bill evenly, please?",
+      "options": [
+        "splitted",
+        "split",
+        "splitting",
+        "splits"
+      ],
+      "correctOption": "split",
+      "explanation": "Reviews Stage 40 base verb \"split\" after \"Could we\"."
+    },
+    {
+      "id": "s41-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 13,
+      "prompt": "[Review from Stage 13] Complete: \"My aunt works as a ___ at the clinic.\"",
+      "targetSentence": "My aunt works as a doctor at the clinic.",
+      "options": [
+        "ticket",
+        "bakery",
+        "park",
+        "doctor"
+      ],
+      "correctOption": "doctor",
+      "explanation": "Reviews Stage 13 job noun vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

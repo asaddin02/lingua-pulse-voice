@@ -1,0 +1,323 @@
+{
+  "stageId": 284,
+  "stageNumber": 284,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Scoping Deliverables & Boundaries",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Precise future forms & exclusions",
+  "vocabTheme": "Statement of work, milestones, handoff",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Precise future forms & clear scope exclusions",
+    "grammarSummary": "Prevent scope creep by pairing exact future milestone commitments with explicit exclusions, using \"What matters most is...\", \"We might want to...\", and \"Despite + -ing\" to keep boundaries firm yet collaborative.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is defining every Phase 1 exclusion clearly in the statement of work.",
+      "By Friday afternoon, our team will have completed data validation and prepared the handoff kit.",
+      "We might want to treat custom legacy migration as a separate change order."
+    ],
+    "indonesianNote": "Menetapkan batasan proyek (exclusions) sejak awal melindungi hubungan dengan klien. Nyatakan apa yang termasuk dan tidak termasuk dalam Statement of Work secara tegas namun sopan agar tidak terjadi scope creep.",
+    "vocab": [
+      {
+        "word": "statement of work",
+        "pos": "noun",
+        "ipa": "/ˈsteɪtmənt əv wɜːrk/",
+        "meaningEn": "A formal contract defining deliverables, timelines, and exclusions",
+        "glossId": "dokumen lingkup kerja",
+        "example": "Both legal teams signed the statement of work before sprint one began."
+      },
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "A major scheduled checkpoint marking project progress",
+        "glossId": "tonggak pencapaian proyek",
+        "example": "Payment releases upon completing each agreed delivery milestone."
+      },
+      {
+        "word": "handoff",
+        "pos": "noun",
+        "ipa": "/ˈhændɔːf/",
+        "meaningEn": "The structured transfer of finished work to another team",
+        "glossId": "serah terima hasil kerja",
+        "example": "Our final handoff includes admin training and recorded walkthroughs."
+      },
+      {
+        "word": "exclusion",
+        "pos": "noun",
+        "ipa": "/ɪkˈskluːʒən/",
+        "meaningEn": "An item explicitly stated as outside the current contract",
+        "glossId": "pengecualian lingkup",
+        "example": "Listing third-party hardware as an exclusion prevented billing disputes."
+      },
+      {
+        "word": "scope creep",
+        "pos": "noun",
+        "ipa": "/skoʊp kriːp/",
+        "meaningEn": "Uncontrolled expansion of project tasks without added budget",
+        "glossId": "pelebaran lingkup tak terkendali",
+        "example": "Weekly milestone sign-offs protect the timeline against scope creep."
+      },
+      {
+        "word": "deliverable",
+        "pos": "noun",
+        "ipa": "/dɪˈlɪvərəbəl/",
+        "meaningEn": "A concrete output promised to a client by a set date",
+        "glossId": "hasil kerja terukur",
+        "example": "Each deliverable undergoes joint QA before we close the sprint."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s284-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to emphasize clear scope boundaries.",
+      "targetSentence": "What matters most is documenting every exclusion inside the statement of work.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "documenting",
+        "every",
+        "exclusion",
+        "inside",
+        "the",
+        "statement",
+        "of",
+        "work",
+        "hiding",
+        "outside"
+      ],
+      "hint": "Start with \"What matters most is documenting\".",
+      "explanation": "Explicit exclusions keep expectations transparent for both vendor and client."
+    },
+    {
+      "id": "s284-ex02",
+      "type": "word_bank",
+      "prompt": "Build a diplomatic boundary suggestion for an out-of-scope request.",
+      "targetSentence": "We might want to log custom analytics as a separate Phase 2 milestone.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "log",
+        "custom",
+        "analytics",
+        "as",
+        "a",
+        "separate",
+        "phase",
+        "2",
+        "milestone",
+        "free",
+        "must"
+      ],
+      "hint": "Begin with \"We might want to log\".",
+      "explanation": "Channeling extra asks into Phase 2 protects the current launch date without saying no harshly."
+    },
+    {
+      "id": "s284-ex03",
+      "type": "word_bank",
+      "prompt": "Put this scoping contrast sentence in order.",
+      "targetSentence": "Despite keeping Phase 1 lean, our handoff covers full administrator training.",
+      "wordTiles": [
+        "despite",
+        "keeping",
+        "phase",
+        "1",
+        "lean",
+        "our",
+        "handoff",
+        "covers",
+        "full",
+        "administrator",
+        "training",
+        "skips",
+        "although"
+      ],
+      "hint": "Start with \"Despite keeping Phase 1 lean\".",
+      "explanation": "Reassures clients that a tight scope still includes essential enablement."
+    },
+    {
+      "id": "s284-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the post-mortem insight: \"Unclear acceptance criteria ___ caused last quarter's scope creep.\"",
+      "targetSentence": "Unclear acceptance criteria must have caused last quarter's scope creep.",
+      "options": [
+        "must has",
+        "might has",
+        "could had",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" draws a clear lesson from past delivery friction."
+    },
+    {
+      "id": "s284-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the boundary preference: \"I'd rather you ___ the milestone dates before engineering locks sprint capacity.\"",
+      "targetSentence": "I'd rather you approved the milestone dates before engineering locks sprint capacity.",
+      "options": [
+        "approved",
+        "to approve",
+        "approve",
+        "approving"
+      ],
+      "correctOption": "approved",
+      "explanation": "Use past simple (\"approved\") after \"I'd rather you\" to set a polite firm prerequisite."
+    },
+    {
+      "id": "s284-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional error about scope management.",
+      "flawedSentence": "Had we listed data cleanup as an exclusion, the handoff would stayed right on schedule.",
+      "targetSentence": "Had we listed data cleanup as an exclusion, the handoff would have stayed right on schedule.",
+      "options": [
+        "Had we listed data cleanup as an exclusion, the handoff will have stayed right on schedule.",
+        "Had we listed data cleanup as an exclusion, the handoff would have stayed right on schedule.",
+        "Had we list data cleanup as an exclusion, the handoff would have stayed right on schedule.",
+        "Had we listing data cleanup as an exclusion, the handoff would stayed right on schedule."
+      ],
+      "correctOption": "Had we listed data cleanup as an exclusion, the handoff would have stayed right on schedule.",
+      "explanation": "Inverted third conditionals pair \"Had + subject + past participle\" with \"would have + past participle\"."
+    },
+    {
+      "id": "s284-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact scoping sentence.",
+      "targetSentence": "In spite of excluding legacy imports, this deliverable solves ninety percent of your daily bottlenecks.",
+      "hint": "Listen for \"In spite of excluding\" and \"ninety percent\".",
+      "explanation": "Framing exclusions alongside the core 90% win keeps clients focused on value."
+    },
+    {
+      "id": "s284-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this firm yet collaborative scope clarification aloud.",
+      "targetSentence": "An extra connector could have pushed our handoff milestone back by three full weeks.",
+      "phoneticTip": "Stress \"extra connector\" and \"three full weeks\" to make the timeline impact clear.",
+      "explanation": "Explaining schedule consequences objectively makes scope boundaries easy to accept."
+    },
+    {
+      "id": "s284-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kita mungkin perlu memisahkan migrasi data lama sebagai pengecualian dalam dokumen lingkup kerja.",
+      "prompt": "Translate into English: \"Kita mungkin perlu memisahkan migrasi data lama sebagai pengecualian dalam dokumen lingkup kerja.\"",
+      "targetSentence": "We might want to list legacy data migration as an exclusion in the statement of work.",
+      "options": [
+        "We must include legacy data migration for free inside the statement of work.",
+        "Legacy data migration is the only milestone listed in our statement of work.",
+        "We might want to list legacy data migration as an exclusion in the statement of work.",
+        "We might wanting to delete the statement of work before migration begins."
+      ],
+      "correctOption": "We might want to list legacy data migration as an exclusion in the statement of work.",
+      "explanation": "Accurately pairs \"We might want to\" with \"exclusion\" and \"statement of work\"."
+    },
+    {
+      "id": "s284-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite trimming two secondary dashboards, our team will deliver the core handoff on May 15.\"",
+      "targetSentence": "Meskipun memangkas dua dasbor sekunder, tim kami akan menyerahkan hasil kerja inti pada 15 Mei.",
+      "options": [
+        "Karena menambah dua dasbor baru, seluruh proyek ditunda hingga akhir tahun.",
+        "Tim kami memutuskan untuk membatalkan pelatihan admin pada tahap serah terima.",
+        "Dokumen lingkup kerja tidak mencantumkan tanggal penyelesaian apa pun.",
+        "Meskipun memangkas dua dasbor sekunder, tim kami akan menyerahkan hasil kerja inti pada 15 Mei."
+      ],
+      "correctOption": "Meskipun memangkas dua dasbor sekunder, tim kami akan menyerahkan hasil kerja inti pada 15 Mei.",
+      "explanation": "Conveys both the scope trade-off and the exact delivery date clearly."
+    },
+    {
+      "id": "s284-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each project scoping term with its Indonesian meaning.",
+      "targetSentence": "Matched four project scoping terms.",
+      "pairs": [
+        {
+          "left": "statement of work",
+          "right": "dokumen lingkup kerja"
+        },
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian proyek"
+        },
+        {
+          "left": "handoff",
+          "right": "serah terima hasil kerja"
+        },
+        {
+          "left": "scope creep",
+          "right": "pelebaran lingkup tak terkendali"
+        }
+      ],
+      "explanation": "Essential terms for setting healthy client project boundaries."
+    },
+    {
+      "id": "s284-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this scope boundary negotiation into logical order.",
+      "targetSentence": "Client: Could your team also rebuild our legacy intranet templates inside this sprint? Lead: That addition could have pushed our core launch milestone past June 1. Client: Good point—let's keep it out of this statement of work and price it for Phase 2.",
+      "dialogueLines": [
+        {
+          "speaker": "Lead",
+          "text": "That addition could have pushed our core launch milestone past June 1."
+        },
+        {
+          "speaker": "Client",
+          "text": "Good point—let's keep it out of this statement of work and price it for Phase 2."
+        },
+        {
+          "speaker": "Client",
+          "text": "Could your team also rebuild our legacy intranet templates inside this sprint?"
+        }
+      ],
+      "correctOrder": [
+        "Client: Could your team also rebuild our legacy intranet templates inside this sprint?",
+        "Lead: That addition could have pushed our core launch milestone past June 1.",
+        "Client: Good point—let's keep it out of this statement of work and price it for Phase 2."
+      ],
+      "explanation": "Out-of-scope ask -> explain timeline impact objectively -> agree on Phase 2 separation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s284-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 206,
+      "prompt": "[Review from Stage 206] Complete the modal passive sentence: \"Any out-of-scope hours ___ approved in writing before billing.\"",
+      "targetSentence": "Any out-of-scope hours should be approved in writing before billing.",
+      "options": [
+        "should been",
+        "should be",
+        "should being",
+        "should is"
+      ],
+      "correctOption": "should be",
+      "explanation": "Passive with modals uses \"modal + be + past participle\"."
+    },
+    {
+      "id": "s284-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 282,
+      "prompt": "[Review from Stage 282] Complete the stack discovery line: \"We ___ audit your current ERP integrations before finalizing the budget.\"",
+      "targetSentence": "We might want to audit your current ERP integrations before finalizing the budget.",
+      "options": [
+        "might wants to",
+        "must wanting to",
+        "might wanting to",
+        "might want to"
+      ],
+      "correctOption": "might want to",
+      "explanation": "Reviews Stage 282 hedged suggestion \"We might want to + base verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,199 @@
+{
+  "stageId": 75,
+  "stageNumber": 75,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Airport Arrival Counter",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Answering basic personal questions",
+  "vocabTheme": "Passport, hotel address, stay length",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Answering basic personal questions",
+    "grammarSummary": "At airport immigration, answer clearly and politely with short sentences linked by \"and\", \"for\", or \"because\", and hand over your passport when asked.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Here is my passport, and here is my return ticket.",
+      "I am visiting for five days because I have a short holiday.",
+      "I am staying at Green Park Hotel, and I have its address here."
+    ],
+    "indonesianNote": "Di loket imigrasi bandara, jawablah dengan singkat, jelas, dan tenang: sebutkan tujuan kunjungan (holiday / business), lama tinggal (for five days), dan nama hotel tempat menginap.",
+    "vocab": [
+      {
+        "word": "passport",
+        "pos": "noun",
+        "ipa": "/ˈpæspɔːrt/",
+        "meaningEn": "An official travel booklet showing your identity and nationality",
+        "glossId": "paspor",
+        "example": "Please keep your passport ready at the counter."
+      },
+      {
+        "word": "arrival",
+        "pos": "noun",
+        "ipa": "/əˈraɪvəl/",
+        "meaningEn": "The moment a flight or traveler reaches a destination",
+        "glossId": "kedatangan",
+        "example": "Follow the green signs to the arrival hall."
+      },
+      {
+        "word": "stay",
+        "pos": "noun",
+        "ipa": "/steɪ/",
+        "meaningEn": "The period of time you spend visiting a place",
+        "glossId": "lama menginap",
+        "example": "Enjoy your five-day stay in Singapore."
+      },
+      {
+        "word": "purpose",
+        "pos": "noun",
+        "ipa": "/ˈpɜːrpəs/",
+        "meaningEn": "The main reason why you are traveling somewhere",
+        "glossId": "tujuan",
+        "example": "My purpose of visit is a short family holiday."
+      },
+      {
+        "word": "return ticket",
+        "pos": "noun",
+        "ipa": "/rɪˈtɜːrn ˈtɪkɪt/",
+        "meaningEn": "A flight ticket showing when you will fly back home",
+        "glossId": "tiket pulang",
+        "example": "The officer asked to see my return ticket."
+      },
+      {
+        "word": "address",
+        "pos": "noun",
+        "ipa": "/ˈædrɛs/",
+        "meaningEn": "The street number and name of a hotel or home",
+        "glossId": "alamat",
+        "example": "Write your hotel address neatly on the arrival card."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s75-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You just landed at an international airport and step up to the arrival counter. The officer greets you.",
+      "npcLine": "Good afternoon. May I see your passport and arrival card, please?",
+      "prompt": "Hand over both documents politely.",
+      "targetSentence": "Good afternoon. Here is my passport, and here is the card.",
+      "options": [
+        "Take my passport now—I am in a hurry to leave.",
+        "Good afternoon. Here are my passport, and here are the card.",
+        "Good afternoon. I only brought my passport, not the card.",
+        "Good afternoon. Here is my passport, and here is the card."
+      ],
+      "correctOption": "Good afternoon. Here is my passport, and here is the card.",
+      "explanation": "\"Here is..., and here is...\" is polite and clear when handing over two items."
+    },
+    {
+      "id": "s75-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The officer scans your passport and asks about your trip.",
+      "npcLine": "Thank you. What is the purpose of your visit today?",
+      "prompt": "Explain that you are here on holiday to visit a friend.",
+      "targetSentence": "I am here on holiday because I am visiting my friend.",
+      "options": [
+        "I am here on holiday because I am visiting my friend.",
+        "I am here on holiday because I visit my friend yesterday.",
+        "I am here for a business meeting with my company.",
+        "I am here on holiday, but I am visiting my friend."
+      ],
+      "correctOption": "I am here on holiday because I am visiting my friend.",
+      "explanation": "State \"on holiday\" clearly and connect the detail with \"because\"."
+    },
+    {
+      "id": "s75-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The officer checks your dates and asks how long you plan to stay.",
+      "npcLine": "How long are you staying in the city?",
+      "prompt": "Give your stay length and mention your return ticket.",
+      "targetSentence": "I am staying for six days, and I have my return ticket.",
+      "options": [
+        "I am staying since six days, and I have my return ticket.",
+        "I am staying for six days, and I have my return ticket.",
+        "I stayed for six days last month, and I have a ticket.",
+        "I am not sure how many days yet, so I have no return ticket."
+      ],
+      "correctOption": "I am staying for six days, and I have my return ticket.",
+      "explanation": "Use \"for + duration\" (\"for six days\") and mention your return ticket."
+    },
+    {
+      "id": "s75-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The officer asks for your local accommodation details.",
+      "npcLine": "Where are you staying? Do you have the hotel address?",
+      "prompt": "Name the hotel and offer to show the booking confirmation.",
+      "targetSentence": "I am staying at Harbor Hotel, and I have it on my phone.",
+      "options": [
+        "I stayed at Harbor Hotel last year, and I liked the room.",
+        "I am staying in the city center, but I forgot the hotel name.",
+        "I am staying at Harbor Hotel, and I have them on my phone.",
+        "I am staying at Harbor Hotel, and I have it on my phone."
+      ],
+      "correctOption": "I am staying at Harbor Hotel, and I have it on my phone.",
+      "explanation": "Use \"staying at [Hotel Name]\" and refer back to the address with \"it\"."
+    },
+    {
+      "id": "s75-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The officer asks if you are carrying any restricted food items.",
+      "npcLine": "Are you bringing any fresh fruit or items to declare?",
+      "prompt": "Reassure the officer clearly that you only packed clothes and small gifts.",
+      "targetSentence": "No, I only have clothes and small souvenirs in them.",
+      "options": [
+        "No, I packed fresh fruit and some small gifts in my bag.",
+        "No, I only have clothes and small souvenirs in them.",
+        "Yes, I only have clothes and small souvenirs in my bags.",
+        "No, I only have clothes and small souvenirs in they."
+      ],
+      "correctOption": "No, I only have clothes and small souvenirs in them.",
+      "explanation": "Clear, direct answer using \"and\" + object pronoun \"them\" (your bags)."
+    },
+    {
+      "id": "s75-turn06",
+      "type": "speak_phrase",
+      "prompt": "The officer stamps your passport and smiles. Say your polite thank-you aloud.",
+      "targetSentence": "Thank you very much, and have a pleasant afternoon!",
+      "phoneticTip": "Keep \"Thank you\" warm with voiced /ð/ absent (voiceless /θ/) and smile on \"pleasant\".",
+      "explanation": "A friendly closing leaves a great impression at the arrival counter."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s75-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 74,
+      "prompt": "[Review from Stage 74] Complete: \"I prefer window seats ___ aisle seats on flights.\"",
+      "targetSentence": "I prefer window seats to aisle seats on flights.",
+      "options": [
+        "for",
+        "than",
+        "to",
+        "with"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews Stage 74 \"prefer A to B\"."
+    },
+    {
+      "id": "s75-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 3,
+      "prompt": "[Review from Stage 3] Choose the natural spelling question.",
+      "flawedSentence": "How you spelling your surname?",
+      "targetSentence": "How do you spell your surname?",
+      "options": [
+        "How do you spell your surname?",
+        "How you spelling your surname?",
+        "How are you spell your surname?",
+        "How does you spell your surname?"
+      ],
+      "correctOption": "How do you spell your surname?",
+      "explanation": "Reviews Stage 3 \"How do you spell...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,266 @@
+{
+  "stageId": 18,
+  "stageNumber": 18,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Clear Plural Endings (/s/, /z/, /ɪz/)",
+  "focusTag": "plurals_endings",
+  "grammarFocus": "Regular & irregular plurals (watches, boxes)",
+  "vocabTheme": "Bags, books, glasses, keys, shoes",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Regular & irregular plurals (watches, boxes)",
+    "grammarSummary": "Plural -s/-es has three sounds: /s/ after voiceless sounds (books), /z/ after voiced sounds (bags, keys), and an extra syllable /ɪz/ after s, z, sh, ch, or x (glasses, watches, boxes).",
+    "grammarFormula": "Noun + -s / -es / -ies (watches, boxes, keys, shoes, glasses)",
+    "grammarExamples": [
+      "Pack three books and two heavy bags before leaving.",
+      "My keys and shoes are waiting beside the door.",
+      "Those boxes hold silver watches and reading glasses."
+    ],
+    "indonesianNote": "Penutur bahasa Indonesia sering menghilangkan bunyi akhir -s atau -es pada kata benda jamak. Latih membedakan akhiran /s/ (books), /z/ (bags, keys), dan suku kata tambahan /ɪz/ (watches, boxes, glasses).",
+    "vocab": [
+      {
+        "word": "glasses",
+        "pos": "noun",
+        "ipa": "/ˈɡlæsɪz/",
+        "meaningEn": "Eyewear with lenses that help you see clearly",
+        "glossId": "kacamata",
+        "example": "She left her reading glasses on the counter."
+      },
+      {
+        "word": "watches",
+        "pos": "noun",
+        "ipa": "/ˈwɑːtʃɪz/",
+        "meaningEn": "Small timepieces worn around the wrist",
+        "glossId": "jam tangan jamak",
+        "example": "That shop sells classic leather watches."
+      },
+      {
+        "word": "boxes",
+        "pos": "noun",
+        "ipa": "/ˈbɑːksɪz/",
+        "meaningEn": "Stiff containers with flat sides for packing items",
+        "glossId": "kotak-kotak",
+        "example": "Stack those empty boxes in the storage corner."
+      },
+      {
+        "word": "shoes",
+        "pos": "noun",
+        "ipa": "/ʃuːz/",
+        "meaningEn": "Footwear worn outside to protect your feet",
+        "glossId": "sepatu",
+        "example": "Please leave your wet shoes near the mat."
+      },
+      {
+        "word": "dishes",
+        "pos": "noun",
+        "ipa": "/ˈdɪʃɪz/",
+        "meaningEn": "Plates, bowls, and cups used for serving meals",
+        "glossId": "piring dan mangkuk",
+        "example": "Let's wash the dirty dishes right after dinner."
+      },
+      {
+        "word": "keys",
+        "pos": "noun",
+        "ipa": "/kiːz/",
+        "meaningEn": "Small metal tools used to unlock doors",
+        "glossId": "kunci-kunci",
+        "example": "I always hang my house keys by the entrance."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s18-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, keeping the /s/ ending crisp on \"books\" and \"cups\".",
+      "targetSentence": "Put four books and two cups on the desk.",
+      "phoneticTip": "Say crisp voiceless /s/ at the end of \"books\" (/bʊks/) and \"cups\" (/kʌps/).",
+      "explanation": "After voiceless consonants /k/ and /p/, plural -s is pronounced /s/."
+    },
+    {
+      "id": "s18-ex02",
+      "type": "speak_phrase",
+      "prompt": "Speak aloud with voiced /z/ endings on \"bags\" and \"keys\".",
+      "targetSentence": "Grab your heavy bags and the spare keys.",
+      "phoneticTip": "Vibrate your throat slightly on the /z/ in \"bags\" (/bæɡz/) and \"keys\" (/kiːz/).",
+      "explanation": "After voiced sounds (/ɡ/ and vowels), plural -s sounds like /z/."
+    },
+    {
+      "id": "s18-ex03",
+      "type": "speak_phrase",
+      "prompt": "Pronounce the extra /ɪz/ syllable clearly on \"watches\" and \"boxes\".",
+      "targetSentence": "Those boxes hold three silver watches.",
+      "phoneticTip": "Give \"box-es\" and \"watch-es\" two clear syllables ending in /ɪz/.",
+      "explanation": "Nouns ending in -x or -ch add an extra /ɪz/ syllable in the plural."
+    },
+    {
+      "id": "s18-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud, contrasting /z/ and /ɪz/ endings.",
+      "targetSentence": "My shoes are clean, and my glasses are ready.",
+      "phoneticTip": "End \"shoes\" with smooth /z/ and \"glass-es\" with two syllables /ˈɡlæsɪz/.",
+      "explanation": "Clear plural endings prevent listeners from hearing singular nouns."
+    },
+    {
+      "id": "s18-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice saying plural transit and kitchen words cleanly.",
+      "targetSentence": "Two buses passed while we stacked the dishes.",
+      "phoneticTip": "Release the /ɪz/ clearly in \"bus-es\" and \"dish-es\".",
+      "explanation": "Both -s and -sh endings take the /ɪz/ extra syllable."
+    },
+    {
+      "id": "s18-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this sentence aloud with clear final consonants.",
+      "targetSentence": "Five tickets and three pens sit on those chairs.",
+      "phoneticTip": "Avoid dropping the final /s/ on \"tickets\" and final /z/ on \"pens\" and \"chairs\".",
+      "explanation": "Every plural noun needs an audible ending even in fast speech."
+    },
+    {
+      "id": "s18-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "wash",
+      "options": [
+        "watch",
+        "wash"
+      ],
+      "correctOption": "wash",
+      "minimalPair": {
+        "targetWord": "wash",
+        "contrastWord": "watch",
+        "targetIpa": "/wɒʃ/",
+        "contrastIpa": "/wɒtʃ/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Notice the smooth airflow of /ʃ/ in \"wash\" versus the crisp tap of /tʃ/ in \"watch\".",
+      "explanation": "\"Wash\" ends in smooth /ʃ/, whereas \"watch\" ends in stopped-then-released /tʃ/."
+    },
+    {
+      "id": "s18-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "shoe",
+      "options": [
+        "shoe",
+        "chew"
+      ],
+      "correctOption": "shoe",
+      "minimalPair": {
+        "targetWord": "shoe",
+        "contrastWord": "chew",
+        "targetIpa": "/ʃuː/",
+        "contrastIpa": "/tʃuː/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Let air flow smoothly without a tongue tap at the start of \"shoe\".",
+      "explanation": "\"Shoe\" begins with smooth /ʃ/, while \"chew\" starts with crisp /tʃ/."
+    },
+    {
+      "id": "s18-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence with plural nouns.",
+      "targetSentence": "Please bring the glasses and two small boxes.",
+      "hint": "Pay attention to the -es endings on \"glasses\" and \"boxes\".",
+      "explanation": "Both \"glasses\" and \"boxes\" add -es and an extra /ɪz/ syllable."
+    },
+    {
+      "id": "s18-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence you hear.",
+      "targetSentence": "Her keys and phones are in those bags.",
+      "hint": "Listen for plural endings on \"keys\", \"phones\", and \"bags\".",
+      "explanation": "All three plural nouns end with the voiced /z/ sound."
+    },
+    {
+      "id": "s18-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this packing check into natural order.",
+      "targetSentence": "Nadia: Did you pack both pairs of shoes? Tariq: Yes, they are inside these two bags. Nadia: Great, let's grab the keys and go.",
+      "dialogueLines": [
+        {
+          "speaker": "Tariq",
+          "text": "Yes, they are inside these two bags."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Great, let's grab the keys and go."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Did you pack both pairs of shoes?"
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Did you pack both pairs of shoes?",
+        "Tariq: Yes, they are inside these two bags.",
+        "Nadia: Great, let's grab the keys and go."
+      ],
+      "explanation": "Ask the packing question, confirm the location, then wrap up."
+    },
+    {
+      "id": "s18-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick shop counter conversation.",
+      "targetSentence": "Customer: How much are those leather watches? Clerk: Those watches are forty dollars each. Customer: Nice, I will take two boxes.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "Those watches are forty dollars each."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Nice, I will take two boxes."
+        },
+        {
+          "speaker": "Customer",
+          "text": "How much are those leather watches?"
+        }
+      ],
+      "correctOrder": [
+        "Customer: How much are those leather watches?",
+        "Clerk: Those watches are forty dollars each.",
+        "Customer: Nice, I will take two boxes."
+      ],
+      "explanation": "Ask the price -> hear the price -> confirm the purchase."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s18-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 17,
+      "prompt": "[Review from Stage 17] Complete: \"___ pillows on the bed are very soft.\"",
+      "targetSentence": "These pillows on the bed are very soft.",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "It"
+      ],
+      "correctOption": "These",
+      "explanation": "Reviews Stage 17 plural demonstrative \"these\"."
+    },
+    {
+      "id": "s18-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete: \"How much ___ these notebooks?\"",
+      "targetSentence": "How much are these notebooks?",
+      "options": [
+        "am",
+        "do",
+        "is",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 7 plural price questions with \"are\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,314 @@
+{
+  "stageId": 76,
+  "stageNumber": 76,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Writing a Short Friendly Message",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Simple conjunctions (and, but, because)",
+  "vocabTheme": "Texting friends, quick updates",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Simple conjunctions (and, but, because)",
+    "grammarSummary": "Join short chat sentences smoothly: use \"and\" to add info, \"but\" to show contrast, \"because\" to give a reason, and \"so\" to show a result.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I arrived safely and checked into my room.",
+      "I wanted to call you, but my phone battery died.",
+      "I am running ten minutes late because the traffic is heavy."
+    ],
+    "indonesianNote": "Empat kata hubung dasar ini membuat pesan singkat jauh lebih natural: \"and\" (dan), \"but\" (tetapi), \"because\" (karena), dan \"so\" (jadi/sehingga).",
+    "vocab": [
+      {
+        "word": "message",
+        "pos": "noun",
+        "ipa": "/ˈmɛsɪdʒ/",
+        "meaningEn": "A short written note sent by phone or app",
+        "glossId": "pesan",
+        "example": "Thanks for your sweet message this morning!"
+      },
+      {
+        "word": "update",
+        "pos": "noun",
+        "ipa": "/ˈʌpdeɪt/",
+        "meaningEn": "Quick new information about where you are or plans",
+        "glossId": "kabar terbaru",
+        "example": "Here is a quick update from the train station."
+      },
+      {
+        "word": "late",
+        "pos": "adjective",
+        "ipa": "/leɪt/",
+        "meaningEn": "Arriving after the agreed or expected time",
+        "glossId": "terlambat",
+        "example": "Sorry, I am five minutes late because of rain."
+      },
+      {
+        "word": "reply",
+        "pos": "verb",
+        "ipa": "/rɪˈplaɪ/",
+        "meaningEn": "To write or speak back to someone's message",
+        "glossId": "membalas",
+        "example": "Please reply when you reach home safely."
+      },
+      {
+        "word": "miss",
+        "pos": "verb",
+        "ipa": "/mɪs/",
+        "meaningEn": "To feel sad when someone is far away",
+        "glossId": "merindukan",
+        "example": "I miss you and hope we can meet soon!"
+      },
+      {
+        "word": "safe",
+        "pos": "adjective",
+        "ipa": "/seɪf/",
+        "meaningEn": "Free from danger, harm, or travel trouble",
+        "glossId": "aman",
+        "example": "Text me once you are safe at home."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s76-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to send a late-arrival update.",
+      "targetSentence": "I am late because the bus stopped early.",
+      "wordTiles": [
+        "i",
+        "am",
+        "late",
+        "because",
+        "the",
+        "bus",
+        "stopped",
+        "early",
+        "but",
+        "are"
+      ],
+      "hint": "Use \"because\" to introduce the reason.",
+      "explanation": "\"Because\" connects a situation (\"I am late\") to its cause."
+    },
+    {
+      "id": "s76-ex02",
+      "type": "word_bank",
+      "prompt": "Build a short contrasting text message.",
+      "targetSentence": "I tried calling you, but the line was busy.",
+      "wordTiles": [
+        "i",
+        "tried",
+        "calling",
+        "you",
+        "but",
+        "the",
+        "line",
+        "was",
+        "busy",
+        "and",
+        "were"
+      ],
+      "hint": "Join the two contrasting clauses with \"but\".",
+      "explanation": "\"But\" signals an unexpected result after trying something."
+    },
+    {
+      "id": "s76-ex03",
+      "type": "word_bank",
+      "prompt": "Put this cheerful arrival message into order.",
+      "targetSentence": "I reached home safely and made warm noodles.",
+      "wordTiles": [
+        "i",
+        "reached",
+        "home",
+        "safely",
+        "and",
+        "made",
+        "warm",
+        "noodles",
+        "but",
+        "making"
+      ],
+      "hint": "Connect the two completed actions with \"and\".",
+      "explanation": "\"And\" links two related actions smoothly in one short text."
+    },
+    {
+      "id": "s76-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the text: \"It is raining heavily, ___ let's meet inside.\"",
+      "targetSentence": "It is raining heavily, so let's meet inside.",
+      "options": [
+        "but",
+        "or",
+        "so",
+        "because"
+      ],
+      "correctOption": "so",
+      "explanation": "Use \"so\" to introduce the logical result of heavy rain."
+    },
+    {
+      "id": "s76-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the chat note: \"Sorry I missed your call ___ I was driving.\"",
+      "targetSentence": "Sorry I missed your call because I was driving.",
+      "options": [
+        "or",
+        "so",
+        "but",
+        "because"
+      ],
+      "correctOption": "because",
+      "explanation": "\"Because\" introduces the reason you could not answer."
+    },
+    {
+      "id": "s76-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the message that uses the right conjunction.",
+      "flawedSentence": "I want to come to dinner, because I have to work late.",
+      "targetSentence": "I want to come to dinner, but I have to work late.",
+      "options": [
+        "I want to come to dinner, because I have to work late.",
+        "I want to come to dinner, but I have to work late.",
+        "I want to come to dinner, and I have to work late.",
+        "I want to come to dinner, so I have to work late."
+      ],
+      "correctOption": "I want to come to dinner, but I have to work late.",
+      "explanation": "Wanting to come and having to work late contrast with each other, so use \"but\"."
+    },
+    {
+      "id": "s76-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact voice note.",
+      "targetSentence": "Send me a quick message when you get home safely.",
+      "hint": "Listen for \"quick message\" and \"safely\".",
+      "explanation": "Friendly closing request often used among friends and family."
+    },
+    {
+      "id": "s76-ex08",
+      "type": "speak_phrase",
+      "prompt": "Record this friendly voice update aloud.",
+      "targetSentence": "Hey! I am on my way now, and I will arrive soon.",
+      "phoneticTip": "Keep \"Hey!\" bright and link \"on my way\" smoothly.",
+      "explanation": "Short voice notes sound natural when joined with \"and\"."
+    },
+    {
+      "id": "s76-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Maaf saya terlambat membalas karena saya sedang rapat.",
+      "prompt": "Translate into English: \"Maaf saya terlambat membalas karena saya sedang rapat.\"",
+      "targetSentence": "Sorry for the late reply because I was in a meeting.",
+      "options": [
+        "Sorry for the late reply because I was in a meeting.",
+        "Please call my office, but do not send a message.",
+        "Thank you for the early update and the nice coffee.",
+        "I will reply tomorrow morning because I am sleepy."
+      ],
+      "correctOption": "Sorry for the late reply because I was in a meeting.",
+      "explanation": "\"Terlambat membalas\" = late reply; \"karena saya sedang rapat\" = because I was in a meeting."
+    },
+    {
+      "id": "s76-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I miss you, so let's catch up soon!\"",
+      "targetSentence": "Aku merindukanmu, jadi ayo segera bertemu lagi!",
+      "options": [
+        "Tolong kirim alamat rumahmu sebelum malam ini!",
+        "Aku sibuk hari ini, tetapi besok pagi aku libur!",
+        "Pesanmu baru masuk karena sinyal di sini lemah!",
+        "Aku merindukanmu, jadi ayo segera bertemu lagi!"
+      ],
+      "correctOption": "Aku merindukanmu, jadi ayo segera bertemu lagi!",
+      "explanation": "\"I miss you, so let's catch up soon!\" = Aku merindukanmu, jadi ayo segera bertemu lagi!"
+    },
+    {
+      "id": "s76-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each messaging word with its Indonesian meaning.",
+      "targetSentence": "Matched four friendly messaging words.",
+      "pairs": [
+        {
+          "left": "message",
+          "right": "pesan"
+        },
+        {
+          "left": "reply",
+          "right": "membalas"
+        },
+        {
+          "left": "late",
+          "right": "terlambat"
+        },
+        {
+          "left": "safe",
+          "right": "aman"
+        }
+      ],
+      "explanation": "Common words for texting and quick updates."
+    },
+    {
+      "id": "s76-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick text thread into natural order.",
+      "targetSentence": "Zara: Hey! Did you reach the hotel safely? Noah: Yes, I just arrived and unpacked my bag. Zara: Awesome! Rest well and text me tomorrow.",
+      "dialogueLines": [
+        {
+          "speaker": "Zara",
+          "text": "Awesome! Rest well and text me tomorrow."
+        },
+        {
+          "speaker": "Zara",
+          "text": "Hey! Did you reach the hotel safely?"
+        },
+        {
+          "speaker": "Noah",
+          "text": "Yes, I just arrived and unpacked my bag."
+        }
+      ],
+      "correctOrder": [
+        "Zara: Hey! Did you reach the hotel safely?",
+        "Noah: Yes, I just arrived and unpacked my bag.",
+        "Zara: Awesome! Rest well and text me tomorrow."
+      ],
+      "explanation": "Check in -> confirm safe arrival -> send a warm sign-off."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s76-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 75,
+      "prompt": "[Review from Stage 75] Complete: \"I am staying in Tokyo ___ five days.\"",
+      "targetSentence": "I am staying in Tokyo for five days.",
+      "options": [
+        "for",
+        "at",
+        "since",
+        "to"
+      ],
+      "correctOption": "for",
+      "explanation": "Reviews Stage 75 \"for + length of stay\"."
+    },
+    {
+      "id": "s76-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 1,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Halo, saya siap belajar hari ini.",
+      "prompt": "[Review from Stage 1] Translate: \"Halo, saya siap belajar hari ini.\"",
+      "targetSentence": "Hello, I am ready to study today.",
+      "options": [
+        "Good morning, we are late today.",
+        "Goodbye, you are ready to study today.",
+        "Hello, I am ready to study today.",
+        "Hello, I is ready to study today."
+      ],
+      "correctOption": "Hello, I am ready to study today.",
+      "explanation": "Reviews Stage 1 \"I am\" + greeting."
+    }
+  ],
+  "contentStatus": "authored"
+}

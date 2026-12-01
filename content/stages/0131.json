@@ -1,0 +1,314 @@
+{
+  "stageId": 131,
+  "stageNumber": 131,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Opening a Local Bank Account",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Need to / have to + document vocabulary",
+  "vocabTheme": "Debit card, transfer, PIN, statement",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Need to / have to + document vocabulary",
+    "grammarSummary": "Use \"have to\" or \"need to\" + base verb for required steps and documents, and \"don't have to\" when something is optional.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "You have to bring your passport and proof of address to open an account.",
+      "You need to choose a six-digit PIN before activating your debit card.",
+      "You don't have to visit the branch for a simple bank transfer."
+    ],
+    "indonesianNote": "Di bank, \"have to\" dan \"need to\" berarti \"harus/perlu\", sedangkan \"don't have to\" berarti \"tidak perlu\" (bukan \"dilarang\"). Untuk larangan, gunakan \"mustn't\" atau \"shouldn't\".",
+    "vocab": [
+      {
+        "word": "debit card",
+        "pos": "noun",
+        "ipa": "/ˈdɛbɪt kɑːrd/",
+        "meaningEn": "A bank card that pays directly from your checking balance",
+        "glossId": "kartu debit",
+        "example": "Your new debit card will arrive by courier within five days."
+      },
+      {
+        "word": "transfer",
+        "pos": "noun",
+        "ipa": "/ˈtrænsfɜːr/",
+        "meaningEn": "Moving money electronically from one bank account to another",
+        "glossId": "transfer dana",
+        "example": "You can send a local transfer through the mobile banking app."
+      },
+      {
+        "word": "PIN",
+        "pos": "noun",
+        "ipa": "/pɪn/",
+        "meaningEn": "A secret number code used to authorize card payments",
+        "glossId": "kode rahasia kartu",
+        "example": "Never share your bank PIN with anyone over the phone."
+      },
+      {
+        "word": "statement",
+        "pos": "noun",
+        "ipa": "/ˈsteɪtmənt/",
+        "meaningEn": "A monthly record listing all deposits and spending",
+        "glossId": "rekening koran",
+        "example": "Check your monthly statement to spot any unfamiliar charges."
+      },
+      {
+        "word": "deposit",
+        "pos": "noun",
+        "ipa": "/dɪˈpɑːzɪt/",
+        "meaningEn": "Money paid into a bank account to open or add balance",
+        "glossId": "setoran awal",
+        "example": "New customers have to make a small initial deposit today."
+      },
+      {
+        "word": "branch",
+        "pos": "noun",
+        "ipa": "/bræntʃ/",
+        "meaningEn": "A local physical office of a larger bank",
+        "glossId": "kantor cabang",
+        "example": "There is a main bank branch right across from the station."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s131-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a required document at the bank.",
+      "targetSentence": "You have to show your passport at the counter.",
+      "wordTiles": [
+        "you",
+        "have",
+        "to",
+        "show",
+        "your",
+        "passport",
+        "at",
+        "the",
+        "counter",
+        "has",
+        "showing"
+      ],
+      "hint": "Follow \"have to\" with the base verb \"show\".",
+      "explanation": "\"Have to + base verb\" states a clear institutional requirement."
+    },
+    {
+      "id": "s131-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence explaining what you need to do with a new debit card.",
+      "targetSentence": "Customers need to set a PIN for their debit card.",
+      "wordTiles": [
+        "customers",
+        "need",
+        "to",
+        "set",
+        "a",
+        "pin",
+        "for",
+        "their",
+        "debit",
+        "card",
+        "needs",
+        "setting"
+      ],
+      "hint": "Use plural \"need to\" + base verb \"set\".",
+      "explanation": "Plural subject \"customers\" takes \"need to + base verb\"."
+    },
+    {
+      "id": "s131-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to give security advice about banking.",
+      "targetSentence": "You shouldn't write your PIN on the card.",
+      "wordTiles": [
+        "you",
+        "shouldn't",
+        "write",
+        "your",
+        "pin",
+        "on",
+        "the",
+        "card",
+        "should",
+        "writing"
+      ],
+      "hint": "Use \"shouldn't\" for helpful safety advice.",
+      "explanation": "\"Shouldn't + base verb\" advises against an unsafe habit."
+    },
+    {
+      "id": "s131-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the optional rule: \"You ___ visit the branch to download your monthly statement.\"",
+      "targetSentence": "You don't have to visit the branch to download your monthly statement.",
+      "options": [
+        "has to",
+        "shouldn't to",
+        "don't have to",
+        "mustn't"
+      ],
+      "correctOption": "don't have to",
+      "explanation": "\"Don't have to\" means an action is optional, not forbidden."
+    },
+    {
+      "id": "s131-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the third-person requirement: \"Each applicant ___ sign the account agreement form.\"",
+      "targetSentence": "Each applicant has to sign the account agreement form.",
+      "options": [
+        "have to",
+        "should to",
+        "must to",
+        "has to"
+      ],
+      "correctOption": "has to",
+      "explanation": "Singular \"each applicant\" requires \"has to + base verb\"."
+    },
+    {
+      "id": "s131-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the modal verb error.",
+      "flawedSentence": "You must to bring a utility bill as proof of address.",
+      "targetSentence": "You must bring a utility bill as proof of address.",
+      "options": [
+        "You must bringing a utility bill as proof of address.",
+        "You musts bring a utility bill as proof of address.",
+        "You must bring a utility bill as proof of address.",
+        "You must brought a utility bill as proof of address."
+      ],
+      "correctOption": "You must bring a utility bill as proof of address.",
+      "explanation": "Never put \"to\" after \"must\"; follow \"must\" directly with the base verb."
+    },
+    {
+      "id": "s131-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the bank teller's instruction.",
+      "targetSentence": "You need to make a small deposit to activate your account.",
+      "hint": "Listen for \"need to\" and \"deposit\".",
+      "explanation": "Standard step when opening a local checking or savings account."
+    },
+    {
+      "id": "s131-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask this question aloud at a bank reception desk.",
+      "targetSentence": "Do I have to pay a fee for a local bank transfer?",
+      "phoneticTip": "Stress \"fee\" and \"transfer\", with a rising tone at the end.",
+      "explanation": "Polite, clear way to ask about banking fees."
+    },
+    {
+      "id": "s131-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Anda harus membawa kartu identitas untuk membuka rekening baru.",
+      "prompt": "Translate into English: \"Anda harus membawa kartu identitas untuk membuka rekening baru.\"",
+      "targetSentence": "You have to bring an ID card to open a new account.",
+      "options": [
+        "You should close your old bank account tomorrow.",
+        "You have to bring an ID card to open a new account.",
+        "You must send a transfer before leaving the branch.",
+        "You don't have to bring any documents to the bank."
+      ],
+      "correctOption": "You have to bring an ID card to open a new account.",
+      "explanation": "\"Harus membawa\" = have to bring; \"membuka rekening baru\" = open a new account."
+    },
+    {
+      "id": "s131-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"You should check your monthly statement in the banking app.\"",
+      "targetSentence": "Anda sebaiknya memeriksa rekening koran bulanan di aplikasi bank.",
+      "options": [
+        "Anda sebaiknya memeriksa rekening koran bulanan di aplikasi bank.",
+        "Anda harus mengganti kartu debit setiap bulan di kantor cabang.",
+        "Anda dilarang membuka aplikasi bank di ponsel Anda.",
+        "Anda tidak perlu mencatat kode rahasia kartu Anda."
+      ],
+      "correctOption": "Anda sebaiknya memeriksa rekening koran bulanan di aplikasi bank.",
+      "explanation": "\"Should check\" = sebaiknya memeriksa; \"monthly statement\" = rekening koran bulanan."
+    },
+    {
+      "id": "s131-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each banking term with its Indonesian meaning.",
+      "targetSentence": "Matched four local banking terms.",
+      "pairs": [
+        {
+          "left": "debit card",
+          "right": "kartu debit"
+        },
+        {
+          "left": "statement",
+          "right": "rekening koran"
+        },
+        {
+          "left": "deposit",
+          "right": "setoran awal"
+        },
+        {
+          "left": "branch",
+          "right": "kantor cabang"
+        }
+      ],
+      "explanation": "Core vocabulary for handling everyday banking tasks."
+    },
+    {
+      "id": "s131-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation at a bank service desk.",
+      "targetSentence": "Customer: Hi, I'd like to open a local savings account. Officer: Welcome! First, you have to fill out this short form. Customer: Sure, do I need to show my passport right now?",
+      "dialogueLines": [
+        {
+          "speaker": "Officer",
+          "text": "Welcome! First, you have to fill out this short form."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Sure, do I need to show my passport right now?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Hi, I'd like to open a local savings account."
+        }
+      ],
+      "correctOrder": [
+        "Customer: Hi, I'd like to open a local savings account.",
+        "Officer: Welcome! First, you have to fill out this short form.",
+        "Customer: Sure, do I need to show my passport right now?"
+      ],
+      "explanation": "State request -> receive first requirement -> confirm document step."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s131-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 130,
+      "prompt": "[Review from Stage 130] Choose the past simple verb: \"I ___ my first account when I moved here.\"",
+      "targetSentence": "I opened my first account when I moved here.",
+      "options": [
+        "opening",
+        "open",
+        "opened",
+        "have opened"
+      ],
+      "correctOption": "opened",
+      "explanation": "Reviews past simple with a specific past clause (\"when I moved here\")."
+    },
+    {
+      "id": "s131-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 124,
+      "prompt": "[Review from Stage 124] Complete the appointment: \"I ___ meeting the bank officer at ten tomorrow.\"",
+      "targetSentence": "I am meeting the bank officer at ten tomorrow.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "correctOption": "am",
+      "explanation": "Reviews present continuous for fixed future appointments."
+    }
+  ],
+  "contentStatus": "authored"
+}

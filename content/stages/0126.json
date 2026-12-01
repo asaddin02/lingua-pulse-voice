@@ -1,0 +1,316 @@
+{
+  "stageId": 126,
+  "stageNumber": 126,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Describing People's Appearance",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Look like vs. be like",
+  "vocabTheme": "Curly hair, glasses, beard, style",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Look like vs. be like",
+    "grammarSummary": "Ask \"What does he look like?\" for physical appearance, and \"What is he like?\" for personality or character.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "What does your cousin look like? She is tall and has curly hair.",
+      "He looks serious because of his glasses, but he is very warm.",
+      "You will recognize her easily because she always wears a bright green scarf."
+    ],
+    "indonesianNote": "Bedakan \"What does she look like?\" (menanyakan penampilan fisik) dengan \"What is she like?\" (menanyakan sifat atau kepribadian). Kata \"like\" di sini bukan berarti \"suka\".",
+    "vocab": [
+      {
+        "word": "curly hair",
+        "pos": "noun",
+        "ipa": "/ˈkɜːrli hɛər/",
+        "meaningEn": "Hair that naturally forms tight loops or waves",
+        "glossId": "rambut keriting",
+        "example": "My younger sister has short curly hair and bright eyes."
+      },
+      {
+        "word": "glasses",
+        "pos": "noun",
+        "ipa": "/ˈɡlæsɪz/",
+        "meaningEn": "Lenses worn in a frame over the eyes to see clearly",
+        "glossId": "kacamata",
+        "example": "Our manager wears round glasses whenever he reads reports."
+      },
+      {
+        "word": "beard",
+        "pos": "noun",
+        "ipa": "/bɪərd/",
+        "meaningEn": "Hair growing on the lower part of a man's face",
+        "glossId": "jenggot",
+        "example": "My uncle grew a neat beard during his winter holiday."
+      },
+      {
+        "word": "style",
+        "pos": "noun",
+        "ipa": "/staɪl/",
+        "meaningEn": "A person's typical way of dressing or wearing their hair",
+        "glossId": "gaya",
+        "example": "Lina prefers a simple, casual style for office days."
+      },
+      {
+        "word": "height",
+        "pos": "noun",
+        "ipa": "/haɪt/",
+        "meaningEn": "How tall a person is from head to toe",
+        "glossId": "tinggi badan",
+        "example": "Both twins are medium height and look nearly identical."
+      },
+      {
+        "word": "freckles",
+        "pos": "noun",
+        "ipa": "/ˈfrɛkəlz/",
+        "meaningEn": "Small light brown spots on the skin, often on the nose",
+        "glossId": "bintik wajah",
+        "example": "He has light freckles across his cheeks from playing outdoors."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s126-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe someone's appearance.",
+      "targetSentence": "She has curly hair and wears silver glasses.",
+      "wordTiles": [
+        "she",
+        "has",
+        "curly",
+        "hair",
+        "and",
+        "wears",
+        "silver",
+        "glasses",
+        "is",
+        "wear"
+      ],
+      "hint": "Use \"has\" for hair and \"wears\" for glasses.",
+      "explanation": "Combine physical features naturally with \"and\"."
+    },
+    {
+      "id": "s126-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence contrasting appearance and personality.",
+      "targetSentence": "He looks strict with his beard, but he laughs easily.",
+      "wordTiles": [
+        "he",
+        "looks",
+        "strict",
+        "with",
+        "his",
+        "beard",
+        "but",
+        "he",
+        "laughs",
+        "easily",
+        "and",
+        "look"
+      ],
+      "hint": "Use \"but\" to contrast how he looks with how he acts.",
+      "explanation": "\"Looks + adjective\" describes outward impression, while \"but\" introduces the contrast."
+    },
+    {
+      "id": "s126-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to help a friend spot someone.",
+      "targetSentence": "You will spot her quickly because she wears bright red boots.",
+      "wordTiles": [
+        "you",
+        "will",
+        "spot",
+        "her",
+        "quickly",
+        "because",
+        "she",
+        "wears",
+        "bright",
+        "red",
+        "boots",
+        "him",
+        "so"
+      ],
+      "hint": "Use \"her\" after \"spot\" and explain why with \"because\".",
+      "explanation": "Object pronoun \"her\" and conjunction \"because\" explain how to recognize someone."
+    },
+    {
+      "id": "s126-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the appearance question: \"What ___ your new teammate look like?\"",
+      "targetSentence": "What does your new teammate look like?",
+      "options": [
+        "does",
+        "is",
+        "has",
+        "are"
+      ],
+      "correctOption": "does",
+      "explanation": "Use \"does ... look like\" to ask about physical appearance."
+    },
+    {
+      "id": "s126-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the personality question: \"What ___ your new neighbor like?\"",
+      "targetSentence": "What is your new neighbor like?",
+      "options": [
+        "does",
+        "is",
+        "has",
+        "looks"
+      ],
+      "correctOption": "is",
+      "explanation": "Use \"What is [person] like?\" to ask about character or personality."
+    },
+    {
+      "id": "s126-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that correctly describes appearance and personality.",
+      "flawedSentence": "My cousin is like tall and he have short black hair.",
+      "targetSentence": "My cousin is tall and he has short black hair.",
+      "options": [
+        "My cousin has tall and he is short black hair.",
+        "My cousin looks tall and he have short black hair.",
+        "My cousin is tall and he has short black hair.",
+        "My cousin is like tall and has short black hair."
+      ],
+      "correctOption": "My cousin is tall and he has short black hair.",
+      "explanation": "Use \"is + height adjective\" and \"has + hair\" without \"like\" in the answer."
+    },
+    {
+      "id": "s126-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the description of the speaker's uncle.",
+      "targetSentence": "My uncle has a neat beard and always wears dark glasses.",
+      "hint": "Listen for \"beard\" and \"dark glasses\".",
+      "explanation": "Combines two clear visual cues with \"and\"."
+    },
+    {
+      "id": "s126-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this description aloud smoothly.",
+      "targetSentence": "She looks quiet at first, but she is really warm and funny.",
+      "phoneticTip": "Pause lightly before \"but\" and stress \"warm\" and \"funny\".",
+      "explanation": "Clearly contrasts first impression with real personality."
+    },
+    {
+      "id": "s126-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seperti apa penampilan kakak laki-lakimu?",
+      "prompt": "Translate into English: \"Seperti apa penampilan kakak laki-lakimu?\"",
+      "targetSentence": "What does your older brother look like?",
+      "options": [
+        "Where does your older brother live?",
+        "What does your older brother like to eat?",
+        "What is your older brother doing right now?",
+        "What does your older brother look like?"
+      ],
+      "correctOption": "What does your older brother look like?",
+      "explanation": "\"What does ... look like?\" menanyakan penampilan fisik."
+    },
+    {
+      "id": "s126-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He has a casual style and wears round glasses.\"",
+      "targetSentence": "Dia bergaya santai dan memakai kacamata bulat.",
+      "options": [
+        "Dia sangat tinggi dan tidak suka memakai kacamata.",
+        "Dia bergaya santai dan memakai kacamata bulat.",
+        "Dia memiliki rambut keriting panjang dan jenggot tebal.",
+        "Dia mencari kacamata barunya di ruang tamu."
+      ],
+      "correctOption": "Dia bergaya santai dan memakai kacamata bulat.",
+      "explanation": "\"Casual style\" = bergaya santai; \"round glasses\" = kacamata bulat."
+    },
+    {
+      "id": "s126-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each appearance word with its Indonesian meaning.",
+      "targetSentence": "Matched four appearance vocabulary items.",
+      "pairs": [
+        {
+          "left": "curly hair",
+          "right": "rambut keriting"
+        },
+        {
+          "left": "glasses",
+          "right": "kacamata"
+        },
+        {
+          "left": "beard",
+          "right": "jenggot"
+        },
+        {
+          "left": "freckles",
+          "right": "bintik wajah"
+        }
+      ],
+      "explanation": "Core vocabulary for describing how someone looks."
+    },
+    {
+      "id": "s126-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation at an airport pickup gate.",
+      "targetSentence": "Driver: What does your colleague look like? Nadia: She is tall with curly hair and carries a blue bag. Driver: Oh, I see her walking near gate four now!",
+      "dialogueLines": [
+        {
+          "speaker": "Driver",
+          "text": "Oh, I see her walking near gate four now!"
+        },
+        {
+          "speaker": "Driver",
+          "text": "What does your colleague look like?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "She is tall with curly hair and carries a blue bag."
+        }
+      ],
+      "correctOrder": [
+        "Driver: What does your colleague look like?",
+        "Nadia: She is tall with curly hair and carries a blue bag.",
+        "Driver: Oh, I see her walking near gate four now!"
+      ],
+      "explanation": "Ask about appearance -> give clear visual details -> spot the person."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s126-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 125,
+      "prompt": "[Review from Stage 125] Complete the polite refusal: \"I'd love to come, ___ I have a family dinner.\"",
+      "targetSentence": "I'd love to come, but I have a family dinner.",
+      "options": [
+        "and",
+        "or",
+        "but",
+        "so"
+      ],
+      "correctOption": "but",
+      "explanation": "Reviews using \"but\" to soften a polite refusal."
+    },
+    {
+      "id": "s126-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Complete with the right possessive: \"That is ___ sister's blue jacket.\"",
+      "targetSentence": "That is my sister's blue jacket.",
+      "options": [
+        "my",
+        "I",
+        "me",
+        "mine"
+      ],
+      "correctOption": "my",
+      "explanation": "Reviews possessive adjective \"my\" before a noun."
+    }
+  ],
+  "contentStatus": "authored"
+}

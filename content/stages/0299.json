@@ -1,0 +1,324 @@
+{
+  "stageId": 299,
+  "stageNumber": 299,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Navigating Performance Reviews",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Balanced self-reflection & goal setting",
+  "vocabTheme": "Strengths, blind spots, career ladder",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Balanced self-reflection & goal setting",
+    "grammarSummary": "Handle performance reviews with maturity by pairing candid self-critique with concrete growth plans using past modals, concessive clauses, and diplomatic hedging.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What helps most is pairing each strength with one specific blind spot I want to close.",
+      "I could have delegated routine sprint triage sooner instead of absorbing it myself.",
+      "Despite exceeding my delivery targets, I want to sharpen my executive writing next half."
+    ],
+    "indonesianNote": "Dalam tinjauan kinerja tahunan, keseimbangan antara rasa percaya diri dan kerendahan hati sangat dihargai. Gunakan \"I could have...\" untuk mengakui ruang perbaikan, lalu arahkan ke target berikutnya dengan \"We might want to...\".",
+    "vocab": [
+      {
+        "word": "blind spot",
+        "pos": "noun",
+        "ipa": "/blaɪnd spɑːt/",
+        "meaningEn": "Weakness or bias that someone fails to notice alone",
+        "glossId": "titik buta pribadi",
+        "example": "Peer feedback revealed a blind spot in how I pace design reviews."
+      },
+      {
+        "word": "career ladder",
+        "pos": "noun",
+        "ipa": "/kəˈrɪr ˈlædər/",
+        "meaningEn": "Structured progression of roles and seniority within a company",
+        "glossId": "jenjang karier",
+        "example": "Our engineering career ladder splits cleanly into management and staff tracks."
+      },
+      {
+        "word": "self-assessment",
+        "pos": "noun",
+        "ipa": "/ˌsɛlf əˈsɛsmənt/",
+        "meaningEn": "Written reflection evaluating your own half-year performance",
+        "glossId": "penilaian diri",
+        "example": "Draft your self-assessment with concrete metrics and peer quotes."
+      },
+      {
+        "word": "constructive",
+        "pos": "adjective",
+        "ipa": "/kənˈstrʌktɪv/",
+        "meaningEn": "Intended to improve future work rather than merely criticize",
+        "glossId": "membangun",
+        "example": "Her constructive critique helped me streamline our quarterly roadmap."
+      },
+      {
+        "word": "stretch goal",
+        "pos": "noun",
+        "ipa": "/strɛtʃ ɡoʊl/",
+        "meaningEn": "Ambitious target designed to expand your current skill set",
+        "glossId": "target pengembangan",
+        "example": "Leading the APAC partner integration is my primary stretch goal for Q4."
+      },
+      {
+        "word": "feedback loop",
+        "pos": "noun",
+        "ipa": "/ˈfiːdbæk luːp/",
+        "meaningEn": "Ongoing cycle of input and adjustment to improve outcomes",
+        "glossId": "siklus umpan balik",
+        "example": "Shortening our feedback loop prevented surprises during formal review season."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s299-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a balanced review priority.",
+      "targetSentence": "What helps most is turning candid peer feedback into two concrete stretch goals.",
+      "wordTiles": [
+        "what",
+        "helps",
+        "most",
+        "is",
+        "turning",
+        "candid",
+        "peer",
+        "feedback",
+        "into",
+        "two",
+        "concrete",
+        "stretch",
+        "goals",
+        "which",
+        "turned"
+      ],
+      "hint": "Start with \"What helps most is...\".",
+      "explanation": "Translating feedback into concrete stretch goals demonstrates ownership."
+    },
+    {
+      "id": "s299-ex02",
+      "type": "word_bank",
+      "prompt": "Build a reflective self-critique using a past modal.",
+      "targetSentence": "I could have looped design leads in earlier before locking the spec.",
+      "wordTiles": [
+        "i",
+        "could",
+        "have",
+        "looped",
+        "design",
+        "leads",
+        "in",
+        "earlier",
+        "before",
+        "locking",
+        "the",
+        "spec",
+        "can",
+        "locked"
+      ],
+      "hint": "Use \"I could have + past participle\".",
+      "explanation": "Owning a collaboration blind spot proactively builds trust with your manager."
+    },
+    {
+      "id": "s299-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to pair a strong result with a growth area.",
+      "targetSentence": "Despite hitting every sprint commitment, I want sharper executive presence in reviews.",
+      "wordTiles": [
+        "despite",
+        "hitting",
+        "every",
+        "sprint",
+        "commitment",
+        "i",
+        "want",
+        "sharper",
+        "executive",
+        "presence",
+        "in",
+        "reviews",
+        "although",
+        "hit"
+      ],
+      "hint": "Open with \"Despite hitting...\".",
+      "explanation": "Balancing strengths and development areas shows self-awareness."
+    },
+    {
+      "id": "s299-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the collaborative goal-setting prompt: \"We ___ revisit my career ladder milestones at our mid-quarter check-in.\"",
+      "targetSentence": "We might want to revisit my career ladder milestones at our mid-quarter check-in.",
+      "options": [
+        "must wanting to",
+        "might to",
+        "would wanted",
+        "might want to"
+      ],
+      "correctOption": "might want to",
+      "explanation": "\"We might want to\" invites recurring check-ins smoothly."
+    },
+    {
+      "id": "s299-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the manager's deduction about peer reviews: \"Your cross-functional partners ___ appreciated how quickly you unblocked their launch.\"",
+      "targetSentence": "Your cross-functional partners must have appreciated how quickly you unblocked their launch.",
+      "options": [
+        "could has",
+        "must had",
+        "must have",
+        "should to"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have appreciated\" expresses well-grounded confidence about stakeholder sentiment."
+    },
+    {
+      "id": "s299-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the preference grammar error.",
+      "flawedSentence": "I'd rather you give me direct feedback today than waiting until annual review.",
+      "targetSentence": "I'd rather you gave me direct feedback today than waited until annual review.",
+      "options": [
+        "I'd rather you gave me direct feedback today than waited until annual review.",
+        "I'd rather you giving me direct feedback today than waiting until annual review.",
+        "I'd rather to you gave me direct feedback today than waited until annual review.",
+        "I'd rather you had give me direct feedback today than waited until annual review."
+      ],
+      "correctOption": "I'd rather you gave me direct feedback today than waited until annual review.",
+      "explanation": "After \"I'd rather + different subject\", use past simple verbs (\"gave ... waited\") to express a present or future preference."
+    },
+    {
+      "id": "s299-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact performance review reflection.",
+      "targetSentence": "In spite of switching squads mid-year, she earned strong ratings across every peer review.",
+      "hint": "Listen for \"In spite of switching\" and \"peer review\".",
+      "explanation": "\"In spite of + -ing\" highlights resilience during organizational changes."
+    },
+    {
+      "id": "s299-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this candid self-reflection aloud with calm poise.",
+      "targetSentence": "Had I asked for midpoint feedback in May, I would have spotted that blind spot months sooner.",
+      "phoneticTip": "Stress \"midpoint\", \"blind spot\", and \"sooner\" naturally.",
+      "explanation": "Inverted conditionals frame past lessons crisply without sounding overly apologetic."
+    },
+    {
+      "id": "s299-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya mungkin kurang melibatkan tim produk lebih awal saat menyusun spesifikasi kuartal lalu.",
+      "prompt": "Translate into English: \"Saya mungkin kurang melibatkan tim produk lebih awal saat menyusun spesifikasi kuartal lalu.\"",
+      "targetSentence": "I might have involved the product team too late while drafting last quarter's spec.",
+      "options": [
+        "I definitely refused to involve the product team in any specification last quarter.",
+        "The product team must have forgotten to read my specification last quarter.",
+        "I might have involved the product team too late while drafting last quarter's spec.",
+        "I will never involve the product team before locking next quarter's spec."
+      ],
+      "correctOption": "I might have involved the product team too late while drafting last quarter's spec.",
+      "explanation": "\"Mungkin kurang melibatkan lebih awal\" diterjemahkan secara tepat menggunakan \"might have involved ... too late\"."
+    },
+    {
+      "id": "s299-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"What matters most in this review is setting two measurable stretch goals for the next six months.\"",
+      "targetSentence": "Yang paling penting dalam tinjauan ini adalah menetapkan dua target pengembangan yang terukur untuk enam bulan ke depan.",
+      "options": [
+        "Dua target pengembangan tidak perlu diukur selama tim tetap bekerja dengan tenang.",
+        "Enam bulan ke depan kita akan menunda seluruh evaluasi kinerja hingga tahun depan.",
+        "Tinjauan kinerja ini hanya membahas kesalahan lama tanpa rencana enam bulan ke depan.",
+        "Yang paling penting dalam tinjauan ini adalah menetapkan dua target pengembangan yang terukur untuk enam bulan ke depan."
+      ],
+      "correctOption": "Yang paling penting dalam tinjauan ini adalah menetapkan dua target pengembangan yang terukur untuk enam bulan ke depan.",
+      "explanation": "\"Measurable stretch goals\" secara alami diterjemahkan menjadi \"target pengembangan yang terukur\"."
+    },
+    {
+      "id": "s299-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each performance review term with its Indonesian meaning.",
+      "targetSentence": "Matched four performance review vocabulary items.",
+      "pairs": [
+        {
+          "left": "blind spot",
+          "right": "titik buta pribadi"
+        },
+        {
+          "left": "career ladder",
+          "right": "jenjang karier"
+        },
+        {
+          "left": "self-assessment",
+          "right": "penilaian diri"
+        },
+        {
+          "left": "stretch goal",
+          "right": "target pengembangan"
+        }
+      ],
+      "explanation": "Core vocabulary for productive annual and mid-year performance reviews."
+    },
+    {
+      "id": "s299-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this performance review conversation into logical order.",
+      "targetSentence": "Manager: Your self-assessment was thorough, and your peers praised your calm incident leadership. Employee: Thanks—I also noted that I could have shared roadmap trade-offs more visibly. Manager: That matches my notes, so let's make executive summaries your main stretch goal next half.",
+      "dialogueLines": [
+        {
+          "speaker": "Manager",
+          "text": "That matches my notes, so let's make executive summaries your main stretch goal next half."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Your self-assessment was thorough, and your peers praised your calm incident leadership."
+        },
+        {
+          "speaker": "Employee",
+          "text": "Thanks—I also noted that I could have shared roadmap trade-offs more visibly."
+        }
+      ],
+      "correctOrder": [
+        "Manager: Your self-assessment was thorough, and your peers praised your calm incident leadership.",
+        "Employee: Thanks—I also noted that I could have shared roadmap trade-offs more visibly.",
+        "Manager: That matches my notes, so let's make executive summaries your main stretch goal next half."
+      ],
+      "explanation": "Receive praise graciously -> surface your own growth area -> lock in a concrete stretch goal."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s299-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 297,
+      "prompt": "[Review from Stage 297] Choose the right review-cycle term: \"Submit your promotion packet two weeks before leadership ___.\"",
+      "targetSentence": "Submit your promotion packet two weeks before leadership calibration.",
+      "options": [
+        "calibration",
+        "vesting",
+        "redundancy",
+        "sharding"
+      ],
+      "correctOption": "calibration",
+      "explanation": "Reviews Stage 297 promotion-cycle vocabulary."
+    },
+    {
+      "id": "s299-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 294,
+      "prompt": "[Review from Stage 294] Complete the accountability phrase: \"Our blameless ___ surfaced three missing alert thresholds.\"",
+      "targetSentence": "Our blameless post-mortem surfaced three missing alert thresholds.",
+      "options": [
+        "counteroffer",
+        "post-mortem",
+        "benchmark",
+        "signpost"
+      ],
+      "correctOption": "post-mortem",
+      "explanation": "Reviews Stage 294 incident reflection vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

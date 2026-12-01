@@ -1,0 +1,267 @@
+{
+  "stageId": 108,
+  "stageNumber": 108,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Pronouncing Confusing Travel Pairs",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "/r/ vs /l/ & /v/ vs /f/ clarity",
+  "vocabTheme": "Flight/fright, ferry/very, arrive/alive",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "/r/ vs /l/ & /v/ vs /f/ clarity",
+    "grammarSummary": "Keep travel words crystal clear by curling your tongue back for /r/ (without touching the roof of your mouth), pressing your tongue tip up for /l/, and vibrating your throat for /v/ versus voiceless /f/.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Turn right at the green light along the coastal road.",
+      "The morning ferry was very smooth across the bay.",
+      "Remember to save your boarding pass in a safe pocket."
+    ],
+    "indonesianNote": "Penutur Indonesia sering menukar bunyi /v/ menjadi /f/ di akhir kata (seperti \"save\" terdengar \"safe\"). Rasakan getaran di tenggorokan saat mengucapkan /v/, dan bedakan ujung lidah untuk /l/ vs /r/.",
+    "vocab": [
+      {
+        "word": "ferry",
+        "pos": "noun",
+        "ipa": "/ˈfɛri/",
+        "meaningEn": "A boat that carries passengers and cars across water",
+        "glossId": "kapal feri",
+        "example": "The harbor ferry leaves every half hour."
+      },
+      {
+        "word": "very",
+        "pos": "adverb",
+        "ipa": "/ˈvɛri/",
+        "meaningEn": "To a high degree or extremely",
+        "glossId": "sangat",
+        "example": "Our tour guide was very helpful today."
+      },
+      {
+        "word": "arrive",
+        "pos": "verb",
+        "ipa": "/əˈraɪv/",
+        "meaningEn": "To reach a place at the end of a trip",
+        "glossId": "tiba",
+        "example": "What time does the evening train arrive?"
+      },
+      {
+        "word": "road",
+        "pos": "noun",
+        "ipa": "/roʊd/",
+        "meaningEn": "A paved way built for cars and buses",
+        "glossId": "jalan raya",
+        "example": "Follow the river road toward the harbor."
+      },
+      {
+        "word": "load",
+        "pos": "noun",
+        "ipa": "/loʊd/",
+        "meaningEn": "A heavy amount of luggage or goods carried",
+        "glossId": "muatan",
+        "example": "This small van can carry a heavy load."
+      },
+      {
+        "word": "safe",
+        "pos": "adjective",
+        "ipa": "/seɪf/",
+        "meaningEn": "Protected from danger, loss, or harm",
+        "glossId": "aman",
+        "example": "Lock your passport inside the hotel safe."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s108-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, contrasting voiced /v/ and voiceless /f/.",
+      "targetSentence": "The early ferry felt very smooth across the calm bay.",
+      "phoneticTip": "Push air silently for /f/ in \"ferry\"; vibrate your vocal cords for /v/ in \"very\".",
+      "explanation": "Distinguishing /f/ and /v/ keeps harbor transport words clear."
+    },
+    {
+      "id": "s108-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice clear /r/ versus /l/ on these driving directions.",
+      "targetSentence": "Turn right at the bright traffic light near the bridge.",
+      "phoneticTip": "Bunch your tongue back for /r/ in \"right\" and tap the alveolar ridge for /l/ in \"light\".",
+      "explanation": "Clear /r/ and /l/ prevent confusion when giving street directions."
+    },
+    {
+      "id": "s108-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say this packing reminder with crisp final /v/ and /f/.",
+      "targetSentence": "Save your digital ticket in a safe folder before departure.",
+      "phoneticTip": "Hold the vowel slightly longer before voiced /v/ in \"save\" than before /f/ in \"safe\".",
+      "explanation": "Vowel length plus throat vibration clearly separates \"save\" from \"safe\"."
+    },
+    {
+      "id": "s108-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this mountain drive sentence aloud with steady rhythm.",
+      "targetSentence": "The narrow coastal road was tough with a heavy load.",
+      "phoneticTip": "Keep initial /r/ in \"road\" rounded and /l/ in \"load\" crisp at the front.",
+      "explanation": "Contrasting \"road\" and \"load\" trains smooth tongue transitions."
+    },
+    {
+      "id": "s108-ex05",
+      "type": "speak_phrase",
+      "prompt": "Shadow this hotel check-out tip with crisp /v/ sounds.",
+      "targetSentence": "Never leave your room keys behind when you fly home.",
+      "phoneticTip": "Vibrate your lower lip and teeth clearly on final /v/ in \"leave\".",
+      "explanation": "Final /v/ should stay voiced instead of turning into /f/."
+    },
+    {
+      "id": "s108-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice /r/ vs /l/ in this flight arrival question.",
+      "targetSentence": "We arrive right on time after a long flight.",
+      "phoneticTip": "Avoid rolling /r/ in \"arrive\" and \"right\"; keep /l/ clear in \"long\" and \"flight\".",
+      "explanation": "Smooth English /r/ without a trill sounds natural in travel conversations."
+    },
+    {
+      "id": "s108-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "light",
+        "right"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Listen for the bunched tongue /r/ without touching the tooth ridge.",
+      "explanation": "\"Right\" begins with /r/, whereas \"light\" begins with tongue-tip /l/."
+    },
+    {
+      "id": "s108-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "save",
+      "options": [
+        "save",
+        "safe"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Notice the longer vowel and gentle buzzing /v/ at the end of \"save\".",
+      "explanation": "\"Save\" ends in voiced /v/, while \"safe\" ends in voiceless /f/."
+    },
+    {
+      "id": "s108-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact travel direction.",
+      "targetSentence": "Turn right after the red light and follow the harbor road.",
+      "hint": "Check \"right\", \"light\", and \"road\".",
+      "explanation": "Listening for /r/ vs /l/ ensures you never miss a turn."
+    },
+    {
+      "id": "s108-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact ferry schedule note.",
+      "targetSentence": "The afternoon ferry leaves very soon from pier five.",
+      "hint": "Watch the spelling of \"ferry\" and \"very\".",
+      "explanation": "Hearing /f/ vs /v/ accurately is essential for dockside announcements."
+    },
+    {
+      "id": "s108-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this harbor ticket booth conversation.",
+      "targetSentence": "Passenger: Is the morning ferry very crowded on Fridays? Clerk: Not usually, and you arrive in forty minutes. Passenger: Great, please save me two seats on deck.",
+      "dialogueLines": [
+        {
+          "speaker": "Passenger",
+          "text": "Great, please save me two seats on deck."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Is the morning ferry very crowded on Fridays?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Not usually, and you arrive in forty minutes."
+        }
+      ],
+      "correctOrder": [
+        "Passenger: Is the morning ferry very crowded on Fridays?",
+        "Clerk: Not usually, and you arrive in forty minutes.",
+        "Passenger: Great, please save me two seats on deck."
+      ],
+      "explanation": "Ask about ferry crowds -> hear arrival time -> book seats."
+    },
+    {
+      "id": "s108-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick roadside direction check.",
+      "targetSentence": "Driver: Should we turn right or left at the next light? Co-driver: Go right onto the coastal road past the bay. Driver: Got it, this route looks safe and clear.",
+      "dialogueLines": [
+        {
+          "speaker": "Co-driver",
+          "text": "Go right onto the coastal road past the bay."
+        },
+        {
+          "speaker": "Driver",
+          "text": "Got it, this route looks safe and clear."
+        },
+        {
+          "speaker": "Driver",
+          "text": "Should we turn right or left at the next light?"
+        }
+      ],
+      "correctOrder": [
+        "Driver: Should we turn right or left at the next light?",
+        "Co-driver: Go right onto the coastal road past the bay.",
+        "Driver: Got it, this route looks safe and clear."
+      ],
+      "explanation": "Ask the turn -> give clear right/road instruction -> confirm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s108-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 107,
+      "prompt": "[Review from Stage 107] Complete the tip: \"You ___ visit the river market before sunset.\"",
+      "targetSentence": "You should visit the river market before sunset.",
+      "options": [
+        "must to",
+        "are",
+        "should",
+        "have"
+      ],
+      "correctOption": "should",
+      "explanation": "Reviews \"should + base verb\" for local travel advice."
+    },
+    {
+      "id": "s108-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 103,
+      "prompt": "[Review from Stage 103] Pick the sentence with natural airport phrasing.",
+      "flawedSentence": "Our evening flight is delay by twenty minutes.",
+      "targetSentence": "Our evening flight is delayed by twenty minutes.",
+      "options": [
+        "Our evening flight is delayed by twenty minutes.",
+        "Our evening flight delayed by twenty minutes.",
+        "Our evening flight is delaying by twenty minutes.",
+        "Our evening flight are delayed by twenty minutes."
+      ],
+      "correctOption": "Our evening flight is delayed by twenty minutes.",
+      "explanation": "Use \"is delayed\" (adjective) to describe a late flight."
+    }
+  ],
+  "contentStatus": "authored"
+}

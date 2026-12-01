@@ -1,0 +1,307 @@
+{
+  "stageId": 12,
+  "stageNumber": 12,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Extended Family & Relatives",
+  "focusTag": "possessive_s",
+  "grammarFocus": "Possessive 's (Anna's brother)",
+  "vocabTheme": "Aunts, uncles, cousins, grandparents",
+  "stageType": "lesson",
+  "contentStatus": "authored",
+  "tips": {
+    "grammarTitle": "Possessive 's (Anna's brother)",
+    "grammarSummary": "Add 's to a singular name or noun to show family relationships or ownership (Anna's cousin, my mother's sister).",
+    "grammarFormula": "Owner + 's + possessed noun (singular) / Owners + s' + noun (plural)",
+    "grammarExamples": [
+      "Anna's uncle runs a small fruit stand.",
+      "My mother's parents live in Solo.",
+      "My cousins' house has a big mango tree."
+    ],
+    "indonesianNote": "Tambahkan 's di belakang nama pemilik untuk menyatakan hubungan keluarga (\"Rina's aunt\" = bibinya Rina). Jika pemiliknya jamak berakhiran -s, cukup tambahkan tanda petik saja (\"my parents' car\").",
+    "vocab": [
+      {
+        "word": "aunt",
+        "pos": "noun",
+        "ipa": "/ænt/",
+        "meaningEn": "The sister of your mother or father",
+        "glossId": "bibi",
+        "example": "Dina's aunt bakes warm banana cake."
+      },
+      {
+        "word": "uncle",
+        "pos": "noun",
+        "ipa": "/ˈʌŋkəl/",
+        "meaningEn": "The brother of your mother or father",
+        "glossId": "paman",
+        "example": "My father's uncle plays the guitar."
+      },
+      {
+        "word": "cousin",
+        "pos": "noun",
+        "ipa": "/ˈkʌzən/",
+        "meaningEn": "The child of your aunt or uncle",
+        "glossId": "sepupu",
+        "example": "Tari's cousin studies in Semarang."
+      },
+      {
+        "word": "grandmother",
+        "pos": "noun",
+        "ipa": "/ˈɡrænmʌðər/",
+        "meaningEn": "The mother of your mother or father",
+        "glossId": "nenek",
+        "example": "Leo's grandmother tells funny stories."
+      },
+      {
+        "word": "grandfather",
+        "pos": "noun",
+        "ipa": "/ˈɡrænfɑːðər/",
+        "meaningEn": "The father of your mother or father",
+        "glossId": "kakek",
+        "example": "My mother's grandfather loved gardening."
+      },
+      {
+        "word": "nephew",
+        "pos": "noun",
+        "ipa": "/ˈnɛfjuː/",
+        "meaningEn": "The son of your brother or sister",
+        "glossId": "keponakan laki-laki",
+        "example": "Budi's nephew is five years old."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s12-ex01",
+      "type": "word_bank",
+      "prompt": "Build a sentence using possessive 's.",
+      "targetSentence": "Anna's cousin lives near the lake.",
+      "wordTiles": [
+        "anna's",
+        "cousin",
+        "lives",
+        "near",
+        "the",
+        "lake",
+        "anna",
+        "live"
+      ],
+      "hint": "Use \"Anna's\" before \"cousin\".",
+      "explanation": "Attach 's to the owner's name."
+    },
+    {
+      "id": "s12-ex02",
+      "type": "word_bank",
+      "prompt": "Arrange the words to describe a relative.",
+      "targetSentence": "My mother's brother is my uncle.",
+      "wordTiles": [
+        "my",
+        "mother's",
+        "brother",
+        "is",
+        "my",
+        "uncle",
+        "mother",
+        "are"
+      ],
+      "hint": "Use \"mother's brother\".",
+      "explanation": "\"My mother's brother\" defines \"uncle\"."
+    },
+    {
+      "id": "s12-ex03",
+      "type": "word_bank",
+      "prompt": "Put the grandparents' house sentence in order.",
+      "targetSentence": "My grandparents' garden is full of roses.",
+      "wordTiles": [
+        "my",
+        "grandparents'",
+        "garden",
+        "is",
+        "full",
+        "of",
+        "roses",
+        "grandparent",
+        "are"
+      ],
+      "hint": "Plural \"grandparents\" ends with s'.",
+      "explanation": "Plural nouns ending in -s take only an apostrophe (')."
+    },
+    {
+      "id": "s12-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete: \"That smiling man is ___ father.\"",
+      "targetSentence": "That smiling man is Sari's father.",
+      "options": [
+        "of Sari",
+        "Sari's",
+        "Saris",
+        "Sari"
+      ],
+      "correctOption": "Sari's",
+      "explanation": "Use \"Sari's\" before \"father\"."
+    },
+    {
+      "id": "s12-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete: \"My ___ aunt visits us every holiday.\"",
+      "targetSentence": "My friend's aunt visits us every holiday.",
+      "options": [
+        "friend's",
+        "friendly",
+        "friends of",
+        "friend"
+      ],
+      "correctOption": "friend's",
+      "explanation": "Singular \"friend\" takes 's."
+    },
+    {
+      "id": "s12-ex06",
+      "type": "error_spotter",
+      "prompt": "Fix the possessive word order.",
+      "flawedSentence": "The uncle of Rina is a pilot.",
+      "targetSentence": "Rina's uncle is a pilot.",
+      "options": [
+        "Rina uncle is a pilot.",
+        "Rina's is uncle a pilot.",
+        "Uncle Rina's is a pilot.",
+        "Rina's uncle is a pilot."
+      ],
+      "correctOption": "Rina's uncle is a pilot.",
+      "explanation": "For people, natural English uses \"Rina's uncle\" instead of \"the uncle of Rina\"."
+    },
+    {
+      "id": "s12-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the sentence about relatives.",
+      "targetSentence": "Raka's grandmother makes delicious tea every morning.",
+      "hint": "Remember the apostrophe in \"Raka's\".",
+      "explanation": "Possessive 's sounds like /z/ after vowels and voiced consonants."
+    },
+    {
+      "id": "s12-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this family link clearly aloud.",
+      "targetSentence": "Tono's aunt and uncle live in Malang.",
+      "phoneticTip": "Pronounce the /z/ ending on \"Tono's\" clearly before \"aunt\".",
+      "explanation": "Clear /s/ or /z/ on 's marks possession in speech."
+    },
+    {
+      "id": "s12-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sepupu Dewi adalah seorang guru.",
+      "prompt": "Translate into English: \"Sepupu Dewi adalah seorang guru.\"",
+      "targetSentence": "Dewi's cousin is a teacher.",
+      "options": [
+        "Dewi's aunt is a doctor.",
+        "Dewi's cousin is a teacher.",
+        "Cousin's Dewi is a teacher.",
+        "Dewi cousin is a teacher."
+      ],
+      "correctOption": "Dewi's cousin is a teacher.",
+      "explanation": "\"Sepupu Dewi\" = Dewi's cousin."
+    },
+    {
+      "id": "s12-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"My father's sister is my aunt.\"",
+      "targetSentence": "Saudara perempuan ayah saya adalah bibi saya.",
+      "options": [
+        "Anak bibi saya adalah sepupu saya.",
+        "Saudara laki-laki ibu saya adalah paman saya.",
+        "Saudara perempuan ayah saya adalah bibi saya.",
+        "Ibu dari ayah saya adalah nenek saya."
+      ],
+      "correctOption": "Saudara perempuan ayah saya adalah bibi saya.",
+      "explanation": "\"Father's sister\" = saudara perempuan ayah; \"aunt\" = bibi."
+    },
+    {
+      "id": "s12-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each relative with its Indonesian meaning.",
+      "targetSentence": "Matched four extended family words.",
+      "pairs": [
+        {
+          "left": "aunt",
+          "right": "bibi"
+        },
+        {
+          "left": "uncle",
+          "right": "paman"
+        },
+        {
+          "left": "cousin",
+          "right": "sepupu"
+        },
+        {
+          "left": "grandmother",
+          "right": "nenek"
+        }
+      ],
+      "explanation": "Core extended family terms."
+    },
+    {
+      "id": "s12-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this family reunion chat.",
+      "targetSentence": "A: Who is that tall man near the cake? B: That's Maya's uncle from Bandung. A: Oh, he looks just like Maya's father!",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "Oh, he looks just like Maya's father!"
+        },
+        {
+          "speaker": "A",
+          "text": "Who is that tall man near the cake?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's Maya's uncle from Bandung."
+        }
+      ],
+      "correctOrder": [
+        "A: Who is that tall man near the cake?",
+        "B: That's Maya's uncle from Bandung.",
+        "A: Oh, he looks just like Maya's father!"
+      ],
+      "explanation": "Ask who someone is -> identify with 's -> comment naturally."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s12-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Complete: \"Budi is here with ___ wife.\"",
+      "targetSentence": "Budi is here with his wife.",
+      "options": [
+        "his",
+        "him",
+        "her",
+        "he"
+      ],
+      "correctOption": "his",
+      "explanation": "Reviews \"his\" from Stage 11."
+    },
+    {
+      "id": "s12-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Fix the pronoun error.",
+      "flawedSentence": "She sister works at the bakery.",
+      "targetSentence": "Her sister works at the bakery.",
+      "options": [
+        "Him sister works at the bakery.",
+        "Hers sister works at the bakery.",
+        "She's sister works at the bakery.",
+        "Her sister works at the bakery."
+      ],
+      "correctOption": "Her sister works at the bakery.",
+      "explanation": "Reviews possessive adjective \"Her\" from Stage 11."
+    }
+  ]
+}

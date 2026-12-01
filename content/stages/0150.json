@@ -1,0 +1,200 @@
+{
+  "stageId": 150,
+  "stageNumber": 150,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Hosting a Dinner Party",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "Offers, requests & food preferences",
+  "vocabTheme": "Guests, courses, music, drinks",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Offers, requests & food preferences",
+    "grammarSummary": "Welcome dinner guests warmly with polite offers (\"Would you like...?\"), table requests (\"Could you pass...?\"), and clear dietary check-ins (vegetarian, allergic).",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "Welcome in! Would you like sparkling water or iced tea first?",
+      "Could you pass the roasted vegetables, please?",
+      "I made a vegetarian pasta because one guest is allergic to shellfish."
+    ],
+    "indonesianNote": "Saat menjamu tamu makan malam, gunakan \"Would you like...?\" untuk menawarkan minuman atau hidangan, dan \"Could you pass..., please?\" untuk meminta sesuatu di meja makan dengan sopan.",
+    "vocab": [
+      {
+        "word": "host",
+        "pos": "verb",
+        "ipa": "/hoʊst/",
+        "meaningEn": "To invite and take care of guests at your home",
+        "glossId": "menjamu",
+        "example": "We love to host small dinner gatherings on Saturday nights."
+      },
+      {
+        "word": "appetizer",
+        "pos": "noun",
+        "ipa": "/ˈæpətaɪzər/",
+        "meaningEn": "A light dish served before the main meal",
+        "glossId": "hidangan pembuka",
+        "example": "Please help yourself to the warm soup appetizer."
+      },
+      {
+        "word": "main course",
+        "pos": "noun",
+        "ipa": "/meɪn kɔːrs/",
+        "meaningEn": "The largest and central dish of a meal",
+        "glossId": "hidangan utama",
+        "example": "The main course will be ready in fifteen minutes."
+      },
+      {
+        "word": "dessert",
+        "pos": "noun",
+        "ipa": "/dɪˈzɜːrt/",
+        "meaningEn": "A sweet food served at the end of dinner",
+        "glossId": "hidangan penutup",
+        "example": "I baked a mango tart for dessert tonight."
+      },
+      {
+        "word": "playlist",
+        "pos": "noun",
+        "ipa": "/ˈpleɪlɪst/",
+        "meaningEn": "A chosen list of songs played during an event",
+        "glossId": "daftar putar",
+        "example": "I put on a soft jazz playlist for dinner."
+      },
+      {
+        "word": "allergic",
+        "pos": "adjective",
+        "ipa": "/əˈlɜːrdʒɪk/",
+        "meaningEn": "Having a bad physical reaction to certain foods",
+        "glossId": "alergi",
+        "example": "Please tell me if you are allergic to peanuts."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s150-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your first two guests, Clara and Reza, arrive at your apartment for Saturday dinner.",
+      "npcLine": "Thanks for having us! Your place smells wonderful already.",
+      "prompt": "Welcome them inside and offer them a choice of welcome drinks.",
+      "targetSentence": "Welcome in! Would you like iced tea or sparkling water, please?",
+      "options": [
+        "Thanks for coming—could you bring me some sparkling water?",
+        "Come inside and sit down until dinner is ready to serve.",
+        "Welcome in! Would you like iced tea or sparkling water, please?",
+        "Welcome in! Do you liking iced tea or sparkling water?"
+      ],
+      "correctOption": "Welcome in! Would you like iced tea or sparkling water, please?",
+      "explanation": "Offering two clear drink choices with \"Would you like...?\" makes guests feel at home."
+    },
+    {
+      "id": "s150-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before serving the appetizer, you double-check Clara's food preferences.",
+      "npcLine": "Everything looks delicious! Just a quick note—I don't eat meat or prawns.",
+      "prompt": "Reassure Clara that you prepared a vegetarian dish with no seafood.",
+      "targetSentence": "No problem at all—I made a vegetarian soup and herb salad.",
+      "options": [
+        "Oh, you should have told me earlier before I cooked the prawns.",
+        "No problem at all—I made a vegetarian soup and herb salad.",
+        "No problem at all—I making a vegetarian soup and herb salad yesterday.",
+        "That's fine—I also roasted some chicken for the main course tonight."
+      ],
+      "correctOption": "No problem at all—I made a vegetarian soup and herb salad.",
+      "explanation": "Warmly reassuring a guest about vegetarian options is polite hosting etiquette."
+    },
+    {
+      "id": "s150-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Everyone is seated around the dining table and the main course is served.",
+      "npcLine": "This roasted chicken tastes amazing! Is there any extra chili sauce?",
+      "prompt": "Politely ask Reza to pass the chili sauce bowl at the far end of the table.",
+      "targetSentence": "Reza, could you pass the chili sauce to Clara, please?",
+      "options": [
+        "Reza, could you pass the chili sauce to Clara, please?",
+        "Reza, did you passed the chili sauce to Clara yet?",
+        "Reza, could you passing the chili sauce to Clara, please?",
+        "Reza, give Clara that chili sauce bowl right now."
+      ],
+      "correctOption": "Reza, could you pass the chili sauce to Clara, please?",
+      "explanation": "\"Could you pass..., please?\" is the standard polite table request."
+    },
+    {
+      "id": "s150-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The background playlist is playing a bit loudly while everyone is chatting.",
+      "npcLine": "I love this jazz playlist, though it's slightly loud near the speaker.",
+      "prompt": "Offer to lower the volume and check if they want more water.",
+      "targetSentence": "I'd like to turn it down—and can I pour more water?",
+      "options": [
+        "I'd like to turning it down—and can I pouring more water?",
+        "Thanks, I spent all afternoon picking out this jazz playlist.",
+        "The volume seems fine to me—maybe just speak a bit louder.",
+        "I'd like to turn it down—and can I pour more water?"
+      ],
+      "correctOption": "I'd like to turn it down—and can I pour more water?",
+      "explanation": "Adjusting the music and refilling water shows attentive hosting."
+    },
+    {
+      "id": "s150-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "After the main course, you bring out warm mango tart and ask about hot drinks.",
+      "npcLine": "That mango tart looks incredible! I definitely have room for dessert.",
+      "prompt": "Offer coffee or mint tea to go with their slice of tart.",
+      "targetSentence": "Would you like coffee or mint tea with your dessert, please?",
+      "options": [
+        "Would you liking coffee or mint tea with your dessert, please?",
+        "Can I have a cup of coffee and mint tea with my tart?",
+        "Help yourself to the tart—I didn't make any hot drinks tonight.",
+        "Would you like coffee or mint tea with your dessert, please?"
+      ],
+      "correctOption": "Would you like coffee or mint tea with your dessert, please?",
+      "explanation": "Pairing dessert with an offer of coffee or tea closes a dinner party gracefully."
+    },
+    {
+      "id": "s150-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say a warm goodbye at the door as your guests head home.",
+      "targetSentence": "Please take some extra tart home, and text me when you arrive!",
+      "phoneticTip": "Stress \"extra tart\" and keep a friendly, upbeat tone on \"arrive\".",
+      "explanation": "Offering leftovers politely is a classic warm gesture from a host."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s150-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 149,
+      "prompt": "[Review from Stage 149] Complete: \"I ___ setting the table when the doorbell rang.\"",
+      "targetSentence": "I was setting the table when the doorbell rang.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "did"
+      ],
+      "correctOption": "was",
+      "explanation": "Use \"was + verb-ing\" for the background action in the past."
+    },
+    {
+      "id": "s150-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 35,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bolehkah saya minta segelas air hangat, tolong?",
+      "prompt": "[Review from Stage 35] Translate: \"Bolehkah saya minta segelas air hangat, tolong?\"",
+      "targetSentence": "Can I have a glass of warm water, please?",
+      "options": [
+        "I am allergic to warm water, thanks.",
+        "Give me a glass of cold juice now.",
+        "Can I have a glass of warm water, please?",
+        "Could you pass a plate of warm rice?"
+      ],
+      "correctOption": "Can I have a glass of warm water, please?",
+      "explanation": "Reviews polite requests with \"Can I have..., please?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

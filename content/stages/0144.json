@@ -1,0 +1,315 @@
+{
+  "stageId": 144,
+  "stageNumber": 144,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Giving Simple Book & Game Reviews",
+  "focusTag": "adjective_noun_order",
+  "grammarFocus": "So / such + adjective for emphasis",
+  "vocabTheme": "Engaging, predictable, graphics, story",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "So / such + adjective for emphasis",
+    "grammarSummary": "Use \"so + adjective\" when no noun follows (\"The story is so good!\") and \"such + (a/an) + adjective + noun\" when a noun follows (\"It is such a good story!\").",
+    "grammarFormula": "(Article) + Adjective(s) + Noun / Subject + be + Adjective",
+    "grammarExamples": [
+      "The puzzle game is so smart and engaging that I played for two hours.",
+      "It is such a funny, warm novel that I lent it to my sister.",
+      "The ending felt so predictable, yet the bright graphics still looked nice."
+    ],
+    "indonesianNote": "Bedakan \"so\" dan \"such\": gunakan \"so\" langsung sebelum kata sifat (so engaging = sangat menarik), dan gunakan \"such a/an\" sebelum rangkaian kata sifat + kata benda (such an engaging story = cerita yang sangat menarik).",
+    "vocab": [
+      {
+        "word": "engaging",
+        "pos": "adjective",
+        "ipa": "/ɪnˈɡeɪdʒɪŋ/",
+        "meaningEn": "Holding your attention closely from start to finish",
+        "glossId": "sangat memikat",
+        "example": "The opening chapters are so engaging that you forget the clock."
+      },
+      {
+        "word": "predictable",
+        "pos": "adjective",
+        "ipa": "/prɪˈdɪktəbəl/",
+        "meaningEn": "Easy to guess ahead of time with few real surprises",
+        "glossId": "mudah ditebak",
+        "example": "I guessed the villain early because the mystery was predictable."
+      },
+      {
+        "word": "graphics",
+        "pos": "noun",
+        "ipa": "/ˈɡræfɪks/",
+        "meaningEn": "The visual artwork, animation, and scenery inside a video game",
+        "glossId": "tampilan grafis",
+        "example": "This indie adventure game has colorful graphics and smooth controls."
+      },
+      {
+        "word": "story",
+        "pos": "noun",
+        "ipa": "/ˈstɔːri/",
+        "meaningEn": "The narrative journey and events told in a book or game",
+        "glossId": "kisah",
+        "example": "It is such a warm story about friendship across three generations."
+      },
+      {
+        "word": "pacing",
+        "pos": "noun",
+        "ipa": "/ˈpeɪsɪŋ/",
+        "meaningEn": "How fast or slow a story moves between scenes",
+        "glossId": "tempo cerita",
+        "example": "Good pacing keeps a long novel feeling fresh and lively."
+      },
+      {
+        "word": "replayable",
+        "pos": "adjective",
+        "ipa": "/ˌriːˈpleɪəbəl/",
+        "meaningEn": "Fun to play again multiple times with different choices",
+        "glossId": "seru dimainkan ulang",
+        "example": "Multiple endings make this small strategy game very replayable."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s144-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to praise a book using \"such a\".",
+      "targetSentence": "This novel is such a warm, funny story.",
+      "wordTiles": [
+        "this",
+        "novel",
+        "is",
+        "such",
+        "a",
+        "warm",
+        "funny",
+        "story",
+        "so",
+        "an"
+      ],
+      "hint": "Use \"such a\" before the adjective + singular noun.",
+      "explanation": "\"Such a + adjective(s) + singular noun\" adds natural emphasis."
+    },
+    {
+      "id": "s144-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence praising a game's visual design with \"so\".",
+      "targetSentence": "The new game graphics look so clean and nice.",
+      "wordTiles": [
+        "the",
+        "new",
+        "game",
+        "graphics",
+        "look",
+        "so",
+        "clean",
+        "and",
+        "nice",
+        "such",
+        "looks"
+      ],
+      "hint": "Use \"so\" directly before the adjectives when no noun follows.",
+      "explanation": "\"So + adjective\" emphasizes qualities without a following noun."
+    },
+    {
+      "id": "s144-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to give a balanced book review.",
+      "targetSentence": "The long middle felt slow, yet the smart ending was good.",
+      "wordTiles": [
+        "the",
+        "long",
+        "middle",
+        "felt",
+        "slow",
+        "yet",
+        "the",
+        "smart",
+        "ending",
+        "was",
+        "good",
+        "well",
+        "such"
+      ],
+      "hint": "Place adjectives \"long\" and \"smart\" directly before their nouns.",
+      "explanation": "Balanced reviews pair honest criticism with a clear strength."
+    },
+    {
+      "id": "s144-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the review: \"That cozy puzzle game is ___ an engaging little adventure!\"",
+      "targetSentence": "That cozy puzzle game is such an engaging little adventure!",
+      "options": [
+        "so",
+        "such",
+        "very",
+        "too"
+      ],
+      "correctOption": "such",
+      "explanation": "Use \"such an\" before a vowel-sound adjective + singular noun."
+    },
+    {
+      "id": "s144-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the critique: \"The main villain was ___ predictable that I guessed the twist early.\"",
+      "targetSentence": "The main villain was so predictable that I guessed the twist early.",
+      "options": [
+        "such",
+        "such a",
+        "many",
+        "so"
+      ],
+      "correctOption": "so",
+      "explanation": "Use \"so + adjective + that\" when no noun follows \"predictable\"."
+    },
+    {
+      "id": "s144-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the \"so\" versus \"such\" error.",
+      "flawedSentence": "My brother lent me so a good fantasy book last weekend.",
+      "targetSentence": "My brother lent me such a good fantasy book last weekend.",
+      "options": [
+        "My brother lent me so good fantasy book last weekend.",
+        "My brother lent me such a good fantasy book last weekend.",
+        "My brother lent me a such good fantasy book last weekend.",
+        "My brother lent me such good a fantasy book last weekend."
+      ],
+      "correctOption": "My brother lent me such a good fantasy book last weekend.",
+      "explanation": "Replace \"so a good\" with \"such a good\" before the noun phrase \"fantasy book\"."
+    },
+    {
+      "id": "s144-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the short game review.",
+      "targetSentence": "It has such nice graphics and a quiet, relaxing soundtrack.",
+      "hint": "Listen for \"such nice graphics\" (plural, no \"a\").",
+      "explanation": "With plural nouns like \"graphics\", use \"such + adjective + plural noun\" without \"a\"."
+    },
+    {
+      "id": "s144-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this enthusiastic book recommendation aloud.",
+      "targetSentence": "It is such a short, smart book that you can finish it in one weekend!",
+      "phoneticTip": "Stress \"such\", \"short\", and \"smart\" for lively emphasis.",
+      "explanation": "\"Such a + adj + noun + that\" smoothly links praise with a concrete result."
+    },
+    {
+      "id": "s144-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kisah buku itu sangat memikat sampai saya tidak bisa berhenti membaca.",
+      "prompt": "Translate into English: \"Kisah buku itu sangat memikat sampai saya tidak bisa berhenti membaca.\"",
+      "targetSentence": "The book's story is so engaging that I could not stop reading.",
+      "options": [
+        "The book's story is so engaging that I could not stop reading.",
+        "The book's cover is too heavy to carry inside my backpack.",
+        "I returned the game early because the graphics were blurry.",
+        "The ending was so predictable that I skipped the last chapter."
+      ],
+      "correctOption": "The book's story is so engaging that I could not stop reading.",
+      "explanation": "\"Sangat memikat sampai...\" = so engaging that..."
+    },
+    {
+      "id": "s144-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"It is such a fun multiplayer game with colorful graphics.\"",
+      "targetSentence": "Itu permainan multipemain yang sangat seru dengan tampilan grafis penuh warna.",
+      "options": [
+        "Buku baru itu punya tempo cerita yang terlalu lambat di awal.",
+        "Saya jarang bermain gim di akhir pekan karena sibuk bekerja.",
+        "Itu permainan multipemain yang sangat seru dengan tampilan grafis penuh warna.",
+        "Permainan itu terlalu sulit dan memiliki alur cerita yang membosankan."
+      ],
+      "correctOption": "Itu permainan multipemain yang sangat seru dengan tampilan grafis penuh warna.",
+      "explanation": "\"Such a fun... game\" = permainan yang sangat seru."
+    },
+    {
+      "id": "s144-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each book and game review word with its Indonesian meaning.",
+      "targetSentence": "Matched four book and game review terms.",
+      "pairs": [
+        {
+          "left": "engaging",
+          "right": "sangat memikat"
+        },
+        {
+          "left": "predictable",
+          "right": "mudah ditebak"
+        },
+        {
+          "left": "graphics",
+          "right": "tampilan grafis"
+        },
+        {
+          "left": "pacing",
+          "right": "tempo cerita"
+        }
+      ],
+      "explanation": "Useful words for giving clear, natural reviews of books and games."
+    },
+    {
+      "id": "s144-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick review exchange at a bookshop.",
+      "targetSentence": "Mateo: Did you enjoy that detective novel I recommended? Hana: Yes, it was such an engaging story with smart pacing! Mateo: Glad you liked it—the author just released a new sequel.",
+      "dialogueLines": [
+        {
+          "speaker": "Hana",
+          "text": "Yes, it was such an engaging story with smart pacing!"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "Glad you liked it—the author just released a new sequel."
+        },
+        {
+          "speaker": "Mateo",
+          "text": "Did you enjoy that detective novel I recommended?"
+        }
+      ],
+      "correctOrder": [
+        "Mateo: Did you enjoy that detective novel I recommended?",
+        "Hana: Yes, it was such an engaging story with smart pacing!",
+        "Mateo: Glad you liked it—the author just released a new sequel."
+      ],
+      "explanation": "Ask for impression -> praise with \"such an\" -> follow up with related news."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s144-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 141,
+      "prompt": "[Review from Stage 141] Pick the right relative pronoun: \"It's a puzzle game ___ teaches basic logic.\"",
+      "targetSentence": "It's a puzzle game that teaches basic logic.",
+      "options": [
+        "where",
+        "who",
+        "that",
+        "when"
+      ],
+      "correctOption": "that",
+      "explanation": "Reviews \"that\" / \"which\" for describing games and books."
+    },
+    {
+      "id": "s144-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 127,
+      "prompt": "[Review from Stage 127] Pick the right adjective: \"The game's slow tutorial made me feel ___.\"",
+      "targetSentence": "The game's slow tutorial made me feel bored.",
+      "options": [
+        "boring",
+        "bored",
+        "bore",
+        "bores"
+      ],
+      "correctOption": "bored",
+      "explanation": "Reviews -ed adjective \"bored\" for describing a player's feeling."
+    }
+  ],
+  "contentStatus": "authored"
+}

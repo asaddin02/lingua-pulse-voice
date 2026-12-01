@@ -1,0 +1,198 @@
+{
+  "stageId": 120,
+  "stageNumber": 120,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Clinic & Pharmacy Full Visit",
+  "focusTag": "health_feelings",
+  "grammarFocus": "Symptoms, advice, obligations combined",
+  "vocabTheme": "Appointment, dosage, recovery",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Symptoms, advice, obligations combined",
+    "grammarSummary": "During a full clinic and pharmacy visit, combine clear symptom descriptions (\"I have a fever\", \"My throat hurts\"), duration (\"for three days\"), and dosage questions (\"Could you explain...\", \"Should I...\").",
+    "grammarFormula": "My [body part] hurts / I have a [fever/headache] / I feel [adj] / Could you help me...?",
+    "grammarExamples": [
+      "I have a bad sore throat and I feel very tired today.",
+      "My head hurts whenever I stand up quickly.",
+      "Could you help me check the right dosage for these recovery tablets?"
+    ],
+    "indonesianNote": "Di klinik dan apotek, gabungkan keluhan gejala (\"I have a fever\", \"My throat hurts\"), lama gejala (\"for three days\"), serta pertanyaan aturan minum obat agar perawatan berjalan aman.",
+    "vocab": [
+      {
+        "word": "appointment",
+        "pos": "noun",
+        "ipa": "/əˈpɔɪntmənt/",
+        "meaningEn": "A scheduled time to meet a doctor at a clinic",
+        "glossId": "janji temu dokter",
+        "example": "I booked a morning appointment with Dr. Lin."
+      },
+      {
+        "word": "dosage",
+        "pos": "noun",
+        "ipa": "/ˈdoʊsɪdʒ/",
+        "meaningEn": "The exact amount of medicine you should take",
+        "glossId": "takaran dosis",
+        "example": "Please follow the printed dosage on the bottle."
+      },
+      {
+        "word": "recovery",
+        "pos": "noun",
+        "ipa": "/rɪˈkʌvəri/",
+        "meaningEn": "The process of getting healthy again after illness",
+        "glossId": "pemulihan",
+        "example": "Good sleep and warm soup speed up your recovery."
+      },
+      {
+        "word": "prescription",
+        "pos": "noun",
+        "ipa": "/prɪˈskrɪpʃən/",
+        "meaningEn": "A doctor's signed note authorizing pharmacy medicine",
+        "glossId": "resep dokter",
+        "example": "Take this prescription to the pharmacy downstairs."
+      },
+      {
+        "word": "allergy",
+        "pos": "noun",
+        "ipa": "/ˈælərdʒi/",
+        "meaningEn": "A sensitive body reaction to certain medicines or foods",
+        "glossId": "alergi",
+        "example": "Tell the doctor if you have any medicine allergy."
+      },
+      {
+        "word": "rest",
+        "pos": "noun",
+        "ipa": "/rɛst/",
+        "meaningEn": "Quiet sleep or relaxation needed to heal",
+        "glossId": "istirahat",
+        "example": "You need two full days of rest at home."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s120-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You arrive at the neighborhood clinic for your 10:00 AM appointment. The receptionist greets you at the counter.",
+      "npcLine": "Good morning! Do you have an appointment today, and what brings you in?",
+      "prompt": "Confirm your appointment and clearly mention your symptoms.",
+      "targetSentence": "Yes, I have a ten o'clock appointment—I have a fever and a sore throat.",
+      "options": [
+        "No, I don't have an appointment—I just came for a routine checkup.",
+        "Yes, I had a ten o'clock appointment yesterday, and I'm here to pay.",
+        "Yes, I have a ten o'clock appointment—I have a fever and a sore throat.",
+        "Yes, I have a ten o'clock appointment—I am fever and my throat sore."
+      ],
+      "correctOption": "Yes, I have a ten o'clock appointment—I have a fever and a sore throat.",
+      "explanation": "Stating your appointment time and main symptoms helps reception check you in smoothly."
+    },
+    {
+      "id": "s120-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Inside the exam room, the doctor checks your chart and asks how you feel and how long it has lasted.",
+      "npcLine": "How are you feeling right now, and how long have these symptoms lasted?",
+      "prompt": "Describe how you feel and give the duration accurately.",
+      "targetSentence": "I feel really tired, my throat hurts, and I've had this cough for three days.",
+      "options": [
+        "I am feeling tired, and I had this cough three days ago at work.",
+        "I feel much better today, so I think my symptoms are completely gone.",
+        "I feel really tiring, my throat hurt, and I have this cough since three days.",
+        "I feel really tired, my throat hurts, and I've had this cough for three days."
+      ],
+      "correctOption": "I feel really tired, my throat hurts, and I've had this cough for three days.",
+      "explanation": "Combining \"I feel tired\", \"my throat hurts\", and \"for three days\" gives a complete clinical picture."
+    },
+    {
+      "id": "s120-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The doctor examines your throat and asks about medicine allergies before writing a prescription.",
+      "npcLine": "Before I write your prescription, do you have any drug allergies?",
+      "prompt": "Confirm you have no allergies and ask how long recovery usually takes.",
+      "targetSentence": "No, I don't have any allergies—could you tell me how long recovery should take?",
+      "options": [
+        "Yes, I'm allergic to penicillin—could you prescribe a different tablet?",
+        "No, I don't have any allergies—could you tell me how long recovery should take?",
+        "No, I don't have any allergies—do I need to book another checkup next month?",
+        "No, I haven't any allergy—could you telling me how long recovery taking?"
+      ],
+      "correctOption": "No, I don't have any allergies—could you tell me how long recovery should take?",
+      "explanation": "Answering the allergy check clearly and asking about recovery time is practical and polite."
+    },
+    {
+      "id": "s120-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You walk downstairs to the pharmacy counter and hand the pharmacist your prescription.",
+      "npcLine": "Here are your tablets and throat syrup. Do you have any questions about the dosage?",
+      "prompt": "Ask politely whether you should take the tablets with food.",
+      "targetSentence": "Could you help me confirm the dosage—should I take these tablets after meals?",
+      "options": [
+        "Could you help me confirm the dosage—should I take these tablets after meals?",
+        "Could you helping me confirm the dosage—should I taking these tablets after meals?",
+        "Could you tell me how much these tablets cost without insurance, please?",
+        "No questions, thanks—I'll just read the label when I get home tonight."
+      ],
+      "correctOption": "Could you help me confirm the dosage—should I take these tablets after meals?",
+      "explanation": "Confirming meal timing prevents stomach upset during recovery."
+    },
+    {
+      "id": "s120-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The pharmacist says yes, take one tablet after breakfast and dinner, and warns that the syrup may cause drowsiness.",
+      "npcLine": "Yes, take one after meals, and remember you shouldn't drive after taking the syrup.",
+      "prompt": "Show you understood the safety rule and mention your plan to rest.",
+      "targetSentence": "Got it, I won't drive after the syrup—I'll go straight home and rest until I feel better.",
+      "options": [
+        "Got it, I won't drive after the syrup—I'll go straight home and rest until I feel better.",
+        "Thanks, I'll take the syrup right now before driving back to the office.",
+        "Understood, I'll take two tablets before breakfast and keep working today.",
+        "Got it, I shouldn't to drive after the syrup—I going straight home and resting."
+      ],
+      "correctOption": "Got it, I won't drive after the syrup—I'll go straight home and rest until I feel better.",
+      "explanation": "Repeating key safety advice confirms you understood the pharmacist's warning."
+    },
+    {
+      "id": "s120-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this appreciative closing line aloud to the pharmacist.",
+      "targetSentence": "Thank you for explaining the dosage—I hope my recovery is quick!",
+      "phoneticTip": "Stress \"dosage\" and \"recovery\" clearly with a warm tone.",
+      "explanation": "A polite closing wraps up your clinic and pharmacy visit naturally."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s120-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 111,
+      "prompt": "[Review from Stage 111] Complete: \"I have ___ a mild headache for two days.\"",
+      "targetSentence": "I have had a mild headache for two days.",
+      "options": [
+        "has",
+        "have",
+        "having",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews present perfect \"have had\" for ongoing symptoms."
+    },
+    {
+      "id": "s120-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 112,
+      "prompt": "[Review from Stage 112] Complete: \"You ___ finish all the tablets even if you feel fine.\"",
+      "targetSentence": "You must finish all the tablets even if you feel fine.",
+      "options": [
+        "are",
+        "must",
+        "have",
+        "did"
+      ],
+      "correctOption": "must",
+      "explanation": "Reviews \"must + base verb\" for pharmacy obligations."
+    }
+  ],
+  "contentStatus": "authored"
+}

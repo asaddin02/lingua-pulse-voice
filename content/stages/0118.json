@@ -1,0 +1,266 @@
+{
+  "stageId": 118,
+  "stageNumber": 118,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Sentence Stress in Giving Advice",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Emphasizing key advice words naturally",
+  "vocabTheme": "Rest, hydration, posture, breaks",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Emphasizing key advice words naturally",
+    "grammarSummary": "In English advice sentences, keep helper words like \"you should\" light and quick, while placing strong stress and slightly higher pitch on the main action verb and key wellness noun.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "You should SIT upright and keep your BACK relaxed at work.",
+      "Take THREE short BREAKS during a busy DAY.",
+      "Drink a FULL glass of water RIGHT after waking up."
+    ],
+    "indonesianNote": "Saat memberi saran dalam bahasa Inggris, jangan menekan semua kata secara datar. Ringankan \"you should\" dan tekankan kata kerja inti serta kata benda kesehatan seperti REST, BREAKS, dan POSTURE.",
+    "vocab": [
+      {
+        "word": "rest",
+        "pos": "noun",
+        "ipa": "/rɛst/",
+        "meaningEn": "Quiet time to relax and recover your energy",
+        "glossId": "istirahat",
+        "example": "Get plenty of rest before your Monday presentation."
+      },
+      {
+        "word": "breaks",
+        "pos": "noun",
+        "ipa": "/breɪks/",
+        "meaningEn": "Short pauses taken away from work or screens",
+        "glossId": "jeda singkat",
+        "example": "Short eye breaks prevent afternoon headaches."
+      },
+      {
+        "word": "hydration",
+        "pos": "noun",
+        "ipa": "/haɪˈdreɪʃən/",
+        "meaningEn": "Keeping your body supplied with enough drinking water",
+        "glossId": "hidrasi tubuh",
+        "example": "Good hydration keeps your focus steady all afternoon."
+      },
+      {
+        "word": "posture",
+        "pos": "noun",
+        "ipa": "/ˈpɑːstʃər/",
+        "meaningEn": "The alignment of your head, neck, and spine",
+        "glossId": "sikap tubuh",
+        "example": "Check your posture whenever you sit at your desk."
+      },
+      {
+        "word": "upright",
+        "pos": "adverb",
+        "ipa": "/ˈʌpraɪt/",
+        "meaningEn": "With your back straight rather than slouched forward",
+        "glossId": "tegak lurus",
+        "example": "Sit upright so your shoulders do not tighten up."
+      },
+      {
+        "word": "screen",
+        "pos": "noun",
+        "ipa": "/skriːn/",
+        "meaningEn": "The glowing display of a phone, tablet, or laptop",
+        "glossId": "layar perangkat",
+        "example": "Step away from your laptop screen every hour."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s118-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this advice, stressing \"sit\", \"back\", and \"day\" while keeping \"you should\" light.",
+      "targetSentence": "You should sit upright so your back feels strong all day.",
+      "phoneticTip": "Reduce \"you should\" lightly and punch \"SIT\", \"BACK\", and \"DAY\" with clear rhythm.",
+      "explanation": "Content-word stress makes spoken advice warm and easy to absorb."
+    },
+    {
+      "id": "s118-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice emphasizing key health words in this hydration tip.",
+      "targetSentence": "Keep a full bottle right beside your laptop for steady hydration.",
+      "phoneticTip": "Stress \"FULL\", \"RIGHT\", and \"hy-DRA-tion\" clearly.",
+      "explanation": "Highlighting \"full\" and \"right\" draws attention to the practical habit."
+    },
+    {
+      "id": "s118-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this screen-break suggestion with natural English rhythm.",
+      "targetSentence": "Take three quiet breaks to rest your eyes and lower stress.",
+      "phoneticTip": "Give strong stress to \"THREE\", \"BREAKS\", \"REST\", and \"STRESS\".",
+      "explanation": "Balanced rhythm prevents advice from sounding robotic or flat."
+    },
+    {
+      "id": "s118-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this evening sleep tip aloud with gentle falling pitch at the end.",
+      "targetSentence": "Turn off bright screens early so you get sound rest tonight.",
+      "phoneticTip": "Stress \"OFF\", \"EARLY\", and \"SOUND REST\" with a calm downward contour.",
+      "explanation": "Falling pitch at the end of advice sounds reassuring and confident."
+    },
+    {
+      "id": "s118-ex05",
+      "type": "speak_phrase",
+      "prompt": "Shadow this desk-setup tip, contrasting the stressed words clearly.",
+      "targetSentence": "Adjust your chair height so your seat supports your posture.",
+      "phoneticTip": "Stress \"CHAIR\", \"SEAT\", and \"POS-ture\" while keeping \"your\" unstressed.",
+      "explanation": "Keeping function words short lets key nouns stand out."
+    },
+    {
+      "id": "s118-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice warm, encouraging stress on this recovery suggestion.",
+      "targetSentence": "I think you should pause work and go to bed early tonight.",
+      "phoneticTip": "Keep \"I think you should\" smooth and stress \"PAUSE\" and \"BED\".",
+      "explanation": "Softening the opening makes personal health advice feel supportive."
+    },
+    {
+      "id": "s118-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "bed",
+      "options": [
+        "bed",
+        "bad"
+      ],
+      "correctOption": "bed",
+      "minimalPair": {
+        "targetWord": "bed",
+        "contrastWord": "bad",
+        "targetIpa": "/bɛd/",
+        "contrastIpa": "/bæd/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "\"Bed\" uses a mid-open /ɛ/ vowel, while \"bad\" drops the jaw wide for /æ/.",
+      "explanation": "Clear /ɛ/ vs /æ/ keeps phrases like \"go to bed\" and \"bad posture\" distinct."
+    },
+    {
+      "id": "s118-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "fool",
+        "full"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Keep \"full\" relaxed and short (/fʊl/) rather than tightly rounded /fuːl/.",
+      "explanation": "Accurate /ʊ/ makes \"a full glass\" sound crisp and natural."
+    },
+    {
+      "id": "s118-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact wellness advice.",
+      "targetSentence": "Take short breaks every hour to protect your posture.",
+      "hint": "Listen for \"breaks\" and \"posture\".",
+      "explanation": "Notice how the speaker stresses \"breaks\", \"hour\", and \"posture\"."
+    },
+    {
+      "id": "s118-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact rest reminder.",
+      "targetSentence": "Drink water often and get enough rest after long days.",
+      "hint": "Listen for \"enough rest\".",
+      "explanation": "Key verbs and nouns carry the rhythm of natural English advice."
+    },
+    {
+      "id": "s118-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this office wellness conversation.",
+      "targetSentence": "Tariq: My eyes feel dry after staring at this screen all morning. Hana: You should take five-minute breaks and drink a full glass of water. Tariq: Good point—I will step outside right now for some rest.",
+      "dialogueLines": [
+        {
+          "speaker": "Tariq",
+          "text": "Good point—I will step outside right now for some rest."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "My eyes feel dry after staring at this screen all morning."
+        },
+        {
+          "speaker": "Hana",
+          "text": "You should take five-minute breaks and drink a full glass of water."
+        }
+      ],
+      "correctOrder": [
+        "Tariq: My eyes feel dry after staring at this screen all morning.",
+        "Hana: You should take five-minute breaks and drink a full glass of water.",
+        "Tariq: Good point—I will step outside right now for some rest."
+      ],
+      "explanation": "Share symptom -> offer stressed advice -> accept and act."
+    },
+    {
+      "id": "s118-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick chat about desk posture.",
+      "targetSentence": "Ben: Why does my lower back ache every evening? Clara: Check your chair height and sit upright with both feet flat. Ben: Thanks, that already feels much better than slouching.",
+      "dialogueLines": [
+        {
+          "speaker": "Clara",
+          "text": "Check your chair height and sit upright with both feet flat."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Thanks, that already feels much better than slouching."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Why does my lower back ache every evening?"
+        }
+      ],
+      "correctOrder": [
+        "Ben: Why does my lower back ache every evening?",
+        "Clara: Check your chair height and sit upright with both feet flat.",
+        "Ben: Thanks, that already feels much better than slouching."
+      ],
+      "explanation": "Ask about ache -> give posture tip -> acknowledge improvement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s118-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 116,
+      "prompt": "[Review from Stage 116] Complete: \"Roommates ___ respect quiet hours after ten.\"",
+      "targetSentence": "Roommates must respect quiet hours after ten.",
+      "options": [
+        "are",
+        "did",
+        "have",
+        "must"
+      ],
+      "correctOption": "must",
+      "explanation": "Reviews \"must + base verb\" for firm rules from Stage 116."
+    },
+    {
+      "id": "s118-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 117,
+      "prompt": "[Review from Stage 117] Complete: \"I unplugged the router, ___ it still has no signal.\"",
+      "targetSentence": "I unplugged the router, but it still has no signal.",
+      "options": [
+        "but",
+        "for",
+        "or",
+        "because"
+      ],
+      "correctOption": "but",
+      "explanation": "Reviews \"but\" for contrasting results from Stage 117."
+    }
+  ],
+  "contentStatus": "authored"
+}

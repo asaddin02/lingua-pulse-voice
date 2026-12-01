@@ -1,0 +1,404 @@
+{
+  "testId": 23,
+  "code": "TOEIC-WRT-EMAIL",
+  "title": "TOEIC-Style Business Email & Memo Writing",
+  "category": "TOEIC-Style Workplace",
+  "scoringScale": "Estimated 0-200 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t23-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Prepositions",
+      "prompt": "Please direct all inquiries _____ the revised travel reimbursement policy to the Payroll Helpdesk.",
+      "options": [
+        "unless",
+        "despite",
+        "regarding",
+        "between"
+      ],
+      "correctOption": "regarding",
+      "explanation": "'Regarding' is the standard formal preposition meaning 'about' or 'concerning' in business correspondence."
+    },
+    {
+      "id": "t23-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Word Form",
+      "prompt": "The regional sales team responded _____ to the distributor's request for an updated price list.",
+      "options": [
+        "promptly",
+        "prompted",
+        "promptness",
+        "prompt"
+      ],
+      "correctOption": "promptly",
+      "explanation": "An adverb ('promptly') is required to modify the verb 'responded'."
+    },
+    {
+      "id": "t23-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Passive Voice",
+      "prompt": "All vendor security questionnaires must _____ by the Procurement Committee prior to contract signature.",
+      "options": [
+        "have approved",
+        "approve",
+        "be approved",
+        "approving"
+      ],
+      "correctOption": "be approved",
+      "explanation": "The subject ('questionnaires') receives the action, so the modal passive 'must be approved' is required."
+    },
+    {
+      "id": "t23-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Collocations — Email Openings",
+      "prompt": "Thank you for reaching out; I am writing to _____ receipt of your signed service agreement.",
+      "options": [
+        "acquire",
+        "accumulate",
+        "acquaint",
+        "acknowledge"
+      ],
+      "correctOption": "acknowledge",
+      "explanation": "'Acknowledge receipt of' is a fixed formal business email collocation."
+    },
+    {
+      "id": "t23-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Subjunctive",
+      "prompt": "Legal counsel recommended that every contractor _____ the updated confidentiality addendum by Friday.",
+      "options": [
+        "signed",
+        "sign",
+        "signing",
+        "signs"
+      ],
+      "correctOption": "sign",
+      "explanation": "After 'recommended that', formal business English uses the base subjunctive form ('sign')."
+    },
+    {
+      "id": "t23-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Vocabulary — Scheduling",
+      "prompt": "Because both conference rooms are booked at ten o'clock, could we _____ our kickoff call for two-thirty instead?",
+      "options": [
+        "retire",
+        "relocate",
+        "reschedule",
+        "reimburse"
+      ],
+      "correctOption": "reschedule",
+      "explanation": "'Reschedule [an event] for [a new time]' is the exact collocation for changing a meeting time."
+    },
+    {
+      "id": "t23-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Conjunctions",
+      "prompt": "_____ the warehouse software upgrade is complete, staff can resume scanning outbound parcels normally.",
+      "options": [
+        "Until",
+        "During",
+        "Without",
+        "Once"
+      ],
+      "correctOption": "Once",
+      "explanation": "'Once' introduces a time clause meaning 'as soon as' a condition is completed."
+    },
+    {
+      "id": "t23-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Email Tone — Polite Requests",
+      "prompt": "Which sentence is the most courteous way to remind a client about an overdue invoice?",
+      "options": [
+        "We are stopping your service immediately unless you reply now.",
+        "This is a friendly reminder that Invoice #8821 became due on October 15; please let us know if you need another copy.",
+        "You forgot to pay Invoice #8821 last week—send the money today.",
+        "Why hasn't your finance department wired the funds yet?"
+      ],
+      "correctOption": "This is a friendly reminder that Invoice #8821 became due on October 15; please let us know if you need another copy.",
+      "explanation": "A professional payment reminder states the invoice number and due date neutrally while offering helpful follow-up."
+    },
+    {
+      "id": "t23-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Participles",
+      "prompt": "_____ with the revised shipping manifest, the customs clerk released the container within two hours.",
+      "options": [
+        "Satisfied",
+        "Satisfy",
+        "Satisfaction",
+        "Satisfying"
+      ],
+      "correctOption": "Satisfied",
+      "explanation": "A past-participle clause ('Satisfied with...') describes the state of the subject ('the customs clerk')."
+    },
+    {
+      "id": "t23-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Collocations — Attachments",
+      "prompt": "Please find _____ the itemized budget forecast for the upcoming trade exhibition in Milan.",
+      "options": [
+        "attached",
+        "attaching",
+        "attach",
+        "attachment"
+      ],
+      "correctOption": "attached",
+      "explanation": "'Please find attached...' is a standard formal email expression introducing an enclosed file."
+    },
+    {
+      "id": "t23-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Pronouns",
+      "prompt": "Each branch manager is responsible for verifying _____ quarterly staffing roster before submitting it to HR.",
+      "options": [
+        "them",
+        "theirs",
+        "their",
+        "themselves"
+      ],
+      "correctOption": "their",
+      "explanation": "A possessive determiner ('their') is needed before the noun phrase 'quarterly staffing roster'."
+    },
+    {
+      "id": "t23-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Vocabulary — Contracts",
+      "prompt": "The revised maintenance plan covers labor and replacement parts at no _____ cost to the subscriber.",
+      "options": [
+        "addition",
+        "additionally",
+        "add",
+        "additional"
+      ],
+      "correctOption": "additional",
+      "explanation": "'At no additional cost' is a fixed commercial collocation requiring the adjective 'additional'."
+    },
+    {
+      "id": "t23-gv-13",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Comparatives",
+      "prompt": "Consolidating regional deliveries into two weekly routes proved far _____ than dispatching daily half-empty vans.",
+      "options": [
+        "economical",
+        "more economical",
+        "most economical",
+        "economically"
+      ],
+      "correctOption": "more economical",
+      "explanation": "'Far ... than' requires the comparative adjective 'more economical'."
+    },
+    {
+      "id": "t23-gv-14",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Email Tone — Declining a Request",
+      "prompt": "Which sentence best declines a vendor's proposal while preserving a constructive relationship?",
+      "options": [
+        "Don't email us again until your prices drop by half.",
+        "Your proposal was way too expensive for what you offered.",
+        "We hated the timeline you proposed, so we are passing.",
+        "Thank you for your detailed proposal; although we are moving forward with another provider this quarter, we will keep your team on file for future projects."
+      ],
+      "correctOption": "Thank you for your detailed proposal; although we are moving forward with another provider this quarter, we will keep your team on file for future projects.",
+      "explanation": "Expressing appreciation, stating the decision clearly, and leaving the door open is standard diplomatic email etiquette."
+    },
+    {
+      "id": "t23-gv-15",
+      "section": "grammar_vocab",
+      "partLabel": "Part 6: Memo Completion — Transition",
+      "prompt": "Choose the best transition for the blank in this internal memo.",
+      "scriptOrPassage": "Memo to All Staff: Beginning Monday, the east parking deck will undergo resurfacing for five business days. _____, employees with east-deck permits may park free of charge in the visitor garage on Oak Street.",
+      "options": [
+        "In the meantime",
+        "Nevertheless",
+        "On the contrary",
+        "Otherwise"
+      ],
+      "correctOption": "In the meantime",
+      "explanation": "'In the meantime' signals a temporary arrangement during the five-day resurfacing period."
+    },
+    {
+      "id": "t23-gv-16",
+      "section": "grammar_vocab",
+      "partLabel": "Part 6: Email Completion — Verb Tense",
+      "prompt": "Choose the correct verb form to complete the customer service email.",
+      "scriptOrPassage": "Dear Ms. Takahashi, Thank you for alerting us to the missing power adapter in your recent monitor shipment. A replacement unit _____ via express courier this morning, and tracking details are listed below.",
+      "options": [
+        "dispatches",
+        "was dispatched",
+        "will dispatch",
+        "is dispatching"
+      ],
+      "correctOption": "was dispatched",
+      "explanation": "A passive past-simple verb ('was dispatched') accurately reports a completed shipment action from 'this morning'."
+    },
+    {
+      "id": "t23-gv-17",
+      "section": "grammar_vocab",
+      "partLabel": "Part 6: Email Completion — Sentence Insertion",
+      "prompt": "Which sentence fits most logically into the blank in this client update?",
+      "scriptOrPassage": "Hi Daniel, Our engineering team finished migrating your historical order logs into the sandbox environment last night. _____ Please let us know by Thursday noon if your QA leads spot any formatting discrepancies.",
+      "options": [
+        "The office cafeteria will serve vegetarian soup every Wednesday.",
+        "Thank you for applying for the Senior Warehouse Coordinator role.",
+        "All 45,000 records transferred cleanly and are now ready for your team to verify.",
+        "We have decided to close our European support desk next autumn."
+      ],
+      "correctOption": "All 45,000 records transferred cleanly and are now ready for your team to verify.",
+      "explanation": "It bridges the completed migration with the request for the client's QA leads to verify the data."
+    },
+    {
+      "id": "t23-gv-18",
+      "section": "grammar_vocab",
+      "partLabel": "Part 6: Memo Completion — Collocation",
+      "prompt": "Choose the best word to complete the HR policy notice.",
+      "scriptOrPassage": "To ensure smooth payroll processing during the holiday week, hourly staff are kindly requested to _____ their timesheets no later than Wednesday at 3:00 p.m.",
+      "options": [
+        "surrender",
+        "submit",
+        "subside",
+        "subscribe"
+      ],
+      "correctOption": "submit",
+      "explanation": "'Submit timesheets' is the standard workplace collocation."
+    },
+    {
+      "id": "t23-gv-19",
+      "section": "grammar_vocab",
+      "partLabel": "Part 6: Email Completion — Conditional",
+      "prompt": "Choose the correct phrase to complete the closing line of a business email.",
+      "scriptOrPassage": "_____ any questions arise as you review the draft lease, please do not hesitate to call my direct extension.",
+      "options": [
+        "Whether",
+        "Despite",
+        "Unless",
+        "Should"
+      ],
+      "correctOption": "Should",
+      "explanation": "'Should any questions arise' is an inverted formal conditional meaning 'If any questions arise'."
+    },
+    {
+      "id": "t23-gv-20",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Vocabulary — Precision",
+      "prompt": "Before publishing the annual sustainability report, the editors checked every emissions figure to ensure complete _____.",
+      "options": [
+        "consist",
+        "consistent",
+        "consistency",
+        "consistently"
+      ],
+      "correctOption": "consistency",
+      "explanation": "After the adjective 'complete', the noun 'consistency' is grammatically required."
+    },
+    {
+      "id": "t23-gv-21",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Business Grammar — Parallel Structure",
+      "prompt": "The new facilities manager is tasked with lowering energy consumption, streamlining vendor bids, and _____ emergency drills.",
+      "options": [
+        "coordinating",
+        "coordination",
+        "coordinated",
+        "coordinate"
+      ],
+      "correctOption": "coordinating",
+      "explanation": "Parallel structure after 'with' requires matching gerunds: 'lowering..., streamlining..., and coordinating...'."
+    },
+    {
+      "id": "t23-gv-22",
+      "section": "grammar_vocab",
+      "partLabel": "Part 5: Email Tone — Closing Sign-Off",
+      "prompt": "Which closing line is most appropriate when writing to a prospective enterprise client for the first time?",
+      "options": [
+        "I look forward to hearing from you and exploring how we can support your team. Best regards,",
+        "Catch you later,",
+        "Reply ASAP or we'll cancel the quote,",
+        "Cheers buddy,"
+      ],
+      "correctOption": "I look forward to hearing from you and exploring how we can support your team. Best regards,",
+      "explanation": "A warm, formal closing with 'Best regards,' matches first-time B2B client outreach."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": [
+    {
+      "id": "t23-wrt-1",
+      "partLabel": "Part 2: Respond to a Written Request — Conference Room Booking",
+      "prompt": "Directions: Read the email below from a visiting regional director. Respond as the Office Operations Coordinator. In your email, confirm ONE available room, explain ONE limitation with the requested equipment, and ask ONE clarifying question about catering.",
+      "contextText": "From: Claire Beaumont <c.beaumont@veridianlogistics.com>\nTo: Office Operations Desk\nSubject: Room Request — Quarterly Client Workshop (Thursday, Nov 12)\nSent: Monday, Nov 2, 09:18\n\nHello Operations Team,\n\nI will be visiting the Chicago office on Thursday, November 12, to host a half-day workshop for 18 retail partners from 9:00 a.m. to 1:00 p.m. Could you please reserve a conference room with dual-screen video conferencing and enough seating for everyone? We would also like to arrange coffee and a light lunch for the group. Please let me know what is available.\n\nBest regards,\nClaire Beaumont\nRegional Director",
+      "minWords": 80,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t23-wrt-2",
+      "partLabel": "Part 2: Respond to a Written Request — Damaged Merchandise Order",
+      "prompt": "Directions: Read the customer complaint email below. Respond as a Customer Care Specialist at Alpine Office Furnishings. In your email, apologize for the issue, explain TWO steps your team will take to resolve it, and request ONE piece of information needed to process the replacement.",
+      "contextText": "From: Martin Kowalski <mkowalski@kestrelarch.com>\nTo: support@alpinefurnishings.com\nSubject: Damaged Desk Panels — Order #AF-90412\nSent: Wednesday, Oct 21, 14:42\n\nHello Support Team,\n\nOur studio received six standing desks from Order #AF-90412 this morning. Four of them are in great condition, but two walnut tabletops arrived with deep corner cracks, likely from transit handling. We have new architects starting next Monday and really need intact desks by Friday if possible. How quickly can you replace the two damaged panels?\n\nThank you,\nMartin Kowalski\nStudio Manager, Kestrel Architecture",
+      "minWords": 80,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t23-wrt-3",
+      "partLabel": "Part 2: Respond to a Written Request — Job Interview Rescheduling",
+      "prompt": "Directions: Read the email from a Recruiting Coordinator. Respond as the job candidate. In your email, express appreciation for the invitation, explain why you cannot attend the original slot, and propose TWO alternative times.",
+      "contextText": "From: Hannah Park <hpark@solarisbiotech.com>\nTo: Candidate\nSubject: Final-Round Panel Interview — Supply Chain Analyst\nSent: Tuesday, May 5, 11:05\n\nDear Candidate,\n\nThank you for speaking with our hiring manager last week. The team was impressed by your inventory forecasting experience and would like to invite you to a 60-minute final panel interview on Tuesday, May 12, at 10:00 a.m. via video call. Please confirm whether this time works for you so we can send the calendar invitation and case-study brief.\n\nWarm regards,\nHannah Park\nSenior Recruiting Coordinator",
+      "minWords": 80,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t23-wrt-4",
+      "partLabel": "Part 2: Respond to a Written Request — Vendor Invoice Discrepancy",
+      "prompt": "Directions: Read the email from an Accounts Payable Clerk. Respond as the Account Manager at Brightline Print & Packaging. In your email, acknowledge the discrepancy, explain ONE reason the extra charge appeared, and state TWO actions you will take to correct the invoice.",
+      "contextText": "From: Sofia Delgado <sdelgado@harborfoods.com>\nTo: billing@brightlineprint.com\nSubject: Question on Invoice #BL-3318\nSent: Thursday, Aug 13, 16:10\n\nHi Account Team,\n\nI am processing Invoice #BL-3318 for our August label run of 25,000 waterproof pouches. The total billed is $4,850, which is $450 higher than the approved quotation (#Q-719) of $4,400. I noticed a line item for \"rush plate setup\" that was not discussed when we placed the order two weeks ahead of schedule. Could you review this and send a corrected invoice before our Friday payment cycle?\n\nThanks,\nSofia Delgado\nAccounts Payable",
+      "minWords": 80,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t23-wrt-5",
+      "partLabel": "Part 2: Respond to a Written Request — Employee Training Registration",
+      "prompt": "Directions: Read the email from a colleague requesting enrollment in a technical course. Respond as the Learning & Development Coordinator. In your email, confirm whether seats remain, provide TWO details about attendance requirements, and suggest ONE alternative if they need flexible timing.",
+      "contextText": "From: Devon Brooks <dbrooks@meridianfin.com>\nTo: learning@meridianfin.com\nSubject: Enrollment Request — Data Visualization with Power BI\nSent: Monday, Jan 19, 08:50\n\nHi L&D Team,\n\nI saw the intranet announcement for the two-day \"Data Visualization with Power BI\" bootcamp scheduled for February 10–11. I recently joined the financial reporting team and would love to attend. Are there still open spots? Also, do I need manager sign-off beforehand, and is it possible to join remotely if I have a client call on Tuesday afternoon?\n\nBest,\nDevon Brooks",
+      "minWords": 80,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t23-wrt-6",
+      "partLabel": "Part 2: Respond to a Written Request — Office Building Maintenance Notice",
+      "prompt": "Directions: Read the memo from your property management company. Respond as the Branch Office Manager. In your email, acknowledge the planned power shutdown, explain ONE operational concern for your floor, and make TWO specific requests to minimize disruption.",
+      "contextText": "From: Property Management <ops@riverfronttower.com>\nTo: All Commercial Tenants\nSubject: Scheduled Electrical Panel Upgrade — Saturday, March 14\nSent: Friday, Feb 27, 13:30\n\nDear Tenants,\n\nTo improve backup generator capacity, building engineers will shut down main electrical power on Floors 6 through 12 on Saturday, March 14, from 8:00 a.m. to 2:00 p.m. Elevators will remain on auxiliary power, but office lighting, HVAC, and wall outlets will be offline during this window. Please notify us by March 6 if your suite houses critical equipment or scheduled weekend staff.\n\nSincerely,\nRiverfront Tower Management",
+      "minWords": 80,
+      "recommendedMinutes": 10
+    },
+    {
+      "id": "t23-wrt-7",
+      "partLabel": "Part 3: Write an Opinion Essay — Four-Day Workweek",
+      "prompt": "Directions: Read the question below and write a well-organized essay (at least 250 words) stating your opinion with specific workplace reasons and examples.\n\nQuestion: Many companies are experimenting with a four-day workweek (32 to 36 hours at full pay) to improve employee well-being and focus. Do you think a four-day workweek is practical for most modern businesses, or does it create too many challenges for customer service and project deadlines?",
+      "minWords": 250,
+      "recommendedMinutes": 30
+    },
+    {
+      "id": "t23-wrt-8",
+      "partLabel": "Part 3: Write an Opinion Essay — AI Tools in Hiring",
+      "prompt": "Directions: Read the question below and write a well-organized essay (at least 250 words) stating your opinion with specific reasons and examples.\n\nQuestion: Employers increasingly use automated screening software to filter job applications and score initial video interviews. Do the efficiency benefits of automated hiring tools outweigh the risks of overlooking qualified candidates? Explain your view.",
+      "minWords": 250,
+      "recommendedMinutes": 30
+    },
+    {
+      "id": "t23-wrt-9",
+      "partLabel": "Part 3: Write an Opinion Essay — Salary Transparency",
+      "prompt": "Directions: Read the question below and write a well-organized essay (at least 250 words) stating your opinion with specific reasons and examples.\n\nQuestion: Some organizations publish clear salary bands for every job posting and internal role, while others keep compensation private and negotiate individually. Do you agree or disagree that full salary transparency benefits both employees and employers?",
+      "minWords": 250,
+      "recommendedMinutes": 30
+    },
+    {
+      "id": "t23-wrt-10",
+      "partLabel": "Part 3: Write an Opinion Essay — Generalist vs. Specialist Career Paths",
+      "prompt": "Directions: Read the question below and write a well-organized essay (at least 250 words) stating your opinion with specific reasons and examples.\n\nQuestion: In a rapidly changing economy, is it more advantageous for early-career professionals to develop deep technical expertise in a single specialty, or to build broad cross-functional skills across several departments? Support your answer with concrete examples.",
+      "minWords": 250,
+      "recommendedMinutes": 30
+    }
+  ]
+}

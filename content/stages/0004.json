@@ -1,0 +1,314 @@
+{
+  "stageId": 4,
+  "stageNumber": 4,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Countries & Nationalities",
+  "focusTag": "countries_wh_from",
+  "grammarFocus": "\"Where are you from?\" & subject pronouns",
+  "vocabTheme": "Countries, cities, nationalities",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Where are you from?\" & subject pronouns",
+    "grammarSummary": "Ask \"Where are you from?\" or \"Where is she from?\" and answer with \"from + country/city\" or \"be + nationality\" (always capitalized).",
+    "grammarFormula": "Where + are/is + subject + from? -> Subject + am/is/are + from [Country] OR Subject + am/is/are + [Nationality]",
+    "grammarExamples": [
+      "Where are you from? — I'm from Surabaya, Indonesia.",
+      "He is Japanese, and his family lives in Osaka.",
+      "We are from Malaysia, but we study in Melbourne."
+    ],
+    "indonesianNote": "Gunakan \"from + nama negara/kota\" (I am from Indonesia), tetapi jangan gunakan \"from\" sebelum kata sifat kewarganegaraan (cukup: I am Indonesian).",
+    "vocab": [
+      {
+        "word": "hometown",
+        "pos": "noun",
+        "ipa": "/ˈhoʊmtaʊn/",
+        "meaningEn": "The city or town where you grew up",
+        "glossId": "kota asal",
+        "example": "Yogyakarta is my hometown."
+      },
+      {
+        "word": "nationality",
+        "pos": "noun",
+        "ipa": "/ˌnæʃəˈnæləti/",
+        "meaningEn": "The country a person legally belongs to",
+        "glossId": "kewarganegaraan",
+        "example": "Write your nationality on the arrival card."
+      },
+      {
+        "word": "country",
+        "pos": "noun",
+        "ipa": "/ˈkʌntri/",
+        "meaningEn": "A nation with its own government and borders",
+        "glossId": "negara",
+        "example": "Which country would you like to visit next?"
+      },
+      {
+        "word": "capital",
+        "pos": "noun",
+        "ipa": "/ˈkæpɪtəl/",
+        "meaningEn": "The main city where a country's government sits",
+        "glossId": "ibu kota",
+        "example": "Tokyo is the busy capital of Japan."
+      },
+      {
+        "word": "abroad",
+        "pos": "adverb",
+        "ipa": "/əˈbrɔːd/",
+        "meaningEn": "In or to a foreign country",
+        "glossId": "di luar negeri",
+        "example": "My cousin studies abroad in Australia."
+      },
+      {
+        "word": "language",
+        "pos": "noun",
+        "ipa": "/ˈlæŋɡwɪdʒ/",
+        "meaningEn": "The system of words spoken by a community",
+        "glossId": "bahasa",
+        "example": "She speaks three languages fluently."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s4-ex01",
+      "type": "word_bank",
+      "prompt": "Build the standard question about someone's origin.",
+      "targetSentence": "Where are you from?",
+      "wordTiles": [
+        "where",
+        "are",
+        "you",
+        "from",
+        "is",
+        "who"
+      ],
+      "hint": "Place \"from\" at the very end.",
+      "explanation": "\"Where are you from?\" is the natural way to ask someone's home country or city."
+    },
+    {
+      "id": "s4-ex02",
+      "type": "word_bank",
+      "prompt": "Arrange the words to state a city and country.",
+      "targetSentence": "I am from Bandung in Indonesia.",
+      "wordTiles": [
+        "i",
+        "am",
+        "from",
+        "bandung",
+        "in",
+        "indonesia",
+        "are",
+        "at"
+      ],
+      "hint": "Use \"from\" before the city.",
+      "explanation": "Combine \"from [city]\" with \"in [country]\"."
+    },
+    {
+      "id": "s4-ex03",
+      "type": "word_bank",
+      "prompt": "Build a sentence using a nationality adjective.",
+      "targetSentence": "She is Korean and lives in Seoul.",
+      "wordTiles": [
+        "she",
+        "is",
+        "korean",
+        "and",
+        "lives",
+        "in",
+        "seoul",
+        "from",
+        "are"
+      ],
+      "hint": "Do not add \"from\" before \"Korean\".",
+      "explanation": "Use \"is + nationality\" directly without \"from\"."
+    },
+    {
+      "id": "s4-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Where ___ your parents from?\"",
+      "targetSentence": "Where are your parents from?",
+      "options": [
+        "am",
+        "is",
+        "do",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "\"Your parents\" is plural (they), so it takes \"are\"."
+    },
+    {
+      "id": "s4-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right nationality: \"He was born in Japan, so he is ___.\"",
+      "targetSentence": "He was born in Japan, so he is Japanese.",
+      "options": [
+        "Japanian",
+        "Japan",
+        "Japanese",
+        "from Japanese"
+      ],
+      "correctOption": "Japanese",
+      "explanation": "The nationality adjective for Japan is \"Japanese\"."
+    },
+    {
+      "id": "s4-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence with correct nationality grammar.",
+      "flawedSentence": "They are from Indonesian.",
+      "targetSentence": "They are Indonesian.",
+      "options": [
+        "They is Indonesian.",
+        "They are from Indonesian people.",
+        "They are Indonesian.",
+        "They from Indonesia."
+      ],
+      "correctOption": "They are Indonesian.",
+      "explanation": "Say either \"They are from Indonesia\" or \"They are Indonesian\"—never \"from Indonesian\"."
+    },
+    {
+      "id": "s4-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type where the speaker is from.",
+      "targetSentence": "We are from Singapore, near the east coast.",
+      "hint": "Listen for the country name.",
+      "explanation": "Subject pronoun \"We\" pairs with \"are from\"."
+    },
+    {
+      "id": "s4-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask and answer about hometowns aloud.",
+      "targetSentence": "Where are you from? My hometown is Medan.",
+      "phoneticTip": "Drop your pitch on \"from\" (WH-question) and stress \"Medan\".",
+      "explanation": "WH-questions in English normally end with falling intonation."
+    },
+    {
+      "id": "s4-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dari mana asalmu? Saya berasal dari Bali.",
+      "prompt": "Translate into English: \"Dari mana asalmu? Saya berasal dari Bali.\"",
+      "targetSentence": "Where are you from? I am from Bali.",
+      "options": [
+        "Who are you? I live on Bali.",
+        "What is your country? You are from Bali.",
+        "Where do you go? I am Bali.",
+        "Where are you from? I am from Bali."
+      ],
+      "correctOption": "Where are you from? I am from Bali.",
+      "explanation": "\"Dari mana asalmu?\" = Where are you from?."
+    },
+    {
+      "id": "s4-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He is British, and his hometown is Leeds.\"",
+      "targetSentence": "Dia orang Inggris, dan kota asalnya adalah Leeds.",
+      "options": [
+        "Mereka dari Inggris, dan mereka sedang berlibur di Leeds.",
+        "Dia orang Inggris, dan kota asalnya adalah Leeds.",
+        "Dia belajar bahasa Inggris di sekolah dekat Leeds.",
+        "Dia tinggal di Inggris, dan pekerjaannya di Leeds."
+      ],
+      "correctOption": "Dia orang Inggris, dan kota asalnya adalah Leeds.",
+      "explanation": "\"He is British\" diterjemahkan secara alami sebagai \"Dia orang Inggris\"."
+    },
+    {
+      "id": "s4-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English word with its Indonesian meaning.",
+      "targetSentence": "Matched four geography and origin terms.",
+      "pairs": [
+        {
+          "left": "hometown",
+          "right": "kota asal"
+        },
+        {
+          "left": "country",
+          "right": "negara"
+        },
+        {
+          "left": "capital",
+          "right": "ibu kota"
+        },
+        {
+          "left": "abroad",
+          "right": "di luar negeri"
+        }
+      ],
+      "explanation": "Essential words for discussing where you are from."
+    },
+    {
+      "id": "s4-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this brief chat between two travelers.",
+      "targetSentence": "A: Hi! Where are you from? B: I'm from Jakarta, in Indonesia. How about you? A: I'm Australian—my hometown is Perth.",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "I'm Australian—my hometown is Perth."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi! Where are you from?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm from Jakarta, in Indonesia. How about you?"
+        }
+      ],
+      "correctOrder": [
+        "A: Hi! Where are you from?",
+        "B: I'm from Jakarta, in Indonesia. How about you?",
+        "A: I'm Australian—my hometown is Perth."
+      ],
+      "explanation": "Question -> answer + return question -> final answer."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s4-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 1,
+      "prompt": "[Review from Stage 1] Complete: \"You ___ welcome in our class.\"",
+      "targetSentence": "You are welcome in our class.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews subject-verb agreement with \"you\"."
+    },
+    {
+      "id": "s4-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 2,
+      "prompt": "[Review from Stage 2] Pick the grammatically correct introduction.",
+      "flawedSentence": "My name am Yoga, nice to meet you.",
+      "targetSentence": "My name is Yoga, nice to meet you.",
+      "options": [
+        "I name is Yoga, nice to meet you.",
+        "My name be Yoga, nice to meet you.",
+        "My name is Yoga, nice to meet you.",
+        "My name are Yoga, nice to meet you."
+      ],
+      "correctOption": "My name is Yoga, nice to meet you.",
+      "explanation": "Reviews \"My name is\" from Stage 2."
+    },
+    {
+      "id": "s4-rev3",
+      "type": "listen_type",
+      "isReview": true,
+      "reviewFromStage": 3,
+      "prompt": "[Review from Stage 3] Listen and type the spelling request.",
+      "targetSentence": "Please spell your surname with a capital letter.",
+      "explanation": "Reviews spelling vocabulary from Stage 3."
+    }
+  ],
+  "contentStatus": "authored"
+}

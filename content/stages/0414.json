@@ -1,0 +1,321 @@
+{
+  "stageId": 414,
+  "stageNumber": 414,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Reviewing Inversion, Subjunctive & Clefts",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Rapid C1 structural mastery",
+  "vocabTheme": "High-register persuasion",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Reviewing Inversion, Subjunctive & Clefts",
+    "grammarSummary": "High-register persuasion weaves three C1 pillars seamlessly: negative inversion for emphasis ('Not only...', 'Seldom...'), mandative subjunctive for governance ('It is imperative that...'), and cleft clauses to spotlight decisive priorities.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only did the revised pricing model stabilize retention, what truly convinced the board was its rapid payback.",
+      "It is imperative that every regional GM enforce the same discounting discipline.",
+      "Rarely have structural clarity and persuasive storytelling aligned so cleanly in a single brief."
+    ],
+    "indonesianNote": "Penguasaan C1 sejati menggabungkan inversi negatif, subjunktif formal, dan kalimat cleft secara luwes—bukan sekadar menghafal rumus, melainkan memilih struktur paling tajam untuk tiap poin persuasi.",
+    "vocab": [
+      {
+        "word": "persuasion",
+        "pos": "noun",
+        "ipa": "/pərˈsweɪʒən/",
+        "meaningEn": "The art of winning informed agreement through logic and rhetoric",
+        "glossId": "daya persuasi",
+        "example": "High-register persuasion relies on disciplined structure rather than emotional volume."
+      },
+      {
+        "word": "cleft clause",
+        "pos": "noun",
+        "ipa": "/klɛft klɔːz/",
+        "meaningEn": "A sentence split with 'What...' or 'It is...' to spotlight one element",
+        "glossId": "klausa penekanan",
+        "example": "A crisp cleft clause puts the decisive metric right at the center of attention."
+      },
+      {
+        "word": "rhetorical",
+        "pos": "adjective",
+        "ipa": "/rɪˈtɔːrɪkəl/",
+        "meaningEn": "Relating to effective, structured, and persuasive speaking or writing",
+        "glossId": "bersifat retoris persuasif",
+        "example": "Subtle rhetorical contrast made her board presentation effortless to remember."
+      },
+      {
+        "word": "salient",
+        "pos": "adjective",
+        "ipa": "/ˈseɪliənt/",
+        "meaningEn": "Most noticeable, relevant, and decisive in an argument",
+        "glossId": "paling menonjol",
+        "example": "Fronting the most salient risk saved twenty minutes of circular debate."
+      },
+      {
+        "word": "coherence",
+        "pos": "noun",
+        "ipa": "/koʊˈhɪrəns/",
+        "meaningEn": "Logical flow and unified structure connecting every claim cleanly",
+        "glossId": "kepaduan argumen",
+        "example": "Structural coherence gives executives confidence in a complex proposal."
+      },
+      {
+        "word": "decisive",
+        "pos": "adjective",
+        "ipa": "/dɪˈsaɪsɪv/",
+        "meaningEn": "Settling an issue clearly and producing a definitive outcome",
+        "glossId": "menentukan keputusan",
+        "example": "What proved decisive was our customer retention curve in regulated healthcare."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s414-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles into a high-register persuasive opening using negative inversion.",
+      "targetSentence": "Seldom does a single metric settle an executive debate so decisively.",
+      "wordTiles": [
+        "seldom",
+        "does",
+        "a",
+        "single",
+        "metric",
+        "settle",
+        "an",
+        "executive",
+        "debate",
+        "so",
+        "decisively",
+        "settles",
+        "do"
+      ],
+      "hint": "Pair 'Seldom does' with base verb 'settle'.",
+      "explanation": "Inversion foregrounds the rarity and weight of the decisive metric."
+    },
+    {
+      "id": "s414-ex02",
+      "type": "word_bank",
+      "prompt": "Build a formal persuasion standard using the mandative subjunctive.",
+      "targetSentence": "It is essential that our opening argument spotlight the most salient risk.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "our",
+        "opening",
+        "argument",
+        "spotlight",
+        "the",
+        "most",
+        "salient",
+        "risk",
+        "spotlights",
+        "spotlighted"
+      ],
+      "hint": "Use bare infinitive 'spotlight' after 'essential that'.",
+      "explanation": "Mandative subjunctive keeps formal recommendations crisp and authoritative."
+    },
+    {
+      "id": "s414-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to combine a cleft highlight with a conditional caveat.",
+      "targetSentence": "What matters most will succeed provided that structural coherence stays intact.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "will",
+        "succeed",
+        "provided",
+        "that",
+        "structural",
+        "coherence",
+        "stays",
+        "intact",
+        "staying",
+        "unless"
+      ],
+      "hint": "Begin with the wh-cleft 'What matters most'.",
+      "explanation": "Pairs wh-cleft focus with a 'provided that' condition."
+    },
+    {
+      "id": "s414-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the rhetorical contrast: \"Not only ___ the new pricing tier lift gross margin, what truly surprised analysts was faster enterprise adoption.\"",
+      "targetSentence": "Not only did the new pricing tier lift gross margin, what truly surprised analysts was faster enterprise adoption.",
+      "options": [
+        "has",
+        "did",
+        "was",
+        "were"
+      ],
+      "correctOption": "did",
+      "explanation": "Inverted past auxiliary 'did' pairs with base verb 'lift'."
+    },
+    {
+      "id": "s414-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the inverted hypothetical: \"___ our proposal to omit implementation milestones, the finance committee would reject it outright.\"",
+      "targetSentence": "Were our proposal to omit implementation milestones, the finance committee would reject it outright.",
+      "options": [
+        "Was",
+        "Did",
+        "Were",
+        "Had"
+      ],
+      "correctOption": "Were",
+      "explanation": "'Were + subject + to + base verb' expresses a formal hypothetical condition."
+    },
+    {
+      "id": "s414-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes both inversion and subjunctive structure cleanly.",
+      "flawedSentence": "Rarely have rhetorical polish replaced evidence, so it is imperative that every claim remains verifiable.",
+      "targetSentence": "Rarely has rhetorical polish replaced evidence, so it is imperative that every claim remain verifiable.",
+      "options": [
+        "Rarely rhetorical polish has replaced evidence, so it is imperative that every claim remain verifiable.",
+        "Rarely has rhetorical polish replaced evidence, so it is imperative that every claim remains verifiable.",
+        "Rarely have rhetorical polish replaced evidence, so it is imperative that every claim remain verifiable.",
+        "Rarely has rhetorical polish replaced evidence, so it is imperative that every claim remain verifiable."
+      ],
+      "correctOption": "Rarely has rhetorical polish replaced evidence, so it is imperative that every claim remain verifiable.",
+      "explanation": "Uncountable 'rhetorical polish' takes 'has', and 'imperative that' takes bare infinitive 'remain'."
+    },
+    {
+      "id": "s414-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact C1 rhetorical synthesis.",
+      "targetSentence": "Little did our competitors expect that transparent pricing would become our most decisive advantage.",
+      "hint": "Listen for 'Little did' and 'most decisive advantage'.",
+      "explanation": "Combines negative inversion with high-register persuasive framing."
+    },
+    {
+      "id": "s414-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this persuasive board synthesis aloud with crisp emphasis on the cleft clause.",
+      "targetSentence": "Had we buried the salient risks in an appendix, what would have suffered most is executive trust.",
+      "phoneticTip": "Stress 'salient risks' and 'executive trust' while keeping the pace steady.",
+      "explanation": "Integrates an inverted third conditional with a wh-cleft focus clause."
+    },
+    {
+      "id": "s414-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar kepaduan argumen tetap terjaga di seluruh bagian ringkasan eksekutif.",
+      "prompt": "Translate into high-register English: \"Sangat penting agar kepaduan argumen tetap terjaga di seluruh bagian ringkasan eksekutif.\"",
+      "targetSentence": "It is imperative that structural coherence remain intact throughout the executive summary.",
+      "options": [
+        "Provided that coherence stays intact, we do not need an executive summary.",
+        "It is imperative that structural coherence remaining intact in the summary.",
+        "It is imperative that structural coherence remain intact throughout the executive summary.",
+        "Seldom is structural coherence intact inside an executive summary."
+      ],
+      "correctOption": "It is imperative that structural coherence remain intact throughout the executive summary.",
+      "explanation": "Combines mandative subjunctive 'remain' with 'structural coherence'."
+    },
+    {
+      "id": "s414-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"What proved decisive in the boardroom was the clarity of our unit economics.\"",
+      "targetSentence": "Hal yang paling menentukan di ruang direksi adalah kejelasan ekonomi per unit kita.",
+      "options": [
+        "Dewan direksi menunda keputusan karena ekonomi per unit belum dibahas.",
+        "Hal yang paling menentukan di ruang direksi adalah kejelasan ekonomi per unit kita.",
+        "Kejelasan presentasi visual lebih penting daripada angka ekonomi per unit.",
+        "Ekonomi per unit kita tidak relevan dalam rapat direksi kuartal ini."
+      ],
+      "correctOption": "Hal yang paling menentukan di ruang direksi adalah kejelasan ekonomi per unit kita.",
+      "explanation": "Menerjemahkan cleft 'What proved decisive...' secara alami menjadi 'Hal yang paling menentukan...'."
+    },
+    {
+      "id": "s414-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each rhetorical persuasion term with its Indonesian gloss.",
+      "targetSentence": "Matched four high-register persuasion terms.",
+      "pairs": [
+        {
+          "left": "persuasion",
+          "right": "daya persuasi"
+        },
+        {
+          "left": "salient",
+          "right": "paling menonjol"
+        },
+        {
+          "left": "coherence",
+          "right": "kepaduan argumen"
+        },
+        {
+          "left": "decisive",
+          "right": "menentukan keputusan"
+        }
+      ],
+      "explanation": "Consolidates C1+ persuasion and structural vocabulary."
+    },
+    {
+      "id": "s414-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this speech-editing review in logical sequence.",
+      "targetSentence": "Chief of Staff: Your second slide buries our strongest retention gain inside a long paragraph. VP: Good point—I will open with 'Not only did retention climb, what drove it was faster onboarding.' Chief of Staff: Much sharper—that inversion and cleft immediately focus the room.",
+      "dialogueLines": [
+        {
+          "speaker": "Chief of Staff",
+          "text": "Much sharper—that inversion and cleft immediately focus the room."
+        },
+        {
+          "speaker": "Chief of Staff",
+          "text": "Your second slide buries our strongest retention gain inside a long paragraph."
+        },
+        {
+          "speaker": "VP",
+          "text": "Good point—I will open with 'Not only did retention climb, what drove it was faster onboarding.'"
+        }
+      ],
+      "correctOrder": [
+        "Chief of Staff: Your second slide buries our strongest retention gain inside a long paragraph.",
+        "VP: Good point—I will open with 'Not only did retention climb, what drove it was faster onboarding.'",
+        "Chief of Staff: Much sharper—that inversion and cleft immediately focus the room."
+      ],
+      "explanation": "Spot buried lead -> rewrite with inversion + cleft -> validate sharper focus."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s414-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 412,
+      "prompt": "[Review from Stage 412] Choose the legal agreement term: \"Counsel drafted a data-processing ___ to meet regional rules.\"",
+      "targetSentence": "Counsel drafted a data-processing addendum to meet regional rules.",
+      "options": [
+        "addendum",
+        "triage",
+        "headwinds",
+        "cadence"
+      ],
+      "correctOption": "addendum",
+      "explanation": "Reviews 'addendum' from Stage 412."
+    },
+    {
+      "id": "s414-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 409,
+      "prompt": "[Review from Stage 409] Choose the strategy term: \"Every multi-year research project operates under strict quarterly ___.\"",
+      "targetSentence": "Every multi-year research project operates under strict quarterly stage-gates.",
+      "options": [
+        "royalties",
+        "stage-gates",
+        "jargons",
+        "premises"
+      ],
+      "correctOption": "stage-gates",
+      "explanation": "Reviews 'stage-gates' from Stage 409."
+    }
+  ],
+  "contentStatus": "authored"
+}

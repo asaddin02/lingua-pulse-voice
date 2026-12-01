@@ -1,0 +1,272 @@
+{
+  "stageId": 263,
+  "stageNumber": 263,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Vocal Clarity on Zoom & Remote Calls",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Articulation, pacing & downward endings",
+  "vocabTheme": "Audio clarity, turn-taking, check-ins",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Articulation, pacing & downward endings",
+    "grammarSummary": "Compressed microphone audio blurs rushed endings and flat intonation. Slow down slightly on key numbers, finish declarative statements with a clean downward pitch contour (↘) to sound decisive, and use crisp final consonants (/t/, /d/, /v/, /k/) so remote teammates catch every word.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "End decisions with falling pitch: \"We will ship on Thursday afternoon ↘.\"",
+      "Use rising pitch for genuine audio check-ins: \"Can everyone hear my sound clearly ↗?\"",
+      "Pause briefly between thought groups so remote listeners can process your rhythm."
+    ],
+    "indonesianNote": "Pada panggilan Zoom, berbicara terlalu cepat membuat konsonan akhir hilang di kompresi audio. Beri jeda singkat antar frasa, perjelas bunyi akhir seperti /t/, /d/, /v/, dan turunkan nada di akhir kalimat pernyataan (↘) agar terdengar tegas.",
+    "vocab": [
+      {
+        "word": "articulation",
+        "pos": "noun",
+        "ipa": "/ɑːrˌtɪkjəˈleɪʃən/",
+        "meaningEn": "Pronouncing consonants and vowels distinctly so speech stays crisp",
+        "glossId": "kejelasan pelafalan",
+        "example": "Crisp articulation helps global teammates follow you over low bandwidth."
+      },
+      {
+        "word": "pacing",
+        "pos": "noun",
+        "ipa": "/ˈpeɪsɪŋ/",
+        "meaningEn": "The controlled speed and rhythm of your spoken delivery",
+        "glossId": "pengaturan tempo bicara",
+        "example": "Steady pacing with brief pauses makes technical demos easier to absorb."
+      },
+      {
+        "word": "turn-taking",
+        "pos": "noun",
+        "ipa": "/ˈtɜːrnˌteɪkɪŋ/",
+        "meaningEn": "Smoothly handing the floor between speakers on a group call",
+        "glossId": "pergantian giliran bicara",
+        "example": "Clear downward endings improve turn-taking on remote video calls."
+      },
+      {
+        "word": "echo",
+        "pos": "noun",
+        "ipa": "/ˈɛkoʊ/",
+        "meaningEn": "Repeated audio feedback heard when a mic picks up speakers",
+        "glossId": "gema suara panggilan",
+        "example": "Switching to headphones removed the echo immediately."
+      },
+      {
+        "word": "mute",
+        "pos": "verb",
+        "ipa": "/mjuːt/",
+        "meaningEn": "To silence your microphone while listening on a call",
+        "glossId": "membisukan mikrofon",
+        "example": "Please mute your line if there is background noise nearby."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The natural rise, fall, and rhythmic flow of spoken sentences",
+        "glossId": "irama dan intonasi bicara",
+        "example": "A calm cadence signals executive composure during tough Q&A."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s263-ex01",
+      "type": "speak_phrase",
+      "prompt": "Ask this remote audio check-in with clear rising pitch at the end.",
+      "targetSentence": "Quick audio check—does my sound come through clearly on your side ↗?",
+      "phoneticTip": "Pause cleanly after \"audio check\" and lift your pitch smoothly on \"side\".",
+      "explanation": "A brief check-in prevents talking for two minutes on a choppy mic."
+    },
+    {
+      "id": "s263-ex02",
+      "type": "speak_phrase",
+      "prompt": "Deliver this status decision with a firm downward pitch ending.",
+      "targetSentence": "We will lock the final release road map right after today's sync ↘.",
+      "phoneticTip": "Drop your pitch decisively on \"sync\" instead of letting it float upward.",
+      "explanation": "Downward endings prevent declarative decisions from sounding like hesitant questions."
+    },
+    {
+      "id": "s263-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice steady pacing and crisp /r/ vs /l/ articulation on a call.",
+      "targetSentence": "Let's pause right here so everyone can share feedback on the full slide ↘.",
+      "phoneticTip": "Contrast /r/ in \"right\" with clear /l/ in \"slide\" and \"full\".",
+      "explanation": "Intentional pauses invite quieter remote participants to unmute."
+    },
+    {
+      "id": "s263-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this polite technical interruption with clean rhythm and syllable stress.",
+      "targetSentence": "Sorry, your audio cut out for three seconds—could you repeat that back ↗?",
+      "phoneticTip": "Keep /θ/ crisp in \"three\" and stress \"re-PEAT\" with a warm rising finish.",
+      "explanation": "Flagging dropouts immediately saves confusion later in the meeting."
+    },
+    {
+      "id": "s263-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read this turn-taking handoff aloud with clear consonant endings.",
+      "targetSentence": "That wraps my part—I will pass the mic right back to Priya now ↘.",
+      "phoneticTip": "Articulate final /s/ in \"wraps\" and /k/ in \"mic\" and \"back\" cleanly.",
+      "explanation": "Explicit handoffs eliminate awkward three-second Zoom silences."
+    },
+    {
+      "id": "s263-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing confirmation with balanced pitch and clear /v/ voicing.",
+      "targetSentence": "I will save the recording and share our three action items before I leave ↘.",
+      "phoneticTip": "Voice final /v/ in \"save\" and \"leave\" and keep \"three\" distinct from \"tree\".",
+      "explanation": "Crisp closing summaries reinforce clarity for teammates in other time zones."
+    },
+    {
+      "id": "s263-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "light",
+        "right"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "For /r/ in \"right\", curl your tongue back without touching the roof of your mouth.",
+      "explanation": "Clear /r/ vs /l/ articulation keeps remote instructions unambiguous."
+    },
+    {
+      "id": "s263-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "full",
+        "fool"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Keep your lips relaxed and the vowel shorter for /ʊ/ in \"full\".",
+      "explanation": "Distinct /ʊ/ vs /uː/ prevents common vowel confusion on voice calls."
+    },
+    {
+      "id": "s263-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type this remote-call pacing reminder.",
+      "targetSentence": "Slowing your rhythm slightly improves sound clarity across overseas calls.",
+      "hint": "Listen for \"rhythm\" and \"sound clarity\".",
+      "explanation": "Reinforces listening accuracy for pronunciation and delivery terms."
+    },
+    {
+      "id": "s263-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type this crisp call-etiquette line.",
+      "targetSentence": "I think you might be on mute—we can see your slide, not your voice.",
+      "hint": "Listen for \"on mute\" and \"not your voice\".",
+      "explanation": "A friendly, concise phrase every remote worker uses weekly."
+    },
+    {
+      "id": "s263-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick remote audio troubleshooting exchange.",
+      "targetSentence": "Dewi: Hey Noah, there is a slight echo whenever you speak—are you on laptop speakers? Noah: Good catch, let me switch to my headset right now and test the sound. Dewi: Much better—your voice comes through very clearly now, please go ahead.",
+      "dialogueLines": [
+        {
+          "speaker": "Dewi",
+          "text": "Much better—your voice comes through very clearly now, please go ahead."
+        },
+        {
+          "speaker": "Dewi",
+          "text": "Hey Noah, there is a slight echo whenever you speak—are you on laptop speakers?"
+        },
+        {
+          "speaker": "Noah",
+          "text": "Good catch, let me switch to my headset right now and test the sound."
+        }
+      ],
+      "correctOrder": [
+        "Dewi: Hey Noah, there is a slight echo whenever you speak—are you on laptop speakers?",
+        "Noah: Good catch, let me switch to my headset right now and test the sound.",
+        "Dewi: Much better—your voice comes through very clearly now, please go ahead."
+      ],
+      "explanation": "Polite issue flag -> quick fix -> clear green light to continue."
+    },
+    {
+      "id": "s263-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this smooth remote turn-taking sequence in logical order.",
+      "targetSentence": "Ben: That covers the Q3 retention numbers—any quick reactions before we move on? Siti: Yes, I think the mobile onboarding drop-off deserves a closer look this week. Ben: Noted—let's hand the floor to design to walk through the revised flow.",
+      "dialogueLines": [
+        {
+          "speaker": "Ben",
+          "text": "Noted—let's hand the floor to design to walk through the revised flow."
+        },
+        {
+          "speaker": "Siti",
+          "text": "Yes, I think the mobile onboarding drop-off deserves a closer look this week."
+        },
+        {
+          "speaker": "Ben",
+          "text": "That covers the Q3 retention numbers—any quick reactions before we move on?"
+        }
+      ],
+      "correctOrder": [
+        "Ben: That covers the Q3 retention numbers—any quick reactions before we move on?",
+        "Siti: Yes, I think the mobile onboarding drop-off deserves a closer look this week.",
+        "Ben: Noted—let's hand the floor to design to walk through the revised flow."
+      ],
+      "explanation": "Open pause -> brief contribution -> smooth handoff to the next owner."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s263-rev1",
+      "type": "minimal_pair_listening",
+      "isReview": true,
+      "reviewFromStage": 258,
+      "prompt": "[Review from Stage 258] Listen and pick the word you hear (/v/ vs /f/).",
+      "targetSentence": "leave",
+      "options": [
+        "leaf",
+        "leave"
+      ],
+      "correctOption": "leave",
+      "minimalPair": {
+        "targetWord": "leave",
+        "contrastWord": "leaf",
+        "targetIpa": "/liːv/",
+        "contrastIpa": "/liːf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Vibrate your throat on final /v/ in \"leave\".",
+      "explanation": "Reviews Stage 258 voiced /v/ vs voiceless /f/."
+    },
+    {
+      "id": "s263-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 262,
+      "prompt": "[Review from Stage 262] Complete the polite interjection: \"If I could ___ in for a second, legal flagged one detail.\"",
+      "targetSentence": "If I could jump in for a second, legal flagged one detail.",
+      "options": [
+        "to jump",
+        "jumping",
+        "jump",
+        "jumped"
+      ],
+      "correctOption": "jump",
+      "explanation": "Reviews Stage 262 discourse markers for remote calls."
+    }
+  ],
+  "contentStatus": "authored"
+}

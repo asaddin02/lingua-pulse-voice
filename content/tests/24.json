@@ -1,0 +1,478 @@
+{
+  "testId": 24,
+  "code": "TOEIC-EXEC",
+  "title": "TOEIC-Style Executive Communication Practice",
+  "category": "TOEIC-Style Workplace",
+  "scoringScale": "Estimated 0-200 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t24-list-1",
+      "section": "listening",
+      "partLabel": "Executive Listening — Board Briefing",
+      "prompt": "Why did operating margins narrow slightly in Q3 despite higher revenue?",
+      "scriptOrPassage": "Good morning, Board Members. Top-line revenue grew eleven percent year over year in Q3, driven by enterprise renewals in Northern Europe. Operating margin dipped eighty basis points, however, because we front-loaded cloud infrastructure capacity and onboarded twelve bilingual implementation engineers ahead of Q4 launches.",
+      "options": [
+        "Customer support refunds doubled during the third quarter.",
+        "The company front-loaded cloud capacity and implementation hires ahead of Q4.",
+        "A major currency hedge expired unexpectedly in August.",
+        "Enterprise renewals declined across Northern Europe."
+      ],
+      "correctOption": "The company front-loaded cloud capacity and implementation hires ahead of Q4.",
+      "explanation": "The speaker attributes the 80-basis-point margin dip to front-loaded cloud capacity and hiring 12 bilingual engineers."
+    },
+    {
+      "id": "t24-list-2",
+      "section": "listening",
+      "partLabel": "Executive Listening — Client Escalation Call",
+      "prompt": "What immediate remediation does the VP of Operations promise the client?",
+      "scriptOrPassage": "Mr. Lindqvist, I appreciate you escalating the customs hold directly to me. Our audit confirmed that our brokerage partner used an outdated tariff code on Tuesday's air-freight manifest. We have already filed an amended entry under priority clearance, and we are absorbing the expedited courier surcharge so your Oslo assembly line receives the sensors by seven a.m. tomorrow.",
+      "options": [
+        "Shipping the sensors via ocean freight next week",
+        "Replacing the Oslo brokerage office with an in-house legal team",
+        "Filing an amended customs entry and covering the expedited courier fee",
+        "Canceling Tuesday's order and issuing a credit memo next month"
+      ],
+      "correctOption": "Filing an amended customs entry and covering the expedited courier fee",
+      "explanation": "The VP states they filed an amended priority entry and are absorbing the expedited courier surcharge."
+    },
+    {
+      "id": "t24-list-3",
+      "section": "listening",
+      "partLabel": "Executive Listening — Vendor Negotiation",
+      "prompt": "Under what condition is the procurement director willing to sign a three-year contract?",
+      "scriptOrPassage": "Man: We're happy to move from an annual renewal to a three-year commitment for your analytics suite, which gives your team predictable revenue. Woman: That works well on our side. Man: However, we need a contractual cap limiting annual price escalations to three percent, plus a no-penalty exit clause if platform uptime falls below 99.9 percent for two consecutive quarters.",
+      "options": [
+        "If billing is shifted from quarterly invoices to monthly credit card payments",
+        "If the vendor builds three custom integrations before Monday",
+        "If the vendor removes all onboarding and training fees",
+        "If the contract caps annual price increases at 3% and includes an uptime exit clause"
+      ],
+      "correctOption": "If the contract caps annual price increases at 3% and includes an uptime exit clause",
+      "explanation": "He specifies a 3% cap on annual price escalations and a no-penalty exit clause tied to 99.9% uptime."
+    },
+    {
+      "id": "t24-list-4",
+      "section": "listening",
+      "partLabel": "Executive Listening — Cross-Border Operations",
+      "prompt": "What change is being introduced to coordinate the Tokyo and London engineering teams?",
+      "scriptOrPassage": "As our Tokyo and London hubs scale past eighty engineers each, waiting twenty-four hours for code-review sign-offs has slowed release velocity. Starting next sprint, we're introducing a two-hour overlap window on Tuesdays and Thursdays for live architecture decisions, paired with written asynchronous decision logs so neither time zone wakes up blocked.",
+      "options": [
+        "Relocating half of the London engineers to Tokyo",
+        "Requiring both offices to work identical midnight shifts",
+        "Eliminating code reviews for minor feature updates",
+        "Adding two weekly overlap windows and written async decision logs"
+      ],
+      "correctOption": "Adding two weekly overlap windows and written async decision logs",
+      "explanation": "The speaker announces a two-hour overlap window on Tuesdays/Thursdays plus written asynchronous decision logs."
+    },
+    {
+      "id": "t24-list-5",
+      "section": "listening",
+      "partLabel": "Executive Listening — M&A Integration Update",
+      "prompt": "What is the top priority during the first sixty days after the acquisition closes?",
+      "scriptOrPassage": "Welcome to the integration steering committee. Before we touch brand logos or ERP consolidation, our single non-negotiable priority for Days 1 through 60 is customer retention: every top-fifty account from the acquired firm must have a joint executive check-in and zero disruption to their existing billing or support SLAs.",
+      "options": [
+        "Closing redundant regional sales offices before quarter-end",
+        "Merging both companies' payroll systems immediately",
+        "Retaining top-fifty accounts with joint executive check-ins and zero SLA disruption",
+        "Rebranding all legacy product packaging within thirty days"
+      ],
+      "correctOption": "Retaining top-fifty accounts with joint executive check-ins and zero SLA disruption",
+      "explanation": "Customer retention—joint executive check-ins and zero billing/SLA disruption for top-50 accounts—is the top 60-day priority."
+    },
+    {
+      "id": "t24-list-6",
+      "section": "listening",
+      "partLabel": "Executive Listening — Compliance & Risk Briefing",
+      "prompt": "Why does the Chief Compliance Officer recommend delaying the regional launch by three weeks?",
+      "scriptOrPassage": "The product team is eager to go live in Germany on June first, and our core features are ready. That said, our external privacy counsel flagged that our consent-logging export doesn't yet support automated deletion receipts required under local data rules. Taking three extra weeks now avoids regulatory fines and preserves enterprise trust.",
+      "options": [
+        "Local marketing assets have not been translated into German yet.",
+        "The consent-logging export still needs automated deletion receipts for local compliance.",
+        "Enterprise buyers asked for lower introductory pricing.",
+        "The European cloud region is undergoing scheduled hardware replacement."
+      ],
+      "correctOption": "The consent-logging export still needs automated deletion receipts for local compliance.",
+      "explanation": "External privacy counsel flagged the missing automated deletion receipts required under local data rules."
+    },
+    {
+      "id": "t24-list-7",
+      "section": "listening",
+      "partLabel": "Executive Listening — Investor Q&A",
+      "prompt": "How does the CFO plan to allocate the company's excess free cash flow this year?",
+      "scriptOrPassage": "Analyst: With $42 million in free cash flow on the balance sheet, are you considering a special dividend? CFO: Not in the near term. Our board authorized earmarking sixty percent of excess cash toward bolt-on acquisitions in industrial automation, while keeping the remaining forty percent as a liquidity buffer against raw-material volatility.",
+      "options": [
+        "Funding bolt-on industrial automation acquisitions and holding a liquidity buffer",
+        "Opening twenty flagship retail stores across North America",
+        "Repaying long-term real estate mortgages ahead of schedule",
+        "Distributing all excess cash as a special shareholder dividend"
+      ],
+      "correctOption": "Funding bolt-on industrial automation acquisitions and holding a liquidity buffer",
+      "explanation": "60% is earmarked for bolt-on acquisitions in industrial automation and 40% as a liquidity buffer."
+    },
+    {
+      "id": "t24-list-8",
+      "section": "listening",
+      "partLabel": "Executive Listening — Supply Chain Risk Review",
+      "prompt": "What mitigation strategy did Operations adopt for specialty aluminum enclosures?",
+      "scriptOrPassage": "Last winter's port congestion exposed our over-reliance on a single foundry in Busan for specialty aluminum enclosures. Over the past two quarters, we qualified a secondary supplier in Guadalajara and increased regional safety stock from three weeks to six weeks, cutting single-point failure risk significantly.",
+      "options": [
+        "Switching all enclosures from aluminum to molded plastic",
+        "Suspending sales of aluminum-housed products during winter",
+        "Purchasing cargo vessels to operate private shipping lanes",
+        "Qualifying a secondary supplier in Guadalajara and doubling safety stock"
+      ],
+      "correctOption": "Qualifying a secondary supplier in Guadalajara and doubling safety stock",
+      "explanation": "Operations qualified a secondary supplier in Guadalajara and raised safety stock from three to six weeks."
+    },
+    {
+      "id": "t24-list-9",
+      "section": "listening",
+      "partLabel": "Executive Listening — Leadership Offsite",
+      "prompt": "What key weakness did the annual employee engagement survey highlight?",
+      "scriptOrPassage": "Overall engagement held steady at 81 percent, and employees gave high marks for team psychological safety and hybrid flexibility. Where we scored lowest—down nine points from last year—was clarity around cross-departmental decision ownership, with mid-level managers unsure who holds final sign-off on shared initiatives.",
+      "options": [
+        "Insufficient workspace in the headquarters cafeteria",
+        "Lack of clarity over cross-departmental decision ownership",
+        "Dissatisfaction with the hybrid work schedule",
+        "Low confidence in the company's financial stability"
+      ],
+      "correctOption": "Lack of clarity over cross-departmental decision ownership",
+      "explanation": "The lowest-scoring area (down 9 points) was clarity around cross-departmental decision ownership."
+    },
+    {
+      "id": "t24-list-10",
+      "section": "listening",
+      "partLabel": "Executive Listening — Partnership Call",
+      "prompt": "What next step do the two executives agree upon before drafting the final MOU?",
+      "scriptOrPassage": "Woman: Our technical teams agree the API integration is straightforward. Before legal drafts the final Memorandum of Understanding, should we run a four-week co-selling pilot with five mutual customers? Man: That's smart—proving conversion rates on five real accounts will make board sign-off effortless next month.",
+      "options": [
+        "Running a four-week co-selling pilot with five mutual customers",
+        "Issuing a joint press release before technical testing begins",
+        "Hiring an external consulting firm to audit both APIs",
+        "Signing a five-year exclusive distribution contract immediately"
+      ],
+      "correctOption": "Running a four-week co-selling pilot with five mutual customers",
+      "explanation": "Both executives agree to run a four-week co-selling pilot with five mutual customers before finalizing the MOU."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t24-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Grammar — Diplomatic Hedging",
+      "prompt": "Which phrasing most diplomatically pushes back on an unrealistic delivery timeline during a client executive call?",
+      "options": [
+        "That deadline is impossible, and your team didn't think it through.",
+        "We can't do that, so you'll need to find another vendor.",
+        "To deliver the quality your launch requires without introducing security risk, we recommend a phased rollout starting two weeks later.",
+        "Maybe we can try, though it will probably break in production."
+      ],
+      "correctOption": "To deliver the quality your launch requires without introducing security risk, we recommend a phased rollout starting two weeks later.",
+      "explanation": "Framing the constraint around the client's quality/risk goals and offering a concrete alternative is hallmark executive communication."
+    },
+    {
+      "id": "t24-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Vocabulary — Financial Performance",
+      "prompt": "Strong subscription renewals more than _____ the seasonal slowdown in one-time hardware installations.",
+      "options": [
+        "outdate",
+        "offload",
+        "overhear",
+        "offset"
+      ],
+      "correctOption": "offset",
+      "explanation": "'Offset' means to counterbalance or compensate for a decline in another area."
+    },
+    {
+      "id": "t24-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Grammar — Inversion for Emphasis",
+      "prompt": "Not only _____ unit logistics costs by fourteen percent, but the regional hub also cut delivery lead times in half.",
+      "options": [
+        "did the team reduce",
+        "reduced the team",
+        "the team reduced",
+        "has reduced the team"
+      ],
+      "correctOption": "did the team reduce",
+      "explanation": "When a sentence begins with 'Not only', subject-auxiliary inversion ('did the team reduce') is required."
+    },
+    {
+      "id": "t24-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Vocabulary — Governance & Risk",
+      "prompt": "The audit committee insisted on stricter _____ to ensure no single executive can approve disbursements above $250,000 unilaterally.",
+      "options": [
+        "overdraft",
+        "oversight",
+        "overture",
+        "overlook"
+      ],
+      "correctOption": "oversight",
+      "explanation": "'Oversight' refers to formal supervision and governance controls."
+    },
+    {
+      "id": "t24-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Grammar — Mixed Conditionals",
+      "prompt": "Had the procurement team locked in fixed freight rates last autumn, our Q1 gross margin _____ two percentage points higher today.",
+      "options": [
+        "will be",
+        "has been",
+        "would be",
+        "was"
+      ],
+      "correctOption": "would be",
+      "explanation": "A past counterfactual condition ('Had the team locked in...') with a present result ('today') uses 'would + base verb'."
+    },
+    {
+      "id": "t24-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Vocabulary — Negotiations",
+      "prompt": "Both parties reached a mutually beneficial _____ by pairing volume discounts with a guaranteed 24-month commitment.",
+      "options": [
+        "complication",
+        "complaint",
+        "compliment",
+        "compromise"
+      ],
+      "correctOption": "compromise",
+      "explanation": "'Mutually beneficial compromise' is a standard negotiation collocation."
+    },
+    {
+      "id": "t24-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Grammar — Prepositional Phrases",
+      "prompt": "_____ the recent tariff adjustments, Finance is revising landed-cost models for all imported sub-assemblies.",
+      "options": [
+        "In light of",
+        "By means",
+        "Regardless",
+        "In spite"
+      ],
+      "correctOption": "In light of",
+      "explanation": "'In light of' means 'taking into consideration' and is followed directly by a noun phrase."
+    },
+    {
+      "id": "t24-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Vocabulary — Strategic Alignment",
+      "prompt": "Before committing capital to the Southeast Asia expansion, the CEO requested a clear _____ showing payback within thirty months.",
+      "options": [
+        "business casual",
+        "business case",
+        "business card",
+        "business hour"
+      ],
+      "correctOption": "business case",
+      "explanation": "A 'business case' is the formal justification evaluating costs, returns, and risks of an investment."
+    },
+    {
+      "id": "t24-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Grammar — Formal Relative Clauses",
+      "prompt": "The revised SLA defines three escalation tiers, the highest _____ requires direct notification to both Chief Technology Officers within one hour.",
+      "options": [
+        "of that",
+        "of whom",
+        "of which",
+        "of them"
+      ],
+      "correctOption": "of which",
+      "explanation": "A non-defining quantifier relative clause referring to things ('three escalation tiers') uses 'the highest of which'."
+    },
+    {
+      "id": "t24-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Vocabulary — Crisis Communication",
+      "prompt": "During a service outage, what is the strongest opening statement for an executive status briefing to enterprise clients?",
+      "options": [
+        "We're still guessing what happened, so stop emailing support for now.",
+        "I want to acknowledge the disruption to your operations, share what our engineers have isolated so far, and confirm our next update at 2:00 p.m. UTC.",
+        "Most of our other customers weren't affected, so it's a minor issue.",
+        "Honestly, our cloud vendor caused this, so it isn't our fault."
+      ],
+      "correctOption": "I want to acknowledge the disruption to your operations, share what our engineers have isolated so far, and confirm our next update at 2:00 p.m. UTC.",
+      "explanation": "Effective crisis communication leads with ownership, transparent facts, and a clear cadence for the next update."
+    },
+    {
+      "id": "t24-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Grammar — Nominalization",
+      "prompt": "The board commended Operations for the seamless _____ of the newly acquired distribution centers ahead of schedule.",
+      "options": [
+        "integration",
+        "integrate",
+        "integrating",
+        "integrated"
+      ],
+      "correctOption": "integration",
+      "explanation": "After 'the seamless' and before 'of', the noun 'integration' is required."
+    },
+    {
+      "id": "t24-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Executive Vocabulary — Decision Framing",
+      "prompt": "Rather than delaying the entire release, the steering committee opted for a _____ approach that validates core workflows in one pilot region first.",
+      "options": [
+        "frayed",
+        "phrased",
+        "phased",
+        "faded"
+      ],
+      "correctOption": "phased",
+      "explanation": "A 'phased approach' rolls out an initiative in controlled stages to manage execution risk."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t24-spk-1",
+      "partLabel": "Client Escalation 1: Enterprise Outage Recovery",
+      "prompt": "You are the VP of Customer Success at a B2B logistics software firm. A flagship retail client experienced a 4-hour order-sync outage during a peak promotion, delaying 1,200 shipments. Deliver a 60-second spoken executive apology and recovery plan on a live escalation call.",
+      "bulletPoints": [
+        "Acknowledge the operational impact without deflecting blame",
+        "State the verified root cause (a misconfigured API rate limit) and confirm service is restored",
+        "Offer concrete remediation (dedicated support engineer + SLA service credit) and a written post-mortem within 24 hours"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t24-spk-2",
+      "partLabel": "Client Escalation 2: Defective Hardware Batch",
+      "prompt": "You are the Director of Quality Assurance for a medical-device supplier. A hospital network discovered faulty battery latches on 15 out of 200 portable monitors just delivered. Speak to their Procurement VP to contain the escalation and protect the partnership.",
+      "bulletPoints": [
+        "Prioritize patient safety and confirm immediate quarantine instructions",
+        "Commit to air-freighting 200 inspected replacement units within 48 hours at zero cost",
+        "Outline the factory quality-gate fix preventing recurrence"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t24-spk-3",
+      "partLabel": "Client Escalation 3: Scope Creep & Timeline Pushback",
+      "prompt": "You are an Engagement Director at a consulting firm. Three weeks before go-live, your client's executive sponsor demands two unbudgeted ERP integrations without moving the launch date. Deliver a diplomatic spoken response protecting delivery quality and scope governance.",
+      "bulletPoints": [
+        "Validate the business value of the two requested integrations",
+        "Explain clearly why squeezing them into Phase 1 threatens testing stability",
+        "Propose launching core features on time and delivering both integrations in a fast-follow Phase 2 sprint"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t24-spk-4",
+      "partLabel": "Quarterly Review 1: Q3 Regional Revenue Miss & Turnaround",
+      "prompt": "You are the APAC General Manager presenting to the executive committee. Q3 revenue closed at $14.2M against a $15.5M target due to two delayed enterprise contracts in Australia, while net retention remained strong at 112%. Deliver a concise quarterly briefing.",
+      "bulletPoints": [
+        "Lead with the headline numbers transparently (no burying the miss)",
+        "Distinguish timing slippage from underlying demand health (112% net retention)",
+        "State two concrete actions to close the slipped deals in early Q4"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t24-spk-5",
+      "partLabel": "Quarterly Review 2: Product Launch Post-Quarter Readout",
+      "prompt": "You are the Head of Product delivering a Q2 business review. Your new automated compliance module achieved 180% of adoption targets among mid-market accounts, but enterprise onboarding took 5 weeks instead of the 2-week goal. Present the readout and next-quarter priorities.",
+      "bulletPoints": [
+        "Highlight the strong mid-market traction and customer feedback",
+        "Diagnose the enterprise onboarding bottleneck (custom SSO and legal review)",
+        "Commit to two measurable Q3 targets (pre-built SSO templates and a 2.5-week onboarding cap)"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t24-spk-6",
+      "partLabel": "Quarterly Review 3: Cost Optimization Without Layoffs",
+      "prompt": "You are the Chief Operating Officer addressing department heads at a quarterly planning review. Leadership needs to reduce non-headcount operating expenses by 12% over the next two quarters to fund R&D expansion. Communicate the plan clearly and constructively.",
+      "bulletPoints": [
+        "Frame the strategic purpose (reinvesting savings into core R&D growth)",
+        "Identify three specific savings levers (SaaS license consolidation, travel policy, vendor renegotiation)",
+        "Set clear department milestones and a 30-day review cadence"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t24-spk-7",
+      "partLabel": "Vendor Negotiation 1: Software Renewal Price Increase",
+      "prompt": "You are the Head of Procurement negotiating with your primary CRM vendor, who just proposed a 19% renewal price hike. Your company values the platform but has benchmarked two credible alternatives. Deliver your opening counter-proposal.",
+      "bulletPoints": [
+        "Affirm the strength of the existing multi-year relationship",
+        "State why a 19% hike exceeds market benchmarks and budget ceilings",
+        "Propose a 2-year renewal with a 4% annual cap in exchange for expanding seat count by 15%"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t24-spk-8",
+      "partLabel": "Vendor Negotiation 2: Freight Carrier SLA & Penalties",
+      "prompt": "You are the Supply Chain Director renegotiating terms with a regional freight carrier whose on-time delivery rate slipped from 97% to 91% last quarter. Deliver a firm, collaborative spoken negotiation statement.",
+      "bulletPoints": [
+        "Cite the exact performance gap (91% vs. the 97% target) and its cost to your customers",
+        "Request a formal 60-day corrective action plan with weekly KPI tracking",
+        "Propose tiered rebate credits if on-time performance stays below 95%, while offering volume growth if targets are restored"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t24-spk-9",
+      "partLabel": "Vendor Negotiation 3: Raw-Material Payment Terms",
+      "prompt": "You are the Finance Director speaking with a strategic packaging supplier. To improve working capital ahead of peak season, you want to move payment terms from Net 30 to Net 60 without damaging supplier cash flow. Present your proposal.",
+      "bulletPoints": [
+        "Explain the seasonal working-capital context openly",
+        "Propose Net 60 as the standard term paired with a 1.5% early-payment discount option at Net 15",
+        "Highlight how your guaranteed Q4 volume forecast gives the supplier production certainty"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t24-spk-10",
+      "partLabel": "Cross-Border Briefing 1: Market Entry Alignment (Singapore to Germany)",
+      "prompt": "You are the VP of International Expansion briefing regional leads in Singapore and Frankfurt ahead of entering the German market. Summarize the localization, compliance, and hiring priorities needed for a successful Q4 launch.",
+      "bulletPoints": [
+        "Clarify decision-making ownership between headquarters in Singapore and the local Frankfurt team",
+        "Highlight two non-negotiable local requirements (GDPR data residency and German-language support)",
+        "Outline the 90-day milestone checkpoint before full commercial scaling"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t24-spk-11",
+      "partLabel": "Cross-Border Briefing 2: Follow-the-Sun Support Handoff",
+      "prompt": "You are the Global Director of Technical Support launching a 24/7 follow-the-sun model across Manila, Dublin, and Austin. Brief the three regional site leads on how to eliminate ticket-handoff friction across time zones.",
+      "bulletPoints": [
+        "Define the standardized handoff summary required 30 minutes before shift change",
+        "Establish clear severity-1 escalation rules so urgent issues never wait for the next region",
+        "Encourage cultural sensitivity and shared KPIs across all three hubs"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t24-spk-12",
+      "partLabel": "Cross-Border Briefing 3: Post-Merger Cultural Integration",
+      "prompt": "You are the Chief People Officer briefing managers after your US-headquartered firm acquired a family-founded engineering company in Osaka. Address concerns about autonomy, communication styles, and career progression.",
+      "bulletPoints": [
+        "Acknowledge and respect the Osaka team's engineering heritage and existing leadership",
+        "Set clear norms for bilingual meeting summaries and asynchronous input so non-native speakers have equal voice",
+        "Announce a joint leadership exchange program to build trust across both offices"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 75
+    }
+  ],
+  "writingPrompts": []
+}

@@ -1,0 +1,199 @@
+{
+  "stageId": 90,
+  "stageNumber": 90,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Explaining Why You Were Late",
+  "focusTag": "past_continuous_when",
+  "grammarFocus": "Combining past simple & past continuous",
+  "vocabTheme": "Traffic, missed train, alarm",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Combining past simple & past continuous",
+    "grammarSummary": "When explaining a delay politely, apologize first, use past continuous (was/were + -ing) for what you were doing, and past simple for what went wrong.",
+    "grammarFormula": "Subject + was/were + verb-ing + when + subject + past simple",
+    "grammarExamples": [
+      "I was running to platform two when the doors closed.",
+      "My taxi was crossing the bridge when traffic stopped completely.",
+      "I was packing my laptop when I realized my keys were missing."
+    ],
+    "indonesianNote": "Saat menjelaskan alasan terlambat di kantor atau pertemuan, mulai dengan permintaan maaf singkat (\"I'm really sorry I'm late\"), lalu jelaskan kronologi dengan past continuous + past simple tanpa bertele-tele.",
+    "vocab": [
+      {
+        "word": "traffic jam",
+        "pos": "noun",
+        "ipa": "/ˈtræfɪk dʒæm/",
+        "meaningEn": "A long line of vehicles moving very slowly",
+        "glossId": "kemacetan lalu lintas",
+        "example": "We got stuck in a heavy traffic jam near the toll gate."
+      },
+      {
+        "word": "alarm",
+        "pos": "noun",
+        "ipa": "/əˈlɑːrm/",
+        "meaningEn": "A clock or phone sound that wakes you up",
+        "glossId": "jam weker",
+        "example": "My phone alarm didn't ring because the battery died."
+      },
+      {
+        "word": "platform",
+        "pos": "noun",
+        "ipa": "/ˈplætfɔːrm/",
+        "meaningEn": "The raised walkway beside a train track",
+        "glossId": "peron",
+        "example": "I was sprinting onto the platform when the train pulled away."
+      },
+      {
+        "word": "detour",
+        "pos": "noun",
+        "ipa": "/ˈdiːtʊər/",
+        "meaningEn": "A longer route taken when the main road is closed",
+        "glossId": "jalan memutar",
+        "example": "The bus took a detour because of road repairs."
+      },
+      {
+        "word": "apologize",
+        "pos": "verb",
+        "ipa": "/əˈpɑːlədʒaɪz/",
+        "meaningEn": "To say you are sorry for a mistake or delay",
+        "glossId": "meminta maaf",
+        "example": "I want to apologize for keeping everyone waiting."
+      },
+      {
+        "word": "stuck",
+        "pos": "adjective",
+        "ipa": "/stʌk/",
+        "meaningEn": "Unable to move forward or leave a spot",
+        "glossId": "terjebak",
+        "example": "Our shuttle was stuck behind a broken truck for twenty minutes."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s90-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You arrive fifteen minutes late to a morning team sync in a small meeting room. Your manager looks up as you walk in.",
+      "npcLine": "Morning! Glad you made it—everything okay out there?",
+      "prompt": "Apologize politely and explain what happened on your way.",
+      "targetSentence": "I'm really sorry I'm late—I was walking to the station when it started pouring.",
+      "options": [
+        "Sorry, I walked to the station when it was pouring rain.",
+        "I were walking to the station when it start pouring.",
+        "I'm really sorry I'm late—I was walking to the station when it started pouring.",
+        "I'm late, so let's not talk about the station."
+      ],
+      "correctOption": "I'm really sorry I'm late—I was walking to the station when it started pouring.",
+      "explanation": "Apologize clearly, then combine past continuous (was walking) with past simple (started)."
+    },
+    {
+      "id": "s90-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your manager nods sympathetically and asks if you caught the commuter train.",
+      "npcLine": "Oh no, that storm was wild! Did you miss the eight-fifteen train?",
+      "prompt": "Explain how you barely missed the train at the platform.",
+      "targetSentence": "Yes, I was hurrying onto the platform when the train doors closed.",
+      "options": [
+        "Yes, I hurried onto the platform when the doors closing.",
+        "Yes, I was hurrying onto the platform when the train doors closed.",
+        "Yes, I were hurry onto the platform when the doors closed.",
+        "No, I was hurrying onto the platform and caught it easily."
+      ],
+      "correctOption": "Yes, I was hurrying onto the platform when the train doors closed.",
+      "explanation": "\"Was hurrying\" describes your motion; \"closed\" is the sudden interruption."
+    },
+    {
+      "id": "s90-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A coworker asks why you didn't take a rideshare instead.",
+      "npcLine": "Why didn't you grab a taxi from your neighborhood?",
+      "prompt": "Explain that you tried, but roadwork caused a traffic jam.",
+      "targetSentence": "I tried, but the driver was taking a detour when we hit a traffic jam.",
+      "options": [
+        "I tried, but the driver were taking a detour when we hitting traffic.",
+        "The driver took a detour while we are stuck yesterday.",
+        "I didn't tried because the traffic jam was easy.",
+        "I tried, but the driver was taking a detour when we hit a traffic jam."
+      ],
+      "correctOption": "I tried, but the driver was taking a detour when we hit a traffic jam.",
+      "explanation": "Use \"was taking\" for the ongoing detour and \"hit\" for the sudden traffic jam."
+    },
+    {
+      "id": "s90-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your manager mentions they sent a quick message ten minutes ago.",
+      "npcLine": "I sent you a message on chat—did you see it?",
+      "prompt": "Explain that your phone lost signal while you were riding the tunnel.",
+      "targetSentence": "I was passing through the underground tunnel when your message arrived.",
+      "options": [
+        "I was passing through the underground tunnel when your message arrived.",
+        "I was pass through the underground tunnel when you message.",
+        "I am passing through the tunnel when your message arrived.",
+        "I passed through the underground tunnel when your message arriving."
+      ],
+      "correctOption": "I was passing through the underground tunnel when your message arrived.",
+      "explanation": "Past continuous (was passing) + when + past simple (arrived) clearly explains why you missed it."
+    },
+    {
+      "id": "s90-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The team is ready to move on to your project update.",
+      "npcLine": "No problem at all—are you ready to share your weekly numbers now?",
+      "prompt": "Confirm politely and reassure them you prepared everything earlier.",
+      "targetSentence": "Yes, I finished the slides last night, so I'm ready to jump right in.",
+      "options": [
+        "Yes, I finished the slides last night, so I'm ready to jump right in.",
+        "I am finishing the slides last night before bed.",
+        "Yes, I was finish the slides last night, ready now.",
+        "No, I didn't finished the slides because of my alarm."
+      ],
+      "correctOption": "Yes, I finished the slides last night, so I'm ready to jump right in.",
+      "explanation": "Past simple \"finished\" pairs with \"last night\" to show preparation."
+    },
+    {
+      "id": "s90-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your polite promise aloud as the meeting wraps up.",
+      "targetSentence": "Thanks for waiting—I'm setting an earlier alarm tomorrow morning.",
+      "phoneticTip": "Stress \"waiting\", \"earlier\", and \"alarm\" with a warm, steady tone.",
+      "explanation": "Ending with a clear next step leaves a professional impression."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s90-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 89,
+      "prompt": "[Review from Stage 89] Complete: \"We ___ dinner when the power went out.\"",
+      "targetSentence": "We were eating dinner when the power went out.",
+      "options": [
+        "ate",
+        "are eating",
+        "was eating",
+        "were eating"
+      ],
+      "correctOption": "were eating",
+      "explanation": "Reviews plural past continuous \"were eating\" from Stage 89."
+    },
+    {
+      "id": "s90-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 87,
+      "prompt": "[Review from Stage 87] Choose the sentence with correct past verbs.",
+      "flawedSentence": "First we checked in, then we eat noodles near the pier.",
+      "targetSentence": "First we checked in, then we ate noodles near the pier.",
+      "options": [
+        "First we checking in, then we ate noodles near the pier.",
+        "First we checked in, then we ate noodles near the pier.",
+        "First we check in, then we ate noodles near the pier.",
+        "First we checked in, then we eat noodles near the pier."
+      ],
+      "correctOption": "First we checked in, then we ate noodles near the pier.",
+      "explanation": "Reviews consistent past simple verbs in sequencing from Stage 87."
+    }
+  ],
+  "contentStatus": "authored"
+}

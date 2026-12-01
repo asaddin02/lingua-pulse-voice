@@ -1,0 +1,317 @@
+{
+  "stageId": 341,
+  "stageNumber": 341,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Presenting Quarterly Financial Performance",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Precision modifiers (marginally, substantially)",
+  "vocabTheme": "EBITDA, burn rate, runway, gross margin",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Precision modifiers (marginally, substantially)",
+    "grammarSummary": "Pair calibrated degree adverbs like \"marginally\", \"substantially\", and \"markedly\" with C1 inversion and conditionals so investors hear exact financial proportion rather than vague adjectives.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only did gross margin expand substantially, but monthly burn rate also fell by eighteen percent.",
+      "Provided that collections remain steady, our cash runway extends past twenty-six months.",
+      "Had we not hedged cloud spend early, quarterly EBITDA would have dipped marginally."
+    ],
+    "indonesianNote": "Dalam paparan keuangan kuartalan, hindari kata umum seperti \"very good\" atau \"a bit bad\". Gunakan adverbia presisi seperti \"marginally\" (sedikit sekali), \"markedly\" (secara nyata), dan \"substantially\" (secara signifikan) dipadu struktur C1.",
+    "vocab": [
+      {
+        "word": "EBITDA",
+        "pos": "noun",
+        "ipa": "/iːˈbɪtdɑː/",
+        "meaningEn": "Operating profit before interest, taxes, depreciation, and amortization",
+        "glossId": "laba operasional sebelum bunga pajak dan penyusutan",
+        "example": "Quarterly EBITDA turned positive two quarters ahead of guidance."
+      },
+      {
+        "word": "burn rate",
+        "pos": "noun",
+        "ipa": "/bɜːrn reɪt/",
+        "meaningEn": "The monthly speed at which a company spends cash reserves",
+        "glossId": "laju pembakaran kas bulanan",
+        "example": "Renegotiating vendor contracts lowered our net burn rate substantially."
+      },
+      {
+        "word": "runway",
+        "pos": "noun",
+        "ipa": "/ˈrʌnweɪ/",
+        "meaningEn": "Months a company can operate before exhausting available cash",
+        "glossId": "masa ketahanan kas",
+        "example": "With disciplined hiring, our cash runway now exceeds thirty months."
+      },
+      {
+        "word": "gross margin",
+        "pos": "noun",
+        "ipa": "/ɡroʊs ˈmɑːrdʒɪn/",
+        "meaningEn": "Percentage of revenue retained after direct delivery costs",
+        "glossId": "margin laba kotor",
+        "example": "Automation lifted software gross margin to seventy-eight percent."
+      },
+      {
+        "word": "marginally",
+        "pos": "adverb",
+        "ipa": "/ˈmɑːrdʒɪnəli/",
+        "meaningEn": "By only a very small or slight amount",
+        "glossId": "secara tipis atau sedikit sekali",
+        "example": "Customer acquisition cost edged up marginally in the fourth quarter."
+      },
+      {
+        "word": "substantially",
+        "pos": "adverb",
+        "ipa": "/səbˈstænʃəli/",
+        "meaningEn": "To a large, meaningful, and commercially significant degree",
+        "glossId": "secara signifikan",
+        "example": "Operating leverage improved substantially after migrating legacy accounts."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s341-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight two financial wins using negative inversion.",
+      "targetSentence": "Not only did gross margin rise substantially, burn rate also shrank.",
+      "wordTiles": [
+        "not",
+        "only",
+        "did",
+        "gross",
+        "margin",
+        "rise",
+        "substantially",
+        "burn",
+        "rate",
+        "also",
+        "shrank",
+        "rose",
+        "have"
+      ],
+      "hint": "Pair \"Not only did\" with base verb \"rise\".",
+      "explanation": "Negative inversion spotlights dual improvements in margin and cash discipline."
+    },
+    {
+      "id": "s341-ex02",
+      "type": "word_bank",
+      "prompt": "Build a conditional runway projection for the board.",
+      "targetSentence": "Provided that churn stays flat, our runway extends substantially.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "churn",
+        "stays",
+        "flat",
+        "our",
+        "runway",
+        "extends",
+        "substantially",
+        "stayed",
+        "extended"
+      ],
+      "hint": "Lead with \"Provided that\" followed by present simple \"stays\".",
+      "explanation": "\"Provided that\" ties runway projections to explicit operating assumptions."
+    },
+    {
+      "id": "s341-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a counterfactual EBITDA impact.",
+      "targetSentence": "Had we delayed infrastructure cuts, EBITDA would have slipped marginally.",
+      "wordTiles": [
+        "had",
+        "we",
+        "delayed",
+        "infrastructure",
+        "cuts",
+        "ebitda",
+        "would",
+        "have",
+        "slipped",
+        "marginally",
+        "did",
+        "will"
+      ],
+      "hint": "Start with \"Had we delayed\" for a third conditional inversion.",
+      "explanation": "Inverted conditionals let CFOs quantify the value of timely cost action."
+    },
+    {
+      "id": "s341-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the earnings statement: \"Rarely ___ quarterly EBITDA improved so substantially during a seasonal trough.\"",
+      "targetSentence": "Rarely has quarterly EBITDA improved so substantially during a seasonal trough.",
+      "options": [
+        "was",
+        "has",
+        "did",
+        "is"
+      ],
+      "correctOption": "has",
+      "explanation": "Present perfect \"improved\" requires auxiliary \"has\" after fronted \"Rarely\"."
+    },
+    {
+      "id": "s341-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the treasury directive: \"It is imperative that treasury ___ net burn rate below four hundred thousand monthly.\"",
+      "targetSentence": "It is imperative that treasury keep net burn rate below four hundred thousand monthly.",
+      "options": [
+        "keep",
+        "keeping",
+        "keeps",
+        "kept"
+      ],
+      "correctOption": "keep",
+      "explanation": "Mandative subjunctive uses the bare infinitive \"keep\" after \"imperative that\"."
+    },
+    {
+      "id": "s341-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that corrects the financial inversion grammar.",
+      "flawedSentence": "Seldom our gross margin fluctuates more than marginally between quarters.",
+      "targetSentence": "Seldom does our gross margin fluctuate more than marginally between quarters.",
+      "options": [
+        "Seldom does our gross margin fluctuates more than marginally between quarters.",
+        "Seldom is our gross margin fluctuate more than marginally between quarters.",
+        "Seldom does our gross margin fluctuate more than marginally between quarters.",
+        "Seldom do our gross margin fluctuate more than marginally between quarters."
+      ],
+      "correctOption": "Seldom does our gross margin fluctuate more than marginally between quarters.",
+      "explanation": "Fronted \"Seldom\" demands auxiliary \"does\" plus base verb \"fluctuate\"."
+    },
+    {
+      "id": "s341-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this CFO guidance line.",
+      "targetSentence": "Were revenue to soften marginally, our extended runway would still protect core hiring.",
+      "hint": "Notice the inverted conditional \"Were revenue to soften\".",
+      "explanation": "\"Were + subject + to + verb\" demonstrates calm resilience to downside scenarios."
+    },
+    {
+      "id": "s341-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this earnings highlight with crisp executive precision.",
+      "targetSentence": "Little did analysts expect gross margin to climb substantially amid rising cloud tariffs.",
+      "phoneticTip": "Stress \"Little\", \"substantially\", and keep \"tariffs\" crisp.",
+      "explanation": "Precision modifiers clarify magnitude without sounding boastful."
+    },
+    {
+      "id": "s341-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bukan hanya laju pembakaran kas turun signifikan, melainkan margin laba kotor juga meningkat tipis.",
+      "prompt": "Translate into C1 financial English: \"Bukan hanya laju pembakaran kas turun signifikan, melainkan margin laba kotor juga meningkat tipis.\"",
+      "targetSentence": "Not only did our burn rate fall substantially, but gross margin also rose marginally.",
+      "options": [
+        "Provided that burn rate rises marginally, gross margin will collapse.",
+        "Not only our burn rate fell marginally, and gross margin dropped substantially.",
+        "Rarely did our burn rate rise substantially while gross margin vanished.",
+        "Not only did our burn rate fall substantially, but gross margin also rose marginally."
+      ],
+      "correctOption": "Not only did our burn rate fall substantially, but gross margin also rose marginally.",
+      "explanation": "\"Turun signifikan\" = \"fall substantially\"; \"meningkat tipis\" = \"rose marginally\"."
+    },
+    {
+      "id": "s341-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Provided that receivables clear on schedule, our cash runway remains substantially ahead of plan.\"",
+      "targetSentence": "Asalkan piutang cair sesuai jadwal, masa ketahanan kas kita tetap jauh melampaui rencana.",
+      "options": [
+        "Meskipun piutang tertunda lama, masa ketahanan kas kita tetap habis bulan depan.",
+        "Asalkan piutang cair sesuai jadwal, masa ketahanan kas kita tetap jauh melampaui rencana.",
+        "Karena piutang sudah dibatalkan, rencana kas kita tidak lagi relevan.",
+        "Seandainya piutang berkurang sedikit, kita akan menutup seluruh operasional."
+      ],
+      "correctOption": "Asalkan piutang cair sesuai jadwal, masa ketahanan kas kita tetap jauh melampaui rencana.",
+      "explanation": "\"Provided that\" translates naturally to \"Asalkan\" in formal Indonesian financial briefings."
+    },
+    {
+      "id": "s341-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each quarterly finance term with its accurate Indonesian gloss.",
+      "targetSentence": "Matched four quarterly finance terms with Indonesian meanings.",
+      "pairs": [
+        {
+          "left": "burn rate",
+          "right": "laju pembakaran kas bulanan"
+        },
+        {
+          "left": "runway",
+          "right": "masa ketahanan kas"
+        },
+        {
+          "left": "gross margin",
+          "right": "margin laba kotor"
+        },
+        {
+          "left": "marginally",
+          "right": "secara tipis atau sedikit sekali"
+        }
+      ],
+      "explanation": "Accurate finance terminology prevents misinterpretation in investor Q&A."
+    },
+    {
+      "id": "s341-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this quarterly earnings Q&A exchange in logical order.",
+      "targetSentence": "Analyst: Did foreign exchange swings hurt your quarterly EBITDA? CFO: Only marginally—not only did gross margin improve substantially, our burn rate also fell. Analyst: That explains why your projected runway looks so resilient heading into Q4.",
+      "dialogueLines": [
+        {
+          "speaker": "Analyst",
+          "text": "That explains why your projected runway looks so resilient heading into Q4."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Only marginally—not only did gross margin improve substantially, our burn rate also fell."
+        },
+        {
+          "speaker": "Analyst",
+          "text": "Did foreign exchange swings hurt your quarterly EBITDA?"
+        }
+      ],
+      "correctOrder": [
+        "Analyst: Did foreign exchange swings hurt your quarterly EBITDA?",
+        "CFO: Only marginally—not only did gross margin improve substantially, our burn rate also fell.",
+        "Analyst: That explains why your projected runway looks so resilient heading into Q4."
+      ],
+      "explanation": "Analyst question -> calibrated CFO answer with inversion -> analyst synthesis."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s341-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 276,
+      "prompt": "[Review from Stage 276] Complete the analytical distinction: \"Higher traffic correlates with sign-ups, yet it does not ___ causation.\"",
+      "targetSentence": "Higher traffic correlates with sign-ups, yet it does not prove causation.",
+      "options": [
+        "proving",
+        "proves",
+        "proved",
+        "prove"
+      ],
+      "correctOption": "prove",
+      "explanation": "Reviews Stage 276 objective data framing distinguishing correlation from causation."
+    },
+    {
+      "id": "s341-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 339,
+      "prompt": "[Review from Stage 339] Complete the inverted conditional: \"___ we to expand too fast, risk appetite thresholds would be breached.\"",
+      "targetSentence": "Were we to expand too fast, risk appetite thresholds would be breached.",
+      "options": [
+        "Were",
+        "Did",
+        "Was",
+        "Have"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews Stage 339 inverted conditional \"Were we to...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

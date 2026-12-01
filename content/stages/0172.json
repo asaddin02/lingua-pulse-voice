@@ -1,0 +1,321 @@
+{
+  "stageId": 172,
+  "stageNumber": 172,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Expressing Wishes & Regrets Simply",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "I wish + past simple / could",
+  "vocabTheme": "Skills, time, languages, habits",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Expressing Present Wishes with \"I wish + past simple / could\"",
+    "grammarSummary": "Use \"I wish + past simple\" (or \"could + base verb\") to say you want a present situation, skill, or habit to be different right now.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I wish I spoke French fluently; if I did, I would visit Montreal.",
+      "She wishes she had more free mornings so she could swim before work.",
+      "I wish I had practiced guitar earlier when I had fewer deadlines."
+    ],
+    "indonesianNote": "Setelah \"I wish\" untuk harapan masa kini, gunakan bentuk lampau (past simple atau \"could\"), bukan present simple: katakan \"I wish I had more time\" (bukan \"I wish I have more time\").",
+    "vocab": [
+      {
+        "word": "fluently",
+        "pos": "adverb",
+        "ipa": "/ˈfluːəntli/",
+        "meaningEn": "In a smooth, effortless, and confident spoken manner",
+        "glossId": "dengan lancar",
+        "example": "I wish I could speak Mandarin fluently during client visits."
+      },
+      {
+        "word": "regret",
+        "pos": "noun",
+        "ipa": "/rɪˈɡrɛt/",
+        "meaningEn": "A feeling of sadness about a missed chance or mistake",
+        "glossId": "penyesalan",
+        "example": "My only regret is quitting piano lessons right before high school."
+      },
+      {
+        "word": "procrastinate",
+        "pos": "verb",
+        "ipa": "/proʊˈkræstɪneɪt/",
+        "meaningEn": "To keep delaying tasks that need to be finished",
+        "glossId": "menunda-nunda",
+        "example": "I wish I didn't procrastinate whenever a big report is due."
+      },
+      {
+        "word": "consistent",
+        "pos": "adjective",
+        "ipa": "/kənˈsɪstənt/",
+        "meaningEn": "Acting in the same steady way over a long period",
+        "glossId": "konsisten",
+        "example": "If I were more consistent with reading, my vocabulary would grow faster."
+      },
+      {
+        "word": "patience",
+        "pos": "noun",
+        "ipa": "/ˈpeɪʃəns/",
+        "meaningEn": "The ability to stay calm while waiting or learning slowly",
+        "glossId": "kesabaran",
+        "example": "He wishes he had more patience when debugging tricky code."
+      },
+      {
+        "word": "bilingual",
+        "pos": "adjective",
+        "ipa": "/baɪˈlɪŋɡwəl/",
+        "meaningEn": "Able to speak and understand two languages comfortably",
+        "glossId": "dwibahasa",
+        "example": "Growing up bilingual would have made overseas travel much smoother."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s172-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to express a wish about language skills.",
+      "targetSentence": "I wish I spoke Japanese, because I would read novels easily.",
+      "wordTiles": [
+        "i",
+        "wish",
+        "i",
+        "spoke",
+        "japanese",
+        "because",
+        "i",
+        "would",
+        "read",
+        "novels",
+        "easily",
+        "speak",
+        "will"
+      ],
+      "hint": "Use past simple \"spoke\" after \"I wish I\".",
+      "explanation": "\"I wish + past simple\" expresses a wish about an unreal present ability."
+    },
+    {
+      "id": "s172-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence expressing a wish about daily time.",
+      "targetSentence": "I wish I had extra hours so I would cook dinner daily.",
+      "wordTiles": [
+        "i",
+        "wish",
+        "i",
+        "had",
+        "extra",
+        "hours",
+        "so",
+        "i",
+        "would",
+        "cook",
+        "dinner",
+        "daily",
+        "have",
+        "cooked"
+      ],
+      "hint": "Pair \"I wish I\" with past simple \"had\".",
+      "explanation": "Use \"had\" (not \"have\") after \"I wish\" to talk about lacking time now."
+    },
+    {
+      "id": "s172-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to share a simple past regret about studying.",
+      "targetSentence": "I wish I had practiced speaking earlier instead of memorizing lists.",
+      "wordTiles": [
+        "i",
+        "wish",
+        "i",
+        "had",
+        "practiced",
+        "speaking",
+        "earlier",
+        "instead",
+        "of",
+        "memorizing",
+        "lists",
+        "practice",
+        "have"
+      ],
+      "hint": "Use \"had practiced\" for a regret about the past.",
+      "explanation": "\"I wish + had + past participle\" expresses regret about something in the past."
+    },
+    {
+      "id": "s172-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the wish: \"I wish I ___ wake up early without hitting snooze; if I did, mornings would feel calmer.\"",
+      "targetSentence": "I wish I could wake up early without hitting snooze; if I did, mornings would feel calmer.",
+      "options": [
+        "can",
+        "could",
+        "may",
+        "will"
+      ],
+      "correctOption": "could",
+      "explanation": "Use \"could\" (the past form of \"can\") after \"I wish\" for present abilities."
+    },
+    {
+      "id": "s172-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the regret: \"He wishes he ___ saved his notes before the laptop crashed.\"",
+      "targetSentence": "He wishes he had saved his notes before the laptop crashed.",
+      "options": [
+        "had",
+        "did",
+        "will",
+        "has"
+      ],
+      "correctOption": "had",
+      "explanation": "Use \"had + past participle\" (\"had saved\") for regrets about past actions."
+    },
+    {
+      "id": "s172-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the verb tense after \"I wish\".",
+      "flawedSentence": "I wish I am more patient when traffic gets heavy, because I would feel calmer.",
+      "targetSentence": "I wish I were more patient when traffic gets heavy, because I would feel calmer.",
+      "options": [
+        "I wish I being more patient when traffic gets heavy, because I would feel calmer.",
+        "I wish I am more patient when traffic gets heavy, because I will feel calmer.",
+        "I wish I were more patient when traffic gets heavy, because I would feel calmer.",
+        "I wish I will be more patient when traffic gets heavy, because I would feel calmer."
+      ],
+      "correctOption": "I wish I were more patient when traffic gets heavy, because I would feel calmer.",
+      "explanation": "After \"I wish\", change \"am\" to \"were\" for hypothetical present states."
+    },
+    {
+      "id": "s172-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the wish about breaking a habit.",
+      "targetSentence": "I wish I did not procrastinate, because I would sleep much earlier.",
+      "hint": "Listen for \"did not procrastinate\" and \"would sleep\".",
+      "explanation": "Negative present wishes use \"didn't / did not + base verb\"."
+    },
+    {
+      "id": "s172-ex08",
+      "type": "speak_phrase",
+      "prompt": "Speak this wish aloud with gentle, reflective intonation.",
+      "targetSentence": "I wish I had started journaling sooner, because it would have cleared my mind.",
+      "phoneticTip": "Stress \"started\" and \"sooner\", keeping \"had\" light and smooth.",
+      "explanation": "Combines a past regret (\"had started\") with its imagined benefit."
+    },
+    {
+      "id": "s172-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Andai saja saya bisa bermain biola dengan lancar.",
+      "prompt": "Translate into English: \"Andai saja saya bisa bermain biola dengan lancar.\"",
+      "targetSentence": "I wish I could play the violin fluently.",
+      "options": [
+        "I hope I played the violin fluently yesterday.",
+        "I wish I can playing the violin fluently.",
+        "I wish I will play the violin loudly.",
+        "I wish I could play the violin fluently."
+      ],
+      "correctOption": "I wish I could play the violin fluently.",
+      "explanation": "\"Andai saja saya bisa...\" translates naturally to \"I wish I could...\"."
+    },
+    {
+      "id": "s172-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She wishes she had more patience when learning new software.\"",
+      "targetSentence": "Ia berharap punya lebih banyak kesabaran saat mempelajari perangkat lunak baru.",
+      "options": [
+        "Ia berharap punya lebih banyak kesabaran saat mempelajari perangkat lunak baru.",
+        "Ia menolak belajar aplikasi baru karena jadwalnya selalu kosong.",
+        "Ia sudah sangat sabar sejak pertama kali memakai komputer lama.",
+        "Ia menyesal telah menjual perangkat lunak miliknya bulan lalu."
+      ],
+      "correctOption": "Ia berharap punya lebih banyak kesabaran saat mempelajari perangkat lunak baru.",
+      "explanation": "Captures the present wish naturally in Indonesian."
+    },
+    {
+      "id": "s172-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each skill-and-habit word with its Indonesian gloss.",
+      "targetSentence": "Matched four wishes-and-habits terms.",
+      "pairs": [
+        {
+          "left": "fluently",
+          "right": "dengan lancar"
+        },
+        {
+          "left": "regret",
+          "right": "penyesalan"
+        },
+        {
+          "left": "procrastinate",
+          "right": "menunda-nunda"
+        },
+        {
+          "left": "patience",
+          "right": "kesabaran"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for reflecting on habits and skills."
+    },
+    {
+      "id": "s172-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this chat between two friends about learning new skills.",
+      "targetSentence": "Hana: I wish I could swim without getting tired so fast. Reza: If you practiced twice a week, your stamina would build quickly. Hana: You are right, so I will sign up for Friday laps.",
+      "dialogueLines": [
+        {
+          "speaker": "Hana",
+          "text": "You are right, so I will sign up for Friday laps."
+        },
+        {
+          "speaker": "Hana",
+          "text": "I wish I could swim without getting tired so fast."
+        },
+        {
+          "speaker": "Reza",
+          "text": "If you practiced twice a week, your stamina would build quickly."
+        }
+      ],
+      "correctOrder": [
+        "Hana: I wish I could swim without getting tired so fast.",
+        "Reza: If you practiced twice a week, your stamina would build quickly.",
+        "Hana: You are right, so I will sign up for Friday laps."
+      ],
+      "explanation": "Wish -> encouraging hypothetical advice -> concrete action plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s172-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 171,
+      "prompt": "[Review from Stage 171] Complete the second conditional: \"If I ___ a year off, I would travel across Sulawesi.\"",
+      "targetSentence": "If I had a year off, I would travel across Sulawesi.",
+      "options": [
+        "will have",
+        "had",
+        "having",
+        "have"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews Stage 171: second conditional uses past simple after \"if\"."
+    },
+    {
+      "id": "s172-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 162,
+      "prompt": "[Review from Stage 162] Choose the right present perfect signal: \"I have studied Korean ___ three years.\"",
+      "targetSentence": "I have studied Korean for three years.",
+      "options": [
+        "yet",
+        "ago",
+        "for",
+        "since"
+      ],
+      "correctOption": "for",
+      "explanation": "Reviews Stage 162: use \"for\" with durations of time."
+    }
+  ],
+  "contentStatus": "authored"
+}

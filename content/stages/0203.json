@@ -1,0 +1,272 @@
+{
+  "stageId": 203,
+  "stageNumber": 203,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Clear Final Consonants in Formal Speech",
+  "focusTag": "past_simple",
+  "grammarFocus": "Pronouncing -ed, -s, -t, -k clearly",
+  "vocabTheme": "Developed, managed, results, metrics",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Pronouncing -ed, -s, -t, -k clearly",
+    "grammarSummary": "In formal interviews and briefings, releasing final consonants (-ed, -s, -t, -k) clearly prevents past verbs from sounding like present tense. Pronounce -ed as /t/ after voiceless sounds (developed, worked), /d/ after voiced sounds (managed, called), and /ɪd/ only after /t/ or /d/ (started, wanted).",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "I worked with engineers, checked every metric, and finished ahead of time.",
+      "She managed three client accounts and started a weekly results review.",
+      "Did you notice how cleanly our final consonants carried the past tense?"
+    ],
+    "indonesianNote": "Penutur bahasa Indonesia sering menghilangkan bunyi konsonan akhir seperti /t/, /d/, /k/, atau gugus /ts/ (mis. \"results\" atau \"worked\"). Latih melepaskan ujung lidah dengan jelas agar pendengar tahu bahwa pekerjaan itu sudah selesai dilakukan.",
+    "vocab": [
+      {
+        "word": "developed",
+        "pos": "verb",
+        "ipa": "/dɪˈvɛləpt/",
+        "meaningEn": "Created or built a system, plan, or skill over time",
+        "glossId": "mengembangkan",
+        "example": "Our squad developed a faster billing script last quarter."
+      },
+      {
+        "word": "managed",
+        "pos": "verb",
+        "ipa": "/ˈmænɪdʒd/",
+        "meaningEn": "Led and coordinated a team, budget, or process",
+        "glossId": "mengelola",
+        "example": "She managed five regional accounts without missing a deadline."
+      },
+      {
+        "word": "metrics",
+        "pos": "noun",
+        "ipa": "/ˈmɛtrɪks/",
+        "meaningEn": "Specific numbers used to measure business performance",
+        "glossId": "metrik kinerja",
+        "example": "We checked our core retention metrics every Friday afternoon."
+      },
+      {
+        "word": "results",
+        "pos": "noun",
+        "ipa": "/rɪˈzʌlts/",
+        "meaningEn": "Measurable outcomes achieved after completing work",
+        "glossId": "hasil capaian",
+        "example": "Clear results helped our proposal win leadership approval."
+      },
+      {
+        "word": "launched",
+        "pos": "verb",
+        "ipa": "/lɔːntʃt/",
+        "meaningEn": "Officially released a new product or service to users",
+        "glossId": "meluncurkan",
+        "example": "They launched the updated help center two weeks ago."
+      },
+      {
+        "word": "tracked",
+        "pos": "verb",
+        "ipa": "/trækt/",
+        "meaningEn": "Monitored progress or numbers carefully over time",
+        "glossId": "melacak data",
+        "example": "I tracked every support ticket until the patch went live."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s203-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this achievement line, landing a crisp /t/ on \"worked\" and \"checked\".",
+      "targetSentence": "I worked with design, checked all metrics, and finished early.",
+      "phoneticTip": "Say \"workt\", \"checkt\", and \"finisht\" with one clean /t/—no extra syllable.",
+      "explanation": "Voiceless final sounds (/k/, /ʃ/) take a single crisp /t/ for -ed."
+    },
+    {
+      "id": "s203-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice clear /ɪd/ endings on \"started\" and \"decided\".",
+      "targetSentence": "We started the audit last week and decided to track results.",
+      "phoneticTip": "Add an extra syllable ONLY on \"star-tid\" and \"de-ci-did\"; keep final /ts/ crisp in \"results\".",
+      "explanation": "Verbs ending in /t/ or /d/ take an extra /ɪd/ syllable in past simple."
+    },
+    {
+      "id": "s203-ex03",
+      "type": "speak_phrase",
+      "prompt": "Pronounce voiced /d/ endings smoothly in this resume highlight.",
+      "targetSentence": "She managed our support desk, called key clients, and helped them.",
+      "phoneticTip": "Release /d/ on \"managed\" and \"called\", and crisp /t/ on \"helped\".",
+      "explanation": "Clear final consonants distinguish finished accomplishments from present habits."
+    },
+    {
+      "id": "s203-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with sharp final /k/ and /ts/ clusters.",
+      "targetSentence": "Our team developed a quick script and tracked weekly metrics.",
+      "phoneticTip": "Release final /k/ in \"quick\" and /ks/ in \"metrics\" without dropping the /s/.",
+      "explanation": "Holding onto final /k/ and /ks/ sounds gives formal speech authority."
+    },
+    {
+      "id": "s203-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice a crisp past question with clear final stops.",
+      "targetSentence": "Did the team test the draft before they launched the site?",
+      "phoneticTip": "Keep final /t/ clear in \"test\", \"draft\", \"launched\", and \"site\".",
+      "explanation": "Clear final /t/ sounds prevent formal interview answers from blurring."
+    },
+    {
+      "id": "s203-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing results sentence with steady pace and clean endings.",
+      "targetSentence": "We waited for approval, asked smart questions, and watched results climb.",
+      "phoneticTip": "Contrast two-syllable \"wai-tid\" against one-syllable \"askt\" and \"watcht\".",
+      "explanation": "Contrasting /ɪd/ and /t/ in the same sentence builds strong muscle memory."
+    },
+    {
+      "id": "s203-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the past verb you hear (/t/ vs /ɪd/).",
+      "targetSentence": "worked",
+      "options": [
+        "wanted",
+        "worked"
+      ],
+      "correctOption": "worked",
+      "minimalPair": {
+        "targetWord": "worked",
+        "contrastWord": "wanted",
+        "targetIpa": "/wɜːrkt/",
+        "contrastIpa": "/ˈwɑːntɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "Count syllables: \"worked\" is one syllable (/wɜːrkt/), while \"wanted\" has two.",
+      "explanation": "\"Worked\" ends in /t/ with no added syllable; \"wanted\" adds /ɪd/."
+    },
+    {
+      "id": "s203-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the past verb you hear (/t/ vs /ɪd/).",
+      "targetSentence": "asked",
+      "options": [
+        "asked",
+        "added"
+      ],
+      "correctOption": "asked",
+      "minimalPair": {
+        "targetWord": "asked",
+        "contrastWord": "added",
+        "targetIpa": "/æskt/",
+        "contrastIpa": "/ˈædɪd/",
+        "phonemeContrast": "/t/ vs /d/ vs /ɪd/"
+      },
+      "phoneticTip": "Listen for the single-syllable /skt/ cluster in \"asked\".",
+      "explanation": "\"Asked\" ends in voiceless /t/, while \"added\" adds a second syllable /ɪd/."
+    },
+    {
+      "id": "s203-ex09",
+      "type": "listen_type",
+      "prompt": "Listen closely and type the exact sentence with every -ed ending.",
+      "targetSentence": "She watched the live metrics and talked with the product lead.",
+      "hint": "Listen for \"watched\" and \"talked\".",
+      "explanation": "Both \"watched\" and \"talked\" end in /t/ even though they are spelled -ed."
+    },
+    {
+      "id": "s203-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact formal update you hear.",
+      "targetSentence": "They visited two client sites and checked all quarterly results.",
+      "hint": "Listen for \"visited\" (/ɪd/) and \"checked\" (/t/).",
+      "explanation": "Accurately hearing -ed endings helps you catch past tense in meetings."
+    },
+    {
+      "id": "s203-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this mock interview pronunciation feedback into order.",
+      "targetSentence": "Coach: Try releasing the final /t/ when you say \"developed\" and \"worked\". Candidate: Got it—I worked with three analysts and developed a cleaner metrics sheet. Coach: Much clearer, now your past achievements really stand out!",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Much clearer, now your past achievements really stand out!"
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try releasing the final /t/ when you say \"developed\" and \"worked\"."
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Got it—I worked with three analysts and developed a cleaner metrics sheet."
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try releasing the final /t/ when you say \"developed\" and \"worked\".",
+        "Candidate: Got it—I worked with three analysts and developed a cleaner metrics sheet.",
+        "Coach: Much clearer, now your past achievements really stand out!"
+      ],
+      "explanation": "Pronunciation tip -> candidate correction -> encouraging feedback."
+    },
+    {
+      "id": "s203-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this results briefing exchange in natural order.",
+      "targetSentence": "Director: Did your squad finish tracking the March campaign results? Analyst: Yes, we checked every channel yesterday and opened a shared summary. Director: Excellent, please bring those numbers to our afternoon review.",
+      "dialogueLines": [
+        {
+          "speaker": "Analyst",
+          "text": "Yes, we checked every channel yesterday and opened a shared summary."
+        },
+        {
+          "speaker": "Director",
+          "text": "Excellent, please bring those numbers to our afternoon review."
+        },
+        {
+          "speaker": "Director",
+          "text": "Did your squad finish tracking the March campaign results?"
+        }
+      ],
+      "correctOrder": [
+        "Director: Did your squad finish tracking the March campaign results?",
+        "Analyst: Yes, we checked every channel yesterday and opened a shared summary.",
+        "Director: Excellent, please bring those numbers to our afternoon review."
+      ],
+      "explanation": "Status question -> completed past action -> next step."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s203-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 201,
+      "prompt": "[Review from Stage 201] Complete: \"Did engineering ___ the checkout bug before Friday?\"",
+      "targetSentence": "Did engineering fix the checkout bug before Friday?",
+      "options": [
+        "fixed",
+        "fix",
+        "fixes",
+        "fixing"
+      ],
+      "correctOption": "fix",
+      "explanation": "Reviews Stage 201 \"Did + subject + base verb\"."
+    },
+    {
+      "id": "s203-rev2",
+      "type": "minimal_pair_listening",
+      "isReview": true,
+      "reviewFromStage": 198,
+      "prompt": "[Review from Stage 198] Choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "save",
+      "options": [
+        "safe",
+        "save"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Vibrate your vocal cords on final /v/ in \"save\".",
+      "explanation": "Reviews Stage 198 final /v/ vs /f/ contrast."
+    }
+  ],
+  "contentStatus": "authored"
+}

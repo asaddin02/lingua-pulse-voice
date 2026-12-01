@@ -1,0 +1,323 @@
+{
+  "stageId": 282,
+  "stageNumber": 282,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Asking Deep Discovery Questions",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Probing follow-ups (\"Walk me through...\")",
+  "vocabTheme": "Bottlenecks, budget, current stack",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Probing follow-ups to uncover bottlenecks & stack constraints",
+    "grammarSummary": "Go beneath surface symptoms with open invitations like \"Walk me through...\" and B2 framing (\"What slows you down most\", \"might have\", \"Despite + -ing\") to map bottlenecks, budget limits, and current tech stacks.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Walk me through what slows your billing team down most during month-end close.",
+      "Despite investing in a modern CRM, manual spreadsheet handoffs still create bottlenecks.",
+      "We might want to map your current stack before estimating integration budget."
+    ],
+    "indonesianNote": "Dalam panggilan discovery, jangan berhenti pada jawaban pertama klien. Gunakan frasa probing seperti \"Walk me through...\" dan \"What slows... most\" agar akar hambatan (bottleneck) dan batasan anggaran terungkap jelas.",
+    "vocab": [
+      {
+        "word": "bottleneck",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəlnɛk/",
+        "meaningEn": "A narrow stage that slows down an entire workflow",
+        "glossId": "hambatan utama alur",
+        "example": "Manual legal sign-off is the biggest bottleneck in contract renewals."
+      },
+      {
+        "word": "tech stack",
+        "pos": "noun",
+        "ipa": "/tɛk stæk/",
+        "meaningEn": "The set of software tools and platforms a company runs",
+        "glossId": "susunan perangkat teknologi",
+        "example": "Mapping their current tech stack revealed three overlapping reporting apps."
+      },
+      {
+        "word": "workaround",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkəraʊnd/",
+        "meaningEn": "A temporary manual fix used to bypass a system flaw",
+        "glossId": "solusi sementara",
+        "example": "Staff built a spreadsheet workaround whenever the ERP sync failed."
+      },
+      {
+        "word": "pain point",
+        "pos": "noun",
+        "ipa": "/peɪn pɔɪnt/",
+        "meaningEn": "A recurring frustration or costly problem for a buyer",
+        "glossId": "masalah utama pelanggan",
+        "example": "Duplicate data entry emerged as the sales team's sharpest pain point."
+      },
+      {
+        "word": "constraint",
+        "pos": "noun",
+        "ipa": "/kənˈstreɪnt/",
+        "meaningEn": "A practical limit such as budget, headcount, or deadline",
+        "glossId": "batasan operasional",
+        "example": "Compliance rules are a strict constraint on where data can live."
+      },
+      {
+        "word": "integration",
+        "pos": "noun",
+        "ipa": "/ˌɪntɪˈɡreɪʃən/",
+        "meaningEn": "Connecting separate software applications so data flows automatically",
+        "glossId": "integrasi antar sistem",
+        "example": "A native payroll integration would remove four hours of weekly exports."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s282-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to uncover the biggest workflow bottleneck.",
+      "targetSentence": "Walk me through what slows your warehouse team down most each morning.",
+      "wordTiles": [
+        "walk",
+        "me",
+        "through",
+        "what",
+        "slows",
+        "your",
+        "warehouse",
+        "team",
+        "down",
+        "most",
+        "each",
+        "morning",
+        "up",
+        "fast"
+      ],
+      "hint": "Start with \"Walk me through\" and include \"what slows ... most\".",
+      "explanation": "\"Walk me through...\" prompts detailed step-by-step discovery instead of yes/no answers."
+    },
+    {
+      "id": "s282-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that probes why a previous tool fell short.",
+      "targetSentence": "Legacy integration gaps might have forced your analysts into manual workarounds.",
+      "wordTiles": [
+        "legacy",
+        "integration",
+        "gaps",
+        "might",
+        "have",
+        "forced",
+        "your",
+        "analysts",
+        "into",
+        "manual",
+        "workarounds",
+        "has",
+        "out"
+      ],
+      "hint": "Use \"might have forced\" to test a hypothesis gently.",
+      "explanation": "Hypothesizing gently encourages buyers to confirm or refine the root cause."
+    },
+    {
+      "id": "s282-ex03",
+      "type": "word_bank",
+      "prompt": "Put this discovery recommendation about stack mapping in order.",
+      "targetSentence": "We might want to audit your current stack before sizing the implementation budget.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "audit",
+        "your",
+        "current",
+        "stack",
+        "before",
+        "sizing",
+        "the",
+        "implementation",
+        "budget",
+        "after",
+        "ignore"
+      ],
+      "hint": "Start with \"We might want to audit\".",
+      "explanation": "Auditing the stack first prevents under-scoping integration effort."
+    },
+    {
+      "id": "s282-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the discovery observation: \"___ upgrading their ERP last year, the team still faces approval bottlenecks.\"",
+      "targetSentence": "Despite upgrading their ERP last year, the team still faces approval bottlenecks.",
+      "options": [
+        "Since",
+        "Despite",
+        "Because",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite + -ing\" highlights an unresolved pain point even after past investment."
+    },
+    {
+      "id": "s282-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the budget-impact probe: \"That manual reconciliation ___ cost your finance group hundreds of hours this year.\"",
+      "targetSentence": "That manual reconciliation must have cost your finance group hundreds of hours this year.",
+      "options": [
+        "must have",
+        "might has",
+        "must has",
+        "should had"
+      ],
+      "correctOption": "must have",
+      "explanation": "Empathetic deduction with \"must have\" helps quantify the hidden cost of a bottleneck."
+    },
+    {
+      "id": "s282-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional grammar in a discovery reflection.",
+      "flawedSentence": "Had we asked about compliance constraints earlier, we would designed a cleaner architecture.",
+      "targetSentence": "Had we asked about compliance constraints earlier, we would have designed a cleaner architecture.",
+      "options": [
+        "Had we asked about compliance constraints earlier, we would have designed a cleaner architecture.",
+        "Had we asking about compliance constraints earlier, we would designed a cleaner architecture.",
+        "Had we ask about compliance constraints earlier, we would have designed a cleaner architecture.",
+        "Had we asked about compliance constraints earlier, we will have designed a cleaner architecture."
+      ],
+      "correctOption": "Had we asked about compliance constraints earlier, we would have designed a cleaner architecture.",
+      "explanation": "Inverted third conditionals require \"would have + past participle\"."
+    },
+    {
+      "id": "s282-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact discovery priority statement.",
+      "targetSentence": "What hurts most is losing qualified leads while two systems wait to sync.",
+      "hint": "Listen for \"What hurts most is\" and \"wait to sync\".",
+      "explanation": "Quantifying lost opportunities turns a technical bug into a clear business case."
+    },
+    {
+      "id": "s282-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this respectful discovery check aloud.",
+      "targetSentence": "In spite of tight budget constraints, could you walk me through your must-have integrations?",
+      "phoneticTip": "Keep your tone curious and stress \"walk me through\" and \"must-have\".",
+      "explanation": "Acknowledging budget limits openly builds trust while uncovering core requirements."
+    },
+    {
+      "id": "s282-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Coba jelaskan langkah demi langkah bagian mana yang paling menghambat proses persetujuan Anda.",
+      "prompt": "Translate into English: \"Coba jelaskan langkah demi langkah bagian mana yang paling menghambat proses persetujuan Anda.\"",
+      "targetSentence": "Walk me through what slows your approval process down most.",
+      "options": [
+        "Walk me out of your approval process before we talk about budget.",
+        "Tell me quickly if your approval process works fine today.",
+        "Explain why your approval process never needs any integration.",
+        "Walk me through what slows your approval process down most."
+      ],
+      "correctOption": "Walk me through what slows your approval process down most.",
+      "explanation": "\"Jelaskan langkah demi langkah\" maps naturally to the B2 probing opener \"Walk me through...\"."
+    },
+    {
+      "id": "s282-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Their current stack could have created duplicate customer records across regions.\"",
+      "targetSentence": "Susunan perangkat teknologi mereka saat ini mungkin telah menimbulkan data pelanggan ganda di berbagai wilayah.",
+      "options": [
+        "Perangkat teknologi mereka sudah menghapus semua hambatan kerja sejak tahun lalu.",
+        "Anggaran integrasi baru telah disetujui penuh oleh direktur keuangan pagi ini.",
+        "Susunan perangkat teknologi mereka saat ini mungkin telah menimbulkan data pelanggan ganda di berbagai wilayah.",
+        "Tim penjualan tidak memerlukan akses ke data pelanggan dari wilayah lain."
+      ],
+      "correctOption": "Susunan perangkat teknologi mereka saat ini mungkin telah menimbulkan data pelanggan ganda di berbagai wilayah.",
+      "explanation": "Accurately renders \"current stack\" and hedged \"could have created\"."
+    },
+    {
+      "id": "s282-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each client discovery term with its Indonesian meaning.",
+      "targetSentence": "Matched four client discovery terms.",
+      "pairs": [
+        {
+          "left": "bottleneck",
+          "right": "hambatan utama alur"
+        },
+        {
+          "left": "workaround",
+          "right": "solusi sementara"
+        },
+        {
+          "left": "constraint",
+          "right": "batasan operasional"
+        },
+        {
+          "left": "integration",
+          "right": "integrasi antar sistem"
+        }
+      ],
+      "explanation": "Key vocabulary for diagnosing client workflows and constraints."
+    },
+    {
+      "id": "s282-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this deep discovery exchange into logical order.",
+      "targetSentence": "Consultant: Walk me through what happens right after a customer submits a refund request. Ops Lead: Right now, two coordinators copy details from Zendesk into our accounting sheet by hand. Consultant: That workaround must have created a real bottleneck during holiday spikes—what budget window are you working with to automate it?",
+      "dialogueLines": [
+        {
+          "speaker": "Ops Lead",
+          "text": "Right now, two coordinators copy details from Zendesk into our accounting sheet by hand."
+        },
+        {
+          "speaker": "Consultant",
+          "text": "That workaround must have created a real bottleneck during holiday spikes—what budget window are you working with to automate it?"
+        },
+        {
+          "speaker": "Consultant",
+          "text": "Walk me through what happens right after a customer submits a refund request."
+        }
+      ],
+      "correctOrder": [
+        "Consultant: Walk me through what happens right after a customer submits a refund request.",
+        "Ops Lead: Right now, two coordinators copy details from Zendesk into our accounting sheet by hand.",
+        "Consultant: That workaround must have created a real bottleneck during holiday spikes—what budget window are you working with to automate it?"
+      ],
+      "explanation": "Open walkthrough prompt -> uncover manual workaround -> validate pain and probe budget."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s282-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 281,
+      "prompt": "[Review from Stage 281] Complete the warm kickoff opener: \"Opening three hubs this spring ___ kept your leadership team busy.\"",
+      "targetSentence": "Opening three hubs this spring must have kept your leadership team busy.",
+      "options": [
+        "might had",
+        "must have",
+        "must has",
+        "should has"
+      ],
+      "correctOption": "must have",
+      "explanation": "Reviews Stage 281 warm deduction \"must have + past participle\"."
+    },
+    {
+      "id": "s282-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 222,
+      "prompt": "[Review from Stage 222] Choose the natural phrasal verb: \"Many startups ___ an emergency fund before hiring extra contractors.\"",
+      "targetSentence": "Many startups save up an emergency fund before hiring extra contractors.",
+      "options": [
+        "save up",
+        "save down",
+        "save off",
+        "save out"
+      ],
+      "correctOption": "save up",
+      "explanation": "Reviews Stage 222 phrasal verb \"save up\" for accumulating funds."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,319 @@
+{
+  "stageId": 349,
+  "stageNumber": 349,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Navigating Procurement & Legal Redlines",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Precise conditional clauses & qualifiers",
+  "vocabTheme": "Indemnity, liability cap, SLA, renewal",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Precise conditional clauses & qualifiers",
+    "grammarSummary": "Resolve procurement and legal redlines cleanly by pairing exact risk qualifiers (\"Provided that indemnity applies solely to...\", \"It is imperative that the liability cap remain...\") with inverted conditionals to protect commercial exposure.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that indemnity is limited to direct third-party IP claims, counsel can approve the clause.",
+      "It is imperative that our aggregate liability cap remain tied to twelve months of fees.",
+      "Were we to accept uncapped consequential damages, our board could not insure the contract."
+    ],
+    "indonesianNote": "Saat meninjau revisi hukum (redlines) dari tim pengadaan, ketepatan klausa syarat seperti \"Provided that...\" dan subjunctive \"It is imperative that...\" sangat menentukan batas tanggung jawab hukum perusahaan Anda.",
+    "vocab": [
+      {
+        "word": "indemnity",
+        "pos": "noun",
+        "ipa": "/ɪnˈdɛmnəti/",
+        "meaningEn": "A contractual obligation to compensate another party for specified legal losses",
+        "glossId": "ganti rugi tanggungan hukum",
+        "example": "Mutual IP indemnity protects both vendor and buyer from infringement claims."
+      },
+      {
+        "word": "liability cap",
+        "pos": "noun",
+        "ipa": "/ˌlaɪəˈbɪləti kæp/",
+        "meaningEn": "The maximum financial amount a party can owe under a contract",
+        "glossId": "batas maksimal tanggung jawab finansial",
+        "example": "Our standard liability cap equals one year of paid subscription fees."
+      },
+      {
+        "word": "SLA",
+        "pos": "noun",
+        "ipa": "/ˌɛs ɛl ˈeɪ/",
+        "meaningEn": "Service Level Agreement defining guaranteed uptime and response times",
+        "glossId": "perjanjian tingkat layanan",
+        "example": "Enterprise tiers include a ninety-nine point nine percent uptime SLA."
+      },
+      {
+        "word": "redline",
+        "pos": "noun",
+        "ipa": "/ˈrɛdlaɪn/",
+        "meaningEn": "A tracked textual revision proposed during contract legal review",
+        "glossId": "revisi draf kontrak hukum",
+        "example": "Legal cleared twelve minor redlines in a single forty-minute call."
+      },
+      {
+        "word": "auto-renewal",
+        "pos": "noun",
+        "ipa": "/ˌɔːtoʊ rɪˈnuːəl/",
+        "meaningEn": "A clause extending a contract automatically unless canceled before notice",
+        "glossId": "perpanjangan kontrak otomatis",
+        "example": "Procurement requested sixty-day advance reminders before auto-renewal triggers."
+      },
+      {
+        "word": "carve-out",
+        "pos": "noun",
+        "ipa": "/ˈkɑːrv aʊt/",
+        "meaningEn": "A specific narrow exception excluded from a general contractual cap",
+        "glossId": "pengecualian khusus klausul",
+        "example": "Data confidentiality breaches carry a defined super-cap carve-out."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s349-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to qualify a legal indemnity compromise cleanly.",
+      "targetSentence": "Provided that indemnity stays mutual, counsel will accept this redline.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "indemnity",
+        "stays",
+        "mutual",
+        "counsel",
+        "will",
+        "accept",
+        "this",
+        "redline",
+        "stayed",
+        "accepted"
+      ],
+      "hint": "Lead with \"Provided that\" followed by singular \"indemnity stays\".",
+      "explanation": "Qualifying indemnity as mutual balances legal risk across both parties."
+    },
+    {
+      "id": "s349-ex02",
+      "type": "word_bank",
+      "prompt": "Build a firm boardroom boundary on liability exposure.",
+      "targetSentence": "It is imperative that our liability cap remain proportional to fees.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "our",
+        "liability",
+        "cap",
+        "remain",
+        "proportional",
+        "to",
+        "fees",
+        "remains",
+        "remained"
+      ],
+      "hint": "Use bare infinitive \"remain\" after \"imperative that\".",
+      "explanation": "Mandative subjunctive communicates non-negotiable legal limits calmly."
+    },
+    {
+      "id": "s349-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to explain why an uncapped carve-out is unworkable.",
+      "targetSentence": "Were we to sign uncapped liability, our insurer would void coverage.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "sign",
+        "uncapped",
+        "liability",
+        "our",
+        "insurer",
+        "would",
+        "void",
+        "coverage",
+        "was",
+        "will"
+      ],
+      "hint": "Start with \"Were we to sign\" for a formal legal counterfactual.",
+      "explanation": "Citing insurance constraints depersonalizes legal pushback."
+    },
+    {
+      "id": "s349-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the procurement compromise: \"Seldom ___ enterprise buyers insist on uncapped damages once a data-breach super-cap is offered.\"",
+      "targetSentence": "Seldom do enterprise buyers insist on uncapped damages once a data-breach super-cap is offered.",
+      "options": [
+        "are",
+        "do",
+        "have",
+        "does"
+      ],
+      "correctOption": "do",
+      "explanation": "Plural \"enterprise buyers\" pairs with \"do\" + base verb \"insist\"."
+    },
+    {
+      "id": "s349-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the SLA review: \"Had procurement ___ our standard SLA template earlier, redlines would have closed last week.\"",
+      "targetSentence": "Had procurement adopted our standard SLA template earlier, redlines would have closed last week.",
+      "options": [
+        "adopted",
+        "adopting",
+        "adopts",
+        "adopt"
+      ],
+      "correctOption": "adopted",
+      "explanation": "Inverted past conditional \"Had procurement...\" requires past participle \"adopted\"."
+    },
+    {
+      "id": "s349-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the subjunctive legal phrasing.",
+      "flawedSentence": "It is essential that notice of non-renewal arrives sixty days before expiration.",
+      "targetSentence": "It is essential that notice of non-renewal arrive sixty days before expiration.",
+      "options": [
+        "It is essential that notice of non-renewal arriving sixty days before expiration.",
+        "It is essential that notice of non-renewal arrived sixty days before expiration.",
+        "It is essential for notice of non-renewal arrives sixty days before expiration.",
+        "It is essential that notice of non-renewal arrive sixty days before expiration."
+      ],
+      "correctOption": "It is essential that notice of non-renewal arrive sixty days before expiration.",
+      "explanation": "Drop the -s in mandative subjunctive clauses: \"that notice... arrive\"."
+    },
+    {
+      "id": "s349-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this legal redline resolution.",
+      "targetSentence": "Not only does our SLA guarantee rapid response, it also includes tiered service credits.",
+      "hint": "Listen for \"Not only does our SLA\" and \"tiered service credits\".",
+      "explanation": "Negative inversion highlights built-in buyer remedies without exposing unlimited liability."
+    },
+    {
+      "id": "s349-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm redline proposal aloud to procurement counsel.",
+      "targetSentence": "Provided that auto-renewal includes a sixty-day reminder, we can adopt your notice clause.",
+      "phoneticTip": "Stress \"sixty-day reminder\" and keep \"adopt\" crisp.",
+      "explanation": "Conditional acceptance closes minor procurement redlines briskly."
+    },
+    {
+      "id": "s349-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar batas maksimal tanggung jawab finansial tetap setara dengan nilai kontrak tahunan.",
+      "prompt": "Translate into C1 legal-commercial English: \"Sangat penting agar batas maksimal tanggung jawab finansial tetap setara dengan nilai kontrak tahunan.\"",
+      "targetSentence": "It is imperative that the liability cap remain equal to annual contract fees.",
+      "options": [
+        "Provided that fees disappear, the liability cap remains valid.",
+        "Seldom does the liability cap equal annual contract fees.",
+        "It is imperative that the liability cap remain equal to annual contract fees.",
+        "It is imperative that the liability cap remains unlimited for all claims."
+      ],
+      "correctOption": "It is imperative that the liability cap remain equal to annual contract fees.",
+      "explanation": "\"Batas maksimal tanggung jawab finansial\" = \"liability cap\"; subjunctive uses bare \"remain\"."
+    },
+    {
+      "id": "s349-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian legal-business language: \"Were we to accept an open-ended carve-out, our board would withhold final approval.\"",
+      "targetSentence": "Seandainya kami menerima pengecualian klausul tanpa batas, dewan direksi akan menahan persetujuan akhir.",
+      "options": [
+        "Seandainya kami menerima pengecualian klausul tanpa batas, dewan direksi akan menahan persetujuan akhir.",
+        "Meskipun klausul pengecualian dihapus, proses pengadaan tetap dihentikan.",
+        "Dewan direksi jarang memeriksa batas tanggung jawab pada kontrak korporasi.",
+        "Karena dewan direksi menyetujui pengecualian tanpa batas, kontrak langsung berlaku."
+      ],
+      "correctOption": "Seandainya kami menerima pengecualian klausul tanpa batas, dewan direksi akan menahan persetujuan akhir.",
+      "explanation": "\"Open-ended carve-out\" renders accurately as \"pengecualian klausul tanpa batas\"."
+    },
+    {
+      "id": "s349-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each legal redline term with its Indonesian equivalent.",
+      "targetSentence": "Matched four procurement and legal terms with Indonesian glosses.",
+      "pairs": [
+        {
+          "left": "indemnity",
+          "right": "ganti rugi tanggungan hukum"
+        },
+        {
+          "left": "liability cap",
+          "right": "batas maksimal tanggung jawab finansial"
+        },
+        {
+          "left": "SLA",
+          "right": "perjanjian tingkat layanan"
+        },
+        {
+          "left": "carve-out",
+          "right": "pengecualian khusus klausul"
+        }
+      ],
+      "explanation": "Knowing exact legal-commercial terms speeds up redline reviews."
+    },
+    {
+      "id": "s349-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this legal redline resolution call in logical order.",
+      "targetSentence": "Counsel: Our procurement policy asks for uncapped indemnity on confidentiality breaches. Vendor: Were we to accept uncapped exposure, our insurer would block signature—could we agree on a two-times fee super-cap instead? Counsel: Provided that data-breach notification stays within twenty-four hours, a two-times super-cap works for our team.",
+      "dialogueLines": [
+        {
+          "speaker": "Counsel",
+          "text": "Provided that data-breach notification stays within twenty-four hours, a two-times super-cap works for our team."
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Our procurement policy asks for uncapped indemnity on confidentiality breaches."
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Were we to accept uncapped exposure, our insurer would block signature—could we agree on a two-times fee super-cap instead?"
+        }
+      ],
+      "correctOrder": [
+        "Counsel: Our procurement policy asks for uncapped indemnity on confidentiality breaches.",
+        "Vendor: Were we to accept uncapped exposure, our insurer would block signature—could we agree on a two-times fee super-cap instead?",
+        "Counsel: Provided that data-breach notification stays within twenty-four hours, a two-times super-cap works for our team."
+      ],
+      "explanation": "Redline request -> insurer-backed super-cap counter -> conditional legal sign-off."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s349-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 344,
+      "prompt": "[Review from Stage 344] Complete the diligence condition: \"It is imperative that counsel ___ exclusivity language before signing.\"",
+      "targetSentence": "It is imperative that counsel verify exclusivity language before signing.",
+      "options": [
+        "verifies",
+        "verify",
+        "verified",
+        "verifying"
+      ],
+      "correctOption": "verify",
+      "explanation": "Reviews Stage 344 mandative subjunctive with bare infinitive."
+    },
+    {
+      "id": "s349-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 266,
+      "prompt": "[Review from Stage 266] Complete the scope trade-off: \"If we ___ custom SSO to phase one, launch shifts by ten days.\"",
+      "targetSentence": "If we add custom SSO to phase one, launch shifts by ten days.",
+      "options": [
+        "adding",
+        "will add",
+        "add",
+        "added to"
+      ],
+      "correctOption": "add",
+      "explanation": "Reviews Stage 266 conditional scope-creep framing."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,322 @@
+{
+  "stageId": 301,
+  "stageNumber": 301,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Writing Crisp TL;DR Slack & Email Updates",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Nominalization vs. punchy active voice",
+  "vocabTheme": "TL;DR, status, blockers, ask",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Nominalization vs. punchy active voice",
+    "grammarSummary": "Replace wordy noun-heavy sentences with crisp active verbs, lead with a scannable TL;DR, and use cleft emphasis or polite hedging to make every blocker and ask unmistakable.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What helps most is putting the decision ask in the very first line of your Slack thread.",
+      "We might want to trim that three-paragraph status note into three punchy bullets.",
+      "Despite shipping the API patch early, our mobile release still awaits legal sign-off."
+    ],
+    "indonesianNote": "Dalam pesan Slack atau email kerja berbahasa Inggris, pembaca sibuk memindai ringkasan terlebih dahulu. Hindari kalimat pasif yang panjang; gunakan kata kerja aktif, taruh status dan permintaan keputusan di baris paling atas.",
+    "vocab": [
+      {
+        "word": "blocker",
+        "pos": "noun",
+        "ipa": "/ˈblɑːkər/",
+        "meaningEn": "Specific obstacle preventing a team from making progress",
+        "glossId": "penghambat utama",
+        "example": "Flag any cross-team blocker before noon so leads can clear it today."
+      },
+      {
+        "word": "actionable",
+        "pos": "adjective",
+        "ipa": "/ˈækʃənəbəl/",
+        "meaningEn": "Specific enough that someone can act on it immediately",
+        "glossId": "siap ditindaklanjuti",
+        "example": "Turn vague status notes into actionable next steps with named owners."
+      },
+      {
+        "word": "concise",
+        "pos": "adjective",
+        "ipa": "/kənˈsaɪs/",
+        "meaningEn": "Brief and clear without sacrificing essential meaning",
+        "glossId": "ringkas dan padat",
+        "example": "A concise three-line update gets twice as many timely replies."
+      },
+      {
+        "word": "sign-off",
+        "pos": "noun",
+        "ipa": "/ˈsaɪn ɔːf/",
+        "meaningEn": "Formal approval required before moving to the next phase",
+        "glossId": "persetujuan resmi",
+        "example": "We need security sign-off by Thursday to keep Friday's release on track."
+      },
+      {
+        "word": "skimmable",
+        "pos": "adjective",
+        "ipa": "/ˈskɪməbəl/",
+        "meaningEn": "Formatted so readers grasp key facts in seconds",
+        "glossId": "mudah dipindai cepat",
+        "example": "Bold labels make weekly project digests instantly skimmable on mobile."
+      },
+      {
+        "word": "follow-up",
+        "pos": "noun",
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "meaningEn": "Subsequent message or action checking progress on a prior item",
+        "glossId": "tindak lanjut",
+        "example": "Her crisp follow-up resolved the invoice question in five minutes."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s301-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to emphasize the key rule of async updates.",
+      "targetSentence": "What matters most is placing your explicit ask above the background notes.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "placing",
+        "your",
+        "explicit",
+        "ask",
+        "above",
+        "the",
+        "background",
+        "notes",
+        "which",
+        "placed"
+      ],
+      "hint": "Start with \"What matters most is placing...\".",
+      "explanation": "Front-loading the ask ensures busy stakeholders never miss what you need."
+    },
+    {
+      "id": "s301-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged suggestion to tighten a verbose draft.",
+      "targetSentence": "We might want to replace those dense paragraphs with three skimmable bullets.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "replace",
+        "those",
+        "dense",
+        "paragraphs",
+        "with",
+        "three",
+        "skimmable",
+        "bullets",
+        "must",
+        "replacing"
+      ],
+      "hint": "Use \"We might want to + base verb\".",
+      "explanation": "Diplomatic editing suggestions keep async collaboration positive."
+    },
+    {
+      "id": "s301-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to summarize a mixed project status cleanly.",
+      "targetSentence": "Despite clearing two backend blockers, QA still needs staging credentials today.",
+      "wordTiles": [
+        "despite",
+        "clearing",
+        "two",
+        "backend",
+        "blockers",
+        "qa",
+        "still",
+        "needs",
+        "staging",
+        "credentials",
+        "today",
+        "although",
+        "cleared"
+      ],
+      "hint": "Start with \"Despite clearing...\".",
+      "explanation": "A single concessive sentence conveys both progress and the remaining blocker."
+    },
+    {
+      "id": "s301-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the deduction about a missed Slack thread: \"The legal reviewer ___ overlooked your buried question at the bottom of the email.\"",
+      "targetSentence": "The legal reviewer might have overlooked your buried question at the bottom of the email.",
+      "options": [
+        "must had",
+        "might has",
+        "might have",
+        "could to"
+      ],
+      "correctOption": "might have",
+      "explanation": "\"Might have overlooked\" diagnoses a communication gap without blaming the reader."
+    },
+    {
+      "id": "s301-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the concise active preference: \"I'd ___ posted a two-line TL;DR before linking the twenty-page spec.\"",
+      "targetSentence": "I'd rather you posted a two-line TL;DR before linking the twenty-page spec.",
+      "options": [
+        "rather you",
+        "rather that",
+        "rather to",
+        "prefer you"
+      ],
+      "correctOption": "rather you",
+      "explanation": "\"I'd rather you + past simple\" sets clear team communication norms tactfully."
+    },
+    {
+      "id": "s301-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that replaces wordy nominalization with crisp active voice.",
+      "flawedSentence": "The implementation of the cache fix was done by the team for the reduction of latency.",
+      "targetSentence": "The team deployed the cache fix to cut checkout latency by thirty percent.",
+      "options": [
+        "The team did an implementation of the cache fix for the reducing of latency.",
+        "The team deployed the cache fix to cut checkout latency by thirty percent.",
+        "The deployment of the cache fix was made by the team for latency reduction.",
+        "A cache fix implementation occurred by the team to be reducing latency."
+      ],
+      "correctOption": "The team deployed the cache fix to cut checkout latency by thirty percent.",
+      "explanation": "Active verbs (\"deployed\", \"cut\") eliminate nominalization bloat and make updates instantly clear."
+    },
+    {
+      "id": "s301-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact async communication insight.",
+      "targetSentence": "Had we highlighted the sign-off deadline in bold, finance would have approved it yesterday.",
+      "hint": "Listen for \"Had we highlighted\" and \"would have approved\".",
+      "explanation": "Visual hierarchy directly accelerates cross-team approvals."
+    },
+    {
+      "id": "s301-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this crisp standup summary aloud with clear pacing.",
+      "targetSentence": "In spite of yesterday's vendor delay, our core checkout build remains green for Thursday.",
+      "phoneticTip": "Stress \"vendor delay\", \"remains green\", and \"Thursday\" cleanly.",
+      "explanation": "Traffic-light status words like \"green\" or \"at risk\" speed up executive comprehension."
+    },
+    {
+      "id": "s301-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ringkasnya, pembaruan pembayaran berjalan sesuai jadwal, tetapi kami butuh persetujuan keamanan sebelum Jumat.",
+      "prompt": "Translate into English: \"Ringkasnya, pembaruan pembayaran berjalan sesuai jadwal, tetapi kami butuh persetujuan keamanan sebelum Jumat.\"",
+      "targetSentence": "In short, the payments update is on track, yet we need security sign-off before Friday.",
+      "options": [
+        "The payments update was delayed because security refused to read our Friday message.",
+        "We do not need security sign-off since the payments update is already late.",
+        "In short, the payments update is on track, yet we need security sign-off before Friday.",
+        "In short, security approved the payments update before we even started testing."
+      ],
+      "correctOption": "In short, the payments update is on track, yet we need security sign-off before Friday.",
+      "explanation": "\"Berjalan sesuai jadwal\" = \"on track\", dan \"persetujuan keamanan\" = \"security sign-off\"."
+    },
+    {
+      "id": "s301-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"You must have spent an hour drafting that memo when three bullets would have answered the ask.\"",
+      "targetSentence": "Anda pasti menghabiskan satu jam menyusun memo itu padahal tiga poin ringkas sudah cukup menjawab permintaannya.",
+      "options": [
+        "Tiga poin ringkas tidak pernah cukup untuk menjelaskan status proyek kepada manajer.",
+        "Memo panjang selalu lebih efektif daripada tiga poin ringkas di saluran tim.",
+        "Anda belum mulai menulis memo itu meskipun permintaannya sudah lewat tenggat.",
+        "Anda pasti menghabiskan satu jam menyusun memo itu padahal tiga poin ringkas sudah cukup menjawab permintaannya."
+      ],
+      "correctOption": "Anda pasti menghabiskan satu jam menyusun memo itu padahal tiga poin ringkas sudah cukup menjawab permintaannya.",
+      "explanation": "\"Must have spent\" secara alami diterjemahkan menjadi \"pasti menghabiskan\"."
+    },
+    {
+      "id": "s301-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each async writing term with its Indonesian meaning.",
+      "targetSentence": "Matched four async status update terms.",
+      "pairs": [
+        {
+          "left": "blocker",
+          "right": "penghambat utama"
+        },
+        {
+          "left": "actionable",
+          "right": "siap ditindaklanjuti"
+        },
+        {
+          "left": "sign-off",
+          "right": "persetujuan resmi"
+        },
+        {
+          "left": "skimmable",
+          "right": "mudah dipindai cepat"
+        }
+      ],
+      "explanation": "Core vocabulary for high-signal Slack and email updates."
+    },
+    {
+      "id": "s301-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this async Slack editing exchange into logical flow.",
+      "targetSentence": "Lead: Before posting to leadership, could we tighten this launch update? Engineer: Sure—I probably buried our cloud budget ask near the bottom paragraph. Lead: Let's lead with a two-line TL;DR and tag finance directly on the ask.",
+      "dialogueLines": [
+        {
+          "speaker": "Lead",
+          "text": "Let's lead with a two-line TL;DR and tag finance directly on the ask."
+        },
+        {
+          "speaker": "Lead",
+          "text": "Before posting to leadership, could we tighten this launch update?"
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Sure—I probably buried our cloud budget ask near the bottom paragraph."
+        }
+      ],
+      "correctOrder": [
+        "Lead: Before posting to leadership, could we tighten this launch update?",
+        "Engineer: Sure—I probably buried our cloud budget ask near the bottom paragraph.",
+        "Lead: Let's lead with a two-line TL;DR and tag finance directly on the ask."
+      ],
+      "explanation": "Spot the verbosity -> diagnose the buried ask -> restructure with TL;DR first."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s301-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 300,
+      "prompt": "[Review from Stage 300] Choose the right engineering term: \"Budgeting sprint time to refactor legacy code reduces ___.\"",
+      "targetSentence": "Budgeting sprint time to refactor legacy code reduces technical debt.",
+      "options": [
+        "vesting",
+        "blind spot",
+        "technical debt",
+        "base salary"
+      ],
+      "correctOption": "technical debt",
+      "explanation": "Reviews Stage 300 panel interview vocabulary."
+    },
+    {
+      "id": "s301-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 284,
+      "prompt": "[Review from Stage 284] Complete the scoping term: \"Every out-of-scope exclusion should appear clearly in the ___.\"",
+      "targetSentence": "Every out-of-scope exclusion should appear clearly in the statement of work.",
+      "options": [
+        "statement of work",
+        "post-mortem",
+        "load balancer",
+        "career ladder"
+      ],
+      "correctOption": "statement of work",
+      "explanation": "Reviews Stage 284 scoping deliverables vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

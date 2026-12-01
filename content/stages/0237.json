@@ -1,0 +1,319 @@
+{
+  "stageId": 237,
+  "stageNumber": 237,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Handling Follow-Up Questions Smoothly",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Buying time (\"That's a great question...\")",
+  "vocabTheme": "Clarification, examples, honesty",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Buying time (\"That's a great question...\")",
+    "grammarSummary": "When fielding tough Q&A follow-ups, buy thinking time politely, confirm what the listener is asking, give a concrete example, or honestly promise to verify a figure afterward.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "That's a great question—let me think for a second about how that affects training.",
+      "Just to clarify, could you tell me whether you mean local or regional clients?",
+      "If I didn't have the exact number handy, I would follow up by email this afternoon."
+    ],
+    "indonesianNote": "Tidak masalah mengambil jeda singkat saat sesi tanya jawab. Frasa seperti \"That's a great question\" atau \"Just to make sure I understood...\" membuat Anda terdengar tenang dan profesional.",
+    "vocab": [
+      {
+        "word": "clarify",
+        "pos": "verb",
+        "ipa": "/ˈklærəfaɪ/",
+        "meaningEn": "To make a point or question clearer and easier to understand",
+        "glossId": "memperjelas",
+        "example": "Could you clarify which quarter those attendance figures cover?"
+      },
+      {
+        "word": "follow up",
+        "pos": "phrasal verb",
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "meaningEn": "To check back later with an answer or update",
+        "glossId": "menindaklanjuti",
+        "example": "I will follow up with the updated spreadsheet right after this session."
+      },
+      {
+        "word": "honestly",
+        "pos": "adverb",
+        "ipa": "/ˈɑːnɪstli/",
+        "meaningEn": "Speaking openly without pretending to know everything",
+        "glossId": "sejujurnya",
+        "example": "Honestly, we haven't tested that edge case on older tablets yet."
+      },
+      {
+        "word": "rephrase",
+        "pos": "verb",
+        "ipa": "/ˌriːˈfreɪz/",
+        "meaningEn": "To express the same idea using clearer or simpler words",
+        "glossId": "mengungkapkan ulang",
+        "example": "Let me rephrase that point with a quick real-world example."
+      },
+      {
+        "word": "elaborate",
+        "pos": "verb",
+        "ipa": "/ɪˈlæbəreɪt/",
+        "meaningEn": "To add more helpful detail to an earlier statement",
+        "glossId": "menjelaskan lebih rinci",
+        "example": "Would you like me to elaborate on the rollout timeline?"
+      },
+      {
+        "word": "accurate",
+        "pos": "adjective",
+        "ipa": "/ˈækjərət/",
+        "meaningEn": "Correct and exact in every detail",
+        "glossId": "akurat",
+        "example": "I want to check the raw log so I give you an accurate answer."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s237-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to politely ask a listener to clarify their question.",
+      "targetSentence": "Could you tell me which region you are asking about?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "which",
+        "region",
+        "you",
+        "are",
+        "asking",
+        "about",
+        "do",
+        "asked"
+      ],
+      "hint": "Keep \"you are asking\" in statement order after \"which region\".",
+      "explanation": "Indirect clarification questions sound calmer and more polite than abrupt direct ones."
+    },
+    {
+      "id": "s237-ex02",
+      "type": "word_bank",
+      "prompt": "Build a tactful Q&A sentence offering to verify data.",
+      "targetSentence": "If I guessed now, I would risk giving an inaccurate figure.",
+      "wordTiles": [
+        "if",
+        "i",
+        "guessed",
+        "now",
+        "i",
+        "would",
+        "risk",
+        "giving",
+        "an",
+        "inaccurate",
+        "figure",
+        "guess",
+        "give"
+      ],
+      "hint": "Pair \"If I guessed\" with \"I would risk giving...\".",
+      "explanation": "Honesty builds trust during Q&A; \"risk\" is followed by verb-ing."
+    },
+    {
+      "id": "s237-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask whether the audience wants an example.",
+      "targetSentence": "Would it help if I shared a quick example?",
+      "wordTiles": [
+        "would",
+        "it",
+        "help",
+        "if",
+        "i",
+        "shared",
+        "a",
+        "quick",
+        "example",
+        "will",
+        "share"
+      ],
+      "hint": "Use \"Would it help if I + past simple...?\".",
+      "explanation": "\"Would it help if I shared...\" is a warm, collaborative Q&A bridge."
+    },
+    {
+      "id": "s237-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the time-buying opener: \"That's a great ___; let me break it into two parts.\"",
+      "targetSentence": "That's a great question; let me break it into two parts.",
+      "options": [
+        "excuse",
+        "lecture",
+        "question",
+        "answer"
+      ],
+      "correctOption": "question",
+      "explanation": "\"That's a great question\" buys two seconds to organize your thoughts smoothly."
+    },
+    {
+      "id": "s237-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the honest commitment: \"If you sent me your email, I ___ follow up with the exact stats.\"",
+      "targetSentence": "If you sent me your email, I would follow up with the exact stats.",
+      "options": [
+        "would",
+        "will",
+        "did",
+        "am"
+      ],
+      "correctOption": "would",
+      "explanation": "Match past simple \"sent\" with \"would follow up\"."
+    },
+    {
+      "id": "s237-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the indirect question error.",
+      "flawedSentence": "Could you tell me what does your team need most from this tool?",
+      "targetSentence": "Could you tell me what your team needs most from this tool?",
+      "options": [
+        "Could you tell me does your team needs most from this tool?",
+        "Could you tell me what your team needs most from this tool?",
+        "Could you tell me what your team needing most from this tool?",
+        "Could you tell me what is your team need most from this tool?"
+      ],
+      "correctOption": "Could you tell me what your team needs most from this tool?",
+      "explanation": "Drop \"does\" and conjugate \"needs\" directly after \"your team\"."
+    },
+    {
+      "id": "s237-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact Q&A clarification sentence.",
+      "targetSentence": "Just to clarify, are we talking about this quarter or next year?",
+      "hint": "Opens with \"Just to clarify,\".",
+      "explanation": "Clarifying the scope avoids answering the wrong question."
+    },
+    {
+      "id": "s237-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this composed Q&A response aloud with calm, even pacing.",
+      "targetSentence": "Honestly, I would rather double-check that figure and follow up before five.",
+      "phoneticTip": "Drop the silent H in \"honestly\" (/ˈɑːnɪstli/) and stress \"double-check\".",
+      "explanation": "Calm honesty sounds far more credible than guessing under pressure."
+    },
+    {
+      "id": "s237-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pertanyaan yang bagus; izinkan saya mengungkapkannya ulang dengan contoh sederhana.",
+      "prompt": "Translate into English: \"Pertanyaan yang bagus; izinkan saya mengungkapkannya ulang dengan contoh sederhana.\"",
+      "targetSentence": "That's a great question; let me rephrase it with a simple example.",
+      "options": [
+        "Good question; I already finished talking about examples.",
+        "That's a great answer; please rephrase your own question.",
+        "That's a great question; let me rephrase it with a simple example.",
+        "That's a hard problem; let me skip it without an example."
+      ],
+      "correctOption": "That's a great question; let me rephrase it with a simple example.",
+      "explanation": "\"Mengungkapkannya ulang\" maps precisely to \"rephrase it\"."
+    },
+    {
+      "id": "s237-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I don't have the exact number here, so I will follow up by email.\"",
+      "targetSentence": "Saya tidak membawa angka pastinya sekarang, jadi saya akan menindaklanjutinya lewat email.",
+      "options": [
+        "Saya tidak membawa angka pastinya sekarang, jadi saya akan menindaklanjutinya lewat email.",
+        "Saya sudah mengirim semua angka pastinya lewat email kemarin.",
+        "Saya tidak ingin membahas angka apa pun selama rapat ini.",
+        "Angka tersebut tidak akurat sehingga tidak perlu dikirimkan."
+      ],
+      "correctOption": "Saya tidak membawa angka pastinya sekarang, jadi saya akan menindaklanjutinya lewat email.",
+      "explanation": "\"Follow up by email\" diterjemahkan secara alami menjadi \"menindaklanjutinya lewat email\"."
+    },
+    {
+      "id": "s237-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each Q&A strategy verb with its Indonesian meaning.",
+      "targetSentence": "Matched four Q&A strategy verbs.",
+      "pairs": [
+        {
+          "left": "clarify",
+          "right": "memperjelas"
+        },
+        {
+          "left": "follow up",
+          "right": "menindaklanjuti"
+        },
+        {
+          "left": "rephrase",
+          "right": "mengungkapkan ulang"
+        },
+        {
+          "left": "elaborate",
+          "right": "menjelaskan lebih rinci"
+        }
+      ],
+      "explanation": "Key verbs for handling unexpected audience questions smoothly."
+    },
+    {
+      "id": "s237-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this post-talk Q&A exchange into natural order.",
+      "targetSentence": "Attendee: How would your plan handle sudden spikes in weekend traffic? Speaker: That's a great question—let me share how our backup servers scale up. Attendee: Thanks, that concrete example makes the architecture much clearer.",
+      "dialogueLines": [
+        {
+          "speaker": "Attendee",
+          "text": "Thanks, that concrete example makes the architecture much clearer."
+        },
+        {
+          "speaker": "Attendee",
+          "text": "How would your plan handle sudden spikes in weekend traffic?"
+        },
+        {
+          "speaker": "Speaker",
+          "text": "That's a great question—let me share how our backup servers scale up."
+        }
+      ],
+      "correctOrder": [
+        "Attendee: How would your plan handle sudden spikes in weekend traffic?",
+        "Speaker: That's a great question—let me share how our backup servers scale up.",
+        "Attendee: Thanks, that concrete example makes the architecture much clearer."
+      ],
+      "explanation": "Field the question -> buy time & illustrate with a mechanism -> receive confirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s237-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 236,
+      "prompt": "[Review from Stage 236] Complete the signpost: \"___ on to results, our pilot reached ninety percent satisfaction.\"",
+      "targetSentence": "Moving on to results, our pilot reached ninety percent satisfaction.",
+      "options": [
+        "Moves",
+        "Moved",
+        "Move",
+        "Moving"
+      ],
+      "correctOption": "Moving",
+      "explanation": "Reviews Stage 236 presentation transition \"Moving on to...\"."
+    },
+    {
+      "id": "s237-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 231,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia segera mulai terbiasa dengan perbedaan zona waktu.",
+      "prompt": "[Review from Stage 231] Translate: \"Dia segera mulai terbiasa dengan perbedaan zona waktu.\"",
+      "targetSentence": "She soon got used to the time zone difference.",
+      "options": [
+        "She soon got used to the time zone difference.",
+        "She soon used to change the time zone difference.",
+        "She is used to changing every time zone quickly.",
+        "She got use to the different clock zones."
+      ],
+      "correctOption": "She soon got used to the time zone difference.",
+      "explanation": "Reviews Stage 231 \"got used to + noun phrase\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

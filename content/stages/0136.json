@@ -1,0 +1,321 @@
+{
+  "stageId": 136,
+  "stageNumber": 136,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Booking a Haircut or Service",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Describing preferences & lengths",
+  "vocabTheme": "Trim, appointment, style, tip",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Describing preferences & lengths",
+    "grammarSummary": "Explain clearly what you want at a salon or barbershop using \"I'd prefer...\", \"just a trim\", and connectors like \"but\" or \"so\" to specify exact lengths.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I just want a light trim on the sides, but please keep the top longer.",
+      "I prefer a simple, low-maintenance style because I bike to work.",
+      "Could you take off about two centimeters and thin it out slightly?"
+    ],
+    "indonesianNote": "Saat memotong rambut, gunakan istilah konkret seperti \"just a trim\" (rapikan sedikit), \"keep the top longer\" (biarkan bagian atas lebih panjang), dan \"take off two centimeters\" (potong sekitar dua sentimeter) agar hasilnya sesuai keinginan.",
+    "vocab": [
+      {
+        "word": "trim",
+        "pos": "noun",
+        "ipa": "/trɪm/",
+        "meaningEn": "A small haircut that tidies the ends without changing the style",
+        "glossId": "potong rapi sedikit",
+        "example": "I only need a quick trim before my sister's wedding."
+      },
+      {
+        "word": "appointment",
+        "pos": "noun",
+        "ipa": "/əˈpɔɪntmənt/",
+        "meaningEn": "A booked time slot for a haircut or personal service",
+        "glossId": "jadwal kunjungan",
+        "example": "Do I need an appointment for a weekday morning haircut?"
+      },
+      {
+        "word": "stylist",
+        "pos": "noun",
+        "ipa": "/ˈstaɪlɪst/",
+        "meaningEn": "A trained professional who cuts and shapes hair",
+        "glossId": "penata rambut",
+        "example": "My regular stylist knows exactly how I like my bangs."
+      },
+      {
+        "word": "tip",
+        "pos": "noun",
+        "ipa": "/tɪp/",
+        "meaningEn": "A small extra amount of money given to thank good service",
+        "glossId": "uang tip",
+        "example": "I left a ten percent tip because the barber did a careful job."
+      },
+      {
+        "word": "bangs",
+        "pos": "noun",
+        "ipa": "/bæŋz/",
+        "meaningEn": "Hair cut short so it hangs across the forehead",
+        "glossId": "poni",
+        "example": "Please trim my bangs slightly so they stay above my eyes."
+      },
+      {
+        "word": "length",
+        "pos": "noun",
+        "ipa": "/lɛŋθ/",
+        "meaningEn": "How long or short you want your hair kept",
+        "glossId": "panjang rambut",
+        "example": "I want to keep the overall length near my shoulders."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s136-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain your haircut preference clearly.",
+      "targetSentence": "I want a short trim on the sides, but keep the top longer.",
+      "wordTiles": [
+        "i",
+        "want",
+        "a",
+        "short",
+        "trim",
+        "on",
+        "the",
+        "sides",
+        "but",
+        "keep",
+        "the",
+        "top",
+        "longer",
+        "because",
+        "longest"
+      ],
+      "hint": "Use \"but\" to contrast the sides and the top.",
+      "explanation": "Giving separate instructions for the sides and top avoids surprises."
+    },
+    {
+      "id": "s136-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence explaining why you prefer a simple style.",
+      "targetSentence": "I prefer a neat style because it dries fast every morning.",
+      "wordTiles": [
+        "i",
+        "prefer",
+        "a",
+        "neat",
+        "style",
+        "because",
+        "it",
+        "dries",
+        "fast",
+        "every",
+        "morning",
+        "them",
+        "but"
+      ],
+      "hint": "Use \"prefer\" and explain your reason with \"because\".",
+      "explanation": "\"Prefer + noun + because...\" explains practical hair preferences clearly."
+    },
+    {
+      "id": "s136-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask the stylist about washing and drying.",
+      "targetSentence": "Could you wash my hair and blow-dry it gently?",
+      "wordTiles": [
+        "could",
+        "you",
+        "wash",
+        "my",
+        "hair",
+        "and",
+        "blow",
+        "dry",
+        "it",
+        "gently",
+        "them",
+        "washed"
+      ],
+      "hint": "Use singular \"it\" to refer to uncountable \"hair\".",
+      "explanation": "\"Hair\" is uncountable in English, so refer back to it with \"it\", never \"them\"."
+    },
+    {
+      "id": "s136-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the instruction: \"Please keep my bangs above my eyes ___ I can read comfortably.\"",
+      "targetSentence": "Please keep my bangs above my eyes so I can read comfortably.",
+      "options": [
+        "him",
+        "but",
+        "so",
+        "or"
+      ],
+      "correctOption": "so",
+      "explanation": "\"So\" introduces the intended result of the haircut."
+    },
+    {
+      "id": "s136-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the booking sentence: \"I booked an appointment with Rosa ___ she always listens carefully.\"",
+      "targetSentence": "I booked an appointment with Rosa because she always listens carefully.",
+      "options": [
+        "it",
+        "because",
+        "or",
+        "but"
+      ],
+      "correctOption": "because",
+      "explanation": "\"Because\" explains why you chose that stylist."
+    },
+    {
+      "id": "s136-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the pronoun error for \"hair\".",
+      "flawedSentence": "My hair is getting thick, so please thin them out slightly.",
+      "targetSentence": "My hair is getting thick, so please thin it out slightly.",
+      "options": [
+        "My hair is getting thick, so please thin it out slightly.",
+        "My hair are getting thick, so please thin it out slightly.",
+        "My hairs are getting thick, so please thin them out slightly.",
+        "My hair is getting thick, so please thin him out slightly."
+      ],
+      "correctOption": "My hair is getting thick, so please thin it out slightly.",
+      "explanation": "Treat \"hair\" as singular uncountable (\"is\", \"it\")."
+    },
+    {
+      "id": "s136-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the customer's length request.",
+      "targetSentence": "Please take off two centimeters and leave the back natural.",
+      "hint": "Listen for \"take off\" and \"two centimeters\".",
+      "explanation": "Giving an exact measurement helps the stylist match your expectation."
+    },
+    {
+      "id": "s136-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this salon request aloud politely and clearly.",
+      "targetSentence": "I'd prefer a light trim today because I am growing out my length.",
+      "phoneticTip": "Stress \"light trim\" and \"growing out\" clearly.",
+      "explanation": "Explaining that you are growing your hair out prevents cutting too much off."
+    },
+    {
+      "id": "s136-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya hanya ingin merapikan sedikit ujung rambut saya, jangan terlalu pendek.",
+      "prompt": "Translate into English: \"Saya hanya ingin merapikan sedikit ujung rambut saya, jangan terlalu pendek.\"",
+      "targetSentence": "I just want a light trim on the ends, not too short.",
+      "options": [
+        "I forgot my haircut appointment at the barber yesterday.",
+        "I want to dye my hair bright green today.",
+        "I just want a light trim on the ends, not too short.",
+        "Please cut all my hair as short as possible."
+      ],
+      "correctOption": "I just want a light trim on the ends, not too short.",
+      "explanation": "\"Merapikan sedikit ujung rambut\" = a light trim on the ends."
+    },
+    {
+      "id": "s136-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I left a tip for the stylist because she did a great job.\"",
+      "targetSentence": "Saya memberi uang tip untuk penata rambut karena hasilnya sangat rapi.",
+      "options": [
+        "Penata rambut itu membatalkan jadwal kunjungan saya pagi ini.",
+        "Saya meminta diskon kepada penata rambut sebelum membayar.",
+        "Saya lebih suka memotong poni sendiri di rumah.",
+        "Saya memberi uang tip untuk penata rambut karena hasilnya sangat rapi."
+      ],
+      "correctOption": "Saya memberi uang tip untuk penata rambut karena hasilnya sangat rapi.",
+      "explanation": "\"Left a tip\" = memberi uang tip; \"stylist\" = penata rambut."
+    },
+    {
+      "id": "s136-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each salon word with its Indonesian meaning.",
+      "targetSentence": "Matched four haircut and salon terms.",
+      "pairs": [
+        {
+          "left": "trim",
+          "right": "potong rapi sedikit"
+        },
+        {
+          "left": "stylist",
+          "right": "penata rambut"
+        },
+        {
+          "left": "bangs",
+          "right": "poni"
+        },
+        {
+          "left": "length",
+          "right": "panjang rambut"
+        }
+      ],
+      "explanation": "Key vocabulary for booking and explaining haircuts."
+    },
+    {
+      "id": "s136-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick chat in the barber chair.",
+      "targetSentence": "Barber: How would you like your hair cut today? Client: Just a neat trim on the sides, and keep the top medium. Barber: Got it, I will show you the length with a mirror first.",
+      "dialogueLines": [
+        {
+          "speaker": "Client",
+          "text": "Just a neat trim on the sides, and keep the top medium."
+        },
+        {
+          "speaker": "Barber",
+          "text": "Got it, I will show you the length with a mirror first."
+        },
+        {
+          "speaker": "Barber",
+          "text": "How would you like your hair cut today?"
+        }
+      ],
+      "correctOrder": [
+        "Barber: How would you like your hair cut today?",
+        "Client: Just a neat trim on the sides, and keep the top medium.",
+        "Barber: Got it, I will show you the length with a mirror first."
+      ],
+      "explanation": "Stylist asks -> client gives clear length preferences -> stylist confirms."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s136-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 135,
+      "prompt": "[Review from Stage 135] Complete the polite request: \"___ I book a Saturday trim with Rosa, please?\"",
+      "targetSentence": "Could I book a Saturday trim with Rosa, please?",
+      "options": [
+        "Could",
+        "Was",
+        "Am",
+        "Did"
+      ],
+      "correctOption": "Could",
+      "explanation": "Reviews \"Could I + base verb + please?\" for polite service requests."
+    },
+    {
+      "id": "s136-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 124,
+      "prompt": "[Review from Stage 124] Complete the fixed plan: \"I ___ getting my hair cut at four on Friday.\"",
+      "targetSentence": "I am getting my hair cut at four on Friday.",
+      "options": [
+        "be",
+        "am",
+        "are",
+        "is"
+      ],
+      "correctOption": "am",
+      "explanation": "Reviews present continuous for confirmed appointments."
+    }
+  ],
+  "contentStatus": "authored"
+}

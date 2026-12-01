@@ -1,0 +1,322 @@
+{
+  "stageId": 279,
+  "stageNumber": 279,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Simplifying Complex Workflows for Non-Tech",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Analogies & plain-English paraphrasing",
+  "vocabTheme": "Pipelines, APIs, security, automation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Analogies & plain-English paraphrasing for non-technical audiences",
+    "grammarSummary": "Translate engineering concepts like APIs and data pipelines into everyday analogies, using \"What matters most is...\" and \"Despite + -ing\" to keep executives focused on outcomes instead of jargon.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Think of an API as a restaurant waiter who carries your request to the kitchen and returns with the exact dish.",
+      "What matters most is that encryption locks every payroll file before it leaves your office.",
+      "Despite running complex automation behind the scenes, the staff only clicks one approval button."
+    ],
+    "indonesianNote": "Saat menjelaskan alur teknis kepada audiens non-teknis, ubah istilah seperti API atau pipeline menjadi analogi sehari-hari, lalu soroti manfaat bisnisnya dengan frasa seperti \"What matters most is...\".",
+    "vocab": [
+      {
+        "word": "pipeline",
+        "pos": "noun",
+        "ipa": "/ˈpaɪplaɪn/",
+        "meaningEn": "An automated path that moves and cleans data between tools",
+        "glossId": "jalur aliran data",
+        "example": "Our nightly data pipeline cleans raw sales logs before breakfast."
+      },
+      {
+        "word": "API",
+        "pos": "noun",
+        "ipa": "/ˌeɪ piː ˈaɪ/",
+        "meaningEn": "A standardized bridge allowing two software systems to exchange data",
+        "glossId": "antarmuka penghubung sistem",
+        "example": "An API lets your accounting tool pull live orders automatically."
+      },
+      {
+        "word": "automation",
+        "pos": "noun",
+        "ipa": "/ˌɔːtəˈmeɪʃən/",
+        "meaningEn": "Software rules that run repetitive tasks without manual clicks",
+        "glossId": "otomatisasi proses",
+        "example": "Invoice automation eliminates manual copy-pasting every Friday afternoon."
+      },
+      {
+        "word": "encryption",
+        "pos": "noun",
+        "ipa": "/ɪnˈkrɪpʃən/",
+        "meaningEn": "Scrambling data into secure code only authorized users can unlock",
+        "glossId": "enkripsi keamanan data",
+        "example": "End-to-end encryption protects client contracts in transit and storage."
+      },
+      {
+        "word": "analogy",
+        "pos": "noun",
+        "ipa": "/əˈnælədʒi/",
+        "meaningEn": "A familiar comparison used to clarify an unfamiliar technical idea",
+        "glossId": "analogi pembanding",
+        "example": "Comparing a firewall to a building reception desk made security intuitive."
+      },
+      {
+        "word": "jargon",
+        "pos": "noun",
+        "ipa": "/ˈdʒɑːrɡən/",
+        "meaningEn": "Specialized technical terms that outsiders often find confusing",
+        "glossId": "istilah teknis rumit",
+        "example": "Trimming cloud jargon helped the finance committee approve the budget."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s279-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to focus a non-technical buyer on security outcomes.",
+      "targetSentence": "What matters most is that encryption keeps every client contract private.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "that",
+        "encryption",
+        "keeps",
+        "every",
+        "client",
+        "contract",
+        "private",
+        "public",
+        "does"
+      ],
+      "hint": "Start with \"What matters most is that\".",
+      "explanation": "Plain-English framing puts business protection ahead of cryptographic acronyms."
+    },
+    {
+      "id": "s279-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence contrasting backend complexity with a simple user experience.",
+      "targetSentence": "Despite running automated pipelines overnight, your operations team sees one clean summary.",
+      "wordTiles": [
+        "despite",
+        "running",
+        "automated",
+        "pipelines",
+        "overnight",
+        "your",
+        "operations",
+        "team",
+        "sees",
+        "one",
+        "clean",
+        "summary",
+        "manual",
+        "although"
+      ],
+      "hint": "Open with \"Despite running automated pipelines overnight\".",
+      "explanation": "Shows non-technical leaders that sophistication stays invisible to daily staff."
+    },
+    {
+      "id": "s279-ex03",
+      "type": "word_bank",
+      "prompt": "Put this coaching suggestion for simplifying a deck in order.",
+      "targetSentence": "We might want to replace API jargon with a simple postal analogy.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "replace",
+        "api",
+        "jargon",
+        "with",
+        "a",
+        "simple",
+        "postal",
+        "analogy",
+        "add",
+        "complex"
+      ],
+      "hint": "Use \"We might want to replace... with...\".",
+      "explanation": "Suggesting a concrete analogy makes engineering slides accessible to executives."
+    },
+    {
+      "id": "s279-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the communication debrief: \"The dense architecture diagram ___ confused the legal team during yesterday's briefing.\"",
+      "targetSentence": "The dense architecture diagram must have confused the legal team during yesterday's briefing.",
+      "options": [
+        "could has",
+        "must have",
+        "might had",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" expresses a strong deduction based on audience reactions."
+    },
+    {
+      "id": "s279-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the analogy framing: \"___ relying on three separate databases, the portal feels like a single filing cabinet.\"",
+      "targetSentence": "In spite of relying on three separate databases, the portal feels like a single filing cabinet.",
+      "options": [
+        "Because",
+        "Unless",
+        "In spite of",
+        "Although"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" pairs directly with the gerund \"relying\"."
+    },
+    {
+      "id": "s279-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past conditional grammar.",
+      "flawedSentence": "Had we used a plain-English analogy first, the board would understood our automation plan faster.",
+      "targetSentence": "Had we used a plain-English analogy first, the board would have understood our automation plan faster.",
+      "options": [
+        "Had we used a plain-English analogy first, the board would have understood our automation plan faster.",
+        "Had we use a plain-English analogy first, the board would have understood our automation plan faster.",
+        "Had we using a plain-English analogy first, the board would understood our automation plan faster.",
+        "Had we used a plain-English analogy first, the board will have understood our automation plan faster."
+      ],
+      "correctOption": "Had we used a plain-English analogy first, the board would have understood our automation plan faster.",
+      "explanation": "Inverted third conditionals require \"would have + past participle\" in the result clause."
+    },
+    {
+      "id": "s279-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact plain-English explanation.",
+      "targetSentence": "You could have compared our security gateway to a digital badge scanner.",
+      "hint": "Listen for \"could have compared\" and \"badge scanner\".",
+      "explanation": "Everyday physical comparisons make cybersecurity layers instantly understandable."
+    },
+    {
+      "id": "s279-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this plain-English paraphrase smoothly to a non-technical stakeholder.",
+      "targetSentence": "I'd rather you explained the customer benefit before mentioning our backend pipelines.",
+      "phoneticTip": "Stress \"customer benefit\" and \"backend pipelines\" to clarify the order.",
+      "explanation": "Leading with business impact keeps non-technical decision-makers engaged."
+    },
+    {
+      "id": "s279-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Otomatisasi ini mungkin telah menghemat sepuluh jam kerja manual bagi tim operasional.",
+      "prompt": "Translate into English: \"Otomatisasi ini mungkin telah menghemat sepuluh jam kerja manual bagi tim operasional.\"",
+      "targetSentence": "This automation might have saved the operations team ten manual hours.",
+      "options": [
+        "This manual process replaced ten automated pipelines yesterday.",
+        "This automation definitely added ten manual hours for the operations team.",
+        "This automation might have saved the operations team ten manual hours.",
+        "This automation might has saved the operations team ten manual hours."
+      ],
+      "correctOption": "This automation might have saved the operations team ten manual hours.",
+      "explanation": "\"Mungkin telah menghemat\" maps cleanly to \"might have saved\"."
+    },
+    {
+      "id": "s279-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What matters most is explaining our security layer without heavy jargon.\"",
+      "targetSentence": "Yang paling penting adalah menjelaskan lapisan keamanan kita tanpa istilah teknis yang rumit.",
+      "options": [
+        "Yang paling penting adalah menjelaskan lapisan keamanan kita tanpa istilah teknis yang rumit.",
+        "Jalur aliran data baru belum terhubung dengan sistem akuntansi perusahaan.",
+        "Tim teknik memilih menunda diskusi keamanan hingga kuartal berikutnya.",
+        "Kita harus memasukkan seluruh kode program ke dalam presentasi untuk tim hukum."
+      ],
+      "correctOption": "Yang paling penting adalah menjelaskan lapisan keamanan kita tanpa istilah teknis yang rumit.",
+      "explanation": "Natural Indonesian rendering of cleft emphasis plus plain-English clarity."
+    },
+    {
+      "id": "s279-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each workflow simplification term with its Indonesian meaning.",
+      "targetSentence": "Matched four technical simplification terms.",
+      "pairs": [
+        {
+          "left": "pipeline",
+          "right": "jalur aliran data"
+        },
+        {
+          "left": "automation",
+          "right": "otomatisasi proses"
+        },
+        {
+          "left": "encryption",
+          "right": "enkripsi keamanan data"
+        },
+        {
+          "left": "jargon",
+          "right": "istilah teknis rumit"
+        }
+      ],
+      "explanation": "Key terms for bridging engineering teams and non-technical stakeholders."
+    },
+    {
+      "id": "s279-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this executive translation moment into natural order.",
+      "targetSentence": "CFO: Could you explain what this webhook pipeline actually does for billing? Architect: Think of it like an instant courier that delivers paid receipts to accounting automatically. CFO: That analogy makes total sense—we might want to use it in the board memo.",
+      "dialogueLines": [
+        {
+          "speaker": "Architect",
+          "text": "Think of it like an instant courier that delivers paid receipts to accounting automatically."
+        },
+        {
+          "speaker": "CFO",
+          "text": "That analogy makes total sense—we might want to use it in the board memo."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Could you explain what this webhook pipeline actually does for billing?"
+        }
+      ],
+      "correctOrder": [
+        "CFO: Could you explain what this webhook pipeline actually does for billing?",
+        "Architect: Think of it like an instant courier that delivers paid receipts to accounting automatically.",
+        "CFO: That analogy makes total sense—we might want to use it in the board memo."
+      ],
+      "explanation": "Executive asks for plain English -> architect gives concrete analogy -> executive adopts it."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s279-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 234,
+      "prompt": "[Review from Stage 234] Complete the crisp summary opener: \"In short, the main ___ is that staff no longer re-enter orders manually.\"",
+      "targetSentence": "In short, the main takeaway is that staff no longer re-enter orders manually.",
+      "options": [
+        "took",
+        "takeout",
+        "taking",
+        "takeaway"
+      ],
+      "correctOption": "takeaway",
+      "explanation": "\"Main takeaway\" highlights the core message of an explanation."
+    },
+    {
+      "id": "s279-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 275,
+      "prompt": "[Review from Stage 275] Complete the ROI relative clause: \"Automated alerts, ___ cut manual triage in half, launch next month.\"",
+      "targetSentence": "Automated alerts, which cut manual triage in half, launch next month.",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "whom"
+      ],
+      "correctOption": "which",
+      "explanation": "Reviews Stage 275 non-defining \", which...\" for embedding ROI context."
+    }
+  ],
+  "contentStatus": "authored"
+}

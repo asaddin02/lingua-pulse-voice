@@ -1,0 +1,268 @@
+{
+  "stageId": 53,
+  "stageNumber": 53,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Can & Can't for Abilities",
+  "focusTag": "can_cant_ability",
+  "grammarFocus": "Weak /kən/ vs. strong /kænt/ pronunciation",
+  "vocabTheme": "Drive, swim, play guitar, speak",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Weak /kən/ vs. strong /kænt/ pronunciation",
+    "grammarSummary": "In natural English, positive \"can\" is quick and weak (/kən/), while negative \"can't\" is stressed with a wide open /æ/ vowel (/kænt/) so listeners hear the difference.",
+    "grammarFormula": "Subject + can / can't + base verb | Can + subject + base verb?",
+    "grammarExamples": [
+      "I can swim across the pool, but I can't dive yet.",
+      "She can play guitar well, though she can't read sheet music.",
+      "Can you drive a manual car in heavy traffic?"
+    ],
+    "indonesianNote": "Di percakapan cepat, huruf /t/ di akhir \"can't\" sering terdengar halus. Kunci membedakannya dari \"can\" adalah panjang dan tekanan vokal: \"can\" diucapkan cepat dan lemah (/kən/), sedangkan \"can't\" ditekankan dan dibuka lebar (/kænt/).",
+    "vocab": [
+      {
+        "word": "drive",
+        "pos": "verb",
+        "ipa": "/draɪv/",
+        "meaningEn": "To control and operate a car or truck",
+        "glossId": "menyetir",
+        "example": "My older brother can drive safely at night."
+      },
+      {
+        "word": "swim",
+        "pos": "verb",
+        "ipa": "/swɪm/",
+        "meaningEn": "To move through water using arms and legs",
+        "glossId": "berenang",
+        "example": "Our youngest cousin can swim very fast."
+      },
+      {
+        "word": "guitar",
+        "pos": "noun",
+        "ipa": "/ɡɪˈtɑːr/",
+        "meaningEn": "A musical instrument with six strings",
+        "glossId": "gitar",
+        "example": "Can you play guitar around the campfire?"
+      },
+      {
+        "word": "speak",
+        "pos": "verb",
+        "ipa": "/spiːk/",
+        "meaningEn": "To talk or communicate in a language",
+        "glossId": "berbicara",
+        "example": "She can speak three languages clearly."
+      },
+      {
+        "word": "cook",
+        "pos": "verb",
+        "ipa": "/kʊk/",
+        "meaningEn": "To heat and prepare food to eat",
+        "glossId": "memasak",
+        "example": "He can cook fried rice, but he can't bake bread."
+      },
+      {
+        "word": "skate",
+        "pos": "verb",
+        "ipa": "/skeɪt/",
+        "meaningEn": "To glide smoothly on ice or wheels",
+        "glossId": "berseluncur",
+        "example": "I can't skate on ice without holding the rail."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s53-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, keeping \"can\" quick (/kən/) and stressing \"swim\".",
+      "targetSentence": "I can swim well in deep water.",
+      "phoneticTip": "Say \"I can\" quickly as /aɪ kən/, then punch \"swim\" and \"deep\".",
+      "explanation": "Weak /kən/ lets the main action verb carry the sentence stress."
+    },
+    {
+      "id": "s53-ex02",
+      "type": "speak_phrase",
+      "prompt": "Say this negative ability aloud with a strong, clear \"can't\".",
+      "targetSentence": "I can't drive a big truck yet.",
+      "phoneticTip": "Drop your jaw wide for /æ/ in \"can't\" (/kænt/) and stress it firmly.",
+      "explanation": "Stressing \"can't\" makes your negative meaning unmistakable."
+    },
+    {
+      "id": "s53-ex03",
+      "type": "speak_phrase",
+      "prompt": "Contrast weak \"can\" and strong \"can't\" in one smooth sentence.",
+      "targetSentence": "She can play guitar, but she can't sing loudly.",
+      "phoneticTip": "Glide over \"can\" (/kən/), then stress \"can't\" (/kænt/) after \"but\".",
+      "explanation": "Side-by-side contrast builds natural spoken rhythm."
+    },
+    {
+      "id": "s53-ex04",
+      "type": "speak_phrase",
+      "prompt": "Ask this ability question with rising intonation at the end.",
+      "targetSentence": "Can you speak Japanese or Korean?",
+      "phoneticTip": "Keep \"Can you\" light and lift your voice on the last word.",
+      "explanation": "Yes/No ability questions naturally rise at the end."
+    },
+    {
+      "id": "s53-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice a polite negative reply with clear vowel quality.",
+      "targetSentence": "Sorry, we can't fix the flat tire here.",
+      "phoneticTip": "Stress \"can't\" and \"fix\" with crisp consonants.",
+      "explanation": "Clear pronunciation prevents listeners from hearing \"can\" by mistake."
+    },
+    {
+      "id": "s53-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this upbeat ability statement with clear pacing.",
+      "targetSentence": "My dad can cook spicy noodles for ten guests.",
+      "phoneticTip": "Reduce \"can\" to /kən/ and stress \"cook\" and \"spicy\".",
+      "explanation": "Keeping \"can\" unstressed sounds fluent and natural."
+    },
+    {
+      "id": "s53-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "bad",
+      "options": [
+        "bad",
+        "bed"
+      ],
+      "correctOption": "bad",
+      "minimalPair": {
+        "targetWord": "bad",
+        "contrastWord": "bed",
+        "targetIpa": "/bæd/",
+        "contrastIpa": "/bɛd/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Listen for the wide open jaw vowel /æ/ in \"bad\" (the same vowel as \"can't\").",
+      "explanation": "Mastering open /æ/ helps make \"can't\" sound crisp and clear."
+    },
+    {
+      "id": "s53-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "man",
+      "options": [
+        "men",
+        "man"
+      ],
+      "correctOption": "man",
+      "minimalPair": {
+        "targetWord": "man",
+        "contrastWord": "men",
+        "targetIpa": "/mæn/",
+        "contrastIpa": "/mɛn/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "\"Man\" uses low, open /æ/, while \"men\" uses mid-open /ɛ/.",
+      "explanation": "Separating /æ/ and /ɛ/ sharpens both vocabulary and \"can't\" clarity."
+    },
+    {
+      "id": "s53-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type whether the speaker can or can't do this.",
+      "targetSentence": "He can drive a scooter, but he can't swim.",
+      "hint": "Listen closely for weak \"can\" and stressed \"can't\".",
+      "explanation": "Trains your ear to catch affirmative vs. negative abilities."
+    },
+    {
+      "id": "s53-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact ability question.",
+      "targetSentence": "Can your sister skate on ice without falling?",
+      "hint": "Start with \"Can your sister\".",
+      "explanation": "Practices hearing unstressed \"Can\" at the start of a question."
+    },
+    {
+      "id": "s53-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this music club chat in natural order.",
+      "targetSentence": "Toby: Can you play the guitar for our song? Sari: I can play basic chords, but I can't read music. Toby: No problem, basic chords are enough!",
+      "dialogueLines": [
+        {
+          "speaker": "Sari",
+          "text": "I can play basic chords, but I can't read music."
+        },
+        {
+          "speaker": "Toby",
+          "text": "No problem, basic chords are enough!"
+        },
+        {
+          "speaker": "Toby",
+          "text": "Can you play the guitar for our song?"
+        }
+      ],
+      "correctOrder": [
+        "Toby: Can you play the guitar for our song?",
+        "Sari: I can play basic chords, but I can't read music.",
+        "Toby: No problem, basic chords are enough!"
+      ],
+      "explanation": "Ask about ability -> share what you can and can't do -> reassure."
+    },
+    {
+      "id": "s53-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this road trip planning exchange.",
+      "targetSentence": "Maya: Can you drive the rental van tomorrow? Leo: Sorry, I can't drive a van, only small cars. Maya: Okay, I can drive us to the beach.",
+      "dialogueLines": [
+        {
+          "speaker": "Leo",
+          "text": "Sorry, I can't drive a van, only small cars."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Okay, I can drive us to the beach."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Can you drive the rental van tomorrow?"
+        }
+      ],
+      "correctOrder": [
+        "Maya: Can you drive the rental van tomorrow?",
+        "Leo: Sorry, I can't drive a van, only small cars.",
+        "Maya: Okay, I can drive us to the beach."
+      ],
+      "explanation": "Ask who can drive -> explain limitation with \"can't\" -> offer solution."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s53-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 52,
+      "prompt": "[Review from Stage 52] Complete: \"We ___ cycling every Sunday morning.\"",
+      "targetSentence": "We go cycling every Sunday morning.",
+      "options": [
+        "do",
+        "play",
+        "go",
+        "can"
+      ],
+      "correctOption": "go",
+      "explanation": "Reviews Stage 52 \"go\" + -ing sport."
+    },
+    {
+      "id": "s53-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 51,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia suka memasak sup hangat.",
+      "prompt": "[Review from Stage 51] Translate: \"Dia suka memasak sup hangat.\"",
+      "targetSentence": "She likes cooking warm soup.",
+      "options": [
+        "She likes cooking warm soup.",
+        "We enjoy painting bright rooms.",
+        "She can swim in warm water.",
+        "He plays football every afternoon."
+      ],
+      "correctOption": "She likes cooking warm soup.",
+      "explanation": "Reviews Stage 51 \"likes + verb-ing\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

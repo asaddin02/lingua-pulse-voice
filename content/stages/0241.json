@@ -1,0 +1,315 @@
+{
+  "stageId": 241,
+  "stageNumber": 241,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Describing a Memorable Learning Experience",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Narrative tenses + reflection",
+  "vocabTheme": "Breakthroughs, mentors, practice",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Narrative tenses + reflection",
+    "grammarSummary": "Weave past continuous (background), past simple (turning point), and past perfect (earlier preparation) together, then reflect on how that experience shaped you using conditionals.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I was struggling with public speaking until my mentor showed me how to pause between ideas.",
+      "Because I had practiced every evening, my first conference talk went smoothly.",
+      "If I hadn't met that coach, I wouldn't feel so confident presenting in English today."
+    ],
+    "indonesianNote": "Saat menceritakan pengalaman belajar yang berkesan, padukan past continuous (latar situasi), past simple (momen penting), dan past perfect (latihan sebelumnya) agar alur cerita terasa hidup.",
+    "vocab": [
+      {
+        "word": "breakthrough",
+        "pos": "noun",
+        "ipa": "/ˈbreɪkθruː/",
+        "meaningEn": "A sudden leap forward after steady, difficult practice",
+        "glossId": "terobosan belajar",
+        "example": "My biggest breakthrough came when I stopped translating word by word."
+      },
+      {
+        "word": "mentor",
+        "pos": "noun",
+        "ipa": "/ˈmɛntɔːr/",
+        "meaningEn": "An experienced guide who advises and encourages a learner",
+        "glossId": "pembimbing",
+        "example": "A patient mentor helped me turn messy notes into clear stories."
+      },
+      {
+        "word": "persistence",
+        "pos": "noun",
+        "ipa": "/pərˈsɪstəns/",
+        "meaningEn": "Continuing steadily even when progress feels slow",
+        "glossId": "ketekunan",
+        "example": "Daily persistence mattered more than natural talent."
+      },
+      {
+        "word": "overcome",
+        "pos": "verb",
+        "ipa": "/ˌoʊvərˈkʌm/",
+        "meaningEn": "To succeed in dealing with a difficult fear or obstacle",
+        "glossId": "mengatasi",
+        "example": "Recording short voice memos helped me overcome stage fright."
+      },
+      {
+        "word": "setback",
+        "pos": "noun",
+        "ipa": "/ˈsɛtbæk/",
+        "meaningEn": "A temporary problem that slows down your progress",
+        "glossId": "hambatan sementara",
+        "example": "Failing my first mock test felt like a setback, yet it taught me focus."
+      },
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "A meaningful stage marking real growth or achievement",
+        "glossId": "tonggak pencapaian",
+        "example": "Leading my first English workshop was a proud milestone."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s241-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to reflect on a mentor's impact.",
+      "targetSentence": "If she hadn't encouraged me, I would have quit.",
+      "wordTiles": [
+        "if",
+        "she",
+        "hadn't",
+        "encouraged",
+        "me",
+        "i",
+        "would",
+        "have",
+        "quit",
+        "encourage",
+        "quitting"
+      ],
+      "hint": "Pair \"If she hadn't encouraged me\" with \"I would have quit\".",
+      "explanation": "Third conditional highlights how a mentor changed your learning path."
+    },
+    {
+      "id": "s241-ex02",
+      "type": "word_bank",
+      "prompt": "Build a narrative sentence showing earlier preparation before a breakthrough.",
+      "targetSentence": "I had practiced daily before I reached my breakthrough.",
+      "wordTiles": [
+        "i",
+        "had",
+        "practiced",
+        "daily",
+        "before",
+        "i",
+        "reached",
+        "my",
+        "breakthrough",
+        "have",
+        "reaching"
+      ],
+      "hint": "Use past perfect \"had practiced\" for the earlier action.",
+      "explanation": "Past perfect sets up the effort that happened before the past simple turning point."
+    },
+    {
+      "id": "s241-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask someone about their proudest learning moment.",
+      "targetSentence": "Could you tell me when you overcame your biggest setback?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "when",
+        "you",
+        "overcame",
+        "your",
+        "biggest",
+        "setback",
+        "did",
+        "overcome"
+      ],
+      "hint": "Keep statement order \"when you overcame\" without \"did\".",
+      "explanation": "Indirect questions invite thoughtful personal stories naturally."
+    },
+    {
+      "id": "s241-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the narrative: \"I ___ preparing my slides when my mentor suggested a stronger opening.\"",
+      "targetSentence": "I was preparing my slides when my mentor suggested a stronger opening.",
+      "options": [
+        "had",
+        "would",
+        "was",
+        "am"
+      ],
+      "correctOption": "was",
+      "explanation": "Past continuous (\"was preparing\") sets the background interrupted by a past simple event."
+    },
+    {
+      "id": "s241-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the reflection: \"If I could advise my younger self, I ___ celebrate small milestones.\"",
+      "targetSentence": "If I could advise my younger self, I would celebrate small milestones.",
+      "options": [
+        "will",
+        "would",
+        "had",
+        "am"
+      ],
+      "correctOption": "would",
+      "explanation": "Reflective hypothetical advice pairs \"If I could...\" with \"I would + base verb\"."
+    },
+    {
+      "id": "s241-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past perfect tense error.",
+      "flawedSentence": "By the time the workshop ended, I had learn how to structure my speech.",
+      "targetSentence": "By the time the workshop ended, I had learned how to structure my speech.",
+      "options": [
+        "By the time the workshop ended, I had learning how to structure my speech.",
+        "By the time the workshop ended, I have learn how to structure my speech.",
+        "By the time the workshop ended, I was learned how to structure my speech.",
+        "By the time the workshop ended, I had learned how to structure my speech."
+      ],
+      "correctOption": "By the time the workshop ended, I had learned how to structure my speech.",
+      "explanation": "Past perfect requires \"had + past participle\" (\"had learned\")."
+    },
+    {
+      "id": "s241-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact reflective sentence.",
+      "targetSentence": "I used to dread speaking up, yet steady persistence changed everything.",
+      "hint": "Notice \"used to dread\" followed by \"steady persistence\".",
+      "explanation": "Contrasting past fear with present growth makes learning stories compelling."
+    },
+    {
+      "id": "s241-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this reflection aloud with warm, proud emphasis.",
+      "targetSentence": "If I hadn't recorded my practice sessions, I wouldn't have spotted my pacing habits.",
+      "phoneticTip": "Stress \"recorded\", \"spotted\", and \"pacing habits\" clearly.",
+      "explanation": "Blending \"wouldn't have\" smoothly keeps reflective stories conversational."
+    },
+    {
+      "id": "s241-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ketekunan setiap hari membantu saya mengatasi rasa gugup saat berbicara.",
+      "prompt": "Translate into English: \"Ketekunan setiap hari membantu saya mengatasi rasa gugup saat berbicara.\"",
+      "targetSentence": "Daily persistence helped me overcome my nervousness when speaking.",
+      "options": [
+        "Daily persistence helped me overcome my nervousness when speaking.",
+        "Daily mentors overcame my speech without any practice.",
+        "Rare practice helped me keep my nervousness forever.",
+        "Daily setbacks forced me to stop speaking in public."
+      ],
+      "correctOption": "Daily persistence helped me overcome my nervousness when speaking.",
+      "explanation": "\"Ketekunan\" = persistence; \"mengatasi\" = overcome."
+    },
+    {
+      "id": "s241-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Passing that coding interview felt like a huge breakthrough after months of effort.\"",
+      "targetSentence": "Lolos wawancara pemrograman itu terasa seperti terobosan besar setelah berbulan-bulan berusaha.",
+      "options": [
+        "Lolos wawancara pemrograman itu terasa seperti terobosan besar setelah berbulan-bulan berusaha.",
+        "Wawancara pemrograman tersebut dibatalkan sebelum saya sempat mencobanya.",
+        "Gagal dalam wawancara pemrograman membuat saya berhenti belajar selama berbulan-bulan.",
+        "Berbulan-bulan belajar terasa sia-sia setelah wawancara selesai."
+      ],
+      "correctOption": "Lolos wawancara pemrograman itu terasa seperti terobosan besar setelah berbulan-bulan berusaha.",
+      "explanation": "\"Felt like a huge breakthrough\" diterjemahkan alami sebagai \"terasa seperti terobosan besar\"."
+    },
+    {
+      "id": "s241-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each learning-journey word with its Indonesian meaning.",
+      "targetSentence": "Matched four learning-journey terms.",
+      "pairs": [
+        {
+          "left": "breakthrough",
+          "right": "terobosan belajar"
+        },
+        {
+          "left": "persistence",
+          "right": "ketekunan"
+        },
+        {
+          "left": "setback",
+          "right": "hambatan sementara"
+        },
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian"
+        }
+      ],
+      "explanation": "Key vocabulary for telling authentic personal growth stories."
+    },
+    {
+      "id": "s241-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this interview story about learning a new skill into natural order.",
+      "targetSentence": "Interviewer: Could you tell me about a tough skill you mastered recently? Putra: Sure—I had struggled with data charts until a mentor walked me through real cases. Interviewer: That sounds like a memorable breakthrough for your career.",
+      "dialogueLines": [
+        {
+          "speaker": "Interviewer",
+          "text": "That sounds like a memorable breakthrough for your career."
+        },
+        {
+          "speaker": "Putra",
+          "text": "Sure—I had struggled with data charts until a mentor walked me through real cases."
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Could you tell me about a tough skill you mastered recently?"
+        }
+      ],
+      "correctOrder": [
+        "Interviewer: Could you tell me about a tough skill you mastered recently?",
+        "Putra: Sure—I had struggled with data charts until a mentor walked me through real cases.",
+        "Interviewer: That sounds like a memorable breakthrough for your career."
+      ],
+      "explanation": "Interview prompt -> past perfect struggle + turning point -> appreciative takeaway."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s241-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 240,
+      "prompt": "[Review from Stage 240] Complete the preference: \"I would ___ take a slower train than rush through the airport.\"",
+      "targetSentence": "I would rather take a slower train than rush through the airport.",
+      "options": [
+        "prefer",
+        "rather",
+        "better",
+        "sooner to"
+      ],
+      "correctOption": "rather",
+      "explanation": "Reviews Stage 240 preference expression \"would rather ... than\"."
+    },
+    {
+      "id": "s241-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 234,
+      "prompt": "[Review from Stage 234] Complete: \"The author backed her argument with solid survey ___.\"",
+      "targetSentence": "The author backed her argument with solid survey evidence.",
+      "options": [
+        "commute",
+        "headline",
+        "pacing",
+        "evidence"
+      ],
+      "correctOption": "evidence",
+      "explanation": "Reviews Stage 234 article summary vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

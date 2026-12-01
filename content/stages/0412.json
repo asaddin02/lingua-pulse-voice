@@ -1,0 +1,322 @@
+{
+  "stageId": 412,
+  "stageNumber": 412,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Navigating Cross-Border Legal Negotiations",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Formal qualifiers & diplomatic persistence",
+  "vocabTheme": "Jurisdiction, compliance, milestones",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Navigating Cross-Border Legal Negotiations",
+    "grammarSummary": "Cross-border contract negotiations hinge on precise legal qualifiers, diplomatic persistence, and airtight C1 conditional and subjunctive clauses covering jurisdiction, arbitration, compliance, and milestone-gated payments.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "It is imperative that governing law and arbitration venue remain neutral for both signatories.",
+      "Provided that local data-transfer filings clear before launch, Milestone Two releases automatically.",
+      "Were a regulatory change to restrict cross-border transfers, both parties would negotiate a good-faith addendum."
+    ],
+    "indonesianNote": "Dalam negosiasi hukum lintas negara, ketepatan istilah seperti 'jurisdiction' (yurisdiksi hukum) dan 'arbitration' (arbitrase netral) harus dipadukan dengan gaya diplomasi yang tekun namun tidak konfrontatif.",
+    "vocab": [
+      {
+        "word": "jurisdiction",
+        "pos": "noun",
+        "ipa": "/ˌdʒʊrɪsˈdɪkʃən/",
+        "meaningEn": "The official legal territory whose courts and statutes govern a contract",
+        "glossId": "yurisdiksi hukum",
+        "example": "Both counsel agreed to designate Singapore as the neutral arbitration jurisdiction."
+      },
+      {
+        "word": "indemnity",
+        "pos": "noun",
+        "ipa": "/ɪnˈdɛmnəti/",
+        "meaningEn": "A contractual obligation to compensate a party for specified losses",
+        "glossId": "ganti rugi kontraktual",
+        "example": "We capped intellectual-property indemnity at twice the annual contract value."
+      },
+      {
+        "word": "arbitration",
+        "pos": "noun",
+        "ipa": "/ˌɑːrbɪˈtreɪʃən/",
+        "meaningEn": "Private dispute resolution by neutral specialists outside public courts",
+        "glossId": "arbitrase netral",
+        "example": "Binding arbitration resolves cross-border commercial disputes faster than litigation."
+      },
+      {
+        "word": "addendum",
+        "pos": "noun",
+        "ipa": "/əˈdɛndəm/",
+        "meaningEn": "A formal written supplement modifying or extending an existing agreement",
+        "glossId": "adendum perjanjian",
+        "example": "Counsel attached a data-processing addendum to satisfy European privacy rules."
+      },
+      {
+        "word": "stipulation",
+        "pos": "noun",
+        "ipa": "/ˌstɪpjəˈleɪʃən/",
+        "meaningEn": "A specific condition or requirement explicitly stated in a contract",
+        "glossId": "ketentuan syarat",
+        "example": "One key stipulation ties escrow release to third-party compliance sign-off."
+      },
+      {
+        "word": "good faith",
+        "pos": "noun",
+        "ipa": "/ɡʊd feɪθ/",
+        "meaningEn": "Honest, cooperative intent to honor the spirit of an agreement",
+        "glossId": "iktikad baik",
+        "example": "Both sides committed to renegotiate in good faith if tax statutes change."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s412-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to establish a neutral dispute-resolution mandate.",
+      "targetSentence": "It is imperative that cross-border disputes proceed to neutral arbitration first.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "cross",
+        "border",
+        "disputes",
+        "proceed",
+        "to",
+        "neutral",
+        "arbitration",
+        "first",
+        "proceeds",
+        "proceeded"
+      ],
+      "hint": "Split 'cross-border' into 'cross' and 'border', and use bare infinitive 'proceed'.",
+      "explanation": "Subjunctive 'proceed' defines a mandatory pre-litigation escalation path."
+    },
+    {
+      "id": "s412-ex02",
+      "type": "word_bank",
+      "prompt": "Build a conditional milestone release clause.",
+      "targetSentence": "Provided that local compliance audits pass, escrow funds will release immediately.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "local",
+        "compliance",
+        "audits",
+        "pass",
+        "escrow",
+        "funds",
+        "will",
+        "release",
+        "immediately",
+        "passes",
+        "unless"
+      ],
+      "hint": "Start with 'Provided that' followed by plural 'local compliance audits'.",
+      "explanation": "Connects verified regulatory compliance directly to payment milestones."
+    },
+    {
+      "id": "s412-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to address a hypothetical statutory shift.",
+      "targetSentence": "Were local privacy statutes to tighten, both sides would execute an addendum.",
+      "wordTiles": [
+        "were",
+        "local",
+        "privacy",
+        "statutes",
+        "to",
+        "tighten",
+        "both",
+        "sides",
+        "would",
+        "execute",
+        "an",
+        "addendum",
+        "tightened",
+        "was"
+      ],
+      "hint": "Use inverted second conditional 'Were + subject + to + base verb'.",
+      "explanation": "Builds future-proof flexibility into multi-year international contracts."
+    },
+    {
+      "id": "s412-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the cross-border legal lesson: \"Not only ___ a clear indemnity cap limit downside risk, it also speeds up board approval.\"",
+      "targetSentence": "Not only does a clear indemnity cap limit downside risk, it also speeds up board approval.",
+      "options": [
+        "is",
+        "has",
+        "do",
+        "does"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular 'a clear indemnity cap' takes inverted 'does' + base verb 'limit'."
+    },
+    {
+      "id": "s412-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the diplomatic observation: \"Seldom ___ international counsel accept uncapped liability without reciprocal carve-outs.\"",
+      "targetSentence": "Seldom do international counsel accept uncapped liability without reciprocal carve-outs.",
+      "options": [
+        "has",
+        "does",
+        "do",
+        "are"
+      ],
+      "correctOption": "do",
+      "explanation": "Plural collective 'counsel' with base verb 'accept' takes inverted 'do'."
+    },
+    {
+      "id": "s412-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the subjunctive error in this compliance stipulation.",
+      "flawedSentence": "It is essential that the regional subsidiary complies with export controls before shipment.",
+      "targetSentence": "It is essential that the regional subsidiary comply with export controls before shipment.",
+      "options": [
+        "It is essential that the regional subsidiary comply with export controls before shipment.",
+        "It is essential that the regional subsidiary complying with export controls before shipment.",
+        "It is essential that the regional subsidiary complied with export controls before shipment.",
+        "It is essential that the regional subsidiary to comply with export controls before shipment."
+      ],
+      "correctOption": "It is essential that the regional subsidiary comply with export controls before shipment.",
+      "explanation": "Mandative subjunctive requires bare infinitive 'comply' rather than 'complies'."
+    },
+    {
+      "id": "s412-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact legal negotiation reflection.",
+      "targetSentence": "Had we clarified governing jurisdiction during term-sheet talks, closing would not have slipped.",
+      "hint": "Notice 'Had we clarified' and 'governing jurisdiction'.",
+      "explanation": "Inverted third conditional emphasizes resolving jurisdiction early."
+    },
+    {
+      "id": "s412-ex08",
+      "type": "speak_phrase",
+      "prompt": "State this diplomatic redline compromise aloud with calm persistence.",
+      "targetSentence": "We can accept your notice stipulation provided that both parties negotiate any regulatory addendum in good faith.",
+      "phoneticTip": "Pause lightly before 'provided that' and stress 'good faith' with a warm, steady fall.",
+      "explanation": "Combines flexibility with a clear mutual standard."
+    },
+    {
+      "id": "s412-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting agar yurisdiksi arbitrase tetap netral bagi kedua belah pihak.",
+      "prompt": "Translate into formal legal-business English: \"Sangat penting agar yurisdiksi arbitrase tetap netral bagi kedua belah pihak.\"",
+      "targetSentence": "It is imperative that the arbitration jurisdiction remain neutral for both parties.",
+      "options": [
+        "It is imperative that the arbitration jurisdiction remains neutral for both parties.",
+        "It is imperative that the arbitration jurisdiction remain neutral for both parties.",
+        "Both parties rarely choosing a neutral arbitration jurisdiction during talks.",
+        "Provided that arbitration is neutral, both parties will ignore jurisdiction."
+      ],
+      "correctOption": "It is imperative that the arbitration jurisdiction remain neutral for both parties.",
+      "explanation": "Uses mandative subjunctive 'remain' with formal 'arbitration jurisdiction'."
+    },
+    {
+      "id": "s412-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Both counsel attached a compliance addendum to cover cross-border data transfers.\"",
+      "targetSentence": "Kedua penasihat hukum melampirkan adendum kepatuhan untuk mengatur transfer data lintas negara.",
+      "options": [
+        "Kedua penasihat hukum melampirkan adendum kepatuhan untuk mengatur transfer data lintas negara.",
+        "Penasihat hukum menolak menandatangani perjanjian karena adendum belum diterjemahkan.",
+        "Transfer data lintas negara dilarang sepenuhnya tanpa persetujuan pengadilan setempat.",
+        "Kepatuhan data hanya berlaku di negara asal perusahaan induk."
+      ],
+      "correctOption": "Kedua penasihat hukum melampirkan adendum kepatuhan untuk mengatur transfer data lintas negara.",
+      "explanation": "Menerjemahkan 'compliance addendum' dan 'cross-border data transfers' secara akurat."
+    },
+    {
+      "id": "s412-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each cross-border legal term with its Indonesian gloss.",
+      "targetSentence": "Matched four cross-border legal terms.",
+      "pairs": [
+        {
+          "left": "jurisdiction",
+          "right": "yurisdiksi hukum"
+        },
+        {
+          "left": "indemnity",
+          "right": "ganti rugi kontraktual"
+        },
+        {
+          "left": "addendum",
+          "right": "adendum perjanjian"
+        },
+        {
+          "left": "good faith",
+          "right": "iktikad baik"
+        }
+      ],
+      "explanation": "Reinforces essential international contract terminology."
+    },
+    {
+      "id": "s412-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this cross-border legal redline call in logical order.",
+      "targetSentence": "Buyer Counsel: Our policy requires domestic courts in Zurich for any contract dispute. Seller Counsel: We understand that preference, yet neutral Singapore arbitration protects both time zones fairly. Buyer Counsel: We can compromise on Singapore arbitration, provided that governing law remains Swiss.",
+      "dialogueLines": [
+        {
+          "speaker": "Buyer Counsel",
+          "text": "We can compromise on Singapore arbitration, provided that governing law remains Swiss."
+        },
+        {
+          "speaker": "Buyer Counsel",
+          "text": "Our policy requires domestic courts in Zurich for any contract dispute."
+        },
+        {
+          "speaker": "Seller Counsel",
+          "text": "We understand that preference, yet neutral Singapore arbitration protects both time zones fairly."
+        }
+      ],
+      "correctOrder": [
+        "Buyer Counsel: Our policy requires domestic courts in Zurich for any contract dispute.",
+        "Seller Counsel: We understand that preference, yet neutral Singapore arbitration protects both time zones fairly.",
+        "Buyer Counsel: We can compromise on Singapore arbitration, provided that governing law remains Swiss."
+      ],
+      "explanation": "Opening legal position -> neutral venue counterproposal -> split-venue conditional compromise."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s412-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 411,
+      "prompt": "[Review from Stage 411] Choose the financial modifier: \"The revised tariff did not ___ impact our annual gross margin.\"",
+      "targetSentence": "The revised tariff did not materially impact our annual gross margin.",
+      "options": [
+        "empirical",
+        "myopic",
+        "materially",
+        "prudent"
+      ],
+      "correctOption": "materially",
+      "explanation": "Reviews 'materially' from Stage 411 analyst guidance."
+    },
+    {
+      "id": "s412-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 405,
+      "prompt": "[Review from Stage 405] Choose the policy noun: \"Open ___ reduces compliance friction across multiple regions.\"",
+      "targetSentence": "Open interoperability reduces compliance friction across multiple regions.",
+      "options": [
+        "gravitas",
+        "cadence",
+        "jargon",
+        "interoperability"
+      ],
+      "correctOption": "interoperability",
+      "explanation": "Reviews 'interoperability' from Stage 405."
+    }
+  ],
+  "contentStatus": "authored"
+}

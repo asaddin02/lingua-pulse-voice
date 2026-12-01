@@ -1,0 +1,260 @@
+{
+  "stageId": 248,
+  "stageNumber": 248,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Pronunciation Shadowing: TED-Style Intro",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Pacing, emphasis & pitch variety",
+  "vocabTheme": "Engaging public speaking",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Pacing, emphasis & pitch variety",
+    "grammarSummary": "Hook an audience in your first thirty seconds by slowing down on your opening question, using deliberate pauses before key reveals, and varying vocal pitch instead of speaking in a flat monotone.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Think about the last time a three-minute conversation changed your whole day ↘.",
+      "Pause for one full beat right before delivering your punchline or core stat.",
+      "Lift your pitch slightly on open questions ↗ and land firmly on your thesis ↘."
+    ],
+    "indonesianNote": "Pembicara panggung yang memikat tidak berbicara cepat terus-menerus. Gunakan jeda satu detik sebelum poin kunci, variasi tinggi-rendah nada (pitch), dan penekanan kata inti agar pembukaan Anda terasa hidup.",
+    "vocab": [
+      {
+        "word": "hook",
+        "pos": "noun",
+        "ipa": "/hʊk/",
+        "meaningEn": "An opening line designed to grab listeners' attention immediately",
+        "glossId": "kalimat pembuka pemikat",
+        "example": "A vivid personal question works better than a dry statistical hook."
+      },
+      {
+        "word": "monotone",
+        "pos": "noun",
+        "ipa": "/ˈmɑːnətoʊn/",
+        "meaningEn": "A flat voice that stays on the same pitch throughout",
+        "glossId": "nada datar monoton",
+        "example": "Varying your vocal pitch prevents your talk from slipping into a monotone."
+      },
+      {
+        "word": "emphasis",
+        "pos": "noun",
+        "ipa": "/ˈɛmfəsɪs/",
+        "meaningEn": "Extra vocal weight placed on a word to highlight meaning",
+        "glossId": "penekanan suara",
+        "example": "Place gentle emphasis on the contrast words in your opening story."
+      },
+      {
+        "word": "pause",
+        "pos": "noun",
+        "ipa": "/pɔːz/",
+        "meaningEn": "A brief intentional silence that lets an idea sink in",
+        "glossId": "jeda bicara",
+        "example": "A one-second pause after a question invites the audience to reflect."
+      },
+      {
+        "word": "resonance",
+        "pos": "noun",
+        "ipa": "/ˈrɛzənəns/",
+        "meaningEn": "Full, warm vocal quality that carries clearly across a room",
+        "glossId": "resonansi suara",
+        "example": "Breathing from your diaphragm adds calm resonance to your intro."
+      },
+      {
+        "word": "projection",
+        "pos": "noun",
+        "ipa": "/prəˈdʒɛkʃən/",
+        "meaningEn": "Speaking clearly enough to reach the back row without shouting",
+        "glossId": "proyeksi vokal",
+        "example": "Steady projection keeps your final syllables crisp and audible."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s248-ex01",
+      "type": "speak_phrase",
+      "prompt": "Deliver this TED-style opening hook with a slow pause before \"three\".",
+      "targetSentence": "Think back to the last time three simple words changed your whole day.",
+      "phoneticTip": "Pause half a beat after \"time\", stress \"three simple words\", and drop warmly on \"day\".",
+      "explanation": "Strategic pacing draws listeners straight into your opening image."
+    },
+    {
+      "id": "s248-ex02",
+      "type": "speak_phrase",
+      "prompt": "Shadow this reflective question with natural rising-falling stage intonation.",
+      "targetSentence": "Why do they say great ideas sound obvious only after someone shares them aloud?",
+      "phoneticTip": "Lift pitch lightly on \"obvious\" and land with a confident drop on \"aloud\".",
+      "explanation": "Rhetorical WH-questions usually end with a grounded falling pitch on stage."
+    },
+    {
+      "id": "s248-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice clear contrastive emphasis on \"pitch\" and \"rhythm\".",
+      "targetSentence": "It is not just what you say—your pitch and rhythm shape how people feel.",
+      "phoneticTip": "Contrast \"what\" against \"pitch and rhythm\", then slow down on \"how people feel\".",
+      "explanation": "Slowing the final four words signals emotional weight to the audience."
+    },
+    {
+      "id": "s248-ex04",
+      "type": "speak_phrase",
+      "prompt": "Speak this story setup aloud with warm projection and zero rush.",
+      "targetSentence": "Ten years ago, I sat in the back row and wanted to leave before my turn.",
+      "phoneticTip": "Stress \"Ten years ago\", \"back row\", and \"leave\"; keep /iː/ long in \"leave\".",
+      "explanation": "Opening with honest vulnerability immediately builds audience connection."
+    },
+    {
+      "id": "s248-ex05",
+      "type": "speak_phrase",
+      "prompt": "Deliver this thesis transition with bright, steady syllable stress.",
+      "targetSentence": "Today I want to share one very practical habit that worked for every speaker.",
+      "phoneticTip": "Highlight \"one very practical habit\" and keep final /t/ crisp in \"worked\".",
+      "explanation": "A clear numerical anchor (\"one very practical habit\") gives listeners a roadmap."
+    },
+    {
+      "id": "s248-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this closing intro line aloud, letting your final phrase land firmly.",
+      "targetSentence": "Stay with me for five minutes, and I think you will see light in a fresh way.",
+      "phoneticTip": "Use a warm smile in your voice on \"Stay with me\" and stress \"fresh way\".",
+      "explanation": "Inviting the audience along creates a conversational TED-style atmosphere."
+    },
+    {
+      "id": "s248-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "light",
+        "right"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Curl your tongue back without touching the ridge for /r/ in \"right\", unlike clear /l/ in \"light\".",
+      "explanation": "\"Right\" (/raɪt/) and \"light\" (/laɪt/) must stay distinct under stage projection."
+    },
+    {
+      "id": "s248-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "share",
+      "options": [
+        "chair",
+        "share"
+      ],
+      "correctOption": "share",
+      "minimalPair": {
+        "targetWord": "share",
+        "contrastWord": "chair",
+        "targetIpa": "/ʃɛər/",
+        "contrastIpa": "/tʃɛər/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Keep airflow smooth and continuous for /ʃ/ in \"share\", without the crisp stop of /tʃ/ in \"chair\".",
+      "explanation": "Speakers say \"share\" constantly on stage, so keeping /ʃ/ smooth avoids sounding like \"chair\"."
+    },
+    {
+      "id": "s248-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact TED-style opening line.",
+      "targetSentence": "Imagine waking up in a city where every street runs on clean light.",
+      "hint": "Starts with \"Imagine waking up...\".",
+      "explanation": "Opening with \"Imagine...\" immediately engages the audience's visual memory."
+    },
+    {
+      "id": "s248-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact stage-coaching tip you hear.",
+      "targetSentence": "Pause for one full beat so the right idea can sink in.",
+      "hint": "Notice \"one full beat\" and \"sink in\".",
+      "explanation": "Short silences give emphasis far more power than raising your volume."
+    },
+    {
+      "id": "s248-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this stage-rehearsal coaching dialogue into natural order.",
+      "targetSentence": "Speaker: Did my opening story sound too fast from the back row? Director: Only the final line—add a one-second pause before your thesis and vary your pitch. Speaker: Let me run the intro again with deeper resonance and clearer emphasis.",
+      "dialogueLines": [
+        {
+          "speaker": "Speaker",
+          "text": "Let me run the intro again with deeper resonance and clearer emphasis."
+        },
+        {
+          "speaker": "Speaker",
+          "text": "Did my opening story sound too fast from the back row?"
+        },
+        {
+          "speaker": "Director",
+          "text": "Only the final line—add a one-second pause before your thesis and vary your pitch."
+        }
+      ],
+      "correctOrder": [
+        "Speaker: Did my opening story sound too fast from the back row?",
+        "Director: Only the final line—add a one-second pause before your thesis and vary your pitch.",
+        "Speaker: Let me run the intro again with deeper resonance and clearer emphasis."
+      ],
+      "explanation": "Ask for pacing feedback -> receive pause & pitch cue -> rehearse improved take."
+    },
+    {
+      "id": "s248-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this backstage mic-check conversation.",
+      "targetSentence": "Sound Tech: Could you test the lapel mic with your opening hook? Presenter: Sure—\"Think about a single habit that reshaped our neighborhood.\" Sound Tech: Great projection, your voice carries cleanly without any monotone.",
+      "dialogueLines": [
+        {
+          "speaker": "Sound Tech",
+          "text": "Great projection, your voice carries cleanly without any monotone."
+        },
+        {
+          "speaker": "Presenter",
+          "text": "Sure—\"Think about a single habit that reshaped our neighborhood.\""
+        },
+        {
+          "speaker": "Sound Tech",
+          "text": "Could you test the lapel mic with your opening hook?"
+        }
+      ],
+      "correctOrder": [
+        "Sound Tech: Could you test the lapel mic with your opening hook?",
+        "Presenter: Sure—\"Think about a single habit that reshaped our neighborhood.\"",
+        "Sound Tech: Great projection, your voice carries cleanly without any monotone."
+      ],
+      "explanation": "Request mic test -> speak hook naturally -> confirm clean projection."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s248-rev1",
+      "type": "speak_phrase",
+      "isReview": true,
+      "reviewFromStage": 243,
+      "prompt": "[Review from Stage 243] Shadow this linked TH sentence cleanly.",
+      "targetSentence": "Both teams worked out a third path before Thursday afternoon.",
+      "phoneticTip": "Keep /θ/ airy on \"both\", \"third\", \"path\", \"Thursday\" and link \"worked_out_a\".",
+      "explanation": "Reviews Stage 243 TH articulation and consonant-to-vowel linking."
+    },
+    {
+      "id": "s248-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 247,
+      "prompt": "[Review from Stage 247] Complete: \"We visited the studio ___ acoustic panels are handcrafted.\"",
+      "targetSentence": "We visited the studio where acoustic panels are handcrafted.",
+      "options": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "correctOption": "where",
+      "explanation": "Reviews Stage 247 relative adverb \"where\" for places."
+    }
+  ],
+  "contentStatus": "authored"
+}

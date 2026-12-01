@@ -1,0 +1,321 @@
+{
+  "stageId": 469,
+  "stageNumber": 469,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Drafting Unambiguous Commitments",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Shall vs. must vs. may in formal agreements",
+  "vocabTheme": "Obligations, remedies, timelines",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Shall vs. must vs. may in formal agreements",
+    "grammarSummary": "Modern contract drafting reserves \"must\" (or strict \"shall\" for party duties) for binding obligations and \"may\" exclusively for discretion—paired with C2 concessives like \"notwithstanding\" and \"albeit\" to lock down remedies and timelines.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "The vendor must remediate critical flaws within forty-eight hours, notwithstanding holiday schedules.",
+      "Either party may invoke mediation, albeit without suspending undisputed invoices.",
+      "Suffice it to say, mixing \"shall\" and \"may\" loosely creates costly ambiguity."
+    ],
+    "indonesianNote": "Dalam penyusunan komitmen kontrak modern, gunakan \"must\" (atau \"shall\" secara konsisten) untuk kewajiban mengikat dan \"may\" khusus untuk hak opsional; jangan mencampur keduanya agar tenggat waktu dan pemulihan (remedies) tidak multitafsir.",
+    "vocab": [
+      {
+        "word": "remedy",
+        "pos": "noun",
+        "ipa": "/ˈrɛmədi/",
+        "meaningEn": "A contractual or legal measure correcting a breach or failure",
+        "glossId": "upaya pemulihan kontrak",
+        "example": "Service credits serve as the sole monetary remedy for minor latency dips."
+      },
+      {
+        "word": "obligation",
+        "pos": "noun",
+        "ipa": "/ˌɑːblɪˈɡeɪʃən/",
+        "meaningEn": "A legally binding duty one party is required to perform",
+        "glossId": "kewajiban mengikat",
+        "example": "Each security obligation must specify an owner and a measurable deadline."
+      },
+      {
+        "word": "cure period",
+        "pos": "noun",
+        "ipa": "/kjʊər ˈpɪəriəd/",
+        "meaningEn": "A fixed window allowing a breaching party to fix a default",
+        "glossId": "masa perbaikan pelanggaran",
+        "example": "The agreement grants a fifteen-day cure period before termination takes effect."
+      },
+      {
+        "word": "binding",
+        "pos": "adjective",
+        "ipa": "/ˈbaɪndɪŋ/",
+        "meaningEn": "Legally enforceable and impossible to disregard unilaterally",
+        "glossId": "mengikat secara hukum",
+        "example": "Informal roadmap slides are hardly binding unless attached to the order form."
+      },
+      {
+        "word": "waiver",
+        "pos": "noun",
+        "ipa": "/ˈweɪvər/",
+        "meaningEn": "A voluntary, written relinquishment of a known contractual right",
+        "glossId": "pelepasan hak tertulis",
+        "example": "No delay in enforcing a deadline constitutes an implied waiver of remedies."
+      },
+      {
+        "word": "deliverable",
+        "pos": "noun",
+        "ipa": "/dɪˈlɪvərəbəl/",
+        "meaningEn": "A tangible output or milestone promised under a formal schedule",
+        "glossId": "hasil kerja terjadwal",
+        "example": "Every milestone deliverable must pass acceptance testing within ten business days."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s469-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to draft an unambiguous binding deadline.",
+      "targetSentence": "Notwithstanding holiday closures, the supplier must remediate outages within twelve hours.",
+      "wordTiles": [
+        "notwithstanding",
+        "holiday",
+        "closures",
+        "the",
+        "supplier",
+        "must",
+        "remediate",
+        "outages",
+        "within",
+        "twelve",
+        "hours",
+        "may",
+        "seldom"
+      ],
+      "hint": "Use \"must\" for a non-negotiable obligation and open with \"Notwithstanding\".",
+      "explanation": "\"Must\" eliminates any ambiguity about mandatory remediation timelines."
+    },
+    {
+      "id": "s469-ex02",
+      "type": "word_bank",
+      "prompt": "Build a precise discretionary clause with a narrow caveat.",
+      "targetSentence": "Either side may request arbitration, albeit after exhausting the cure period.",
+      "wordTiles": [
+        "either",
+        "side",
+        "may",
+        "request",
+        "arbitration",
+        "albeit",
+        "after",
+        "exhausting",
+        "the",
+        "cure",
+        "period",
+        "must",
+        "before"
+      ],
+      "hint": "Pair discretionary \"may\" with \"albeit after...\".",
+      "explanation": "\"May\" signals permission rather than obligation, while \"albeit\" adds the prerequisite."
+    },
+    {
+      "id": "s469-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this understated critique of sloppy modal drafting.",
+      "targetSentence": "I am not entirely convinced that vague phrasing creates a binding obligation.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "vague",
+        "phrasing",
+        "creates",
+        "a",
+        "binding",
+        "obligation",
+        "always",
+        "waiver"
+      ],
+      "hint": "Use \"not entirely convinced\" to flag weak drafting politely.",
+      "explanation": "Understated skepticism prompts counterparties to tighten soft modal language."
+    },
+    {
+      "id": "s469-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the commitment rule: \"___, a verbal promise to expedite remedies is hardly enforceable once disputes arise.\"",
+      "targetSentence": "Be that as it may, a verbal promise to expedite remedies is hardly enforceable once disputes arise.",
+      "options": [
+        "Unless",
+        "Whereby",
+        "Albeit",
+        "Be that as it may"
+      ],
+      "correctOption": "Be that as it may",
+      "explanation": "\"Be that as it may\" paired with \"hardly\" insists on written commitments."
+    },
+    {
+      "id": "s469-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the modal indicating strict duty: \"Under Section 9, the contractor ___ deliver signed audit certificates prior to final invoicing.\"",
+      "targetSentence": "Under Section 9, the contractor must deliver signed audit certificates prior to final invoicing.",
+      "options": [
+        "could",
+        "may",
+        "must",
+        "might"
+      ],
+      "correctOption": "must",
+      "explanation": "\"Must\" expresses an unmistakable mandatory duty in modern legal drafting."
+    },
+    {
+      "id": "s469-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the ambiguous use of \"shall\" and \"may\".",
+      "flawedSentence": "The buyer shall have the optional choice that it must waive the cure period.",
+      "targetSentence": "The buyer may waive the cure period in writing, albeit without forfeiting future remedies.",
+      "options": [
+        "The buyer may waive the cure period in writing, albeit without forfeiting future remedies.",
+        "The buyer must optionally may waive the cure period whenever felt.",
+        "The buyer shall have the optional choice that it must waive the cure period.",
+        "The buyer shall maybe waive the cure period verbally at convenience."
+      ],
+      "correctOption": "The buyer may waive the cure period in writing, albeit without forfeiting future remedies.",
+      "explanation": "Use \"may\" cleanly for a discretionary right instead of mixing \"shall\" and \"must\"."
+    },
+    {
+      "id": "s469-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact drafting warning.",
+      "targetSentence": "Suffice it to say, cutting corners on cure-period language rarely pans out.",
+      "hint": "Listen for \"Suffice it to say\", \"cutting corners\", and \"pans out\".",
+      "explanation": "Highlights how sloppy remedy clauses create expensive disputes later."
+    },
+    {
+      "id": "s469-ex08",
+      "type": "speak_phrase",
+      "prompt": "State this firm drafting standard aloud with clear, decisive emphasis.",
+      "targetSentence": "Try as both teams might to keep timelines flexible, milestone obligations must stay explicit.",
+      "phoneticTip": "Stress \"must stay explicit\" cleanly on a steady falling contour.",
+      "explanation": "Contrasts informal flexibility with unambiguous contractual accountability."
+    },
+    {
+      "id": "s469-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari keterlambatan pihak ketiga, kontraktor wajib memenuhi tenggat hasil kerja utama.",
+      "prompt": "Translate into natural C2 English: \"Terlepas dari keterlambatan pihak ketiga, kontraktor wajib memenuhi tenggat hasil kerja utama.\"",
+      "targetSentence": "Notwithstanding third-party delays, the contractor must meet the core deliverable deadline.",
+      "options": [
+        "Because of third-party delays, the contractor may skip the core deliverable deadline.",
+        "Notwithstanding the contractor's work, third parties must waive every deliverable.",
+        "Notwithstanding third-party delays, the contractor must meet the core deliverable deadline.",
+        "The contractor hardly needs to meet any deadline when third parties delay."
+      ],
+      "correctOption": "Notwithstanding third-party delays, the contractor must meet the core deliverable deadline.",
+      "explanation": "\"Wajib\" maps cleanly to \"must\" in unambiguous contract drafting."
+    },
+    {
+      "id": "s469-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"No informal extension shall operate as a permanent waiver of our contractual remedies.\"",
+      "targetSentence": "Tidak ada perpanjangan informal yang berlaku sebagai pelepasan permanen atas upaya pemulihan kontrak kami.",
+      "options": [
+        "Tidak ada perpanjangan informal yang berlaku sebagai pelepasan permanen atas upaya pemulihan kontrak kami.",
+        "Upaya pemulihan kontrak hanya berlaku jika perpanjangan informal disetujui secara lisan.",
+        "Setiap perpanjangan informal otomatis menghapus seluruh upaya pemulihan kontrak kami.",
+        "Pelepasan permanen wajib diberikan sebelum perpanjangan informal dibahas."
+      ],
+      "correctOption": "Tidak ada perpanjangan informal yang berlaku sebagai pelepasan permanen atas upaya pemulihan kontrak kami.",
+      "explanation": "\"Waiver\" = pelepasan hak; \"remedies\" = upaya pemulihan kontrak."
+    },
+    {
+      "id": "s469-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each commitment-drafting term with its Indonesian equivalent.",
+      "targetSentence": "Matched four contractual commitment terms.",
+      "pairs": [
+        {
+          "left": "remedy",
+          "right": "upaya pemulihan kontrak"
+        },
+        {
+          "left": "obligation",
+          "right": "kewajiban mengikat"
+        },
+        {
+          "left": "cure period",
+          "right": "masa perbaikan pelanggaran"
+        },
+        {
+          "left": "waiver",
+          "right": "pelepasan hak tertulis"
+        }
+      ],
+      "explanation": "Core vocabulary for drafting unambiguous obligations and remedies."
+    },
+    {
+      "id": "s469-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this contract-drafting review into natural order.",
+      "targetSentence": "PM: Look at Section 5—it says the vendor \"may\" notify us of security incidents within twenty-four hours. Counsel: Good catch—\"may\" makes notification optional, which is hardly acceptable here. PM: Let us replace it with \"must\" and tie any breach to an explicit cure period.",
+      "dialogueLines": [
+        {
+          "speaker": "PM",
+          "text": "Let us replace it with \"must\" and tie any breach to an explicit cure period."
+        },
+        {
+          "speaker": "PM",
+          "text": "Look at Section 5—it says the vendor \"may\" notify us of security incidents within twenty-four hours."
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Good catch—\"may\" makes notification optional, which is hardly acceptable here."
+        }
+      ],
+      "correctOrder": [
+        "PM: Look at Section 5—it says the vendor \"may\" notify us of security incidents within twenty-four hours.",
+        "Counsel: Good catch—\"may\" makes notification optional, which is hardly acceptable here.",
+        "PM: Let us replace it with \"must\" and tie any breach to an explicit cure period."
+      ],
+      "explanation": "Spot weak modal -> confirm legal risk -> lock in mandatory \"must\" and cure period."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s469-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 281,
+      "prompt": "[Review from Stage 281] Open a first client call warmly: \"Before we dive into milestones, how has your team's ___ been shaping up this quarter?\"",
+      "targetSentence": "Before we dive into milestones, how has your team's rollout been shaping up this quarter?",
+      "options": [
+        "waiver",
+        "lawsuit",
+        "penalty",
+        "rollout"
+      ],
+      "correctOption": "rollout",
+      "explanation": "Reviews Stage 281 warm, open-ended rapport building on a first client call."
+    },
+    {
+      "id": "s469-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 467,
+      "prompt": "[Review from Stage 467] Complete the diplomatic brief: \"The joint ___ reaffirmed regional shipping standards without imposing immediate penalties.\"",
+      "targetSentence": "The joint communique reaffirmed regional shipping standards without imposing immediate penalties.",
+      "options": [
+        "opt-out",
+        "communique",
+        "royalty",
+        "recollection"
+      ],
+      "correctOption": "communique",
+      "explanation": "Reviews Stage 467 formal diplomatic statement noun \"communique\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

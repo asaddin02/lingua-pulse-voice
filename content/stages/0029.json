@@ -1,0 +1,308 @@
+{
+  "stageId": 29,
+  "stageNumber": 29,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Negative Habits & Things You Don't Do",
+  "focusTag": "present_simple",
+  "grammarFocus": "Present simple negatives (don't/doesn't)",
+  "vocabTheme": "Late nights, fast food, skipping meals",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present simple negatives (don't/doesn't)",
+    "grammarSummary": "Use \"don't\" + base verb with I/you/we/they, and \"doesn't\" + base verb with he/she/it. Never add -s to the main verb after \"doesn't\".",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "I don't eat fast food on busy weekdays.",
+      "She doesn't stay up late before an exam.",
+      "We don't skip breakfast even when we rush."
+    ],
+    "indonesianNote": "Untuk kalimat negatif present simple, pakai \"don't\" (I/you/we/they) atau \"doesn't\" (he/she/it) diikuti kata kerja bentuk dasar. Jangan tambahkan -s lagi setelah \"doesn't\" (\"He doesn't smoke\", bukan \"He doesn't smokes\").",
+    "vocab": [
+      {
+        "word": "skip",
+        "pos": "verb",
+        "ipa": "/skɪp/",
+        "meaningEn": "To leave out or miss a regular meal or step",
+        "glossId": "melewatkan",
+        "example": "I don't skip breakfast before morning classes."
+      },
+      {
+        "word": "fast food",
+        "pos": "noun",
+        "ipa": "/fæst fuːd/",
+        "meaningEn": "Quick restaurant meals like burgers and fries",
+        "glossId": "makanan cepat saji",
+        "example": "He doesn't buy fast food during the workweek."
+      },
+      {
+        "word": "stay up",
+        "pos": "verb",
+        "ipa": "/steɪ ʌp/",
+        "meaningEn": "To remain awake past your normal bedtime",
+        "glossId": "begadang",
+        "example": "We don't stay up past eleven on Sundays."
+      },
+      {
+        "word": "soda",
+        "pos": "noun",
+        "ipa": "/ˈsoʊdə/",
+        "meaningEn": "A sweet fizzy cold drink in a can or bottle",
+        "glossId": "minuman bersoda",
+        "example": "She doesn't drink soda with her lunch."
+      },
+      {
+        "word": "snack",
+        "pos": "noun",
+        "ipa": "/snæk/",
+        "meaningEn": "A small amount of food eaten between meals",
+        "glossId": "camilan",
+        "example": "They don't eat salty snacks late at night."
+      },
+      {
+        "word": "tired",
+        "pos": "adjective",
+        "ipa": "/ˈtaɪərd/",
+        "meaningEn": "Feeling a need for rest or sleep",
+        "glossId": "lelah",
+        "example": "I sleep early so I don't feel tired tomorrow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s29-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a healthy food habit.",
+      "targetSentence": "I don't eat fast food on weekdays.",
+      "wordTiles": [
+        "i",
+        "don't",
+        "eat",
+        "fast",
+        "food",
+        "on",
+        "weekdays",
+        "doesn't",
+        "eats"
+      ],
+      "hint": "Pair \"I\" with \"don't\" and the base verb \"eat\".",
+      "explanation": "Use \"don't\" + base verb with \"I\"."
+    },
+    {
+      "id": "s29-ex02",
+      "type": "word_bank",
+      "prompt": "Build a negative sentence about someone's drink choice.",
+      "targetSentence": "She doesn't drink sweet soda at lunch.",
+      "wordTiles": [
+        "she",
+        "doesn't",
+        "drink",
+        "sweet",
+        "soda",
+        "at",
+        "lunch",
+        "don't",
+        "drinks"
+      ],
+      "hint": "Use \"doesn't\" + base verb \"drink\" for \"She\".",
+      "explanation": "After \"doesn't\", the main verb stays in base form (\"drink\")."
+    },
+    {
+      "id": "s29-ex03",
+      "type": "word_bank",
+      "prompt": "Put this bedtime habit sentence in order.",
+      "targetSentence": "We don't stay up late on Sunday.",
+      "wordTiles": [
+        "we",
+        "don't",
+        "stay",
+        "up",
+        "late",
+        "on",
+        "sunday",
+        "doesn't",
+        "in"
+      ],
+      "hint": "Use \"don't\" with \"We\".",
+      "explanation": "Plural \"we\" takes \"don't\" + base verb \"stay up\"."
+    },
+    {
+      "id": "s29-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Raka ___ skip breakfast before work.\"",
+      "targetSentence": "Raka doesn't skip breakfast before work.",
+      "options": [
+        "don't",
+        "doesn't",
+        "not",
+        "isn't"
+      ],
+      "correctOption": "doesn't",
+      "explanation": "Third-person singular \"Raka\" requires \"doesn't\" before a main verb."
+    },
+    {
+      "id": "s29-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"They ___ check work messages after dinner.\"",
+      "targetSentence": "They don't check work messages after dinner.",
+      "options": [
+        "no",
+        "doesn't",
+        "aren't",
+        "don't"
+      ],
+      "correctOption": "don't",
+      "explanation": "Use \"don't\" with \"they\" before the base verb \"check\"."
+    },
+    {
+      "id": "s29-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the negative verb mistake.",
+      "flawedSentence": "He doesn't eats heavy snacks at midnight.",
+      "targetSentence": "He doesn't eat heavy snacks at midnight.",
+      "options": [
+        "He doesn't eat heavy snacks at midnight.",
+        "He don't eat heavy snacks at midnight.",
+        "He doesn't eats heavy snacks at midnight.",
+        "He isn't eat heavy snacks at midnight."
+      ],
+      "correctOption": "He doesn't eat heavy snacks at midnight.",
+      "explanation": "Because \"doesn't\" already carries the -s, use the base verb \"eat\"."
+    },
+    {
+      "id": "s29-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact negative habit.",
+      "targetSentence": "My sister doesn't drink coffee after four.",
+      "hint": "Listen for \"doesn't drink\".",
+      "explanation": "Use \"doesn't\" + base verb \"drink\" for \"My sister\"."
+    },
+    {
+      "id": "s29-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this healthy routine aloud with clear stress on \"don't\".",
+      "targetSentence": "I don't skip meals and I don't stay up late.",
+      "phoneticTip": "Stress \"don't\", \"skip\", and \"late\" so the negative meaning is unmistakable.",
+      "explanation": "Clear stress on \"don't\" helps listeners hear negative habits immediately."
+    },
+    {
+      "id": "s29-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia tidak makan makanan cepat saji di malam hari.",
+      "prompt": "Translate into English: \"Dia tidak makan makanan cepat saji di malam hari.\"",
+      "targetSentence": "He doesn't eat fast food at night.",
+      "options": [
+        "He isn't eating fast food every morning.",
+        "He doesn't eats fast food in night.",
+        "He doesn't eat fast food at night.",
+        "He don't eat fast food at night."
+      ],
+      "correctOption": "He doesn't eat fast food at night.",
+      "explanation": "\"Dia tidak makan\" menggunakan \"doesn't eat\" (bukan \"don't\" atau \"doesn't eats\")."
+    },
+    {
+      "id": "s29-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We don't drink soda when we feel tired.\"",
+      "targetSentence": "Kami tidak minum minuman bersoda saat merasa lelah.",
+      "options": [
+        "Kami tidak minum minuman bersoda saat merasa lelah.",
+        "Saya tidak pernah melewatkan makan siang.",
+        "Mereka sering begadang saat akhir pekan.",
+        "Kami selalu membeli camilan manis setiap sore."
+      ],
+      "correctOption": "Kami tidak minum minuman bersoda saat merasa lelah.",
+      "explanation": "\"We don't drink soda\" = kami tidak minum minuman bersoda."
+    },
+    {
+      "id": "s29-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each habit word with its Indonesian meaning.",
+      "targetSentence": "Matched four everyday habit vocabulary words.",
+      "pairs": [
+        {
+          "left": "skip",
+          "right": "melewatkan"
+        },
+        {
+          "left": "stay up",
+          "right": "begadang"
+        },
+        {
+          "left": "snack",
+          "right": "camilan"
+        },
+        {
+          "left": "tired",
+          "right": "lelah"
+        }
+      ],
+      "explanation": "Key vocabulary for discussing healthy and unhealthy habits."
+    },
+    {
+      "id": "s29-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this lunch break conversation into natural order.",
+      "targetSentence": "Mia: Do you want some fries and soda? Ben: No thanks, I don't eat fast food on weekdays. Mia: Good for you—I should bring lunch too!",
+      "dialogueLines": [
+        {
+          "speaker": "Ben",
+          "text": "No thanks, I don't eat fast food on weekdays."
+        },
+        {
+          "speaker": "Mia",
+          "text": "Good for you—I should bring lunch too!"
+        },
+        {
+          "speaker": "Mia",
+          "text": "Do you want some fries and soda?"
+        }
+      ],
+      "correctOrder": [
+        "Mia: Do you want some fries and soda?",
+        "Ben: No thanks, I don't eat fast food on weekdays.",
+        "Mia: Good for you—I should bring lunch too!"
+      ],
+      "explanation": "Offer food -> politely decline with \"I don't...\" -> respond positively."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s29-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 28,
+      "prompt": "[Review from Stage 28] Complete: \"___ your brother commute by train?\"",
+      "targetSentence": "Does your brother commute by train?",
+      "options": [
+        "Do",
+        "Is",
+        "Does",
+        "Are"
+      ],
+      "correctOption": "Does",
+      "explanation": "Reviews Stage 28: singular subject \"your brother\" uses \"Does\"."
+    },
+    {
+      "id": "s29-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 22,
+      "prompt": "[Review from Stage 22] Complete: \"Our gym stays open late ___ Fridays.\"",
+      "targetSentence": "Our gym stays open late on Fridays.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews Stage 22: use \"on\" before days of the week."
+    }
+  ],
+  "contentStatus": "authored"
+}

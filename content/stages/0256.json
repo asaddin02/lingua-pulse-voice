@@ -1,0 +1,318 @@
+{
+  "stageId": 256,
+  "stageNumber": 256,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Giving Constructive Code Review Feedback",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Hedging modals (might want to, could we)",
+  "vocabTheme": "Edge cases, readability, refactor, tests",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Hedging modals (might want to, could we)",
+    "grammarSummary": "Effective code reviews critique the code rather than the author. Use hedging modals like \"We might want to...\" and \"Could we...\", pair them with \"What matters most is...\" to separate blockers from nitpicks, and acknowledge clean work with \"Despite + -ing\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "We might want to extract this validation logic into a helper for readability.",
+      "Could we add a unit test covering the empty-cart edge case before merging?",
+      "What matters most is guarding against null payloads rather than debating naming style."
+    ],
+    "indonesianNote": "Saat menulis komentar code review, hindari kalimat perintah yang kaku seperti \"Change this\". Gunakan \"We might want to...\" atau \"Could we...\" agar saran terasa kolaboratif dan mudah diterima rekan kerja.",
+    "vocab": [
+      {
+        "word": "edge case",
+        "pos": "noun",
+        "ipa": "/ɛdʒ keɪs/",
+        "meaningEn": "An unusual input or scenario at the extreme boundary of behavior",
+        "glossId": "kasus batas tak biasa",
+        "example": "A leap-year billing date turned out to be an overlooked edge case."
+      },
+      {
+        "word": "readability",
+        "pos": "noun",
+        "ipa": "/ˌriːdəˈbɪləti/",
+        "meaningEn": "How effortlessly another engineer can read and follow code",
+        "glossId": "tingkat keterbacaan kode",
+        "example": "Flattening nested loops greatly improved the function's readability."
+      },
+      {
+        "word": "refactor",
+        "pos": "verb",
+        "ipa": "/ˌriːˈfæktər/",
+        "meaningEn": "To restructure existing code cleanly without changing its output",
+        "glossId": "merapikan struktur kode",
+        "example": "Let's refactor the retry handler into a smaller, testable module."
+      },
+      {
+        "word": "nitpick",
+        "pos": "noun",
+        "ipa": "/ˈnɪtpɪk/",
+        "meaningEn": "A minor stylistic suggestion that should not block merging",
+        "glossId": "catatan minor non-kritis",
+        "example": "I left two small formatting nitpicks, but the PR is approved."
+      },
+      {
+        "word": "coverage",
+        "pos": "noun",
+        "ipa": "/ˈkʌvərɪdʒ/",
+        "meaningEn": "The percentage of code paths exercised by automated tests",
+        "glossId": "cakupan pengujian",
+        "example": "Adding boundary tests lifted our payment module coverage to ninety percent."
+      },
+      {
+        "word": "guard clause",
+        "pos": "noun",
+        "ipa": "/ɡɑːrd klɔːz/",
+        "meaningEn": "An early return check that handles invalid states up front",
+        "glossId": "pengecekan awal fungsi",
+        "example": "Using a guard clause at the top eliminated three layers of indentation."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s256-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to leave a polite refactoring suggestion on a PR.",
+      "targetSentence": "We might want to refactor this loop to improve readability.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "refactor",
+        "this",
+        "loop",
+        "to",
+        "improve",
+        "readability",
+        "refactoring",
+        "must"
+      ],
+      "hint": "Start with \"We might want to\" + base verb.",
+      "explanation": "Using \"We\" and \"might want to\" frames refactoring as shared code stewardship."
+    },
+    {
+      "id": "s256-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that distinguishes a real risk from a minor style note.",
+      "targetSentence": "What matters most is covering the timeout edge case with tests.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "covering",
+        "the",
+        "timeout",
+        "edge",
+        "case",
+        "with",
+        "tests",
+        "covered",
+        "which"
+      ],
+      "hint": "Use \"What matters most is\" + gerund.",
+      "explanation": "Focusing on correctness keeps code reviews fast and high-signal."
+    },
+    {
+      "id": "s256-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to praise a PR while noting a small gap.",
+      "targetSentence": "Despite being concise, this helper might have missed negative balances.",
+      "wordTiles": [
+        "despite",
+        "being",
+        "concise",
+        "this",
+        "helper",
+        "might",
+        "have",
+        "missed",
+        "negative",
+        "balances",
+        "missing",
+        "although"
+      ],
+      "hint": "Start with \"Despite being concise\".",
+      "explanation": "Combining praise with \"might have missed\" softens bug findings in peer reviews."
+    },
+    {
+      "id": "s256-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the gentle review comment: \"You ___ want to add a guard clause before parsing the header.\"",
+      "targetSentence": "You might want to add a guard clause before parsing the header.",
+      "options": [
+        "have",
+        "might",
+        "ought",
+        "must"
+      ],
+      "correctOption": "might",
+      "explanation": "\"You might want to\" offers a clear technical recommendation without sounding commanding."
+    },
+    {
+      "id": "s256-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right deduction: \"That extra database call ___ slipped in during the rebase.\"",
+      "targetSentence": "That extra database call must have slipped in during the rebase.",
+      "options": [
+        "could slipping",
+        "must has",
+        "must have",
+        "should had"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" assumes good intent when pointing out an accidental diff."
+    },
+    {
+      "id": "s256-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the hedging grammar error.",
+      "flawedSentence": "We might want refactoring this parser so new hires understand it.",
+      "targetSentence": "We might want to refactor this parser so new hires understand it.",
+      "options": [
+        "We might to refactor this parser so new hires understand it.",
+        "We might wanting to refactor this parser so new hires understand it.",
+        "We might want refactor this parser so new hires understand it.",
+        "We might want to refactor this parser so new hires understand it."
+      ],
+      "correctOption": "We might want to refactor this parser so new hires understand it.",
+      "explanation": "\"Want\" is followed by \"to + base verb\" (\"want to refactor\"), never a gerund."
+    },
+    {
+      "id": "s256-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this collaborative code review suggestion.",
+      "targetSentence": "Could we extract a small helper here so our test coverage stays clean?",
+      "hint": "Listen for \"Could we extract\" and \"test coverage\".",
+      "explanation": "Asking \"Could we...\" turns a critique into a team design question."
+    },
+    {
+      "id": "s256-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this tactful review comment aloud during a pairing session.",
+      "targetSentence": "In spite of a few small nitpicks, the core logic looks solid and ready to ship.",
+      "phoneticTip": "Lift slightly on \"nitpicks\" and finish firmly on \"ready to ship\".",
+      "explanation": "Explicitly labeling minor comments as nitpicks prevents unnecessary review delays."
+    },
+    {
+      "id": "s256-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sebaiknya kita rapikan struktur fungsi ini agar keterbacaan kode lebih baik sebelum digabungkan.",
+      "prompt": "Translate into English: \"Sebaiknya kita rapikan struktur fungsi ini agar keterbacaan kode lebih baik sebelum digabungkan.\"",
+      "targetSentence": "We might want to refactor this function for better readability before merging.",
+      "options": [
+        "We might want to refactor this function for better readability before merging.",
+        "We must delete this function because nobody can understand the branch.",
+        "Despite merging this function, the readability tests have not started yet.",
+        "What matters most is skipping readability checks so we can merge tonight."
+      ],
+      "correctOption": "We might want to refactor this function for better readability before merging.",
+      "explanation": "\"Merapikan struktur fungsi\" = \"refactor this function\", dan \"keterbacaan kode\" = \"readability\"."
+    },
+    {
+      "id": "s256-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Could we add one more unit test for the expired-token edge case?\"",
+      "targetSentence": "Bisakah kita tambahkan satu unit test lagi untuk kasus batas token kedaluwarsa?",
+      "options": [
+        "Bisakah kita tambahkan satu unit test lagi untuk kasus batas token kedaluwarsa?",
+        "Kita tidak perlu menguji token kedaluwarsa karena kasus itu jarang terjadi.",
+        "Semua unit test untuk token kedaluwarsa sudah dihapus kemarin sore.",
+        "Apakah token kedaluwarsa harus diganti sebelum kode ditulis ulang?"
+      ],
+      "correctOption": "Bisakah kita tambahkan satu unit test lagi untuk kasus batas token kedaluwarsa?",
+      "explanation": "\"Expired-token edge case\" diterjemahkan alami menjadi \"kasus batas token kedaluwarsa\"."
+    },
+    {
+      "id": "s256-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each code review term with its Indonesian meaning.",
+      "targetSentence": "Matched four code review terms.",
+      "pairs": [
+        {
+          "left": "edge case",
+          "right": "kasus batas tak biasa"
+        },
+        {
+          "left": "readability",
+          "right": "tingkat keterbacaan kode"
+        },
+        {
+          "left": "refactor",
+          "right": "merapikan struktur kode"
+        },
+        {
+          "left": "nitpick",
+          "right": "catatan minor non-kritis"
+        }
+      ],
+      "explanation": "Core vocabulary for clear, respectful code reviews."
+    },
+    {
+      "id": "s256-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this constructive pull-request discussion in natural order.",
+      "targetSentence": "Hana: Nice cleanup on the billing reducer—the new guard clauses read cleanly. Omar: Thanks! Did you spot any edge cases I should cover before merging? Hana: Just one—we might want to add a test for zero-amount refunds, then it is good to go.",
+      "dialogueLines": [
+        {
+          "speaker": "Hana",
+          "text": "Just one—we might want to add a test for zero-amount refunds, then it is good to go."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Nice cleanup on the billing reducer—the new guard clauses read cleanly."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Thanks! Did you spot any edge cases I should cover before merging?"
+        }
+      ],
+      "correctOrder": [
+        "Hana: Nice cleanup on the billing reducer—the new guard clauses read cleanly.",
+        "Omar: Thanks! Did you spot any edge cases I should cover before merging?",
+        "Hana: Just one—we might want to add a test for zero-amount refunds, then it is good to go."
+      ],
+      "explanation": "Start with genuine praise, invite feedback, then deliver one hedged, actionable request."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s256-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 255,
+      "prompt": "[Review from Stage 255] Complete the blameless retro line: \"If we ___ scoped the index earlier, we would have avoided the timeout.\"",
+      "targetSentence": "If we had scoped the index earlier, we would have avoided the timeout.",
+      "options": [
+        "were",
+        "have",
+        "had",
+        "would"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews Stage 255 third conditional structure."
+    },
+    {
+      "id": "s256-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 245,
+      "prompt": "[Review from Stage 245] Choose the tactful proposal: \"How about ___ the workload so neither sub-team burns out?\"",
+      "targetSentence": "How about rebalancing the workload so neither sub-team burns out?",
+      "options": [
+        "rebalanced",
+        "rebalancing",
+        "rebalance",
+        "to rebalanced"
+      ],
+      "correctOption": "rebalancing",
+      "explanation": "Reviews Stage 245 collaborative suggestions using \"How about + -ing\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

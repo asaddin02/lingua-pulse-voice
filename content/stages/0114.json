@@ -1,0 +1,311 @@
+{
+  "stageId": 114,
+  "stageNumber": 114,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Gym, Running & Healthy Habits",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Adverbs of manner (slowly, carefully)",
+  "vocabTheme": "Cardio, posture, hydration, warmup",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Adverbs of manner (slowly, carefully)",
+    "grammarSummary": "Describe how you exercise by adding -ly to adjectives (slowly, carefully, steadily), and connect workout habits with \"and\", \"but\", \"because\", or \"so\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Warm up slowly and breathe deeply before you start cardio.",
+      "Lift weights carefully because poor posture can hurt your back.",
+      "She runs steadily, so she finishes five kilometers comfortably."
+    ],
+    "indonesianNote": "Tambahkan akhiran -ly pada kata sifat untuk menjelaskan cara melakukan gerakan (mis. \"slowly\", \"carefully\"), lalu gabungkan alasan atau hasilnya dengan \"because\", \"and\", atau \"so\".",
+    "vocab": [
+      {
+        "word": "cardio",
+        "pos": "noun",
+        "ipa": "/ˈkɑːrdioʊ/",
+        "meaningEn": "Active exercise like running or cycling that raises heart rate",
+        "glossId": "latihan kardio",
+        "example": "I do twenty minutes of cardio and then stretch slowly."
+      },
+      {
+        "word": "posture",
+        "pos": "noun",
+        "ipa": "/ˈpɑːstʃər/",
+        "meaningEn": "The way you hold your back and shoulders while moving",
+        "glossId": "postur tubuh",
+        "example": "Good posture protects your spine during workouts."
+      },
+      {
+        "word": "hydration",
+        "pos": "noun",
+        "ipa": "/haɪˈdreɪʃən/",
+        "meaningEn": "Drinking enough water to keep your body healthy",
+        "glossId": "kecukupan cairan",
+        "example": "Proper hydration matters because runners lose water quickly."
+      },
+      {
+        "word": "warmup",
+        "pos": "noun",
+        "ipa": "/ˈwɔːrmʌp/",
+        "meaningEn": "Gentle light movement done before main exercise",
+        "glossId": "pemanasan",
+        "example": "Never skip your warmup before sprinting on the track."
+      },
+      {
+        "word": "steadily",
+        "pos": "adverb",
+        "ipa": "/ˈstɛdəli/",
+        "meaningEn": "At a smooth, even pace without rushing",
+        "glossId": "secara stabil",
+        "example": "Breathe steadily while jogging up the hill."
+      },
+      {
+        "word": "carefully",
+        "pos": "adverb",
+        "ipa": "/ˈkɛərfəli/",
+        "meaningEn": "With close attention to avoid mistakes or injury",
+        "glossId": "dengan hati-hati",
+        "example": "Adjust the seat carefully before using the rowing machine."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s114-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a safe start to a workout.",
+      "targetSentence": "Start your warmup slowly and breathe steadily.",
+      "wordTiles": [
+        "start",
+        "your",
+        "warmup",
+        "slowly",
+        "and",
+        "breathe",
+        "steadily",
+        "slow",
+        "but"
+      ],
+      "hint": "Use \"slowly\" and \"steadily\" after the verbs.",
+      "explanation": "Adverbs of manner usually follow the verb or object they describe."
+    },
+    {
+      "id": "s114-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence explaining why form matters at the gym.",
+      "targetSentence": "Lift weights carefully because bad posture hurts your back.",
+      "wordTiles": [
+        "lift",
+        "weights",
+        "carefully",
+        "because",
+        "bad",
+        "posture",
+        "hurts",
+        "your",
+        "back",
+        "careful",
+        "so"
+      ],
+      "hint": "Connect the reason with \"because\".",
+      "explanation": "\"Carefully\" tells how to lift, and \"because\" introduces the reason."
+    },
+    {
+      "id": "s114-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to talk about drinking water during a run.",
+      "targetSentence": "Bring water and sip it slowly during cardio.",
+      "wordTiles": [
+        "bring",
+        "water",
+        "and",
+        "sip",
+        "it",
+        "slowly",
+        "during",
+        "cardio",
+        "them",
+        "quick"
+      ],
+      "hint": "Use object pronoun \"it\" for \"water\".",
+      "explanation": "Singular uncountable \"water\" takes the object pronoun \"it\"."
+    },
+    {
+      "id": "s114-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the fitness habit: \"She jogs ___ in the park because she wants strong knees.\"",
+      "targetSentence": "She jogs gently in the park because she wants strong knees.",
+      "options": [
+        "gentleness",
+        "gentle",
+        "gently",
+        "gentler"
+      ],
+      "correctOption": "gently",
+      "explanation": "Use the adverb \"gently\" to describe how she jogs."
+    },
+    {
+      "id": "s114-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the gym tip: \"Check the machines ___ and wipe them after use.\"",
+      "targetSentence": "Check the machines carefully and wipe them after use.",
+      "options": [
+        "caring",
+        "careful",
+        "carefully",
+        "care"
+      ],
+      "correctOption": "carefully",
+      "explanation": "Adverb \"carefully\" modifies the action verb \"check\"."
+    },
+    {
+      "id": "s114-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the adverb of manner mistake.",
+      "flawedSentence": "He stretches very slow after his morning run.",
+      "targetSentence": "He stretches very slowly after his morning run.",
+      "options": [
+        "He stretches very slowly after his morning run.",
+        "He stretches very slower after his morning run.",
+        "He stretching very slowly after his morning run.",
+        "He stretches very slowness after his morning run."
+      ],
+      "correctOption": "He stretches very slowly after his morning run.",
+      "explanation": "Modify the verb \"stretches\" with the adverb \"slowly\", not the adjective \"slow\"."
+    },
+    {
+      "id": "s114-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact running tip.",
+      "targetSentence": "Pace yourself steadily so you enjoy the whole run.",
+      "hint": "Listen for \"steadily\" and \"so\".",
+      "explanation": "\"Steadily\" describes an even running pace, and \"so\" links the positive result."
+    },
+    {
+      "id": "s114-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this posture reminder aloud with smooth pacing.",
+      "targetSentence": "Keep your shoulders relaxed and move smoothly through every set.",
+      "phoneticTip": "Stress \"relaxed\" and \"smoothly\" to highlight the coaching advice.",
+      "explanation": "Using adverbs like \"smoothly\" makes exercise instructions clear."
+    },
+    {
+      "id": "s114-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Lakukan pemanasan perlahan karena ototmu masih dingin.",
+      "prompt": "Translate into English: \"Lakukan pemanasan perlahan karena ototmu masih dingin.\"",
+      "targetSentence": "Do your warmup slowly because your muscles are still cold.",
+      "options": [
+        "Skip your warmup quickly before running fast.",
+        "We finished cardio early and went home.",
+        "Good hydration helps your posture at the desk.",
+        "Do your warmup slowly because your muscles are still cold."
+      ],
+      "correctOption": "Do your warmup slowly because your muscles are still cold.",
+      "explanation": "\"Perlahan karena\" translates cleanly to \"slowly because\"."
+    },
+    {
+      "id": "s114-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Drink water regularly so your hydration stays balanced.\"",
+      "targetSentence": "Minumlah air secara teratur agar kecukupan cairan tubuhmu tetap seimbang.",
+      "options": [
+        "Latihan kardio membantu jantung bekerja lebih kuat.",
+        "Minumlah air secara teratur agar kecukupan cairan tubuhmu tetap seimbang.",
+        "Postur tubuh yang baik membuat latihan terasa lebih mudah.",
+        "Berlarilah dengan cepat sebelum melakukan pemanasan ringan."
+      ],
+      "correctOption": "Minumlah air secara teratur agar kecukupan cairan tubuhmu tetap seimbang.",
+      "explanation": "\"Regularly\" diterjemahkan menjadi \"secara teratur\"."
+    },
+    {
+      "id": "s114-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each fitness term with its Indonesian meaning.",
+      "targetSentence": "Matched four gym and fitness terms.",
+      "pairs": [
+        {
+          "left": "posture",
+          "right": "postur tubuh"
+        },
+        {
+          "left": "warmup",
+          "right": "pemanasan"
+        },
+        {
+          "left": "steadily",
+          "right": "secara stabil"
+        },
+        {
+          "left": "carefully",
+          "right": "dengan hati-hati"
+        }
+      ],
+      "explanation": "Useful words for talking about healthy exercise routines."
+    },
+    {
+      "id": "s114-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick conversation between two gym partners.",
+      "targetSentence": "Maya: Should we jump straight into fast cardio? Raka: Let's start with a gentle warmup first because my legs feel stiff. Maya: Good call, we can build speed slowly and check our posture.",
+      "dialogueLines": [
+        {
+          "speaker": "Maya",
+          "text": "Good call, we can build speed slowly and check our posture."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Should we jump straight into fast cardio?"
+        },
+        {
+          "speaker": "Raka",
+          "text": "Let's start with a gentle warmup first because my legs feel stiff."
+        }
+      ],
+      "correctOrder": [
+        "Maya: Should we jump straight into fast cardio?",
+        "Raka: Let's start with a gentle warmup first because my legs feel stiff.",
+        "Maya: Good call, we can build speed slowly and check our posture."
+      ],
+      "explanation": "Ask about starting -> explain warmup reason -> agree on gradual pace."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s114-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 30,
+      "prompt": "[Review from Stage 30] Complete: \"How often ___ you go jogging each week?\"",
+      "targetSentence": "How often do you go jogging each week?",
+      "options": [
+        "does",
+        "are",
+        "do",
+        "is"
+      ],
+      "correctOption": "do",
+      "explanation": "Use \"do\" with \"you\" in present simple routine questions."
+    },
+    {
+      "id": "s114-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 112,
+      "prompt": "[Review from Stage 112] Complete: \"You ___ stretch before heavy lifting.\"",
+      "targetSentence": "You should stretch before heavy lifting.",
+      "options": [
+        "are",
+        "should",
+        "does",
+        "have"
+      ],
+      "correctOption": "should",
+      "explanation": "Reviews \"should\" for practical health advice."
+    }
+  ],
+  "contentStatus": "authored"
+}

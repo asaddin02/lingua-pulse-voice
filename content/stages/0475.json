@@ -1,0 +1,198 @@
+{
+  "stageId": 475,
+  "stageNumber": 475,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Inspiring Teams Through Uncertainty",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Honest realism paired with resolute hope",
+  "vocabTheme": "Resilience, clarity, conviction",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Honest realism paired with resolute hope",
+    "grammarSummary": "Leading through turbulence means pairing unflinching honesty with steady resolve: name the real headwinds using C2 concessives (\"notwithstanding\", \"be that as it may\") and dry candor, then rally the team around what they can control.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the market downturn, our core customer retention has never been stronger.",
+      "Be that as it may, wishful thinking hardly steadies a team—clear priorities do.",
+      "Suffice it to say, this quarter has been a baptism by fire, yet our conviction holds."
+    ],
+    "indonesianNote": "Memimpin tim di masa penuh ketidakpastian bukan soal menyebarkan optimisme semu: akui kenyataan sulit dengan jujur (\"notwithstanding\", \"be that as it may\"), lalu arahkan energi tim pada langkah nyata yang bisa mereka kendalikan.",
+    "vocab": [
+      {
+        "word": "resilience",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪljəns/",
+        "meaningEn": "Enduring strength to absorb shocks and adapt without losing direction",
+        "glossId": "ketangguhan menghadapi krisis",
+        "example": "True organizational resilience shows up in calm execution rather than loud slogans."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "Deep, grounded belief in a mission tested under real adversity",
+        "glossId": "keyakinan teguh",
+        "example": "Her quiet conviction steadied the engineering floor after the funding delay."
+      },
+      {
+        "word": "headwind",
+        "pos": "noun",
+        "ipa": "/ˈhɛdwɪnd/",
+        "meaningEn": "An external economic or operational force slowing forward progress",
+        "glossId": "hambatan eksternal",
+        "example": "Macroeconomic headwinds forced us to sharpen focus on our two flagship products."
+      },
+      {
+        "word": "resolve",
+        "pos": "noun",
+        "ipa": "/rɪˈzɑːlv/",
+        "meaningEn": "Firm, disciplined determination to see a difficult commitment through",
+        "glossId": "tekad bulat",
+        "example": "Transparent milestones turned anxious speculation into focused resolve."
+      },
+      {
+        "word": "galvanize",
+        "pos": "verb",
+        "ipa": "/ˈɡælvənaɪz/",
+        "meaningEn": "To spark renewed energy and purposeful action across a group",
+        "glossId": "menggerakkan semangat kolektif",
+        "example": "One honest customer story did more to galvanize the team than twenty slides."
+      },
+      {
+        "word": "steadfast",
+        "pos": "adjective",
+        "ipa": "/ˈstɛdfæst/",
+        "meaningEn": "Resolutely loyal and unwavering even when conditions turn turbulent",
+        "glossId": "teguh dan konsisten",
+        "example": "Our commitment to product reliability remains steadfast despite tighter budgets."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s475-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "A major enterprise deal just stalled due to macroeconomic freezes, and your product leads are visibly anxious during the Monday all-hands.",
+      "npcLine": "Honestly, are we pretending everything is fine, or should we brace for deeper cuts next quarter?",
+      "prompt": "Respond with honest realism that calms panic without offering hollow reassurance.",
+      "targetSentence": "Notwithstanding this macro headwind, I will not sugarcoat the math—our pipeline slowed, yet our cash runway and core retention remain solid.",
+      "options": [
+        "Macro visibility is genuinely limited right now, so leadership cannot rule out deeper adjustments next quarter if enterprise deals keep stalling.",
+        "Notwithstanding this macro headwind, I will not sugarcoat the math—our pipeline slowed, yet our cash runway and core retention remain solid.",
+        "I want to reassure everyone clearly today that our fundamentals are completely unaffected and there is no reason to anticipate any slowdown.",
+        "Raising speculative restructuring concerns during a Monday all-hands only amplifies anxiety when teams need to stay focused on Q3 execution."
+      ],
+      "correctOption": "Notwithstanding this macro headwind, I will not sugarcoat the math—our pipeline slowed, yet our cash runway and core retention remain solid.",
+      "explanation": "Pairs unflinching realism with concrete stability metrics."
+    },
+    {
+      "id": "s475-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "An engineering manager suggests rushing three half-finished features out the door to chase quick short-term revenue.",
+      "npcLine": "Should we push those beta modules to production next week just to show momentum?",
+      "prompt": "Push back with calm C2 understatement while protecting long-term standards.",
+      "targetSentence": "I am not entirely convinced that cutting corners on quality will pan out; steady resilience beats frantic launches.",
+      "options": [
+        "Shipping those three beta modules next week could generate helpful commercial momentum, even if we need to patch a few rough edges afterward.",
+        "Pushing unfinished beta features into production is an irresponsible shortcut that risks undermining everything our engineers have built.",
+        "Given the macro freeze, the most prudent course is pausing all new feature releases until enterprise purchasing budgets visibly rebound.",
+        "I am not entirely convinced that cutting corners on quality will pan out; steady resilience beats frantic launches."
+      ],
+      "correctOption": "I am not entirely convinced that cutting corners on quality will pan out; steady resilience beats frantic launches.",
+      "explanation": "Litotes + \"cutting corners\" + \"pan out\" keeps focus on durable craft under pressure."
+    },
+    {
+      "id": "s475-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A senior designer worries that narrowing the roadmap will demoralize teams whose side projects are paused.",
+      "npcLine": "People poured months into those experimental tracks—how do we keep morale from collapsing when we pause them?",
+      "prompt": "Honor their effort while reframing focus as an act of clarity and care.",
+      "targetSentence": "Be that as it may, spreading ourselves thin hardly honors their craft—pausing side tracks gives our flagship bet a real shot to succeed.",
+      "options": [
+        "Be that as it may, spreading ourselves thin hardly honors their craft—pausing side tracks gives our flagship bet a real shot to succeed.",
+        "To protect morale across design and engineering, let's keep all experimental tracks running at reduced capacity alongside our flagship bet.",
+        "We should be candid with those squads that experimental projects were always secondary initiatives rather than core revenue drivers.",
+        "In a tight market, senior teams have to accept pragmatically that experimental tracks get shelved whenever commercial priorities shift."
+      ],
+      "correctOption": "Be that as it may, spreading ourselves thin hardly honors their craft—pausing side tracks gives our flagship bet a real shot to succeed.",
+      "explanation": "\"Be that as it may\" + \"hardly honors\" reframes tough focus with empathy and conviction."
+    },
+    {
+      "id": "s475-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A newer team member asks how leadership stays composed when external analysts predict a rough year for the sector.",
+      "npcLine": "With all the gloomy industry headlines lately, what actually keeps you confident in our direction?",
+      "prompt": "Answer with grounded conviction rather than blind optimism.",
+      "targetSentence": "Try as external headlines might to rattle confidence, our customers still rely on our platform daily, albeit with tighter scrutiny.",
+      "options": [
+        "I will be transparent that the headlines have leadership concerned as well, so we are adapting week by week as conditions evolve.",
+        "Try as external headlines might to rattle confidence, our customers still rely on our platform daily, albeit with tighter scrutiny.",
+        "Staying steady comes down to projecting unwavering optimism in every team forum so external noise never dents internal conviction.",
+        "Honestly, external industry analysts routinely overreact to quarterly cycles, so I prefer tuning out sector commentary altogether."
+      ],
+      "correctOption": "Try as external headlines might to rattle confidence, our customers still rely on our platform daily, albeit with tighter scrutiny.",
+      "explanation": "Combines \"Try as... might\" and \"albeit\" to anchor hope in observable customer value."
+    },
+    {
+      "id": "s475-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "As the meeting wraps, the room is calmer and ready for clear marching orders for the next ninety days.",
+      "npcLine": "What is the single mindset you want every squad carrying out of this room today?",
+      "prompt": "Close with a galvanizing, memorable synthesis of realism and resolve.",
+      "targetSentence": "Suffice it to say, this quarter has been a baptism by fire, yet clarity and steadfast resolve will carry us further than luck ever could.",
+      "options": [
+        "Right now, agility matters more than multi-quarter plans—stay ready to pivot quickly whenever a fresh commercial opportunity surfaces.",
+        "Outperforming in a down cycle requires every squad to step up its weekly hours and intensity until our pipeline velocity recovers.",
+        "Suffice it to say, this quarter has been a baptism by fire, yet clarity and steadfast resolve will carry us further than luck ever could.",
+        "Keep your heads down on daily sprint execution and trust that broader enterprise demand will normalize once macro headwinds pass."
+      ],
+      "correctOption": "Suffice it to say, this quarter has been a baptism by fire, yet clarity and steadfast resolve will carry us further than luck ever could.",
+      "explanation": "Blends candid acknowledgment (\"baptism by fire\") with resolute, rallying poise."
+    },
+    {
+      "id": "s475-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this final rallying line aloud with warm, unhurried conviction.",
+      "targetSentence": "We cannot control the storm outside, yet we completely own the craft and care we bring inside.",
+      "phoneticTip": "Pause half a beat before \"yet\" and land firmly on \"craft and care\".",
+      "explanation": "Antithesis (\"storm outside\" vs. \"craft and care inside\") galvanizes teams calmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s475-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Deliver tough news early with clear mitigation: \"Our Q3 launch will slip by ten days, and we have already ___ a phased beta for key accounts.\"",
+      "targetSentence": "Our Q3 launch will slip by ten days, and we have already scheduled a phased beta for key accounts.",
+      "options": [
+        "ignored",
+        "debated",
+        "concealed",
+        "scheduled"
+      ],
+      "correctOption": "scheduled",
+      "explanation": "Reviews Stage 289 pairing early transparency with concrete mitigation."
+    },
+    {
+      "id": "s475-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 474,
+      "prompt": "[Review from Stage 474] Complete the town-hall principle: \"Teams value executive ___ far more than rehearsed corporate slogans.\"",
+      "targetSentence": "Teams value executive candor far more than rehearsed corporate slogans.",
+      "options": [
+        "candor",
+        "waiver",
+        "royalty",
+        "legalese"
+      ],
+      "correctOption": "candor",
+      "explanation": "Reviews Stage 474 leadership trust noun \"candor\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

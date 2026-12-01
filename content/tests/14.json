@@ -1,0 +1,414 @@
+{
+  "testId": 14,
+  "code": "IELTS-WRT-2",
+  "title": "IELTS-Style Writing Task 2 Essay Practice",
+  "category": "IELTS-Style Practice",
+  "scoringScale": "Estimated Band Range 4.0-9.0 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t14-read-1",
+      "section": "reading",
+      "partLabel": "Task 2 Thesis Precision",
+      "prompt": "Which thesis statement most clearly and directly answers the essay prompt below?",
+      "scriptOrPassage": "Prompt: Some people believe governments should fund public transit rather than building new highways. To what extent do you agree or disagree?",
+      "options": [
+        "I strongly agree that public funding should prioritize mass transit, because expanding rail and bus networks cuts urban congestion and lowers per-capita emissions far more effectively than widening roads.",
+        "Highways are used by many cars, while trains and buses are also popular in big cities around the world.",
+        "This essay will discuss both public transit and highways and look at several interesting viewpoints on transportation.",
+        "I agree and disagree because both options have pros and cons depending on how people feel."
+      ],
+      "correctOption": "I strongly agree that public funding should prioritize mass transit, because expanding rail and bus networks cuts urban congestion and lowers per-capita emissions far more effectively than widening roads.",
+      "explanation": "A Band 8+ thesis for an 'extent' prompt takes a clear position and previews the specific analytical reasons."
+    },
+    {
+      "id": "t14-read-2",
+      "section": "reading",
+      "partLabel": "Task 2 Counterargument Concession",
+      "prompt": "What is the rhetorical function of the opening clause in the body paragraph below?",
+      "scriptOrPassage": "Admittedly, four-day workweeks can create scheduling friction in client-facing industries such as hospitals and retail. Nevertheless, staggered shift models allow organizations to maintain seven-day coverage while still reducing employee burnout and turnover.",
+      "options": [
+        "It introduces an unrelated statistical example to pad word count.",
+        "It repeats the essay prompt verbatim without adding analysis.",
+        "It acknowledges a valid opposing concern before refuting it with a practical solution.",
+        "It abandons the writer's main thesis in favor of the opposing viewpoint."
+      ],
+      "correctOption": "It acknowledges a valid opposing concern before refuting it with a practical solution.",
+      "explanation": "'Admittedly... Nevertheless...' demonstrates balanced critical thinking through concession and rebuttal."
+    },
+    {
+      "id": "t14-read-3",
+      "section": "reading",
+      "partLabel": "Task 2 Paragraph Unity",
+      "prompt": "Which sentence breaks the unity of the following Task 2 body paragraph?",
+      "scriptOrPassage": "(1) Mandatory financial literacy classes in secondary schools equip young adults to avoid high-interest debt. (2) By learning how compound interest and credit scores operate, teenagers can evaluate student loans and credit-card contracts critically. (3) In addition, many secondary schools have recently upgraded their indoor gymnasiums to encourage team sports. (4) Consequently, graduates enter the workforce better prepared to manage everyday budgets.",
+      "options": [
+        "Sentence 4",
+        "Sentence 3",
+        "Sentence 1",
+        "Sentence 2"
+      ],
+      "correctOption": "Sentence 3",
+      "explanation": "Sentence 3 shifts abruptly to school gymnasiums and team sports, disrupting the paragraph's focus on financial literacy."
+    },
+    {
+      "id": "t14-read-4",
+      "section": "reading",
+      "partLabel": "Task 2 Discussion Balance",
+      "prompt": "Why would the essay outline below lose marks in Task Response?",
+      "scriptOrPassage": "Prompt: Some argue that museums should charge admission fees to fund conservation, while others believe entry should be free for everyone. Discuss both views and give your own opinion.\nOutline: Intro (museums are nice); Body 1 (why free entry helps low-income families); Body 2 (why free entry boosts tourism); Conclusion (therefore museums should be free).",
+      "options": [
+        "It contains too many body paragraphs for a 250-word essay.",
+        "It focuses on museums rather than art galleries.",
+        "It completely omits any discussion of the opposing view that admission fees fund conservation.",
+        "It expresses a personal opinion in the conclusion."
+      ],
+      "correctOption": "It completely omits any discussion of the opposing view that admission fees fund conservation.",
+      "explanation": "A 'Discuss both views' prompt requires substantive treatment of both sides alongside a clear personal stance."
+    },
+    {
+      "id": "t14-read-5",
+      "section": "reading",
+      "partLabel": "Task 2 Evidence Quality",
+      "prompt": "Which supporting sentence provides the strongest, most plausible academic development for the topic sentence?",
+      "scriptOrPassage": "Topic sentence: Urban tree canopies significantly lower summertime cooling costs in dense neighborhoods.",
+      "options": [
+        "By shading asphalt streets and building facades, mature street trees reduce ambient microclimate temperatures, thereby easing peak demand on residential air-conditioning units.",
+        "Everyone knows that air conditioning is expensive and summer is getting hotter everywhere.",
+        "According to a 2024 survey I made up, 98.4% of all citizens love sitting under trees every afternoon.",
+        "Trees are green and pretty, which makes cities look much nicer than concrete parking lots."
+      ],
+      "correctOption": "By shading asphalt streets and building facades, mature street trees reduce ambient microclimate temperatures, thereby easing peak demand on residential air-conditioning units.",
+      "explanation": "Clear causal explanation beats fabricated statistics, vague clichés, or emotional generalizations in IELTS Task 2."
+    },
+    {
+      "id": "t14-read-6",
+      "section": "reading",
+      "partLabel": "Task 2 Problem-Solution Alignment",
+      "prompt": "In a Problem/Solution essay about rural depopulation, why is the proposed solution below effective?",
+      "scriptOrPassage": "Cause: Young graduates leave rural towns primarily because high-speed broadband and specialized career paths are concentrated in metropolitan hubs.\nProposed Solution: Extending fiber-optic infrastructure to rural districts and offering tax incentives for regional co-working hubs would enable remote professionals to build careers without relocating.",
+      "options": [
+        "It introduces a brand-new problem about metropolitan housing shortages.",
+        "It directly targets the stated root causes rather than offering a vague, disconnected remedy.",
+        "It avoids mentioning any specific policy mechanism.",
+        "It blames young graduates for lacking loyalty to their hometowns."
+      ],
+      "correctOption": "It directly targets the stated root causes rather than offering a vague, disconnected remedy.",
+      "explanation": "High-scoring Problem/Solution essays pair each root cause with a matching, actionable intervention."
+    },
+    {
+      "id": "t14-read-7",
+      "section": "reading",
+      "partLabel": "Task 2 Two-Part Prompt Check",
+      "prompt": "What must a writer include to fully address the two-part prompt below?",
+      "scriptOrPassage": "Prompt: Increasingly, consumers repair fewer household appliances and replace them instead. Why is this happening, and is this a positive or negative development?",
+      "options": [
+        "A neutral summary of repair shops without stating whether the trend is positive or negative.",
+        "An argument about smartphone addiction among teenagers.",
+        "Only a list of the most popular household appliances sold in the last decade.",
+        "Concrete reasons explaining the shift toward replacement AND a clear, defended judgment on whether the trend is positive or negative."
+      ],
+      "correctOption": "Concrete reasons explaining the shift toward replacement AND a clear, defended judgment on whether the trend is positive or negative.",
+      "explanation": "Two-part prompts require answering both questions thoroughly; neglecting either caps Task Response."
+    },
+    {
+      "id": "t14-read-8",
+      "section": "reading",
+      "partLabel": "Task 2 Conclusion Discipline",
+      "prompt": "Which conclusion best closes an Advantages/Disadvantages essay on remote university degrees?",
+      "scriptOrPassage": "Essay stance: Advantages (flexibility, wider access) outweigh disadvantages (fewer informal campus ties), provided universities build structured peer-mentoring cohorts.",
+      "options": [
+        "Finally, I hope universities will think carefully about this very important topic in the future.",
+        "In conclusion, another brand-new disadvantage is that textbooks cost too much money in many countries.",
+        "To sum up, remote degrees have both good points and bad points, so it is impossible to decide.",
+        "In conclusion, while online degrees reduce spontaneous campus interaction, their ability to widen access and accommodate working learners makes the benefits decisively greater when paired with structured peer cohorts."
+      ],
+      "correctOption": "In conclusion, while online degrees reduce spontaneous campus interaction, their ability to widen access and accommodate working learners makes the benefits decisively greater when paired with structured peer cohorts.",
+      "explanation": "An effective conclusion synthesizes the core argument and reaffirms the stance without introducing new arguments or empty clichés."
+    },
+    {
+      "id": "t14-read-9",
+      "section": "reading",
+      "partLabel": "Task 2 Academic Hedging",
+      "prompt": "Why is Version B stronger than Version A in an IELTS Academic essay?",
+      "scriptOrPassage": "Version A: Banning cars from city centers will immediately eliminate all air pollution and make every shop richer.\nVersion B: Restricting private vehicles in central districts can substantially lower street-level emissions and often boosts foot traffic for local retailers.",
+      "options": [
+        "Version A uses more complex academic vocabulary than Version B.",
+        "Version B avoids taking any stance on vehicle restrictions.",
+        "Version B uses measured hedging ('can substantially', 'often') instead of overgeneralized, easily falsifiable claims.",
+        "Version B is shorter and avoids mentioning local retailers."
+      ],
+      "correctOption": "Version B uses measured hedging ('can substantially', 'often') instead of overgeneralized, easily falsifiable claims.",
+      "explanation": "Academic writing avoids sweeping absolutes ('immediately eliminate all', 'every shop') in favor of calibrated claims."
+    },
+    {
+      "id": "t14-read-10",
+      "section": "reading",
+      "partLabel": "Task 2 Topic Sentence Focus",
+      "prompt": "Which topic sentence best introduces a paragraph arguing that AI tutoring tools should supplement rather than replace classroom teachers?",
+      "scriptOrPassage": "Paragraph content: Explains how adaptive software personalizes grammar drills at scale, whereas human teachers foster ethical reasoning, empathy, and collaborative debate.",
+      "options": [
+        "Many students use laptops and tablets when they study at home after school.",
+        "Although adaptive software excels at personalizing routine practice, human educators remain indispensable for cultivating empathy, ethical judgment, and collaborative dialogue.",
+        "Classroom teachers work very hard and deserve higher salaries from the government.",
+        "Technology has changed many parts of modern life since the invention of the internet."
+      ],
+      "correctOption": "Although adaptive software excels at personalizing routine practice, human educators remain indispensable for cultivating empathy, ethical judgment, and collaborative dialogue.",
+      "explanation": "A strong topic sentence encapsulates the exact analytical claim developed in the rest of the paragraph."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t14-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Cohesive Devices",
+      "prompt": "Select the cohesive device that accurately links cause and effect: 'Public libraries offer free internet and quiet study desks; ___, they serve as vital equalizers for low-income students.'",
+      "options": [
+        "consequently",
+        "conversely",
+        "nonetheless",
+        "meanwhile"
+      ],
+      "correctOption": "consequently",
+      "explanation": "'Consequently' signals a logical result; 'conversely' and 'nonetheless' signal contrast."
+    },
+    {
+      "id": "t14-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Concessive Connectors",
+      "prompt": "Choose the grammatically correct completion: '___ the high upfront cost of offshore wind turbines, their long-term operating expenses remain comparatively low.'",
+      "options": [
+        "Although",
+        "Even though",
+        "Notwithstanding",
+        "Whereas"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "'Notwithstanding' (like 'Despite') precedes a noun phrase ('the high upfront cost'), whereas 'Although', 'Even though', and 'Whereas' require a full clause."
+    },
+    {
+      "id": "t14-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Register",
+      "prompt": "Which sentence replaces informal phrasing with natural, precise academic register?",
+      "options": [
+        "Prolonged exposure to ultra-processed diets contributes to rising rates of metabolic disease.",
+        "People who grab greasy snacks non-stop end up getting sick a ton.",
+        "Stuffing yourself with fast food is super bad for your body in lots of ways.",
+        "Eating loads of junk food all the time totally messes up people's health."
+      ],
+      "correctOption": "Prolonged exposure to ultra-processed diets contributes to rising rates of metabolic disease.",
+      "explanation": "Academic Task 2 avoids slang ('loads of', 'totally messes up', 'super bad') in favor of precise, formal vocabulary."
+    },
+    {
+      "id": "t14-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Nominalization",
+      "prompt": "Which sentence uses nominalization effectively to tighten an academic argument?",
+      "options": [
+        "People are expanding short-term vacation rentals quickly and that makes housing tight.",
+        "Because short-term vacation rentals expanded very fast, there are fewer houses in historic districts.",
+        "Short-term vacation rentals expand fastly, which tightens up the housing.",
+        "The rapid expansion of short-term vacation rentals has tightened housing supply in historic districts."
+      ],
+      "correctOption": "The rapid expansion of short-term vacation rentals has tightened housing supply in historic districts.",
+      "explanation": "Converting 'expanded rapidly' into the noun phrase 'The rapid expansion of...' creates concise, high-band academic prose."
+    },
+    {
+      "id": "t14-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Subtle Concession with Albeit",
+      "prompt": "Choose the sentence that uses 'albeit' grammatically.",
+      "options": [
+        "Congestion pricing reduces traffic, albeit it burdens lower-income commuters.",
+        "Congestion pricing reduces peak-hour traffic, albeit at the risk of burdening lower-income commuters without transit alternatives.",
+        "Congestion pricing reduces traffic, albeit they have no alternatives.",
+        "Albeit congestion pricing reduces traffic, commuters still complain."
+      ],
+      "correctOption": "Congestion pricing reduces peak-hour traffic, albeit at the risk of burdening lower-income commuters without transit alternatives.",
+      "explanation": "'Albeit' introduces a phrase or adjective/prepositional modifier, not a full subject-verb finite clause."
+    },
+    {
+      "id": "t14-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Complex Relative Clauses",
+      "prompt": "Select the sentence with accurate non-defining relative clause punctuation and grammar.",
+      "options": [
+        "Municipalities are investing in permeable pavements, what absorb stormwater and mitigate urban flooding.",
+        "Municipalities are investing in permeable pavements, which absorb stormwater and mitigate urban flooding.",
+        "Municipalities are investing in permeable pavements, that absorb stormwater and mitigate urban flooding.",
+        "Municipalities are investing in permeable pavements which, absorb stormwater and mitigate urban flooding."
+      ],
+      "correctOption": "Municipalities are investing in permeable pavements, which absorb stormwater and mitigate urban flooding.",
+      "explanation": "Non-defining relative clauses take a comma before 'which' (never 'that' or 'what')."
+    },
+    {
+      "id": "t14-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Academic Collocations",
+      "prompt": "Which verb collocates most naturally with 'long-standing socioeconomic disparities'?",
+      "options": [
+        "overcook",
+        "inflate",
+        "explode",
+        "exacerbate"
+      ],
+      "correctOption": "exacerbate",
+      "explanation": "'Exacerbate disparities/inequalities' is a high-precision academic collocation meaning 'make worse'."
+    },
+    {
+      "id": "t14-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Negative Inversion for Emphasis",
+      "prompt": "Choose the grammatically accurate inverted structure.",
+      "options": [
+        "Not only is bilingual education enhance cognitive flexibility, it widens career opportunities.",
+        "Not only bilingual education enhances cognitive flexibility, but it also widens career opportunities.",
+        "Not only does bilingual education enhance cognitive flexibility, but it also widens cross-cultural career opportunities.",
+        "Not only does bilingual education enhances cognitive flexibility, but also widens career opportunities."
+      ],
+      "correctOption": "Not only does bilingual education enhance cognitive flexibility, but it also widens cross-cultural career opportunities.",
+      "explanation": "Fronted 'Not only' triggers subject-auxiliary inversion ('does bilingual education enhance') with the base verb."
+    },
+    {
+      "id": "t14-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Conditional Policy Framing",
+      "prompt": "Which conditional sentence accurately frames a realistic policy recommendation?",
+      "options": [
+        "Were governments to subsidize apprenticeship programs, youth unemployment in skilled trades would decline markedly.",
+        "Had governments subsidize apprenticeship programs, youth unemployment would decline.",
+        "Were governments subsidized apprenticeship programs, youth unemployment will decline markedly.",
+        "If governments would subsidize apprenticeship programs, youth unemployment declines markedly."
+      ],
+      "correctOption": "Were governments to subsidize apprenticeship programs, youth unemployment in skilled trades would decline markedly.",
+      "explanation": "Inverted second conditional ('Were + subject + to-infinitive..., subject + would + base verb') is a formal, accurate Band 8+ structure."
+    },
+    {
+      "id": "t14-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Avoiding Comma Splices",
+      "prompt": "Which sentence fixes the comma splice in 'Remote work lowers commuting costs, however it can weaken team mentorship'?",
+      "options": [
+        "Remote work lowers commuting costs, however, it can weaken team mentorship.",
+        "Remote work lowers commuting costs however it can weaken team mentorship.",
+        "Remote work lowers commuting costs; however, it can weaken team mentorship.",
+        "Remote work lowers commuting costs; however it can weaken, team mentorship."
+      ],
+      "correctOption": "Remote work lowers commuting costs; however, it can weaken team mentorship.",
+      "explanation": "'However' is a conjunctive adverb, not a coordinating conjunction, so joining two independent clauses requires a semicolon (or period) before it and a comma after."
+    },
+    {
+      "id": "t14-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Precision Modifiers",
+      "prompt": "Choose the word that accurately completes: 'Without transparent oversight, automated hiring algorithms risk ___ historical biases embedded in past recruitment data.'",
+      "options": [
+        "exempting",
+        "perpetuating",
+        "reconciling",
+        "abolishing"
+      ],
+      "correctOption": "perpetuating",
+      "explanation": "'Perpetuating' means causing an undesirable situation or bias to continue indefinitely."
+    },
+    {
+      "id": "t14-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Parallel Structure",
+      "prompt": "Which sentence maintains strict grammatical parallelism?",
+      "options": [
+        "Effective coastal resilience requires restoring mangrove buffers, upgrading drainage canals, and enforcing zoning setbacks.",
+        "Effective coastal resilience requires the restoration of mangrove buffers, upgrading drainage canals, and to enforce zoning setbacks.",
+        "Effective coastal resilience requires restoring mangrove buffers, drainage canals upgraded, and enforcing zoning setbacks.",
+        "Effective coastal resilience requires restoring mangrove buffers, to upgrade drainage canals, and zoning setbacks enforced."
+      ],
+      "correctOption": "Effective coastal resilience requires restoring mangrove buffers, upgrading drainage canals, and enforcing zoning setbacks.",
+      "explanation": "All three coordinated complements use matching gerund phrases ('restoring...', 'upgrading...', 'enforcing...')."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": [
+    {
+      "id": "t14-wrt-1",
+      "partLabel": "Task 2: Opinion Essay (Agree/Disagree)",
+      "prompt": "Governments should allocate a larger share of their infrastructure budgets to public transit systems rather than expanding highways for private vehicles. To what extent do you agree or disagree?",
+      "contextText": "Essay type: Opinion (Agree/Disagree). State a clear position in your introduction and support it with well-developed arguments and concrete examples.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-2",
+      "partLabel": "Task 2: Opinion Essay (Agree/Disagree)",
+      "prompt": "Secondary schools should make personal finance and media literacy mandatory subjects, even if this reduces instructional hours for traditional subjects such as history or literature. To what extent do you agree or disagree?",
+      "contextText": "Essay type: Opinion (Agree/Disagree). Address the trade-off explicitly rather than ignoring the impact on traditional humanities.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-3",
+      "partLabel": "Task 2: Discussion Essay (Both Views + Opinion)",
+      "prompt": "Some people argue that national museums and historic landmarks should charge admission fees to fund preservation, while others believe entry should remain free for all citizens. Discuss both views and give your own opinion.",
+      "contextText": "Essay type: Discussion. Give fair analytical weight to both viewpoints before justifying your own stance.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-4",
+      "partLabel": "Task 2: Discussion Essay (Both Views + Opinion)",
+      "prompt": "Some employers believe that requiring staff to work on-site fosters mentorship and innovation, whereas others contend that fully remote arrangements boost productivity and employee well-being. Discuss both views and give your own opinion.",
+      "contextText": "Essay type: Discussion. Examine both organizational perspectives and articulate a clear, nuanced conclusion.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-5",
+      "partLabel": "Task 2: Advantages / Disadvantages",
+      "prompt": "Universities are increasingly offering fully online undergraduate degrees alongside traditional campus programs. Do the advantages of this trend outweigh the disadvantages?",
+      "contextText": "Essay type: Advantages vs. Disadvantages. Weigh both sides explicitly and make clear which side carries greater weight.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-6",
+      "partLabel": "Task 2: Advantages / Disadvantages",
+      "prompt": "In many countries, cashless digital payments are rapidly replacing physical banknotes and coins in everyday transactions. Do the advantages of moving toward a cashless society outweigh the disadvantages?",
+      "contextText": "Essay type: Advantages vs. Disadvantages. Consider efficiency, inclusion, privacy, and resilience.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-7",
+      "partLabel": "Task 2: Problem / Solution",
+      "prompt": "Many rural towns are experiencing steady population decline as younger generations migrate to major cities. What are the primary causes of this demographic shift, and what practical measures could governments and communities take to address it?",
+      "contextText": "Essay type: Causes & Solutions. Ensure each proposed measure connects logically to the causes you identify.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-8",
+      "partLabel": "Task 2: Problem / Solution",
+      "prompt": "Rapid growth in fast-fashion manufacturing has led to massive volumes of textile waste and water pollution worldwide. What problems does this trend create for societies and ecosystems, and how can consumers and regulators reduce its impact?",
+      "contextText": "Essay type: Problems & Solutions. Address both consumer behavior and regulatory responsibility.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-9",
+      "partLabel": "Task 2: Two-Part Question",
+      "prompt": "Today, consumers are far more likely to replace broken household appliances and electronics than to have them repaired. Why is this happening, and do you consider it a positive or negative development?",
+      "contextText": "Essay type: Two-Part Question. Dedicate clear, balanced development to both questions.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    },
+    {
+      "id": "t14-wrt-10",
+      "partLabel": "Task 2: Two-Part Question",
+      "prompt": "Artificial intelligence tutoring systems are now capable of grading essays and personalizing exercises for millions of learners. How might these tools reshape the role of human teachers, and what safeguards should schools adopt when integrating them?",
+      "contextText": "Essay type: Two-Part Question. Answer both parts directly with specific classroom examples.",
+      "minWords": 250,
+      "recommendedMinutes": 40
+    }
+  ]
+}

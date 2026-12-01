@@ -1,0 +1,490 @@
+{
+  "testId": 19,
+  "code": "TOEFL-SPK-FULL",
+  "title": "TOEFL-Style Speaking Section Practice",
+  "category": "TOEFL-Style Practice",
+  "scoringScale": "Estimated 0-30 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t19-list-1",
+      "section": "listening",
+      "partLabel": "Campus Reaction 1 (Task 2 Prep)",
+      "prompt": "Why does the woman oppose the university's plan to replace printed course evaluations with an online-only survey?",
+      "scriptOrPassage": "Man: Did you see the notice that all course evaluations are moving online next semester? Woman: Yeah, and honestly I think response rates are going to plummet. When professors hand out paper forms during the last ten minutes of class, practically everyone fills them out. If it's just another email link during finals week, most students will ignore it—so only the angriest or happiest five percent will bother responding.",
+      "options": [
+        "She expects far fewer students to complete them, leaving a skewed sample of extreme opinions",
+        "She prefers keeping paper copies to reduce university software licensing fees",
+        "She worries the online evaluation portal will leak students' identities to professors",
+        "She thinks professors will spend too much class time explaining the website"
+      ],
+      "correctOption": "She expects far fewer students to complete them, leaving a skewed sample of extreme opinions",
+      "explanation": "The woman argues that email links during finals week will be ignored, resulting in low response rates dominated by extreme views."
+    },
+    {
+      "id": "t19-list-2",
+      "section": "listening",
+      "partLabel": "Campus Reaction 2 (Task 2 Prep)",
+      "prompt": "What practical flaw does the man identify in the dining hall's new reusable takeout container deposit?",
+      "scriptOrPassage": "Woman: I actually like the dining hall's new five-dollar deposit for reusable clamshell containers—it'll cut down on all that foam trash. Man: The goal is great, sure, but look at the return drop-off locations. You can only get your deposit token back at the North Commons desk, which closes at seven. Anyone eating a late dinner after evening lab has to carry a dirty container back to their dorm overnight.",
+      "options": [
+        "Five dollars is too expensive for students who hold meal plans",
+        "The reusable clamshell containers leak soup inside backpacks",
+        "Dining staff refuse to wash returned containers on weekends",
+        "The single return desk closes at 7 p.m., inconveniencing students with evening labs"
+      ],
+      "correctOption": "The single return desk closes at 7 p.m., inconveniencing students with evening labs",
+      "explanation": "The man supports the environmental goal but notes that having only one return desk closing at 7 p.m. burdens evening-lab students."
+    },
+    {
+      "id": "t19-list-3",
+      "section": "listening",
+      "partLabel": "Campus Reaction 3 (Task 2 Prep)",
+      "prompt": "Why is the woman enthusiastic about the campus shuttle adding a Saturday farmer's market stop?",
+      "scriptOrPassage": "Man: The transit office just announced that the weekend loop shuttle will add a Saturday morning stop at the downtown farmer's market. Woman: Finally! Right now, students without cars have to buy all their produce at the campus convenience store, where apples cost twice as much and wilted greens sit on the shelf for days. Plus, the shuttle already drives right past the market avenue anyway, so it barely adds five minutes to the route.",
+      "options": [
+        "It lowers the semester transit fee charged to off-campus residents",
+        "It replaces the weekday commuter shuttle that rarely has empty seats",
+        "It gives car-free students affordable fresh produce while adding minimal travel time to the existing route",
+        "It allows student clubs to sell handmade crafts at the downtown market for free"
+      ],
+      "correctOption": "It gives car-free students affordable fresh produce while adding minimal travel time to the existing route",
+      "explanation": "She cites better, cheaper produce for car-free students and notes the shuttle already passes near the market."
+    },
+    {
+      "id": "t19-list-4",
+      "section": "listening",
+      "partLabel": "Academic Example 1 (Task 3 Prep)",
+      "prompt": "How does the professor's example of the scarlet king snake illustrate Batesian mimicry?",
+      "scriptOrPassage": "Professor: To see Batesian mimicry in action, look at the harmless scarlet king snake in the southeastern United States. It displays bold red, black, and yellow bands that look remarkably similar to the venomous eastern coral snake. Hawks and raccoons that have learned to avoid the dangerous coral snake also steer clear of the harmless king snake—giving the mimic protection without spending metabolic energy producing venom.",
+      "options": [
+        "Two venomous species share identical markings to confuse competing hawks",
+        "A harmless species evolves the warning colors of a venomous species to deter predators",
+        "A predator disguises itself as harmless prey to ambush forest mammals",
+        "A snake changes its skin color seasonally to blend into dry leaves"
+      ],
+      "correctOption": "A harmless species evolves the warning colors of a venomous species to deter predators",
+      "explanation": "The harmless scarlet king snake mimics the venomous coral snake's banding pattern to avoid predation without producing venom."
+    },
+    {
+      "id": "t19-list-5",
+      "section": "listening",
+      "partLabel": "Academic Example 2 (Task 3 Prep)",
+      "prompt": "What does the professor's bakery experiment demonstrate about the 'decoy effect'?",
+      "scriptOrPassage": "Professor: A small cafe tested the decoy effect with its morning pastries. When it offered only a $3 plain croissant and a $6 almond-pistachio tart, most buyers picked the cheaper croissant. Then the owner added a third item: a $5.75 plain croissant with a tiny side of jam. Hardly anyone bought the $5.75 option, yet sales of the $6 almond-pistachio tart jumped by 40 percent because it suddenly looked like a bargain compared to the overpriced decoy.",
+      "options": [
+        "Removing the cheapest option from a menu forces buyers to choose the luxury tart",
+        "Lowering the price of a plain croissant always increases overall bakery revenue",
+        "Introducing an asymmetrically inferior third option makes the high-priced target item look like better value",
+        "Customers prefer buying jam whenever three pastry choices are displayed together"
+      ],
+      "correctOption": "Introducing an asymmetrically inferior third option makes the high-priced target item look like better value",
+      "explanation": "The $5.75 decoy was rarely purchased itself, yet it shifted preferences dramatically toward the $6 tart."
+    },
+    {
+      "id": "t19-list-6",
+      "section": "listening",
+      "partLabel": "Academic Example 3 (Task 3 Prep)",
+      "prompt": "How does the professor illustrate 'cognitive offloading' in everyday study habits?",
+      "scriptOrPassage": "Professor: Think about what happens when you photograph a whiteboard packed with calculus derivations instead of summarizing the steps in your notebook. That's cognitive offloading—delegating memory storage to an external device. Experiments show that students who rely solely on smartphone photos recall far fewer conceptual steps a week later than peers who paraphrase the derivation by hand, because the brain tags photographed information as 'already saved' and skips deep encoding.",
+      "options": [
+        "Writing notes by hand slows students down so they miss the end of the lecture",
+        "Students who take photos study twice as many hours before exams",
+        "Smartphone cameras distort handwritten calculus symbols during review",
+        "Photographing a whiteboard signals the brain to skip deep encoding because the data is stored externally"
+      ],
+      "correctOption": "Photographing a whiteboard signals the brain to skip deep encoding because the data is stored externally",
+      "explanation": "Delegating storage to a phone photo reduces internal encoding compared to paraphrasing by hand."
+    },
+    {
+      "id": "t19-list-7",
+      "section": "listening",
+      "partLabel": "Lecture Summary 1 (Task 4 Prep)",
+      "prompt": "According to the botany lecture, what are two structural adaptations desert cacti use to conserve water?",
+      "scriptOrPassage": "Professor: Desert cacti survive years of minimal rainfall through two main structural adaptations. First, instead of broad flat leaves that lose moisture rapidly through evaporation, cacti evolved narrow spines that reduce surface area and shade the stem from direct midday sun. Second, their stems are pleated like an accordion, allowing the plant to swell rapidly and store hundreds of liters of water after a brief cloudburst without splitting its outer skin.",
+      "options": [
+        "Spines that minimize evaporation and pleated stems that expand to store sudden rainfall",
+        "Deep taproots that reach ocean water and waxy flowers that trap morning fog",
+        "Hollow branches that release excess heat and shedding bark during winter",
+        "Broad seasonal leaves and underground tubers that absorb mineral salts"
+      ],
+      "correctOption": "Spines that minimize evaporation and pleated stems that expand to store sudden rainfall",
+      "explanation": "The lecturer explicitly details two structural adaptations: narrow spines (less evaporation/shading) and pleated stems (rapid water storage)."
+    },
+    {
+      "id": "t19-list-8",
+      "section": "listening",
+      "partLabel": "Lecture Summary 2 (Task 4 Prep)",
+      "prompt": "What two strategies do nocturnal owls use to achieve nearly silent flight?",
+      "scriptOrPassage": "Professor: Unlike pigeons or hawks whose wingbeats whistle audibly, barn owls glide over meadows in near-total silence thanks to two feather modifications. Along the leading edge of the primary wing feathers sits a stiff, comb-like fringe that breaks incoming air into tiny micro-turbulences instead of loud rushing gusts. Meanwhile, the upper surface of their feathers is coated in a velvety down that absorbs remaining high-frequency aerodynamic noise before it reaches a mouse's ears below.",
+      "options": [
+        "Oil-coated tail feathers that repel rain and rigid shoulder joints that lock during dives",
+        "Larger wingspans than eagles and ultrasonic calls that mask wingbeat vibrations",
+        "Hollow wing bones filled with helium-like gas and slower wingbeat frequencies than hummingbirds",
+        "Comb-like leading feather edges that break up airflow and velvety feather surfaces that absorb high-frequency noise"
+      ],
+      "correctOption": "Comb-like leading feather edges that break up airflow and velvety feather surfaces that absorb high-frequency noise",
+      "explanation": "The professor highlights the comb-like leading-edge fringe and the sound-absorbing velvety down."
+    },
+    {
+      "id": "t19-list-9",
+      "section": "listening",
+      "partLabel": "Lecture Summary 3 (Task 4 Prep)",
+      "prompt": "Why did Roman concrete marine piers outlast many modern Portland-cement seawalls?",
+      "scriptOrPassage": "Professor: Civil engineers have long marveled that two-thousand-year-old Roman harbor piers are still intact while modern steel-reinforced concrete crumbles in seawater within decades. The secret involves two chemical mechanisms. First, Romans mixed volcanic ash from Pozzuoli with quicklime; when seawater seeps into microscopic pores, it reacts with the ash to grow interlocking mineral crystals that actually strengthen the matrix over centuries. Second, tiny undissolved lime clasts act as self-healing pockets—when a micro-crack opens, rainwater dissolves the lime and recrystallizes inside the gap, sealing it shut.",
+      "options": [
+        "Volcanic ash reacts with seawater to grow reinforcing crystals, and lime clasts recrystallize to seal micro-cracks",
+        "Roman builders reinforced their piers with stainless steel rods imported from Spain",
+        "Romans coated every pier in waterproof bronze sheets and banned heavy ships from docking",
+        "Ancient Mediterranean seawater contained lower salt levels than modern oceans"
+      ],
+      "correctOption": "Volcanic ash reacts with seawater to grow reinforcing crystals, and lime clasts recrystallize to seal micro-cracks",
+      "explanation": "The lecture identifies volcanic-ash mineral growth in seawater and self-healing lime clasts as the two mechanisms."
+    },
+    {
+      "id": "t19-list-10",
+      "section": "listening",
+      "partLabel": "Lecture Summary 4 (Task 4 Prep)",
+      "prompt": "How do migratory songbirds navigate at night according to the ornithology excerpt?",
+      "scriptOrPassage": "Professor: Many small songbirds migrate exclusively after dark to avoid daytime predators and cooler, calmer air currents. To stay on course across thousands of kilometers, they rely on two complementary compasses. First, young birds imprint on the center of rotation of the night sky—learning which constellations pivot around the North Star. Second, on overcast nights when stars vanish, specialized light-sensitive proteins called cryptochromes in their retinas let them perceive subtle tilts in Earth's magnetic field.",
+      "options": [
+        "By detecting infrared heat rising from southern mountain ranges",
+        "By tracking celestial rotation around the North Star and sensing Earth's magnetic field via retinal proteins",
+        "By memorizing river bends during daytime scouting flights",
+        "By following illuminated coastal highways and listening for ocean surf"
+      ],
+      "correctOption": "By tracking celestial rotation around the North Star and sensing Earth's magnetic field via retinal proteins",
+      "explanation": "Songbirds combine a stellar rotation compass with a magnetic compass mediated by retinal cryptochromes."
+    },
+    {
+      "id": "t19-list-11",
+      "section": "listening",
+      "partLabel": "Lecture Summary 5 (Task 4 Prep)",
+      "prompt": "What two economic risks did the professor associate with relying on a single-crop agricultural export?",
+      "scriptOrPassage": "Professor: Economists warn developing regions against anchoring their entire export budget on one cash crop, such as coffee or cocoa. First, monoculture invites severe biological vulnerability: a single fungal blight or invasive beetle can wipe out an entire harvest across genetically uniform plantations. Second, global commodity prices swing wildly whenever a competing country enjoys a bumper crop, leaving national treasuries unable to fund multi-year infrastructure or school budgets reliably.",
+      "options": [
+        "Mandatory import tariffs imposed by neighboring agricultural nations",
+        "Excessive soil nitrogen buildup and shortages of domestic shipping containers",
+        "Heightened vulnerability to plant diseases and unpredictable government revenue from volatile global prices",
+        "Declining international demand for coffee and rising local farm wages"
+      ],
+      "correctOption": "Heightened vulnerability to plant diseases and unpredictable government revenue from volatile global prices",
+      "explanation": "The professor outlines biological vulnerability (blight/pests in monoculture) and price volatility disrupting public budgets."
+    }
+  ],
+  "readingItems": [
+    {
+      "id": "t19-read-1",
+      "section": "reading",
+      "partLabel": "Campus Notice 1 (Task 2 Reading)",
+      "prompt": "What is the primary reason the university cites for relocating the student radio station?",
+      "scriptOrPassage": "Campus Announcement: Beginning next fall, campus radio station WKLU will relocate from the basement of Miller Hall to the new Media Commons on the second floor of the Student Union. Administrators note that Miller Hall's aging ventilation system requires costly asbestos abatement, whereas the Media Commons offers soundproof digital booths and glass-walled studios that will increase the station's visibility among undergraduates.",
+      "options": [
+        "The Student Union basement flooded during spring storms",
+        "The broadcast tower on Miller Hall violated municipal height regulations",
+        "Miller Hall needs costly ventilation repairs, while the Media Commons provides modern studios and higher visibility",
+        "Student listenership dropped below ten percent during the previous semester"
+      ],
+      "correctOption": "Miller Hall needs costly ventilation repairs, while the Media Commons provides modern studios and higher visibility",
+      "explanation": "The notice explicitly cites Miller Hall's costly ventilation/asbestos abatement alongside modern booths and better visibility."
+    },
+    {
+      "id": "t19-read-2",
+      "section": "reading",
+      "partLabel": "Campus Notice 2 (Task 2 Reading)",
+      "prompt": "What change is the Athletics Department proposing for the campus recreation center?",
+      "scriptOrPassage": "Campus Announcement: Starting next month, the Recreation Center will reserve its Olympic lap pool exclusively for varsity swim team practices between 6:00 a.m. and 8:30 a.m. on weekdays. Recreational swimmers will retain full access from 8:30 a.m. until 10:00 p.m., and the department will add two additional evening lap-swim lanes to compensate for the morning adjustment.",
+      "options": [
+        "Moving varsity swim practices to an off-campus municipal facility",
+        "Restricting weekday early-morning lap pool access to varsity swimmers while adding two evening lanes",
+        "Closing the Recreation Center entirely before 8:30 a.m. on weekdays",
+        "Charging recreational swimmers a monthly lane reservation fee"
+      ],
+      "correctOption": "Restricting weekday early-morning lap pool access to varsity swimmers while adding two evening lanes",
+      "explanation": "The pool will be varsity-only from 6:00 to 8:30 a.m. on weekdays, compensated by two extra evening lanes."
+    },
+    {
+      "id": "t19-read-3",
+      "section": "reading",
+      "partLabel": "Campus Notice 3 (Task 2 Reading)",
+      "prompt": "According to the student newspaper letter, why should the university install covered bike racks outside science buildings?",
+      "scriptOrPassage": "Letter to the Editor: Hundreds of biology and chemistry majors commute to the West Science Quad by bicycle, yet every rack outside Pasteur Hall sits uncovered in the open courtyard. Heavy autumn rain rusts brake cables and soaks saddles during three-hour lab sessions. Installing simple corrugated canopies over existing racks would protect students' bikes cheaply and encourage more green commuting.",
+      "options": [
+        "To eliminate automobile parking permits near the West Science Quad",
+        "To create shaded outdoor seating for biology study groups",
+        "To prevent bicycle theft by locking racks inside Pasteur Hall's lobby",
+        "To protect commuters' bicycles from rain damage during long labs and encourage sustainable travel"
+      ],
+      "correctOption": "To protect commuters' bicycles from rain damage during long labs and encourage sustainable travel",
+      "explanation": "The writer argues that simple canopies protect bikes from rain damage during labs and promote green commuting."
+    },
+    {
+      "id": "t19-read-4",
+      "section": "reading",
+      "partLabel": "Campus Notice 4 (Task 2 Reading)",
+      "prompt": "How will the new Peer Writing Fellows program operate?",
+      "scriptOrPassage": "Provost's Bulletin: Rather than waiting for students to book drop-in appointments at the central Writing Center, the university will pilot a Peer Writing Fellows program in twelve sophomore seminars. Trained senior fellows will attend each seminar, review rough drafts ten days before major paper deadlines, and hold mandatory fifteen-minute revision conferences with every enrolled student.",
+      "options": [
+        "Senior fellows will be embedded directly in sophomore seminars to review drafts and hold revision conferences",
+        "Professors will cancel one weekly lecture to teach introductory punctuation",
+        "Sophomore students will grade one another's final term papers anonymously",
+        "The central Writing Center will permanently replace its staff with automated grammar checkers"
+      ],
+      "correctOption": "Senior fellows will be embedded directly in sophomore seminars to review drafts and hold revision conferences",
+      "explanation": "The bulletin describes embedding trained senior fellows directly into twelve sophomore seminars for draft review and conferences."
+    },
+    {
+      "id": "t19-read-5",
+      "section": "reading",
+      "partLabel": "Academic Concept 1 (Task 3 Reading)",
+      "prompt": "How does the passage define 'keystone species'?",
+      "scriptOrPassage": "Ecology Reading: Not every organism in an ecosystem exerts equal influence over its environment. A keystone species is an organism whose ecological impact is disproportionately large relative to its total population size or biomass. When a keystone species is removed, the surrounding food web often undergoes a dramatic trophic cascade, altering habitat structure and reducing overall biodiversity.",
+      "options": [
+        "The most populous herbivore living at the base of a regional food chain",
+        "Any invasive predator that migrates into a coastal ecosystem",
+        "An organism whose ecological role far outweighs its relative abundance in the habitat",
+        "A plant species capable of surviving without seasonal rainfall"
+      ],
+      "correctOption": "An organism whose ecological role far outweighs its relative abundance in the habitat",
+      "explanation": "The passage defines a keystone species by its disproportionately large impact relative to population size or biomass."
+    },
+    {
+      "id": "t19-read-6",
+      "section": "reading",
+      "partLabel": "Academic Concept 2 (Task 3 Reading)",
+      "prompt": "What is the central mechanism of 'social loafing' described in the psychology reading?",
+      "scriptOrPassage": "Social Psychology Reading: When individuals pool their efforts toward a shared group output where individual contributions cannot be easily measured, average effort per person tends to decline—a phenomenon known as social loafing. Researchers attribute this drop primarily to diffusion of responsibility and the perception that one's personal input is less visible or essential to the final outcome.",
+      "options": [
+        "Reduced individual effort in group tasks when personal contributions are hard to evaluate",
+        "Improved problem-solving speed when team members divide specialized roles",
+        "Increased anxiety when performing solo presentations before large audiences",
+        "Conflict between team leaders who hold competing project deadlines"
+      ],
+      "correctOption": "Reduced individual effort in group tasks when personal contributions are hard to evaluate",
+      "explanation": "Social loafing occurs when pooled tasks obscure individual output, diffusing responsibility and lowering effort."
+    },
+    {
+      "id": "t19-read-7",
+      "section": "reading",
+      "partLabel": "Academic Concept 3 (Task 3 Reading)",
+      "prompt": "What distinguishes 'frictional unemployment' from structural joblessness?",
+      "scriptOrPassage": "Economics Reading: Even in a booming economy with abundant open vacancies, unemployment never drops to zero. Frictional unemployment refers to the brief, natural transitional period when workers voluntarily leave one job to seek a better match, relocate to a new city, or enter the labor force after graduation. Unlike structural unemployment caused by obsolete skills, frictional unemployment is typically short-lived and can actually improve long-term labor productivity.",
+      "options": [
+        "It lowers long-term productivity by preventing graduates from relocating",
+        "It occurs only during severe economic recessions when factories close permanently",
+        "It affects exclusively agricultural workers during off-season winter months",
+        "It reflects brief, normal transitions as workers search for better-fitting positions rather than obsolete skills"
+      ],
+      "correctOption": "It reflects brief, normal transitions as workers search for better-fitting positions rather than obsolete skills",
+      "explanation": "The passage defines frictional unemployment as short-lived transitional searching that differs from skill-mismatch structural unemployment."
+    },
+    {
+      "id": "t19-read-8",
+      "section": "reading",
+      "partLabel": "Academic Concept 4 (Task 3 Reading)",
+      "prompt": "How does 'thermal inertia' affect coastal climates?",
+      "scriptOrPassage": "Climatology Reading: Thermal inertia describes a material's resistance to rapid temperature change when absorbing or releasing heat. Because liquid water has a far higher specific heat capacity than dry soil or rock, oceans warm up slowly in summer and release stored warmth gradually in winter. Consequently, coastal cities experience much narrower seasonal temperature swings than inland regions at the exact same latitude.",
+      "options": [
+        "Coastal winds eliminate rainfall differences across identical latitudes",
+        "Oceans absorb and release heat slowly, moderating seasonal temperature extremes along coastlines",
+        "High thermal inertia causes coastal summers to be hotter than desert summers",
+        "Dry inland soil retains winter warmth longer than deep ocean currents"
+      ],
+      "correctOption": "Oceans absorb and release heat slowly, moderating seasonal temperature extremes along coastlines",
+      "explanation": "Water's high heat capacity buffers coastal cities against sharp summer-to-winter temperature swings."
+    },
+    {
+      "id": "t19-read-9",
+      "section": "reading",
+      "partLabel": "Academic Concept 5 (Task 3 Reading)",
+      "prompt": "According to the reading, what is 'confirmation bias' in scientific or everyday reasoning?",
+      "scriptOrPassage": "Cognitive Science Reading: Confirmation bias is the tendency to search for, interpret, and recall information in ways that reinforce one's pre-existing beliefs while overlooking or dismissing contradictory evidence. Rather than evaluating all data impartially, people unconsciously assign higher scrutiny to findings that challenge their initial hypothesis and accept supportive anecdotes at face value.",
+      "options": [
+        "Selectively favoring evidence that supports prior beliefs while discounting contradictory data",
+        "Refusing to state a hypothesis before collecting experimental measurements",
+        "Memorizing statistical formulas without understanding their assumptions",
+        "Changing one's mind too quickly whenever a new study is published"
+      ],
+      "correctOption": "Selectively favoring evidence that supports prior beliefs while discounting contradictory data",
+      "explanation": "Confirmation bias involves seeking and weighting evidence that confirms existing views while scrutinizing or ignoring contrary evidence."
+    },
+    {
+      "id": "t19-read-10",
+      "section": "reading",
+      "partLabel": "Academic Concept 6 (Task 3 Reading)",
+      "prompt": "What defines 'adaptive radiation' in evolutionary biology?",
+      "scriptOrPassage": "Biology Reading: Adaptive radiation occurs when a single ancestral species rapidly diversifies into multiple descendant species, each specialized to exploit a different ecological niche. This burst of speciation frequently happens after an organism colonizes an isolated island chain or following a mass extinction that leaves numerous habitats and food sources unoccupied.",
+      "options": [
+        "Gradual extinction of island species due to rising ultraviolet radiation",
+        "Convergent evolution of unrelated mammals living on separate continents",
+        "Rapid diversification of one ancestral lineage into multiple species adapted to distinct niches",
+        "Seasonal migration of bird flocks across open ocean corridors"
+      ],
+      "correctOption": "Rapid diversification of one ancestral lineage into multiple species adapted to distinct niches",
+      "explanation": "Adaptive radiation is the rapid branching of a single ancestor into specialized descendant species filling vacant niches."
+    },
+    {
+      "id": "t19-read-11",
+      "section": "reading",
+      "partLabel": "Academic Concept 7 (Task 3 Reading)",
+      "prompt": "What is the main advantage of 'interleaved practice' over blocked practice?",
+      "scriptOrPassage": "Educational Psychology Reading: In blocked practice, learners repeat one type of math problem twenty times in a row before moving to the next formula. Interleaved practice instead mixes multiple problem types within a single study session. Although interleaving feels more effortful in the moment, controlled trials show it strengthens learners' ability to recognize which strategy fits an unfamiliar exam problem.",
+      "options": [
+        "Interleaved practice reduces total study time by half during exam week",
+        "Repeating twenty identical problems feels harder and guarantees faster memorization",
+        "Blocked practice prevents students from solving routine homework exercises",
+        "Mixing problem types trains learners to select the right strategy when facing unfamiliar test questions"
+      ],
+      "correctOption": "Mixing problem types trains learners to select the right strategy when facing unfamiliar test questions",
+      "explanation": "Interleaving forces strategy discrimination across mixed problems, improving transfer on unfamiliar exam items."
+    }
+  ],
+  "grammarVocabItems": [],
+  "speakingPrompts": [
+    {
+      "id": "t19-spk-1",
+      "partLabel": "Form A — Task 1: Independent Speaking",
+      "prompt": "Some professors allow students to choose their own partners for semester-long group projects, while others assign groups randomly so students learn to collaborate with unfamiliar peers. Which approach do you think is better, and why? Include specific reasons and examples.",
+      "bulletPoints": [
+        "State a clear preference in your opening sentence",
+        "Develop two distinct reasons with concrete academic examples",
+        "Maintain steady pacing across 45 seconds"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t19-spk-2",
+      "partLabel": "Form A — Task 2: Integrated Campus Situation",
+      "prompt": "Reading: The university plans to convert the quiet basement lounge of the Science Library into a 24-hour coffee bar to generate revenue and give late-night students food options. Listening: A biology student opposes the plan—she says coffee machines and chatter will drift up the open stairwell into the second-floor quiet study zone, and there is already a late-night cafe just two minutes away in the Student Union. Summarize the university's proposal and explain the student's two objections.",
+      "bulletPoints": [
+        "Briefly summarize the library conversion announcement (10–12s)",
+        "State the woman's stance clearly",
+        "Explain both reasons: noise traveling up the open stairwell and an existing cafe two minutes away"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-3",
+      "partLabel": "Form A — Task 3: Integrated Academic (General-to-Specific)",
+      "prompt": "Reading: 'Biomimicry in Architecture'—engineers solve building-design challenges by imitating structural strategies evolved by living organisms. Listening: The professor explains how architects designed an office complex in Harare, Zimbabwe without conventional air conditioning by copying African termite mounds: a network of vertical vents draws cool night air through concrete floor slabs and exhausts warm air out rooftop chimneys, cutting energy use by 90 percent. Define biomimicry and explain how the Harare building illustrates it.",
+      "bulletPoints": [
+        "Define biomimicry in 1–2 concise sentences",
+        "Explain the termite-mound ventilation mechanism",
+        "Connect the cooling cycle to the 90% energy savings in Harare"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-4",
+      "partLabel": "Form A — Task 4: Integrated Lecture Summary",
+      "prompt": "Listening Excerpt (Marine Ecology): Coral reefs recover slowly after bleaching unless two biological helpers remain healthy. First, herbivorous parrotfish graze down fast-growing fleshy algae that would otherwise smother bare reef rock, clearing clean space for baby coral larvae to attach. Second, branching staghorn corals act as three-dimensional nurseries that shelter juvenile fish from predators, sustaining the grazing cycle. Using the professor's examples, explain two biological roles that support coral reef recovery.",
+      "bulletPoints": [
+        "Introduce the lecture topic (coral reef recovery)",
+        "Summarize Role 1: parrotfish grazing algae to clear space for coral larvae",
+        "Summarize Role 2: branching staghorn corals sheltering juvenile fish"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-5",
+      "partLabel": "Form B — Task 1: Independent Speaking",
+      "prompt": "Do you agree or disagree with the following statement? Universities should require every undergraduate to take at least one public-speaking course before graduating, regardless of their major. Use specific reasons and examples to support your opinion.",
+      "bulletPoints": [
+        "Take a clear agree/disagree position immediately",
+        "Provide two well-developed reasons (e.g., career readiness vs. curriculum load)",
+        "Use natural transitions and finish cleanly within 45 seconds"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t19-spk-6",
+      "partLabel": "Form B — Task 2: Integrated Campus Situation",
+      "prompt": "Reading: A student editorial proposes replacing the university's printed weekly campus newspaper with a mobile-only newsletter to save paper costs and deliver breaking campus alerts faster. Listening: A journalism major disagrees—he notes that print copies placed in dining halls and bus stops reach casual readers who never download another campus app, and layout design on print pages trains student editors in typography skills employers still value. Summarize the proposal and explain the man's two reasons for disagreeing.",
+      "bulletPoints": [
+        "State the editorial's proposal to go mobile-only",
+        "Report the man's disagreement",
+        "Explain both reasons: reaching casual readers in common areas and training editors in print layout"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-7",
+      "partLabel": "Form B — Task 3: Integrated Academic (General-to-Specific)",
+      "prompt": "Reading: 'Sunk-Cost Fallacy'—the behavioral tendency to continue investing time, money, or effort into a failing endeavor solely because of past non-recoverable expenditures rather than future expected value. Listening: The professor describes buying a non-refundable $90 concert ticket weeks in advance, then waking up with a severe fever and freezing rain outside. Rather than staying warm in bed, he forces himself to attend and feels miserable all night simply because he 'didn't want to waste the $90.' Explain the sunk-cost fallacy using the professor's concert example.",
+      "bulletPoints": [
+        "Define the sunk-cost fallacy concisely",
+        "Retell the $90 non-refundable ticket and illness scenario",
+        "Explain why attending was irrational given the ticket cost was already unrecoverable"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-8",
+      "partLabel": "Form B — Task 4: Integrated Lecture Summary",
+      "prompt": "Listening Excerpt (Urban Forestry): Street trees struggle in dense downtown sidewalks for two distinct physical reasons. First, compacted soil beneath concrete slabs leaves almost no pore space for oxygen or rainwater to reach shallow roots, stunting growth within five years. Second, reflected radiant heat from asphalt and glass facades forces leaves to transpire water far faster than trees in suburban parks, causing premature leaf scorch in midsummer. Summarize the two physical stresses on downtown street trees described by the professor.",
+      "bulletPoints": [
+        "State the lecture's main topic (urban street-tree stress)",
+        "Explain Stress 1: compacted soil blocking oxygen and rainwater",
+        "Explain Stress 2: reflected heat causing rapid transpiration and leaf scorch"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-9",
+      "partLabel": "Form C — Task 1: Independent Speaking",
+      "prompt": "When learning a complex new skill such as coding or a musical instrument, some people prefer following a strict daily practice schedule, while others prefer studying in longer, flexible blocks whenever they feel inspired. Which method works better for you, and why?",
+      "bulletPoints": [
+        "State your preferred practice approach clearly",
+        "Compare its benefits with a specific personal or academic example",
+        "Conclude within the 45-second window without rushing"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t19-spk-10",
+      "partLabel": "Form C — Task 2: Integrated Campus Situation",
+      "prompt": "Reading: The university housing office announces that first-year residence halls will now pair roommates automatically by academic major rather than lifestyle questionnaires, hoping to build built-in study groups. Listening: A sophomore resident advisor dislikes the change—she explains that living with someone in the exact same major often creates unhealthy grade competition during midterms, and mismatched sleep schedules (early risers paired with night owls) cause far more roommate transfers than having different classes. Summarize the policy and the resident advisor's objections.",
+      "bulletPoints": [
+        "Summarize the housing office's major-based pairing policy",
+        "State the resident advisor's opposition",
+        "Detail both objections: midterm grade competition and mismatched sleep habits"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-11",
+      "partLabel": "Form C — Task 3: Integrated Academic (General-to-Specific)",
+      "prompt": "Reading: 'Ecological Mutualism'—a long-term biological interaction between two distinct species in which both organisms gain measurable survival or reproductive benefits. Listening: The professor illustrates mutualism with acacia trees and stinging acacia ants in Central America: the tree provides hollow thorns as shelters and nectar-rich nodules for food, while the ants aggressively patrol the branches, biting leaf-eating insects and even chewing away competing vines that try to shade the tree. Define mutualism and explain how the acacia-ant partnership demonstrates it.",
+      "bulletPoints": [
+        "Define ecological mutualism accurately",
+        "Explain what the acacia tree provides to the ants (shelter and nectar)",
+        "Explain what the ants provide in return (defense against insects and competing vines)"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t19-spk-12",
+      "partLabel": "Form C — Task 4: Integrated Lecture Summary",
+      "prompt": "Listening Excerpt (Behavioral Marketing): Retailers use two subtle store-layout cues to slow shoppers down and increase browsing time. First, placing everyday staples like milk and bread at the very back corner forces customers to walk past seasonal displays along the perimeter aisles. Second, switching floor tiles from wide, smooth slabs in the entryway to narrower, textured tiles near specialty shelves creates rhythmic cart vibrations that unconsciously prompt shoppers to walk more slowly. Explain the two store-layout techniques discussed in the lecture.",
+      "bulletPoints": [
+        "Introduce the retail layout concept",
+        "Explain Technique 1: placing staples at the back to increase exposure to displays",
+        "Explain Technique 2: narrower textured tiles creating cart vibrations that slow walking speed"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    }
+  ],
+  "writingPrompts": []
+}

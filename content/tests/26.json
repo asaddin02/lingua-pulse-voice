@@ -1,0 +1,514 @@
+{
+  "testId": 26,
+  "code": "CAM-B2-FCE",
+  "title": "Cambridge-Style B2 First Practice",
+  "category": "Cambridge-Style Practice",
+  "scoringScale": "Estimated Scale 140-190 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t26-read-1",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 5: Multiple-Choice Comprehension",
+      "prompt": "What is the writer's main point about 'repair cafés' in the passage?",
+      "scriptOrPassage": "When a toaster stops heating or a jacket zip snaps, most consumers assume replacement is cheaper than repair. Community repair cafés are quietly challenging that habit. Hosted once a month in village halls and libraries, these volunteer-run sessions pair residents with retired electricians, seamstresses, and carpenters. Crucially, visitors do not simply drop off broken goods; they sit beside the volunteer and learn how the fault is diagnosed. Even when an appliance proves beyond saving, attendees leave with a sharper eye for durable design.",
+      "options": [
+        "They guarantee that every broken household item can be fixed for free.",
+        "They compete directly with commercial electronics repair chains.",
+        "They teach practical skills and change how people view product durability.",
+        "They are mainly intended to save volunteers money on spare parts."
+      ],
+      "correctOption": "They teach practical skills and change how people view product durability.",
+      "explanation": "The passage emphasizes that visitors sit alongside volunteers to learn diagnosis and leave with a sharper eye for durable design, even if an item cannot be saved."
+    },
+    {
+      "id": "t26-read-2",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 5: Multiple-Choice Comprehension",
+      "prompt": "Why did Nadia initially hesitate to accept the wildlife photography assignment?",
+      "scriptOrPassage": "When a regional magazine asked Nadia to document nocturnal owls in northern Finland, her first instinct was to decline. She had spent five years photographing coastal birds in mild climates and worried that sub-zero temperatures would freeze her camera shutters and expose her lack of winter camping experience. Only after a veteran field guide offered to share a heated timber hide did she realize that refusing out of fear of discomfort would mean missing a career-defining opportunity.",
+      "options": [
+        "She felt the magazine's payment was too low for a winter trip.",
+        "She had no prior experience photographing any species of birds.",
+        "She disliked working alongside local field guides in remote areas.",
+        "She doubted her equipment and cold-weather field skills would cope."
+      ],
+      "correctOption": "She doubted her equipment and cold-weather field skills would cope.",
+      "explanation": "Nadia worried that freezing temperatures would affect her camera shutters and reveal her lack of winter camping experience."
+    },
+    {
+      "id": "t26-read-3",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 5: Multiple-Choice Comprehension",
+      "prompt": "According to the text, what unexpected effect did removing star ratings have on the book club app?",
+      "scriptOrPassage": "Last autumn, the developers of an independent reading app removed its five-star rating system, leaving only written reflections. They braced themselves for a drop in daily activity, assuming users loved quick numerical scores. Instead, average review length doubled within six weeks, and readers began recommending lesser-known translated novels that previously struggled to gain attention alongside viral bestsellers with thousands of ratings.",
+      "options": [
+        "Daily user engagement fell sharply during the first six weeks.",
+        "Readers wrote fuller reviews and promoted more obscure titles.",
+        "Translated novels disappeared from the app's recommendation lists.",
+        "Users migrated to rival apps that kept numerical star scores."
+      ],
+      "correctOption": "Readers wrote fuller reviews and promoted more obscure titles.",
+      "explanation": "Average review length doubled and readers started recommending lesser-known translated novels."
+    },
+    {
+      "id": "t26-read-4",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 5: Multiple-Choice Comprehension",
+      "prompt": "What does the writer suggest about urban tree-planting campaigns?",
+      "scriptOrPassage": "City mayors love announcing headlines about planting half a million trees, yet urban foresters warn that planting is the easiest part of the equation. Saplings placed in narrow concrete pits without summer irrigation or soil aeration frequently die within three years. A smaller program that budgets for five years of aftercare and selects drought-tolerant native species ultimately provides far more shade than an ambitious target that neglects maintenance.",
+      "options": [
+        "City mayors should stop funding public tree programs altogether.",
+        "Planting as many saplings as possible is the fastest way to cool streets.",
+        "Long-term care and species selection matter more than headline planting numbers.",
+        "Native species rarely survive in urban concrete environments."
+      ],
+      "correctOption": "Long-term care and species selection matter more than headline planting numbers.",
+      "explanation": "The writer argues that a smaller, well-maintained program using suitable native species produces better shade than huge targets without aftercare."
+    },
+    {
+      "id": "t26-read-5",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 5: Multiple-Choice Comprehension",
+      "prompt": "What is the author's attitude toward 'silent book clubs'?",
+      "scriptOrPassage": "Traditional book clubs can occasionally feel like homework: you rush through a novel you did not choose, only to spend the evening politely pretending you enjoyed it. Silent book clubs flip the script. Members gather in a café, chat briefly over tea, read whatever book they brought in companionable silence for an hour, and then mingle if they wish. Critics dismiss the format as antisocial, yet for busy adults craving low-pressure community, it strikes a remarkably welcoming balance.",
+      "options": [
+        "Supportive of the relaxed sense of community the format offers",
+        "Critical of members who refuse to discuss assigned novels",
+        "Concerned that silent clubs will replace traditional literary societies",
+        "Skeptical that people actually finish their books in cafés"
+      ],
+      "correctOption": "Supportive of the relaxed sense of community the format offers",
+      "explanation": "The author praises silent book clubs for striking 'a remarkably welcoming balance' for busy adults seeking low-pressure community."
+    },
+    {
+      "id": "t26-read-6",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 6: Gapped Text",
+      "prompt": "Choose the sentence that best fits the gap [___] in the article.",
+      "scriptOrPassage": "For decades, acoustic engineers struggled to explain why antique violins crafted in seventeenth-century Cremona sounded richer than many modern instruments. Early theories credited secret varnishes or rare Alpine spruce trees. [___] Rather than a single magic ingredient, it appears that subtle variations in wood density and years of chemical mineral treatment worked together to shape their resonance.",
+      "options": [
+        "Despite this, most symphony orchestras prefer electric instruments now.",
+        "Similarly, concert halls built before 1800 were much smaller than today's.",
+        "Consequently, modern violin makers have completely abandoned spruce wood.",
+        "However, recent laboratory scans suggest the answer is far more complex."
+      ],
+      "correctOption": "However, recent laboratory scans suggest the answer is far more complex.",
+      "explanation": "This sentence contrasts the 'Early theories' with the following explanation that multiple factors worked together rather than a single secret."
+    },
+    {
+      "id": "t26-read-7",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 6: Gapped Text",
+      "prompt": "Choose the sentence that best fits the gap [___] in the article.",
+      "scriptOrPassage": "Introducing a four-day school week in rural districts initially looked like a straightforward budget measure to cut heating and bus costs. Administrators quickly discovered, though, that the savings were smaller than projected because buildings still stayed open for sports and staff training. [___] Many teachers reported higher morale and fewer absences, making it easier for isolated schools to retain experienced staff.",
+      "options": [
+        "Even so, the schedule produced unexpected benefits in staff recruitment.",
+        "In addition, bus fuel prices doubled during the winter semester.",
+        "Therefore, teachers asked to increase the length of the summer holiday.",
+        "As a result, every rural district immediately returned to five-day schedules."
+      ],
+      "correctOption": "Even so, the schedule produced unexpected benefits in staff recruitment.",
+      "explanation": "'Even so' bridges the smaller-than-expected financial savings with the positive outcome of higher teacher morale and retention."
+    },
+    {
+      "id": "t26-read-8",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 6: Gapped Text",
+      "prompt": "Choose the sentence that best fits the gap [___] in the article.",
+      "scriptOrPassage": "Travelling overnight by sleeper train is enjoying a revival across Europe, especially among passengers keen to cut their carbon footprint. While tickets can occasionally cost more than budget flights, travellers save the price of a hotel room and wake up directly in the city center. [___] Until booking platforms connect national rail timetables more seamlessly, however, some passengers will continue defaulting to airlines.",
+      "options": [
+        "For instance, most European capitals have closed their central railway stations.",
+        "Unfortunately, sleeper trains never offer private compartments for families.",
+        "Moreover, airport transfers and security queues add hidden hours to short flights.",
+        "On the contrary, budget airlines rarely charge extra for checked luggage."
+      ],
+      "correctOption": "Moreover, airport transfers and security queues add hidden hours to short flights.",
+      "explanation": "'Moreover' adds a supporting advantage for trains before the final sentence introduces a counterargument with 'however'."
+    },
+    {
+      "id": "t26-read-9",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 7: Multiple Matching",
+      "prompt": "Which speaker mentions changing their mind after an initially negative first impression?",
+      "scriptOrPassage": "A) Ravi (Cycling Commuter): I bought a folding bike purely to avoid packed subway carriages. I hadn't expected how much sharper I would feel arriving at my desk after twenty minutes of fresh air.\nB) Elena (Ceramicist): My first pottery workshop was a disaster—my bowl collapsed twice on the wheel and I vowed never to return. A friend dragged me back a month later, and once I relaxed my grip, I fell completely in love with the craft.\nC) Tom (Podcast Host): Recording episodes from a cupboard lined with blankets looked ridiculous, yet the sound quality matched studios charging £80 an hour.\nD) Mei (Choir Member): I joined our workplace choir because I missed singing after university, and it quickly became the highlight of my Thursdays.",
+      "options": [
+        "Mei",
+        "Elena",
+        "Ravi",
+        "Tom"
+      ],
+      "correctOption": "Elena",
+      "explanation": "Elena vowed never to return after her disastrous first workshop, then changed her mind and fell in love with pottery after trying again."
+    },
+    {
+      "id": "t26-read-10",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 7: Multiple Matching",
+      "prompt": "Which speaker highlights a creative low-cost solution that rivaled a professional service?",
+      "scriptOrPassage": "A) Ravi (Cycling Commuter): I bought a folding bike purely to avoid packed subway carriages. I hadn't expected how much sharper I would feel arriving at my desk after twenty minutes of fresh air.\nB) Elena (Ceramicist): My first pottery workshop was a disaster—my bowl collapsed twice on the wheel and I vowed never to return. A friend dragged me back a month later, and once I relaxed my grip, I fell completely in love with the craft.\nC) Tom (Podcast Host): Recording episodes from a cupboard lined with blankets looked ridiculous, yet the sound quality matched studios charging £80 an hour.\nD) Mei (Choir Member): I joined our workplace choir because I missed singing after university, and it quickly became the highlight of my Thursdays.",
+      "options": [
+        "Mei",
+        "Tom",
+        "Elena",
+        "Ravi"
+      ],
+      "correctOption": "Tom",
+      "explanation": "Tom used a blanket-lined cupboard to achieve sound quality matching £80-an-hour professional studios."
+    },
+    {
+      "id": "t26-read-11",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 7: Multiple Matching",
+      "prompt": "Which museum reviewer criticizes the way information is displayed to visitors?",
+      "scriptOrPassage": "A) Maritime Gallery: The restored wooden lifeboats are breathtaking, though the explanatory plaques are printed in tiny gray text on dark glass, making them exhausting to read in dim lighting.\nB) Textile Mill Museum: Hearing the nineteenth-century looms run for ten minutes every hour brings industrial history to life far better than any textbook.\nC) Natural History Wing: Entrance is free and the staff are wonderfully patient with school groups, even during crowded rainy weekends.\nD) Modern Design Pavilion: The rooftop café overlooks the river and serves decent coffee, though the gift shop prices feel steep.",
+      "options": [
+        "Textile Mill Museum",
+        "Modern Design Pavilion",
+        "Maritime Gallery",
+        "Natural History Wing"
+      ],
+      "correctOption": "Maritime Gallery",
+      "explanation": "The Maritime Gallery reviewer complains that explanatory plaques use tiny gray text on dark glass in dim lighting."
+    },
+    {
+      "id": "t26-read-12",
+      "section": "reading",
+      "partLabel": "B2 Reading Part 7: Multiple Matching",
+      "prompt": "Which reviewer praises a live sensory demonstration over traditional written learning?",
+      "scriptOrPassage": "A) Maritime Gallery: The restored wooden lifeboats are breathtaking, though the explanatory plaques are printed in tiny gray text on dark glass, making them exhausting to read in dim lighting.\nB) Textile Mill Museum: Hearing the nineteenth-century looms run for ten minutes every hour brings industrial history to life far better than any textbook.\nC) Natural History Wing: Entrance is free and the staff are wonderfully patient with school groups, even during crowded rainy weekends.\nD) Modern Design Pavilion: The rooftop café overlooks the river and serves decent coffee, though the gift shop prices feel steep.",
+      "options": [
+        "Textile Mill Museum",
+        "Natural History Wing",
+        "Modern Design Pavilion",
+        "Maritime Gallery"
+      ],
+      "correctOption": "Textile Mill Museum",
+      "explanation": "The Textile Mill Museum reviewer notes that hearing the historic looms run brings history to life far better than any textbook."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t26-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the best word to complete the sentence: \"The committee decided to ___ the proposal into account before finalizing the annual budget.\"",
+      "options": [
+        "bring",
+        "hold",
+        "place",
+        "take"
+      ],
+      "correctOption": "take",
+      "explanation": "'Take something into account' is a fixed B2 collocation meaning to consider something."
+    },
+    {
+      "id": "t26-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the best word: \"Although the mountain trail looked steep at first, it turned ___ to be much easier than we had feared.\"",
+      "options": [
+        "down",
+        "over",
+        "off",
+        "out"
+      ],
+      "correctOption": "out",
+      "explanation": "'Turn out to be' means to prove to be the case in the end."
+    },
+    {
+      "id": "t26-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the best word: \"Consumers are increasingly ___ of packaging claims that lack independent environmental certification.\"",
+      "options": [
+        "hesitant",
+        "reluctant",
+        "skeptical",
+        "uncertain"
+      ],
+      "correctOption": "skeptical",
+      "explanation": "'Skeptical of' collocates naturally with claims and means doubtful about their truth."
+    },
+    {
+      "id": "t26-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that best fills the gap: \"We packed extra raincoats in ___ the weather changed suddenly on the coast.\"",
+      "options": [
+        "event",
+        "case",
+        "order",
+        "spite"
+      ],
+      "correctOption": "case",
+      "explanation": "'In case' introduces a precaution against a possible future event ('in case the weather changed')."
+    },
+    {
+      "id": "t26-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that best fills the gap: \"Not ___ did the new ferry cut travel time by half, but it also ran far more quietly.\"",
+      "options": [
+        "only",
+        "simply",
+        "merely",
+        "just"
+      ],
+      "correctOption": "only",
+      "explanation": "'Not only ... but also' is the correlative structure paired with subject-auxiliary inversion ('Not only did...')."
+    },
+    {
+      "id": "t26-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that best fills the gap: \"The documentary is well ___ watching if you are curious about marine conservation.\"",
+      "options": [
+        "worth",
+        "worthy",
+        "good",
+        "value"
+      ],
+      "correctOption": "worth",
+      "explanation": "'Be well worth + -ing' is the idiomatic structure recommending an activity."
+    },
+    {
+      "id": "t26-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"The hotel apologized for the ___ (CONVENIENT) caused by the sudden lift repairs.\"",
+      "options": [
+        "inconveniently",
+        "conveniencing",
+        "unconvenience",
+        "inconvenience"
+      ],
+      "correctOption": "inconvenience",
+      "explanation": "A negative noun ('inconvenience') is required after the definite article 'the'."
+    },
+    {
+      "id": "t26-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Regular feedback from customers helped the bakery ___ (WIDE) its range of gluten-free pastries.\"",
+      "options": [
+        "widening",
+        "widen",
+        "widely",
+        "width"
+      ],
+      "correctOption": "widen",
+      "explanation": "After 'helped the bakery', the bare infinitive verb 'widen' (meaning to make broader) is needed."
+    },
+    {
+      "id": "t26-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Despite his initial nerves, Carlos delivered a ___ (PERSUADE) presentation to the investors.\"",
+      "options": [
+        "persuasively",
+        "persuaded",
+        "persuasive",
+        "persuasion"
+      ],
+      "correctOption": "persuasive",
+      "explanation": "The adjective 'persuasive' modifies the noun 'presentation'."
+    },
+    {
+      "id": "t26-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word WISH so it has a similar meaning: \"I regret not backing up my thesis before my laptop crashed.\" -> \"I ___ my thesis before my laptop crashed.\"",
+      "options": [
+        "wish I would back up",
+        "wish to back up",
+        "wish I had backed up",
+        "wish I backed up"
+      ],
+      "correctOption": "wish I had backed up",
+      "explanation": "'Wish + past perfect' expresses regret about a past action or omission."
+    },
+    {
+      "id": "t26-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word HAD so it has a similar meaning: \"A local carpenter repaired our front gate last Tuesday.\" -> \"We ___ by a local carpenter last Tuesday.\"",
+      "options": [
+        "had repaired our front gate",
+        "had been repairing our front gate",
+        "were having repaired our front gate",
+        "had our front gate repaired"
+      ],
+      "correctOption": "had our front gate repaired",
+      "explanation": "The causative structure 'have + object + past participle' expresses arranging for someone else to do a service."
+    },
+    {
+      "id": "t26-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "B2 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word MUST so it has a similar meaning: \"I'm certain Elena forgot her keys because her coat is still on the chair.\" -> \"Elena ___ her keys because her coat is still on the chair.\"",
+      "options": [
+        "must have forgotten",
+        "must had forgotten",
+        "must be forgetting",
+        "must forget"
+      ],
+      "correctOption": "must have forgotten",
+      "explanation": "'Must have + past participle' expresses strong logical deduction about a past event."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t26-spk-1",
+      "partLabel": "B2 Speaking Part 1: Interview",
+      "prompt": "How do you usually keep up with local or international news, and do you think people spend too much time checking updates on their phones?",
+      "bulletPoints": [
+        "Your main sources of news",
+        "How often you check headlines",
+        "Whether constant notifications cause stress"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t26-spk-2",
+      "partLabel": "B2 Speaking Part 1: Interview",
+      "prompt": "Do you prefer working or studying in complete silence, or do you like having background music or café noise around you? Why?",
+      "bulletPoints": [
+        "Your ideal study or work environment",
+        "How noise affects your concentration",
+        "Whether your preference changes depending on the task"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t26-spk-3",
+      "partLabel": "B2 Speaking Part 1: Interview",
+      "prompt": "If you could take a month-long sabbatical next year to learn something completely unrelated to your job or studies, what would you choose and why?",
+      "bulletPoints": [
+        "The skill or subject you would pick",
+        "How you would structure your month",
+        "What you hope to gain from the experience"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t26-spk-4",
+      "partLabel": "B2 Speaking Part 2: Long Turn (Scenario Comparison)",
+      "prompt": "Compare two scenes of people exercising: (A) a group of runners jogging together along a sunlit riverside trail in the early morning, and (B) two people lifting weights inside a modern, brightly lit indoor gym. Say why the people might have chosen to exercise in these different ways.",
+      "bulletPoints": [
+        "Key similarities and differences between the two settings",
+        "Why someone might prefer outdoor group running",
+        "Why someone might prefer structured indoor gym workouts"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t26-spk-5",
+      "partLabel": "B2 Speaking Part 2: Long Turn (Scenario Comparison)",
+      "prompt": "Compare two scenes of people shopping: (A) a shopper browsing handmade ceramics at a small independent street-corner boutique while chatting with the maker, and (B) a person sitting on a sofa at home comparing prices on a laptop surrounded by delivery boxes. Say what the advantages of each way of shopping might be.",
+      "bulletPoints": [
+        "Contrast the personal interaction and atmosphere",
+        "Advantages of supporting small local boutiques",
+        "Advantages of online convenience and price comparison"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t26-spk-6",
+      "partLabel": "B2 Speaking Part 2: Long Turn (Scenario Comparison)",
+      "prompt": "Compare two scenes of people learning a skill: (A) a teenager following a guitar tutorial video alone in their bedroom with headphones on, and (B) a small group of adults attending an evening language class with a teacher writing on a whiteboard. Say which way of learning might be more effective for different people.",
+      "bulletPoints": [
+        "Compare flexibility and pace in both scenarios",
+        "Benefits of immediate feedback from a live teacher and peers",
+        "When self-paced online tutorials work best"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t26-spk-7",
+      "partLabel": "B2 Speaking Part 3: Collaborative Task",
+      "prompt": "A mid-sized city wants to encourage residents to drive less and choose greener ways of getting around. Evaluate the five ideas below and decide which TWO would have the biggest practical impact.",
+      "bulletPoints": [
+        "Building protected bicycle lanes separated from car traffic",
+        "Offering discounted monthly passes for buses and trams",
+        "Creating car-free pedestrian zones in the city center",
+        "Installing secure covered bike lockers at train stations",
+        "Running an awareness campaign in schools and workplaces"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t26-spk-8",
+      "partLabel": "B2 Speaking Part 3: Collaborative Task",
+      "prompt": "A university wants to help first-year students settle into campus life and avoid feeling isolated. Discuss how effective each option below might be, then decide which ONE the university should prioritize first.",
+      "bulletPoints": [
+        "Pairing each newcomer with a senior student mentor",
+        "Organizing free weekend sightseeing trips around the city",
+        "Hosting small welcome dinners in student dormitories",
+        "Creating an app to match students with shared hobbies",
+        "Offering drop-in workshops on time management and study skills"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t26-spk-9",
+      "partLabel": "B2 Speaking Part 3: Collaborative Task",
+      "prompt": "A company is redesigning its workplace to improve employee wellbeing and creativity. Weigh the five proposals below and decide which TWO would benefit staff the most.",
+      "bulletPoints": [
+        "Adding quiet, soundproof booths for focused work",
+        "Allowing flexible start and finish times",
+        "Providing subsidized healthy lunches in the canteen",
+        "Funding an annual learning budget for personal courses",
+        "Designing an outdoor terrace with plants for breaks"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t26-spk-10",
+      "partLabel": "B2 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Some people argue that cities should make public transport completely free rather than spending money on new roads. Do you agree, or are there hidden drawbacks to fare-free transit?",
+      "bulletPoints": [
+        "Potential impact on traffic congestion and air quality",
+        "How free systems are funded and maintained",
+        "Whether reliability matters more to commuters than ticket price"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t26-spk-11",
+      "partLabel": "B2 Speaking Part 4: Follow-up Discussion",
+      "prompt": "To what extent do you think smartphones and social media have made young people more connected or more lonely when they move to a new city?",
+      "bulletPoints": [
+        "Keeping in touch with family vs. building local friendships",
+        "How online groups can lead to real-world communities",
+        "The difference between passive scrolling and active connection"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t26-spk-12",
+      "partLabel": "B2 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Do you think employers have a responsibility to look after their staff's work-life balance, or is it mainly up to individuals to set their own boundaries?",
+      "bulletPoints": [
+        "Company culture and after-hours email expectations",
+        "Why some employees struggle to say no to extra work",
+        "How laws or clear policies can protect personal time"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 75
+    }
+  ],
+  "writingPrompts": []
+}

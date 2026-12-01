@@ -1,0 +1,309 @@
+{
+  "stageId": 112,
+  "stageNumber": 112,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "At the Pharmacy Counter",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Should / shouldn't & dosage instructions",
+  "vocabTheme": "Tablets, syrup, side effects, refill",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Should / shouldn't & dosage instructions",
+    "grammarSummary": "Pharmacists use \"should\", \"shouldn't\", \"must\", and \"have to\" to explain safe medicine dosage, meal timing, and side effects clearly.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "You should take two tablets after breakfast and dinner.",
+      "You shouldn't drive after taking this cough syrup.",
+      "Patients must finish the full bottle even if they feel better."
+    ],
+    "indonesianNote": "Di apotek, perhatikan perbedaan \"should\" (anjuran dosis), \"shouldn't\" (larangan demi keamanan seperti mengemudi), dan \"must\" (kewajiban menghabiskan obat).",
+    "vocab": [
+      {
+        "word": "tablets",
+        "pos": "noun",
+        "ipa": "/ˈtæbləts/",
+        "meaningEn": "Small solid pills of medicine swallowed with water",
+        "glossId": "tablet obat",
+        "example": "Take two tablets with a glass of water."
+      },
+      {
+        "word": "syrup",
+        "pos": "noun",
+        "ipa": "/ˈsɪrəp/",
+        "meaningEn": "Sweet liquid medicine often used for coughs",
+        "glossId": "obat sirup",
+        "example": "Shake the cough syrup well before measuring a spoonful."
+      },
+      {
+        "word": "side effects",
+        "pos": "noun",
+        "ipa": "/saɪd ɪˈfɛkts/",
+        "meaningEn": "Unwanted reactions caused by taking a medicine",
+        "glossId": "efek samping",
+        "example": "Sleepiness is one common side effect of these pills."
+      },
+      {
+        "word": "refill",
+        "pos": "noun",
+        "ipa": "/ˈriːfɪl/",
+        "meaningEn": "A fresh supply of medicine from an earlier prescription",
+        "glossId": "isi ulang resep",
+        "example": "I need a refill for my allergy medicine."
+      },
+      {
+        "word": "dosage",
+        "pos": "noun",
+        "ipa": "/ˈdoʊsɪdʒ/",
+        "meaningEn": "The exact amount of medicine to take each time",
+        "glossId": "takaran dosis",
+        "example": "Always check the dosage printed on the label."
+      },
+      {
+        "word": "drowsy",
+        "pos": "adjective",
+        "ipa": "/ˈdraʊzi/",
+        "meaningEn": "Feeling sleepy and slow after taking medicine",
+        "glossId": "mengantuk",
+        "example": "This nighttime syrup might make you feel drowsy."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s112-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to give a clear tablet instruction.",
+      "targetSentence": "You should take two tablets after meals.",
+      "wordTiles": [
+        "you",
+        "should",
+        "take",
+        "two",
+        "tablets",
+        "after",
+        "meals",
+        "takes",
+        "before"
+      ],
+      "hint": "Use \"should take\" for medicine advice.",
+      "explanation": "\"Should take\" clearly communicates safe timing with food."
+    },
+    {
+      "id": "s112-ex02",
+      "type": "word_bank",
+      "prompt": "Build a safety warning about cough syrup.",
+      "targetSentence": "You shouldn't drive after taking this drowsy syrup.",
+      "wordTiles": [
+        "you",
+        "shouldn't",
+        "drive",
+        "after",
+        "taking",
+        "this",
+        "drowsy",
+        "syrup",
+        "drove",
+        "should"
+      ],
+      "hint": "Start with \"You shouldn't drive\".",
+      "explanation": "\"Shouldn't + base verb\" warns patients about medicine side effects."
+    },
+    {
+      "id": "s112-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about dosage timing.",
+      "targetSentence": "Should I take this medicine before sleeping?",
+      "wordTiles": [
+        "should",
+        "i",
+        "take",
+        "this",
+        "medicine",
+        "before",
+        "sleeping",
+        "took",
+        "must"
+      ],
+      "hint": "Begin the question with \"Should I take\".",
+      "explanation": "Asking \"Should I take...?\" confirms the safest schedule with the pharmacist."
+    },
+    {
+      "id": "s112-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the warning: \"You ___ store this syrup in a cool, dry place.\"",
+      "targetSentence": "You must store this syrup in a cool, dry place.",
+      "options": [
+        "have",
+        "did",
+        "must",
+        "are"
+      ],
+      "correctOption": "must",
+      "explanation": "\"Must + base verb\" states an important storage rule."
+    },
+    {
+      "id": "s112-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the pharmacist's rule: \"You have to ___ the whole course of tablets.\"",
+      "targetSentence": "You have to finish the whole course of tablets.",
+      "options": [
+        "finishes",
+        "finish",
+        "finishing",
+        "finished"
+      ],
+      "correctOption": "finish",
+      "explanation": "Follow \"have to\" with the base verb \"finish\"."
+    },
+    {
+      "id": "s112-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the dosage modal error.",
+      "flawedSentence": "Patients shouldn't to exceed the daily dosage.",
+      "targetSentence": "Patients shouldn't exceed the daily dosage.",
+      "options": [
+        "Patients shouldn't exceeding the daily dosage.",
+        "Patients shouldn't exceed the daily dosage.",
+        "Patients shouldn't exceeds the daily dosage.",
+        "Patients not should exceed the daily dosage."
+      ],
+      "correctOption": "Patients shouldn't exceed the daily dosage.",
+      "explanation": "Use \"shouldn't + base verb\" without \"to\"."
+    },
+    {
+      "id": "s112-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact pharmacy advice.",
+      "targetSentence": "You should drink plenty of water with these tablets.",
+      "hint": "Listen for \"plenty of water\".",
+      "explanation": "Clear dosage advice helps medicine work safely."
+    },
+    {
+      "id": "s112-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask the pharmacist about medicine reactions aloud.",
+      "targetSentence": "Are there any side effects I should watch out for?",
+      "phoneticTip": "Stress \"side effects\" and \"watch out\" clearly.",
+      "explanation": "Checking for side effects is smart before starting a new prescription."
+    },
+    {
+      "id": "s112-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sebaiknya kamu tidak mengemudi setelah minum obat sirup ini.",
+      "prompt": "Translate into English: \"Sebaiknya kamu tidak mengemudi setelah minum obat sirup ini.\"",
+      "targetSentence": "You shouldn't drive after taking this syrup.",
+      "options": [
+        "You should buy two bottles of syrup today.",
+        "The pharmacist checked the dosage label carefully.",
+        "You shouldn't drive after taking this syrup.",
+        "I need a refill for my allergy tablets."
+      ],
+      "correctOption": "You shouldn't drive after taking this syrup.",
+      "explanation": "\"Sebaiknya kamu tidak mengemudi\" translates naturally to \"You shouldn't drive\"."
+    },
+    {
+      "id": "s112-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I need a refill for my daily tablets.\"",
+      "targetSentence": "Saya perlu isi ulang resep untuk tablet harian saya.",
+      "options": [
+        "Saya perlu isi ulang resep untuk tablet harian saya.",
+        "Takaran dosis tertulis di belakang kotak obat.",
+        "Obat sirup ini bisa membuat Anda mengantuk.",
+        "Apakah obat ini memiliki efek samping tertentu?"
+      ],
+      "correctOption": "Saya perlu isi ulang resep untuk tablet harian saya.",
+      "explanation": "\"Refill\" di apotek berarti \"isi ulang resep\"."
+    },
+    {
+      "id": "s112-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each pharmacy word with its Indonesian meaning.",
+      "targetSentence": "Matched four pharmacy counter words.",
+      "pairs": [
+        {
+          "left": "tablets",
+          "right": "tablet obat"
+        },
+        {
+          "left": "syrup",
+          "right": "obat sirup"
+        },
+        {
+          "left": "side effects",
+          "right": "efek samping"
+        },
+        {
+          "left": "drowsy",
+          "right": "mengantuk"
+        }
+      ],
+      "explanation": "Core pharmacy vocabulary for understanding medicine labels."
+    },
+    {
+      "id": "s112-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this pharmacy counter conversation in order.",
+      "targetSentence": "Customer: How often should I take these allergy tablets? Pharmacist: You should take one tablet every morning after breakfast. Customer: Thanks, and I will ask for a refill next month.",
+      "dialogueLines": [
+        {
+          "speaker": "Customer",
+          "text": "Thanks, and I will ask for a refill next month."
+        },
+        {
+          "speaker": "Customer",
+          "text": "How often should I take these allergy tablets?"
+        },
+        {
+          "speaker": "Pharmacist",
+          "text": "You should take one tablet every morning after breakfast."
+        }
+      ],
+      "correctOrder": [
+        "Customer: How often should I take these allergy tablets?",
+        "Pharmacist: You should take one tablet every morning after breakfast.",
+        "Customer: Thanks, and I will ask for a refill next month."
+      ],
+      "explanation": "Ask dosage frequency -> receive clear \"should\" instruction -> confirm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s112-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 111,
+      "prompt": "[Review from Stage 111] Complete: \"I have ___ a mild headache for two days.\"",
+      "targetSentence": "I have had a mild headache for two days.",
+      "options": [
+        "has",
+        "have",
+        "having",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews present perfect \"have had\" for ongoing symptoms from Stage 111."
+    },
+    {
+      "id": "s112-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 106,
+      "prompt": "[Review from Stage 106] Complete: \"You ___ to show a prescription for these tablets.\"",
+      "targetSentence": "You have to show a prescription for these tablets.",
+      "options": [
+        "should",
+        "must",
+        "can",
+        "have"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews \"have to + base verb\" for counter rules."
+    }
+  ],
+  "contentStatus": "authored"
+}

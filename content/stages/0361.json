@@ -1,0 +1,319 @@
+{
+  "stageId": 361,
+  "stageNumber": 361,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Handling Skeptical Partner Q&A",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Mixed conditionals & calm evidence",
+  "vocabTheme": "Bear case, assumptions, sensitivity",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Mixed conditionals & calm evidence",
+    "grammarSummary": "Answer skeptical investor questions with composure by using inverted mixed conditionals (Had we relied on..., our runway would now be...), negative inversion (Seldom / Rarely), and explicit conditional bounds (Provided that...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Had we ignored the bear case last year, our cash burn would now be unsustainable.",
+      "Were enterprise sales cycles to lengthen by forty days, our bridge reserve would still hold.",
+      "It is essential that our sensitivity table test every conservative assumption transparently."
+    ],
+    "indonesianNote": "Saat menghadapi pertanyaan skeptis dari mitra modal ventura, hindari nada defensif. Gunakan kondisional campuran terbalik (\"Had we missed..., we would now...\") dan pembatasan syarat (\"Provided that...\") untuk menunjukkan bahwa skenario terburuk sudah diperhitungkan.",
+    "vocab": [
+      {
+        "word": "bear case",
+        "pos": "noun phrase",
+        "ipa": "/bɛər keɪs/",
+        "meaningEn": "A conservative downside forecast modeling adverse market conditions",
+        "glossId": "skenario pesimistis pasar",
+        "example": "Even under our bear case, gross margin stays above sixty-eight percent."
+      },
+      {
+        "word": "assumptions",
+        "pos": "noun",
+        "ipa": "/əˈsʌmpʃənz/",
+        "meaningEn": "Underlying beliefs or inputs driving a financial projection",
+        "glossId": "asumsi dasar proyeksi",
+        "example": "Every partner scrutinizes churn assumptions before signing a term sheet."
+      },
+      {
+        "word": "sensitivity",
+        "pos": "noun",
+        "ipa": "/ˌsɛnsɪˈtɪvəti/",
+        "meaningEn": "How strongly an output shifts when a key input variable changes",
+        "glossId": "analisis sensitivitas",
+        "example": "Our sensitivity model maps runway across three hiring paces."
+      },
+      {
+        "word": "downside",
+        "pos": "noun",
+        "ipa": "/ˈdaʊnsaɪd/",
+        "meaningEn": "Potential financial loss or negative risk in an investment scenario",
+        "glossId": "risiko penurunan kinerja",
+        "example": "Capping fixed cloud spend sharply limits our quarterly downside."
+      },
+      {
+        "word": "stress-test",
+        "pos": "verb",
+        "ipa": "/strɛs tɛst/",
+        "meaningEn": "To evaluate whether a plan survives extreme adverse conditions",
+        "glossId": "menguji ketahanan skenario",
+        "example": "Finance stress-tested our receivables against a ninety-day payment delay."
+      },
+      {
+        "word": "counterfactual",
+        "pos": "noun",
+        "ipa": "/ˌkaʊntərˈfæktʃuəl/",
+        "meaningEn": "An alternative scenario exploring what would have happened differently",
+        "glossId": "skenario pembanding hipotetis",
+        "example": "Presenting a calm counterfactual disarms aggressive partner skepticism."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s361-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to form an inverted mixed conditional defending past discipline.",
+      "targetSentence": "Had we inflated growth assumptions, our current runway would look fragile.",
+      "wordTiles": [
+        "had",
+        "we",
+        "inflated",
+        "growth",
+        "assumptions",
+        "our",
+        "current",
+        "runway",
+        "would",
+        "look",
+        "fragile",
+        "have",
+        "will"
+      ],
+      "hint": "Start with \"Had we inflated\" and connect to present result \"would look\".",
+      "explanation": "Mixed conditional links a past counterfactual (\"Had we inflated\") to a present consequence (\"would look\")."
+    },
+    {
+      "id": "s361-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted conditional addressing a partner's bear-case scenario.",
+      "targetSentence": "Were procurement budgets to freeze, existing renewals would cover payroll.",
+      "wordTiles": [
+        "were",
+        "procurement",
+        "budgets",
+        "to",
+        "freeze",
+        "existing",
+        "renewals",
+        "would",
+        "cover",
+        "payroll",
+        "was",
+        "covered"
+      ],
+      "hint": "Open with \"Were procurement budgets to freeze\".",
+      "explanation": "Formal inverted conditional calmly quantifies downside resilience."
+    },
+    {
+      "id": "s361-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a mandative subjunctive statement on model transparency.",
+      "targetSentence": "It is imperative that leadership disclose every conservative sensitivity assumption.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "leadership",
+        "disclose",
+        "every",
+        "conservative",
+        "sensitivity",
+        "assumption",
+        "discloses",
+        "disclosed"
+      ],
+      "hint": "Pair \"imperative that\" with the bare infinitive \"disclose\".",
+      "explanation": "Mandative subjunctive keeps \"disclose\" uninflected after singular \"leadership\"."
+    },
+    {
+      "id": "s361-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the negative inversion: \"___ do institutional partners trust forecasts that omit a realistic bear case.\"",
+      "targetSentence": "Rarely do institutional partners trust forecasts that omit a realistic bear case.",
+      "options": [
+        "Broadly",
+        "Frequently",
+        "Rarely",
+        "Generally"
+      ],
+      "correctOption": "Rarely",
+      "explanation": "Restrictive adverb \"Rarely\" triggers auxiliary-subject inversion (\"Rarely do...\")."
+    },
+    {
+      "id": "s361-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional guard: \"___ that enterprise onboarding stays under thirty days, our hiring plan remains self-funded.\"",
+      "targetSentence": "Provided that enterprise onboarding stays under thirty days, our hiring plan remains self-funded.",
+      "options": [
+        "Although",
+        "Without",
+        "Provided",
+        "Whereas"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" anchors an operational projection to a measurable threshold."
+    },
+    {
+      "id": "s361-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the negative inversion structure.",
+      "flawedSentence": "Not only our sensitivity sheet models downside risk, but it also isolates regional pricing shocks.",
+      "targetSentence": "Not only does our sensitivity sheet model downside risk, but it also isolates regional pricing shocks.",
+      "options": [
+        "Not only modeled our sensitivity sheet downside risk, but it also isolates regional pricing shocks.",
+        "Not only does our sensitivity sheet model downside risk, but it also isolates regional pricing shocks.",
+        "Not only our sensitivity sheet does model downside risk, but it also isolates regional pricing shocks.",
+        "Not only do our sensitivity sheet model downside risk, but it also isolates regional pricing shocks."
+      ],
+      "correctOption": "Not only does our sensitivity sheet model downside risk, but it also isolates regional pricing shocks.",
+      "explanation": "Singular subject \"our sensitivity sheet\" requires inverted auxiliary \"does\" + base verb \"model\"."
+    },
+    {
+      "id": "s361-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this calm Q&A response.",
+      "targetSentence": "Had the pilot failed last autumn, we would not be expanding nationally today.",
+      "hint": "Notice the mixed conditional pairing \"Had the pilot failed\" with \"would not be expanding\".",
+      "explanation": "Mixed conditional highlights concrete evidence behind current expansion."
+    },
+    {
+      "id": "s361-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this composed Q&A rebuttal with steady cadence.",
+      "targetSentence": "Seldom does a single downside assumption derail our cash plan when fixed costs stay variable.",
+      "phoneticTip": "Stress \"Seldom\", \"downside\", and \"variable\" with calm downward pitch.",
+      "explanation": "Calm inversion demonstrates financial control under tough questioning."
+    },
+    {
+      "id": "s361-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi kami untuk menguji ketahanan setiap asumsi pendapatan sebelum rapat komite investasi.",
+      "prompt": "Translate into C1 executive English: \"Sangat penting bagi kami untuk menguji ketahanan setiap asumsi pendapatan sebelum rapat komite investasi.\"",
+      "targetSentence": "It is essential that we stress-test every revenue assumption before the investment committee convenes.",
+      "options": [
+        "It is optional whether we stress-test revenue assumptions once the committee approves.",
+        "We essentially stress-tested no revenue assumptions while the investment committee waited.",
+        "It is essential that we skipped every revenue assumption until after the committee adjourned.",
+        "It is essential that we stress-test every revenue assumption before the investment committee convenes."
+      ],
+      "correctOption": "It is essential that we stress-test every revenue assumption before the investment committee convenes.",
+      "explanation": "Uses formal mandative subjunctive \"essential that we stress-test\"."
+    },
+    {
+      "id": "s361-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Even in our conservative bear case, recurring renewals sustain eighteen months of runway.\"",
+      "targetSentence": "Bahkan dalam skenario pesimistis yang konservatif, perpanjangan langganan menopang kas selama delapan belas bulan.",
+      "options": [
+        "Bahkan dalam skenario pesimistis yang konservatif, perpanjangan langganan menopang kas selama delapan belas bulan.",
+        "Skenario pesimistis menunjukkan bahwa seluruh pelanggan akan berhenti berlangganan dalam satu kuartal.",
+        "Perpanjangan langganan tidak lagi cukup untuk membayar biaya operasional dalam skenario pesimistis.",
+        "Dalam skenario terbaik sekalipun, cadangan kas kami hanya bertahan kurang dari dua bulan."
+      ],
+      "correctOption": "Bahkan dalam skenario pesimistis yang konservatif, perpanjangan langganan menopang kas selama delapan belas bulan.",
+      "explanation": "Terjemahan alami untuk istilah keuangan \"bear case\" dan \"runway\"."
+    },
+    {
+      "id": "s361-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each Q&A financial-modeling term with its Indonesian gloss.",
+      "targetSentence": "Matched four skeptical Q&A modeling terms.",
+      "pairs": [
+        {
+          "left": "bear case",
+          "right": "skenario pesimistis pasar"
+        },
+        {
+          "left": "assumptions",
+          "right": "asumsi dasar proyeksi"
+        },
+        {
+          "left": "downside",
+          "right": "risiko penurunan kinerja"
+        },
+        {
+          "left": "stress-test",
+          "right": "menguji ketahanan skenario"
+        }
+      ],
+      "explanation": "Key vocabulary for navigating skeptical investor diligence."
+    },
+    {
+      "id": "s361-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this skeptical partner Q&A exchange into logical sequence.",
+      "targetSentence": "Partner: What happens to your burn rate if enterprise deals slip by sixty days? Founder: Were collections to slip two months, our variable staffing trigger would keep runway intact. Partner: Seeing that sensitivity built into the plan gives me much greater conviction.",
+      "dialogueLines": [
+        {
+          "speaker": "Partner",
+          "text": "Seeing that sensitivity built into the plan gives me much greater conviction."
+        },
+        {
+          "speaker": "Founder",
+          "text": "Were collections to slip two months, our variable staffing trigger would keep runway intact."
+        },
+        {
+          "speaker": "Partner",
+          "text": "What happens to your burn rate if enterprise deals slip by sixty days?"
+        }
+      ],
+      "correctOrder": [
+        "Partner: What happens to your burn rate if enterprise deals slip by sixty days?",
+        "Founder: Were collections to slip two months, our variable staffing trigger would keep runway intact.",
+        "Partner: Seeing that sensitivity built into the plan gives me much greater conviction."
+      ],
+      "explanation": "Skeptical stress question -> calm inverted conditional answer -> partner conviction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s361-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 360,
+      "prompt": "[Review from Stage 360] Complete the moat response: \"___ a cloud giant to clone our dashboard, our compliance graph would stay proprietary.\"",
+      "targetSentence": "Were a cloud giant to clone our dashboard, our compliance graph would stay proprietary.",
+      "options": [
+        "Was",
+        "Had",
+        "Did",
+        "Were"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews Stage 360 inverted conditional for competitive defensibility."
+    },
+    {
+      "id": "s361-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 257,
+      "prompt": "[Review from Stage 257] Choose the most professional response to tough feedback.",
+      "flawedSentence": "You are misunderstanding our deck, and I do not see why this matters.",
+      "targetSentence": "Thank you for flagging that gap; let me clarify the underlying assumption right now.",
+      "options": [
+        "That question is irrelevant because our team already finalized everything.",
+        "Thank you for flagging that gap; let me clarify the underlying assumption right now.",
+        "You are misunderstanding our deck, and I do not see why this matters.",
+        "We prefer not to answer critical questions until after signing."
+      ],
+      "correctOption": "Thank you for flagging that gap; let me clarify the underlying assumption right now.",
+      "explanation": "Reviews Stage 257 non-defensive acknowledgment and clarification."
+    }
+  ],
+  "contentStatus": "authored"
+}

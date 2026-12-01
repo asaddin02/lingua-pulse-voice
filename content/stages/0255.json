@@ -1,0 +1,198 @@
+{
+  "stageId": 255,
+  "stageNumber": 255,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Sprint Retro & Blocker Resolution",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Third conditional (\"If we had scoped...\")",
+  "vocabTheme": "Root cause, post-mortem, action items",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Third conditional (\"If we had scoped...\")",
+    "grammarSummary": "In blameless sprint retrospectives, use third conditionals (\"If we had scoped..., we would have...\") and past deductions (\"must have\", \"might have\") to diagnose root causes objectively, then lock in concrete action items.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "If we had scoped the migration earlier, we would have spotted the schema lock before code freeze.",
+      "What matters most is turning this post-mortem into two concrete action items.",
+      "We might want to add a dependency check to sprint planning next week."
+    ],
+    "indonesianNote": "Dalam sprint retrospective yang sehat (blameless), gunakan third conditional (\"If we had..., we would have...\") untuk mengevaluasi proses yang terlewat tanpa menyalahkan rekan tim.",
+    "vocab": [
+      {
+        "word": "root cause",
+        "pos": "noun",
+        "ipa": "/ruːt kɔːz/",
+        "meaningEn": "The underlying reason a failure or delay actually happened",
+        "glossId": "akar penyebab masalah",
+        "example": "Tracing the logs revealed an unindexed query as the root cause."
+      },
+      {
+        "word": "post-mortem",
+        "pos": "noun",
+        "ipa": "/ˌpoʊstˈmɔːrtəm/",
+        "meaningEn": "A structured review after an incident or missed milestone",
+        "glossId": "evaluasi pasca-insiden",
+        "example": "Our blameless post-mortem focused on alerting gaps rather than individuals."
+      },
+      {
+        "word": "action item",
+        "pos": "noun",
+        "ipa": "/ˈækʃən ˈaɪtəm/",
+        "meaningEn": "A specific follow-up task assigned to an owner with a deadline",
+        "glossId": "tindak lanjut konkret",
+        "example": "Every retrospective ends with three clear action items on the board."
+      },
+      {
+        "word": "blameless",
+        "pos": "adjective",
+        "ipa": "/ˈbleɪmləs/",
+        "meaningEn": "Focusing on system fixes rather than faulting people",
+        "glossId": "tanpa saling menyalahkan",
+        "example": "A blameless review encourages engineers to surface edge cases early."
+      },
+      {
+        "word": "scope",
+        "pos": "verb",
+        "ipa": "/skoʊp/",
+        "meaningEn": "To define the exact boundaries and effort of a task",
+        "glossId": "memetakan ruang lingkup",
+        "example": "We need to scope the billing export before committing to Friday."
+      },
+      {
+        "word": "retrospective",
+        "pos": "noun",
+        "ipa": "/ˌrɛtrəˈspɛktɪv/",
+        "meaningEn": "A recurring team meeting to reflect on what worked and improve",
+        "glossId": "rapat evaluasi sprint",
+        "example": "During the retrospective, the team agreed to shorten PR review times."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s255-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are facilitating a sprint retrospective after a two-day launch delay. A senior engineer asks why the billing migration slipped.",
+      "npcLine": "Honestly, why did the billing migration stall right before QA freeze?",
+      "prompt": "Frame the root cause objectively using a third conditional.",
+      "targetSentence": "If we had scoped the legacy tables earlier, we would have caught the lock issue before freeze.",
+      "options": [
+        "Because the database team flagged the lock late, the QA freeze schedule could not absorb the extra risk.",
+        "If we had scoped the legacy tables earlier, we would have caught the lock issue before freeze.",
+        "Perhaps we could revisit the legacy table estimates next week once the billing rollout settles down.",
+        "If we scoped the legacy tables earlier, we would catch the lock issue before QA freeze began."
+      ],
+      "correctOption": "If we had scoped the legacy tables earlier, we would have caught the lock issue before freeze.",
+      "explanation": "Third conditional (\"If we had..., we would have...\") keeps the retro blameless and analytical."
+    },
+    {
+      "id": "s255-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The QA lead wonders why the staging alert did not fire during overnight testing.",
+      "npcLine": "Strange—none of us got paged when the staging job timed out at 2 a.m.",
+      "prompt": "Offer a calm deduction about what went wrong in the alerting config.",
+      "targetSentence": "The staging alert must have been muted during last week's maintenance window.",
+      "options": [
+        "The staging alert must be muting automatically whenever overnight jobs run longer than expected.",
+        "The staging alert will have been muted by the time next week's maintenance window finishes.",
+        "The staging alert must have been muted during last week's maintenance window.",
+        "It is possible that the on-call engineer overlooked the overnight page during the maintenance window."
+      ],
+      "correctOption": "The staging alert must have been muted during last week's maintenance window.",
+      "explanation": "\"Must have been + past participle\" states a logical root-cause deduction without blaming a person."
+    },
+    {
+      "id": "s255-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A product manager worries that the team is spending too long debating what went wrong.",
+      "npcLine": "We only have ten minutes left—are we actually going to prevent this next sprint?",
+      "prompt": "Pivot the room toward concrete action items.",
+      "targetSentence": "What matters most is turning this post-mortem into two clear action items with owners.",
+      "options": [
+        "What matters most is turning this post-mortem into two clear action items with owners.",
+        "What mattered last quarter was documenting every root cause thoroughly before assigning action items.",
+        "Before we assign owners, we ought to review every billing ticket from the sprint to confirm the timeline.",
+        "Maybe we should schedule a follow-up session tomorrow so everyone has enough time to weigh in on owners."
+      ],
+      "correctOption": "What matters most is turning this post-mortem into two clear action items with owners.",
+      "explanation": "\"What matters most is...\" refocuses a drifting retrospective on tangible outcomes."
+    },
+    {
+      "id": "s255-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The engineering manager asks what guardrail should go into the next sprint planning checklist.",
+      "npcLine": "What single process tweak would have the biggest impact next Monday?",
+      "prompt": "Propose a practical guardrail using polite workplace hedging.",
+      "targetSentence": "We might want to add a ten-minute dependency check before locking sprint scope.",
+      "options": [
+        "We must mandate a full architecture sign-off for every backend ticket before Monday's sprint starts.",
+        "We might want to add a ten-minute dependency check before locking sprint scope.",
+        "Perhaps we could ask engineers to mention any database dependencies informally during standups next week.",
+        "We might wanting to run a ten-minute dependency check after sprint planning wraps up on Monday."
+      ],
+      "correctOption": "We might want to add a ten-minute dependency check before locking sprint scope.",
+      "explanation": "\"We might want to\" suggests a lightweight, realistic process change."
+    },
+    {
+      "id": "s255-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "A junior developer feels discouraged about the delay and apologizes for missing an edge case.",
+      "npcLine": "I'm sorry I didn't spot that schema lock sooner—it slowed everyone down.",
+      "prompt": "Reassure them with a blameless framing that highlights what went well.",
+      "targetSentence": "Despite hitting that schema lock, our team recovered cleanly without any customer downtime.",
+      "options": [
+        "If you had flagged the schema lock during planning, we would not have needed to adjust the release date.",
+        "In spite of you missed that schema lock early, we still managed to avoid any customer downtime.",
+        "Moving forward, please make sure every migration branch undergoes a full lock audit before review.",
+        "Despite hitting that schema lock, our team recovered cleanly without any customer downtime."
+      ],
+      "correctOption": "Despite hitting that schema lock, our team recovered cleanly without any customer downtime.",
+      "explanation": "Acknowledging the team's recovery reinforces psychological safety in retrospectives."
+    },
+    {
+      "id": "s255-turn06",
+      "type": "speak_phrase",
+      "prompt": "Close the retrospective aloud by summarizing the next step clearly.",
+      "targetSentence": "If we had run a dry migration earlier, we would have saved two days—so let's make that our top action item.",
+      "phoneticTip": "Stress \"dry migration\", \"two days\", and \"top action item\" with a decisive closing tone.",
+      "explanation": "Connects the third-conditional lesson directly to an actionable commitment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s255-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 254,
+      "prompt": "[Review from Stage 254] Complete the trade-off: \"Dedicated instances cost more, ___ serverless scales down to zero.\"",
+      "targetSentence": "Dedicated instances cost more, whereas serverless scales down to zero.",
+      "options": [
+        "despite",
+        "in spite of",
+        "whereas",
+        "because"
+      ],
+      "correctOption": "whereas",
+      "explanation": "Reviews Stage 254 contrast clauses using \"whereas\"."
+    },
+    {
+      "id": "s255-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 252,
+      "prompt": "[Review from Stage 252] Choose the right noun: \"Legal review is our last external ___ before release.\"",
+      "targetSentence": "Legal review is our last external dependency before release.",
+      "options": [
+        "dependency",
+        "throughput",
+        "cache",
+        "retrospective"
+      ],
+      "correctOption": "dependency",
+      "explanation": "Reviews Stage 252 vocabulary for external blockers."
+    }
+  ],
+  "contentStatus": "authored"
+}

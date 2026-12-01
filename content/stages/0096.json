@@ -1,0 +1,317 @@
+{
+  "stageId": 96,
+  "stageNumber": 96,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Comparing Products Before Buying",
+  "focusTag": "comparatives_superlatives",
+  "grammarFocus": "Comparative adjectives (-er / more)",
+  "vocabTheme": "Battery life, price, weight, warranty",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Comparative adjectives (-er / more)",
+    "grammarSummary": "For short one-syllable adjectives (light, cheap, fast), add -er + than. For longer adjectives (reliable, expensive, comfortable), use \"more + adjective + than\". Remember irregular forms: good -> better, bad -> worse.",
+    "grammarFormula": "adj-er / more + adj + than | the + adj-est / the most + adj",
+    "grammarExamples": [
+      "This silver laptop is lighter than my old desktop.",
+      "The newer model is more expensive than the basic version.",
+      "Its battery life is much better than my previous phone's."
+    ],
+    "indonesianNote": "Jangan menggabungkan \"more\" dan akhiran \"-er\" bersamaan (salah: \"more cheaper\"). Gunakan \"cheaper than\" untuk kata pendek dan \"more durable than\" untuk kata panjang.",
+    "vocab": [
+      {
+        "word": "battery life",
+        "pos": "noun",
+        "ipa": "/ˈbætəri laɪf/",
+        "meaningEn": "How long a device runs before needing a charge",
+        "glossId": "daya tahan baterai",
+        "example": "This tablet has longer battery life than the smaller one."
+      },
+      {
+        "word": "warranty",
+        "pos": "noun",
+        "ipa": "/ˈwɔːrənti/",
+        "meaningEn": "A written promise to repair or replace a faulty product",
+        "glossId": "garansi",
+        "example": "A two-year warranty is safer than a six-month one."
+      },
+      {
+        "word": "lightweight",
+        "pos": "adjective",
+        "ipa": "/ˈlaɪtweɪt/",
+        "meaningEn": "Weighing very little and easy to carry",
+        "glossId": "ringan",
+        "example": "Travelers prefer a lightweight charger for carry-on bags."
+      },
+      {
+        "word": "durable",
+        "pos": "adjective",
+        "ipa": "/ˈdʊrəbəl/",
+        "meaningEn": "Strong enough to last a long time without breaking",
+        "glossId": "tahan lama",
+        "example": "An aluminum case is more durable than thin plastic."
+      },
+      {
+        "word": "affordable",
+        "pos": "adjective",
+        "ipa": "/əˈfɔːrdəbəl/",
+        "meaningEn": "Reasonably priced so most buyers can pay for it",
+        "glossId": "terjangkau",
+        "example": "This headphone model is more affordable than the flagship pair."
+      },
+      {
+        "word": "weight",
+        "pos": "noun",
+        "ipa": "/weɪt/",
+        "meaningEn": "How heavy an object is",
+        "glossId": "berat",
+        "example": "Check the weight of both backpacks before deciding."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s96-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to compare two laptops' weight.",
+      "targetSentence": "This travel laptop is lighter than my old one.",
+      "wordTiles": [
+        "this",
+        "travel",
+        "laptop",
+        "is",
+        "lighter",
+        "than",
+        "my",
+        "old",
+        "one",
+        "more",
+        "then"
+      ],
+      "hint": "Use \"lighter than\" (not \"more lighter\" or \"then\").",
+      "explanation": "Short adjective \"light\" takes -er + \"than\"."
+    },
+    {
+      "id": "s96-ex02",
+      "type": "word_bank",
+      "prompt": "Build a comparison using a longer adjective.",
+      "targetSentence": "The metal bottle is more durable than the plastic one.",
+      "wordTiles": [
+        "the",
+        "metal",
+        "bottle",
+        "is",
+        "more",
+        "durable",
+        "than",
+        "the",
+        "plastic",
+        "one",
+        "durabler",
+        "most"
+      ],
+      "hint": "\"Durable\" has three syllables, so use \"more durable than\".",
+      "explanation": "Multi-syllable adjectives take \"more + adjective + than\"."
+    },
+    {
+      "id": "s96-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to compare battery performance.",
+      "targetSentence": "The new phone has better battery life than before.",
+      "wordTiles": [
+        "the",
+        "new",
+        "phone",
+        "has",
+        "better",
+        "battery",
+        "life",
+        "than",
+        "before",
+        "gooder",
+        "best"
+      ],
+      "hint": "The comparative of \"good\" is irregular: \"better\".",
+      "explanation": "Never write \"gooder\"; always use \"better than\"."
+    },
+    {
+      "id": "s96-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the comparison: \"That local brand is much ___ than the imported model.\"",
+      "targetSentence": "That local brand is much cheaper than the imported model.",
+      "options": [
+        "cheapest",
+        "cheap",
+        "cheaper",
+        "more cheap"
+      ],
+      "correctOption": "cheaper",
+      "explanation": "\"Cheap\" is a one-syllable adjective, so add -er (cheaper)."
+    },
+    {
+      "id": "s96-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the comparison: \"This wireless mouse is ___ than the wired one on my desk.\"",
+      "targetSentence": "This wireless mouse is more comfortable than the wired one on my desk.",
+      "options": [
+        "more comfortable",
+        "comfortable",
+        "most comfortable",
+        "comfortabler"
+      ],
+      "correctOption": "more comfortable",
+      "explanation": "Long adjective \"comfortable\" takes \"more comfortable than\"."
+    },
+    {
+      "id": "s96-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the comparative error.",
+      "flawedSentence": "The compact camera is more smaller than my old DSLR.",
+      "targetSentence": "The compact camera is smaller than my old DSLR.",
+      "options": [
+        "The compact camera is more smaller than my old DSLR.",
+        "The compact camera is smaller than my old DSLR.",
+        "The compact camera is smallest than my old DSLR.",
+        "The compact camera is small than my old DSLR."
+      ],
+      "correctOption": "The compact camera is smaller than my old DSLR.",
+      "explanation": "Never double-mark a comparative with both \"more\" and \"-er\"."
+    },
+    {
+      "id": "s96-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the product comparison.",
+      "targetSentence": "Their two-year warranty is better than the standard plan.",
+      "hint": "Listen for \"better than\" and \"warranty\".",
+      "explanation": "Compares warranty terms clearly with \"better than\"."
+    },
+    {
+      "id": "s96-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this product comparison aloud smoothly.",
+      "targetSentence": "This power bank is faster than the older version, yet still affordable.",
+      "phoneticTip": "Keep \"than\" weak (/ðən/) and stress \"FAST-er\" and \"af-FORD-able\".",
+      "explanation": "Natural comparative rhythm puts emphasis on the contrasting adjectives."
+    },
+    {
+      "id": "s96-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tas ransel ini lebih ringan daripada koper hitam itu.",
+      "prompt": "Translate into English: \"Tas ransel ini lebih ringan daripada koper hitam itu.\"",
+      "targetSentence": "This backpack is lighter than that black suitcase.",
+      "options": [
+        "This backpack is heavier than that black suitcase.",
+        "This backpack is lighter than that black suitcase.",
+        "This backpack is more lighter than that black suitcase.",
+        "That suitcase is the lightest bag in the store."
+      ],
+      "correctOption": "This backpack is lighter than that black suitcase.",
+      "explanation": "\"Lebih ringan daripada\" = lighter than."
+    },
+    {
+      "id": "s96-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The silver headphones are more affordable than the pro model.\"",
+      "targetSentence": "Headphone warna perak itu lebih terjangkau daripada model pro.",
+      "options": [
+        "Garansi model pro lebih pendek daripada model biasa.",
+        "Headphone warna perak itu lebih mahal daripada model pro.",
+        "Headphone warna perak itu lebih terjangkau daripada model pro.",
+        "Baterai headphone ini lebih cepat habis daripada kemarin."
+      ],
+      "correctOption": "Headphone warna perak itu lebih terjangkau daripada model pro.",
+      "explanation": "\"More affordable than\" = lebih terjangkau daripada."
+    },
+    {
+      "id": "s96-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each product feature word with its Indonesian meaning.",
+      "targetSentence": "Matched four shopping comparison terms.",
+      "pairs": [
+        {
+          "left": "battery life",
+          "right": "daya tahan baterai"
+        },
+        {
+          "left": "warranty",
+          "right": "garansi"
+        },
+        {
+          "left": "durable",
+          "right": "tahan lama"
+        },
+        {
+          "left": "affordable",
+          "right": "terjangkau"
+        }
+      ],
+      "explanation": "Useful words when comparing electronics and everyday gear."
+    },
+    {
+      "id": "s96-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this electronics shop comparison into order.",
+      "targetSentence": "Shopper: Which of these two speakers has better battery life? Clerk: The blue one lasts longer than the black one—up to fourteen hours. Shopper: Nice, and it looks more durable than the plastic one too.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "The blue one lasts longer than the black one—up to fourteen hours."
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Nice, and it looks more durable than the plastic one too."
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Which of these two speakers has better battery life?"
+        }
+      ],
+      "correctOrder": [
+        "Shopper: Which of these two speakers has better battery life?",
+        "Clerk: The blue one lasts longer than the black one—up to fourteen hours.",
+        "Shopper: Nice, and it looks more durable than the plastic one too."
+      ],
+      "explanation": "Ask comparative question -> hear specific spec -> note an extra advantage."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s96-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 95,
+      "prompt": "[Review from Stage 95] Complete: \"Excuse me, I ___ ordered the steamed fish, not the fried one.\"",
+      "targetSentence": "Excuse me, I actually ordered the steamed fish, not the fried one.",
+      "options": [
+        "actually",
+        "suddenly",
+        "finally",
+        "yesterday"
+      ],
+      "correctOption": "actually",
+      "explanation": "Reviews polite correction with \"actually\" from Stage 95."
+    },
+    {
+      "id": "s96-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 94,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bolehkah saya memesan sup tomat sebagai hidangan pembuka?",
+      "prompt": "[Review from Stage 94] Translate: \"Bolehkah saya memesan sup tomat sebagai hidangan pembuka?\"",
+      "targetSentence": "Can I have the tomato soup as an appetizer?",
+      "options": [
+        "Did you cook tomato soup for dinner?",
+        "I like tomato soup every afternoon.",
+        "Can I have tomato soup as a dessert?",
+        "Can I have the tomato soup as an appetizer?"
+      ],
+      "correctOption": "Can I have the tomato soup as an appetizer?",
+      "explanation": "Reviews polite 3-course ordering from Stage 94."
+    }
+  ],
+  "contentStatus": "authored"
+}

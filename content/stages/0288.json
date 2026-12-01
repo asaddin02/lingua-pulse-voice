@@ -1,0 +1,266 @@
+{
+  "stageId": 288,
+  "stageNumber": 288,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Vocal Confidence in Client Presentations",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Eliminating uptalk on declarative statements",
+  "vocabTheme": "Authority, trust, clarity",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Eliminating uptalk on declarative statements for executive authority",
+    "grammarSummary": "End facts, recommendations, and pricing statements with a clean downward pitch (↘) rather than a questioning upward rise (↗), using firm syllable stress and steady breathing to project trust and clarity.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Our security architecture meets every regional banking standard ↘.",
+      "That gives your team full visibility from day one ↘.",
+      "Should we walk through the rollout schedule next ↗?"
+    ],
+    "indonesianNote": "Hindari \"uptalk\" (menaikkan nada di akhir kalimat pernyataan) saat menyampaikan rekomendasi atau harga, karena terdengar ragu-ragu. Turunkan intonasi secara mantap di suku kata terakhir pernyataan agar pesan terdengar tegas dan tepercaya.",
+    "vocab": [
+      {
+        "word": "uptalk",
+        "pos": "noun",
+        "ipa": "/ˈʌptɔːk/",
+        "meaningEn": "Raising voice pitch at the end of a declarative statement",
+        "glossId": "intonasi naik di pernyataan",
+        "example": "Dropping uptalk made her pricing recommendation sound far more decisive."
+      },
+      {
+        "word": "authority",
+        "pos": "noun",
+        "ipa": "/əˈθɔːrəti/",
+        "meaningEn": "Calm credibility and command earned through clear delivery",
+        "glossId": "wibawa penyampaian",
+        "example": "A downward pitch contour adds quiet authority to every key claim."
+      },
+      {
+        "word": "clarity",
+        "pos": "noun",
+        "ipa": "/ˈklærəti/",
+        "meaningEn": "Crisp pronunciation and simple structure that listeners grasp instantly",
+        "glossId": "kejelasan pesan",
+        "example": "Slowing down by ten percent improved clarity across the conference room."
+      },
+      {
+        "word": "declarative",
+        "pos": "adjective",
+        "ipa": "/dɪˈklærətɪv/",
+        "meaningEn": "Stating a fact or decision rather than asking a question",
+        "glossId": "bersifat pernyataan tegas",
+        "example": "Finish every declarative sentence with a steady falling tone."
+      },
+      {
+        "word": "poise",
+        "pos": "noun",
+        "ipa": "/pɔɪz/",
+        "meaningEn": "Composed self-assurance even under tough client questioning",
+        "glossId": "ketenangan berwibawa",
+        "example": "Her vocal poise reassured the board during the live pricing Q&A."
+      },
+      {
+        "word": "projection",
+        "pos": "noun",
+        "ipa": "/prəˈdʒɛkʃən/",
+        "meaningEn": "Carrying your voice cleanly with steady breath support",
+        "glossId": "proyeksi suara mantap",
+        "example": "Good breath support gives your voice natural projection without shouting."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s288-ex01",
+      "type": "speak_phrase",
+      "prompt": "Deliver this recommendation with a firm downward pitch—no uptalk at the end.",
+      "targetSentence": "This phased rollout gives your team a very safe path to launch ↘.",
+      "phoneticTip": "Voice /v/ in \"very\", keep /f/ voiceless in \"safe\", and drop pitch decisively on \"launch\".",
+      "explanation": "Downward pitch turns a proposal into a confident expert recommendation."
+    },
+    {
+      "id": "s288-ex02",
+      "type": "speak_phrase",
+      "prompt": "State this timeline commitment cleanly with crisp final consonants.",
+      "targetSentence": "We guarantee full onboarding support right from day one ↘.",
+      "phoneticTip": "Keep /ʊ/ relaxed in \"full\" and land firmly on \"day one\" with falling tone.",
+      "explanation": "Eliminating uptalk on commitments builds immediate buyer trust."
+    },
+    {
+      "id": "s288-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice steady rhythm and clear /θ/ while presenting proof points.",
+      "targetSentence": "Three regional banks already trust our platform with daily settlement data ↘.",
+      "phoneticTip": "Articulate /θ/ crisply in \"three\" and drop your pitch smoothly on \"data\".",
+      "explanation": "Social proof lands strongest when delivered as a calm, declarative fact."
+    },
+    {
+      "id": "s288-ex04",
+      "type": "speak_phrase",
+      "prompt": "State this pricing figure aloud without letting your voice rise at the end.",
+      "targetSentence": "Annual licensing is thirty-six thousand dollars, and they save twelve hours every week ↘.",
+      "phoneticTip": "Voice final /v/ in \"save\" and end \"every week\" on a clear low note.",
+      "explanation": "Uptalk on pricing makes quotes sound negotiable before the client even responds."
+    },
+    {
+      "id": "s288-ex05",
+      "type": "speak_phrase",
+      "prompt": "Contrast a rising check-in question against your declarative statements.",
+      "targetSentence": "Would you like us to share the security pack before Friday ↗?",
+      "phoneticTip": "Use smooth /ʃ/ in \"share\", aspirated /p/ in \"pack\", and lift pitch lightly on \"Friday\".",
+      "explanation": "Reserving rising pitch strictly for genuine questions sharpens vocal authority."
+    },
+    {
+      "id": "s288-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice calm, grounded pitch on a closing summary line.",
+      "targetSentence": "Once you sign back the scope sheet, our leads begin setup on Monday ↘.",
+      "phoneticTip": "Stress \"scope sheet\" and \"Monday\", keeping pitch grounded at the period.",
+      "explanation": "A decisive downward close signals readiness to execute."
+    },
+    {
+      "id": "s288-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "full",
+        "fool"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Relax your lips for short /ʊ/ in \"full\" rather than tight rounded /uː/ in \"fool\".",
+      "explanation": "Clean vowel precision keeps business phrases like \"full visibility\" sharp."
+    },
+    {
+      "id": "s288-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ð/ vs /d, z/).",
+      "targetSentence": "they",
+      "options": [
+        "day",
+        "they"
+      ],
+      "correctOption": "they",
+      "minimalPair": {
+        "targetWord": "they",
+        "contrastWord": "day",
+        "targetIpa": "/ðeɪ/",
+        "contrastIpa": "/deɪ/",
+        "phonemeContrast": "/ð/ vs /d, z/"
+      },
+      "phoneticTip": "Let air vibrate between tongue tip and upper teeth for /ð/ in \"they\".",
+      "explanation": "Smooth /ð/ articulation eliminates distracting /d/ substitutions in executive speech."
+    },
+    {
+      "id": "s288-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact vocal-authority coaching note.",
+      "targetSentence": "Drop your pitch at the end of every declarative pricing line.",
+      "hint": "Listen for \"Drop your pitch\" and \"declarative pricing line\".",
+      "explanation": "Downward intonation conveys quiet confidence without sounding aggressive."
+    },
+    {
+      "id": "s288-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact presentation assurance.",
+      "targetSentence": "Clear syllable stress helps every executive trust your core recommendation right away.",
+      "hint": "Listen for \"syllable stress\" and \"right away\".",
+      "explanation": "Crisp stress patterns reduce listener effort on global calls."
+    },
+    {
+      "id": "s288-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pre-pitch vocal coaching session.",
+      "targetSentence": "Coach: Notice how your pitch rose when you stated the retainer fee just now? Presenter: Ah, I slipped into uptalk right on the final number. Coach: Try again with a firm falling sound on the last syllable—it will carry real authority.",
+      "dialogueLines": [
+        {
+          "speaker": "Presenter",
+          "text": "Ah, I slipped into uptalk right on the final number."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try again with a firm falling sound on the last syllable—it will carry real authority."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Notice how your pitch rose when you stated the retainer fee just now?"
+        }
+      ],
+      "correctOrder": [
+        "Coach: Notice how your pitch rose when you stated the retainer fee just now?",
+        "Presenter: Ah, I slipped into uptalk right on the final number.",
+        "Coach: Try again with a firm falling sound on the last syllable—it will carry real authority."
+      ],
+      "explanation": "Spot uptalk -> presenter recognizes habit -> coach cues falling intonation."
+    },
+    {
+      "id": "s288-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this post-demo delivery feedback exchange into natural order.",
+      "targetSentence": "Sales Lead: How did my vocal clarity feel during the architecture walkthrough today? Manager: Much steadier—dropping uptalk on the security slides really boosted client trust. Sales Lead: Great, I worked on keeping my breath calm before every key claim.",
+      "dialogueLines": [
+        {
+          "speaker": "Manager",
+          "text": "Much steadier—dropping uptalk on the security slides really boosted client trust."
+        },
+        {
+          "speaker": "Sales Lead",
+          "text": "Great, I worked on keeping my breath calm before every key claim."
+        },
+        {
+          "speaker": "Sales Lead",
+          "text": "How did my vocal clarity feel during the architecture walkthrough today?"
+        }
+      ],
+      "correctOrder": [
+        "Sales Lead: How did my vocal clarity feel during the architecture walkthrough today?",
+        "Manager: Much steadier—dropping uptalk on the security slides really boosted client trust.",
+        "Sales Lead: Great, I worked on keeping my breath calm before every key claim."
+      ],
+      "explanation": "Ask for delivery feedback -> highlight concrete improvement -> reinforce habit."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s288-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 287,
+      "prompt": "[Review from Stage 287] Complete the objection-handling phrase: \"We might want to start with a Phase 1 ___ before annual sign-off.\"",
+      "targetSentence": "We might want to start with a Phase 1 pilot before annual sign-off.",
+      "options": [
+        "piloting",
+        "pilots",
+        "piloted",
+        "pilot"
+      ],
+      "correctOption": "pilot",
+      "explanation": "Reviews Stage 287 singular noun \"pilot\" after \"a Phase 1\"."
+    },
+    {
+      "id": "s288-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 273,
+      "prompt": "[Review from Stage 273] Complete the demo pacing reminder: \"Hold a crisp one-second ___ right before announcing your headline metric.\"",
+      "targetSentence": "Hold a crisp one-second pause right before announcing your headline metric.",
+      "options": [
+        "paused",
+        "pause",
+        "pausing",
+        "pauses"
+      ],
+      "correctOption": "pause",
+      "explanation": "Reviews Stage 273 strategic pausing for vocal impact."
+    }
+  ],
+  "contentStatus": "authored"
+}

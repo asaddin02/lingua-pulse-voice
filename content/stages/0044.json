@@ -1,0 +1,312 @@
+{
+  "stageId": 44,
+  "stageNumber": 44,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Asking Strangers for Directions",
+  "focusTag": "prepositions_place",
+  "grammarFocus": "\"Excuse me, how do I get to...?\"",
+  "vocabTheme": "Subway entrance, exit, map, walking",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Excuse me, how do I get to...?\"",
+    "grammarSummary": "Start politely with \"Excuse me,\" before asking \"how do I get to [place]?\" or \"which way is the [place]?\".",
+    "grammarFormula": "next to / between / across from / behind / in front of / turn left / go straight",
+    "grammarExamples": [
+      "Excuse me, how do I get to the subway entrance?",
+      "Could you show me the north exit on this map?",
+      "Is the art museum close enough to walk from here?"
+    ],
+    "indonesianNote": "Saat bertanya arah kepada orang yang tidak dikenal, selalu awali dengan \"Excuse me,\" lalu gunakan pola tetap \"how do I get to [tempat]?\" (jangan lupakan kata \"to\").",
+    "vocab": [
+      {
+        "word": "subway",
+        "pos": "noun",
+        "ipa": "/ˈsʌbweɪ/",
+        "meaningEn": "An underground city train system",
+        "glossId": "kereta bawah tanah",
+        "example": "Excuse me, how do I get to the nearest subway?"
+      },
+      {
+        "word": "entrance",
+        "pos": "noun",
+        "ipa": "/ˈɛntrəns/",
+        "meaningEn": "The door or gate where you enter a place",
+        "glossId": "pintu masuk",
+        "example": "The main subway entrance is next to the bank."
+      },
+      {
+        "word": "exit",
+        "pos": "noun",
+        "ipa": "/ˈɛɡzɪt/",
+        "meaningEn": "The door or passage used to leave a station or building",
+        "glossId": "pintu keluar",
+        "example": "Take exit B to reach the shopping street."
+      },
+      {
+        "word": "map",
+        "pos": "noun",
+        "ipa": "/mæp/",
+        "meaningEn": "A drawing or app screen showing streets and landmarks",
+        "glossId": "peta",
+        "example": "Could you point out the station on my map?"
+      },
+      {
+        "word": "walking",
+        "pos": "noun",
+        "ipa": "/ˈwɔːkɪŋ/",
+        "meaningEn": "Moving along a street on foot rather than riding",
+        "glossId": "berjalan kaki",
+        "example": "The riverfront is only ten minutes of walking."
+      },
+      {
+        "word": "stranger",
+        "pos": "noun",
+        "ipa": "/ˈstreɪndʒər/",
+        "meaningEn": "A person you do not know yet",
+        "glossId": "orang asing",
+        "example": "Always say excuse me when asking a stranger for help."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s44-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for the subway entrance politely.",
+      "targetSentence": "Excuse me, how do I get to the subway?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "how",
+        "do",
+        "i",
+        "get",
+        "to",
+        "the",
+        "subway",
+        "are",
+        "at"
+      ],
+      "hint": "Use \"how do I get to\" + the place.",
+      "explanation": "\"Excuse me, how do I get to...?\" is the classic polite way to ask directions."
+    },
+    {
+      "id": "s44-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite question asking for the station exit.",
+      "targetSentence": "How do I get to the south exit?",
+      "wordTiles": [
+        "how",
+        "do",
+        "i",
+        "get",
+        "to",
+        "the",
+        "south",
+        "exit",
+        "does",
+        "from"
+      ],
+      "hint": "Keep \"get to\" together.",
+      "explanation": "Use \"do I\" (not \"does\") with the subject \"I\"."
+    },
+    {
+      "id": "s44-ex03",
+      "type": "word_bank",
+      "prompt": "Put this walking question in order.",
+      "targetSentence": "Can I walk to the harbor from here?",
+      "wordTiles": [
+        "can",
+        "i",
+        "walk",
+        "to",
+        "the",
+        "harbor",
+        "from",
+        "here",
+        "walking",
+        "is"
+      ],
+      "hint": "Use the base verb \"walk\" after \"Can I\".",
+      "explanation": "\"Can I walk to [place] from here?\" checks whether a destination is walkable."
+    },
+    {
+      "id": "s44-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Excuse me, how do I ___ to the city library?\"",
+      "targetSentence": "Excuse me, how do I get to the city library?",
+      "options": [
+        "gets",
+        "getting",
+        "got",
+        "get"
+      ],
+      "correctOption": "get",
+      "explanation": "Use the base verb \"get\" after \"how do I\"."
+    },
+    {
+      "id": "s44-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Is the subway entrance ___ this street corner?\"",
+      "targetSentence": "Is the subway entrance near this street corner?",
+      "options": [
+        "straight",
+        "near",
+        "turn",
+        "walk"
+      ],
+      "correctOption": "near",
+      "explanation": "\"Near\" asks whether a place is close to a landmark."
+    },
+    {
+      "id": "s44-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the direction question mistake.",
+      "flawedSentence": "Excuse me, how I get to the main entrance?",
+      "targetSentence": "Excuse me, how do I get to the main entrance?",
+      "options": [
+        "Excuse me, how am I get to the main entrance?",
+        "Excuse me, how do I get to the main entrance?",
+        "Excuse me, how do I getting to the main entrance?",
+        "Excuse me, how does I get to the main entrance?"
+      ],
+      "correctOption": "Excuse me, how do I get to the main entrance?",
+      "explanation": "Include the auxiliary \"do\" in \"how do I get to...?\"."
+    },
+    {
+      "id": "s44-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact map question.",
+      "targetSentence": "Could you show me the exit on this map?",
+      "hint": "Listen for \"exit\" and \"on this map\".",
+      "explanation": "Asking someone to point on a map is very helpful in a new city."
+    },
+    {
+      "id": "s44-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask a stranger politely for the nearest subway entrance.",
+      "targetSentence": "Excuse me, how do I get to the subway entrance?",
+      "phoneticTip": "Pause briefly after \"Excuse me\" and stress \"subway entrance\".",
+      "explanation": "Polite pacing makes strangers happy to stop and help."
+    },
+    {
+      "id": "s44-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bagaimana cara saya menuju pintu keluar utara?",
+      "prompt": "Translate into English: \"Permisi, bagaimana cara saya menuju pintu keluar utara?\"",
+      "targetSentence": "Excuse me, how do I get to the north exit?",
+      "options": [
+        "Excuse me, where is the south subway map?",
+        "Hello, can you walk behind the entrance?",
+        "Excuse me, how do I get to the north exit?",
+        "Sorry, how do I buy a train ticket?"
+      ],
+      "correctOption": "Excuse me, how do I get to the north exit?",
+      "explanation": "\"Permisi, bagaimana cara saya menuju...\" = Excuse me, how do I get to..."
+    },
+    {
+      "id": "s44-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Is the night market easy to reach by walking?\"",
+      "targetSentence": "Apakah pasar malam itu mudah dicapai dengan berjalan kaki?",
+      "options": [
+        "Bisakah kamu menunjukkan jalan keluar di peta ini?",
+        "Apakah pintu masuk kereta bawah tanah sudah tutup?",
+        "Saya ingin berjalan lurus melewati dua lampu merah.",
+        "Apakah pasar malam itu mudah dicapai dengan berjalan kaki?"
+      ],
+      "correctOption": "Apakah pasar malam itu mudah dicapai dengan berjalan kaki?",
+      "explanation": "\"Easy to reach by walking\" diterjemahkan menjadi \"mudah dicapai dengan berjalan kaki\"."
+    },
+    {
+      "id": "s44-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each direction word with its Indonesian meaning.",
+      "targetSentence": "Matched four core direction inquiry words.",
+      "pairs": [
+        {
+          "left": "subway",
+          "right": "kereta bawah tanah"
+        },
+        {
+          "left": "entrance",
+          "right": "pintu masuk"
+        },
+        {
+          "left": "exit",
+          "right": "pintu keluar"
+        },
+        {
+          "left": "map",
+          "right": "peta"
+        }
+      ],
+      "explanation": "Key vocabulary for finding entrances, exits, and routes."
+    },
+    {
+      "id": "s44-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this polite street inquiry in natural order.",
+      "targetSentence": "Riza: Excuse me, how do I get to exit C? Local: Go straight past the cafe and turn left. Riza: Thank you so much for your help!",
+      "dialogueLines": [
+        {
+          "speaker": "Riza",
+          "text": "Thank you so much for your help!"
+        },
+        {
+          "speaker": "Local",
+          "text": "Go straight past the cafe and turn left."
+        },
+        {
+          "speaker": "Riza",
+          "text": "Excuse me, how do I get to exit C?"
+        }
+      ],
+      "correctOrder": [
+        "Riza: Excuse me, how do I get to exit C?",
+        "Local: Go straight past the cafe and turn left.",
+        "Riza: Thank you so much for your help!"
+      ],
+      "explanation": "Polite question -> simple directions -> warm thank-you."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s44-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 43,
+      "prompt": "[Review from Stage 43] Complete: \"___ straight for two blocks, then turn left.\"",
+      "targetSentence": "Go straight for two blocks, then turn left.",
+      "options": [
+        "Go",
+        "Goes",
+        "Went",
+        "Going"
+      ],
+      "correctOption": "Go",
+      "explanation": "Reviews Stage 43 base-verb imperative \"Go straight\"."
+    },
+    {
+      "id": "s44-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 2,
+      "prompt": "[Review from Stage 2] Complete: \"Hi, ___ name is Tari. Nice to meet you!\"",
+      "targetSentence": "Hi, my name is Tari. Nice to meet you!",
+      "options": [
+        "mine",
+        "I",
+        "me",
+        "my"
+      ],
+      "correctOption": "my",
+      "explanation": "Reviews Stage 2 self-introduction \"My name is...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

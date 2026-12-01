@@ -1,0 +1,317 @@
+{
+  "stageId": 216,
+  "stageNumber": 216,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Social Media & Digital Minimalism",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Gerunds vs. infinitives (stop doing vs. to do)",
+  "vocabTheme": "Notifications, focus, algorithms",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Gerunds vs. infinitives (stop doing vs. to do)",
+    "grammarSummary": "Some verbs change meaning depending on whether a gerund (-ing) or infinitive (to + verb) follows: \"stop scrolling\" means quitting the habit, while \"stop to scroll\" means pausing another activity in order to check your phone.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I used to check notifications all night, so I finally stopped scrolling after nine.",
+      "If you stop to read every alert during deep work, your focus would drop sharply.",
+      "Remember to mute non-urgent apps before you begin studying."
+    ],
+    "indonesianNote": "Perhatikan perubahan arti yang tajam: \"stop checking\" berarti berhenti melakukan kebiasaan mengecek ponsel, sedangkan \"stop to check\" berarti berhenti sejenak dari pekerjaan lain untuk mengecek ponsel.",
+    "vocab": [
+      {
+        "word": "notifications",
+        "pos": "noun",
+        "ipa": "/ˌnoʊtɪfɪˈkeɪʃənz/",
+        "meaningEn": "Pop-up alerts or sounds sent by apps on your device",
+        "glossId": "notifikasi",
+        "example": "Silencing group chat notifications gave her two quiet hours back."
+      },
+      {
+        "word": "focus",
+        "pos": "noun",
+        "ipa": "/ˈfoʊkəs/",
+        "meaningEn": "Undivided mental attention directed toward a single task",
+        "glossId": "konsentrasi",
+        "example": "Constant phone buzzes break your focus within seconds."
+      },
+      {
+        "word": "algorithms",
+        "pos": "noun",
+        "ipa": "/ˈælɡərɪðəmz/",
+        "meaningEn": "Automated software rules that choose which posts appear in feeds",
+        "glossId": "algoritma",
+        "example": "Video algorithms keep suggesting clips tailored to your late-night clicks."
+      },
+      {
+        "word": "screen time",
+        "pos": "noun",
+        "ipa": "/skriːn taɪm/",
+        "meaningEn": "Total hours spent looking at phones, tablets, or computers",
+        "glossId": "durasi layar",
+        "example": "He cut his daily screen time in half by removing news feeds."
+      },
+      {
+        "word": "mute",
+        "pos": "verb",
+        "ipa": "/mjuːt/",
+        "meaningEn": "To silence alerts from an app or conversation thread",
+        "glossId": "membisukan",
+        "example": "Remember to mute work channels when your weekend starts."
+      },
+      {
+        "word": "mindless",
+        "pos": "adjective",
+        "ipa": "/ˈmaɪndləs/",
+        "meaningEn": "Done automatically without conscious thought or purpose",
+        "glossId": "tanpa sadar",
+        "example": "Mindless scrolling during lunch left her feeling more tired."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s216-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe quitting a digital habit.",
+      "targetSentence": "If I stopped checking notifications hourly, my focus would improve.",
+      "wordTiles": [
+        "if",
+        "i",
+        "stopped",
+        "checking",
+        "notifications",
+        "hourly",
+        "my",
+        "focus",
+        "would",
+        "improve",
+        "to",
+        "check"
+      ],
+      "hint": "Use \"stopped + verb-ing\" to mean quitting a habit.",
+      "explanation": "\"Stopped checking\" means quitting the habit of checking notifications."
+    },
+    {
+      "id": "s216-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence showing \"stop to + verb\" (pausing for a purpose).",
+      "targetSentence": "I used to stop to answer every ping while writing.",
+      "wordTiles": [
+        "i",
+        "used",
+        "to",
+        "stop",
+        "to",
+        "answer",
+        "every",
+        "ping",
+        "while",
+        "writing",
+        "answering",
+        "stopped"
+      ],
+      "hint": "Use \"stop to answer\" to show why you paused writing.",
+      "explanation": "\"Stop to + infinitive\" explains the purpose of interrupting another task."
+    },
+    {
+      "id": "s216-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to give digital minimalism advice.",
+      "targetSentence": "Try muting social algorithms if your screen time feels overwhelming.",
+      "wordTiles": [
+        "try",
+        "muting",
+        "social",
+        "algorithms",
+        "if",
+        "your",
+        "screen",
+        "time",
+        "feels",
+        "overwhelming",
+        "muted",
+        "unless"
+      ],
+      "hint": "Use \"try + verb-ing\" to suggest an experiment.",
+      "explanation": "\"Try + gerund\" suggests testing a practical method to see if it helps."
+    },
+    {
+      "id": "s216-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the habit change: \"She finally stopped ___ short videos before bed so she would sleep earlier.\"",
+      "targetSentence": "She finally stopped watching short videos before bed so she would sleep earlier.",
+      "options": [
+        "to watch",
+        "watching",
+        "watch",
+        "watched"
+      ],
+      "correctOption": "watching",
+      "explanation": "\"Stop + gerund\" expresses quitting an ongoing habit."
+    },
+    {
+      "id": "s216-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right form: \"Remember ___ your phone on grayscale if you want calmer evenings.\"",
+      "targetSentence": "Remember to set your phone on grayscale if you want calmer evenings.",
+      "options": [
+        "sets",
+        "set",
+        "to set",
+        "setting"
+      ],
+      "correctOption": "to set",
+      "explanation": "\"Remember + to-infinitive\" refers to a future task you must not forget."
+    },
+    {
+      "id": "s216-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that correctly means quitting mindless scrolling.",
+      "flawedSentence": "If you want deeper focus, stop to scroll during breakfast.",
+      "targetSentence": "If you want deeper focus, stop scrolling during breakfast.",
+      "options": [
+        "If you want deeper focus, stop scrolling during breakfast.",
+        "If you want deeper focus, stop scroll during breakfast.",
+        "If you want deeper focus, stopped scrolling during breakfast.",
+        "If you want deeper focus, stop to scroll during breakfast."
+      ],
+      "correctOption": "If you want deeper focus, stop scrolling during breakfast.",
+      "explanation": "\"Stop to scroll\" means pausing breakfast to scroll; \"stop scrolling\" means quitting the habit."
+    },
+    {
+      "id": "s216-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the digital habit tip.",
+      "targetSentence": "Could you tell me how you stopped checking email after dinner?",
+      "hint": "Listen for \"stopped checking email\".",
+      "explanation": "Combines an indirect question with \"stop + gerund\"."
+    },
+    {
+      "id": "s216-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this reflection aloud with clear contrast between both actions.",
+      "targetSentence": "During my walk, I stopped to take one photo instead of scrolling.",
+      "phoneticTip": "Stress \"stopped to take\" cleanly to highlight the deliberate pause.",
+      "explanation": "Shows how \"stop to + verb\" expresses a conscious, mindful pause."
+    },
+    {
+      "id": "s216-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika Anda membisukan notifikasi, Anda akan lebih mudah menjaga konsentrasi.",
+      "prompt": "Translate into English: \"Jika Anda membisukan notifikasi, Anda akan lebih mudah menjaga konsentrasi.\"",
+      "targetSentence": "If you mute notifications, you would find it easier to keep your focus.",
+      "options": [
+        "Remember scrolling through notifications whenever you lose focus.",
+        "If you turn on algorithms, your screen time drops automatically.",
+        "I stopped to mute my phone because I missed every message.",
+        "If you mute notifications, you would find it easier to keep your focus."
+      ],
+      "correctOption": "If you mute notifications, you would find it easier to keep your focus.",
+      "explanation": "\"Membisukan notifikasi\" = \"mute notifications\", and \"menjaga konsentrasi\" = \"keep your focus\"."
+    },
+    {
+      "id": "s216-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He stopped following noisy accounts to lower his daily screen time.\"",
+      "targetSentence": "Dia berhenti mengikuti akun-akun yang bising untuk menurunkan durasi layarnya setiap hari.",
+      "options": [
+        "Algoritma ponselnya otomatis menghapus semua aplikasi kerja kemarin.",
+        "Dia berhenti sejenak untuk mengikuti lebih banyak akun media sosial.",
+        "Dia lupa membisukan notifikasi rapat sebelum tidur malam ini.",
+        "Dia berhenti mengikuti akun-akun yang bising untuk menurunkan durasi layarnya setiap hari."
+      ],
+      "correctOption": "Dia berhenti mengikuti akun-akun yang bising untuk menurunkan durasi layarnya setiap hari.",
+      "explanation": "\"Stopped following\" berarti berhenti melakukan kebiasaan mengikuti akun tersebut."
+    },
+    {
+      "id": "s216-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each digital minimalism term with its Indonesian meaning.",
+      "targetSentence": "Matched four digital minimalism terms.",
+      "pairs": [
+        {
+          "left": "notifications",
+          "right": "notifikasi"
+        },
+        {
+          "left": "focus",
+          "right": "konsentrasi"
+        },
+        {
+          "left": "screen time",
+          "right": "durasi layar"
+        },
+        {
+          "left": "mute",
+          "right": "membisukan"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing healthy tech boundaries."
+    },
+    {
+      "id": "s216-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation about cutting down phone distractions.",
+      "targetSentence": "Nadia: How did you cut your screen time by two hours a day? Tariq: I stopped keeping social apps on my home screen last month. Nadia: If I tried that too, I would finish my reading faster.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "If I tried that too, I would finish my reading faster."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "How did you cut your screen time by two hours a day?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I stopped keeping social apps on my home screen last month."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: How did you cut your screen time by two hours a day?",
+        "Tariq: I stopped keeping social apps on my home screen last month.",
+        "Nadia: If I tried that too, I would finish my reading faster."
+      ],
+      "explanation": "Question -> habit change with \"stopped + gerund\" -> conditional reaction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s216-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 214,
+      "prompt": "[Review from Stage 214] Complete the clarification: \"___ I meant was that we can mute the chat after six.\"",
+      "targetSentence": "What I meant was that we can mute the chat after six.",
+      "options": [
+        "What",
+        "Which",
+        "Who",
+        "How"
+      ],
+      "correctOption": "What",
+      "explanation": "Reviews Stage 214 intent-clarification structure \"What I meant was...\"."
+    },
+    {
+      "id": "s216-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 130,
+      "prompt": "[Review from Stage 130] Complete the reflection: \"I ___ checked my feed only once since Monday.\"",
+      "targetSentence": "I have checked my feed only once since Monday.",
+      "options": [
+        "did",
+        "was",
+        "have",
+        "am"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews Stage 130 present perfect with \"since\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

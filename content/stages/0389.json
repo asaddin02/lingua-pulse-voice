@@ -1,0 +1,323 @@
+{
+  "stageId": 389,
+  "stageNumber": 389,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Evaluating Risk vs. Asymmetric Upside",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Hypothetical inversion (\"Were we to delay...\")",
+  "vocabTheme": "Downside protection, optionality, bet",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Hypothetical inversion (\"Were we to delay...\")",
+    "grammarSummary": "Capital-allocation committees weigh capped downside against asymmetric upside. Master inverted conditionals (\"Were we to...\", \"Had we...\"), negative inversion, and \"Provided that\" to stress-test strategic bets with precision.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were we to delay the pilot until Q3, we would forfeit our first-mover advantage.",
+      "Provided that we cap upfront spend at two million, our downside protection remains intact.",
+      "It is imperative that the investment memo separate reversible bets from irreversible commitments."
+    ],
+    "indonesianNote": "Dalam evaluasi risiko strategis, inversi kondisional seperti \"Were we to delay...\" terdengar jauh lebih tajam dan formal dibanding \"If we delayed...\". Padukan dengan \"Provided that...\" untuk mengunci batas kerugian (downside protection).",
+    "vocab": [
+      {
+        "word": "asymmetric",
+        "pos": "adjective",
+        "ipa": "/ˌeɪsɪˈmɛtrɪk/",
+        "meaningEn": "Having far greater potential reward than possible financial loss",
+        "glossId": "asimetris dengan peluang lebih besar",
+        "example": "Our licensing pilot offers asymmetric upside with minimal capital at risk."
+      },
+      {
+        "word": "optionality",
+        "pos": "noun",
+        "ipa": "/ˌɒpʃəˈnælɪti/",
+        "meaningEn": "Strategic flexibility to pivot, expand, or exit as new data arrives",
+        "glossId": "fleksibilitas pilihan strategis",
+        "example": "Structured milestone tranches preserve optionality if regulatory rules tighten."
+      },
+      {
+        "word": "downside protection",
+        "pos": "noun",
+        "ipa": "/ˈdaʊnsaɪd prəˈtɛkʃən/",
+        "meaningEn": "Safeguards limiting maximum financial or operational loss in a bet",
+        "glossId": "perlindungan batas kerugian",
+        "example": "Provided that we include a six-month break clause, downside protection stays strong."
+      },
+      {
+        "word": "reversible",
+        "pos": "adjective",
+        "ipa": "/rɪˈvɜːrsəbl/",
+        "meaningEn": "Capable of being rolled back cheaply if assumptions prove wrong",
+        "glossId": "dapat dibatalkan kembali",
+        "example": "Move quickly on reversible pricing experiments while scrutinizing permanent leases."
+      },
+      {
+        "word": "exposure",
+        "pos": "noun",
+        "ipa": "/ɪkˈspoʊʒər/",
+        "meaningEn": "The total amount of capital or reputation vulnerable to loss",
+        "glossId": "tingkat paparan risiko",
+        "example": "Hedging our foreign currency invoices cut quarterly exposure by forty percent."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "Firm evidence-backed confidence supporting a major strategic bet",
+        "glossId": "keyakinan strategis berbasis bukti",
+        "example": "Seldom does a committee back a high-conviction bet without clear exit triggers."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s389-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a strategic delay using hypothetical inversion.",
+      "targetSentence": "Were we to delay the pilot, rivals would capture key enterprise optionality.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "delay",
+        "the",
+        "pilot",
+        "rivals",
+        "would",
+        "capture",
+        "key",
+        "enterprise",
+        "optionality",
+        "was",
+        "delayed"
+      ],
+      "hint": "Open directly with \"Were we to delay...\".",
+      "explanation": "Hypothetical inversion replaces \"If we delayed\" with formal executive economy."
+    },
+    {
+      "id": "s389-ex02",
+      "type": "word_bank",
+      "prompt": "Build a downside-protection condition using \"Provided that\".",
+      "targetSentence": "Provided that we cap upfront exposure, this asymmetric bet remains fully reversible.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "cap",
+        "upfront",
+        "exposure",
+        "this",
+        "asymmetric",
+        "bet",
+        "remains",
+        "fully",
+        "reversible",
+        "capped",
+        "unless"
+      ],
+      "hint": "Lead with \"Provided that we cap...\".",
+      "explanation": "\"Provided that\" anchors risk appetite to a concrete financial ceiling."
+    },
+    {
+      "id": "s389-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a risk-committee mandate with the mandative subjunctive.",
+      "targetSentence": "It is imperative that every proposal define clear downside protection before funding.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "proposal",
+        "define",
+        "clear",
+        "downside",
+        "protection",
+        "before",
+        "funding",
+        "defines",
+        "defined"
+      ],
+      "hint": "Use bare infinitive \"define\" after \"every proposal\".",
+      "explanation": "Mandative subjunctive establishes a strict pre-funding governance gate."
+    },
+    {
+      "id": "s389-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the portfolio insight: \"Not only ___ staged tranches preserve optionality, they also sharpen execution discipline.\"",
+      "targetSentence": "Not only do staged tranches preserve optionality, they also sharpen execution discipline.",
+      "options": [
+        "did",
+        "do",
+        "are",
+        "does"
+      ],
+      "correctOption": "do",
+      "explanation": "Plural subject \"staged tranches\" takes inverted auxiliary \"do\" + base verb \"preserve\"."
+    },
+    {
+      "id": "s389-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the retrospective risk lesson: \"___ we structured a break clause in 2024, our warehouse exposure would have stayed minimal.\"",
+      "targetSentence": "Had we structured a break clause in 2024, our warehouse exposure would have stayed minimal.",
+      "options": [
+        "Had",
+        "Were",
+        "Did",
+        "Should"
+      ],
+      "correctOption": "Had",
+      "explanation": "\"Had we + past participle\" concisely reviews a past risk-mitigation miss."
+    },
+    {
+      "id": "s389-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the hypothetical inversion error.",
+      "flawedSentence": "Were the regulator changes licensing rules, our joint venture would still hold optionality.",
+      "targetSentence": "Were the regulator to change licensing rules, our joint venture would still hold optionality.",
+      "options": [
+        "Were the regulator changing licensing rules, our joint venture will hold optionality.",
+        "Was the regulator to change licensing rules, our joint venture would hold optionality.",
+        "Were the regulator changed licensing rules, our joint venture would hold optionality.",
+        "Were the regulator to change licensing rules, our joint venture would still hold optionality."
+      ],
+      "correctOption": "Were the regulator to change licensing rules, our joint venture would still hold optionality.",
+      "explanation": "Inverted second conditionals always follow \"Were + subject + to + base verb\"."
+    },
+    {
+      "id": "s389-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact investment committee principle.",
+      "targetSentence": "Seldom does a high-conviction bet succeed without disciplined downside protection from day one.",
+      "hint": "Listen for \"Seldom does\" and \"downside protection\".",
+      "explanation": "Negative inversion reinforces that bold bets and risk discipline belong together."
+    },
+    {
+      "id": "s389-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this capital-allocation frame aloud with calm, analytical conviction.",
+      "targetSentence": "Were we to fund a small regional test first, we could verify demand before committing capital.",
+      "phoneticTip": "Stress \"small\", \"verify\", and \"committing\" to emphasize disciplined staging.",
+      "explanation": "Framing a reversible test lowers board resistance to bold new initiatives."
+    },
+    {
+      "id": "s389-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kita menunda peluncuran percontohan itu, kita akan kehilangan fleksibilitas strategis.",
+      "prompt": "Translate into formal C1 English: \"Seandainya kita menunda peluncuran percontohan itu, kita akan kehilangan fleksibilitas strategis.\"",
+      "targetSentence": "Were we to delay that pilot launch, we would lose strategic optionality.",
+      "options": [
+        "Seldom do we delay pilot launches when strategic optionality is low.",
+        "Had we delay that pilot launch, we will lose strategic optionality.",
+        "Were we to delay that pilot launch, we would lose strategic optionality.",
+        "Provided that we delay that pilot launch, we would gain strategic optionality."
+      ],
+      "correctOption": "Were we to delay that pilot launch, we would lose strategic optionality.",
+      "explanation": "Hypothetical \"Seandainya kita menunda...\" translates naturally to \"Were we to delay...\"."
+    },
+    {
+      "id": "s389-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Separate reversible experiments from permanent commitments before allocating capital.\"",
+      "targetSentence": "Pisahkan eksperimen yang dapat dibatalkan dari komitmen permanen sebelum mengalokasikan modal.",
+      "options": [
+        "Tunda semua alokasi modal sampai tidak ada lagi eksperimen di dalam perusahaan.",
+        "Pisahkan eksperimen yang dapat dibatalkan dari komitmen permanen sebelum mengalokasikan modal.",
+        "Gabungkan seluruh eksperimen berisiko tinggi dengan kontrak jangka panjang agar lebih cepat.",
+        "Ubah setiap komitmen permanen menjadi eksperimen tanpa batas anggaran yang jelas."
+      ],
+      "correctOption": "Pisahkan eksperimen yang dapat dibatalkan dari komitmen permanen sebelum mengalokasikan modal.",
+      "explanation": "\"Reversible experiments\" maps cleanly to \"eksperimen yang dapat dibatalkan\"."
+    },
+    {
+      "id": "s389-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each strategic risk term with its Indonesian meaning.",
+      "targetSentence": "Matched four C1 risk and optionality terms.",
+      "pairs": [
+        {
+          "left": "asymmetric",
+          "right": "asimetris dengan peluang lebih besar"
+        },
+        {
+          "left": "optionality",
+          "right": "fleksibilitas pilihan strategis"
+        },
+        {
+          "left": "reversible",
+          "right": "dapat dibatalkan kembali"
+        },
+        {
+          "left": "exposure",
+          "right": "tingkat paparan risiko"
+        }
+      ],
+      "explanation": "Core vocabulary for executive risk-reward evaluation."
+    },
+    {
+      "id": "s389-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this investment committee debate into logical executive order.",
+      "targetSentence": "CFO: Entering logistics hardware carries steep inventory exposure if demand softens next year. Strategy Lead: True, yet were we to lease our initial fleet instead of buying, the bet stays reversible. CFO: Provided that our lease includes a twelve-month exit, the asymmetric upside justifies a pilot.",
+      "dialogueLines": [
+        {
+          "speaker": "Strategy Lead",
+          "text": "True, yet were we to lease our initial fleet instead of buying, the bet stays reversible."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Provided that our lease includes a twelve-month exit, the asymmetric upside justifies a pilot."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Entering logistics hardware carries steep inventory exposure if demand softens next year."
+        }
+      ],
+      "correctOrder": [
+        "CFO: Entering logistics hardware carries steep inventory exposure if demand softens next year.",
+        "Strategy Lead: True, yet were we to lease our initial fleet instead of buying, the bet stays reversible.",
+        "CFO: Provided that our lease includes a twelve-month exit, the asymmetric upside justifies a pilot."
+      ],
+      "explanation": "Flag the exposure, redesign the bet for reversibility, then approve conditionally."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s389-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 382,
+      "prompt": "[Review from Stage 382] Complete the board memo principle: \"Not only ___ Option B lower capital burn, it also protects core margins.\"",
+      "targetSentence": "Not only does Option B lower capital burn, it also protects core margins.",
+      "options": [
+        "do",
+        "has",
+        "is",
+        "does"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews negative inversion from Stage 382."
+    },
+    {
+      "id": "s389-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 266,
+      "prompt": "[Review from Stage 266] Complete the scope trade-off: \"If we add custom reporting to Sprint 9, mobile stabilization ___ slide into October.\"",
+      "targetSentence": "If we add custom reporting to Sprint 9, mobile stabilization will slide into October.",
+      "options": [
+        "had",
+        "would",
+        "will",
+        "was"
+      ],
+      "correctOption": "will",
+      "explanation": "Reviews direct scope trade-offs from Stage 266."
+    }
+  ],
+  "contentStatus": "authored"
+}

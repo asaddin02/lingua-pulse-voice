@@ -1,0 +1,315 @@
+{
+  "stageId": 92,
+  "stageNumber": 92,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Cooking Ingredients & Containers",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Some, any, a lot of, a little, a few",
+  "vocabTheme": "Flour, olive oil, spices, herbs",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Some, any, a lot of, a little, a few",
+    "grammarSummary": "Use \"some\" in positive statements, \"any\" in negatives and questions, \"a few\" with countable nouns (a few cloves of garlic), and \"a little\" with uncountable ingredients (a little olive oil).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Add a little olive oil and stir it gently over medium heat.",
+      "We don't have any fresh basil, so let's use dried herbs instead.",
+      "She keeps a few glass jars of spices because she cooks every night."
+    ],
+    "indonesianNote": "Gunakan \"a few\" untuk bahan yang bisa dihitung (a few chilies, a few herbs) dan \"a little\" untuk bahan cair atau bubuk (a little flour, a little olive oil). Dalam kalimat negatif atau tanya, ganti \"some\" dengan \"any\".",
+    "vocab": [
+      {
+        "word": "flour",
+        "pos": "noun",
+        "ipa": "/flaʊər/",
+        "meaningEn": "Fine white or wheat powder used for baking",
+        "glossId": "tepung terigu",
+        "example": "Pour a little flour on the board before rolling the dough."
+      },
+      {
+        "word": "olive oil",
+        "pos": "noun",
+        "ipa": "/ˈɑːlɪv ɔɪl/",
+        "meaningEn": "Cooking oil pressed from olives",
+        "glossId": "minyak zaitun",
+        "example": "Heat a little olive oil in a wide skillet."
+      },
+      {
+        "word": "spice",
+        "pos": "noun",
+        "ipa": "/spaɪs/",
+        "meaningEn": "Dried seed, root, or bark used to flavor food",
+        "glossId": "rempah",
+        "example": "That curry needs a few warm spices like cumin."
+      },
+      {
+        "word": "herb",
+        "pos": "noun",
+        "ipa": "/ɜːrb/",
+        "meaningEn": "A fragrant leafy plant used in cooking",
+        "glossId": "daun rempah",
+        "example": "Chop some fresh herbs and sprinkle them on top."
+      },
+      {
+        "word": "jar",
+        "pos": "noun",
+        "ipa": "/dʒɑːr/",
+        "meaningEn": "A wide-mouthed glass container with a lid",
+        "glossId": "stoples",
+        "example": "Store roasted peanuts in a sealed glass jar."
+      },
+      {
+        "word": "pinch",
+        "pos": "noun",
+        "ipa": "/pɪntʃ/",
+        "meaningEn": "A tiny amount held between thumb and finger",
+        "glossId": "sejumput",
+        "example": "Add a pinch of sea salt before tasting the broth."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s92-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe adding oil and herbs.",
+      "targetSentence": "Add a little olive oil and mix it well.",
+      "wordTiles": [
+        "add",
+        "a",
+        "little",
+        "olive",
+        "oil",
+        "and",
+        "mix",
+        "it",
+        "well",
+        "few",
+        "them"
+      ],
+      "hint": "Use \"a little\" for uncountable \"olive oil\".",
+      "explanation": "Uncountable liquids like olive oil take \"a little\" and singular \"it\"."
+    },
+    {
+      "id": "s92-ex02",
+      "type": "word_bank",
+      "prompt": "Build a negative sentence about missing flour.",
+      "targetSentence": "We don't have any flour so we can't bake.",
+      "wordTiles": [
+        "we",
+        "don't",
+        "have",
+        "any",
+        "flour",
+        "so",
+        "we",
+        "can't",
+        "bake",
+        "some",
+        "few"
+      ],
+      "hint": "Use \"any\" in negative sentences.",
+      "explanation": "\"Any\" replaces \"some\" after \"don't have\"."
+    },
+    {
+      "id": "s92-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to talk about countable spice jars.",
+      "targetSentence": "She opened a few jars and smelled them carefully.",
+      "wordTiles": [
+        "she",
+        "opened",
+        "a",
+        "few",
+        "jars",
+        "and",
+        "smelled",
+        "them",
+        "carefully",
+        "little",
+        "it"
+      ],
+      "hint": "\"Jars\" is countable plural, so use \"a few\".",
+      "explanation": "Pair \"a few\" with plural countable nouns like \"jars\"."
+    },
+    {
+      "id": "s92-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the recipe step: \"Put ___ fresh herbs in the soup and simmer it slowly.\"",
+      "targetSentence": "Put some fresh herbs in the soup and simmer it slowly.",
+      "options": [
+        "much",
+        "some",
+        "any",
+        "little"
+      ],
+      "correctOption": "some",
+      "explanation": "Use \"some\" in affirmative instructions and statements."
+    },
+    {
+      "id": "s92-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"This pancake batter needs ___ flour because it looks too thin.\"",
+      "targetSentence": "This pancake batter needs a little flour because it looks too thin.",
+      "options": [
+        "a little",
+        "any",
+        "many",
+        "a few"
+      ],
+      "correctOption": "a little",
+      "explanation": "\"Flour\" is uncountable, so it pairs with \"a little\"."
+    },
+    {
+      "id": "s92-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the quantifier error.",
+      "flawedSentence": "Do we have some black pepper, or should I buy it?",
+      "targetSentence": "Do we have any black pepper, or should I buy it?",
+      "options": [
+        "Do we have some black pepper, or should I buy it?",
+        "Do we have many black pepper, or should I buy them?",
+        "Do we have any black pepper, or should I buy it?",
+        "Do we have a few black pepper, or should I buy it?"
+      ],
+      "correctOption": "Do we have any black pepper, or should I buy it?",
+      "explanation": "Standard information questions use \"any\" rather than \"some\"."
+    },
+    {
+      "id": "s92-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the cooking tip.",
+      "targetSentence": "Use a lot of garlic because it makes the sauce rich.",
+      "hint": "Notice \"a lot of\" works for both countable and uncountable nouns.",
+      "explanation": "\"A lot of\" is natural and versatile in affirmative sentences."
+    },
+    {
+      "id": "s92-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this kitchen instruction aloud clearly.",
+      "targetSentence": "Sprinkle a pinch of salt and a few spices over the chicken.",
+      "phoneticTip": "Pronounce \"pinch\" with a crisp /tʃ/ and stress \"salt\" and \"spices\".",
+      "explanation": "Combines a container/measure (a pinch of) with countable \"a few spices\"."
+    },
+    {
+      "id": "s92-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Apakah kamu punya sedikit minyak zaitun di dapur?",
+      "prompt": "Translate into English: \"Apakah kamu punya sedikit minyak zaitun di dapur?\"",
+      "targetSentence": "Do you have a little olive oil in the kitchen?",
+      "options": [
+        "Do you have a few olive oil in the kitchen?",
+        "Do you have a little olive oil in the kitchen?",
+        "Did you buy some flour in the kitchen?",
+        "Do you have many olive oil in the kitchen?"
+      ],
+      "correctOption": "Do you have a little olive oil in the kitchen?",
+      "explanation": "\"Sedikit minyak zaitun\" = a little olive oil."
+    },
+    {
+      "id": "s92-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"There are a few jars of honey on the top shelf.\"",
+      "targetSentence": "Ada beberapa stoples madu di rak paling atas.",
+      "options": [
+        "Ada banyak botol minyak di meja dapur.",
+        "Kami membeli sekantong tepung di toko.",
+        "Tidak ada stoples gula di rak paling bawah.",
+        "Ada beberapa stoples madu di rak paling atas."
+      ],
+      "correctOption": "Ada beberapa stoples madu di rak paling atas.",
+      "explanation": "\"A few jars\" = beberapa stoples; \"top shelf\" = rak paling atas."
+    },
+    {
+      "id": "s92-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each cooking ingredient or container with its Indonesian meaning.",
+      "targetSentence": "Matched four cooking ingredient terms.",
+      "pairs": [
+        {
+          "left": "flour",
+          "right": "tepung terigu"
+        },
+        {
+          "left": "olive oil",
+          "right": "minyak zaitun"
+        },
+        {
+          "left": "jar",
+          "right": "stoples"
+        },
+        {
+          "left": "pinch",
+          "right": "sejumput"
+        }
+      ],
+      "explanation": "Key kitchen vocabulary for following recipes."
+    },
+    {
+      "id": "s92-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short cooking prep exchange in order.",
+      "targetSentence": "Rina: Do we have any fresh herbs for the pasta? Arman: Not many, just a few basil leaves and a little olive oil. Rina: Perfect, chop them up and I will boil the water.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "Perfect, chop them up and I will boil the water."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Do we have any fresh herbs for the pasta?"
+        },
+        {
+          "speaker": "Arman",
+          "text": "Not many, just a few basil leaves and a little olive oil."
+        }
+      ],
+      "correctOrder": [
+        "Rina: Do we have any fresh herbs for the pasta?",
+        "Arman: Not many, just a few basil leaves and a little olive oil.",
+        "Rina: Perfect, chop them up and I will boil the water."
+      ],
+      "explanation": "Ask with \"any\" -> answer with \"a few\" and \"a little\" -> assign the next step."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s92-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 91,
+      "prompt": "[Review from Stage 91] Complete: \"How ___ loaves of bread should we pick up?\"",
+      "targetSentence": "How many loaves of bread should we pick up?",
+      "options": [
+        "many",
+        "any",
+        "little",
+        "much"
+      ],
+      "correctOption": "many",
+      "explanation": "Reviews countable plural \"many loaves\" from Stage 91."
+    },
+    {
+      "id": "s92-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 89,
+      "prompt": "[Review from Stage 89] Pick the sentence with correct interrupted-action grammar.",
+      "flawedSentence": "She was chopping onions when the doorbell ring.",
+      "targetSentence": "She was chopping onions when the doorbell rang.",
+      "options": [
+        "She were chopping onions when the doorbell rang.",
+        "She was chopping onions when the doorbell ring.",
+        "She chopped onions when the doorbell was ring.",
+        "She was chopping onions when the doorbell rang."
+      ],
+      "correctOption": "She was chopping onions when the doorbell rang.",
+      "explanation": "Reviews past continuous + when + past simple from Stage 89."
+    }
+  ],
+  "contentStatus": "authored"
+}

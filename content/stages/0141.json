@@ -1,0 +1,325 @@
+{
+  "stageId": 141,
+  "stageNumber": 141,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Recommending a Show or Movie",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Relative pronouns basics (who, which, that)",
+  "vocabTheme": "Plot, acting, thriller, soundtrack",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Relative pronouns basics (who, which, that)",
+    "grammarSummary": "Use \"who\" (or \"that\") to describe people like actors or directors, and \"which\" (or \"that\") to describe shows, plots, or soundtracks.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "It's a clever thriller that keeps you guessing, and the ending feels earned.",
+      "The lead actor, who plays a detective, makes every scene feel real.",
+      "I loved the soundtrack which plays during the final episode because it is moving."
+    ],
+    "indonesianNote": "Kata \"yang\" dalam bahasa Indonesia diterjemahkan menjadi \"who\" untuk orang (an actor who plays...) dan \"which\" atau \"that\" untuk benda/film (a movie that has a great plot).",
+    "vocab": [
+      {
+        "word": "plot",
+        "pos": "noun",
+        "ipa": "/plɑːt/",
+        "meaningEn": "The main sequence of events that make up a story",
+        "glossId": "alur cerita",
+        "example": "The plot moves fast and never wastes a single scene."
+      },
+      {
+        "word": "acting",
+        "pos": "noun",
+        "ipa": "/ˈæktɪŋ/",
+        "meaningEn": "The skill and performance of actors in a film or show",
+        "glossId": "akting",
+        "example": "The natural acting makes you care deeply about the main characters."
+      },
+      {
+        "word": "thriller",
+        "pos": "noun",
+        "ipa": "/ˈθrɪlər/",
+        "meaningEn": "An exciting, suspenseful story filled with mystery and tension",
+        "glossId": "film tegang misteri",
+        "example": "We watched a Korean thriller that kept us awake past midnight."
+      },
+      {
+        "word": "soundtrack",
+        "pos": "noun",
+        "ipa": "/ˈsaʊndtræk/",
+        "meaningEn": "The collection of songs and background music in a movie",
+        "glossId": "musik latar film",
+        "example": "I saved the movie soundtrack so I can listen while commuting."
+      },
+      {
+        "word": "season",
+        "pos": "noun",
+        "ipa": "/ˈsiːzən/",
+        "meaningEn": "A complete set of television episodes released together",
+        "glossId": "musim tayang",
+        "example": "Season two introduces a rival chef who changes the whole kitchen."
+      },
+      {
+        "word": "spoiler",
+        "pos": "noun",
+        "ipa": "/ˈspɔɪlər/",
+        "meaningEn": "A detail that reveals an important surprise before you watch",
+        "glossId": "bocoran cerita",
+        "example": "Please don't share any spoilers because I haven't finished episode six!"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s141-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to recommend a suspenseful movie.",
+      "targetSentence": "It is a mystery thriller that has a clever plot and great acting.",
+      "wordTiles": [
+        "it",
+        "is",
+        "a",
+        "mystery",
+        "thriller",
+        "that",
+        "has",
+        "a",
+        "clever",
+        "plot",
+        "and",
+        "great",
+        "acting",
+        "who",
+        "have"
+      ],
+      "hint": "Use \"that\" (not \"who\") for a movie.",
+      "explanation": "Use \"that\" or \"which\" to connect extra details about a film."
+    },
+    {
+      "id": "s141-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a memorable actor in a series.",
+      "targetSentence": "I admire the actress who plays the chef because she feels natural.",
+      "wordTiles": [
+        "i",
+        "admire",
+        "the",
+        "actress",
+        "who",
+        "plays",
+        "the",
+        "chef",
+        "because",
+        "she",
+        "feels",
+        "natural",
+        "which",
+        "but"
+      ],
+      "hint": "Use \"who\" to refer to \"the actress\".",
+      "explanation": "Use \"who\" for people and \"because\" to explain your opinion."
+    },
+    {
+      "id": "s141-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to talk about a movie's music.",
+      "targetSentence": "This show has a calm soundtrack which I love, so I saved it.",
+      "wordTiles": [
+        "this",
+        "show",
+        "has",
+        "a",
+        "calm",
+        "soundtrack",
+        "which",
+        "i",
+        "love",
+        "so",
+        "i",
+        "saved",
+        "it",
+        "who",
+        "them"
+      ],
+      "hint": "Use \"which\" for \"soundtrack\" and \"it\" at the end.",
+      "explanation": "\"Which\" introduces a clause about a thing, and \"it\" refers back to \"soundtrack\"."
+    },
+    {
+      "id": "s141-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the recommendation: \"It's about a young baker ___ opens a tiny shop and wins a contest.\"",
+      "targetSentence": "It's about a young baker who opens a tiny shop and wins a contest.",
+      "options": [
+        "when",
+        "where",
+        "which",
+        "who"
+      ],
+      "correctOption": "who",
+      "explanation": "Use \"who\" when the noun before it is a person (\"a young baker\")."
+    },
+    {
+      "id": "s141-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I recommend the documentary ___ won best editing, because it is short.\"",
+      "targetSentence": "I recommend the documentary which won best editing, because it is short.",
+      "options": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+      ],
+      "correctOption": "which",
+      "explanation": "Use \"which\" (or \"that\") for a film or documentary."
+    },
+    {
+      "id": "s141-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the relative pronoun error.",
+      "flawedSentence": "She watched a comedy show who made her laugh all evening.",
+      "targetSentence": "She watched a comedy show that made her laugh all evening.",
+      "options": [
+        "She watched a comedy show where made her laugh all evening.",
+        "She watched a comedy show that made her laugh all evening.",
+        "She watched a comedy show who making her laugh all evening.",
+        "She watched a comedy show whom made her laugh all evening."
+      ],
+      "correctOption": "She watched a comedy show that made her laugh all evening.",
+      "explanation": "A comedy show is a thing, so use \"that\" or \"which\", never \"who\"."
+    },
+    {
+      "id": "s141-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the friend's movie tip.",
+      "targetSentence": "Don't read reviews before watching it because they contain big spoilers.",
+      "hint": "Listen for \"reviews\" and \"spoilers\".",
+      "explanation": "Uses \"it\" for the movie and \"because\" to warn against spoilers."
+    },
+    {
+      "id": "s141-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this enthusiastic show recommendation aloud.",
+      "targetSentence": "You should watch this series because the acting is strong and each episode flies by.",
+      "phoneticTip": "Stress \"acting\", \"strong\", and \"flies by\" warmly.",
+      "explanation": "Combining concrete praise with \"because\" and \"and\" makes recommendations convincing."
+    },
+    {
+      "id": "s141-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ini film tegang misteri yang punya alur cerita cerdas dan musik latar bagus.",
+      "prompt": "Translate into English: \"Ini film tegang misteri yang punya alur cerita cerdas dan musik latar bagus.\"",
+      "targetSentence": "This is a thriller that has a smart plot and a great soundtrack.",
+      "options": [
+        "The director who made this thriller lives in a quiet village.",
+        "I forgot to turn off the television before going to sleep.",
+        "This is a boring textbook that has no pictures at all.",
+        "This is a thriller that has a smart plot and a great soundtrack."
+      ],
+      "correctOption": "This is a thriller that has a smart plot and a great soundtrack.",
+      "explanation": "\"Yang punya\" untuk film diterjemahkan menjadi \"that has\"."
+    },
+    {
+      "id": "s141-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I love the actor who plays the kind teacher in season one.\"",
+      "targetSentence": "Saya suka aktor yang memerankan guru baik hati di musim pertama.",
+      "options": [
+        "Saya suka aktor yang memerankan guru baik hati di musim pertama.",
+        "Saya tidak suka alur cerita pada musim kedua serial itu.",
+        "Guru saya menyarankan film dokumenter tentang sejarah musik.",
+        "Jangan beri tahu bocoran cerita episode terakhir malam ini."
+      ],
+      "correctOption": "Saya suka aktor yang memerankan guru baik hati di musim pertama.",
+      "explanation": "\"Who plays\" untuk aktor diterjemahkan secara alami sebagai \"yang memerankan\"."
+    },
+    {
+      "id": "s141-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each movie and TV word with its Indonesian meaning.",
+      "targetSentence": "Matched four film and series terms.",
+      "pairs": [
+        {
+          "left": "plot",
+          "right": "alur cerita"
+        },
+        {
+          "left": "thriller",
+          "right": "film tegang misteri"
+        },
+        {
+          "left": "soundtrack",
+          "right": "musik latar film"
+        },
+        {
+          "left": "spoiler",
+          "right": "bocoran cerita"
+        }
+      ],
+      "explanation": "Everyday vocabulary for recommending shows and films."
+    },
+    {
+      "id": "s141-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this lunch-break chat about a weekend series.",
+      "targetSentence": "Yuki: Have you watched any good shows lately? Reza: Yes, I finished a cooking drama that has amazing acting and warm humor. Yuki: Oh nice, send me the title so I can start it tonight!",
+      "dialogueLines": [
+        {
+          "speaker": "Reza",
+          "text": "Yes, I finished a cooking drama that has amazing acting and warm humor."
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Oh nice, send me the title so I can start it tonight!"
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Have you watched any good shows lately?"
+        }
+      ],
+      "correctOrder": [
+        "Yuki: Have you watched any good shows lately?",
+        "Reza: Yes, I finished a cooking drama that has amazing acting and warm humor.",
+        "Yuki: Oh nice, send me the title so I can start it tonight!"
+      ],
+      "explanation": "Ask for a recommendation -> describe with \"that\" -> follow up warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s141-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 127,
+      "prompt": "[Review from Stage 127] Pick the right adjective: \"The final twist was so ___ that everyone gasped.\"",
+      "targetSentence": "The final twist was so surprising that everyone gasped.",
+      "options": [
+        "surprised",
+        "surprises",
+        "surprising",
+        "surprise"
+      ],
+      "correctOption": "surprising",
+      "explanation": "Reviews -ing adjective for describing a plot event."
+    },
+    {
+      "id": "s141-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 134,
+      "prompt": "[Review from Stage 134] Complete the tag question: \"That movie soundtrack was unforgettable, ___?\"",
+      "targetSentence": "That movie soundtrack was unforgettable, wasn't it?",
+      "options": [
+        "wasn't it",
+        "weren't it",
+        "didn't it",
+        "isn't it"
+      ],
+      "correctOption": "wasn't it",
+      "explanation": "Reviews past simple tag question \"wasn't it?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

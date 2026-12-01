@@ -1,0 +1,266 @@
+{
+  "stageId": 308,
+  "stageNumber": 308,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Connected Speech in Fast Workplace Idioms",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Natural rhythm in \"circle back\", \"touch base\"",
+  "vocabTheme": "Bandwidth, align, deep dive, unblock",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Natural rhythm in \"circle back\", \"touch base\"",
+    "grammarSummary": "Link consonants and vowels smoothly across common workplace idioms like \"circle back\", \"touch base\", and \"deep dive\", stressing the main content word so your speech flows naturally at meeting speed.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Let's circle back on the API scope right after lunch ↘.",
+      "I want to touch base with design before we ship the prototype.",
+      "Keep the rhythm smooth by linking final consonants into the next vowel sound."
+    ],
+    "indonesianNote": "Dalam rapat berbahasa Inggris yang cepat, idiom kerja seperti \"circle back\", \"touch base\", dan \"deep dive\" diucapkan menyambung tanpa jeda kaku antarkata. Tekankan kata utamanya agar ritme bicara terdengar luwes.",
+    "vocab": [
+      {
+        "word": "bandwidth",
+        "pos": "noun",
+        "ipa": "/ˈbændwɪdθ/",
+        "meaningEn": "Available time and mental capacity to take on extra work",
+        "glossId": "kapasitas waktu kerja",
+        "example": "I lack the bandwidth to lead another migration before Q3 closes."
+      },
+      {
+        "word": "circle back",
+        "pos": "verb",
+        "ipa": "/ˈsɜːrkəl bæk/",
+        "meaningEn": "Return to a topic later once more details are ready",
+        "glossId": "membahas kembali nanti",
+        "example": "Let's circle back on pricing tiers once finance shares the margin sheet."
+      },
+      {
+        "word": "touch base",
+        "pos": "verb",
+        "ipa": "/tʌtʃ beɪs/",
+        "meaningEn": "Check in briefly with someone to stay aligned on progress",
+        "glossId": "berkoordinasi singkat",
+        "example": "Let's touch base on Friday morning to confirm launch readiness."
+      },
+      {
+        "word": "deep dive",
+        "pos": "noun",
+        "ipa": "/diːp daɪv/",
+        "meaningEn": "Thorough, focused investigation into a complex technical topic",
+        "glossId": "pendalaman menyeluruh",
+        "example": "We booked a forty-minute deep dive into our caching latency spikes."
+      },
+      {
+        "word": "align",
+        "pos": "verb",
+        "ipa": "/əˈlaɪn/",
+        "meaningEn": "Bring people or teams into shared agreement on a plan",
+        "glossId": "menyelaraskan pemahaman",
+        "example": "Let's align on ownership boundaries before kicking off the sprint."
+      },
+      {
+        "word": "loop in",
+        "pos": "verb",
+        "ipa": "/luːp ɪn/",
+        "meaningEn": "Include an additional person in an ongoing thread or meeting",
+        "glossId": "melibatkan dalam diskusi",
+        "example": "Please loop in legal before we promise custom data retention terms."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s308-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this connected workplace idiom with smooth linking and falling pitch.",
+      "targetSentence": "Let's circle back right after standup once they verify the server load ↘.",
+      "phoneticTip": "Link \"circle_back\" smoothly and keep /ð/ voiced in \"they\".",
+      "explanation": "Stressing \"BACK\" and \"LOAD\" preserves crisp English sentence rhythm."
+    },
+    {
+      "id": "s308-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice linking \"touch base\" naturally in a quick coordination line.",
+      "targetSentence": "I wanted to touch base before we ship the full mobile build today ↘.",
+      "phoneticTip": "Hold /tʃ/ lightly into /b/ in \"touch base\" and keep /ɪ/ crisp in \"ship\".",
+      "explanation": "Avoid inserting an extra vowel between \"touch\" and \"base\"."
+    },
+    {
+      "id": "s308-ex03",
+      "type": "speak_phrase",
+      "prompt": "Speak this capacity boundary calmly with clear consonant articulation.",
+      "targetSentence": "I think our squad lacks bandwidth for a deep dive until next day ↘.",
+      "phoneticTip": "Articulate final /θ/ cleanly in \"bandwidth\" and initial /θ/ in \"think\".",
+      "explanation": "Clear /θ/ endings keep fast workplace idioms sharp and intelligible."
+    },
+    {
+      "id": "s308-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice linking \"loop in\" cleanly into a vowel-initial word.",
+      "targetSentence": "We should loop in our very senior architect to unblock that live issue ↗.",
+      "phoneticTip": "Link \"loop_in\" as \"loo-pin\" and vibrate /v/ in \"very\" and \"live\".",
+      "explanation": "Consonant-to-vowel linking makes phrasal verbs sound effortless."
+    },
+    {
+      "id": "s308-ex05",
+      "type": "speak_phrase",
+      "prompt": "Deliver this alignment check with balanced stress and inviting intonation.",
+      "targetSentence": "Can we align on the right roadmap before we share this deck back ↗.",
+      "phoneticTip": "Contrast /r/ in \"right\" and \"roadmap\" with /l/ in \"align\", then rise lightly at the end.",
+      "explanation": "Smooth linking across \"align_on\" keeps meeting transitions natural."
+    },
+    {
+      "id": "s308-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this connected-speech cadence reminder aloud smoothly.",
+      "targetSentence": "Natural rhythm lets fast workplace idioms sound relaxed rather than rushed ↘.",
+      "phoneticTip": "Stress \"NAT-ural\", \"RHYTHM\", and \"re-LAXED\" while reducing function words.",
+      "explanation": "Reducing unstressed words like \"rather than\" creates authentic B2+ speech flow."
+    },
+    {
+      "id": "s308-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /s/).",
+      "targetSentence": "think",
+      "options": [
+        "sink",
+        "think"
+      ],
+      "correctOption": "think",
+      "minimalPair": {
+        "targetWord": "think",
+        "contrastWord": "sink",
+        "targetIpa": "/θɪŋk/",
+        "contrastIpa": "/sɪŋk/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your teeth for voiceless /θ/ in \"think\".",
+      "explanation": "Clean /θ/ prevents \"think\" from blending into \"sink\" during fast sync calls."
+    },
+    {
+      "id": "s308-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the exact word spoken (/r/ vs /l/).",
+      "targetSentence": "road",
+      "options": [
+        "load",
+        "road"
+      ],
+      "correctOption": "road",
+      "minimalPair": {
+        "targetWord": "road",
+        "contrastWord": "load",
+        "targetIpa": "/roʊd/",
+        "contrastIpa": "/loʊd/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Bunch your tongue back without touching the roof of your mouth for /r/ in \"road\".",
+      "explanation": "Clear /r/ vs /l/ keeps \"roadmap\" distinct from \"load test\"."
+    },
+    {
+      "id": "s308-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact connected workplace phrase.",
+      "targetSentence": "Let's touch base right after the deep dive so we stay aligned on bandwidth.",
+      "hint": "Listen for \"touch base\", \"deep dive\", and \"bandwidth\".",
+      "explanation": "Combines three everyday tech-team idioms in natural connected rhythm."
+    },
+    {
+      "id": "s308-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact follow-up commitment.",
+      "targetSentence": "I will circle back before three o'clock once legal shares the safe wording.",
+      "hint": "Listen for \"circle back\", \"three o'clock\", and \"safe wording\".",
+      "explanation": "Clear time commitments make \"circle back\" genuinely reliable."
+    },
+    {
+      "id": "s308-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this quick hallway alignment chat into natural order.",
+      "targetSentence": "PM: Do you have bandwidth for a quick deep dive on the search bug this afternoon? Engineer: I am packed until three, so let's touch base right after standup tomorrow. PM: Sounds good—I will loop in QA and circle back with the reproduction logs.",
+      "dialogueLines": [
+        {
+          "speaker": "PM",
+          "text": "Sounds good—I will loop in QA and circle back with the reproduction logs."
+        },
+        {
+          "speaker": "PM",
+          "text": "Do you have bandwidth for a quick deep dive on the search bug this afternoon?"
+        },
+        {
+          "speaker": "Engineer",
+          "text": "I am packed until three, so let's touch base right after standup tomorrow."
+        }
+      ],
+      "correctOrder": [
+        "PM: Do you have bandwidth for a quick deep dive on the search bug this afternoon?",
+        "Engineer: I am packed until three, so let's touch base right after standup tomorrow.",
+        "PM: Sounds good—I will loop in QA and circle back with the reproduction logs."
+      ],
+      "explanation": "Ask about bandwidth -> propose an alternate slot -> confirm next steps and who to loop in."
+    },
+    {
+      "id": "s308-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this fast standup unblocking exchange naturally.",
+      "targetSentence": "Lead: What do we need to unblock the partner onboarding script today? Dev: We need security to align on token expiry before we ship to staging. Lead: Let's touch base with them now and circle back in the channel by noon.",
+      "dialogueLines": [
+        {
+          "speaker": "Lead",
+          "text": "Let's touch base with them now and circle back in the channel by noon."
+        },
+        {
+          "speaker": "Dev",
+          "text": "We need security to align on token expiry before we ship to staging."
+        },
+        {
+          "speaker": "Lead",
+          "text": "What do we need to unblock the partner onboarding script today?"
+        }
+      ],
+      "correctOrder": [
+        "Lead: What do we need to unblock the partner onboarding script today?",
+        "Dev: We need security to align on token expiry before we ship to staging.",
+        "Lead: Let's touch base with them now and circle back in the channel by noon."
+      ],
+      "explanation": "Surface the blocker -> identify the needed alignment -> commit to a timed follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s308-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 303,
+      "prompt": "[Review from Stage 303] Choose the right pronunciation match: \"Software 'suite' sounds identical to the English word ___.\"",
+      "targetSentence": "Software 'suite' sounds identical to the English word sweet.",
+      "options": [
+        "suit",
+        "site",
+        "sweet",
+        "sweat"
+      ],
+      "correctOption": "sweet",
+      "explanation": "Reviews Stage 303 commonly confused business word pronunciation."
+    },
+    {
+      "id": "s308-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 307,
+      "prompt": "[Review from Stage 307] Complete the recognition term: \"Give a public ___ when a teammate unblocks a tricky launch.\"",
+      "targetSentence": "Give a public shoutout when a teammate unblocks a tricky launch.",
+      "options": [
+        "workaround",
+        "shoutout",
+        "deprecation",
+        "tangent"
+      ],
+      "correctOption": "shoutout",
+      "explanation": "Reviews Stage 307 meaningful workplace praise vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

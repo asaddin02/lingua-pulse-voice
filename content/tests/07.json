@@ -1,0 +1,522 @@
+{
+  "testId": 7,
+  "code": "IELTS-SPK-FULL",
+  "title": "IELTS-Style Speaking Practice (Parts 1, 2 & 3)",
+  "category": "IELTS-Style Practice",
+  "scoringScale": "Estimated Band Range 4.0-9.0 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t7-list-1",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 1",
+      "prompt": "Why does the candidate prefer visiting the botanical garden on weekday mornings?",
+      "scriptOrPassage": "Examiner: Do you often spend time in parks or green spaces? Candidate: Quite regularly, actually. I live ten minutes from the municipal botanical garden, and I try to slip in around seven on weekday mornings before the tour buses arrive. The glasshouse is nearly silent then, so I can clear my head before answering emails.",
+      "options": [
+        "The garden closes its glasshouse to the public on weekends",
+        "It is quiet before tour buses arrive, helping them unwind before work",
+        "They meet a local running club outside the glasshouse at seven",
+        "Admission tickets are discounted on weekday mornings"
+      ],
+      "correctOption": "It is quiet before tour buses arrive, helping them unwind before work",
+      "explanation": "The candidate says the glasshouse is nearly silent before tour buses arrive, letting them clear their head before answering emails."
+    },
+    {
+      "id": "t7-list-2",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 2",
+      "prompt": "How has the candidate's attitude toward cooking changed over the past few years?",
+      "scriptOrPassage": "Examiner: Did you learn to cook when you were growing up? Candidate: Not really—my grandmother guarded the kitchen like her personal workshop. It wasn't until I moved abroad for university and got tired of instant noodles that I started experimenting with spice pastes. Now I genuinely look forward to simmering a pot of soup on Sundays.",
+      "options": [
+        "They shifted from barely cooking at home to enjoying weekend meal preparation",
+        "They went from cooking daily with their grandmother to eating mostly takeout",
+        "They enrolled in a professional culinary institute while studying abroad",
+        "They still dislike cooking and rely primarily on instant noodles"
+      ],
+      "correctOption": "They shifted from barely cooking at home to enjoying weekend meal preparation",
+      "explanation": "They did not cook growing up, started experimenting at university, and now genuinely look forward to making soup on Sundays."
+    },
+    {
+      "id": "t7-list-3",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 3",
+      "prompt": "What reservation does the candidate express about replacing print textbooks with tablets in primary schools?",
+      "scriptOrPassage": "Examiner: Should elementary schools replace all paper textbooks with digital tablets? Candidate: I can see the appeal—lighter backpacks and instant dictionary lookups are hard to argue with. That said, younger pupils get distracted easily when notifications pop up, and I worry they lose the tactile habit of annotating margins by hand.",
+      "options": [
+        "Tablets are too heavy for elementary students to carry home",
+        "Digital books rarely include built-in dictionary lookups",
+        "Paper textbooks are always cheaper to update than digital files",
+        "Notifications distract young learners and reduce hands-on margin annotation"
+      ],
+      "correctOption": "Notifications distract young learners and reduce hands-on margin annotation",
+      "explanation": "While acknowledging lighter backpacks and dictionaries, the candidate raises concerns about notifications and losing tactile margin annotation."
+    },
+    {
+      "id": "t7-list-4",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 4",
+      "prompt": "What made the bicycle repair workshop memorable for the candidate?",
+      "scriptOrPassage": "Examiner: Tell me about a practical skill you picked up recently. Candidate: Last autumn I joined a community bike-co-op session to learn how to true a wobbly wheel. What struck me most wasn't just saving money at the shop—it was how patient the volunteer mechanics were when I accidentally loosened the wrong spokes twice.",
+      "options": [
+        "Finishing the repair faster than everyone else in the class",
+        "The free replacement bicycle given to every participant",
+        "The patience of the volunteer mechanics despite the candidate's mistakes",
+        "Learning how to weld aluminum bicycle frames from scratch"
+      ],
+      "correctOption": "The patience of the volunteer mechanics despite the candidate's mistakes",
+      "explanation": "The candidate specifically notes that what struck them most was the volunteers' patience after they loosened the wrong spokes twice."
+    },
+    {
+      "id": "t7-list-5",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 5",
+      "prompt": "Why does the candidate think architectural heritage matters in fast-growing cities?",
+      "scriptOrPassage": "Examiner: Is it worth spending public funds to preserve old buildings when cities need new housing? Candidate: It's a delicate trade-off, certainly. You can't freeze an entire downtown in amber when rents are climbing, yet tearing down every historic shophouse erases the visual continuity that gives a neighborhood its sense of identity.",
+      "options": [
+        "Historic districts should never allow any new residential construction",
+        "Old shophouses always provide more housing units than modern towers",
+        "Tourists refuse to visit cities that have modern transit hubs",
+        "Preserving select historic structures maintains visual continuity and neighborhood identity"
+      ],
+      "correctOption": "Preserving select historic structures maintains visual continuity and neighborhood identity",
+      "explanation": "The candidate argues for balance, noting that demolishing all historic shophouses erases visual continuity and neighborhood identity."
+    },
+    {
+      "id": "t7-list-6",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 6",
+      "prompt": "What factor most influences the candidate when choosing a podcast?",
+      "scriptOrPassage": "Examiner: What kind of audio content do you usually listen to while commuting? Candidate: I'm fairly picky about production pacing. Even if the topic is fascinating—say, economic history—I'll switch off if the hosts ramble for twenty minutes of inside jokes before getting to the research. Tight editing and clear sound quality keep me subscribed.",
+      "options": [
+        "Tight editing, focused pacing, and crisp audio quality",
+        "Episodes that run longer than two hours per installment",
+        "Lengthy casual banter and inside jokes between co-hosts",
+        "Celebrity guest interviews regardless of the subject matter"
+      ],
+      "correctOption": "Tight editing, focused pacing, and crisp audio quality",
+      "explanation": "The candidate dislikes rambling inside jokes and stays subscribed for tight editing and clear sound quality."
+    },
+    {
+      "id": "t7-list-7",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 7",
+      "prompt": "According to the candidate, why do some adults hesitate to try team sports?",
+      "scriptOrPassage": "Examiner: Why do you think fewer adults join recreational team sports compared with teenagers? Candidate: Beyond sheer time constraints, I suspect embarrassment plays a bigger role than people admit. In school everyone is a beginner together, whereas in your thirties it feels intimidating to show up to a futsal pitch where half the group has played for a decade.",
+      "options": [
+        "Recreational leagues require expensive international travel",
+        "Municipal sports fields are strictly reserved for school teams",
+        "Self-consciousness about joining experienced players as a beginner",
+        "Adults generally dislike watching competitive sports on television"
+      ],
+      "correctOption": "Self-consciousness about joining experienced players as a beginner",
+      "explanation": "Besides time limits, the candidate highlights embarrassment and feeling intimidated joining experienced players in one's thirties."
+    },
+    {
+      "id": "t7-list-8",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 8",
+      "prompt": "What benefit of handwritten thank-you notes does the candidate emphasize?",
+      "scriptOrPassage": "Examiner: Do you still send physical letters or cards? Candidate: Only for milestones—weddings, graduations, or when a mentor writes me a reference. Because a text message takes five seconds to tap out, receiving a card in someone's actual handwriting signals deliberate effort that people tend to keep on their shelf for years.",
+      "options": [
+        "Physical cards arrive faster than digital messaging apps",
+        "Handwritten notes convey deliberate effort and become lasting keepsakes",
+        "Postal stamps are less expensive than mobile data plans",
+        "Mentors require paper letters before agreeing to write references"
+      ],
+      "correctOption": "Handwritten notes convey deliberate effort and become lasting keepsakes",
+      "explanation": "The candidate contrasts five-second texts with handwritten cards that signal deliberate effort and are kept for years."
+    },
+    {
+      "id": "t7-list-9",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 9",
+      "prompt": "How does the candidate view the impact of short-form video on attention spans?",
+      "scriptOrPassage": "Examiner: Has social media changed how people consume news and documentaries? Candidate: Dramatically. I catch myself reaching for my phone during a slow scene in a film, which never happened ten years ago. Short clips aren't inherently harmful—some science explainers are brilliant—but endless auto-play feeds definitely condition us to expect instant payoff.",
+      "options": [
+        "Auto-play feeds condition viewers to expect instant payoff even during films",
+        "Documentaries have completely disappeared from streaming platforms",
+        "Older viewers are immune to checking their phones during movies",
+        "Short-form clips have no educational value whatsoever"
+      ],
+      "correctOption": "Auto-play feeds condition viewers to expect instant payoff even during films",
+      "explanation": "While praising good science explainers, the candidate notes that auto-play feeds condition viewers to expect instant payoff."
+    },
+    {
+      "id": "t7-list-10",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 10",
+      "prompt": "Why did the candidate decide to study acoustic guitar rather than piano?",
+      "scriptOrPassage": "Examiner: Have you ever tried learning a musical instrument? Candidate: Yes, I picked up acoustic guitar about two years ago. I actually love the sound of piano more, to be honest, but living in a compact third-floor flat meant an upright piano was out of the question—and I wanted something I could pack into a gig bag for beach trips.",
+      "options": [
+        "They disliked the tone and volume of acoustic pianos",
+        "Their apartment building banned all musical instruments except guitars",
+        "Limited apartment space and a desire for portability favored the guitar",
+        "Guitar lessons were offered for free at their workplace"
+      ],
+      "correctOption": "Limited apartment space and a desire for portability favored the guitar",
+      "explanation": "A compact third-floor flat ruled out an upright piano, and the candidate wanted a portable instrument for beach trips."
+    },
+    {
+      "id": "t7-list-11",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 11",
+      "prompt": "What distinction does the candidate draw between tourists and long-term travelers?",
+      "scriptOrPassage": "Examiner: Do you think international travel always broadens a person's worldview? Candidate: Not automatically. If someone stays in an all-inclusive resort and ticks off five landmarks in forty-eight hours, they mostly bring back photos. Genuine perspective shifts usually happen when you stay long enough to shop at a neighborhood market and fumble through local etiquette.",
+      "options": [
+        "Only travelers who speak three foreign languages gain new perspectives",
+        "Visiting five landmarks in two days is the best way to understand etiquette",
+        "All-inclusive resorts are more educational than neighborhood markets",
+        "Brief resort visits yield photos, whereas slower everyday immersion shifts perspectives"
+      ],
+      "correctOption": "Brief resort visits yield photos, whereas slower everyday immersion shifts perspectives",
+      "explanation": "The candidate contrasts rushed landmark-ticking with staying long enough to engage in everyday local routines."
+    },
+    {
+      "id": "t7-list-12",
+      "section": "listening",
+      "partLabel": "Examiner–Candidate Exchange 12",
+      "prompt": "What does the candidate suggest governments should prioritize to encourage public transit use?",
+      "scriptOrPassage": "Examiner: How could cities persuade more drivers to leave their cars at home? Candidate: Lowering fares helps at the margins, sure, but reliability is the real deal-breaker. If commuters know a bus arrives every six minutes like clockwork and has a dedicated lane during rush hour, most people will gladly skip the stress of finding downtown parking.",
+      "options": [
+        "Eliminating bus fares while cutting evening service in half",
+        "Focusing primarily on frequent, punctual service with dedicated rush-hour lanes",
+        "Doubling the number of downtown parking garages",
+        "Offering free luxury coffee on commuter buses"
+      ],
+      "correctOption": "Focusing primarily on frequent, punctual service with dedicated rush-hour lanes",
+      "explanation": "The candidate identifies reliability—six-minute headways and dedicated rush-hour lanes—as the real deal-breaker over fare cuts alone."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t7-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 1",
+      "prompt": "Which Band 8+ discourse marker best introduces a balanced concession in IELTS Speaking Part 3? \"Remote work cuts commuting stress; ___, it can blur the boundary between office hours and personal rest.\"",
+      "options": [
+        "for that reason",
+        "that being said",
+        "by the same token",
+        "in other words"
+      ],
+      "correctOption": "that being said",
+      "explanation": "\"That being said\" smoothly acknowledges the previous advantage before introducing a contrasting drawback in natural spoken English."
+    },
+    {
+      "id": "t7-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 2",
+      "prompt": "Select the most natural spoken hedging phrase to avoid overgeneralizing in Part 3: \"___, younger consumers tend to prioritize experiences over luxury possessions.\"",
+      "options": [
+        "By and large",
+        "In total certainty",
+        "Without a single exception",
+        "At every single second"
+      ],
+      "correctOption": "By and large",
+      "explanation": "\"By and large\" means \"generally\" or \"on the whole,\" demonstrating nuanced hedging valued at Band 8+."
+    },
+    {
+      "id": "t7-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 3",
+      "prompt": "Choose the accurate idiomatic phrase for describing a subtle but important difference: \"There is a ___ between healthy ambition and relentless perfectionism.\"",
+      "options": [
+        "thin rope",
+        "slim bridge",
+        "fine line",
+        "narrow wall"
+      ],
+      "correctOption": "fine line",
+      "explanation": "\"A fine line between X and Y\" is a natural idiomatic collocation for two closely adjacent concepts."
+    },
+    {
+      "id": "t7-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 4",
+      "prompt": "Which phrase naturally buys a moment of thinking time without sounding hesitant or repetitive in Part 3?",
+      "options": [
+        "I have never thought of this so I cannot say.",
+        "Wait a second, let me think about my vocabulary list.",
+        "Uh, I don't know, maybe yes.",
+        "That's an intriguing question—I suppose it hinges on how well-funded local schools are."
+      ],
+      "correctOption": "That's an intriguing question—I suppose it hinges on how well-funded local schools are.",
+      "explanation": "Acknowledging the question and immediately framing a conditional angle (\"it hinges on...\") maintains fluency and coherence."
+    },
+    {
+      "id": "t7-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 5",
+      "prompt": "Select the strongest lexical upgrade for \"very crowded and noisy\" when describing a night market in Part 2:",
+      "options": [
+        "bustling and vibrant",
+        "heavy and loudy",
+        "stuffed and ringing",
+        "crowdy and full"
+      ],
+      "correctOption": "bustling and vibrant",
+      "explanation": "\"Bustling and vibrant\" conveys lively energy with natural, precise Band 8+ descriptive collocation."
+    },
+    {
+      "id": "t7-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 6",
+      "prompt": "Choose the phrase that accurately reformulates a point for clarity in spoken discourse: \"Cities need denser housing—___, neighborhoods where daily errands are within walking distance.\"",
+      "options": [
+        "on the contrary",
+        "nevertheless",
+        "to put it another way",
+        "all the same"
+      ],
+      "correctOption": "to put it another way",
+      "explanation": "\"To put it another way\" signals a clean paraphrase or elaboration of the preceding idea."
+    },
+    {
+      "id": "t7-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 7",
+      "prompt": "Select the correct complex structure for expressing past regret or reflection in Part 2: \"Looking back, I wish I ___ more photographs during that summer internship.\"",
+      "options": [
+        "have taken",
+        "would take",
+        "took",
+        "had taken"
+      ],
+      "correctOption": "had taken",
+      "explanation": "\"Wish + past perfect (had taken)\" accurately expresses regret about a past event."
+    },
+    {
+      "id": "t7-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 8",
+      "prompt": "Which collocation best completes this Part 3 argument? \"Public libraries play a ___ role in bridging the digital divide for older residents.\"",
+      "options": [
+        "pointed",
+        "pivotal",
+        "partialled",
+        "packed"
+      ],
+      "correctOption": "pivotal",
+      "explanation": "\"Play a pivotal role\" is a high-band collocation meaning to serve a central, decisive function."
+    },
+    {
+      "id": "t7-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 9",
+      "prompt": "Choose the natural spoken expression meaning \"in the long run\": \"Buying cheap shoes saves money today, but ___ you end up replacing them every few months.\"",
+      "options": [
+        "inside the long track",
+        "under the long wire",
+        "over the long haul",
+        "along the tall road"
+      ],
+      "correctOption": "over the long haul",
+      "explanation": "\"Over the long haul\" is an idiomatic spoken expression meaning over an extended period of time."
+    },
+    {
+      "id": "t7-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Band 8+ Discourse & Lexis 10",
+      "prompt": "Identify the sentence that uses a cleft structure naturally to emphasize a reason in IELTS Speaking:",
+      "options": [
+        "It was drew me to marine photography the lighting.",
+        "What drew me to marine photography were because of the lighting.",
+        "That what drew me to marine photography it was the lighting.",
+        "What drew me to marine photography was the sheer unpredictability of the lighting."
+      ],
+      "correctOption": "What drew me to marine photography was the sheer unpredictability of the lighting.",
+      "explanation": "A wh-cleft (\"What drew me to X was Y\") highlights key information cleanly and demonstrates grammatical range."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t7-spk-p1-1",
+      "partLabel": "IELTS Part 1 — Daily Routines",
+      "prompt": "Are you more productive early in the morning or late at night, and how do you structure your busiest hours?",
+      "prepSeconds": 5,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t7-spk-p1-2",
+      "partLabel": "IELTS Part 1 — Neighborhood Spaces",
+      "prompt": "What is one public place in your neighborhood—such as a cafe, library, or park—that you visit regularly, and what do you like about it?",
+      "prepSeconds": 5,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t7-spk-p1-3",
+      "partLabel": "IELTS Part 1 — Keeping in Touch",
+      "prompt": "Do you prefer staying in touch with close friends through voice calls or text messages, and has that changed over time?",
+      "prepSeconds": 5,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t7-spk-p1-4",
+      "partLabel": "IELTS Part 1 — Learning New Things",
+      "prompt": "When you want to learn a practical skill outside of work or school, do you prefer watching tutorials or asking someone to show you in person?",
+      "prepSeconds": 5,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t7-spk-p2-1",
+      "partLabel": "IELTS Part 2 Cue Card #1",
+      "prompt": "Describe a book, article, or documentary that changed how you view a familiar topic.",
+      "bulletPoints": [
+        "What the title or subject was",
+        "When and why you came across it",
+        "What surprising idea or perspective it presented",
+        "How it influenced your thinking or habits afterward"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-2",
+      "partLabel": "IELTS Part 2 Cue Card #2",
+      "prompt": "Describe a time when you had to solve an unexpected problem during a trip or outing.",
+      "bulletPoints": [
+        "Where you were going and who was with you",
+        "What went wrong unexpectedly",
+        "How you handled the situation step by step",
+        "What you learned from the experience"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-3",
+      "partLabel": "IELTS Part 2 Cue Card #3",
+      "prompt": "Describe an older person whose lifestyle or outlook you genuinely admire.",
+      "bulletPoints": [
+        "Who this person is and how you know them",
+        "What their daily habits or interests are like",
+        "One memorable conversation or moment you shared",
+        "Why their outlook inspires you"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-4",
+      "partLabel": "IELTS Part 2 Cue Card #4",
+      "prompt": "Describe a handmade object or gift you received or created for someone else.",
+      "bulletPoints": [
+        "What the object was and what materials were used",
+        "Who made it or who received it",
+        "What the occasion was",
+        "Why it meant more than a store-bought item"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-5",
+      "partLabel": "IELTS Part 2 Cue Card #5",
+      "prompt": "Describe a local festival, market, or community event that reflects your city's character.",
+      "bulletPoints": [
+        "Where and when this event takes place",
+        "What sights, sounds, and foods stand out",
+        "Who typically attends it",
+        "Why you would recommend it to a first-time visitor"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-6",
+      "partLabel": "IELTS Part 2 Cue Card #6",
+      "prompt": "Describe a difficult project or assignment you completed as part of a team.",
+      "bulletPoints": [
+        "What the project aimed to achieve",
+        "What your specific role was",
+        "What disagreement or obstacle the team faced",
+        "How you felt once the work was finished"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-7",
+      "partLabel": "IELTS Part 2 Cue Card #7",
+      "prompt": "Describe a quiet place you like to go when you need to concentrate or recharge.",
+      "bulletPoints": [
+        "Where this place is located",
+        "How you first discovered it",
+        "What you usually do while you are there",
+        "Why it helps you focus better than other places"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-8",
+      "partLabel": "IELTS Part 2 Cue Card #8",
+      "prompt": "Describe a piece of advice you received that turned out to be more useful than you initially expected.",
+      "bulletPoints": [
+        "Who gave you the advice",
+        "What situation you were facing at the time",
+        "Why you were hesitant to follow it at first",
+        "How following it paid off later on"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-9",
+      "partLabel": "IELTS Part 2 Cue Card #9",
+      "prompt": "Describe a small local business—such as a bakery, bookshop, or repair stall—that you enjoy supporting.",
+      "bulletPoints": [
+        "What goods or services it offers",
+        "How long you have been going there",
+        "What sets its service apart from large chains",
+        "Why businesses like this matter to a neighborhood"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p2-10",
+      "partLabel": "IELTS Part 2 Cue Card #10",
+      "prompt": "Describe a skill or hobby you would like to dedicate serious time to in the next five years.",
+      "bulletPoints": [
+        "What the skill or hobby is",
+        "What first sparked your interest in it",
+        "What challenges you expect as a beginner",
+        "How mastering it would enrich your life"
+      ],
+      "prepSeconds": 60,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t7-spk-p3-1",
+      "partLabel": "IELTS Part 3 — Urban Design & Community",
+      "prompt": "How does the physical design of a city—such as sidewalks, plazas, and transit hubs—shape how much residents trust and interact with their neighbors?",
+      "prepSeconds": 10,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t7-spk-p3-2",
+      "partLabel": "IELTS Part 3 — Technology & Craftsmanship",
+      "prompt": "As automation and AI handle more routine production, do you think people will place a higher or lower value on human craftsmanship? Why?",
+      "prepSeconds": 10,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t7-spk-p3-3",
+      "partLabel": "IELTS Part 3 — Education & Lifelong Learning",
+      "prompt": "Should universities focus primarily on preparing graduates for specific careers, or on teaching broad analytical skills that outlast changing job markets?",
+      "prepSeconds": 10,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t7-spk-p3-4",
+      "partLabel": "IELTS Part 3 — Media & Public Attention",
+      "prompt": "To what extent do short-form news clips help citizens stay informed, and when might they oversimplify complex public issues?",
+      "prepSeconds": 10,
+      "speakSeconds": 75
+    }
+  ],
+  "writingPrompts": []
+}

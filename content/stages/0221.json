@@ -1,0 +1,321 @@
+{
+  "stageId": 221,
+  "stageNumber": 221,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Health, Sleep & Mental Energy",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Too + adj + to / adj + enough + to",
+  "vocabTheme": "Burnout, deep work, caffeine, rest",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Too + adj + to / adj + enough + to",
+    "grammarSummary": "Use \"too + adjective + to + verb\" to express an excessive limit that blocks an action, and \"adjective + enough + to + verb\" to express sufficient energy or readiness.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "After twelve straight hours online, I was too exhausted to focus on deep work.",
+      "If you rest before midnight, you would feel alert enough to skip afternoon caffeine.",
+      "I used to stay up too late to recover properly before Monday."
+    ],
+    "indonesianNote": "Perhatikan urutan kata: \"too\" selalu mendahului kata sifat (too tired to read), sedangkan \"enough\" selalu diletakkan SETELAH kata sifat (rested enough to concentrate), bukan \"enough rested\".",
+    "vocab": [
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Deep physical and mental exhaustion caused by prolonged stress",
+        "glossId": "kelelahan kronis",
+        "example": "Taking real weekends off prevents mid-year burnout."
+      },
+      {
+        "word": "deep work",
+        "pos": "noun",
+        "ipa": "/diːp wɜːrk/",
+        "meaningEn": "Distraction-free concentration on mentally demanding tasks",
+        "glossId": "kerja mendalam",
+        "example": "She reserves ninety morning minutes solely for deep work."
+      },
+      {
+        "word": "caffeine",
+        "pos": "noun",
+        "ipa": "/kæˈfiːn/",
+        "meaningEn": "A natural stimulant found in coffee, tea, and energy drinks",
+        "glossId": "kafein",
+        "example": "Cutting caffeine after two p.m. improved his sleep depth."
+      },
+      {
+        "word": "rest",
+        "pos": "noun",
+        "ipa": "/rɛst/",
+        "meaningEn": "Quiet recovery time that restores physical and mental energy",
+        "glossId": "istirahat",
+        "example": "Short walks give your eyes genuine rest between meetings."
+      },
+      {
+        "word": "alert",
+        "pos": "adjective",
+        "ipa": "/əˈlɜːrt/",
+        "meaningEn": "Awake, sharp, and able to notice details quickly",
+        "glossId": "segar dan fokus",
+        "example": "Eight hours of sleep kept him alert throughout the seminar."
+      },
+      {
+        "word": "sluggish",
+        "pos": "adjective",
+        "ipa": "/ˈslʌɡɪʃ/",
+        "meaningEn": "Moving or thinking slowly because of low energy",
+        "glossId": "lesu",
+        "example": "Heavy lunches often make afternoon study sessions feel sluggish."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s221-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to show an energy limit using \"too + adjective + to\".",
+      "targetSentence": "If I skip rest, I feel too sluggish to do deep work.",
+      "wordTiles": [
+        "if",
+        "i",
+        "skip",
+        "rest",
+        "i",
+        "feel",
+        "too",
+        "sluggish",
+        "to",
+        "do",
+        "deep",
+        "work",
+        "enough",
+        "doing"
+      ],
+      "hint": "Place \"too\" before \"sluggish\", followed by \"to do\".",
+      "explanation": "\"Too sluggish to do\" expresses that low energy prevents deep work."
+    },
+    {
+      "id": "s221-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence using \"adjective + enough + to\".",
+      "targetSentence": "If you slept eight hours, you would feel alert enough to write.",
+      "wordTiles": [
+        "if",
+        "you",
+        "slept",
+        "eight",
+        "hours",
+        "you",
+        "would",
+        "feel",
+        "alert",
+        "enough",
+        "to",
+        "write",
+        "too",
+        "writing"
+      ],
+      "hint": "Put \"enough\" right after the adjective \"alert\".",
+      "explanation": "\"Enough\" always follows adjectives: \"alert enough to write\"."
+    },
+    {
+      "id": "s221-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to reflect on an old caffeine habit.",
+      "targetSentence": "I used to drink caffeine too late to sleep soundly.",
+      "wordTiles": [
+        "i",
+        "used",
+        "to",
+        "drink",
+        "caffeine",
+        "too",
+        "late",
+        "to",
+        "sleep",
+        "soundly",
+        "enough",
+        "sleeping"
+      ],
+      "hint": "Use \"used to drink\" followed by \"too late to sleep\".",
+      "explanation": "Combines a past habit with \"too + adverb + to + verb\"."
+    },
+    {
+      "id": "s221-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the wellness tip: \"If your mind feels ___ to solve the bug, take a ten-minute walk.\"",
+      "targetSentence": "If your mind feels too foggy to solve the bug, take a ten-minute walk.",
+      "options": [
+        "enough foggy",
+        "too foggy",
+        "foggy too",
+        "too fog"
+      ],
+      "correctOption": "too foggy",
+      "explanation": "\"Too\" goes directly before the adjective \"foggy\"."
+    },
+    {
+      "id": "s221-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the correct word order: \"After a quiet weekend, she felt ___ to lead the workshop.\"",
+      "targetSentence": "After a quiet weekend, she felt calm enough to lead the workshop.",
+      "options": [
+        "too calm",
+        "enough calm",
+        "calmly enough",
+        "calm enough"
+      ],
+      "correctOption": "calm enough",
+      "explanation": "Place \"enough\" after the adjective \"calm\", not before it."
+    },
+    {
+      "id": "s221-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the placement of \"enough\".",
+      "flawedSentence": "If we finish early, we would be enough rested to avoid burnout.",
+      "targetSentence": "If we finish early, we would be rested enough to avoid burnout.",
+      "options": [
+        "If we finish early, we would be rested enough to avoid burnout.",
+        "If we finish early, we would be rested enough avoiding burnout.",
+        "If we finish early, we would be too rested to avoid burnout.",
+        "If we finish early, we would be enough rested to avoid burnout."
+      ],
+      "correctOption": "If we finish early, we would be rested enough to avoid burnout.",
+      "explanation": "\"Enough\" comes after adjectives (\"rested enough\") and precedes \"to + base verb\"."
+    },
+    {
+      "id": "s221-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the doctor's sleep advice.",
+      "targetSentence": "Could you tell me if afternoon caffeine makes you too wired to rest?",
+      "hint": "Listen for \"afternoon caffeine\" and \"too wired to rest\".",
+      "explanation": "Uses \"too + adjective + to\" inside a polite health question."
+    },
+    {
+      "id": "s221-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this healthy-routine sentence aloud with natural stress.",
+      "targetSentence": "I would rather stop early than grow too burned out to enjoy weekends.",
+      "phoneticTip": "Stress \"stop early\" and \"burned out\" clearly.",
+      "explanation": "Expresses a clear boundary against chronic overwork."
+    },
+    {
+      "id": "s221-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika saya kurang istirahat, saya terlalu lesu untuk menyelesaikan kerja mendalam.",
+      "prompt": "Translate into English: \"Jika saya kurang istirahat, saya terlalu lesu untuk menyelesaikan kerja mendalam.\"",
+      "targetSentence": "If I lack rest, I am too sluggish to finish deep work.",
+      "options": [
+        "Because I drank caffeine, I am sluggish enough to rest.",
+        "Unless I skip rest, I feel too tired to wake up.",
+        "If I sleep well, I am too alert to start deep work.",
+        "If I lack rest, I am too sluggish to finish deep work."
+      ],
+      "correctOption": "If I lack rest, I am too sluggish to finish deep work.",
+      "explanation": "\"Terlalu lesu untuk menyelesaikan\" maps cleanly to \"too sluggish to finish\"."
+    },
+    {
+      "id": "s221-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"A short afternoon nap left her alert enough to review the entire report.\"",
+      "targetSentence": "Tidur siang singkat membuatnya cukup segar dan fokus untuk meninjau seluruh laporan.",
+      "options": [
+        "Terlalu banyak kafein membuatnya tidak bisa tidur sepanjang minggu.",
+        "Dia mengalami kelelahan kronis karena melewatkan makan siang.",
+        "Tidur siang singkat membuatnya cukup segar dan fokus untuk meninjau seluruh laporan.",
+        "Tidur siang panjang membuatnya terlalu lesu untuk membuka laporan."
+      ],
+      "correctOption": "Tidur siang singkat membuatnya cukup segar dan fokus untuk meninjau seluruh laporan.",
+      "explanation": "\"Alert enough to review\" diterjemahkan secara tepat menjadi \"cukup segar dan fokus untuk meninjau\"."
+    },
+    {
+      "id": "s221-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each mental-energy term with its Indonesian meaning.",
+      "targetSentence": "Matched four sleep and mental-energy terms.",
+      "pairs": [
+        {
+          "left": "burnout",
+          "right": "kelelahan kronis"
+        },
+        {
+          "left": "deep work",
+          "right": "kerja mendalam"
+        },
+        {
+          "left": "alert",
+          "right": "segar dan fokus"
+        },
+        {
+          "left": "sluggish",
+          "right": "lesu"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing sustainable energy and rest."
+    },
+    {
+      "id": "s221-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this conversation about afternoon energy into natural order.",
+      "targetSentence": "Omar: Are you grabbing another espresso before the three o'clock call? Putri: No, if I drink caffeine now, I will be too restless to sleep tonight. Omar: Smart move—a brisk walk should keep you alert enough to finish.",
+      "dialogueLines": [
+        {
+          "speaker": "Omar",
+          "text": "Smart move—a brisk walk should keep you alert enough to finish."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Are you grabbing another espresso before the three o'clock call?"
+        },
+        {
+          "speaker": "Putri",
+          "text": "No, if I drink caffeine now, I will be too restless to sleep tonight."
+        }
+      ],
+      "correctOrder": [
+        "Omar: Are you grabbing another espresso before the three o'clock call?",
+        "Putri: No, if I drink caffeine now, I will be too restless to sleep tonight.",
+        "Omar: Smart move—a brisk walk should keep you alert enough to finish."
+      ],
+      "explanation": "Offer -> decline with \"too... to\" -> supportive suggestion with \"... enough to\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s221-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 120,
+      "prompt": "[Review from Stage 120] Complete the clinic advice: \"You ___ drink plenty of water while recovering from a fever.\"",
+      "targetSentence": "You should drink plenty of water while recovering from a fever.",
+      "options": [
+        "did",
+        "should",
+        "are",
+        "would to"
+      ],
+      "correctOption": "should",
+      "explanation": "Reviews Stage 120 health advice modal \"should + base verb\"."
+    },
+    {
+      "id": "s221-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 216,
+      "prompt": "[Review from Stage 216] Complete the sleep habit: \"I stopped ___ work emails in bed last month.\"",
+      "targetSentence": "I stopped reading work emails in bed last month.",
+      "options": [
+        "read",
+        "to read",
+        "reads",
+        "reading"
+      ],
+      "correctOption": "reading",
+      "explanation": "Reviews Stage 216 \"stop + gerund\" for ending an unhealthy habit."
+    }
+  ],
+  "contentStatus": "authored"
+}

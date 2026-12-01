@@ -1,0 +1,314 @@
+{
+  "stageId": 97,
+  "stageNumber": 97,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Picking the Best Deal Online",
+  "focusTag": "comparatives_superlatives",
+  "grammarFocus": "Superlative adjectives (the -est / most)",
+  "vocabTheme": "Reviews, shipping, ratings, specs",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Superlative adjectives (the -est / most)",
+    "grammarSummary": "Use \"the + adj-est\" for short adjectives (the cheapest, the fastest) and \"the most + adjective\" for longer adjectives (the most reliable, the most popular) when picking one top option out of three or more. Remember irregulars: the best, the worst.",
+    "grammarFormula": "adj-er / more + adj + than | the + adj-est / the most + adj",
+    "grammarExamples": [
+      "This seller offers the fastest shipping in the whole marketplace.",
+      "That backpack has the highest customer rating and the best reviews.",
+      "It is the most reliable portable SSD for under eighty dollars."
+    ],
+    "indonesianNote": "Selalu sertakan kata \"the\" sebelum bentuk superlatif: katakan \"the cheapest deal\" atau \"the most popular model\", bukan \"cheapest deal\" saja.",
+    "vocab": [
+      {
+        "word": "shipping",
+        "pos": "noun",
+        "ipa": "/ˈʃɪpɪŋ/",
+        "meaningEn": "The delivery of purchased goods to your address",
+        "glossId": "pengiriman",
+        "example": "This shop offers the fastest shipping to East Java."
+      },
+      {
+        "word": "rating",
+        "pos": "noun",
+        "ipa": "/ˈreɪtɪŋ/",
+        "meaningEn": "A star score showing how satisfied buyers are",
+        "glossId": "penilaian bintang",
+        "example": "Always pick the seller with the highest rating."
+      },
+      {
+        "word": "review",
+        "pos": "noun",
+        "ipa": "/rɪˈvjuː/",
+        "meaningEn": "A written opinion from someone who bought an item",
+        "glossId": "ulasan",
+        "example": "Read the most recent reviews before clicking checkout."
+      },
+      {
+        "word": "specs",
+        "pos": "noun",
+        "ipa": "/spɛks/",
+        "meaningEn": "Short for specifications; technical details of a device",
+        "glossId": "spesifikasi",
+        "example": "Compare the specs carefully to find the best value."
+      },
+      {
+        "word": "deal",
+        "pos": "noun",
+        "ipa": "/diːl/",
+        "meaningEn": "A purchase at a lower or especially good price",
+        "glossId": "penawaran hemat",
+        "example": "That weekend bundle was the best deal online."
+      },
+      {
+        "word": "reliable",
+        "pos": "adjective",
+        "ipa": "/rɪˈlaɪəbəl/",
+        "meaningEn": "Consistently trustworthy and working without trouble",
+        "glossId": "dapat diandalkan",
+        "example": "Choose the most reliable courier for fragile electronics."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s97-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight the fastest delivery option.",
+      "targetSentence": "This store offers the fastest shipping in town.",
+      "wordTiles": [
+        "this",
+        "store",
+        "offers",
+        "the",
+        "fastest",
+        "shipping",
+        "in",
+        "town",
+        "faster",
+        "most"
+      ],
+      "hint": "Use \"the fastest\" for a short superlative.",
+      "explanation": "Short adjective \"fast\" becomes \"the fastest\" in the superlative."
+    },
+    {
+      "id": "s97-ex02",
+      "type": "word_bank",
+      "prompt": "Build a superlative sentence using a longer adjective.",
+      "targetSentence": "That keyboard is the most popular item this month.",
+      "wordTiles": [
+        "that",
+        "keyboard",
+        "is",
+        "the",
+        "most",
+        "popular",
+        "item",
+        "this",
+        "month",
+        "more",
+        "popularest"
+      ],
+      "hint": "Pair \"popular\" with \"the most\".",
+      "explanation": "Long adjectives take \"the most + adjective\"."
+    },
+    {
+      "id": "s97-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to talk about top reviews.",
+      "targetSentence": "It has the best rating among all five models.",
+      "wordTiles": [
+        "it",
+        "has",
+        "the",
+        "best",
+        "rating",
+        "among",
+        "all",
+        "five",
+        "models",
+        "goodest",
+        "better"
+      ],
+      "hint": "The superlative of \"good\" is \"the best\".",
+      "explanation": "\"The best\" is the irregular superlative form of \"good\"."
+    },
+    {
+      "id": "s97-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Out of all the online shops, this one had ___ lowest price.\"",
+      "targetSentence": "Out of all the online shops, this one had the lowest price.",
+      "options": [
+        "more",
+        "most",
+        "a",
+        "the"
+      ],
+      "correctOption": "the",
+      "explanation": "Always place \"the\" before superlatives like \"lowest\"."
+    },
+    {
+      "id": "s97-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Waiting three weeks for a charger was ___ experience ever.\"",
+      "targetSentence": "Waiting three weeks for a charger was the worst experience ever.",
+      "options": [
+        "most bad",
+        "worse than",
+        "the worst",
+        "the baddest"
+      ],
+      "correctOption": "the worst",
+      "explanation": "The irregular superlative of \"bad\" is \"the worst\"."
+    },
+    {
+      "id": "s97-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the superlative error.",
+      "flawedSentence": "This travel router is the most cheapest gadget on the page.",
+      "targetSentence": "This travel router is the cheapest gadget on the page.",
+      "options": [
+        "This travel router is the cheapest gadget on the page.",
+        "This travel router is the most cheapest gadget on the page.",
+        "This travel router is the cheaper gadget on the page.",
+        "This travel router is cheapest gadget on the page."
+      ],
+      "correctOption": "This travel router is the cheapest gadget on the page.",
+      "explanation": "Never combine \"most\" with \"-est\"; use \"the cheapest\" alone."
+    },
+    {
+      "id": "s97-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the online shopping advice.",
+      "targetSentence": "Check the specs and pick the most reliable seller.",
+      "hint": "Listen for \"the most reliable\".",
+      "explanation": "\"Reliable\" has four syllables, so it takes \"the most reliable\"."
+    },
+    {
+      "id": "s97-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this deal recommendation aloud clearly.",
+      "targetSentence": "This bundle is the smartest deal because shipping is free.",
+      "phoneticTip": "Stress \"SMART-est\" and \"free\" for clear emphasis.",
+      "explanation": "Combining \"the -est\" with a reason makes recommendations persuasive."
+    },
+    {
+      "id": "s97-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Toko ini memiliki ulasan terbaik di antara semua penjual.",
+      "prompt": "Translate into English: \"Toko ini memiliki ulasan terbaik di antara semua penjual.\"",
+      "targetSentence": "This shop has the best reviews among all sellers.",
+      "options": [
+        "This shop has better reviews among all sellers.",
+        "This shop has the best reviews among all sellers.",
+        "This shop has the most good reviews among all sellers.",
+        "That seller offers the worst shipping in town."
+      ],
+      "correctOption": "This shop has the best reviews among all sellers.",
+      "explanation": "\"Ulasan terbaik\" = the best reviews."
+    },
+    {
+      "id": "s97-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"That monitor is the brightest screen in our budget.\"",
+      "targetSentence": "Monitor itu adalah layar paling terang sesuai anggaran kami.",
+      "options": [
+        "Monitor itu lebih redup daripada layar lama kami.",
+        "Kamera itu memiliki spesifikasi paling mahal di toko.",
+        "Monitor itu adalah layar paling terang sesuai anggaran kami.",
+        "Penjual itu menawarkan pengiriman paling lambat minggu ini."
+      ],
+      "correctOption": "Monitor itu adalah layar paling terang sesuai anggaran kami.",
+      "explanation": "\"The brightest screen\" = layar paling terang."
+    },
+    {
+      "id": "s97-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each online shopping term with its Indonesian meaning.",
+      "targetSentence": "Matched four online shopping terms.",
+      "pairs": [
+        {
+          "left": "shipping",
+          "right": "pengiriman"
+        },
+        {
+          "left": "rating",
+          "right": "penilaian bintang"
+        },
+        {
+          "left": "review",
+          "right": "ulasan"
+        },
+        {
+          "left": "specs",
+          "right": "spesifikasi"
+        }
+      ],
+      "explanation": "Core vocabulary for evaluating online listings."
+    },
+    {
+      "id": "s97-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this online shopping chat between friends in order.",
+      "targetSentence": "Dani: Which Bluetooth earbuds should I order? Rika: The white pair has the highest rating and the best battery specs. Dani: Great—I'll grab that deal before the flash sale ends.",
+      "dialogueLines": [
+        {
+          "speaker": "Dani",
+          "text": "Great—I'll grab that deal before the flash sale ends."
+        },
+        {
+          "speaker": "Dani",
+          "text": "Which Bluetooth earbuds should I order?"
+        },
+        {
+          "speaker": "Rika",
+          "text": "The white pair has the highest rating and the best battery specs."
+        }
+      ],
+      "correctOrder": [
+        "Dani: Which Bluetooth earbuds should I order?",
+        "Rika: The white pair has the highest rating and the best battery specs.",
+        "Dani: Great—I'll grab that deal before the flash sale ends."
+      ],
+      "explanation": "Ask for advice -> share superlative highlights -> decide to buy."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s97-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 96,
+      "prompt": "[Review from Stage 96] Complete: \"An aluminum case is ___ durable than plastic.\"",
+      "targetSentence": "An aluminum case is more durable than plastic.",
+      "options": [
+        "most",
+        "very",
+        "the",
+        "more"
+      ],
+      "correctOption": "more",
+      "explanation": "Reviews multi-syllable comparative \"more ... than\" from Stage 96."
+    },
+    {
+      "id": "s97-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 96,
+      "prompt": "[Review from Stage 96] Choose the correct comparative sentence.",
+      "flawedSentence": "This charger is more faster than my old cable.",
+      "targetSentence": "This charger is faster than my old cable.",
+      "options": [
+        "This charger is faster than my old cable.",
+        "This charger is fast than my old cable.",
+        "This charger is fastest than my old cable.",
+        "This charger is more faster than my old cable."
+      ],
+      "correctOption": "This charger is faster than my old cable.",
+      "explanation": "Reviews avoiding double comparatives from Stage 96."
+    }
+  ],
+  "contentStatus": "authored"
+}

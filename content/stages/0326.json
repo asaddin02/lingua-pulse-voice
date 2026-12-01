@@ -1,0 +1,319 @@
+{
+  "stageId": 326,
+  "stageNumber": 326,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Running an Effective Post-Mortem",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Blameless language & preventive actions",
+  "vocabTheme": "Timeline, contributing factors, guardrails",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Blameless language & preventive actions",
+    "grammarSummary": "Blameless post-mortems focus on systems rather than individuals. Use past modals of deduction, cleft emphasis on guardrails, and neutral passive or process-centered subjects to turn incidents into durable safeguards.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most in this review is identifying which automated guardrail was missing, not who clicked deploy.",
+      "Despite passing staging smoke tests, the config change must have triggered a hidden connection-pool limit.",
+      "We might want to add an automated canary halt whenever error rates exceed one percent."
+    ],
+    "indonesianNote": "Post-mortem tanpa menyalahkan individu (blameless post-mortem) berfokus pada celah sistem, bukan kesalahan manusia. Alih-alih mengatakan \"Budi merusak server\", gunakan kalimat berfokus sistem seperti \"The deployment script might have skipped the schema check\".",
+    "vocab": [
+      {
+        "word": "blameless",
+        "pos": "adjective",
+        "ipa": "/ˈbleɪmləs/",
+        "meaningEn": "Focused on system gaps rather than faulting individuals",
+        "glossId": "tanpa menyalahkan individu",
+        "example": "A blameless culture encourages engineers to report near-misses quickly."
+      },
+      {
+        "word": "guardrail",
+        "pos": "noun",
+        "ipa": "/ˈɡɑːrdreɪl/",
+        "meaningEn": "An automated safety check that prevents harmful changes",
+        "glossId": "pagar pengaman otomatis",
+        "example": "Adding a schema guardrail stopped accidental table drops in CI."
+      },
+      {
+        "word": "contributing factor",
+        "pos": "noun",
+        "ipa": "/kənˈtrɪbjuːtɪŋ ˈfæktər/",
+        "meaningEn": "One of several conditions that combined to cause an incident",
+        "glossId": "faktor pemicu",
+        "example": "Stale alert thresholds were a major contributing factor in the delayed detection."
+      },
+      {
+        "word": "mitigation",
+        "pos": "noun",
+        "ipa": "/ˌmɪtɪˈɡeɪʃən/",
+        "meaningEn": "Immediate action taken to reduce an outage's customer impact",
+        "glossId": "langkah peredaman dampak",
+        "example": "Traffic draining served as our fastest mitigation within nine minutes."
+      },
+      {
+        "word": "runbook",
+        "pos": "noun",
+        "ipa": "/ˈrʌnbʊk/",
+        "meaningEn": "Step-by-step operational instructions for handling known incidents",
+        "glossId": "panduan penanganan insiden",
+        "example": "We updated the failover runbook so new on-call staff can follow it smoothly."
+      },
+      {
+        "word": "canary",
+        "pos": "noun",
+        "ipa": "/kəˈnɛri/",
+        "meaningEn": "A small test release exposed to limited traffic before full rollout",
+        "glossId": "rilis uji terbatas",
+        "example": "The five-percent canary caught the memory regression before global deployment."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s326-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a blameless post-mortem goal.",
+      "targetSentence": "What matters most is building guardrails that prevent repeat outages.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "building",
+        "guardrails",
+        "that",
+        "prevent",
+        "repeat",
+        "outages",
+        "built",
+        "are"
+      ],
+      "hint": "Start with \"What matters most is building\".",
+      "explanation": "Centering the discussion on guardrails keeps post-mortems constructive and forward-looking."
+    },
+    {
+      "id": "s326-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged recommendation for strengthening deployment safety.",
+      "targetSentence": "We might want to enforce automated canary checks before global rollouts.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "enforce",
+        "automated",
+        "canary",
+        "checks",
+        "before",
+        "global",
+        "rollouts",
+        "enforcing",
+        "must"
+      ],
+      "hint": "Begin with \"We might want to enforce\".",
+      "explanation": "Collaborative phrasing invites engineers across teams to co-own preventive actions."
+    },
+    {
+      "id": "s326-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a neutral timeline summary using a concessive phrase.",
+      "targetSentence": "Despite passing staging tests, the migration stalled under peak traffic.",
+      "wordTiles": [
+        "despite",
+        "passing",
+        "staging",
+        "tests",
+        "the",
+        "migration",
+        "stalled",
+        "under",
+        "peak",
+        "traffic",
+        "passed",
+        "although"
+      ],
+      "hint": "Use \"Despite passing staging tests\".",
+      "explanation": "Stating what passed before describing the failure avoids implying negligence."
+    },
+    {
+      "id": "s326-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the system-focused deduction: \"The outdated runbook ___ delayed our traffic mitigation by twelve minutes.\"",
+      "targetSentence": "The outdated runbook must have delayed our traffic mitigation by twelve minutes.",
+      "options": [
+        "must had",
+        "must have",
+        "might has",
+        "could delaying"
+      ],
+      "correctOption": "must have",
+      "explanation": "Attributing delay to \"the outdated runbook\" keeps the diagnosis blameless and fixable."
+    },
+    {
+      "id": "s326-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the preventive-action conditional: \"Had the alert threshold fired earlier, on-call ___ rolled back before checkout slowed.\"",
+      "targetSentence": "Had the alert threshold fired earlier, on-call would have rolled back before checkout slowed.",
+      "options": [
+        "will have",
+        "would had",
+        "has been",
+        "would have"
+      ],
+      "correctOption": "would have",
+      "explanation": "Inverted third conditional cleanly links a missing signal to a faster mitigation outcome."
+    },
+    {
+      "id": "s326-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that states a blameless contributing factor grammatically.",
+      "flawedSentence": "A missing rate limit might has amplified the retry storm across workers.",
+      "targetSentence": "A missing rate limit might have amplified the retry storm across workers.",
+      "options": [
+        "A missing rate limit might have amplified the retry storm across workers.",
+        "A missing rate limit might has amplified the retry storm across workers.",
+        "A missing rate limit might had amplifying the retry storm across workers.",
+        "A missing rate limit must amplifying the retry storm across workers."
+      ],
+      "correctOption": "A missing rate limit might have amplified the retry storm across workers.",
+      "explanation": "Past modals always use \"have\" (never \"has\" or \"had\") followed by a past participle."
+    },
+    {
+      "id": "s326-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact post-mortem takeaway.",
+      "targetSentence": "In spite of rapid mitigation, we could have caught the schema mismatch with automated checks.",
+      "hint": "Listen for \"rapid mitigation\" and \"could have caught\".",
+      "explanation": "Acknowledging fast recovery while naming a concrete guardrail balances morale and rigor."
+    },
+    {
+      "id": "s326-ex08",
+      "type": "speak_phrase",
+      "prompt": "Open a blameless incident review aloud with calm, steady authority.",
+      "targetSentence": "What helps us learn most is tracing the exact timeline and hardening every weak guardrail.",
+      "phoneticTip": "Stress \"exact timeline\" and \"every weak guardrail\" with a measured, non-accusatory tone.",
+      "explanation": "Setting a blameless tone in the opening sentence encourages honest root-cause discovery."
+    },
+    {
+      "id": "s326-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun peredaman dampak berjalan cepat, kita sebaiknya menambahkan pagar pengaman otomatis sebelum rilis berikutnya.",
+      "prompt": "Translate into English: \"Meskipun peredaman dampak berjalan cepat, kita sebaiknya menambahkan pagar pengaman otomatis sebelum rilis berikutnya.\"",
+      "targetSentence": "Despite achieving fast mitigation, we might want to add automated guardrails before the next release.",
+      "options": [
+        "Because mitigation failed slowly, we should punish the engineer before the next release.",
+        "Despite slow mitigation, automated guardrails must have been deleted last release.",
+        "Although mitigation was fast, we will skip all guardrails on the next release.",
+        "Despite achieving fast mitigation, we might want to add automated guardrails before the next release."
+      ],
+      "correctOption": "Despite achieving fast mitigation, we might want to add automated guardrails before the next release.",
+      "explanation": "\"Peredaman dampak\" = \"mitigation\", and \"pagar pengaman otomatis\" = \"automated guardrails\"."
+    },
+    {
+      "id": "s326-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The stale cache config appears to have been a key contributing factor in the outage.\"",
+      "targetSentence": "Konfigurasi tembolok yang usang tampaknya menjadi salah satu faktor pemicu utama gangguan tersebut.",
+      "options": [
+        "Faktor pemicu gangguan tersebut tidak pernah dicatat dalam laporan insiden.",
+        "Konfigurasi tembolok yang baru pasti sudah mencegah semua gangguan bulan ini.",
+        "Konfigurasi tembolok yang usang tampaknya menjadi salah satu faktor pemicu utama gangguan tersebut.",
+        "Tembolok yang usang selalu mempercepat pemulihan saat gangguan terjadi."
+      ],
+      "correctOption": "Konfigurasi tembolok yang usang tampaknya menjadi salah satu faktor pemicu utama gangguan tersebut.",
+      "explanation": "\"Contributing factor\" translates naturally as \"faktor pemicu\"."
+    },
+    {
+      "id": "s326-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each post-mortem term with its natural Indonesian gloss.",
+      "targetSentence": "Matched four incident post-mortem terms.",
+      "pairs": [
+        {
+          "left": "blameless",
+          "right": "tanpa menyalahkan individu"
+        },
+        {
+          "left": "guardrail",
+          "right": "pagar pengaman otomatis"
+        },
+        {
+          "left": "mitigation",
+          "right": "langkah peredaman dampak"
+        },
+        {
+          "left": "runbook",
+          "right": "panduan penanganan insiden"
+        }
+      ],
+      "explanation": "Standard SRE vocabulary makes incident reviews clear and constructive."
+    },
+    {
+      "id": "s326-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this blameless post-mortem facilitation exchange.",
+      "targetSentence": "Reza: Should we note who merged the unindexed query in the incident timeline? Hannah: Let's keep it blameless—what matters most is why CI allowed an unindexed migration through. Reza: Agreed, we might want to add a linter guardrail and update the deploy runbook.",
+      "dialogueLines": [
+        {
+          "speaker": "Reza",
+          "text": "Agreed, we might want to add a linter guardrail and update the deploy runbook."
+        },
+        {
+          "speaker": "Reza",
+          "text": "Should we note who merged the unindexed query in the incident timeline?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Let's keep it blameless—what matters most is why CI allowed an unindexed migration through."
+        }
+      ],
+      "correctOrder": [
+        "Reza: Should we note who merged the unindexed query in the incident timeline?",
+        "Hannah: Let's keep it blameless—what matters most is why CI allowed an unindexed migration through.",
+        "Reza: Agreed, we might want to add a linter guardrail and update the deploy runbook."
+      ],
+      "explanation": "Redirect from naming individuals -> spotlight the systemic gap -> agree on durable automation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s326-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 325,
+      "prompt": "[Review from Stage 325] Complete the vendor compliance check: \"We'd rather you ___ a clear remediation window in the contract.\"",
+      "targetSentence": "We'd rather you included a clear remediation window in the contract.",
+      "options": [
+        "included",
+        "will include",
+        "including",
+        "include to"
+      ],
+      "correctOption": "included",
+      "explanation": "\"We'd rather you + past simple\" expresses a firm contractual preference politely."
+    },
+    {
+      "id": "s326-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 255,
+      "prompt": "[Review from Stage 255] Choose the grammatically correct third-conditional retrospective.",
+      "flawedSentence": "If we would have tested failover Friday, we had prevented Sunday's alert.",
+      "targetSentence": "If we had tested failover Friday, we would have prevented Sunday's alert.",
+      "options": [
+        "If we had testing failover Friday, we would have prevent Sunday's alert.",
+        "If we had tested failover Friday, we would have prevented Sunday's alert.",
+        "If we tested failover Friday, we would prevented Sunday's alert.",
+        "If we would have tested failover Friday, we had prevented Sunday's alert."
+      ],
+      "correctOption": "If we had tested failover Friday, we would have prevented Sunday's alert.",
+      "explanation": "Use \"If + had + V3\" in the condition clause and \"would have + V3\" in the result clause."
+    }
+  ],
+  "contentStatus": "authored"
+}

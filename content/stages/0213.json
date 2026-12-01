@@ -1,0 +1,266 @@
+{
+  "stageId": 213,
+  "stageNumber": 213,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Pronouncing /ʃ/, /tʃ/, /ʒ/ & /dʒ/ Sounds",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Minimal pairs (share/chair, cheap/jeep)",
+  "vocabTheme": "Purchase, exchange, measure, charge",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Minimal pairs (share/chair, cheap/jeep)",
+    "grammarSummary": "Contrast smooth continuous airflow in /ʃ/ (share) and /ʒ/ (measure) with the crisp tongue-tip stop-release in /tʃ/ (chair, purchase) and voiced /dʒ/ (exchange, charge).",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Let's share the leather chair near the checkout counter.",
+      "Please measure the luggage carefully before you exchange the ticket.",
+      "Did they charge a cheap fee for the express jeep transfer?"
+    ],
+    "indonesianNote": "Bunyi /ʃ/ (seperti \"sh\" pada share) dan /ʒ/ (seperti pada measure) mengalir halus tanpa hentakan, sedangkan /tʃ/ (chair) dan /dʒ/ (charge) diawali sentuhan singkat ujung lidah ke langit-langit sebelum dilepaskan.",
+    "vocab": [
+      {
+        "word": "purchase",
+        "pos": "noun",
+        "ipa": "/ˈpɜːrtʃəs/",
+        "meaningEn": "An item bought from a store or online merchant",
+        "glossId": "pembelian",
+        "example": "Keep the receipt for every electronics purchase you make."
+      },
+      {
+        "word": "exchange",
+        "pos": "verb",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "meaningEn": "To return one item and receive another in its place",
+        "glossId": "menukar",
+        "example": "You can exchange the jacket for a medium size tomorrow."
+      },
+      {
+        "word": "measure",
+        "pos": "verb",
+        "ipa": "/ˈmɛʒər/",
+        "meaningEn": "To find the exact size, length, or amount of something",
+        "glossId": "mengukur",
+        "example": "Measure the doorway before ordering a wider desk chair."
+      },
+      {
+        "word": "charge",
+        "pos": "noun",
+        "ipa": "/tʃɑːrdʒ/",
+        "meaningEn": "A fee or price billed for a product or service",
+        "glossId": "biaya tambahan",
+        "example": "There is no extra delivery charge for local orders."
+      },
+      {
+        "word": "cashier",
+        "pos": "noun",
+        "ipa": "/kæˈʃɪər/",
+        "meaningEn": "A store worker who handles customer payments at checkout",
+        "glossId": "kasir",
+        "example": "The cashier checked the voucher code in two seconds."
+      },
+      {
+        "word": "leisure",
+        "pos": "noun",
+        "ipa": "/ˈliːʒər/",
+        "meaningEn": "Free time spent relaxing away from work duties",
+        "glossId": "waktu luang",
+        "example": "She reads travel magazines during her Sunday leisure hours."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s213-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, keeping smooth /ʃ/ distinct from crisp /tʃ/.",
+      "targetSentence": "Let's share the wooden chair while we check the purchase.",
+      "phoneticTip": "Flow air smoothly on \"share\", then tap the ridge sharply for \"chair\" and \"check\".",
+      "explanation": "Contrasts /ʃ/ in \"share\" with /tʃ/ in \"chair\", \"check\", and \"purchase\"."
+    },
+    {
+      "id": "s213-ex02",
+      "type": "speak_phrase",
+      "prompt": "Pronounce voiced /ʒ/ smoothly inside \"measure\" and \"leisure\".",
+      "targetSentence": "They measure each shelf with care during their weekend leisure sound check.",
+      "phoneticTip": "Vibrate your throat smoothly on /ʒ/ in \"measure\" and \"leisure\" without stopping airflow.",
+      "explanation": "Builds control over the rarer English voiced /ʒ/ sound in everyday words."
+    },
+    {
+      "id": "s213-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice switching between /tʃ/ and voiced /dʒ/ in one smooth breath.",
+      "targetSentence": "Please pronounce the exchange charge clearly before they pay today.",
+      "phoneticTip": "Feel no throat vibration on /tʃ/ in \"charge\", then vibrate strongly on final /dʒ/.",
+      "explanation": "Trains rapid switching between voiceless /tʃ/ and voiced /dʒ/ within the same word."
+    },
+    {
+      "id": "s213-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this retail question aloud with clear syllable stress.",
+      "targetSentence": "Did the cashier mention a shipping charge for this cheap chair?",
+      "phoneticTip": "Keep /ʃ/ smooth in \"cashier\" and \"shipping\", and release /tʃ/ crisply in \"cheap chair\".",
+      "explanation": "Combines /ʃ/ and /tʃ/ in a realistic store checkout question."
+    },
+    {
+      "id": "s213-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice contrastive rhythm on these shopping words.",
+      "targetSentence": "We chose a fresh shade and worked out a fair exchange.",
+      "phoneticTip": "Stress \"chose\", \"fresh\", \"shade\", and \"exchange\" evenly across the phrase.",
+      "explanation": "Reinforces /tʃ/, /ʃ/, and /dʒ/ transitions in connected speech."
+    },
+    {
+      "id": "s213-ex06",
+      "type": "speak_phrase",
+      "prompt": "Shadow this closing line with steady pitch and crisp endings.",
+      "targetSentence": "Check the right sound before you share your final purchase decision.",
+      "phoneticTip": "Hold /ʒ/ smoothly in \"decision\" and keep \"share\" softer than \"check\".",
+      "explanation": "Brings all four postalveolar consonants together in one natural sentence."
+    },
+    {
+      "id": "s213-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "share",
+      "options": [
+        "chair",
+        "share"
+      ],
+      "correctOption": "share",
+      "minimalPair": {
+        "targetWord": "share",
+        "contrastWord": "chair",
+        "targetIpa": "/ʃɛər/",
+        "contrastIpa": "/tʃɛər/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Listen for smooth, continuous airflow at the start of \"share\".",
+      "explanation": "\"Share\" starts with continuous /ʃ/, while \"chair\" starts with a brief stop-release /tʃ/."
+    },
+    {
+      "id": "s213-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "cash",
+      "options": [
+        "cash",
+        "catch"
+      ],
+      "correctOption": "cash",
+      "minimalPair": {
+        "targetWord": "cash",
+        "contrastWord": "catch",
+        "targetIpa": "/kæʃ/",
+        "contrastIpa": "/kætʃ/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Hear the smooth trailing hush at the end of \"cash\" without a /t/ closure.",
+      "explanation": "\"Cash\" ends in /ʃ/, whereas \"catch\" ends in crisp /tʃ/."
+    },
+    {
+      "id": "s213-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "The cashier checked the extra charge on three chair covers.",
+      "hint": "Watch the spelling of \"cashier\", \"charge\", and \"chair\".",
+      "explanation": "Dictation check for /ʃ/ and /tʃ/ distinctions in shopping vocabulary."
+    },
+    {
+      "id": "s213-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the pronunciation reminder you hear.",
+      "targetSentence": "Measure the rhythm carefully so every syllable sounds clear.",
+      "hint": "Listen for \"measure\", \"rhythm\", and \"syllable\".",
+      "explanation": "Reinforces listening for /ʒ/ inside \"measure\" alongside stress vocabulary."
+    },
+    {
+      "id": "s213-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this furniture store exchange into natural order.",
+      "targetSentence": "Shopper: Excuse me, can I exchange this blue chair for a wider one? Cashier: Sure, let me measure the box and check your purchase slip. Shopper: Thanks, I appreciate that there is no extra charge.",
+      "dialogueLines": [
+        {
+          "speaker": "Shopper",
+          "text": "Thanks, I appreciate that there is no extra charge."
+        },
+        {
+          "speaker": "Shopper",
+          "text": "Excuse me, can I exchange this blue chair for a wider one?"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "Sure, let me measure the box and check your purchase slip."
+        }
+      ],
+      "correctOrder": [
+        "Shopper: Excuse me, can I exchange this blue chair for a wider one?",
+        "Cashier: Sure, let me measure the box and check your purchase slip.",
+        "Shopper: Thanks, I appreciate that there is no extra charge."
+      ],
+      "explanation": "Request exchange -> cashier checks details -> shopper confirms no extra charge."
+    },
+    {
+      "id": "s213-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this short pronunciation coaching dialogue.",
+      "targetSentence": "Coach: Try saying share and chair side by side slowly. Learner: Share flows smoothly, whereas chair starts with a crisp tap. Coach: Right, that clear contrast makes your speech sound sharp.",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Right, that clear contrast makes your speech sound sharp."
+        },
+        {
+          "speaker": "Learner",
+          "text": "Share flows smoothly, whereas chair starts with a crisp tap."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try saying share and chair side by side slowly."
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try saying share and chair side by side slowly.",
+        "Learner: Share flows smoothly, whereas chair starts with a crisp tap.",
+        "Coach: Right, that clear contrast makes your speech sound sharp."
+      ],
+      "explanation": "Prompt -> learner notices articulation -> coach confirms the contrast."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s213-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 212,
+      "prompt": "[Review from Stage 212] Complete the balanced comment: \"The fabric feels soft; ___, the seams look slightly loose.\"",
+      "targetSentence": "The fabric feels soft; however, the seams look slightly loose.",
+      "options": [
+        "because",
+        "moreover",
+        "however",
+        "unless"
+      ],
+      "correctOption": "however",
+      "explanation": "Reviews Stage 212 balanced contrast linker \"however\"."
+    },
+    {
+      "id": "s213-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 95,
+      "prompt": "[Review from Stage 95] Complete the polite correction: \"Excuse me, I ___ ordered the grilled salmon.\"",
+      "targetSentence": "Excuse me, I actually ordered the grilled salmon.",
+      "options": [
+        "rarely",
+        "hardly",
+        "suddenly",
+        "actually"
+      ],
+      "correctOption": "actually",
+      "explanation": "Reviews Stage 95 softening word \"actually\" for polite corrections."
+    }
+  ],
+  "contentStatus": "authored"
+}

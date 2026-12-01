@@ -1,0 +1,503 @@
+{
+  "testId": 2,
+  "code": "CEFR-SPEAK5",
+  "title": "Quick 5-Minute Spoken Fluency Practice",
+  "category": "CEFR Plus Placement",
+  "scoringScale": "Estimated CEFR A1 to C2+",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t2-list-1",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 1 (A1 — Café Order)",
+      "prompt": "What does the customer decide to order?",
+      "scriptOrPassage": "Barista: Morning! What can I get for you? Customer: Hi, do you have any iced green tea? Barista: Sorry, we just ran out of green tea, but I can make an iced lemon tea or a hot chamomile. Customer: Iced lemon tea is great, with just a little sugar, please.",
+      "options": [
+        "An iced lemon tea with a little sugar",
+        "An iced green tea with no sugar",
+        "A hot chamomile tea",
+        "An iced black coffee with milk"
+      ],
+      "correctOption": "An iced lemon tea with a little sugar",
+      "explanation": "Because iced green tea is sold out, the customer chooses iced lemon tea with a little sugar."
+    },
+    {
+      "id": "t2-list-2",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 2 (A1+ — Asking Directions)",
+      "prompt": "Where is the pharmacy located?",
+      "scriptOrPassage": "Tourist: Excuse me, is there a pharmacy near here? Local: Yes, walk straight down this street past the post office. Turn left at the traffic lights, and you'll see the pharmacy right next to a blue bookstore.",
+      "options": [
+        "Across from the post office",
+        "Two blocks behind the traffic lights",
+        "Next to a blue bookstore after turning left at the lights",
+        "Inside the train station on the right"
+      ],
+      "correctOption": "Next to a blue bookstore after turning left at the lights",
+      "explanation": "The local instructs the tourist to walk past the post office, turn left at the lights, and look next to the blue bookstore."
+    },
+    {
+      "id": "t2-list-3",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 3 (A2 — Doctor's Reception)",
+      "prompt": "When is the patient's rescheduled dental checkup?",
+      "scriptOrPassage": "Receptionist: Hello Mr. Tanaka, this is Oakridge Dental. Dr. Patel had to move Thursday's morning appointments. We can see you on Friday at 10:30 a.m., or next Tuesday at 4:00 p.m. Patient: Friday at ten-thirty works much better for me, thanks.",
+      "options": [
+        "Next Tuesday at 4:00 p.m.",
+        "Friday at 10:30 a.m.",
+        "Thursday morning",
+        "Friday at 4:00 p.m."
+      ],
+      "correctOption": "Friday at 10:30 a.m.",
+      "explanation": "Mr. Tanaka selects the Friday 10:30 a.m. slot over next Tuesday afternoon."
+    },
+    {
+      "id": "t2-list-4",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 4 (A2+ — Weather & Plans)",
+      "prompt": "What do the two friends agree to do this afternoon?",
+      "scriptOrPassage": "Liam: The forecast says heavy showers will hit around two o'clock, so tennis in the park is probably out. Priya: Good thing you checked. Want to try that new indoor bouldering gym near the station instead? Liam: Sounds fun—let's grab lunch first and head over at one.",
+      "options": [
+        "Play tennis early before the rain starts",
+        "Take a train out of town to find clearer weather",
+        "Stay home and watch a tournament on television",
+        "Have lunch and then visit an indoor bouldering gym"
+      ],
+      "correctOption": "Have lunch and then visit an indoor bouldering gym",
+      "explanation": "They cancel tennis due to rain and agree to eat lunch before going to the indoor bouldering gym at one."
+    },
+    {
+      "id": "t2-list-5",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 5 (B1 — Hotel Front Desk)",
+      "prompt": "Why does the guest call reception?",
+      "scriptOrPassage": "Guest: Hi, I'm in Room 508. The air conditioner is running, but the room still feels quite warm, and the wall thermostat screen is completely blank. Reception: I'm sorry about that. It sounds like the thermostat battery died—I'll send our maintenance technician up within ten minutes.",
+      "options": [
+        "To request a late checkout for Room 508",
+        "To report that the room is warm and the thermostat screen is blank",
+        "To complain about street noise outside the window",
+        "To ask for extra blankets because the room is cold"
+      ],
+      "correctOption": "To report that the room is warm and the thermostat screen is blank",
+      "explanation": "The guest reports that the room remains warm and the thermostat display is blank."
+    },
+    {
+      "id": "t2-list-6",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 6 (B1 — Colleague Chat)",
+      "prompt": "What helped Omar finish his slide deck ahead of schedule?",
+      "scriptOrPassage": "Hannah: You already sent out the client presentation? I thought you were waiting on the Q3 charts. Omar: I was, until Mei showed me the shared template library. Once I plugged the live spreadsheet directly into the pre-formatted layout, the whole deck came together in an hour.",
+      "options": [
+        "He outsourced the slide design to an agency",
+        "He stayed late at the office over the weekend",
+        "He used a shared template linked to the live spreadsheet",
+        "He skipped the Q3 charts entirely"
+      ],
+      "correctOption": "He used a shared template linked to the live spreadsheet",
+      "explanation": "Omar credits Mei's shared template library and linking the live spreadsheet for finishing in an hour."
+    },
+    {
+      "id": "t2-list-7",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 7 (B1+ — Podcast Clip)",
+      "prompt": "What practical tip does the running coach give to beginners?",
+      "scriptOrPassage": "Coach: Most new runners quit in week three because they treat every jog like a race. Here's my golden rule: if you can't speak a full sentence out loud while running, slow down. Building aerobic stamina happens at a conversational pace, not while gasping for air.",
+      "options": [
+        "Buy carbon-plated racing shoes before your first jog",
+        "Avoid running outdoors until you can finish ten kilometers",
+        "Run as fast as possible for the first three weeks",
+        "Keep a slow enough pace to speak a full sentence comfortably"
+      ],
+      "correctOption": "Keep a slow enough pace to speak a full sentence comfortably",
+      "explanation": "The coach recommends running at a conversational pace where you can speak a full sentence aloud."
+    },
+    {
+      "id": "t2-list-8",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 8 (B2 — Customer Feedback Call)",
+      "prompt": "What is the caller's main suggestion for improving the language app?",
+      "scriptOrPassage": "User: Overall I really enjoy the daily speaking prompts—they've made me much less shy about talking out loud. My one frustration is that after I finish a recording, the app jumps straight to the next question before I can replay my own voice and compare it with the model speaker.",
+      "options": [
+        "Let users replay their recording alongside the model speaker before advancing",
+        "Shorten the daily speaking sessions to two minutes",
+        "Add more written grammar quizzes between prompts",
+        "Remove the model speaker audio to make exercises harder"
+      ],
+      "correctOption": "Let users replay their recording alongside the model speaker before advancing",
+      "explanation": "The caller wants time to replay and compare their own voice with the model speaker instead of auto-advancing."
+    },
+    {
+      "id": "t2-list-9",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 9 (B2 — Team Stand-Up)",
+      "prompt": "Why does the speaker propose splitting the vendor demo into two sessions?",
+      "scriptOrPassage": "Lead: We've got both the finance directors and the warehouse supervisors joining Thursday's software demo. If we run a single ninety-minute call, half the room will tune out during the billing modules and the other half during barcode scanning. Splitting it into two focused forty-minute tracks respects everyone's calendar.",
+      "options": [
+        "The vendor refused to demonstrate the billing module to warehouse staff",
+        "Each group cares about different features, so separate tracks avoid wasting time",
+        "Finance directors are unavailable on Thursday afternoon",
+        "The video-conferencing tool limits calls to forty minutes"
+      ],
+      "correctOption": "Each group cares about different features, so separate tracks avoid wasting time",
+      "explanation": "The lead wants separate tracks so finance and warehouse teams only sit through the modules relevant to them."
+    },
+    {
+      "id": "t2-list-10",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 10 (B2+ — Pragmatic Tone)",
+      "prompt": "What does the woman actually mean by her reply?",
+      "scriptOrPassage": "Man: I was thinking of driving all the way to the mountain trailhead after work on Friday—it's only four hours if traffic behaves. Woman: Sure, if you enjoy pitching a tent in pitch darkness after sitting on the ring road for ninety minutes.",
+      "options": [
+        "She prefers driving on the ring road to taking back highways",
+        "She wants to borrow his camping lantern for her own trip",
+        "She is skeptically warning him that traffic will make him arrive after dark",
+        "She thinks leaving on Friday evening is a realistic, relaxing plan"
+      ],
+      "correctOption": "She is skeptically warning him that traffic will make him arrive after dark",
+      "explanation": "Her ironic 'Sure, if you enjoy...' signals that Friday traffic will delay him until dark, making the plan unwise."
+    },
+    {
+      "id": "t2-list-11",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 11 (C1 — Radio Debate)",
+      "prompt": "How does the speaker qualify her support for cashless stadiums?",
+      "scriptOrPassage": "Speaker: Don't get me wrong—tap-to-pay kiosks have cut halftime concession queues dramatically. That said, going strictly cashless without offering free reverse-ATM kiosks on site quietly shuts out teenagers, unbanked visitors, and older fans who budget in paper bills. Speed shouldn't come at the price of basic access.",
+      "options": [
+        "She likes the faster queues but insists venues provide free cash-to-card kiosks for access",
+        "She argues that stadiums should charge a surcharge for paper bills",
+        "She opposes tap-to-pay kiosks because they slow down concession lines",
+        "She believes teenagers should not attend stadium events without parents"
+      ],
+      "correctOption": "She likes the faster queues but insists venues provide free cash-to-card kiosks for access",
+      "explanation": "She praises the speed of cashless queues but warns that omitting free reverse-ATM kiosks excludes unbanked and cash-budgeting fans."
+    },
+    {
+      "id": "t2-list-12",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 12 (C1 — Negotiation Snippet)",
+      "prompt": "What concession is the supplier willing to make?",
+      "scriptOrPassage": "Supplier: Given current resin prices, I genuinely can't trim the per-unit rate below four dollars twenty without running at a loss. Where I do have wiggle room is freight: if you consolidate your monthly orders into quarterly pallets, we'll absorb the inland shipping charges for the rest of the year.",
+      "options": [
+        "Extending payment terms from thirty days to ninety days",
+        "Supplying free samples of a cheaper resin blend",
+        "Lowering the per-unit rate below four dollars twenty",
+        "Covering inland shipping costs if the buyer consolidates into quarterly orders"
+      ],
+      "correctOption": "Covering inland shipping costs if the buyer consolidates into quarterly orders",
+      "explanation": "While holding firm on unit price, the supplier offers to absorb inland shipping if orders are consolidated quarterly."
+    },
+    {
+      "id": "t2-list-13",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 13 (C2 — Sociolinguistics Clip)",
+      "prompt": "According to the linguist, what function do discourse fillers like 'you know' and 'I mean' often serve?",
+      "scriptOrPassage": "Linguist: People love to scold speakers for sprinkling 'I mean' or 'sort of' into conversation, treating them as signs of sloppy thought. In fact, corpus studies show these markers do vital interpersonal work: they soften blunt disagreements, signal that a speaker is refining an imprecise claim, and invite the listener to stay engaged during real-time formulation.",
+      "options": [
+        "They manage interpersonal tone, signal self-repair, and keep listeners engaged",
+        "They make formal speeches easier to transcribe automatically",
+        "They indicate that a speaker has forgotten the main topic",
+        "They appear exclusively in the speech of younger generations"
+      ],
+      "correctOption": "They manage interpersonal tone, signal self-repair, and keep listeners engaged",
+      "explanation": "The linguist notes that fillers soften disagreements, flag refinements, and maintain listener engagement."
+    },
+    {
+      "id": "t2-list-14",
+      "section": "listening",
+      "partLabel": "Spoken Comprehension 14 (C2+ — Diplomatic Briefing)",
+      "prompt": "What underlying stance does the spokesperson communicate?",
+      "scriptOrPassage": "Spokesperson: We welcome our neighbors' renewed commitment to shared river monitoring, and our technical teams remain at their disposal. However, we consider any unilateral diversion schedule announced prior to the joint hydrology review to be premature and unhelpful to the spirit of the basin framework.",
+      "options": [
+        "A threat to withdraw permanently from all river monitoring treaties",
+        "Enthusiastic approval of the neighbor's new diversion schedule",
+        "Agreement to postpone the joint hydrology review indefinitely",
+        "Polite diplomatic openness paired with a firm rejection of unilateral water diversion"
+      ],
+      "correctOption": "Polite diplomatic openness paired with a firm rejection of unilateral water diversion",
+      "explanation": "In diplomatic register, calling an action 'premature and unhelpful' signals firm objection while keeping cooperation channels formally open."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t2-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 1 (A1 — Polite Request)",
+      "prompt": "Choose the most natural spoken request in a café: ___ a glass of water, please?",
+      "options": [
+        "I am having",
+        "Can I have",
+        "Must I get",
+        "Do I can have"
+      ],
+      "correctOption": "Can I have",
+      "explanation": "'Can I have...?' is the standard polite everyday phrase for ordering food or drinks."
+    },
+    {
+      "id": "t2-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 2 (A2 — Making Suggestions)",
+      "prompt": "Choose the natural reply: 'It's too hot to walk.' — '___ taking the bus instead?'",
+      "options": [
+        "Why don't we",
+        "Shall we",
+        "How about",
+        "Let's"
+      ],
+      "correctOption": "How about",
+      "explanation": "'How about' is followed by a gerund (-ing form: 'taking'), whereas 'Why don't we', 'Let's', and 'Shall we' take a bare infinitive."
+    },
+    {
+      "id": "t2-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 3 (B1 — Question Tags)",
+      "prompt": "Complete the conversational check: You've met our new project manager before, ___?",
+      "options": [
+        "aren't you",
+        "haven't you",
+        "don't you",
+        "didn't you"
+      ],
+      "correctOption": "haven't you",
+      "explanation": "A positive present perfect statement ('You've met') takes the negative auxiliary tag 'haven't you?'"
+    },
+    {
+      "id": "t2-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 4 (B1+ — Indirect Question)",
+      "prompt": "Choose the polite indirect question: Could you tell me ___?",
+      "options": [
+        "where the boarding gate is",
+        "is where the boarding gate",
+        "where does the boarding gate be",
+        "where is the boarding gate"
+      ],
+      "correctOption": "where the boarding gate is",
+      "explanation": "Indirect questions keep statement word order (subject before verb) after the question word."
+    },
+    {
+      "id": "t2-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 5 (B2 — Phrasal Verb in Speech)",
+      "prompt": "Choose the natural phrasal verb: I'm sorry I missed your call earlier—something urgent ___ at the warehouse.",
+      "options": [
+        "took over",
+        "brought out",
+        "went off",
+        "came up"
+      ],
+      "correctOption": "came up",
+      "explanation": "'Come up' means to arise unexpectedly, especially as an urgent issue or obligation."
+    },
+    {
+      "id": "t2-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 6 (B2 — Modal Deduction in the Past)",
+      "prompt": "Choose the best spoken deduction: His umbrella is still by the door, so he ___ left the building yet.",
+      "options": [
+        "mustn't have",
+        "shouldn't have",
+        "can't have",
+        "needn't have"
+      ],
+      "correctOption": "can't have",
+      "explanation": "Use 'can't have + past participle' to express strong certainty that something did not happen in the past."
+    },
+    {
+      "id": "t2-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 7 (B2+ — Softening Disagreement)",
+      "prompt": "Which phrase most diplomatically introduces a counterpoint in a team meeting?",
+      "options": [
+        "I see where you're coming from, though I'm slightly concerned about the testing buffer.",
+        "Obviously, nobody thought about the testing buffer.",
+        "Your timeline is completely unrealistic.",
+        "That makes zero sense given our deadlines."
+      ],
+      "correctOption": "I see where you're coming from, though I'm slightly concerned about the testing buffer.",
+      "explanation": "Acknowledging the other person's perspective ('I see where you're coming from') before hedging ('slightly concerned') is natural B2+/C1 diplomatic speech."
+    },
+    {
+      "id": "t2-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 8 (C1 — Cleft Sentence for Emphasis)",
+      "prompt": "Choose the emphatic spoken form: ___ wasn't the price of the ticket, it was the six-hour layover.",
+      "options": [
+        "Which put me off",
+        "That put me off",
+        "Why put me off",
+        "What put me off"
+      ],
+      "correctOption": "What put me off",
+      "explanation": "A 'what'-cleft ('What put me off wasn't...') naturally highlights the true reason in spoken English."
+    },
+    {
+      "id": "t2-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 9 (C1+ — Conversational Idiom)",
+      "prompt": "Choose the idiom that fits: We've been debating the logo color for forty minutes—let's ___ and move on to the launch schedule.",
+      "options": [
+        "spill the beans",
+        "park that for now",
+        "burn that bridge",
+        "face the music"
+      ],
+      "correctOption": "park that for now",
+      "explanation": "'Park that for now' is a standard workplace spoken idiom meaning to set a topic aside temporarily and return to it later."
+    },
+    {
+      "id": "t2-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Grammar 10 (C2 — Discourse Hedging)",
+      "prompt": "Choose the phrase that accurately signals a nuanced concession: ___, the pilot did lower call-wait times, even if customer satisfaction barely budged.",
+      "options": [
+        "In the heat of the moment",
+        "Off the top of my head",
+        "To give credit where it's due",
+        "By the same token"
+      ],
+      "correctOption": "To give credit where it's due",
+      "explanation": "'To give credit where it's due' acknowledges a genuine merit before introducing a qualifying reservation."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t2-spk-1",
+      "partLabel": "Fluency Sprint 1 (A1 — Introductions & Favorites)",
+      "prompt": "Say hello and tell me about your favorite drink or snack. When do you usually have it?",
+      "bulletPoints": [
+        "What the drink or snack is",
+        "When and where you usually enjoy it"
+      ],
+      "prepSeconds": 5,
+      "speakSeconds": 25
+    },
+    {
+      "id": "t2-spk-2",
+      "partLabel": "Fluency Sprint 2 (A1+ — Getting Around)",
+      "prompt": "How do you usually travel to work, school, or the shops? Say one thing you like or dislike about that way of traveling.",
+      "bulletPoints": [
+        "Your main mode of transport",
+        "One advantage or inconvenience"
+      ],
+      "prepSeconds": 5,
+      "speakSeconds": 30
+    },
+    {
+      "id": "t2-spk-3",
+      "partLabel": "Fluency Sprint 3 (A2 — Making a Simple Plan)",
+      "prompt": "Leave a short voice message for a friend inviting them to grab coffee or dinner this weekend. Suggest a day, time, and place.",
+      "bulletPoints": [
+        "Greeting and invitation",
+        "Suggested day, time, and venue"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 35
+    },
+    {
+      "id": "t2-spk-4",
+      "partLabel": "Fluency Sprint 4 (A2+ — Everyday Preference)",
+      "prompt": "Do you prefer shopping in physical stores or ordering online? Give two simple reasons for your choice.",
+      "bulletPoints": [
+        "Your clear preference",
+        "Two everyday reasons"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t2-spk-5",
+      "partLabel": "Fluency Sprint 5 (B1 — Handling a Small Mishap)",
+      "prompt": "Imagine your train was canceled and you will arrive thirty minutes late for a job interview. Record a polite phone call to the receptionist explaining the delay.",
+      "bulletPoints": [
+        "Apologize and explain the reason briefly",
+        "Give your updated arrival time",
+        "Ask if rescheduling is necessary"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t2-spk-6",
+      "partLabel": "Fluency Sprint 6 (B1+ — Giving Quick Advice)",
+      "prompt": "A colleague feels overwhelmed by constant phone notifications during the workday. Give them three practical tips to regain focus.",
+      "bulletPoints": [
+        "Notification or device habit change",
+        "Time-blocking or break routine",
+        "Setting expectations with teammates"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t2-spk-7",
+      "partLabel": "Fluency Sprint 7 (B2 — Expressing a Stance)",
+      "prompt": "Should public museums keep general admission free and rely on taxes and donations, or charge a modest entry ticket to fund better exhibits? State your view clearly.",
+      "bulletPoints": [
+        "Accessibility vs. sustainable funding",
+        "Possible middle-ground model"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t2-spk-8",
+      "partLabel": "Fluency Sprint 8 (B2+ — Clarifying a Misunderstanding)",
+      "prompt": "Roleplay: A client thinks your team promised free ongoing maintenance after delivering a website, which was not in the contract. Clarify the scope politely while preserving goodwill.",
+      "bulletPoints": [
+        "Acknowledge the misunderstanding calmly",
+        "Clarify what is included vs. optional",
+        "Offer a constructive next step"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t2-spk-9",
+      "partLabel": "Fluency Sprint 9 (C1 — Rapid Synthesis)",
+      "prompt": "Summarize why remote work can simultaneously improve individual focus and weaken spontaneous mentoring for junior staff. Suggest one concrete team habit to bridge that gap.",
+      "bulletPoints": [
+        "The dual effect of remote work",
+        "Why junior staff feel the gap most",
+        "One actionable mentoring habit"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t2-spk-10",
+      "partLabel": "Fluency Sprint 10 (C1+ — Persuasive Pitch)",
+      "prompt": "You have one minute to persuade a neighborhood council to convert an underused parking lot into a shaded community market and pocket square. Anticipate one objection from local drivers.",
+      "bulletPoints": [
+        "Economic and social upside",
+        "Direct response to parking concerns"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t2-spk-11",
+      "partLabel": "Fluency Sprint 11 (C2 — Nuanced Commentary)",
+      "prompt": "Why do people often trust a vivid personal anecdote more than a large-scale statistical study, even when they know the statistics are more reliable?",
+      "bulletPoints": [
+        "Cognitive accessibility and emotion",
+        "Implications for public communication"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 70
+    },
+    {
+      "id": "t2-spk-12",
+      "partLabel": "Fluency Sprint 12 (C2+ — Impromptu Counterargument)",
+      "prompt": "Respond to the claim: 'Efficiency is always the highest virtue in public infrastructure.' Argue why resilience or redundancy sometimes deserves priority over pure efficiency.",
+      "bulletPoints": [
+        "Definition of efficiency vs. resilience",
+        "Concrete example (transit, power, or healthcare)",
+        "Balanced closing takeaway"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 75
+    }
+  ],
+  "writingPrompts": []
+}

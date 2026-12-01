@@ -1,0 +1,320 @@
+{
+  "stageId": 466,
+  "stageNumber": 466,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Translating Legalese into Plain English",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Paraphrasing without losing legal accuracy",
+  "vocabTheme": "Terms of service, privacy, consent",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Paraphrasing without losing legal accuracy",
+    "grammarSummary": "Translating dense terms of service for everyday users means stripping archaic jargon while keeping legal boundaries intact through crisp concessives (\"albeit\", \"notwithstanding\") and exact consent verbs.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the simplified privacy notice, opting out of analytics never breaks core features.",
+      "Users may revoke consent at any time, albeit with a brief delay for cached backups.",
+      "Suffice it to say, burying data-sharing rules in dense footnotes erodes user trust."
+    ],
+    "indonesianNote": "Menyederhanakan bahasa hukum (legalese) bukan berarti mengurangi ketepatan maknanya: ganti istilah kuno seperti \"heretofore\" dengan bahasa langsung, namun tetap pertahankan batasan hak dan persetujuan (consent) secara akurat.",
+    "vocab": [
+      {
+        "word": "informed consent",
+        "pos": "noun",
+        "ipa": "/ɪnˈfɔːrmd kənˈsɛnt/",
+        "meaningEn": "Permission granted after clearly understanding how data will be used",
+        "glossId": "persetujuan berbasis informasi",
+        "example": "Pre-checked boxes never satisfy the legal standard for informed consent."
+      },
+      {
+        "word": "opt-out",
+        "pos": "noun",
+        "ipa": "/ˈɑːpt aʊt/",
+        "meaningEn": "A clear mechanism letting users decline data collection or tracking",
+        "glossId": "opsi penolakan",
+        "example": "Every marketing email must feature a one-click opt-out link at the bottom."
+      },
+      {
+        "word": "legalese",
+        "pos": "noun",
+        "ipa": "/ˌliːɡəˈliːz/",
+        "meaningEn": "Overly dense legal jargon difficult for non-lawyers to parse",
+        "glossId": "bahasa hukum berbelit",
+        "example": "Replacing three paragraphs of legalese with two plain sentences boosted comprehension."
+      },
+      {
+        "word": "data retention",
+        "pos": "noun",
+        "ipa": "/ˈdeɪtə rɪˈtɛnʃən/",
+        "meaningEn": "How long an organization stores personal records before deleting them",
+        "glossId": "masa simpan data",
+        "example": "Our plain-English privacy hub explains data retention windows in thirty seconds."
+      },
+      {
+        "word": "revoke",
+        "pos": "verb",
+        "ipa": "/rɪˈvoʊk/",
+        "meaningEn": "To formally cancel or withdraw previously granted permission",
+        "glossId": "mencabut persetujuan",
+        "example": "Subscribers can revoke third-party integrations straight from their account dashboard."
+      },
+      {
+        "word": "plain English",
+        "pos": "noun",
+        "ipa": "/pleɪn ˈɪŋɡlɪʃ/",
+        "meaningEn": "Clear, direct language free of unnecessary jargon or legal clutter",
+        "glossId": "bahasa lugas sehari-hari",
+        "example": "Regulators increasingly audit whether consumer contracts are written in plain English."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s466-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to translate a privacy clause clearly with a precise caveat.",
+      "targetSentence": "You can revoke consent anytime, albeit cached logs purge weekly.",
+      "wordTiles": [
+        "you",
+        "can",
+        "revoke",
+        "consent",
+        "anytime",
+        "albeit",
+        "cached",
+        "logs",
+        "purge",
+        "weekly",
+        "forever",
+        "whereby"
+      ],
+      "hint": "Use \"albeit\" to keep the technical caveat concise.",
+      "explanation": "Plain English stays legally accurate when brief technical limits remain explicit."
+    },
+    {
+      "id": "s466-ex02",
+      "type": "word_bank",
+      "prompt": "Build a crisp critique of a misleadingly simple terms summary.",
+      "targetSentence": "I am not entirely convinced that this summary preserves our opt-out rights.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "this",
+        "summary",
+        "preserves",
+        "our",
+        "opt",
+        "out",
+        "rights",
+        "hardly",
+        "deletes"
+      ],
+      "hint": "Split \"opt-out\" into two tiles and use \"not entirely convinced\".",
+      "explanation": "Checks that plain-language rewrites do not accidentally strip user rights."
+    },
+    {
+      "id": "s466-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this formal reassurance about a simplified privacy policy.",
+      "targetSentence": "Notwithstanding the shorter wording, our data retention ceiling stays unchanged.",
+      "wordTiles": [
+        "notwithstanding",
+        "the",
+        "shorter",
+        "wording",
+        "our",
+        "data",
+        "retention",
+        "ceiling",
+        "stays",
+        "unchanged",
+        "longer",
+        "expands"
+      ],
+      "hint": "Begin with \"Notwithstanding\" to link the rewrite to the binding ceiling.",
+      "explanation": "Reassures stakeholders that brevity did not dilute substantive safeguards."
+    },
+    {
+      "id": "s466-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the compliance caution: \"___, simplifying terms of service should never soften mandatory privacy disclosures.\"",
+      "targetSentence": "Be that as it may, simplifying terms of service should never soften mandatory privacy disclosures.",
+      "options": [
+        "Whereby",
+        "Albeit",
+        "Be that as it may",
+        "Provided that"
+      ],
+      "correctOption": "Be that as it may",
+      "explanation": "\"Be that as it may\" pivots from UX goals back to legal accuracy."
+    },
+    {
+      "id": "s466-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the understated C2 adverb: \"A twelve-page wall of legalese is ___ what regulators consider informed consent.\"",
+      "targetSentence": "A twelve-page wall of legalese is hardly what regulators consider informed consent.",
+      "options": [
+        "hardly",
+        "albeit",
+        "notwithstanding",
+        "whereby"
+      ],
+      "correctOption": "hardly",
+      "explanation": "\"Hardly\" delivers dry understatement meaning \"not at all\"."
+    },
+    {
+      "id": "s466-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the clearest plain-English paraphrase that preserves exact legal meaning.",
+      "flawedSentence": "Users hereinafter relinquish forever any right to revoke prior telemetry consent.",
+      "targetSentence": "Suffice it to say, you may revoke telemetry consent whenever you choose.",
+      "options": [
+        "Once you click accept, you can never change any privacy preference ever.",
+        "Users hereinafter relinquish forever any right to revoke prior telemetry consent.",
+        "Telemetry consent is maybe optional depending on whichever box you ignore.",
+        "Suffice it to say, you may revoke telemetry consent whenever you choose."
+      ],
+      "correctOption": "Suffice it to say, you may revoke telemetry consent whenever you choose.",
+      "explanation": "Eliminates archaic \"hereinafter\" jargon while stating the revocable right plainly."
+    },
+    {
+      "id": "s466-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact editorial principle.",
+      "targetSentence": "Try as product teams might to shorten disclosures, cutting corners invites fines.",
+      "hint": "Listen for \"Try as\", \"disclosures\", and \"cutting corners\".",
+      "explanation": "Balances concise UX copy with strict regulatory discipline."
+    },
+    {
+      "id": "s466-ex08",
+      "type": "speak_phrase",
+      "prompt": "Explain this privacy guarantee aloud in clear, reassuring plain English.",
+      "targetSentence": "We delete inactive accounts after ninety days, notwithstanding any marketing preferences.",
+      "phoneticTip": "Stress \"ninety days\" clearly and keep a steady, unhurried pace.",
+      "explanation": "Concrete timelines make data-retention commitments immediately clear to users."
+    },
+    {
+      "id": "s466-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Singkat kata, kebijakan privasi yang lugas membangun kepercayaan tanpa mengorbankan ketepatan hukum.",
+      "prompt": "Translate into natural C2 English: \"Singkat kata, kebijakan privasi yang lugas membangun kepercayaan tanpa mengorbankan ketepatan hukum.\"",
+      "targetSentence": "Suffice it to say, a plain-English privacy policy builds trust without sacrificing legal accuracy.",
+      "options": [
+        "A plain-English privacy policy sacrifices legal accuracy just to sound friendlier.",
+        "Notwithstanding user trust, legal accuracy requires removing every plain-English explanation.",
+        "Suffice it to say, a plain-English privacy policy builds trust without sacrificing legal accuracy.",
+        "Suffice it to say, dense legalese builds more trust than plain-English privacy notices."
+      ],
+      "correctOption": "Suffice it to say, a plain-English privacy policy builds trust without sacrificing legal accuracy.",
+      "explanation": "\"Singkat kata\" = \"Suffice it to say\"; \"kebijakan privasi yang lugas\" = \"a plain-English privacy policy\"."
+    },
+    {
+      "id": "s466-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Every user deserves a clear opt-out before we share anonymized analytics.\"",
+      "targetSentence": "Setiap pengguna berhak atas opsi penolakan yang jelas sebelum kami membagikan analitik anonim.",
+      "options": [
+        "Pengguna tidak memiliki opsi penolakan setelah analitik anonim dibagikan.",
+        "Setiap pengguna berhak atas opsi penolakan yang jelas sebelum kami membagikan analitik anonim.",
+        "Analitik anonim hanya tersedia bagi pengguna yang menolak ketentuan layanan.",
+        "Kami membagikan data pribadi pengguna secara otomatis tanpa persetujuan awal."
+      ],
+      "correctOption": "Setiap pengguna berhak atas opsi penolakan yang jelas sebelum kami membagikan analitik anonim.",
+      "explanation": "\"Opt-out\" diterjemahkan alami sebagai \"opsi penolakan\"."
+    },
+    {
+      "id": "s466-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each plain-English privacy term with its Indonesian equivalent.",
+      "targetSentence": "Matched four privacy and consent terms.",
+      "pairs": [
+        {
+          "left": "informed consent",
+          "right": "persetujuan berbasis informasi"
+        },
+        {
+          "left": "opt-out",
+          "right": "opsi penolakan"
+        },
+        {
+          "left": "legalese",
+          "right": "bahasa hukum berbelit"
+        },
+        {
+          "left": "data retention",
+          "right": "masa simpan data"
+        }
+      ],
+      "explanation": "Core terms for rewriting terms of service and privacy notices."
+    },
+    {
+      "id": "s466-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this legal-UX collaboration into natural order.",
+      "targetSentence": "Designer: Can we replace this whole liability block with a two-line tooltip? Counsel: We can condense the explanation, albeit without dropping the arbitration notice. Designer: Fair point—let us link the full clause right below the plain-English summary.",
+      "dialogueLines": [
+        {
+          "speaker": "Designer",
+          "text": "Fair point—let us link the full clause right below the plain-English summary."
+        },
+        {
+          "speaker": "Designer",
+          "text": "Can we replace this whole liability block with a two-line tooltip?"
+        },
+        {
+          "speaker": "Counsel",
+          "text": "We can condense the explanation, albeit without dropping the arbitration notice."
+        }
+      ],
+      "correctOrder": [
+        "Designer: Can we replace this whole liability block with a two-line tooltip?",
+        "Counsel: We can condense the explanation, albeit without dropping the arbitration notice.",
+        "Designer: Fair point—let us link the full clause right below the plain-English summary."
+      ],
+      "explanation": "Propose simplification -> preserve mandatory legal notice -> adopt layered disclosure."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s466-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 277,
+      "prompt": "[Review from Stage 277] Recover calmly when a live product demo stalls: \"Let me ___ to our recorded sandbox while the staging server restarts.\"",
+      "targetSentence": "Let me switch over to our recorded sandbox while the staging server restarts.",
+      "options": [
+        "switch over",
+        "complain",
+        "panic",
+        "shut down"
+      ],
+      "correctOption": "switch over",
+      "explanation": "Reviews Stage 277 calm backup framing during a live demo hiccup."
+    },
+    {
+      "id": "s466-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 465,
+      "prompt": "[Review from Stage 465] Complete the calm audit question: \"Independent logs must ___ every uptime claim in your proposal.\"",
+      "targetSentence": "Independent logs must corroborate every uptime claim in your proposal.",
+      "options": [
+        "speculate",
+        "overlook",
+        "fabricate",
+        "corroborate"
+      ],
+      "correctOption": "corroborate",
+      "explanation": "Reviews Stage 465 evidentiary precision verb \"corroborate\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

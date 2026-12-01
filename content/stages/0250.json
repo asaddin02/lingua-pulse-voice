@@ -1,0 +1,215 @@
+{
+  "stageId": 250,
+  "stageNumber": 250,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Unit 3 Final Boss: Independent Global Speaker",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Full B1 synthesis across work, travel & debate",
+  "vocabTheme": "Opinions, stories, interviews, solutions",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full B1 synthesis across work, travel & debate",
+    "grammarSummary": "Synthesize every Unit 3 skill—conditionals, indirect questions, passive processes, narrative reflection, and diplomatic softeners—to handle an international conference panel and networking reception with poise.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If I had known how welcoming this summit was, I would have applied two years ago.",
+      "Could you tell me how regional teams are trained before your product is deployed?",
+      "While rapid growth brings pressure, I would argue that clear communication protects quality."
+    ],
+    "indonesianNote": "Di tantangan penutup Unit 3 ini, padukan semua pola B1+ secara fleksibel: pertanyaan tidak langsung yang sopan, kalimat pasif untuk proses, argumen seimbang, dan pengandaian untuk menawarkan solusi.",
+    "vocab": [
+      {
+        "word": "summit",
+        "pos": "noun",
+        "ipa": "/ˈsʌmɪt/",
+        "meaningEn": "A major international conference bringing professionals together",
+        "glossId": "konferensi tingkat tinggi",
+        "example": "Speaking at the regional design summit was my biggest milestone this year."
+      },
+      {
+        "word": "perspective",
+        "pos": "noun",
+        "ipa": "/pərˈspɛktɪv/",
+        "meaningEn": "A particular way of viewing a problem or topic",
+        "glossId": "sudut pandang",
+        "example": "Working across Southeast Asia gave her a fresh perspective on mobile access."
+      },
+      {
+        "word": "diplomatic",
+        "pos": "adjective",
+        "ipa": "/ˌdɪpləˈmætɪk/",
+        "meaningEn": "Skilled at handling sensitive disagreements calmly and politely",
+        "glossId": "diplomatis",
+        "example": "A diplomatic reply turns a tough panel question into productive dialogue."
+      },
+      {
+        "word": "resilient",
+        "pos": "adjective",
+        "ipa": "/rɪˈzɪljənt/",
+        "meaningEn": "Able to recover quickly and adapt after setbacks",
+        "glossId": "tangguh menghadapi kendala",
+        "example": "Resilient travelers stay calm when sudden weather disrupts connections."
+      },
+      {
+        "word": "synthesis",
+        "pos": "noun",
+        "ipa": "/ˈsɪnθəsɪs/",
+        "meaningEn": "Combining different ideas or skills into one unified whole",
+        "glossId": "paduan menyeluruh",
+        "example": "Her talk offered a crisp synthesis of research data and field stories."
+      },
+      {
+        "word": "initiative",
+        "pos": "noun",
+        "ipa": "/ɪˈnɪʃətɪv/",
+        "meaningEn": "A new plan or program launched to solve a real need",
+        "glossId": "inisiatif baru",
+        "example": "Our cross-border mentorship initiative paired forty young engineers."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s250-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are at an international tech summit in Singapore. After your flight was rerouted last night, a conference organizer greets you at registration.",
+      "npcLine": "Welcome! I heard your connecting flight got delayed—how did you handle the rerouting?",
+      "prompt": "Explain calmly what happened using reported speech and a third conditional.",
+      "targetSentence": "The airline said the storm had grounded planes, so if I hadn't called my insurer early, I would have stayed stranded.",
+      "options": [
+        "The airline said the storm had grounded planes, so if I hadn't called my insurer early, I would have stayed stranded.",
+        "The airline told that the storm had grounded planes, so if I wouldn't have called early, I stayed stranded.",
+        "The airline said the storm had grounded planes, so if I hadn't called my insurer early, I would stayed stranded.",
+        "The airline said the storm grounded planes, so if I didn't call my insurer early, I would stay stranded."
+      ],
+      "correctOption": "The airline said the storm had grounded planes, so if I hadn't called my insurer early, I would have stayed stranded.",
+      "explanation": "Smoothly blends reported speech (\"said the storm had grounded\") with third conditional reflection."
+    },
+    {
+      "id": "s250-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "During a panel interview, the moderator asks about a turning point in your career.",
+      "npcLine": "What experience taught you the most about leading cross-border projects?",
+      "prompt": "Share a concise narrative reflection combining past habits and current fluency.",
+      "targetSentence": "I used to worry about speaking up, yet once I got used to leading weekly check-ins, our team thrived.",
+      "options": [
+        "I used to worry about speaking up, yet once I got used to leading weekly check-ins, our team thrived.",
+        "Once I get used to lead weekly check-ins, our team thrived last year.",
+        "I am used to worry about speaking up, until I used to lead weekly check-ins.",
+        "I used to worrying about speaking up, so I avoided all international projects."
+      ],
+      "correctOption": "I used to worry about speaking up, yet once I got used to leading weekly check-ins, our team thrived.",
+      "explanation": "Contrasts \"used to + base verb\" with \"got used to + -ing\" naturally in a story."
+    },
+    {
+      "id": "s250-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A panelist challenges your view on hybrid collaboration across time zones.",
+      "npcLine": "Don't you think distributed teams always lose creative speed compared with full-time offices?",
+      "prompt": "Give a diplomatic, balanced counterpoint using a softener and conditional.",
+      "targetSentence": "I see your point, though if teams kept clear async summaries, they would gain both focus and speed.",
+      "options": [
+        "I actually disagree completely, because full-time offices create too many distractions to move quickly.",
+        "I see your point, though if teams kept clear async summaries, they would gain both focus and speed.",
+        "I see your point, though if teams would keep clear async summaries, they would gain both focus and speed.",
+        "I see your point, though if teams kept clear async summaries, they will gain both focus and speed."
+      ],
+      "correctOption": "I see your point, though if teams kept clear async summaries, they would gain both focus and speed.",
+      "explanation": "Combines a diplomatic softener (\"I see your point, though...\") with a second conditional solution."
+    },
+    {
+      "id": "s250-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "During Q&A, an audience member asks about a regional rollout figure you do not have memorized.",
+      "npcLine": "Do you happen to know the exact retention percentage from your Bangkok pilot last quarter?",
+      "prompt": "Handle the follow-up smoothly with honesty and a clear commitment.",
+      "targetSentence": "That's a great question—I would rather verify the exact Bangkok figure and follow up by email tonight.",
+      "options": [
+        "That's a great question—I think the Bangkok retention was around seventy percent, though I am not certain.",
+        "I do not have the Bangkok numbers in front of me right now, so let's move on to the next question.",
+        "That's a great question—I would rather verifying the exact Bangkok figure and follow up tonight.",
+        "That's a great question—I would rather verify the exact Bangkok figure and follow up by email tonight."
+      ],
+      "correctOption": "That's a great question—I would rather verify the exact Bangkok figure and follow up by email tonight.",
+      "explanation": "Buying time + \"would rather + base verb\" + honest follow-up exemplifies B1+ poise."
+    },
+    {
+      "id": "s250-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "At the networking reception afterward, you meet a product lead whose sustainable hardware prototype caught your interest.",
+      "npcLine": "Thanks for coming by our booth! Feel free to ask anything about how we built this sensor.",
+      "prompt": "Ask a polished indirect question combining a relative clause and passive voice.",
+      "targetSentence": "Could you tell me where the recycled housings that are used in this prototype are manufactured?",
+      "options": [
+        "Could you tell me where did the recycled housings were manufactured?",
+        "Tell me who is manufacturing the housings who are using in this prototype?",
+        "Could you tell me where the recycled housings that are used in this prototype are manufactured?",
+        "Could you tell me where are the recycled housings manufactured right now?"
+      ],
+      "correctOption": "Could you tell me where the recycled housings that are used in this prototype are manufactured?",
+      "explanation": "Integrates indirect question order, defining relative clause, and present simple passive cleanly."
+    },
+    {
+      "id": "s250-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your Unit 3 capstone toast aloud with clear rhythm, emphasis, and confidence.",
+      "targetSentence": "If we keep sharing perspectives openly, we would build resilient initiatives that truly connect people.",
+      "phoneticTip": "Pause lightly after \"openly\", stress \"resilient initiatives\", and finish with a warm falling pitch.",
+      "explanation": "A strong closing statement showcases B1+ fluency across grammar, vocabulary, and delivery."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s250-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 249,
+      "prompt": "[Review from Stage 249] Complete: \"If you upload the hotel invoice, the insurer will ___ the stay.\"",
+      "targetSentence": "If you upload the hotel invoice, the insurer will reimburse the stay.",
+      "options": [
+        "reallocate",
+        "reimburse",
+        "restore",
+        "reroute"
+      ],
+      "correctOption": "reimburse",
+      "explanation": "Reviews Stage 249 travel insurance reimbursement vocabulary."
+    },
+    {
+      "id": "s250-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 246,
+      "prompt": "[Review from Stage 246] Complete: \"The deal won't close ___ both regional leads sign off.\"",
+      "targetSentence": "The deal won't close unless both regional leads sign off.",
+      "options": [
+        "whereas",
+        "though",
+        "unless",
+        "whose"
+      ],
+      "correctOption": "unless",
+      "explanation": "Reviews Stage 246 conditional connector \"unless\"."
+    },
+    {
+      "id": "s250-rev3",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 237,
+      "prompt": "[Review from Stage 237] Choose the polite indirect question with correct word order.",
+      "flawedSentence": "Could you tell me when does the closing keynote start?",
+      "targetSentence": "Could you tell me when the closing keynote starts?",
+      "options": [
+        "Could you tell me when is the closing keynote start?",
+        "Could you tell me when the closing keynote starting?",
+        "Could you tell me when does the closing keynote starts?",
+        "Could you tell me when the closing keynote starts?"
+      ],
+      "correctOption": "Could you tell me when the closing keynote starts?",
+      "explanation": "Reviews Stage 237 indirect question word order."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,266 @@
+{
+  "stageId": 33,
+  "stageNumber": 33,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Ordering Coffee & Pastries Clearly",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "\"Can I have...\" & \"I'd like...\"",
+  "vocabTheme": "Latte, iced, oat milk, muffin, to-go",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "\"Can I have...\" & \"I'd like...\"",
+    "grammarSummary": "Use \"Can I have...\" or \"I'd like...\" followed by size, temperature, milk choice, and \"for here\" or \"to go\", finishing with a warm \"please\".",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "Can I have a medium iced latte with oat milk, please?",
+      "I'd like a blueberry muffin to go, please.",
+      "Could I have a small black coffee for here?"
+    ],
+    "indonesianNote": "Di kedai kopi berbahasa Inggris, hindari berkata \"I want coffee\" karena terdengar terlalu langsung. Gunakan \"Can I have...\" atau \"I'd like...\" lalu akhiri dengan \"please\" agar terdengar ramah dan alami.",
+    "vocab": [
+      {
+        "word": "latte",
+        "pos": "noun",
+        "ipa": "/ˈlɑːteɪ/",
+        "meaningEn": "Espresso mixed with a generous amount of milk",
+        "glossId": "latte",
+        "example": "Can I have a hot vanilla latte, please?"
+      },
+      {
+        "word": "iced",
+        "pos": "adjective",
+        "ipa": "/aɪst/",
+        "meaningEn": "Served cold with ice cubes",
+        "glossId": "dingin dengan es",
+        "example": "I'd like an iced green tea this afternoon."
+      },
+      {
+        "word": "oat milk",
+        "pos": "noun",
+        "ipa": "/oʊt mɪlk/",
+        "meaningEn": "Plant-based milk made from oats",
+        "glossId": "susu gandum",
+        "example": "Could you make my cappuccino with oat milk?"
+      },
+      {
+        "word": "muffin",
+        "pos": "noun",
+        "ipa": "/ˈmʌfɪn/",
+        "meaningEn": "A small sweet baked cake eaten with coffee",
+        "glossId": "muffin",
+        "example": "I'd like a warm chocolate muffin to go."
+      },
+      {
+        "word": "to go",
+        "pos": "phrase",
+        "ipa": "/tuː ɡoʊ/",
+        "meaningEn": "Packed in a cup or bag to take away",
+        "glossId": "dibawa pulang",
+        "example": "Both drinks are to go, please."
+      },
+      {
+        "word": "pastry",
+        "pos": "noun",
+        "ipa": "/ˈpeɪstri/",
+        "meaningEn": "A baked treat like a croissant or danish",
+        "glossId": "kue panggang",
+        "example": "That butter pastry looks fresh from the oven."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s33-ex01",
+      "type": "speak_phrase",
+      "prompt": "Order an iced coffee politely with clear syllable stress.",
+      "targetSentence": "Can I have a medium iced latte, please?",
+      "phoneticTip": "Link \"Can I\" smoothly and lift your pitch slightly on \"please\".",
+      "explanation": "Standard polite cafe request with size and temperature before the drink."
+    },
+    {
+      "id": "s33-ex02",
+      "type": "speak_phrase",
+      "prompt": "Ask for a milk substitute clearly.",
+      "targetSentence": "I'd like a hot latte with oat milk, please.",
+      "phoneticTip": "Keep the /d/ in \"I'd\" light and stress \"hot\" and \"oat milk\".",
+      "explanation": "\"I'd like\" is a polite contraction of \"I would like\"."
+    },
+    {
+      "id": "s33-ex03",
+      "type": "speak_phrase",
+      "prompt": "Order a bakery item to take away.",
+      "targetSentence": "Can I have a blueberry muffin to go, please?",
+      "phoneticTip": "Stress \"BLUE-berry\" and \"MUF-fin\", then pause briefly before \"please\".",
+      "explanation": "Add \"to go\" at the end when you want takeaway packaging."
+    },
+    {
+      "id": "s33-ex04",
+      "type": "speak_phrase",
+      "prompt": "Request less ice in a friendly tone.",
+      "targetSentence": "Could I have an iced tea with light ice?",
+      "phoneticTip": "Pronounce final /t/ in \"light\" and keep /s/ crisp in \"ice\".",
+      "explanation": "\"Light ice\" is the natural cafe phrase for less ice."
+    },
+    {
+      "id": "s33-ex05",
+      "type": "speak_phrase",
+      "prompt": "Ask to have your pastry warmed up.",
+      "targetSentence": "I'd like this butter pastry warmed up, please.",
+      "phoneticTip": "Link \"warmed up\" smoothly and stress \"pastry\".",
+      "explanation": "Polite cafe customization using \"I'd like\" + item + \"warmed up\"."
+    },
+    {
+      "id": "s33-ex06",
+      "type": "speak_phrase",
+      "prompt": "Confirm that you are drinking inside the cafe.",
+      "targetSentence": "I'd like a small black coffee for here, please.",
+      "phoneticTip": "Stress \"small\", \"black\", and \"here\" clearly.",
+      "explanation": "Use \"for here\" when you plan to sit inside the cafe."
+    },
+    {
+      "id": "s33-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʌ/ vs /ɑː/).",
+      "targetSentence": "cup",
+      "options": [
+        "cop",
+        "cup"
+      ],
+      "correctOption": "cup",
+      "minimalPair": {
+        "targetWord": "cup",
+        "contrastWord": "cop",
+        "targetIpa": "/kʌp/",
+        "contrastIpa": "/kɑːp/",
+        "phonemeContrast": "/ʌ/ vs /ɑː/"
+      },
+      "phoneticTip": "Keep your mouth relaxed and centered for /ʌ/ in \"cup\".",
+      "explanation": "\"Cup\" uses relaxed central /ʌ/, whereas \"cop\" uses open back /ɑː/."
+    },
+    {
+      "id": "s33-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/p/ vs /b/).",
+      "targetSentence": "pay",
+      "options": [
+        "pay",
+        "bay"
+      ],
+      "correctOption": "pay",
+      "minimalPair": {
+        "targetWord": "pay",
+        "contrastWord": "bay",
+        "targetIpa": "/peɪ/",
+        "contrastIpa": "/beɪ/",
+        "phonemeContrast": "/p/ vs /b/"
+      },
+      "phoneticTip": "Listen for the clear puff of air at the start of \"pay\".",
+      "explanation": "\"Pay\" starts with aspirated /p/, contrasting with voiced /b/ in \"bay\"."
+    },
+    {
+      "id": "s33-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact cafe order you hear.",
+      "targetSentence": "Can I have an iced coffee with oat milk?",
+      "hint": "Listen for \"iced coffee\" and \"oat milk\".",
+      "explanation": "Common spoken cafe request combining temperature and milk choice."
+    },
+    {
+      "id": "s33-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the pastry order carefully.",
+      "targetSentence": "I'd like two muffins and a cup of tea.",
+      "hint": "Use the contraction \"I'd like\".",
+      "explanation": "Ordering multiple items clearly in one sentence."
+    },
+    {
+      "id": "s33-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this morning coffee counter exchange in order.",
+      "targetSentence": "Barista: Good morning! What can I get you? Maya: Can I have a large iced latte, please? Barista: Sure, is that for here or to go?",
+      "dialogueLines": [
+        {
+          "speaker": "Barista",
+          "text": "Sure, is that for here or to go?"
+        },
+        {
+          "speaker": "Barista",
+          "text": "Good morning! What can I get you?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Can I have a large iced latte, please?"
+        }
+      ],
+      "correctOrder": [
+        "Barista: Good morning! What can I get you?",
+        "Maya: Can I have a large iced latte, please?",
+        "Barista: Sure, is that for here or to go?"
+      ],
+      "explanation": "Greeting -> polite drink order -> dine-in or takeaway check."
+    },
+    {
+      "id": "s33-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pastry and milk customization dialogue.",
+      "targetSentence": "Barista: Would you like regular milk or oat milk? Kevin: Oat milk, please, and a chocolate muffin. Barista: Great, your order will be right up.",
+      "dialogueLines": [
+        {
+          "speaker": "Kevin",
+          "text": "Oat milk, please, and a chocolate muffin."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Great, your order will be right up."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Would you like regular milk or oat milk?"
+        }
+      ],
+      "correctOrder": [
+        "Barista: Would you like regular milk or oat milk?",
+        "Kevin: Oat milk, please, and a chocolate muffin.",
+        "Barista: Great, your order will be right up."
+      ],
+      "explanation": "Milk question -> customer choice + pastry -> confirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s33-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 32,
+      "prompt": "[Review from Stage 32] Complete: \"I packed ___ apple for the afternoon.\"",
+      "targetSentence": "I packed an apple for the afternoon.",
+      "options": [
+        "an",
+        "some",
+        "those",
+        "a"
+      ],
+      "correctOption": "an",
+      "explanation": "Reviews Stage 32 \"an\" before vowel-initial \"apple\"."
+    },
+    {
+      "id": "s33-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Choose the polite opener: \"___ me, is this seat free?\"",
+      "targetSentence": "Excuse me, is this seat free?",
+      "options": [
+        "Sorry",
+        "Thank",
+        "Excuse",
+        "Please"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "Reviews Stage 9 polite attention getter \"Excuse me\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

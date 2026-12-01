@@ -1,0 +1,318 @@
+{
+  "stageId": 247,
+  "stageNumber": 247,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Reviewing Relative Clauses & Passives",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Building complex B1 sentences",
+  "vocabTheme": "Descriptions & processes",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Building complex B1 sentences",
+    "grammarSummary": "Combine relative clauses (who, which, that, where, whose) with passive voice (is/was + past participle) to pack rich descriptions and process details into smooth, natural B1+ sentences.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "The solar ferry that was launched in Surabaya carries eighty commuters each morning.",
+      "Could you tell me where the studio that produces these woven textiles is located?",
+      "If the bridge which connects both islands were closed, cargo would reroute by sea."
+    ],
+    "indonesianNote": "Gabungkan klausa relatif (who/which/that/where) dengan kalimat pasif untuk menggabungkan dua kalimat pendek menjadi satu kalimat B1+ yang padat dan mengalir alami.",
+    "vocab": [
+      {
+        "word": "craftsman",
+        "pos": "noun",
+        "ipa": "/ˈkræftsmən/",
+        "meaningEn": "A skilled worker who makes fine goods by hand",
+        "glossId": "perajin terampil",
+        "example": "We met the craftsman who carved every cedar panel in the hall."
+      },
+      {
+        "word": "prototype",
+        "pos": "noun",
+        "ipa": "/ˈproʊtətaɪp/",
+        "meaningEn": "An early working model built to test a new design",
+        "glossId": "purwarupa",
+        "example": "The prototype that was tested in March passed every safety check."
+      },
+      {
+        "word": "sustainable",
+        "pos": "adjective",
+        "ipa": "/səˈsteɪnəbəl/",
+        "meaningEn": "Able to continue long term without harming natural resources",
+        "glossId": "berkelanjutan",
+        "example": "Buyers favor sustainable fabrics that are dyed with natural pigments."
+      },
+      {
+        "word": "facility",
+        "pos": "noun",
+        "ipa": "/fəˈsɪləti/",
+        "meaningEn": "A building equipped for a specialized industrial or service purpose",
+        "glossId": "fasilitas produksi",
+        "example": "That is the facility where rainwater is filtered for irrigation."
+      },
+      {
+        "word": "component",
+        "pos": "noun",
+        "ipa": "/kəmˈpoʊnənt/",
+        "meaningEn": "One essential part inside a larger machine or system",
+        "glossId": "komponen",
+        "example": "Each component that arrives at the port is scanned automatically."
+      },
+      {
+        "word": "restore",
+        "pos": "verb",
+        "ipa": "/rɪˈstɔːr/",
+        "meaningEn": "To repair an old building or artwork back to its original state",
+        "glossId": "memugar kembali",
+        "example": "The heritage library that was restored last year now hosts evening talks."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s247-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to combine an indirect question with a relative clause.",
+      "targetSentence": "Could you tell me where the prototype was tested?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "the",
+        "prototype",
+        "was",
+        "tested",
+        "were",
+        "testing"
+      ],
+      "hint": "Keep statement order \"the prototype was tested\" after \"where\".",
+      "explanation": "Past simple passive inside an indirect question sounds crisp and professional."
+    },
+    {
+      "id": "s247-ex02",
+      "type": "word_bank",
+      "prompt": "Build a conditional sentence containing a relative clause and passive voice.",
+      "targetSentence": "If a component that was shipped broke, we would replace it.",
+      "wordTiles": [
+        "if",
+        "a",
+        "component",
+        "that",
+        "was",
+        "shipped",
+        "broke",
+        "we",
+        "would",
+        "replace",
+        "it",
+        "shipping",
+        "will"
+      ],
+      "hint": "Modify \"a component\" with \"that was shipped\".",
+      "explanation": "Embedding a passive relative clause packs full context into one clean sentence."
+    },
+    {
+      "id": "s247-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask about a restored landmark.",
+      "targetSentence": "Do you know when the hall that we visited was restored?",
+      "wordTiles": [
+        "do",
+        "you",
+        "know",
+        "when",
+        "the",
+        "hall",
+        "that",
+        "we",
+        "visited",
+        "was",
+        "restored",
+        "did",
+        "restoring"
+      ],
+      "hint": "Place \"that we visited\" right after \"the hall\".",
+      "explanation": "Relative clause \"that we visited\" identifies the exact hall before passive \"was restored\"."
+    },
+    {
+      "id": "s247-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the relative clause: \"That is the craftsman ___ hand-woven baskets are exhibited in Bali.\"",
+      "targetSentence": "That is the craftsman whose hand-woven baskets are exhibited in Bali.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "correctOption": "whose",
+      "explanation": "Use \"whose\" to show possession before \"hand-woven baskets\"."
+    },
+    {
+      "id": "s247-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the complex conditional: \"If the facility where batteries ___ assembled expanded, hiring would double.\"",
+      "targetSentence": "If the facility where batteries are assembled expanded, hiring would double.",
+      "options": [
+        "are",
+        "be",
+        "is",
+        "was"
+      ],
+      "correctOption": "are",
+      "explanation": "Plural \"batteries\" takes present simple passive \"are assembled\"."
+    },
+    {
+      "id": "s247-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the relative pronoun and passive error.",
+      "flawedSentence": "If I bought a jacket who is made from sustainable linen, it would last years.",
+      "targetSentence": "If I bought a jacket that is made from sustainable linen, it would last years.",
+      "options": [
+        "If I bought a jacket where is made from sustainable linen, it would last years.",
+        "If I buy a jacket that is made from sustainable linen, it would lasted years.",
+        "If I bought a jacket that is made from sustainable linen, it would last years.",
+        "If I bought a jacket who is making from sustainable linen, it would last years."
+      ],
+      "correctOption": "If I bought a jacket that is made from sustainable linen, it would last years.",
+      "explanation": "Use \"that\" or \"which\" (never \"who\") for things like \"a jacket\"."
+    },
+    {
+      "id": "s247-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the complex B1 sentence accurately.",
+      "targetSentence": "The bridge which was built in 1998 is inspected every spring.",
+      "hint": "Notice two passives: \"was built\" and \"is inspected\".",
+      "explanation": "Combining past passive in a relative clause with present passive in the main clause is classic B1+."
+    },
+    {
+      "id": "s247-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this complex description aloud with natural phrasing pauses.",
+      "targetSentence": "If you visited the workshop where our ceramics are fired, you would love the kiln.",
+      "phoneticTip": "Pause lightly after \"fired\" and stress \"workshop\" and \"kiln\".",
+      "explanation": "Chunking relative clauses cleanly keeps long B1+ sentences effortless to speak."
+    },
+    {
+      "id": "s247-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Purwarupa yang diuji minggu lalu dibuat dari bahan berkelanjutan.",
+      "prompt": "Translate into English: \"Purwarupa yang diuji minggu lalu dibuat dari bahan berkelanjutan.\"",
+      "targetSentence": "The prototype that was tested last week is made from sustainable materials.",
+      "options": [
+        "The prototype where was testing last week made sustainable materials.",
+        "The prototype that was tested last week is made from sustainable materials.",
+        "The prototype who tested last week makes sustainable materials.",
+        "The craftsman that was tested last week built a sustainable prototype."
+      ],
+      "correctOption": "The prototype that was tested last week is made from sustainable materials.",
+      "explanation": "\"Yang diuji\" = \"that was tested\"; \"dibuat dari\" = \"is made from\"."
+    },
+    {
+      "id": "s247-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"This is the facility where solar components are inspected before export.\"",
+      "targetSentence": "Ini adalah fasilitas tempat komponen surya diperiksa sebelum diekspor.",
+      "options": [
+        "Ini adalah fasilitas tempat komponen surya diperiksa sebelum diekspor.",
+        "Fasilitas tersebut tidak pernah memeriksa komponen surya sebelum pengiriman.",
+        "Ini adalah perajin yang menjual komponen surya setelah diekspor.",
+        "Komponen surya ini dipugar kembali di fasilitas yang berbeda."
+      ],
+      "correctOption": "Ini adalah fasilitas tempat komponen surya diperiksa sebelum diekspor.",
+      "explanation": "\"Where ... are inspected\" diterjemahkan alami menjadi \"tempat ... diperiksa\"."
+    },
+    {
+      "id": "s247-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each descriptive and process word with its Indonesian meaning.",
+      "targetSentence": "Matched four description and process terms.",
+      "pairs": [
+        {
+          "left": "craftsman",
+          "right": "perajin terampil"
+        },
+        {
+          "left": "prototype",
+          "right": "purwarupa"
+        },
+        {
+          "left": "sustainable",
+          "right": "berkelanjutan"
+        },
+        {
+          "left": "restore",
+          "right": "memugar kembali"
+        }
+      ],
+      "explanation": "Key B1+ nouns and verbs for describing objects, places, and processes."
+    },
+    {
+      "id": "s247-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this museum tour exchange using relative clauses and passives.",
+      "targetSentence": "Visitor: Could you tell me who designed the timber roof that was restored in 2022? Curator: It was rebuilt by local craftsmen whose families have worked with teak for generations. Visitor: You can really see the care in every carved beam.",
+      "dialogueLines": [
+        {
+          "speaker": "Visitor",
+          "text": "You can really see the care in every carved beam."
+        },
+        {
+          "speaker": "Visitor",
+          "text": "Could you tell me who designed the timber roof that was restored in 2022?"
+        },
+        {
+          "speaker": "Curator",
+          "text": "It was rebuilt by local craftsmen whose families have worked with teak for generations."
+        }
+      ],
+      "correctOrder": [
+        "Visitor: Could you tell me who designed the timber roof that was restored in 2022?",
+        "Curator: It was rebuilt by local craftsmen whose families have worked with teak for generations.",
+        "Visitor: You can really see the care in every carved beam."
+      ],
+      "explanation": "Ask about the restored roof -> explain builders with passive + \"whose\" -> express appreciation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s247-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 246,
+      "prompt": "[Review from Stage 246] Complete: \"The backup generator starts automatically ___ the main grid fails.\"",
+      "targetSentence": "The backup generator starts automatically if the main grid fails.",
+      "options": [
+        "unless",
+        "though",
+        "if",
+        "would"
+      ],
+      "correctOption": "if",
+      "explanation": "Reviews Stage 246 zero conditional automatic rules."
+    },
+    {
+      "id": "s247-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 232,
+      "prompt": "[Review from Stage 232] Complete: \"Each espresso batch ___ sealed right after cooling.\"",
+      "targetSentence": "Each espresso batch is sealed right after cooling.",
+      "options": [
+        "are",
+        "were",
+        "be",
+        "is"
+      ],
+      "correctOption": "is",
+      "explanation": "Reviews Stage 232 singular present simple passive."
+    }
+  ],
+  "contentStatus": "authored"
+}

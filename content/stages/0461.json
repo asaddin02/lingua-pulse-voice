@@ -1,0 +1,318 @@
+{
+  "stageId": 461,
+  "stageNumber": 461,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Reading & Explaining Contract Fine Print",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Formal qualifiers (notwithstanding, whereby)",
+  "vocabTheme": "Indemnity, stipulation, precedent, breach",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Formal qualifiers (notwithstanding, whereby)",
+    "grammarSummary": "In high-stakes contract review, use formal concessives like \"notwithstanding\" and \"albeit\" alongside litotes (\"not entirely convinced\") to flag liability clauses with precision and restraint.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the broad indemnity language, our liability remains capped at annual fees.",
+      "Be that as it may, a material breach still triggers immediate termination rights.",
+      "Suffice it to say, that stipulation sets an awkward precedent for future renewals."
+    ],
+    "indonesianNote": "Kata penghubung hukum seperti \"notwithstanding\" (terlepas dari/meskipun ada) dan \"whereby\" (yang melaluinya) menjaga nuansa kontrak tetap presisi; padukan dengan litotes seperti \"not entirely convinced\" agar keberatan terdengar diplomatis namun tegas.",
+    "vocab": [
+      {
+        "word": "indemnity",
+        "pos": "noun",
+        "ipa": "/ɪnˈdɛmnəti/",
+        "meaningEn": "Contractual protection shifting financial liability for specified losses",
+        "glossId": "ganti rugi hukum",
+        "example": "Notwithstanding the mutual indemnity, third-party claims require separate written notice."
+      },
+      {
+        "word": "stipulation",
+        "pos": "noun",
+        "ipa": "/ˌstɪpjəˈleɪʃən/",
+        "meaningEn": "A specific condition or requirement written into an agreement",
+        "glossId": "ketentuan khusus",
+        "example": "Each renewal carries an explicit stipulation regarding quarterly audit windows."
+      },
+      {
+        "word": "precedent",
+        "pos": "noun",
+        "ipa": "/ˈprɛsɪdənt/",
+        "meaningEn": "An earlier ruling or clause guiding later decisions",
+        "glossId": "preseden hukum",
+        "example": "Waiving liquidated damages here could establish a costly commercial precedent."
+      },
+      {
+        "word": "material breach",
+        "pos": "noun",
+        "ipa": "/məˈtɪəriəl briːtʃ/",
+        "meaningEn": "A serious contract violation undermining the deal's core purpose",
+        "glossId": "pelanggaran kontrak mendasar",
+        "example": "Repeated failure to safeguard customer records constitutes a material breach."
+      },
+      {
+        "word": "notwithstanding",
+        "pos": "preposition",
+        "ipa": "/ˌnɑːtwɪθˈstændɪŋ/",
+        "meaningEn": "In spite of or overriding an earlier stated provision",
+        "glossId": "terlepas dari ketentuan",
+        "example": "Notwithstanding section four, confidentiality obligations survive termination for five years."
+      },
+      {
+        "word": "whereby",
+        "pos": "adverb",
+        "ipa": "/wɛərˈbaɪ/",
+        "meaningEn": "By which or through which a contractual mechanism operates",
+        "glossId": "yang melaluinya",
+        "example": "We drafted a cure clause whereby either side gets thirty days to remedy defaults."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s461-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to form a formal contractual override.",
+      "targetSentence": "Notwithstanding the indemnity cap, willful misconduct remains fully recoverable.",
+      "wordTiles": [
+        "notwithstanding",
+        "the",
+        "indemnity",
+        "cap",
+        "willful",
+        "misconduct",
+        "remains",
+        "fully",
+        "recoverable",
+        "whereas",
+        "partially"
+      ],
+      "hint": "Open with the formal preposition \"Notwithstanding\".",
+      "explanation": "\"Notwithstanding + NP\" overrides a previously stated cap or clause cleanly."
+    },
+    {
+      "id": "s461-ex02",
+      "type": "word_bank",
+      "prompt": "Build a diplomatic expression of doubt about a fine-print clause.",
+      "targetSentence": "I am not entirely convinced that this stipulation holds up.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "this",
+        "stipulation",
+        "holds",
+        "up",
+        "completely",
+        "waives"
+      ],
+      "hint": "Use the understated phrase \"not entirely convinced\".",
+      "explanation": "Litotes (\"not entirely convinced\") conveys firm legal skepticism without hostility."
+    },
+    {
+      "id": "s461-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this concessive observation about a narrow escape clause.",
+      "targetSentence": "Be that as it may, the breach clause still binds us.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "the",
+        "breach",
+        "clause",
+        "still",
+        "binds",
+        "us",
+        "however",
+        "frees"
+      ],
+      "hint": "Begin with the fixed concessive idiom \"Be that as it may\".",
+      "explanation": "\"Be that as it may\" acknowledges the other party's argument before pivoting back to binding terms."
+    },
+    {
+      "id": "s461-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the fine-print caveat: \"___ the narrow carve-out, downstream subcontractors still carry joint liability.\"",
+      "targetSentence": "Notwithstanding the narrow carve-out, downstream subcontractors still carry joint liability.",
+      "options": [
+        "Whereby",
+        "Albeit",
+        "Notwithstanding",
+        "Hardly"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "\"Notwithstanding\" takes a noun phrase directly to mean \"in spite of\"."
+    },
+    {
+      "id": "s461-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the precise connector: \"The schedule includes a clawback mechanism ___ unearned rebates revert within fifteen days.\"",
+      "targetSentence": "The schedule includes a clawback mechanism whereby unearned rebates revert within fifteen days.",
+      "options": [
+        "henceforth",
+        "whereby",
+        "albeit",
+        "notwithstanding"
+      ],
+      "correctOption": "whereby",
+      "explanation": "\"Whereby\" introduces the exact process or mechanism by which a clause operates."
+    },
+    {
+      "id": "s461-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the formal concessive error.",
+      "flawedSentence": "Notwithstanding that the vendor apologized, the precedent remains binding.",
+      "targetSentence": "Notwithstanding the vendor's apology, the precedent remains binding.",
+      "options": [
+        "Notwithstanding although the vendor apologized, the precedent remains binding.",
+        "Whereby the vendor apologized, the precedent remains binding.",
+        "Notwithstanding to apologize, the precedent remains binding.",
+        "Notwithstanding the vendor's apology, the precedent remains binding."
+      ],
+      "correctOption": "Notwithstanding the vendor's apology, the precedent remains binding.",
+      "explanation": "In crisp modern legal English, \"notwithstanding\" takes a noun phrase rather than a \"that\"-clause."
+    },
+    {
+      "id": "s461-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact summary of the contract review.",
+      "targetSentence": "Suffice it to say, that indemnification rider is hardly balanced.",
+      "hint": "Listen for \"Suffice it to say\" and \"hardly\".",
+      "explanation": "\"Suffice it to say\" paired with \"hardly\" delivers sharp executive understatement."
+    },
+    {
+      "id": "s461-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this measured objection aloud with calm authority.",
+      "targetSentence": "Try as they might to narrow the definition, the breach threshold remains clear.",
+      "phoneticTip": "Pause lightly after \"definition\" and drop your pitch on \"clear\".",
+      "explanation": "\"Try as [subject] might\" is an inverted C2 concessive emphasizing futility."
+    },
+    {
+      "id": "s461-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun klausul ganti ruginya luas, tanggung jawab kami tetap terbatas, meski dengan beberapa pengecualian.",
+      "prompt": "Translate into natural C2 English: \"Meskipun klausul ganti ruginya luas, tanggung jawab kami tetap terbatas, meski dengan beberapa pengecualian.\"",
+      "targetSentence": "Notwithstanding the broad indemnity clause, our liability stays capped, albeit with narrow exceptions.",
+      "options": [
+        "Notwithstanding the broad indemnity clause, our liability stays capped, albeit with narrow exceptions.",
+        "Because of the broad indemnity clause, our liability grows unlimited without exceptions.",
+        "Hardly any indemnity clause caps our liability even when exceptions disappear.",
+        "Whereby the indemnity clause is wide, our liability ends before any exceptions."
+      ],
+      "correctOption": "Notwithstanding the broad indemnity clause, our liability stays capped, albeit with narrow exceptions.",
+      "explanation": "\"Notwithstanding\" + \"albeit\" captures both formal concession and the narrow caveat."
+    },
+    {
+      "id": "s461-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Suffice it to say, signing that stipulation without counsel would cut corners we cannot afford.\"",
+      "targetSentence": "Singkat kata, menandatangani ketentuan khusus itu tanpa penasihat hukum sama saja mengambil jalan pintas yang berisiko tinggi.",
+      "options": [
+        "Terlepas dari nasihat hukum, kita tetap harus menandatangani ketentuan itu secepat mungkin.",
+        "Cukup dikatakan bahwa ketentuan khusus itu sudah disetujui oleh seluruh penasihat hukum.",
+        "Singkat kata, menandatangani ketentuan khusus itu tanpa penasihat hukum sama saja mengambil jalan pintas yang berisiko tinggi.",
+        "Menandatangani ketentuan khusus tanpa penasihat hukum adalah langkah hemat yang sangat disarankan."
+      ],
+      "correctOption": "Singkat kata, menandatangani ketentuan khusus itu tanpa penasihat hukum sama saja mengambil jalan pintas yang berisiko tinggi.",
+      "explanation": "\"Suffice it to say\" diterjemahkan secara alami sebagai \"Singkat kata\", dan \"cut corners\" sebagai \"mengambil jalan pintas\"."
+    },
+    {
+      "id": "s461-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each contract term with its accurate Indonesian equivalent.",
+      "targetSentence": "Matched four fine-print contract terms.",
+      "pairs": [
+        {
+          "left": "indemnity",
+          "right": "ganti rugi hukum"
+        },
+        {
+          "left": "stipulation",
+          "right": "ketentuan khusus"
+        },
+        {
+          "left": "precedent",
+          "right": "preseden hukum"
+        },
+        {
+          "left": "material breach",
+          "right": "pelanggaran kontrak mendasar"
+        }
+      ],
+      "explanation": "Core legal vocabulary for reading and explaining contract fine print."
+    },
+    {
+      "id": "s461-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this contract redline review into logical sequence.",
+      "targetSentence": "Counsel: Did you notice the automatic renewal stipulation buried in Exhibit B? Director: I did, and I am not entirely convinced the notice window is reasonable. Counsel: Agreed—let us add a rider whereby either party can opt out with thirty days' notice.",
+      "dialogueLines": [
+        {
+          "speaker": "Counsel",
+          "text": "Agreed—let us add a rider whereby either party can opt out with thirty days' notice."
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Did you notice the automatic renewal stipulation buried in Exhibit B?"
+        },
+        {
+          "speaker": "Director",
+          "text": "I did, and I am not entirely convinced the notice window is reasonable."
+        }
+      ],
+      "correctOrder": [
+        "Counsel: Did you notice the automatic renewal stipulation buried in Exhibit B?",
+        "Director: I did, and I am not entirely convinced the notice window is reasonable.",
+        "Counsel: Agreed—let us add a rider whereby either party can opt out with thirty days' notice."
+      ],
+      "explanation": "Flag the hidden clause -> express measured doubt -> propose a \"whereby\" amendment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s461-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "prompt": "[Review from Stage 269] Complete the concessive defense: \"___ the migration adds two weeks upfront, it eliminates recurring downtime.\"",
+      "targetSentence": "Granted that the migration adds two weeks upfront, it eliminates recurring downtime.",
+      "options": [
+        "Whereas to",
+        "Unless",
+        "Granted that",
+        "Because of"
+      ],
+      "correctOption": "Granted that",
+      "explanation": "Reviews Stage 269 concessive clauses when handling skeptical stakeholders."
+    },
+    {
+      "id": "s461-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Pick the transparent client update with clear mitigation framing.",
+      "flawedSentence": "The delivery might delay somehow, so maybe we check next Friday.",
+      "targetSentence": "Our shipment will slip by forty-eight hours, and we have already arranged expedited air freight.",
+      "options": [
+        "Our shipment will slip by forty-eight hours, and we have already arranged expedited air freight.",
+        "Nothing is wrong, although your package will not arrive on schedule.",
+        "The delivery might delay somehow, so maybe we check next Friday.",
+        "We delayed your order and hope it arrives eventually."
+      ],
+      "correctOption": "Our shipment will slip by forty-eight hours, and we have already arranged expedited air freight.",
+      "explanation": "Reviews Stage 289 early bad-news delivery paired with immediate mitigation."
+    }
+  ],
+  "contentStatus": "authored"
+}

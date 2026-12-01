@@ -1,0 +1,374 @@
+{
+  "testId": 22,
+  "code": "TOEIC-LIST",
+  "title": "TOEIC-Style Workplace Listening & Announcements",
+  "category": "TOEIC-Style Workplace",
+  "scoringScale": "Deterministic MCQ % + Estimated 0-495 Range",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t22-list-1",
+      "section": "listening",
+      "partLabel": "Part 1: Scene Description",
+      "prompt": "Listen to the scene description and choose the statement that best describes what is happening.",
+      "scriptOrPassage": "[Workplace Photo Scene: A technician in dark coveralls is kneeling beside an open office copy machine, replacing a toner cartridge while a toolbox rests on the carpet beside him.]",
+      "options": [
+        "A technician is servicing an office printer.",
+        "Two workers are carrying a copier down a hallway.",
+        "An employee is shredding stacks of paper.",
+        "A customer is purchasing ink at a retail counter."
+      ],
+      "correctOption": "A technician is servicing an office printer.",
+      "explanation": "The scene shows a technician kneeling beside an open copier to replace a toner cartridge."
+    },
+    {
+      "id": "t22-list-2",
+      "section": "listening",
+      "partLabel": "Part 1: Scene Description",
+      "prompt": "Listen to the scene description and choose the statement that accurately reflects the scene.",
+      "scriptOrPassage": "[Workplace Photo Scene: A sleek conference room is completely empty. Eight leather chairs are tucked neatly under a long glass table, and a carafe of water sits beside a stack of unused notepads.]",
+      "options": [
+        "Chairs have been arranged neatly around an unoccupied table.",
+        "A server is pouring water into glasses for guests.",
+        "Notepads are scattered across the floor near the door.",
+        "Attendees are taking notes around a glass table."
+      ],
+      "correctOption": "Chairs have been arranged neatly around an unoccupied table.",
+      "explanation": "The room is empty with eight chairs tucked neatly under the glass table."
+    },
+    {
+      "id": "t22-list-3",
+      "section": "listening",
+      "partLabel": "Part 1: Scene Description",
+      "prompt": "Listen to the scene description and select the most accurate statement.",
+      "scriptOrPassage": "[Workplace Photo Scene: Outside a downtown office tower, a courier in a reflective jacket is wheeling a hand truck loaded with three sealed cardboard cartons toward the revolving glass doors.]",
+      "options": [
+        "A security guard is locking the revolving glass doors.",
+        "A courier is pushing a cart of boxes toward a building entrance.",
+        "Pedestrians are unpacking cardboard cartons on the sidewalk.",
+        "A delivery van is being washed in a parking garage."
+      ],
+      "correctOption": "A courier is pushing a cart of boxes toward a building entrance.",
+      "explanation": "The courier is wheeling a hand truck with three sealed cartons toward the revolving doors."
+    },
+    {
+      "id": "t22-list-4",
+      "section": "listening",
+      "partLabel": "Part 1: Scene Description",
+      "prompt": "Listen to the scene description and select the statement that matches the image.",
+      "scriptOrPassage": "[Workplace Photo Scene: In a bright laboratory, a researcher wearing protective goggles and nitrile gloves is pipetting a clear liquid into a row of glass vials mounted on a metal rack.]",
+      "options": [
+        "A scientist is wiping down a glass window.",
+        "Two chemists are writing formulas on a chalkboard.",
+        "A researcher is transferring liquid into laboratory vials.",
+        "Several lab coats are hanging on a metal rack."
+      ],
+      "correctOption": "A researcher is transferring liquid into laboratory vials.",
+      "explanation": "The researcher is using a pipette to transfer liquid into glass vials on a rack."
+    },
+    {
+      "id": "t22-list-5",
+      "section": "listening",
+      "partLabel": "Part 1: Scene Description",
+      "prompt": "Listen to the scene description and choose the statement that best fits.",
+      "scriptOrPassage": "[Workplace Photo Scene: At a hotel reception desk, a front-desk agent is handing a plastic key card across the marble counter to a traveler holding a rolling suitcase and a garment bag.]",
+      "options": [
+        "A bellhop is loading luggage into a taxi trunk.",
+        "A receptionist is sweeping behind a marble desk.",
+        "A traveler is reading a flight departure board.",
+        "A guest is checking in at a hotel reception counter."
+      ],
+      "correctOption": "A guest is checking in at a hotel reception counter.",
+      "explanation": "The front-desk agent is handing a key card to a traveler with luggage at reception."
+    },
+    {
+      "id": "t22-list-6",
+      "section": "listening",
+      "partLabel": "Part 1: Scene Description",
+      "prompt": "Listen to the scene description and choose the most accurate statement.",
+      "scriptOrPassage": "[Workplace Photo Scene: Inside a bakery café, rows of freshly baked pastries are displayed behind a curved glass counter, while a barista adjusts the steam wand on an espresso machine.]",
+      "options": [
+        "The espresso machine is unplugged on a storage shelf.",
+        "A baker is kneading dough on a wooden dining table.",
+        "Customers are queuing outside in the rain.",
+        "Pastries are arranged inside a glass display case."
+      ],
+      "correctOption": "Pastries are arranged inside a glass display case.",
+      "explanation": "The scene describes rows of pastries displayed behind a curved glass counter."
+    },
+    {
+      "id": "t22-list-7",
+      "section": "listening",
+      "partLabel": "Part 2: Question-Response",
+      "prompt": "Choose the most natural and appropriate response to the spoken question.",
+      "scriptOrPassage": "Speaker: \"When is the accounting team supposed to submit the Q3 expense reconciliation?\"",
+      "options": [
+        "Yes, they reconciled all the invoices yesterday.",
+        "About fourteen hundred dollars in travel receipts.",
+        "By noon this Friday, according to the controller's memo.",
+        "In the third-floor conference room."
+      ],
+      "correctOption": "By noon this Friday, according to the controller's memo.",
+      "explanation": "A 'When' question requires a time or deadline ('By noon this Friday')."
+    },
+    {
+      "id": "t22-list-8",
+      "section": "listening",
+      "partLabel": "Part 2: Question-Response",
+      "prompt": "Choose the most natural and appropriate response to the spoken question.",
+      "scriptOrPassage": "Speaker: \"Who's covering the reception desk while Nadia attends the HR workshop?\"",
+      "options": [
+        "On the main floor near the elevators.",
+        "Trevor from Operations volunteered to fill in.",
+        "The workshop lasts about ninety minutes.",
+        "No, I haven't received the attendance sheet yet."
+      ],
+      "correctOption": "Trevor from Operations volunteered to fill in.",
+      "explanation": "A 'Who' question calls for a person ('Trevor from Operations')."
+    },
+    {
+      "id": "t22-list-9",
+      "section": "listening",
+      "partLabel": "Part 2: Question-Response",
+      "prompt": "Choose the most natural and appropriate response to the spoken question.",
+      "scriptOrPassage": "Speaker: \"Would you prefer to review the supplier contract before lunch or right after the client call?\"",
+      "options": [
+        "Right after the client call works better for me.",
+        "Yes, the supplier signed it last week.",
+        "I ordered sandwiches for the whole team.",
+        "At the downtown legal office."
+      ],
+      "correctOption": "Right after the client call works better for me.",
+      "explanation": "An alternative 'or' question is answered by selecting one of the two options rather than 'Yes/No'."
+    },
+    {
+      "id": "t22-list-10",
+      "section": "listening",
+      "partLabel": "Part 2: Question-Response",
+      "prompt": "Choose the most natural and appropriate response to the spoken statement.",
+      "scriptOrPassage": "Speaker: \"The air conditioning in Studio B still feels unusually warm.\"",
+      "options": [
+        "Because the studio is open until eight o'clock.",
+        "Facilities just ordered a replacement thermostat for that zone.",
+        "I already emailed the graphic design mockups.",
+        "No, I prefer taking the express shuttle."
+      ],
+      "correctOption": "Facilities just ordered a replacement thermostat for that zone.",
+      "explanation": "In TOEIC Part 2, a statement about a workplace issue is best answered with a relevant status update or action."
+    },
+    {
+      "id": "t22-list-11",
+      "section": "listening",
+      "partLabel": "Part 2: Question-Response",
+      "prompt": "Choose the most natural and appropriate response to the spoken question.",
+      "scriptOrPassage": "Speaker: \"Didn't the print shop already deliver the revised product brochures?\"",
+      "options": [
+        "I'll take the morning train to Osaka.",
+        "Yes, please print fifty more copies.",
+        "It's a glossy twelve-page catalog.",
+        "No, they called to say the courier is running an hour behind."
+      ],
+      "correctOption": "No, they called to say the courier is running an hour behind.",
+      "explanation": "Negative confirmation questions are answered directly with the actual delivery status."
+    },
+    {
+      "id": "t22-list-12",
+      "section": "listening",
+      "partLabel": "Part 2: Question-Response",
+      "prompt": "Choose the most natural and appropriate response to the spoken question.",
+      "scriptOrPassage": "Speaker: \"How can I request guest Wi-Fi credentials for our visiting auditors?\"",
+      "options": [
+        "Sure, I can drive them to the airport.",
+        "For three days starting Monday morning.",
+        "Submit a quick ticket on the IT portal—it generates a code instantly.",
+        "They are auditing the logistics branch."
+      ],
+      "correctOption": "Submit a quick ticket on the IT portal—it generates a code instantly.",
+      "explanation": "A 'How can I...' procedural question requires clear step-by-step instructions."
+    },
+    {
+      "id": "t22-list-13",
+      "section": "listening",
+      "partLabel": "Part 3: Office Dialogue — Procurement",
+      "prompt": "Why does the man suggest splitting the paper order between two vendors?",
+      "scriptOrPassage": "Woman: Have you placed the bulk order for recycled letterhead before next month's mailing? Man: Not yet. Our usual vendor, Pinecrest Paper, can only supply half the pallets by the fifteenth because one of their mills is under repair. Woman: We can't miss the shareholder mailing window. Man: Agreed—I'm thinking of taking what Pinecrest has in stock and sourcing the remaining half from Lakeshore Supply, even though their unit price is four percent higher.",
+      "options": [
+        "Pinecrest Paper cannot fulfill the full quantity by the deadline.",
+        "Company policy forbids using a single vendor for bulk stationery.",
+        "Lakeshore Supply offered a steep seasonal discount.",
+        "The shareholder mailing was expanded to twice as many recipients."
+      ],
+      "correctOption": "Pinecrest Paper cannot fulfill the full quantity by the deadline.",
+      "explanation": "Pinecrest can only supply half the pallets by the 15th due to mill repairs, so he proposes splitting the order."
+    },
+    {
+      "id": "t22-list-14",
+      "section": "listening",
+      "partLabel": "Part 3: Office Dialogue — IT Support",
+      "prompt": "What will the woman probably do next?",
+      "scriptOrPassage": "Man: IT Helpdesk, Marcus speaking. How can I help? Woman: Hi Marcus, it's Priya in Sales. Ever since I updated my CRM plugin this morning, my export-to-CSV button is grayed out, and I need the territory report for a two o'clock review. Man: That's a known permissions glitch in version 4.2. If you clear your browser cache and sign back in with single sign-on, the export button should reappear immediately. Woman: Got it, I'll try that right now and ping you if it stays locked.",
+      "options": [
+        "Clear her browser cache and sign back in",
+        "Reschedule the two o'clock sales review",
+        "Reinstall the entire operating system",
+        "Ask Marcus to email her the territory report manually"
+      ],
+      "correctOption": "Clear her browser cache and sign back in",
+      "explanation": "Priya confirms she will immediately try clearing her browser cache and signing back in."
+    },
+    {
+      "id": "t22-list-15",
+      "section": "listening",
+      "partLabel": "Part 3: Office Dialogue — Warehouse Logistics",
+      "prompt": "What problem occurred at Loading Dock 3?",
+      "scriptOrPassage": "Woman: Carlos, why is the cold-chain truck from Rotterdam still idling in the yard? Man: The dock leveler on Bay 3 jammed halfway up this morning, so we couldn't roll the temperature-controlled pallets straight into the chiller. Woman: Did we reroute them? Man: Yes, I cleared Bay 5 and moved the dry-goods trailer over to the staging lot so the perishable shipment gets unloaded first.",
+      "options": [
+        "The customs invoice was missing from the manifest.",
+        "Bay 5 was closed for floor resurfacing.",
+        "The dock leveler at Bay 3 jammed halfway up.",
+        "The Rotterdam truck arrived with a broken refrigeration unit."
+      ],
+      "correctOption": "The dock leveler at Bay 3 jammed halfway up.",
+      "explanation": "Carlos explicitly explains that the dock leveler on Bay 3 jammed halfway up."
+    },
+    {
+      "id": "t22-list-16",
+      "section": "listening",
+      "partLabel": "Part 3: Office Dialogue — Business Travel",
+      "prompt": "Why does the man recommend booking the hotel near Central Rail?",
+      "scriptOrPassage": "Woman: I'm finalizing hotel rooms for the four engineers heading to Zurich next week. The lakeside hotel is slightly cheaper per night, though it's forty minutes from the client's lab. Man: Given that they'll be carrying heavy calibration gear every morning, let's put them at the hotel next to Central Rail. The direct tram drops them right outside the client's gate in twelve minutes, and breakfast is included.",
+      "options": [
+        "It includes free meeting rooms for client presentations.",
+        "It offers the lowest nightly room rate in Zurich.",
+        "It has a private shuttle to the airport.",
+        "It gives the team a short direct tram ride to the client's lab."
+      ],
+      "correctOption": "It gives the team a short direct tram ride to the client's lab.",
+      "explanation": "He recommends the Central Rail hotel because a 12-minute direct tram takes them right to the client's gate while carrying heavy gear."
+    },
+    {
+      "id": "t22-list-17",
+      "section": "listening",
+      "partLabel": "Part 3: Office Dialogue — HR Recruitment",
+      "prompt": "What does the woman agree to send before the panel interview?",
+      "scriptOrPassage": "Man: We've narrowed the Senior Data Analyst search down to three finalists for Thursday's panel. Do we have a standardized scoring rubric yet? Woman: I drafted one yesterday covering SQL fluency, stakeholder storytelling, and experiment design. I'll circulate the scorecard and each candidate's portfolio link to the interviewers by four o'clock today so everyone comes prepared.",
+      "options": [
+        "Travel reimbursement forms for the three finalists",
+        "The interview scorecard and candidate portfolio links",
+        "Salary band approvals from Finance",
+        "A revised job description for external recruiters"
+      ],
+      "correctOption": "The interview scorecard and candidate portfolio links",
+      "explanation": "She says she will circulate the scorecard and each candidate's portfolio link by 4:00 p.m."
+    },
+    {
+      "id": "t22-list-18",
+      "section": "listening",
+      "partLabel": "Part 3: Office Dialogue — Facilities & Events",
+      "prompt": "What adjustment do the speakers decide to make for the town hall?",
+      "scriptOrPassage": "Woman: We just hit 140 RSVPs for Wednesday's all-hands town hall, and the fourth-floor auditorium only seats 110 comfortably. Man: Should we move it off-site? Woman: That's tough on two days' notice. Let's keep the executives and department leads in the auditorium and set up a live overflow feed with Q&A microphones in the third-floor lounge.",
+      "options": [
+        "Restrict attendance to department leads only",
+        "Rent a hotel ballroom across the street",
+        "Add a live overflow feed with microphones in the third-floor lounge",
+        "Split the town hall into two separate days"
+      ],
+      "correctOption": "Add a live overflow feed with microphones in the third-floor lounge",
+      "explanation": "They decide to keep leads in the auditorium and stream an overflow feed with Q&A mics in the third-floor lounge."
+    },
+    {
+      "id": "t22-list-19",
+      "section": "listening",
+      "partLabel": "Part 4: Short Talk — Voicemail Message",
+      "prompt": "Why is the caller leaving a voicemail for Mr. Alvarez?",
+      "scriptOrPassage": "Hello Mr. Alvarez, this is Rachel from Beacon Catering calling about your law firm's Friday retirement luncheon. We received your updated headcount of sixty-five guests, including eight vegan meals. However, our pastry kitchen is currently out of fresh raspberries for the tartlets. Would you like us to substitute glazed poached pears or dark-chocolate ganache tarts? Please let me know by two p.m. today so we can prep tonight.",
+      "options": [
+        "To ask which dessert substitute he prefers due to an ingredient shortage",
+        "To request a fifty-percent deposit before Friday",
+        "To notify him that the vegan meals cannot be prepared",
+        "To confirm the delivery address for the law firm"
+      ],
+      "correctOption": "To ask which dessert substitute he prefers due to an ingredient shortage",
+      "explanation": "Rachel explains they are out of raspberries and asks him to choose between poached pears or dark-chocolate tarts."
+    },
+    {
+      "id": "t22-list-20",
+      "section": "listening",
+      "partLabel": "Part 4: Short Talk — Airport Announcement",
+      "prompt": "What should passengers traveling to Frankfurt do right now?",
+      "scriptOrPassage": "May I have your attention, please. Due to late-arriving cabin crew, Flight 418 to Frankfurt has been reassigned from Gate C7 to Gate C19, located at the far end of the concourse. Boarding will begin in twenty-five minutes. Passengers requiring wheelchair assistance should check in with the agent at Gate C19 immediately so we can pre-board you comfortably.",
+      "options": [
+        "Collect meal vouchers at Gate C7",
+        "Proceed to Gate C19 at the far end of the concourse",
+        "Rebook their tickets at the main ticketing hall",
+        "Remain seated until an announcement for Gate C7 is made"
+      ],
+      "correctOption": "Proceed to Gate C19 at the far end of the concourse",
+      "explanation": "Flight 418 has been moved from Gate C7 to Gate C19."
+    },
+    {
+      "id": "t22-list-21",
+      "section": "listening",
+      "partLabel": "Part 4: Short Talk — Train Station Announcement",
+      "prompt": "How will passengers reach Harbor Point Station this afternoon?",
+      "scriptOrPassage": "Good afternoon, commuters. Signal upgrade work between Westbridge and Harbor Point Station is underway until five p.m. today. Eastbound express trains will terminate at Westbridge, where complimentary shuttle buses departing every ten minutes from Exit B will carry passengers directly to Harbor Point. Normal rail service resumes at five-fifteen.",
+      "options": [
+        "By walking along the Harbor Point pedestrian bridge",
+        "By transferring to a westbound express train",
+        "By waiting at Westbridge until five-fifteen",
+        "By taking complimentary shuttle buses from Westbridge Exit B"
+      ],
+      "correctOption": "By taking complimentary shuttle buses from Westbridge Exit B",
+      "explanation": "Trains terminate at Westbridge, and free shuttle buses from Exit B take riders to Harbor Point."
+    },
+    {
+      "id": "t22-list-22",
+      "section": "listening",
+      "partLabel": "Part 4: Short Talk — Meeting Introduction",
+      "prompt": "What is the main purpose of today's kickoff meeting?",
+      "scriptOrPassage": "Thanks for joining on time, everyone. Before we dive into the slides, let me frame today's kickoff: we're aligning Engineering, Support, and Legal on the rollout of our self-service warranty portal, which goes live on November third. Today we won't finalize visual mockups—our goal is to lock down the data-retention policy and assign owners for customer migration testing.",
+      "options": [
+        "To celebrate the launch of the warranty portal",
+        "To finalize the data-retention policy and assign migration testing owners",
+        "To approve the final color palette for the portal",
+        "To review annual support ticket volume from last year"
+      ],
+      "correctOption": "To finalize the data-retention policy and assign migration testing owners",
+      "explanation": "The speaker explicitly states the goal is to lock down the data-retention policy and assign owners for migration testing."
+    },
+    {
+      "id": "t22-list-23",
+      "section": "listening",
+      "partLabel": "Part 4: Short Talk — Recorded Store Message",
+      "prompt": "When can customers speak with a bicycle mechanic?",
+      "scriptOrPassage": "You've reached Ridgeway Cycles, your neighborhood commuter bike shop. Our retail showroom is open Tuesday through Sunday from ten a.m. to seven p.m. Please note that our repair workshop closes at five-thirty on weekdays and does not accept walk-in tune-ups on Sundays, though you can drop off a bike for Monday service anytime during showroom hours.",
+      "options": [
+        "On Monday mornings starting at ten a.m.",
+        "On Sundays between ten a.m. and seven p.m.",
+        "Twenty-four hours a day via the online chat",
+        "On weekdays before five-thirty p.m."
+      ],
+      "correctOption": "On weekdays before five-thirty p.m.",
+      "explanation": "The showroom is closed Mondays, Sunday has no walk-in tune-ups, and the workshop is open until 5:30 p.m. on weekdays."
+    },
+    {
+      "id": "t22-list-24",
+      "section": "listening",
+      "partLabel": "Part 4: Short Talk — Radio Business Update",
+      "prompt": "According to the broadcast, why did MetroPort Logistics expand its night-shift fleet?",
+      "scriptOrPassage": "In regional business news, MetroPort Logistics announced this morning that it has added forty electric delivery vans to its overnight urban fleet. Company executives say shifting bulk retail restocking to between midnight and five a.m. has cut average route times by thirty-two percent and eliminated daytime double-parking fines across the city center.",
+      "options": [
+        "To speed up delivery routes and avoid daytime parking fines",
+        "To replace retired long-haul diesel trains",
+        "To comply with a new ban on daytime trucks",
+        "To launch a same-hour grocery delivery app"
+      ],
+      "correctOption": "To speed up delivery routes and avoid daytime parking fines",
+      "explanation": "Executives credit overnight restocking with cutting route times by 32% and eliminating daytime double-parking fines."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

@@ -1,0 +1,199 @@
+{
+  "stageId": 105,
+  "stageNumber": 105,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Solving a Hotel Room Problem",
+  "focusTag": "polite_requests",
+  "grammarFocus": "\"There seems to be a problem with...\"",
+  "vocabTheme": "Air conditioning, towels, noise, keycard",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "\"There seems to be a problem with...\"",
+    "grammarSummary": "When reporting a room issue at a hotel, soften the complaint with \"Excuse me\", \"Sorry to bother you\", or \"There seems to be a problem with...\", then ask politely for a fix.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, there seems to be a problem with my keycard.",
+      "Sorry to bother you, could you send up two fresh towels, please?",
+      "Could someone check the air conditioning in Room 408?"
+    ],
+    "indonesianNote": "Saat menyampaikan keluhan di hotel, awali dengan \"Excuse me\" atau \"Sorry to bother you\" diikuti \"There seems to be a problem with...\" agar tetap sopan namun tegas.",
+    "vocab": [
+      {
+        "word": "air conditioning",
+        "pos": "noun",
+        "ipa": "/ɛər kənˈdɪʃənɪŋ/",
+        "meaningEn": "A system that cools the air inside a room",
+        "glossId": "pendingin ruangan",
+        "example": "The air conditioning in our room is blowing warm air."
+      },
+      {
+        "word": "towels",
+        "pos": "noun",
+        "ipa": "/ˈtaʊəlz/",
+        "meaningEn": "Soft cloths used to dry yourself after showering",
+        "glossId": "handuk",
+        "example": "Could housekeeping bring two clean towels to Room 302?"
+      },
+      {
+        "word": "noise",
+        "pos": "noun",
+        "ipa": "/nɔɪz/",
+        "meaningEn": "Loud or unpleasant sound that disturbs rest",
+        "glossId": "kebisingan",
+        "example": "There is loud street noise outside our window."
+      },
+      {
+        "word": "keycard",
+        "pos": "noun",
+        "ipa": "/ˈkiːkɑːrd/",
+        "meaningEn": "A plastic card used to unlock a hotel door",
+        "glossId": "kartu kunci",
+        "example": "My keycard stopped working after lunch."
+      },
+      {
+        "word": "maintenance",
+        "pos": "noun",
+        "ipa": "/ˈmeɪntənəns/",
+        "meaningEn": "Hotel staff who fix broken equipment in rooms",
+        "glossId": "teknisi perawatan",
+        "example": "Thank you for sending maintenance right away."
+      },
+      {
+        "word": "switch",
+        "pos": "verb",
+        "ipa": "/swɪtʃ/",
+        "meaningEn": "To change from one room or item to another",
+        "glossId": "pindah atau tukar",
+        "example": "Could we switch to a quieter floor tonight?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s105-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You just returned to your hotel room after dinner, and your plastic keycard blinks red instead of opening the door. You walk down to the front desk.",
+      "npcLine": "Good evening! How can I help you tonight?",
+      "prompt": "Report the keycard issue politely and ask for a reset.",
+      "targetSentence": "Excuse me, there seems to be a problem with my keycard—could you reset it, please?",
+      "options": [
+        "Excuse me, there seem to be a problem with my keycard—could you resetting it?",
+        "Good evening, I'd like to check out early tomorrow morning, please.",
+        "Your door lock is broken and I am stuck outside—fix my card right now.",
+        "Excuse me, there seems to be a problem with my keycard—could you reset it, please?"
+      ],
+      "correctOption": "Excuse me, there seems to be a problem with my keycard—could you reset it, please?",
+      "explanation": "\"Excuse me, there seems to be a problem with...\" states the issue calmly and politely."
+    },
+    {
+      "id": "s105-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk resets your card and asks if everything else in Room 412 is comfortable.",
+      "npcLine": "Here is your new keycard. Is everything else okay in Room 412?",
+      "prompt": "Politely mention that the air conditioning is not cooling.",
+      "targetSentence": "Sorry to bother you, but the air conditioning isn't cooling—could someone check it?",
+      "options": [
+        "Sorry to bother you, but the air conditioning isn't cooling—could someone check it?",
+        "The air conditioning doesn't work at all—send someone up to fix it now.",
+        "Sorry to bother you, but the air conditioning aren't cooling—could someone checking it?",
+        "Yes, everything in Room 412 is comfortable, thank you for asking."
+      ],
+      "correctOption": "Sorry to bother you, but the air conditioning isn't cooling—could someone check it?",
+      "explanation": "Combining \"Sorry to bother you\" with \"could someone check it?\" gets fast, friendly help."
+    },
+    {
+      "id": "s105-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk calls maintenance and asks if you need any bathroom items while you wait.",
+      "npcLine": "Maintenance will be up in ten minutes. Do you need anything else for the room?",
+      "prompt": "Ask politely for fresh towels.",
+      "targetSentence": "Yes, please—could you send two fresh towels as well?",
+      "options": [
+        "No thank you, I have everything I need in the room.",
+        "Yes, please—could you send two fresh towels as well?",
+        "Send two fresh towels up to my room right away.",
+        "Yes, please—could you sending two fresh towels as well?"
+      ],
+      "correctOption": "Yes, please—could you send two fresh towels as well?",
+      "explanation": "\"Yes, please—could you send...\" is a natural, courteous follow-up request."
+    },
+    {
+      "id": "s105-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Later that evening, construction noise starts right outside your window. You call reception.",
+      "npcLine": "Front desk speaking. How may I assist you?",
+      "prompt": "Explain the noise problem and ask if a room switch is possible.",
+      "targetSentence": "Sorry, there is loud noise outside—could I switch to a quieter room, please?",
+      "options": [
+        "It's way too noisy out here—move me to another room immediately.",
+        "Sorry, could you tell me what time breakfast starts tomorrow morning?",
+        "Sorry, there is loud noise outside—could I switched to a quieter room?",
+        "Sorry, there is loud noise outside—could I switch to a quieter room, please?"
+      ],
+      "correctOption": "Sorry, there is loud noise outside—could I switch to a quieter room, please?",
+      "explanation": "\"Could I switch to a quieter room, please?\" clearly asks for a practical solution."
+    },
+    {
+      "id": "s105-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk offers you a quiet room on the seventh floor right away.",
+      "npcLine": "I have a quiet room ready on the seventh floor. Would you like to move now?",
+      "prompt": "Accept the offer and ask if a staff member can help with your luggage.",
+      "targetSentence": "Thank you so much! Could someone help me carry my bags upstairs?",
+      "options": [
+        "Fine, send someone up now to move my suitcases to the seventh floor.",
+        "No thanks, I will just stay in Room 412 until tomorrow morning.",
+        "Thank you so much! Could someone help me carry my bags upstairs?",
+        "Thank you so much! Could someone helping me carry my bags upstairs?"
+      ],
+      "correctOption": "Thank you so much! Could someone help me carry my bags upstairs?",
+      "explanation": "Expressing thanks before making a second request keeps the tone warm."
+    },
+    {
+      "id": "s105-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this closing thank-you line aloud to the reception staff.",
+      "targetSentence": "Thanks for fixing everything so quickly tonight!",
+      "phoneticTip": "Stress \"Thanks\" and \"quickly\" with warm falling intonation.",
+      "explanation": "A genuine thank-you ends a hotel problem smoothly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s105-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 104,
+      "prompt": "[Review from Stage 104] Complete: \"Could we ___ to a room with a garden view?\"",
+      "targetSentence": "Could we upgrade to a room with a garden view?",
+      "options": [
+        "upgrade",
+        "upgraded",
+        "upgrades",
+        "upgrading"
+      ],
+      "correctOption": "upgrade",
+      "explanation": "Reviews base verb after \"Could we\" from Stage 104."
+    },
+    {
+      "id": "s105-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 95,
+      "prompt": "[Review from Stage 95] Choose the polite way to correct a mistake.",
+      "flawedSentence": "Excuse me, I actually order the grilled fish.",
+      "targetSentence": "Excuse me, I actually ordered the grilled fish.",
+      "options": [
+        "Excuse me, I am actually ordered the grilled fish.",
+        "Excuse me, I actually ordering the grilled fish.",
+        "Excuse me, I actually ordered the grilled fish.",
+        "Excuse me, I actually orders the grilled fish."
+      ],
+      "correctOption": "Excuse me, I actually ordered the grilled fish.",
+      "explanation": "Use past simple \"ordered\" to refer to your earlier order."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,41 @@
+[
+  { "id": "streak_1", "title": "First Spark", "description": "Maintain a 1-day learning streak", "icon": "🔥", "category": "streak", "target": 1, "metric": "longestStreak" },
+  { "id": "streak_3", "title": "Three-Day Rhythm", "description": "Maintain a 3-day learning streak", "icon": "🔥", "category": "streak", "target": 3, "metric": "longestStreak" },
+  { "id": "streak_7", "title": "Weekly Habit", "description": "Maintain a 7-day learning streak", "icon": "⚡", "category": "streak", "target": 7, "metric": "longestStreak" },
+  { "id": "streak_14", "title": "Fortnight Focus", "description": "Maintain a 14-day learning streak", "icon": "🌟", "category": "streak", "target": 14, "metric": "longestStreak" },
+  { "id": "streak_30", "title": "Monthly Discipline", "description": "Maintain a 30-day learning streak", "icon": "🏆", "category": "streak", "target": 30, "metric": "longestStreak" },
+  { "id": "streak_100", "title": "Centurion Streak", "description": "Maintain a 100-day learning streak", "icon": "👑", "category": "streak", "target": 100, "metric": "longestStreak" },
+
+  { "id": "stages_1", "title": "First Step", "description": "Complete your first stage", "icon": "🌱", "category": "stages", "target": 1, "metric": "stagesCompleted" },
+  { "id": "stages_5", "title": "Getting Momentum", "description": "Complete 5 stages", "icon": "🚶", "category": "stages", "target": 5, "metric": "stagesCompleted" },
+  { "id": "stages_10", "title": "Double Digits", "description": "Complete 10 stages", "icon": "🎯", "category": "stages", "target": 10, "metric": "stagesCompleted" },
+  { "id": "stages_25", "title": "Path Walker", "description": "Complete 25 stages", "icon": "🧭", "category": "stages", "target": 25, "metric": "stagesCompleted" },
+  { "id": "stages_50", "title": "Half-Century", "description": "Complete 50 stages", "icon": "🏅", "category": "stages", "target": 50, "metric": "stagesCompleted" },
+  { "id": "stages_100", "title": "Century Club", "description": "Complete 100 stages", "icon": "💯", "category": "stages", "target": 100, "metric": "stagesCompleted" },
+  { "id": "stages_250", "title": "Halfway to Mastery", "description": "Complete 250 stages", "icon": "⛰️", "category": "stages", "target": 250, "metric": "stagesCompleted" },
+  { "id": "stages_500", "title": "Grandmaster Path", "description": "Complete all 500 stages", "icon": "🎓", "category": "stages", "target": 500, "metric": "stagesCompleted" },
+
+  { "id": "unit_1_done", "title": "A1 Foundations Clear", "description": "Complete all 80 stages in Unit 1 (A1/A1+)", "icon": "📘", "category": "mastery", "target": 80, "metric": "unit1Completed" },
+  { "id": "unit_2_done", "title": "A2 Everyday Survival Clear", "description": "Complete all 85 stages in Unit 2 (A2/A2+)", "icon": "📗", "category": "mastery", "target": 85, "metric": "unit2Completed" },
+  { "id": "unit_3_done", "title": "B1 Independent Clear", "description": "Complete all 85 stages in Unit 3 (B1/B1+)", "icon": "📙", "category": "mastery", "target": 85, "metric": "unit3Completed" },
+  { "id": "unit_4_done", "title": "B2 Workplace Fluency Clear", "description": "Complete all 85 stages in Unit 4 (B2/B2+)", "icon": "💼", "category": "mastery", "target": 85, "metric": "unit4Completed" },
+  { "id": "unit_5_done", "title": "C1 Executive Clear", "description": "Complete all 85 stages in Unit 5 (C1/C1+)", "icon": "🏛️", "category": "mastery", "target": 85, "metric": "unit5Completed" },
+  { "id": "unit_6_done", "title": "C2 Native Mastery Clear", "description": "Complete all 80 stages in Unit 6 (C2/C2+)", "icon": "🌟", "category": "mastery", "target": 80, "metric": "unit6Completed" },
+
+  { "id": "xp_100", "title": "XP Starter", "description": "Earn 100 total XP", "icon": "✨", "category": "xp", "target": 100, "metric": "xp" },
+  { "id": "xp_500", "title": "XP Rising", "description": "Earn 500 total XP", "icon": "🚀", "category": "xp", "target": 500, "metric": "xp" },
+  { "id": "xp_2000", "title": "XP Powerhouse", "description": "Earn 2,000 total XP", "icon": "💎", "category": "xp", "target": 2000, "metric": "xp" },
+  { "id": "xp_10000", "title": "XP Legend", "description": "Earn 10,000 total XP", "icon": "🌠", "category": "xp", "target": 10000, "metric": "xp" },
+
+  { "id": "perfect_1", "title": "Flawless Run", "description": "Finish 1 stage with 100% accuracy", "icon": "🎯", "category": "mastery", "target": 1, "metric": "perfectStages" },
+  { "id": "perfect_10", "title": "Precision Specialist", "description": "Finish 10 stages with 100% accuracy", "icon": "💎", "category": "mastery", "target": 10, "metric": "perfectStages" },
+  { "id": "legendary_1", "title": "First Legendary Crown", "description": "Complete 1 timed Legendary stage with no hints", "icon": "👑", "category": "mastery", "target": 1, "metric": "legendaryStages" },
+  { "id": "legendary_10", "title": "Legendary Collector", "description": "Complete 10 Legendary stages", "icon": "🏅", "category": "mastery", "target": 10, "metric": "legendaryStages" },
+
+  { "id": "srs_10", "title": "Spaced Recall Novice", "description": "Complete 10 SM-2 spaced repetition reviews", "icon": "🧠", "category": "skills", "target": 10, "metric": "srsReviewsCompleted" },
+  { "id": "srs_50", "title": "Long-Term Memory", "description": "Complete 50 SM-2 spaced repetition reviews", "icon": "🧠", "category": "skills", "target": 50, "metric": "srsReviewsCompleted" },
+  { "id": "phoneme_10", "title": "Sharp Ears", "description": "Complete 10 minimal-pair discrimination drills", "icon": "👂", "category": "skills", "target": 10, "metric": "phonemeDrillsCompleted" },
+  { "id": "exams_1", "title": "Exam Ready", "description": "Complete your first exam-style practice test", "icon": "📝", "category": "exams", "target": 1, "metric": "testsCompleted" },
+  { "id": "exams_5", "title": "Test Veteran", "description": "Complete 5 exam-style practice tests", "icon": "📋", "category": "exams", "target": 5, "metric": "testsCompleted" },
+  { "id": "gems_500", "title": "Gem Hoarder", "description": "Hold 500 Gems in your wallet", "icon": "💠", "category": "xp", "target": 500, "metric": "gems" }
+]

@@ -1,0 +1,323 @@
+{
+  "stageId": 482,
+  "stageNumber": 482,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Self-Correcting Smoothly Mid-Sentence",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Natural repair (\"—or rather,\", \"to put it better\")",
+  "vocabTheme": "Spontaneous fluency without panic",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Natural repair (\"—or rather,\", \"to put it better\")",
+    "grammarSummary": "Native speakers rarely speak in flawless first drafts; instead, they refine precision on the fly with seamless repair markers like \"or rather\", \"to put it more precisely\", and \"better yet\" without breaking composure.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "The proposal failed—or rather, it hardly cleared the committee's baseline threshold.",
+      "Try as I might to simplify it—to put it better, the policy creates perverse incentives.",
+      "Suffice it to say, we misread the market—or more accurately, we moved a quarter too soon."
+    ],
+    "indonesianNote": "Jangan panik atau berhenti kaku saat salah pilih kata di tengah kalimat. Penutur C2 memperbaiki kalimat secara mulus dengan penanda seperti \"—or rather,\" (atau lebih tepatnya), \"to put it better\" (agar lebih akurat), dan \"strike that\" sambil menjaga ritme bicara tetap tenang.",
+    "vocab": [
+      {
+        "word": "or rather",
+        "pos": "discourse marker",
+        "ipa": "/ɔːr ˈræðər/",
+        "meaningEn": "Used to refine or correct what you just said",
+        "glossId": "atau lebih tepatnya",
+        "example": "She resigned—or rather, she stepped aside to launch her own studio."
+      },
+      {
+        "word": "self-repair",
+        "pos": "noun",
+        "ipa": "/ˌsɛlf rɪˈpɛər/",
+        "meaningEn": "Smoothly correcting your own wording while speaking",
+        "glossId": "perbaikan ucapan spontan",
+        "example": "Graceful self-repair signals composure rather than hesitation during live interviews."
+      },
+      {
+        "word": "recalibrate",
+        "pos": "verb",
+        "ipa": "/ˌriːˈkælɪbreɪt/",
+        "meaningEn": "To adjust phrasing or strategy for greater accuracy",
+        "glossId": "menyelaraskan ulang",
+        "example": "Let me recalibrate that claim before the analysts quote it verbatim."
+      },
+      {
+        "word": "misspoke",
+        "pos": "verb",
+        "ipa": "/ˌmɪsˈspoʊk/",
+        "meaningEn": "Spoke inaccurately or chose the wrong word by mistake",
+        "glossId": "salah ucap",
+        "example": "Apologies, I misspoke—the pilot launches in Jakarta, not Surabaya."
+      },
+      {
+        "word": "nuance",
+        "pos": "noun",
+        "ipa": "/ˈnjuːɑːns/",
+        "meaningEn": "A subtle shade of meaning or tone",
+        "glossId": "nuansa halus",
+        "example": "Mid-sentence repair lets you restore crucial nuance without starting over."
+      },
+      {
+        "word": "poise",
+        "pos": "noun",
+        "ipa": "/pɔɪz/",
+        "meaningEn": "Calm, dignified self-control under pressure",
+        "glossId": "ketenangan diri",
+        "example": "She corrected the revenue figure with effortless poise on national television."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s482-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to perform a poised mid-sentence repair.",
+      "targetSentence": "I'm not entirely convinced—or rather, the numbers hardly add up.",
+      "wordTiles": [
+        "i'm",
+        "not",
+        "entirely",
+        "convinced",
+        "or",
+        "rather",
+        "the",
+        "numbers",
+        "hardly",
+        "add",
+        "up",
+        "down",
+        "fully"
+      ],
+      "hint": "Combine \"not entirely convinced\" with \"or rather\" to sharpen your critique.",
+      "explanation": "\"Or rather\" pivots smoothly from soft understatement to a sharper factual observation."
+    },
+    {
+      "id": "s482-ex02",
+      "type": "word_bank",
+      "prompt": "Build a C2 sentence that repairs a harsh verdict into measured understatement.",
+      "targetSentence": "Suffice it to say, it flopped—to put it better, it didn't pan out.",
+      "wordTiles": [
+        "suffice",
+        "it",
+        "to",
+        "say",
+        "it",
+        "flopped",
+        "to",
+        "put",
+        "it",
+        "better",
+        "it",
+        "didn't",
+        "pan",
+        "out",
+        "worse",
+        "worked"
+      ],
+      "hint": "Use \"to put it better\" to soften \"flopped\" into \"didn't pan out\".",
+      "explanation": "Mid-sentence softening via \"to put it better\" demonstrates real-time register control."
+    },
+    {
+      "id": "s482-ex03",
+      "type": "word_bank",
+      "prompt": "Form a concessive repair acknowledging a brief slip on stage.",
+      "targetSentence": "Be that as it may, I misspoke earlier regarding the deadline.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "i",
+        "misspoke",
+        "earlier",
+        "regarding",
+        "the",
+        "deadline",
+        "later",
+        "spoke"
+      ],
+      "hint": "Start with \"Be that as it may\" and own the slip cleanly with \"misspoke\".",
+      "explanation": "\"I misspoke\" is concise, accountable, and avoids flustered over-apologizing."
+    },
+    {
+      "id": "s482-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the self-correction: \"___ the slight slip in my opening, the keynote landed with remarkable poise.\"",
+      "targetSentence": "Notwithstanding the slight slip in my opening, the keynote landed with remarkable poise.",
+      "options": [
+        "Unless",
+        "Notwithstanding",
+        "Whereby",
+        "Henceforth"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "\"Notwithstanding\" cleanly concedes a minor verbal slip before highlighting the strong outcome."
+    },
+    {
+      "id": "s482-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the repair phrase: \"We cut corners—___, we compressed the testing cycle more than we should have.\"",
+      "targetSentence": "We cut corners—or rather, we compressed the testing cycle more than we should have.",
+      "options": [
+        "nor rather",
+        "if rather",
+        "or rather",
+        "or else"
+      ],
+      "correctOption": "or rather",
+      "explanation": "\"Or rather\" replaces a blunt idiom with a precise, diplomatic explanation."
+    },
+    {
+      "id": "s482-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that uses C2 concessive repair accurately.",
+      "flawedSentence": "Try as I might to stay scripted, I stumbled—or better say, I lost my place.",
+      "targetSentence": "Try as I might to stay scripted, I stumbled—or to put it better, I lost my thread.",
+      "options": [
+        "Try as I might staying scripted, I stumbled—or putting it better, I lost my thread.",
+        "Tried as I might to stay scripted, I stumbled—or to put it better, I lost my thread.",
+        "Try as I might to stay scripted, I stumbled—or better say, I lost my place.",
+        "Try as I might to stay scripted, I stumbled—or to put it better, I lost my thread."
+      ],
+      "correctOption": "Try as I might to stay scripted, I stumbled—or to put it better, I lost my thread.",
+      "explanation": "\"To put it better\" (not \"better say\") is the idiomatic repair marker, and \"lose one's thread\" is natural native phrasing."
+    },
+    {
+      "id": "s482-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and transcribe this calm self-correction accurately.",
+      "targetSentence": "Let me recalibrate that—the forecast is cautious, albeit hardly pessimistic.",
+      "hint": "Listen for \"recalibrate\" and the formal pair \"albeit hardly\".",
+      "explanation": "Combines a crisp repair verb with C2 concessive understatement."
+    },
+    {
+      "id": "s482-ex08",
+      "type": "speak_phrase",
+      "prompt": "Practice saying this smooth mid-sentence pivot without pausing awkwardly.",
+      "targetSentence": "The merger stalled—or rather, both boards opted to pause until the audit wraps up.",
+      "phoneticTip": "Drop your pitch slightly on \"stalled\", then glide right into \"or rather\" without a tense gap.",
+      "explanation": "Keeping steady prosody across \"or rather\" makes self-correction sound deliberate and authoritative."
+    },
+    {
+      "id": "s482-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Maaf, saya salah ucap—atau lebih tepatnya, datanya baru mencakup kuartal ketiga.",
+      "prompt": "Translate into poised C2 English: \"Maaf, saya salah ucap—atau lebih tepatnya, datanya baru mencakup kuartal ketiga.\"",
+      "targetSentence": "Pardon me, I misspoke—or rather, the dataset covers only the third quarter so far.",
+      "options": [
+        "Excuse me, I forgot the speech—so we will skip the third quarter entirely.",
+        "Pardon me, I misspoke—or rather, the dataset covers only the third quarter so far.",
+        "Sorry, I spoke well—therefore the dataset already finishes the whole year.",
+        "Apologies, the dataset misspoke—actually the third quarter is missing."
+      ],
+      "correctOption": "Pardon me, I misspoke—or rather, the dataset covers only the third quarter so far.",
+      "explanation": "Captures both \"salah ucap\" (\"misspoke\") and \"atau lebih tepatnya\" (\"or rather\") cleanly."
+    },
+    {
+      "id": "s482-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"To put it better, our hesitation stems from legal nuance rather than fear.\"",
+      "targetSentence": "Agar lebih tepat, keraguan kami muncul dari nuansa hukum, bukan rasa takut.",
+      "options": [
+        "Agar lebih tepat, keraguan kami muncul dari nuansa hukum, bukan rasa takut.",
+        "Dengan kata lain, kami sama sekali tidak ragu terhadap risiko hukumnya.",
+        "Singkatnya, rasa takut kami membuat tim hukum berhenti bekerja.",
+        "Lebih baik kita mengabaikan aturan hukum agar keputusan lebih cepat."
+      ],
+      "correctOption": "Agar lebih tepat, keraguan kami muncul dari nuansa hukum, bukan rasa takut.",
+      "explanation": "\"To put it better\" maps naturally to \"Agar lebih tepat\" in formal Indonesian."
+    },
+    {
+      "id": "s482-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each spontaneous repair term with its Indonesian meaning.",
+      "targetSentence": "Matched four C2 self-correction terms.",
+      "pairs": [
+        {
+          "left": "or rather",
+          "right": "atau lebih tepatnya"
+        },
+        {
+          "left": "misspoke",
+          "right": "salah ucap"
+        },
+        {
+          "left": "recalibrate",
+          "right": "menyelaraskan ulang"
+        },
+        {
+          "left": "poise",
+          "right": "ketenangan diri"
+        }
+      ],
+      "explanation": "Reinforces core vocabulary for composed real-time self-repair."
+    },
+    {
+      "id": "s482-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this live Q&A exchange where the speaker self-corrects gracefully.",
+      "targetSentence": "Moderator: Did you say the expansion starts in May? Speaker: Apologies, I misspoke—or rather, regulatory filings open in May while launch follows in July. Moderator: Thanks for clarifying that nuance so cleanly for the audience.",
+      "dialogueLines": [
+        {
+          "speaker": "Moderator",
+          "text": "Thanks for clarifying that nuance so cleanly for the audience."
+        },
+        {
+          "speaker": "Moderator",
+          "text": "Did you say the expansion starts in May?"
+        },
+        {
+          "speaker": "Speaker",
+          "text": "Apologies, I misspoke—or rather, regulatory filings open in May while launch follows in July."
+        }
+      ],
+      "correctOrder": [
+        "Moderator: Did you say the expansion starts in May?",
+        "Speaker: Apologies, I misspoke—or rather, regulatory filings open in May while launch follows in July.",
+        "Moderator: Thanks for clarifying that nuance so cleanly for the audience."
+      ],
+      "explanation": "Clarification query -> crisp self-repair with \"or rather\" -> appreciative acknowledgment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s482-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 481,
+      "prompt": "[Review from Stage 481] Choose the valid rapid double contraction: \"We ___ ignored the early sound distortion.\"",
+      "targetSentence": "We shouldn't've ignored the early sound distortion.",
+      "options": [
+        "shouldn't of",
+        "should'nt've",
+        "shouldn't've",
+        "should not've been"
+      ],
+      "correctOption": "shouldn't've",
+      "explanation": "\"Shouldn't've\" is the standard written representation of spoken \"should not have\"."
+    },
+    {
+      "id": "s482-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 270,
+      "prompt": "[Review from Stage 270] Complete the diplomatic workplace hedge: \"We ___ want to phase the rollout over two sprints.\"",
+      "targetSentence": "We might want to phase the rollout over two sprints.",
+      "options": [
+        "ought",
+        "musted",
+        "can to",
+        "might"
+      ],
+      "correctOption": "might",
+      "explanation": "\"We might want to\" softens cross-functional recommendations without sounding pushy."
+    }
+  ],
+  "contentStatus": "authored"
+}

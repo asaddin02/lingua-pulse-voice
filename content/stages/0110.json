@@ -1,0 +1,198 @@
+{
+  "stageId": 110,
+  "stageNumber": 110,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Missed Connection Recovery",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Explaining urgency & rebooking politely",
+  "vocabTheme": "Standby, next flight, voucher, luggage",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Explaining urgency & rebooking politely",
+    "grammarSummary": "When you miss a connecting flight, stay calm, explain your situation briefly, and use \"Could you...\", \"Can I...\", and \"please\" to ask about the next flight, standby seats, luggage transfer, or meal vouchers.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, I missed my connection—could you put me on the next flight, please?",
+      "Could I get on the standby list for the six o'clock departure?",
+      "Could you check whether my luggage will transfer automatically?"
+    ],
+    "indonesianNote": "Saat tertinggal penerbangan lanjutan, tetap tenang dan gunakan kalimat sopan seperti \"Could you check...\" atau \"Could I get a meal voucher?\" agar petugas lebih cepat membantu.",
+    "vocab": [
+      {
+        "word": "standby",
+        "pos": "noun",
+        "ipa": "/ˈstændbaɪ/",
+        "meaningEn": "A waiting list for open seats on a full flight",
+        "glossId": "daftar tunggu kursi",
+        "example": "Could you add my name to the standby list?"
+      },
+      {
+        "word": "next flight",
+        "pos": "noun",
+        "ipa": "/nɛkst flaɪt/",
+        "meaningEn": "The earliest available airplane leaving after yours",
+        "glossId": "penerbangan berikutnya",
+        "example": "Please rebook me on the next flight to Seoul."
+      },
+      {
+        "word": "voucher",
+        "pos": "noun",
+        "ipa": "/ˈvaʊtʃər/",
+        "meaningEn": "A coupon from an airline for food or a hotel",
+        "glossId": "kupon pengganti",
+        "example": "The airline offered a meal voucher during the delay."
+      },
+      {
+        "word": "luggage",
+        "pos": "noun",
+        "ipa": "/ˈlʌɡɪdʒ/",
+        "meaningEn": "Suitcases and bags you travel with",
+        "glossId": "bagasi",
+        "example": "Will my checked luggage move to the new plane?"
+      },
+      {
+        "word": "rebook",
+        "pos": "verb",
+        "ipa": "/ˌriːˈbʊk/",
+        "meaningEn": "To arrange a new ticket after a missed trip",
+        "glossId": "memesan ulang",
+        "example": "Could you rebook my seat at no extra charge?"
+      },
+      {
+        "word": "connection",
+        "pos": "noun",
+        "ipa": "/kəˈnɛkʃən/",
+        "meaningEn": "A second flight you board after a layover",
+        "glossId": "penerbangan lanjutan",
+        "example": "Our first plane landed late, so I missed my connection."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s110-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your first flight arrived an hour late, and you just missed your connecting flight to Osaka. You hurry to the transfer desk.",
+      "npcLine": "Hello, welcome to the transfer desk. How can I help you?",
+      "prompt": "Explain what happened and politely ask to be rebooked.",
+      "targetSentence": "Excuse me, my first flight was delayed—could you rebook me on the next flight, please?",
+      "options": [
+        "Your airline made me miss my flight—put me on the next plane right now.",
+        "Excuse me, my first flight was delayed—could you rebook me on the next flight, please?",
+        "Excuse me, I'd like to cancel my trip and get a refund for my ticket.",
+        "Excuse me, my first flight was delayed—could you rebooked me on the next flight?"
+      ],
+      "correctOption": "Excuse me, my first flight was delayed—could you rebook me on the next flight, please?",
+      "explanation": "Explaining the delay calmly and asking \"could you rebook me...\" gets fast help."
+    },
+    {
+      "id": "s110-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent checks the computer and says the 4:00 PM flight is full, while the 9:00 PM flight has open seats.",
+      "npcLine": "The four o'clock flight is currently full, so I can confirm you for nine tonight.",
+      "prompt": "Ask politely if you can also join the standby list for the earlier flight.",
+      "targetSentence": "Thank you—could I also be on standby for the four o'clock flight, please?",
+      "options": [
+        "Nine o'clock is way too late—find me a seat on the four o'clock flight now.",
+        "Thank you—nine o'clock is fine, so I don't need an earlier flight.",
+        "Thank you—could I also being on standby for the four o'clock flight, please?",
+        "Thank you—could I also be on standby for the four o'clock flight, please?"
+      ],
+      "correctOption": "Thank you—could I also be on standby for the four o'clock flight, please?",
+      "explanation": "\"Could I also be on standby...\" is polite and practical when you hope for an earlier seat."
+    },
+    {
+      "id": "s110-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent adds you to the standby list and prints a new boarding pass for 9:00 PM.",
+      "npcLine": "You are confirmed for nine and listed as standby for four. Anything else?",
+      "prompt": "Ask politely about your checked suitcase.",
+      "targetSentence": "Could you check if my checked luggage will transfer automatically, please?",
+      "options": [
+        "Could you check if my checked luggage will transfer automatically, please?",
+        "Could you checked if my checked luggage will transferring automatically?",
+        "Could you tell me if I can upgrade my seat to business class, please?",
+        "Make sure you don't lose my suitcase when you change my flight."
+      ],
+      "correctOption": "Could you check if my checked luggage will transfer automatically, please?",
+      "explanation": "Checking baggage transfer ensures your suitcase follows your rebooked itinerary."
+    },
+    {
+      "id": "s110-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent confirms your bag is tagged for the new flight. You have a five-hour wait ahead.",
+      "npcLine": "Yes, your bag will move to the new flight automatically.",
+      "prompt": "Ask politely whether the airline provides a meal voucher for the long wait.",
+      "targetSentence": "That's a relief—could I ask if a meal voucher is available, please?",
+      "options": [
+        "That's a relief—where can I buy a coffee near this transfer desk?",
+        "That's a relief—could I asking if a meal voucher are available, please?",
+        "That's a relief—could I ask if a meal voucher is available, please?",
+        "Since I have to wait five hours, give me a meal voucher right now."
+      ],
+      "correctOption": "That's a relief—could I ask if a meal voucher is available, please?",
+      "explanation": "\"Could I ask if a meal voucher is available, please?\" is courteous and direct."
+    },
+    {
+      "id": "s110-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent hands you a food voucher and points toward Gate B12.",
+      "npcLine": "Here is a meal voucher for the food court, and your new gate is B12.",
+      "prompt": "Thank the agent warmly and ask what time standby passengers should check at the gate.",
+      "targetSentence": "Thank you so much! Could you tell me when I should check at Gate B12?",
+      "options": [
+        "Thanks, could you also tell me how long the flight to Osaka takes?",
+        "Thank you so much! Could you told me when I should checking at Gate B12?",
+        "Thank you so much! Could you tell me when I should check at Gate B12?",
+        "Okay, I'll head over to Gate B12 right before the nine o'clock flight."
+      ],
+      "correctOption": "Thank you so much! Could you tell me when I should check at Gate B12?",
+      "explanation": "Confirming the gate check-in time ensures you don't miss a standby call."
+    },
+    {
+      "id": "s110-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this calm, polite closing line aloud to the transfer agent.",
+      "targetSentence": "Thanks for your help rebooking my flight so smoothly!",
+      "phoneticTip": "Keep your tone warm and stress \"rebooking\" and \"smoothly\".",
+      "explanation": "Ending a stressful travel hiccup politely leaves a great impression."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s110-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 109,
+      "prompt": "[Review from Stage 109] Complete: \"I ___ going to pack an extra charger tonight.\"",
+      "targetSentence": "I am going to pack an extra charger tonight.",
+      "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "correctOption": "am",
+      "explanation": "Reviews \"I am going to\" for travel preparations from Stage 109."
+    },
+    {
+      "id": "s110-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 105,
+      "prompt": "[Review from Stage 105] Complete the polite opener: \"___ to bother you, could you check my room key?\"",
+      "targetSentence": "Sorry to bother you, could you check my room key?",
+      "options": [
+        "Late",
+        "Busy",
+        "Angry",
+        "Sorry"
+      ],
+      "correctOption": "Sorry",
+      "explanation": "Reviews polite problem-reporting openers from Stage 105."
+    }
+  ],
+  "contentStatus": "authored"
+}

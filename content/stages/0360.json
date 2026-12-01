@@ -1,0 +1,199 @@
+{
+  "stageId": 360,
+  "stageNumber": 360,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Addressing Competitive Moat Questions",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Concession-then-differentiation (\"While X..., our...\")",
+  "vocabTheme": "Defensibility, switching costs, data",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Concession-then-differentiation (\"While X..., our...\")",
+    "grammarSummary": "In high-stakes investor Q&A, acknowledge rival strengths calmly before pivoting to defensibility using C1 inversion, inverted conditionals, and conditional clauses.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were a hyperscaler to copy our interface, our proprietary compliance dataset would still remain unmatched.",
+      "Not only do deep ERP integrations raise switching costs, but multi-year audit logs anchor every renewal.",
+      "Provided that our data network keeps compounding, late entrants face a widening accuracy gap."
+    ],
+    "indonesianNote": "Jangan pernah meremehkan kompetitor besar di depan investor. Akui keunggulan distribusi mereka terlebih dahulu, lalu balikkan argumen dengan struktur kondisional inversi (\"Were a giant to enter...\") untuk menegaskan parit pertahanan bisnis Anda.",
+    "vocab": [
+      {
+        "word": "defensibility",
+        "pos": "noun",
+        "ipa": "/dɪˌfɛnsəˈbɪləti/",
+        "meaningEn": "Structural advantages that protect margins from competitive imitation",
+        "glossId": "daya tahan kompetitif",
+        "example": "True defensibility grows from proprietary workflow data rather than visual polish."
+      },
+      {
+        "word": "switching costs",
+        "pos": "noun phrase",
+        "ipa": "/ˈswɪtʃɪŋ kɒsts/",
+        "meaningEn": "Financial and operational friction incurred when changing vendors",
+        "glossId": "biaya perpindahan vendor",
+        "example": "Embedded treasury approvals create substantial switching costs for CFO teams."
+      },
+      {
+        "word": "proprietary",
+        "pos": "adjective",
+        "ipa": "/prəˈpraɪətəri/",
+        "meaningEn": "Exclusively owned and unavailable to external competitors",
+        "glossId": "eksklusif milik sendiri",
+        "example": "Our proprietary risk graph improves with every cross-border invoice."
+      },
+      {
+        "word": "network effect",
+        "pos": "noun phrase",
+        "ipa": "/ˈnɛtwɜːrk ɪˈfɛkt/",
+        "meaningEn": "Phenomenon where each additional user increases value for everyone",
+        "glossId": "efek jejaring",
+        "example": "Supplier verification creates a self-reinforcing network effect across ports."
+      },
+      {
+        "word": "commoditize",
+        "pos": "verb",
+        "ipa": "/kəˈmɒdɪtaɪz/",
+        "meaningEn": "To turn a differentiated offering into a price-driven generic good",
+        "glossId": "mengubah jadi komoditas generik",
+        "example": "Open-source models may commoditize basic summarization, not regulated audit trails."
+      },
+      {
+        "word": "moat",
+        "pos": "noun",
+        "ipa": "/moʊt/",
+        "meaningEn": "A durable competitive barrier shielding long-term market share",
+        "glossId": "parit pertahanan bisnis",
+        "example": "Seldom does a single feature form a durable competitive moat."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s360-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are pitching a Series A partnership committee in Singapore. A senior partner challenges your long-term defensibility against global cloud giants.",
+      "npcLine": "What stops a hyperscaler from bundling a free version of your tool next quarter?",
+      "prompt": "Concede their distribution reach, then establish your structural moat.",
+      "targetSentence": "Were a hyperscaler to bundle a basic clone, they would still lack our proprietary regulatory dataset.",
+      "options": [
+        "Were a hyperscaler to bundle a basic clone, they would still lack our proprietary regulatory dataset.",
+        "Were a hyperscaler to bundle a comparable tool next quarter, we would pivot toward enterprise advisory services.",
+        "Our design craft and onboarding experience remain far ahead of what legacy cloud consoles typically deliver.",
+        "Hyperscalers rarely prioritize niche compliance workflows, so they are unlikely to enter our vertical anytime soon."
+      ],
+      "correctOption": "Were a hyperscaler to bundle a basic clone, they would still lack our proprietary regulatory dataset.",
+      "explanation": "Uses an inverted second conditional (\"Were... to...\") to concede entry risk while proving data defensibility."
+    },
+    {
+      "id": "s360-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another partner probes whether enterprise clients could easily rip out your platform once their annual contract ends.",
+      "npcLine": "Aren't your customers just one procurement cycle away from switching to a cheaper rival?",
+      "prompt": "Demonstrate deep operational switching costs with C1 inversion.",
+      "targetSentence": "Not only are we embedded inside their ERP approvals, but five years of audit history reside in our system.",
+      "options": [
+        "Not only we are embedded inside their ERP approvals, but five years of audit history reside in our system.",
+        "Our customer success coverage and executive relationship cadence keep renewal sentiment consistently high each cycle.",
+        "Switching platforms is technically straightforward, so we protect retention primarily through multi-year lock-in terms.",
+        "Not only are we embedded inside their ERP approvals, but five years of audit history reside in our system."
+      ],
+      "correctOption": "Not only are we embedded inside their ERP approvals, but five years of audit history reside in our system.",
+      "explanation": "Negative inversion (\"Not only are we...\") stacks two concrete switching-cost barriers."
+    },
+    {
+      "id": "s360-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The lead partner asks whether open-source foundation models will erase your technical edge over the next two years.",
+      "npcLine": "Won't open-source AI quickly commoditize your core prediction engine?",
+      "prompt": "Distinguish generic models from your compounding domain data moat.",
+      "targetSentence": "Provided that open models keep improving, our labeled compliance feedback loop only becomes more valuable.",
+      "options": [
+        "Open-source foundation models still struggle with enterprise latency and security, so they will not affect our niche.",
+        "Because our core prediction weights remain proprietary behind closed APIs, open-source releases cannot erode our edge.",
+        "Provided that open models keep improving, our labeled compliance feedback loop only becomes more valuable.",
+        "Rapid commoditization will likely compress software margins across the category, making early distribution our main hedge."
+      ],
+      "correctOption": "Provided that open models keep improving, our labeled compliance feedback loop only becomes more valuable.",
+      "explanation": "\"Provided that...\" reframes model commoditization as a tailwind for proprietary labeled data."
+    },
+    {
+      "id": "s360-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A skeptical principal questions why a well-funded regional competitor hasn't replicated your supplier network yet.",
+      "npcLine": "Your biggest local rival just raised forty million—why can't they buy the same supplier network?",
+      "prompt": "Explain why capital alone cannot replicate earned network trust.",
+      "targetSentence": "Seldom can capital alone replicate three years of verified customs integrations across twelve regional ports.",
+      "options": [
+        "With forty million in fresh capital, a disciplined rival could likely replicate our supplier integrations within a year.",
+        "Seldom can capital alone replicate three years of verified customs integrations across twelve regional ports.",
+        "Most well-funded entrants overspend on paid acquisition before understanding regional port customs workflows deeply.",
+        "Seldom capital alone can replicate three years of verified customs integrations across twelve regional ports."
+      ],
+      "correctOption": "Seldom can capital alone replicate three years of verified customs integrations across twelve regional ports.",
+      "explanation": "Fronting \"Seldom can\" delivers a composed, evidence-backed rebuttal."
+    },
+    {
+      "id": "s360-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before wrapping up the moat discussion, the partner asks what single discipline protects your edge as you scale.",
+      "npcLine": "What internal safeguard ensures your moat widens instead of eroding as you grow?",
+      "prompt": "State a firm governance commitment using the mandative subjunctive.",
+      "targetSentence": "It is imperative that every new workflow feed structured validation signals back into our core graph.",
+      "options": [
+        "We protect our technical moat primarily by limiting third-party integrations so the platform stays tightly controlled.",
+        "Expanding our enterprise sales footprint aggressively will help us defend market share even if product differentiation narrows.",
+        "It is imperative that every new workflow feeds structured validation signals back into our core graph.",
+        "It is imperative that every new workflow feed structured validation signals back into our core graph."
+      ],
+      "correctOption": "It is imperative that every new workflow feed structured validation signals back into our core graph.",
+      "explanation": "Mandative subjunctive (\"imperative that every new workflow feed\") signals disciplined compounding strategy."
+    },
+    {
+      "id": "s360-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your crisp closing moat summary aloud to the partnership.",
+      "targetSentence": "While rivals compete on surface features, our compounding data moat deepens with every renewal.",
+      "phoneticTip": "Pause briefly after \"features\" and emphasize \"compounding data moat\".",
+      "explanation": "Combines concession-then-differentiation (\"While..., our...\") in a memorable closing line."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s360-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 359,
+      "prompt": "[Review from Stage 359] Complete the unit-economics sentence: \"Had we ___ early contracts, our net dollar retention would have lagged.\"",
+      "targetSentence": "Had we underpriced early contracts, our net dollar retention would have lagged.",
+      "options": [
+        "underpriced",
+        "underpricing",
+        "underprices",
+        "underprice"
+      ],
+      "correctOption": "underpriced",
+      "explanation": "Reviews Stage 359 inverted third conditional (\"Had + subject + past participle\")."
+    },
+    {
+      "id": "s360-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "prompt": "[Review from Stage 269] Choose the grammatically accurate concessive rebuttal.",
+      "flawedSentence": "Even though our competitor has lower pricing, but enterprise buyers choose our uptime.",
+      "targetSentence": "Even though our competitor has lower pricing, enterprise buyers choose our uptime.",
+      "options": [
+        "Despite our competitor has lower pricing, enterprise buyers choose our uptime.",
+        "Even though our competitor has lower pricing, enterprise buyers choose our uptime.",
+        "Although of lower pricing, enterprise buyers choose our uptime.",
+        "Even though our competitor has lower pricing, yet enterprise buyers choose our uptime."
+      ],
+      "correctOption": "Even though our competitor has lower pricing, enterprise buyers choose our uptime.",
+      "explanation": "Reviews Stage 269: never pair \"Even though\" with \"but\" in the same sentence."
+    }
+  ],
+  "contentStatus": "authored"
+}

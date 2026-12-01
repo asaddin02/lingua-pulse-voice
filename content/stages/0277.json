@@ -1,0 +1,326 @@
+{
+  "stageId": 277,
+  "stageNumber": 277,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Recovering Gracefully When a Demo Breaks",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Calm pivot phrases & backup framing",
+  "vocabTheme": "Staging, fallback, walkthrough",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Calm pivot phrases & backup framing during live glitches",
+    "grammarSummary": "Stay composed when a live environment stalls by hedging the technical cause (\"might have\", \"must have\"), pivoting smoothly (\"We might want to...\"), and keeping focus on user outcomes (\"What matters most is...\").",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "The staging server might have timed out, so let's switch smoothly to our backup recording.",
+      "Despite losing live sync for a moment, we can still walk through the full approval flow.",
+      "What matters most is showing how your finance team reviews alerts in two clicks."
+    ],
+    "indonesianNote": "Ketika demo langsung mengalami gangguan teknis, hindari panik atau meminta maaf berulang kali. Akui kendala secara singkat dengan nada tenang, lalu segera alihkan audiens ke cadangan (fallback) agar kredibilitas tetap terjaga.",
+    "vocab": [
+      {
+        "word": "staging",
+        "pos": "noun",
+        "ipa": "/ˈsteɪdʒɪŋ/",
+        "meaningEn": "A pre-production test environment used for previews and demos",
+        "glossId": "lingkungan prarilis",
+        "example": "A recent deploy on staging temporarily slowed down the search endpoint."
+      },
+      {
+        "word": "fallback",
+        "pos": "noun",
+        "ipa": "/ˈfɔːlbæk/",
+        "meaningEn": "A prepared backup option ready when a live system fails",
+        "glossId": "rencana cadangan",
+        "example": "Keeping an offline slide deck as a fallback saved the client showcase."
+      },
+      {
+        "word": "walkthrough",
+        "pos": "noun",
+        "ipa": "/ˈwɔːkθruː/",
+        "meaningEn": "A guided step-by-step demonstration of how something works",
+        "glossId": "panduan langkah demi langkah",
+        "example": "We finished the interactive walkthrough using our pre-recorded clip."
+      },
+      {
+        "word": "glitch",
+        "pos": "noun",
+        "ipa": "/ɡlɪtʃ/",
+        "meaningEn": "A brief, unexpected technical fault in software or hardware",
+        "glossId": "gangguan teknis sesaat",
+        "example": "A minor screen-share glitch paused the demo for ten seconds."
+      },
+      {
+        "word": "pivot",
+        "pos": "verb",
+        "ipa": "/ˈpɪvət/",
+        "meaningEn": "To shift smoothly to an alternate plan without losing poise",
+        "glossId": "beralih dengan tenang",
+        "example": "Experienced presenters pivot to recorded screenshots the instant Wi-Fi drops."
+      },
+      {
+        "word": "sandbox",
+        "pos": "noun",
+        "ipa": "/ˈsændbɑːks/",
+        "meaningEn": "An isolated testing workspace with safe sample data",
+        "glossId": "ruang uji terisolasi",
+        "example": "Our sales sandbox resets every midnight to keep demo accounts tidy."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s277-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain a live glitch calmly and pivot.",
+      "targetSentence": "Our staging token might have expired right before the session started.",
+      "wordTiles": [
+        "our",
+        "staging",
+        "token",
+        "might",
+        "have",
+        "expired",
+        "right",
+        "before",
+        "the",
+        "session",
+        "started",
+        "has",
+        "after"
+      ],
+      "hint": "Pair \"might have\" with the past participle \"expired\".",
+      "explanation": "A brief, matter-of-fact diagnosis reassures clients that the issue is minor."
+    },
+    {
+      "id": "s277-ex02",
+      "type": "word_bank",
+      "prompt": "Build a calm pivot sentence using a backup walkthrough.",
+      "targetSentence": "We might want to switch to our fallback walkthrough so we stay on schedule.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "switch",
+        "to",
+        "our",
+        "fallback",
+        "walkthrough",
+        "so",
+        "we",
+        "stay",
+        "on",
+        "schedule",
+        "off",
+        "should"
+      ],
+      "hint": "Start with \"We might want to switch to\".",
+      "explanation": "Framing the backup around respecting the audience's time keeps momentum high."
+    },
+    {
+      "id": "s277-ex03",
+      "type": "word_bank",
+      "prompt": "Put the outcome-focused reassurance statement in order.",
+      "targetSentence": "Despite hitting a brief glitch, you can still see the exact approval layout.",
+      "wordTiles": [
+        "despite",
+        "hitting",
+        "a",
+        "brief",
+        "glitch",
+        "you",
+        "can",
+        "still",
+        "see",
+        "the",
+        "exact",
+        "approval",
+        "layout",
+        "although",
+        "missed"
+      ],
+      "hint": "Open with \"Despite hitting a brief glitch\".",
+      "explanation": "\"Despite + -ing\" acknowledges the hiccup while pointing back to visual value."
+    },
+    {
+      "id": "s277-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the confident recovery line: \"What ___ most is walking you through how alerts route to regional leads.\"",
+      "targetSentence": "What matters most is walking you through how alerts route to regional leads.",
+      "options": [
+        "matter",
+        "matters",
+        "mattered",
+        "is mattering"
+      ],
+      "correctOption": "matters",
+      "explanation": "Cleft emphasis pulls attention back from the technical hiccup to the business story."
+    },
+    {
+      "id": "s277-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the backstage deduction: \"Someone on QA ___ triggered a sandbox reset five minutes ago.\"",
+      "targetSentence": "Someone on QA must have triggered a sandbox reset five minutes ago.",
+      "options": [
+        "must have",
+        "should had",
+        "might has",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "Use \"must have + past participle\" for a logical conclusion about a sudden state change."
+    },
+    {
+      "id": "s277-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the preference phrasing during a live demo.",
+      "flawedSentence": "I'd rather you seeing the recorded clip than wait three minutes for staging to reboot.",
+      "targetSentence": "I'd rather you saw the recorded clip than waited three minutes for staging to reboot.",
+      "options": [
+        "I'd rather you seen the recorded clip than waited three minutes for staging to reboot.",
+        "I'd rather you to see the recorded clip than wait three minutes for staging to reboot.",
+        "I'd rather you see the recorded clip than waiting three minutes for staging to reboot.",
+        "I'd rather you saw the recorded clip than waited three minutes for staging to reboot."
+      ],
+      "correctOption": "I'd rather you saw the recorded clip than waited three minutes for staging to reboot.",
+      "explanation": "When the subject changes after \"I'd rather\", use the past simple (\"I'd rather you saw...\")."
+    },
+    {
+      "id": "s277-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact post-demo reflection.",
+      "targetSentence": "Had we cached the sample dataset locally, the chart would have loaded instantly.",
+      "hint": "Listen for \"Had we cached\" and \"would have loaded\".",
+      "explanation": "Inverted third conditionals make post-demo debriefs crisp and constructive."
+    },
+    {
+      "id": "s277-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this calm live-demo pivot aloud with relaxed confidence.",
+      "targetSentence": "In spite of the staging hiccup, our sandbox video shows every live interaction cleanly.",
+      "phoneticTip": "Keep your tone level on \"staging hiccup\" and lift warmth on \"every live interaction\".",
+      "explanation": "Steady vocal delivery signals control even when software misbehaves."
+    },
+    {
+      "id": "s277-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun lingkungan prarilis sedang lambat, kita tetap bisa meninjau cadangan rekamannya.",
+      "prompt": "Translate into English: \"Meskipun lingkungan prarilis sedang lambat, kita tetap bisa meninjau cadangan rekamannya.\"",
+      "targetSentence": "Despite staging running slowly, we can still review the fallback recording.",
+      "options": [
+        "Although staging running slowly, we have no backup slides prepared.",
+        "Because staging runs slowly, we must end the client meeting immediately.",
+        "Despite staging running slowly, we can still review the fallback recording.",
+        "Despite staging ran slowly, we deleted the fallback recording yesterday."
+      ],
+      "correctOption": "Despite staging running slowly, we can still review the fallback recording.",
+      "explanation": "\"Meskipun lingkungan prarilis sedang lambat\" maps neatly to \"Despite staging running slowly\"."
+    },
+    {
+      "id": "s277-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The firewall could have blocked our live webhook during the walkthrough.\"",
+      "targetSentence": "Firewall mungkin telah memblokir webhook langsung kita selama panduan berlangsung.",
+      "options": [
+        "Rekaman cadangan berjalan lancar tanpa ada gangguan koneksi sama sekali.",
+        "Kita harus mengganti seluruh perangkat presentasi sebelum sesi berikutnya.",
+        "Firewall mungkin telah memblokir webhook langsung kita selama panduan berlangsung.",
+        "Tim keamanan baru saja menyetujui seluruh akses jaringan sebelum rapat."
+      ],
+      "correctOption": "Firewall mungkin telah memblokir webhook langsung kita selama panduan berlangsung.",
+      "explanation": "\"Could have blocked\" translates accurately as \"mungkin telah memblokir\"."
+    },
+    {
+      "id": "s277-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each demo recovery term with its Indonesian meaning.",
+      "targetSentence": "Matched four live demo recovery terms.",
+      "pairs": [
+        {
+          "left": "staging",
+          "right": "lingkungan prarilis"
+        },
+        {
+          "left": "fallback",
+          "right": "rencana cadangan"
+        },
+        {
+          "left": "glitch",
+          "right": "gangguan teknis sesaat"
+        },
+        {
+          "left": "sandbox",
+          "right": "ruang uji terisolasi"
+        }
+      ],
+      "explanation": "Practical vocabulary for handling technical surprises gracefully."
+    },
+    {
+      "id": "s277-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this live demo recovery exchange with a prospective buyer.",
+      "targetSentence": "SE: The live map is spinning, so the staging API might have throttled our key. Buyer: No worries—we have all seen live demos stall before. SE: Thanks for bearing with me; let's pivot to our interactive fallback walkthrough.",
+      "dialogueLines": [
+        {
+          "speaker": "Buyer",
+          "text": "No worries—we have all seen live demos stall before."
+        },
+        {
+          "speaker": "SE",
+          "text": "Thanks for bearing with me; let's pivot to our interactive fallback walkthrough."
+        },
+        {
+          "speaker": "SE",
+          "text": "The live map is spinning, so the staging API might have throttled our key."
+        }
+      ],
+      "correctOrder": [
+        "SE: The live map is spinning, so the staging API might have throttled our key.",
+        "Buyer: No worries—we have all seen live demos stall before.",
+        "SE: Thanks for bearing with me; let's pivot to our interactive fallback walkthrough."
+      ],
+      "explanation": "Acknowledge the freeze briefly -> accept buyer empathy -> pivot cleanly to backup."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s277-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 214,
+      "prompt": "[Review from Stage 214] Complete the clarification line: \"What I ___ was that the production cluster is completely unaffected.\"",
+      "targetSentence": "What I meant was that the production cluster is completely unaffected.",
+      "options": [
+        "meaning",
+        "means",
+        "mean",
+        "meant"
+      ],
+      "correctOption": "meant",
+      "explanation": "\"What I meant was...\" clarifies intent cleanly after a confusing moment."
+    },
+    {
+      "id": "s277-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 276,
+      "prompt": "[Review from Stage 276] Pick the grammatically accurate hedging sentence.",
+      "flawedSentence": "The holiday rush might has inflated our variant's early uplift.",
+      "targetSentence": "The holiday rush might have inflated our variant's early uplift.",
+      "options": [
+        "The holiday rush might have inflated our variant's early uplift.",
+        "The holiday rush might has inflate our variant's early uplift.",
+        "The holiday rush might had inflated our variant's early uplift.",
+        "The holiday rush might having inflated our variant's early uplift."
+      ],
+      "correctOption": "The holiday rush might have inflated our variant's early uplift.",
+      "explanation": "Reviews Stage 276 past modal deduction \"might have + past participle\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

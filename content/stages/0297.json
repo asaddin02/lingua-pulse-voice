@@ -1,0 +1,326 @@
+{
+  "stageId": 297,
+  "stageNumber": 297,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Asking for a Promotion or Raise",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Evidence-based framing & future value",
+  "vocabTheme": "Scope expansion, impact, calibration",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Evidence-based framing & future value",
+    "grammarSummary": "Build a compelling promotion case by highlighting sustained next-level impact with cleft sentences, hedging timelines tactfully, and connecting past results to future scope.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What helps most is documenting two quarters of cross-team impact before calibration opens.",
+      "We might want to align on the exact promotion rubric during our next one-on-one.",
+      "Despite taking on platform migration ownership, my current title still reflects mid-level scope."
+    ],
+    "indonesianNote": "Saat mengajukan promosi atau kenaikan gaji, fokuslah pada bukti dampak bisnis dan tanggung jawab yang sudah Anda jalankan, bukan kebutuhan pribadi. Gunakan \"Despite taking on...\" dan \"What matters most is...\" untuk menjaga argumen tetap objektif.",
+    "vocab": [
+      {
+        "word": "scope",
+        "pos": "noun",
+        "ipa": "/skoʊp/",
+        "meaningEn": "Breadth of responsibility and complexity a role covers",
+        "glossId": "cakupan tanggung jawab",
+        "example": "Her scope expanded from one microservice to the entire billing platform."
+      },
+      {
+        "word": "calibration",
+        "pos": "noun",
+        "ipa": "/ˌkælɪˈbreɪʃən/",
+        "meaningEn": "Leadership review aligning ratings and promotions fairly across teams",
+        "glossId": "kalibrasi penilaian",
+        "example": "Submit your promotion packet two weeks before engineering calibration."
+      },
+      {
+        "word": "trajectory",
+        "pos": "noun",
+        "ipa": "/trəˈdʒɛktəri/",
+        "meaningEn": "Direction and pace of long-term career growth",
+        "glossId": "arah perkembangan karier",
+        "example": "Consistent mentoring put him on a clear staff-engineer trajectory."
+      },
+      {
+        "word": "advocacy",
+        "pos": "noun",
+        "ipa": "/ˈædvəkəsi/",
+        "meaningEn": "Active support from a sponsor during promotion decisions",
+        "glossId": "dukungan sponsor",
+        "example": "Strong manager advocacy makes a decisive difference in review committees."
+      },
+      {
+        "word": "deliverable",
+        "pos": "noun",
+        "ipa": "/dɪˈlɪvərəbəl/",
+        "meaningEn": "Tangible outcome or milestone completed for a project",
+        "glossId": "hasil kerja terukur",
+        "example": "Every quarterly deliverable tied directly to customer retention metrics."
+      },
+      {
+        "word": "rubric",
+        "pos": "noun",
+        "ipa": "/ˈruːbrɪk/",
+        "meaningEn": "Explicit criteria defining expectations for each career level",
+        "glossId": "panduan kriteria jenjang",
+        "example": "I mapped each project outcome against the senior engineering rubric."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s297-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open a promotion conversation constructively.",
+      "targetSentence": "We might want to review my promotion packet ahead of Q3 calibration.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "review",
+        "my",
+        "promotion",
+        "packet",
+        "ahead",
+        "of",
+        "q3",
+        "calibration",
+        "must",
+        "reviewing"
+      ],
+      "hint": "Start with the collaborative hedge \"We might want to...\".",
+      "explanation": "Giving your manager lead time before calibration invites partnership."
+    },
+    {
+      "id": "s297-ex02",
+      "type": "word_bank",
+      "prompt": "Build a cleft sentence focusing on measurable business results.",
+      "targetSentence": "What counts most is demonstrating sustained impact across two product squads.",
+      "wordTiles": [
+        "what",
+        "counts",
+        "most",
+        "is",
+        "demonstrating",
+        "sustained",
+        "impact",
+        "across",
+        "two",
+        "product",
+        "squads",
+        "that",
+        "demonstrate"
+      ],
+      "hint": "Use \"What counts most is + -ing\".",
+      "explanation": "Cleft framing puts committee criteria front and center."
+    },
+    {
+      "id": "s297-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to highlight expanded scope tactfully.",
+      "targetSentence": "Despite leading three cross-team launches, my pay band remains unchanged.",
+      "wordTiles": [
+        "despite",
+        "leading",
+        "three",
+        "cross",
+        "team",
+        "launches",
+        "my",
+        "pay",
+        "band",
+        "remains",
+        "unchanged",
+        "although",
+        "led"
+      ],
+      "hint": "Start with \"Despite leading...\".",
+      "explanation": "Contrasting concrete scope with current compensation states the gap without hostility."
+    },
+    {
+      "id": "s297-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the manager's reflection: \"Senior leadership ___ noticed how smoothly you stabilized the checkout rollout.\"",
+      "targetSentence": "Senior leadership must have noticed how smoothly you stabilized the checkout rollout.",
+      "options": [
+        "must has",
+        "must have",
+        "should had",
+        "might to"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have noticed\" expresses strong confidence about past visibility."
+    },
+    {
+      "id": "s297-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the polished preference: \"I'd ___ flagged any remaining rubric gaps now rather than in December.\"",
+      "targetSentence": "I'd rather you flagged any remaining rubric gaps now rather than in December.",
+      "options": [
+        "rather you",
+        "rather that you",
+        "rather to",
+        "prefer you"
+      ],
+      "correctOption": "rather you",
+      "explanation": "\"I'd rather you + past simple\" asks directly for early candid feedback."
+    },
+    {
+      "id": "s297-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the conditional structure.",
+      "flawedSentence": "Had I not documented those latency wins, the committee would missed my platform impact.",
+      "targetSentence": "Had I not documented those latency wins, the committee would have missed my platform impact.",
+      "options": [
+        "Had I not documented those latency wins, the committee will have missed my platform impact.",
+        "If I hadn't document those latency wins, the committee would have missed my platform impact.",
+        "Had I not documented those latency wins, the committee would have missed my platform impact.",
+        "Had I not documenting those latency wins, the committee would have missed my platform impact."
+      ],
+      "correctOption": "Had I not documented those latency wins, the committee would have missed my platform impact.",
+      "explanation": "The result clause of a past conditional requires \"would have + past participle\"."
+    },
+    {
+      "id": "s297-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact career-growth statement.",
+      "targetSentence": "In spite of the hiring freeze, we could have secured a mid-year merit adjustment.",
+      "hint": "Listen for \"In spite of\" and \"could have secured\".",
+      "explanation": "Combines concessive framing with a realistic past modal."
+    },
+    {
+      "id": "s297-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this promotion readiness pitch aloud with calm confidence.",
+      "targetSentence": "What matters most is aligning my title with the architecture scope I already own.",
+      "phoneticTip": "Stress \"matters most\", \"title\", and \"already own\" clearly.",
+      "explanation": "Anchoring on already-demonstrated ownership is the strongest promotion case."
+    },
+    {
+      "id": "s297-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun telah menangani tiga proyek lintas tim, saya ingin menyelaraskan kriteria promosi sebelum kalibrasi.",
+      "prompt": "Translate into English: \"Meskipun telah menangani tiga proyek lintas tim, saya ingin menyelaraskan kriteria promosi sebelum kalibrasi.\"",
+      "targetSentence": "Despite handling three cross-team projects, I want to align on promotion criteria before calibration.",
+      "options": [
+        "Despite I handled three cross-team projects, I want to skip calibration.",
+        "Because I handled three projects, I demand an immediate raise before calibration.",
+        "Although handling three projects, I forgot the promotion criteria for calibration.",
+        "Despite handling three cross-team projects, I want to align on promotion criteria before calibration."
+      ],
+      "correctOption": "Despite handling three cross-team projects, I want to align on promotion criteria before calibration.",
+      "explanation": "\"Meskipun telah menangani\" = \"Despite handling\", diikuti tujuan kolaboratif \"align on promotion criteria\"."
+    },
+    {
+      "id": "s297-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We might have underestimated how much visibility your mentoring created across engineering.\"",
+      "targetSentence": "Kami mungkin sebelumnya kurang menyadari seberapa besar dampak positif bimbingan Anda di seluruh tim rekayasa.",
+      "options": [
+        "Kami mungkin sebelumnya kurang menyadari seberapa besar dampak positif bimbingan Anda di seluruh tim rekayasa.",
+        "Kami pasti tidak akan mempertimbangkan kegiatan bimbingan dalam penilaian tahun ini.",
+        "Anda harus menghentikan sesi bimbingan agar fokus pada tugas individu saja.",
+        "Bimbingan tim rekayasa hanya dicatat jika seluruh proyek selesai lebih cepat."
+      ],
+      "correctOption": "Kami mungkin sebelumnya kurang menyadari seberapa besar dampak positif bimbingan Anda di seluruh tim rekayasa.",
+      "explanation": "\"Might have underestimated\" secara alami berarti \"mungkin sebelumnya kurang menyadari/menaksir terlalu rendah\"."
+    },
+    {
+      "id": "s297-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each promotion-cycle term with its Indonesian meaning.",
+      "targetSentence": "Matched four career advancement terms.",
+      "pairs": [
+        {
+          "left": "scope",
+          "right": "cakupan tanggung jawab"
+        },
+        {
+          "left": "calibration",
+          "right": "kalibrasi penilaian"
+        },
+        {
+          "left": "trajectory",
+          "right": "arah perkembangan karier"
+        },
+        {
+          "left": "rubric",
+          "right": "panduan kriteria jenjang"
+        }
+      ],
+      "explanation": "Key vocabulary for navigating performance and promotion conversations."
+    },
+    {
+      "id": "s297-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this one-on-one promotion check-in into logical order.",
+      "targetSentence": "Employee: I'd love to spend ten minutes reviewing my readiness for the senior band. Manager: Great, walk me through the biggest deliverables from the past two quarters. Employee: I led the payments migration and cut incident response time by forty percent. Manager: That is strong evidence, so we might want to draft your promotion case next week.",
+      "dialogueLines": [
+        {
+          "speaker": "Manager",
+          "text": "That is strong evidence, so we might want to draft your promotion case next week."
+        },
+        {
+          "speaker": "Employee",
+          "text": "I led the payments migration and cut incident response time by forty percent."
+        },
+        {
+          "speaker": "Employee",
+          "text": "I'd love to spend ten minutes reviewing my readiness for the senior band."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Great, walk me through the biggest deliverables from the past two quarters."
+        }
+      ],
+      "correctOrder": [
+        "Employee: I'd love to spend ten minutes reviewing my readiness for the senior band.",
+        "Manager: Great, walk me through the biggest deliverables from the past two quarters.",
+        "Employee: I led the payments migration and cut incident response time by forty percent.",
+        "Manager: That is strong evidence, so we might want to draft your promotion case next week."
+      ],
+      "explanation": "Set the agenda -> present quantified evidence -> align on next steps together."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s297-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 296,
+      "prompt": "[Review from Stage 296] Choose the right compensation term: \"A ___ bridged the gap for my forfeited annual payout.\"",
+      "targetSentence": "A sign-on bonus bridged the gap for my forfeited annual payout.",
+      "options": [
+        "load balancer",
+        "post-mortem",
+        "sign-on bonus",
+        "bottleneck"
+      ],
+      "correctOption": "sign-on bonus",
+      "explanation": "Reviews Stage 296 compensation negotiation vocabulary."
+    },
+    {
+      "id": "s297-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 292,
+      "prompt": "[Review from Stage 292] Complete the participle clause: \"___ aligned both squads, we cut delivery friction in half.\"",
+      "targetSentence": "Having aligned both squads, we cut delivery friction in half.",
+      "options": [
+        "Had",
+        "Being",
+        "Have",
+        "Having"
+      ],
+      "correctOption": "Having",
+      "explanation": "Reviews Stage 292 perfect participle clauses for leadership narratives."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,309 @@
+{
+  "stageId": 6,
+  "stageNumber": 6,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Numbers 0 to 20 & Age",
+  "focusTag": "numbers_age",
+  "grammarFocus": "\"How old are you?\" & cardinal numbers",
+  "vocabTheme": "Numbers 0–20, years old, phone digits",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"How old are you?\" & cardinal numbers",
+    "grammarSummary": "In English, express age with the verb \"to be\" (I am twenty years old), never with \"have\".",
+    "grammarFormula": "How old + are/is + subject? -> Subject + am/is/are + [number] (years old)",
+    "grammarExamples": [
+      "How old is your younger sister? — She is twelve.",
+      "I am nineteen years old, and my brother is sixteen.",
+      "Our puppy is only eight months old."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, usia dinyatakan dengan \"to be\" (I am twenty), bukan \"have\" (salah: I have twenty years). Kata \"years old\" boleh disingkat menjadi angkanya saja.",
+    "vocab": [
+      {
+        "word": "thirteen",
+        "pos": "number",
+        "ipa": "/ˌθɜːrˈtiːn/",
+        "meaningEn": "The number 13",
+        "glossId": "tiga belas",
+        "example": "My nephew turns thirteen next Saturday."
+      },
+      {
+        "word": "fifteen",
+        "pos": "number",
+        "ipa": "/ˌfɪfˈtiːn/",
+        "meaningEn": "The number 15",
+        "glossId": "lima belas",
+        "example": "There are fifteen chairs in the waiting room."
+      },
+      {
+        "word": "eighteen",
+        "pos": "number",
+        "ipa": "/ˌeɪˈtiːn/",
+        "meaningEn": "The number 18",
+        "glossId": "delapan belas",
+        "example": "He is eighteen years old and starting college."
+      },
+      {
+        "word": "twenty",
+        "pos": "number",
+        "ipa": "/ˈtwɛnti/",
+        "meaningEn": "The number 20",
+        "glossId": "dua puluh",
+        "example": "We walked for twenty minutes along the river."
+      },
+      {
+        "word": "age",
+        "pos": "noun",
+        "ipa": "/eɪdʒ/",
+        "meaningEn": "The number of years someone has lived",
+        "glossId": "usia",
+        "example": "Please write your full name and age on line two."
+      },
+      {
+        "word": "younger",
+        "pos": "adjective",
+        "ipa": "/ˈjʌŋɡər/",
+        "meaningEn": "Having lived fewer years than someone else",
+        "glossId": "lebih muda",
+        "example": "My younger cousin is eleven years old."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s6-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the words to ask someone's age.",
+      "targetSentence": "How old is your younger brother?",
+      "wordTiles": [
+        "how",
+        "old",
+        "is",
+        "your",
+        "younger",
+        "brother",
+        "are",
+        "many"
+      ],
+      "hint": "Start with \"How old\".",
+      "explanation": "Use \"How old is...\" for one person."
+    },
+    {
+      "id": "s6-ex02",
+      "type": "word_bank",
+      "prompt": "Put the age statement in the right order.",
+      "targetSentence": "My little sister is seven years old.",
+      "wordTiles": [
+        "my",
+        "little",
+        "sister",
+        "is",
+        "seven",
+        "years",
+        "old",
+        "has",
+        "are"
+      ],
+      "hint": "Use \"is\", not \"has\".",
+      "explanation": "English uses \"be + number + years old\" for age."
+    },
+    {
+      "id": "s6-ex03",
+      "type": "word_bank",
+      "prompt": "Build a sentence counting students in a room.",
+      "targetSentence": "There are nineteen students in room twelve.",
+      "wordTiles": [
+        "there",
+        "are",
+        "nineteen",
+        "students",
+        "in",
+        "room",
+        "twelve",
+        "is",
+        "has"
+      ],
+      "hint": "Use \"There are\" for plural numbers.",
+      "explanation": "Cardinal numbers come directly before plural nouns."
+    },
+    {
+      "id": "s6-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I ___ eighteen years old today.\"",
+      "targetSentence": "I am eighteen years old today.",
+      "options": [
+        "am",
+        "have",
+        "has",
+        "is"
+      ],
+      "correctOption": "am",
+      "explanation": "Use \"I am\" (not \"I have\") to state your age."
+    },
+    {
+      "id": "s6-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"How ___ are the twins?\"",
+      "targetSentence": "How old are the twins?",
+      "options": [
+        "much",
+        "old",
+        "many",
+        "age"
+      ],
+      "correctOption": "old",
+      "explanation": "Always ask \"How old...?\" when asking about age."
+    },
+    {
+      "id": "s6-ex06",
+      "type": "error_spotter",
+      "prompt": "Fix the common age mistake.",
+      "flawedSentence": "My cousin have fourteen years old.",
+      "targetSentence": "My cousin is fourteen years old.",
+      "options": [
+        "My cousin is fourteen year old.",
+        "My cousin are fourteen years old.",
+        "My cousin has fourteen years old.",
+        "My cousin is fourteen years old."
+      ],
+      "correctOption": "My cousin is fourteen years old.",
+      "explanation": "Use \"is\" with singular subjects and plural \"years\" for numbers above one."
+    },
+    {
+      "id": "s6-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence.",
+      "targetSentence": "Our class starts in fifteen minutes at gate four.",
+      "hint": "Listen carefully for the two numbers.",
+      "explanation": "Distinguish \"fifteen\" (/ˌfɪfˈtiːn/) from \"fifty\" (/ˈfɪfti/)."
+    },
+    {
+      "id": "s6-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this age statement aloud clearly.",
+      "targetSentence": "I am twenty, and my brother is sixteen.",
+      "phoneticTip": "Stress the second syllable in \"six-TEEN\" and the first in \"TWEN-ty\".",
+      "explanation": "Clear stress separates -teen numbers from -ty numbers."
+    },
+    {
+      "id": "s6-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Berapa umur kakak perempuanmu?",
+      "prompt": "Translate into English: \"Berapa umur kakak perempuanmu?\"",
+      "targetSentence": "How old is your older sister?",
+      "options": [
+        "How many years has your sister?",
+        "What number is your younger sister?",
+        "How old is your older sister?",
+        "Who is your older sister?"
+      ],
+      "correctOption": "How old is your older sister?",
+      "explanation": "\"Berapa umur...?\" translates directly to \"How old is...?\"."
+    },
+    {
+      "id": "s6-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She is eleven years old.\"",
+      "targetSentence": "Dia berusia sebelas tahun.",
+      "options": [
+        "Mereka berusia dua puluh tahun.",
+        "Dia memiliki tujuh buku baru.",
+        "Dia berusia sebelas tahun.",
+        "Dia tinggal di jalan nomor sebelas."
+      ],
+      "correctOption": "Dia berusia sebelas tahun.",
+      "explanation": "\"Eleven\" = sebelas; \"years old\" = berusia ... tahun."
+    },
+    {
+      "id": "s6-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English number with its Indonesian meaning.",
+      "targetSentence": "Matched four cardinal numbers.",
+      "pairs": [
+        {
+          "left": "thirteen",
+          "right": "tiga belas"
+        },
+        {
+          "left": "fifteen",
+          "right": "lima belas"
+        },
+        {
+          "left": "eighteen",
+          "right": "delapan belas"
+        },
+        {
+          "left": "twenty",
+          "right": "dua puluh"
+        }
+      ],
+      "explanation": "Core numbers from 13 to 20."
+    },
+    {
+      "id": "s6-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this ticket counter conversation in order.",
+      "targetSentence": "Clerk: How old is your daughter? Parent: She is nine years old. Clerk: Great, children under twelve get a half-price ticket.",
+      "dialogueLines": [
+        {
+          "speaker": "Parent",
+          "text": "She is nine years old."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Great, children under twelve get a half-price ticket."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "How old is your daughter?"
+        }
+      ],
+      "correctOrder": [
+        "Clerk: How old is your daughter?",
+        "Parent: She is nine years old.",
+        "Clerk: Great, children under twelve get a half-price ticket."
+      ],
+      "explanation": "Question about age -> age answer -> ticket discount confirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s6-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 4,
+      "prompt": "[Review from Stage 4] Complete: \"He was born in Japan, so he is ___.\"",
+      "targetSentence": "He was born in Japan, so he is Japanese.",
+      "options": [
+        "from Japanese",
+        "Japanese",
+        "Japan",
+        "Japanian"
+      ],
+      "correctOption": "Japanese",
+      "explanation": "Reviews nationality adjectives from Stage 4."
+    },
+    {
+      "id": "s6-rev2",
+      "type": "dialogue_choice",
+      "isReview": true,
+      "reviewFromStage": 5,
+      "scenarioContext": "At a hostel lobby, someone guesses your country.",
+      "npcLine": "Hi there! Are you from Malaysia?",
+      "prompt": "[Review from Stage 5] Choose the polite correction.",
+      "targetSentence": "Actually, I'm not from Malaysia—I'm from Indonesia.",
+      "options": [
+        "I am not Malaysia, goodbye.",
+        "Yes, I isn't from Malaysia.",
+        "No, wrong country. Stop guessing.",
+        "Actually, I'm not from Malaysia—I'm from Indonesia."
+      ],
+      "correctOption": "Actually, I'm not from Malaysia—I'm from Indonesia.",
+      "explanation": "Reviews polite negative \"I'm not\" from Stage 5."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,315 @@
+{
+  "stageId": 117,
+  "stageNumber": 117,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Calling a Plumber or Technician",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Describing household malfunctions",
+  "vocabTheme": "Leak, Wi-Fi router, power, repair",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Describing household malfunctions",
+    "grammarSummary": "When calling a plumber or technician, explain what is broken and what you already tried using \"and\", \"but\", \"because\", \"so\", and clear object pronouns like \"it\" or \"them\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I restarted the Wi-Fi router, but it still has no signal.",
+      "The kitchen pipe has a leak, so we placed a bucket under it.",
+      "Please send a technician because the bedroom power outlets stopped working."
+    ],
+    "indonesianNote": "Saat menghubungi tukang ledeng atau teknisi, gabungkan gejala kerusakan dan tindakan yang sudah dicoba memakai \"but\", \"because\", atau \"so\", lalu rujuk alatnya dengan \"it\" (tunggal) atau \"them\" (jamak).",
+    "vocab": [
+      {
+        "word": "leak",
+        "pos": "noun",
+        "ipa": "/liːk/",
+        "meaningEn": "Water or gas escaping through a crack or loose pipe",
+        "glossId": "kebocoran",
+        "example": "There is a slow leak under the bathroom sink."
+      },
+      {
+        "word": "Wi-Fi router",
+        "pos": "noun",
+        "ipa": "/ˈwaɪ faɪ ˈraʊtər/",
+        "meaningEn": "A small device that broadcasts wireless internet at home",
+        "glossId": "router wi-fi",
+        "example": "I unplugged the Wi-Fi router and plugged it back in."
+      },
+      {
+        "word": "power",
+        "pos": "noun",
+        "ipa": "/ˈpaʊər/",
+        "meaningEn": "Electrical supply that runs home lights and appliances",
+        "glossId": "aliran listrik",
+        "example": "The power went out in the kitchen after the storm."
+      },
+      {
+        "word": "repair",
+        "pos": "verb",
+        "ipa": "/rɪˈpɛər/",
+        "meaningEn": "To fix something broken so it works properly again",
+        "glossId": "memperbaiki",
+        "example": "Can a plumber repair the pipe before noon today?"
+      },
+      {
+        "word": "outlet",
+        "pos": "noun",
+        "ipa": "/ˈaʊtlɛt/",
+        "meaningEn": "A wall socket where you plug in electrical cords",
+        "glossId": "stopkontak",
+        "example": "Two wall outlets stopped working, so we called an electrician."
+      },
+      {
+        "word": "plumber",
+        "pos": "noun",
+        "ipa": "/ˈplʌmər/",
+        "meaningEn": "A skilled worker who fixes water pipes and drains",
+        "glossId": "tukang ledeng",
+        "example": "We called a plumber because the shower drain is blocked."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s117-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain a router problem to tech support.",
+      "targetSentence": "I restarted the router, but it still blinks red.",
+      "wordTiles": [
+        "i",
+        "restarted",
+        "the",
+        "router",
+        "but",
+        "it",
+        "still",
+        "blinks",
+        "red",
+        "them",
+        "because"
+      ],
+      "hint": "Use \"but\" to contrast your attempt with the problem.",
+      "explanation": "\"But\" shows that restarting did not solve the malfunction."
+    },
+    {
+      "id": "s117-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence explaining why you called a plumber.",
+      "targetSentence": "We shut off the water because the pipe has a leak.",
+      "wordTiles": [
+        "we",
+        "shut",
+        "off",
+        "the",
+        "water",
+        "because",
+        "the",
+        "pipe",
+        "has",
+        "a",
+        "leak",
+        "so",
+        "have"
+      ],
+      "hint": "Introduce the cause with \"because\".",
+      "explanation": "\"Because\" links your safety action to the leak."
+    },
+    {
+      "id": "s117-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to talk about broken wall sockets.",
+      "targetSentence": "Two outlets died, so please check them today.",
+      "wordTiles": [
+        "two",
+        "outlets",
+        "died",
+        "so",
+        "please",
+        "check",
+        "them",
+        "today",
+        "it",
+        "but"
+      ],
+      "hint": "Use plural pronoun \"them\" for \"two outlets\".",
+      "explanation": "Plural nouns take \"them\", while singular nouns take \"it\"."
+    },
+    {
+      "id": "s117-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the repair call: \"The sink is dripping fast, ___ I put a bowl underneath.\"",
+      "targetSentence": "The sink is dripping fast, so I put a bowl underneath.",
+      "options": [
+        "or",
+        "so",
+        "but",
+        "if"
+      ],
+      "correctOption": "so",
+      "explanation": "Use \"so\" to show the result of the dripping sink."
+    },
+    {
+      "id": "s117-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the technician's note: \"I tested the main switch and reset ___ twice.\"",
+      "targetSentence": "I tested the main switch and reset it twice.",
+      "options": [
+        "her",
+        "him",
+        "them",
+        "it"
+      ],
+      "correctOption": "it",
+      "explanation": "\"The main switch\" is singular, so use the object pronoun \"it\"."
+    },
+    {
+      "id": "s117-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the pronoun agreement error.",
+      "flawedSentence": "The kitchen lights flickered, so the electrician checked it.",
+      "targetSentence": "The kitchen lights flickered, so the electrician checked them.",
+      "options": [
+        "The kitchen lights flickered, because the electrician checked them.",
+        "The kitchen lights flickered, so the electrician checked him.",
+        "The kitchen lights flickered, so the electrician checked them.",
+        "The kitchen lights flickered, but the electrician checked it."
+      ],
+      "correctOption": "The kitchen lights flickered, so the electrician checked them.",
+      "explanation": "Plural \"the kitchen lights\" requires the plural object pronoun \"them\"."
+    },
+    {
+      "id": "s117-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact malfunction report.",
+      "targetSentence": "Our Wi-Fi router has power, but it cannot connect online.",
+      "hint": "Listen for \"Wi-Fi router\" and \"but\".",
+      "explanation": "Clearly separating power from internet signal helps technicians diagnose faster."
+    },
+    {
+      "id": "s117-ex08",
+      "type": "speak_phrase",
+      "prompt": "Explain this plumbing issue aloud over the phone.",
+      "targetSentence": "There is a leak behind the washing machine, so could you repair it today?",
+      "phoneticTip": "Stress \"leak\" and \"today\" so the dispatcher hears the urgency.",
+      "explanation": "Clear cause-and-request phrasing speeds up home repair scheduling."
+    },
+    {
+      "id": "s117-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sudah menyalakan ulang router wi-fi, tetapi sinyalnya masih hilang.",
+      "prompt": "Translate into English: \"Saya sudah menyalakan ulang router wi-fi, tetapi sinyalnya masih hilang.\"",
+      "targetSentence": "I restarted the Wi-Fi router, but the signal is still gone.",
+      "options": [
+        "I restarted the Wi-Fi router, but the signal is still gone.",
+        "The power came back on after ten minutes.",
+        "We bought two new outlets for the living room.",
+        "I called a plumber because the sink is leaking."
+      ],
+      "correctOption": "I restarted the Wi-Fi router, but the signal is still gone.",
+      "explanation": "\"Tetapi\" connects the contrast using \"but\"."
+    },
+    {
+      "id": "s117-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We called a plumber because the kitchen pipe has a leak.\"",
+      "targetSentence": "Kami memanggil tukang ledeng karena pipa dapur mengalami kebocoran.",
+      "options": [
+        "Kami memanggil tukang ledeng karena pipa dapur mengalami kebocoran.",
+        "Aliran listrik di kamar padam sejak sore tadi.",
+        "Teknisi akan memperbaiki router wi-fi besok pagi.",
+        "Dua stopkontak di ruang tamu tidak berfungsi lagi."
+      ],
+      "correctOption": "Kami memanggil tukang ledeng karena pipa dapur mengalami kebocoran.",
+      "explanation": "\"Plumber\" adalah \"tukang ledeng\" dan \"leak\" adalah \"kebocoran\"."
+    },
+    {
+      "id": "s117-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each home-repair word with its Indonesian meaning.",
+      "targetSentence": "Matched four home repair terms.",
+      "pairs": [
+        {
+          "left": "leak",
+          "right": "kebocoran"
+        },
+        {
+          "left": "power",
+          "right": "aliran listrik"
+        },
+        {
+          "left": "repair",
+          "right": "memperbaiki"
+        },
+        {
+          "left": "plumber",
+          "right": "tukang ledeng"
+        }
+      ],
+      "explanation": "Key vocabulary for reporting household malfunctions."
+    },
+    {
+      "id": "s117-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this phone call with a home repair service.",
+      "targetSentence": "Dispatcher: Hello, City Repairs. What seems to be the issue? Resident: The bathroom sink has a leak, and water is dripping onto the floor. Dispatcher: Turn the valve off, and our plumber will repair it at two.",
+      "dialogueLines": [
+        {
+          "speaker": "Dispatcher",
+          "text": "Turn the valve off, and our plumber will repair it at two."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Hello, City Repairs. What seems to be the issue?"
+        },
+        {
+          "speaker": "Resident",
+          "text": "The bathroom sink has a leak, and water is dripping onto the floor."
+        }
+      ],
+      "correctOrder": [
+        "Dispatcher: Hello, City Repairs. What seems to be the issue?",
+        "Resident: The bathroom sink has a leak, and water is dripping onto the floor.",
+        "Dispatcher: Turn the valve off, and our plumber will repair it at two."
+      ],
+      "explanation": "Greeting -> describe malfunction -> give temporary step and arrival time."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s117-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 114,
+      "prompt": "[Review from Stage 114] Complete: \"Turn the main water valve off ___ so it does not snap.\"",
+      "targetSentence": "Turn the main water valve off slowly so it does not snap.",
+      "options": [
+        "slowness",
+        "slow",
+        "slowly",
+        "slower"
+      ],
+      "correctOption": "slowly",
+      "explanation": "Reviews adverbs of manner modifying action verbs from Stage 114."
+    },
+    {
+      "id": "s117-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 105,
+      "prompt": "[Review from Stage 105] Complete: \"Excuse me, there seems to be a ___ with the power switch.\"",
+      "targetSentence": "Excuse me, there seems to be a problem with the power switch.",
+      "options": [
+        "holiday",
+        "problem",
+        "solution",
+        "breakfast"
+      ],
+      "correctOption": "problem",
+      "explanation": "Reviews \"There seems to be a problem with...\" from Stage 105."
+    }
+  ],
+  "contentStatus": "authored"
+}

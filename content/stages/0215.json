@@ -1,0 +1,198 @@
+{
+  "stageId": 215,
+  "stageNumber": 215,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Airline Delay & Hotel Voucher Call",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Assertive polite escalation",
+  "vocabTheme": "Rebooking, meal voucher, luggage",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Assertive polite escalation",
+    "grammarSummary": "During an overnight flight disruption, stay calm and specific: use \"if\" and \"would\" to ask for confirmed rebooking, hotel and meal vouchers, and clear luggage handling without losing composure.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If the next direct flight leaves tomorrow morning, I would need an overnight hotel voucher.",
+      "Could you tell me where my checked luggage will be stored overnight?",
+      "Would it be possible to include a meal voucher while I wait for the shuttle?"
+    ],
+    "indonesianNote": "Saat menghadapi penundaan penerbangan, bersikap tegas tetapi sopan jauh lebih efektif daripada marah. Gunakan frasa seperti \"Would it be possible to...\" dan \"Could you tell me...\" sambil menyebutkan kebutuhan konkret Anda (rebooking, voucher hotel, bagasi).",
+    "vocab": [
+      {
+        "word": "rebooking",
+        "pos": "noun",
+        "ipa": "/ˌriːˈbʊkɪŋ/",
+        "meaningEn": "Assigning a passenger to a new flight after a disruption",
+        "glossId": "penjadwalan ulang tiket",
+        "example": "Free rebooking is included whenever an airline cancels a flight."
+      },
+      {
+        "word": "meal voucher",
+        "pos": "noun",
+        "ipa": "/miːl ˈvaʊtʃər/",
+        "meaningEn": "A coupon provided by an airline to pay for airport food",
+        "glossId": "kupon makan",
+        "example": "Passengers waiting over four hours received a twenty-dollar meal voucher."
+      },
+      {
+        "word": "luggage",
+        "pos": "noun",
+        "ipa": "/ˈlʌɡɪdʒ/",
+        "meaningEn": "Suitcases and bags carried by a traveler on a trip",
+        "glossId": "bagasi",
+        "example": "Confirm whether your checked luggage transfers automatically to the new flight."
+      },
+      {
+        "word": "overnight",
+        "pos": "adverb",
+        "ipa": "/ˌoʊvərˈnaɪt/",
+        "meaningEn": "Lasting through the night until the next morning",
+        "glossId": "semalaman",
+        "example": "The mechanical delay forced thirty passengers to stay overnight."
+      },
+      {
+        "word": "shuttle",
+        "pos": "noun",
+        "ipa": "/ˈʃʌtəl/",
+        "meaningEn": "A regular bus or van running between an airport and hotels",
+        "glossId": "bus antar-jemput",
+        "example": "The complimentary hotel shuttle departs outside terminal gate four."
+      },
+      {
+        "word": "boarding pass",
+        "pos": "noun",
+        "ipa": "/ˈbɔːrdɪŋ pæs/",
+        "meaningEn": "A printed or digital document allowing you onto a plane",
+        "glossId": "pas naik pesawat",
+        "example": "Please email my updated boarding pass as soon as it prints."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s215-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your evening flight to Singapore was delayed five hours due to a mechanical check, making you miss your final connection. You call the airline desk.",
+      "npcLine": "Airline assistance desk, speaking. How can I help with your reservation?",
+      "prompt": "Explain the missed connection calmly and ask about the earliest rebooking.",
+      "targetSentence": "My flight was delayed five hours, so could you tell me when the earliest rebooking departs?",
+      "options": [
+        "My flight was delayed five hours, so could you tell me when the earliest rebooking departs?",
+        "My flight was delayed five hours, so could you tell me when does the earliest rebooking depart?",
+        "My flight has been delayed five hours ago, so I am wondering if there is another plane later.",
+        "My flight was delayed five hours, and I would like a full refund plus compensation before we look at flights."
+      ],
+      "correctOption": "My flight was delayed five hours, so could you tell me when the earliest rebooking departs?",
+      "explanation": "Stating the delay clearly and asking for the earliest departure moves straight to a solution."
+    },
+    {
+      "id": "s215-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent says the next available seat is at 7:30 a.m. tomorrow.",
+      "npcLine": "I can confirm you on the 7:30 a.m. departure tomorrow. Does that work for you?",
+      "prompt": "Accept the seat and assertively request an overnight hotel voucher.",
+      "targetSentence": "That flight works, and since this is a mechanical delay, I would need an overnight hotel voucher.",
+      "options": [
+        "That flight works for me, so I will just book a nearby hotel on my own and keep the receipt.",
+        "That flight works, and since this is a mechanical delay, I would needing an overnight hotel voucher.",
+        "That flight works, and since this is a mechanical delay, I would need an overnight hotel voucher.",
+        "Tomorrow morning is inconvenient, so I want you to put me on a partner airline departing tonight."
+      ],
+      "correctOption": "That flight works, and since this is a mechanical delay, I would need an overnight hotel voucher.",
+      "explanation": "Politely citing the airline's mechanical delay makes your hotel voucher request clear and fair."
+    },
+    {
+      "id": "s215-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent agrees to issue the hotel voucher near the airport.",
+      "npcLine": "Certainly, I've approved a room at the Airport Plaza Hotel for tonight.",
+      "prompt": "Ask politely about a meal voucher and airport shuttle details.",
+      "targetSentence": "Thank you—would you also be able to add a meal voucher and confirm the shuttle schedule?",
+      "options": [
+        "Thank you—that hotel is a bit far from downtown, so could you switch me to a city-center property?",
+        "Thank you—would you also be able to add a meal voucher and confirm the shuttle schedule?",
+        "Thank you—I will just take a taxi to the hotel now and ask the front desk about dinner later.",
+        "Thank you—would you also able to add a meal voucher and confirming the shuttle schedule?"
+      ],
+      "correctOption": "Thank you—would you also be able to add a meal voucher and confirm the shuttle schedule?",
+      "explanation": "Bundling meal voucher and shuttle logistics in one polite question saves time."
+    },
+    {
+      "id": "s215-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You already checked one large suitcase at the departure airport.",
+      "npcLine": "Your meal voucher is attached, and the shuttle runs every twenty minutes from Door 3.",
+      "prompt": "Check whether your checked luggage will transfer automatically or needs pickup.",
+      "targetSentence": "Could you tell me if my checked luggage transfers automatically or if I should collect it tonight?",
+      "options": [
+        "That shuttle schedule is clear, so I will assume my checked luggage is waiting at the hotel.",
+        "Could you tell me if my checked luggage will transferred automatically to the morning flight?",
+        "Could you tell me does my checked luggage transfer automatically or should I collect it tonight?",
+        "Could you tell me if my checked luggage transfers automatically or if I should collect it tonight?"
+      ],
+      "correctOption": "Could you tell me if my checked luggage transfers automatically or if I should collect it tonight?",
+      "explanation": "Checking luggage handling avoids arriving at the hotel without essential belongings."
+    },
+    {
+      "id": "s215-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The agent confirms your bag stays tagged through to Singapore and offers an overnight essentials kit.",
+      "npcLine": "Your bag is tagged straight through to Singapore, and you can pick up an overnight kit at Desk B.",
+      "prompt": "Ask for written confirmation of your new boarding pass and vouchers.",
+      "targetSentence": "If you could email the updated boarding pass and vouchers right now, I would really appreciate it.",
+      "options": [
+        "If you would email the updated boarding pass and vouchers right now, I really appreciate it.",
+        "You need to send the boarding pass and vouchers to my email immediately before I hang up.",
+        "If you could email the updated boarding pass and vouchers right now, I would really appreciate it.",
+        "That all sounds clear, so I will just pick up the printed copies at the gate tomorrow morning."
+      ],
+      "correctOption": "If you could email the updated boarding pass and vouchers right now, I would really appreciate it.",
+      "explanation": "\"If you could..., I would really appreciate it\" is a gold-standard polite confirmation request."
+    },
+    {
+      "id": "s215-turn06",
+      "type": "speak_phrase",
+      "prompt": "Read your clear closing summary aloud before ending the call.",
+      "targetSentence": "I see the rebooking and hotel voucher in my inbox—thank you for sorting this out quickly.",
+      "phoneticTip": "Sound appreciative yet composed; stress \"rebooking\", \"voucher\", and \"sorting this out\".",
+      "explanation": "Confirming receipt while still on the line prevents surprises at the hotel check-in desk."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s215-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 110,
+      "prompt": "[Review from Stage 110] Complete the urgent rebooking line: \"I have a connecting flight in an hour, so I need to ___ as soon as possible.\"",
+      "targetSentence": "I have a connecting flight in an hour, so I need to rebook as soon as possible.",
+      "options": [
+        "rebooked",
+        "rebook",
+        "rebooks",
+        "rebooking"
+      ],
+      "correctOption": "rebook",
+      "explanation": "Reviews Stage 110 \"need to + base verb\" in missed-connection recovery."
+    },
+    {
+      "id": "s215-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 160,
+      "prompt": "[Review from Stage 160] Complete the travel update: \"Because the storm closed the runway, we ___ staying near the terminal tonight.\"",
+      "targetSentence": "Because the storm closed the runway, we are staying near the terminal tonight.",
+      "options": [
+        "are",
+        "did",
+        "were",
+        "was"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 160 present continuous for confirmed near-future arrangements."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,304 @@
+{
+  "stageId": 51,
+  "stageNumber": 51,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Free Time & Weekend Hobbies",
+  "focusTag": "like_verb_ing",
+  "grammarFocus": "Like / enjoy / love + verb-ing",
+  "vocabTheme": "Swimming, gaming, cooking, hiking",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Like / enjoy / love + verb-ing",
+    "grammarSummary": "To talk about hobbies you enjoy, put a verb ending in -ing after \"like\", \"love\", \"enjoy\", or \"prefer\".",
+    "grammarFormula": "Subject + like / love / enjoy / prefer + verb-ing (or play/do/go + sport)",
+    "grammarExamples": [
+      "I enjoy cooking simple pasta dinners on Sunday.",
+      "She loves hiking in the hills with her friends.",
+      "We prefer swimming early in the morning."
+    ],
+    "indonesianNote": "Setelah kata kerja \"like\", \"love\", \"enjoy\", atau \"prefer\" untuk menyatakan hobi, tambahkan akhiran -ing pada kata kerja aktivitasnya (misalnya \"enjoy cooking\", bukan \"enjoy cook\").",
+    "vocab": [
+      {
+        "word": "swimming",
+        "pos": "noun",
+        "ipa": "/ˈswɪmɪŋ/",
+        "meaningEn": "Moving through water as a sport or hobby",
+        "glossId": "berenang",
+        "example": "My sister loves swimming at the local pool."
+      },
+      {
+        "word": "cooking",
+        "pos": "noun",
+        "ipa": "/ˈkʊkɪŋ/",
+        "meaningEn": "Preparing and heating food at home",
+        "glossId": "memasak",
+        "example": "He enjoys cooking spicy soup for his family."
+      },
+      {
+        "word": "hiking",
+        "pos": "noun",
+        "ipa": "/ˈhaɪkɪŋ/",
+        "meaningEn": "Taking long walks on trails in nature",
+        "glossId": "mendaki jalan setapak",
+        "example": "They like hiking through the pine forest."
+      },
+      {
+        "word": "gaming",
+        "pos": "noun",
+        "ipa": "/ˈɡeɪmɪŋ/",
+        "meaningEn": "Playing video games on a console or computer",
+        "glossId": "bermain gim",
+        "example": "Rama enjoys gaming with friends on Friday night."
+      },
+      {
+        "word": "painting",
+        "pos": "noun",
+        "ipa": "/ˈpeɪntɪŋ/",
+        "meaningEn": "Making pictures with brushes and colors",
+        "glossId": "melukis",
+        "example": "She likes painting quiet city streets in watercolor."
+      },
+      {
+        "word": "gardening",
+        "pos": "noun",
+        "ipa": "/ˈɡɑːrdənɪŋ/",
+        "meaningEn": "Growing flowers, herbs, or vegetables outside",
+        "glossId": "berkebun",
+        "example": "My grandfather loves gardening every weekend morning."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s51-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about a weekend hobby.",
+      "targetSentence": "I enjoy cooking dinner on weekends.",
+      "wordTiles": [
+        "i",
+        "enjoy",
+        "cooking",
+        "dinner",
+        "on",
+        "weekends",
+        "cook",
+        "enjoys"
+      ],
+      "hint": "Use the -ing form right after \"enjoy\".",
+      "explanation": "\"Enjoy\" is always followed by verb-ing (\"enjoy cooking\")."
+    },
+    {
+      "id": "s51-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about your friend's favorite outdoor hobby.",
+      "targetSentence": "She loves hiking with her cousins.",
+      "wordTiles": [
+        "she",
+        "loves",
+        "hiking",
+        "with",
+        "her",
+        "cousins",
+        "hike",
+        "love"
+      ],
+      "hint": "Remember the -s on \"loves\" for \"she\".",
+      "explanation": "Third-person \"she\" takes \"loves\" + verb-ing."
+    },
+    {
+      "id": "s51-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to express a morning preference.",
+      "targetSentence": "We prefer swimming before breakfast.",
+      "wordTiles": [
+        "we",
+        "prefer",
+        "swimming",
+        "before",
+        "breakfast",
+        "swim",
+        "prefers"
+      ],
+      "hint": "Pair \"prefer\" with \"swimming\".",
+      "explanation": "\"Prefer\" + verb-ing expresses a hobby preference."
+    },
+    {
+      "id": "s51-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My brother likes ___ online after work.\"",
+      "targetSentence": "My brother likes gaming online after work.",
+      "options": [
+        "game",
+        "gaming",
+        "games",
+        "gamed"
+      ],
+      "correctOption": "gaming",
+      "explanation": "Use verb-ing (\"gaming\") after \"likes\"."
+    },
+    {
+      "id": "s51-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Our parents ___ gardening in the small yard.\"",
+      "targetSentence": "Our parents enjoy gardening in the small yard.",
+      "options": [
+        "are enjoy",
+        "enjoying",
+        "enjoys",
+        "enjoy"
+      ],
+      "correctOption": "enjoy",
+      "explanation": "Plural \"our parents\" takes base \"enjoy\"."
+    },
+    {
+      "id": "s51-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the hobby verb form.",
+      "flawedSentence": "They enjoy paint landscapes on Sunday.",
+      "targetSentence": "They enjoy painting landscapes on Sunday.",
+      "options": [
+        "They are enjoy paint landscapes on Sunday.",
+        "They enjoy painting landscapes on Sunday.",
+        "They enjoy to paint landscapes on Sunday.",
+        "They enjoys painting landscapes on Sunday."
+      ],
+      "correctOption": "They enjoy painting landscapes on Sunday.",
+      "explanation": "After \"enjoy\", always use the -ing form (\"painting\")."
+    },
+    {
+      "id": "s51-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about free time.",
+      "targetSentence": "I like reading short stories on rainy afternoons.",
+      "hint": "Listen for \"like reading\" and \"rainy afternoons\".",
+      "explanation": "\"Like reading\" describes a relaxing free-time habit."
+    },
+    {
+      "id": "s51-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with warm, natural rhythm.",
+      "targetSentence": "We love baking warm bread together on Saturday.",
+      "phoneticTip": "Stress \"love\", \"baking\", and \"Saturday\".",
+      "explanation": "Clear stress on \"love\" and the -ing hobby sounds enthusiastic."
+    },
+    {
+      "id": "s51-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya suka berenang di pagi hari.",
+      "prompt": "Translate into English: \"Saya suka berenang di pagi hari.\"",
+      "targetSentence": "I like swimming in the morning.",
+      "options": [
+        "I am swim every morning.",
+        "I prefer hiking at night.",
+        "I like swimming in the morning.",
+        "She likes cooking in the evening."
+      ],
+      "correctOption": "I like swimming in the morning.",
+      "explanation": "\"Suka berenang\" = \"like swimming\"."
+    },
+    {
+      "id": "s51-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He enjoys hiking with his dog.\"",
+      "targetSentence": "Dia senang mendaki bersama anjingnya.",
+      "options": [
+        "Dia senang mendaki bersama anjingnya.",
+        "Mereka gemar melukis di taman kota.",
+        "Dia tidak suka memasak untuk temannya.",
+        "Kami lebih suka berenang di laut."
+      ],
+      "correctOption": "Dia senang mendaki bersama anjingnya.",
+      "explanation": "\"Enjoys hiking\" diterjemahkan secara alami sebagai \"senang mendaki\"."
+    },
+    {
+      "id": "s51-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each hobby word with its Indonesian meaning.",
+      "targetSentence": "Matched four weekend hobby words.",
+      "pairs": [
+        {
+          "left": "swimming",
+          "right": "berenang"
+        },
+        {
+          "left": "cooking",
+          "right": "memasak"
+        },
+        {
+          "left": "painting",
+          "right": "melukis"
+        },
+        {
+          "left": "gardening",
+          "right": "berkebun"
+        }
+      ],
+      "explanation": "Common A1+ hobby nouns ending in -ing."
+    },
+    {
+      "id": "s51-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this weekend hobby chat in natural order.",
+      "targetSentence": "Lia: What do you enjoy doing on weekends? Dan: I love hiking near the lake with friends. Lia: That sounds fun, I prefer painting at home.",
+      "dialogueLines": [
+        {
+          "speaker": "Dan",
+          "text": "I love hiking near the lake with friends."
+        },
+        {
+          "speaker": "Lia",
+          "text": "That sounds fun, I prefer painting at home."
+        },
+        {
+          "speaker": "Lia",
+          "text": "What do you enjoy doing on weekends?"
+        }
+      ],
+      "correctOrder": [
+        "Lia: What do you enjoy doing on weekends?",
+        "Dan: I love hiking near the lake with friends.",
+        "Lia: That sounds fun, I prefer painting at home."
+      ],
+      "explanation": "Ask about weekend hobbies, answer with \"love + -ing\", then share your own preference."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s51-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 50,
+      "prompt": "[Review from Stage 50] Complete the direction: \"The park is ___ from the bakery.\"",
+      "targetSentence": "The park is across from the bakery.",
+      "options": [
+        "left",
+        "straight",
+        "between",
+        "across"
+      ],
+      "correctOption": "across",
+      "explanation": "Reviews Stage 50 preposition \"across from\"."
+    },
+    {
+      "id": "s51-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Complete: \"___ sister loves swimming.\"",
+      "targetSentence": "My sister loves swimming.",
+      "options": [
+        "Me",
+        "My",
+        "I",
+        "Mine"
+      ],
+      "correctOption": "My",
+      "explanation": "Reviews Stage 11 possessive adjective \"My\" before a noun."
+    }
+  ],
+  "contentStatus": "authored"
+}

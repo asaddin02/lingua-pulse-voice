@@ -1,0 +1,323 @@
+{
+  "stageId": 304,
+  "stageNumber": 304,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Writing Effective Escalation Messages",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Neutral factual tone & clear options",
+  "vocabTheme": "Impact, options, recommendation, deadline",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Neutral factual tone & clear options",
+    "grammarSummary": "Escalate stalled blockers without burning bridges by stating objective business impact, presenting two clear options with a recommendation, and using hedged B2+ framing to keep the tone neutral.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is resolving this API dependency by Thursday so enterprise onboarding stays on schedule.",
+      "We might want to approve Option B as a temporary workaround while legal reviews the full addendum.",
+      "Despite two follow-ups this week, we still lack a confirmed owner for the billing migration."
+    ],
+    "indonesianNote": "Pesan eskalasi yang profesional tidak pernah menyalahkan pribadi. Sampaikan fakta dampak bisnis, tawarkan dua opsi keputusan beserta rekomendasi Anda, dan gunakan frasa netral seperti \"Despite two follow-ups...\" atau \"We might want to...\".",
+    "vocab": [
+      {
+        "word": "escalate",
+        "pos": "verb",
+        "ipa": "/ˈɛskəleɪt/",
+        "meaningEn": "Raise a blocked issue to senior decision-makers for resolution",
+        "glossId": "mengeskalasi masalah",
+        "example": "Escalate early whenever a cross-team dependency threatens a launch date."
+      },
+      {
+        "word": "workaround",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkəraʊnd/",
+        "meaningEn": "Temporary solution that bypasses a blocker until a permanent fix lands",
+        "glossId": "solusi sementara",
+        "example": "Option B uses a manual CSV workaround so customers launch on Monday."
+      },
+      {
+        "word": "dependency",
+        "pos": "noun",
+        "ipa": "/dɪˈpɛndənsi/",
+        "meaningEn": "Task or deliverable that cannot proceed until another team finishes theirs",
+        "glossId": "ketergantungan antartim",
+        "example": "Our mobile release has a hard dependency on the authentication patch."
+      },
+      {
+        "word": "mitigation",
+        "pos": "noun",
+        "ipa": "/ˌmɪtɪˈɡeɪʃən/",
+        "meaningEn": "Concrete step taken to reduce the severity of a known risk",
+        "glossId": "langkah mitigasi",
+        "example": "Each escalation memo should list both impact and our proposed mitigation."
+      },
+      {
+        "word": "neutral",
+        "pos": "adjective",
+        "ipa": "/ˈnuːtrəl/",
+        "meaningEn": "Objective and calm without emotional bias or personal blame",
+        "glossId": "netral dan objektif",
+        "example": "Keeping your escalation tone neutral preserves long-term partner trust."
+      },
+      {
+        "word": "decision deadline",
+        "pos": "noun",
+        "ipa": "/dɪˈsɪʒən ˈdɛdlaɪn/",
+        "meaningEn": "Specific cutoff time by which leadership must choose an option",
+        "glossId": "batas waktu keputusan",
+        "example": "Always include a clear decision deadline and state the default path."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s304-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame an objective escalation priority.",
+      "targetSentence": "What matters most is locking a decision before Friday's compliance cutoff.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "locking",
+        "a",
+        "decision",
+        "before",
+        "friday's",
+        "compliance",
+        "cutoff",
+        "which",
+        "locked"
+      ],
+      "hint": "Start with \"What matters most is locking...\".",
+      "explanation": "Anchoring on a real deadline clarifies urgency without sounding frantic."
+    },
+    {
+      "id": "s304-ex02",
+      "type": "word_bank",
+      "prompt": "Build a neutral recommendation for a temporary workaround.",
+      "targetSentence": "We might want to greenlight Option B so pilot onboarding avoids slippage.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "greenlight",
+        "option",
+        "b",
+        "so",
+        "pilot",
+        "onboarding",
+        "avoids",
+        "slippage",
+        "must",
+        "greenlighting"
+      ],
+      "hint": "Open with \"We might want to greenlight...\".",
+      "explanation": "Executives appreciate a clear recommended option alongside trade-offs."
+    },
+    {
+      "id": "s304-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to report a stalled dependency neutrally.",
+      "targetSentence": "Despite sending two detailed reminders, we still lack legal approval on clause four.",
+      "wordTiles": [
+        "despite",
+        "sending",
+        "two",
+        "detailed",
+        "reminders",
+        "we",
+        "still",
+        "lack",
+        "legal",
+        "approval",
+        "on",
+        "clause",
+        "four",
+        "although",
+        "sent"
+      ],
+      "hint": "Start with \"Despite sending...\".",
+      "explanation": "Stating facts cleanly avoids accusing the other team of negligence."
+    },
+    {
+      "id": "s304-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the diplomatic deduction: \"Our earlier escalation ticket ___ slipped into the general support queue by accident.\"",
+      "targetSentence": "Our earlier escalation ticket might have slipped into the general support queue by accident.",
+      "options": [
+        "might has",
+        "could to",
+        "must had",
+        "might have"
+      ],
+      "correctOption": "might have",
+      "explanation": "Assuming a routing mistake rather than bad intent keeps cross-team relationships healthy."
+    },
+    {
+      "id": "s304-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the clean preference for escalation hygiene: \"I'd ___ looped me in before copying both VPs on that vendor thread.\"",
+      "targetSentence": "I'd rather you looped me in before copying both VPs on that vendor thread.",
+      "options": [
+        "rather that",
+        "rather to",
+        "prefer you",
+        "rather you"
+      ],
+      "correctOption": "rather you",
+      "explanation": "\"No-surprise\" escalations give peer leads a quick heads-up before looping in executives."
+    },
+    {
+      "id": "s304-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that replaces emotional blame with a neutral escalation.",
+      "flawedSentence": "The billing team is completely ignoring us and ruining the entire Q3 launch.",
+      "targetSentence": "Without billing sign-off by Wednesday at noon, our Q3 launch will slip by five business days.",
+      "options": [
+        "Without billing sign-off by Wednesday at noon, our Q3 launch will slip by five business days.",
+        "Billing refuses to cooperate, so leadership must punish their manager.",
+        "The billing team never responds on time and always ruins every launch.",
+        "We are furious that billing ignored our Slack messages all week."
+      ],
+      "correctOption": "Without billing sign-off by Wednesday at noon, our Q3 launch will slip by five business days.",
+      "explanation": "Neutral escalations state the concrete impact and timeline without emotional adjectives."
+    },
+    {
+      "id": "s304-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact conditional escalation reflection.",
+      "targetSentence": "Had we flagged that dependency during sprint planning, we would have secured backup capacity.",
+      "hint": "Listen for \"Had we flagged\" and \"backup capacity\".",
+      "explanation": "Inverted conditionals communicate hindsight cleanly during post-escalation debriefs."
+    },
+    {
+      "id": "s304-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm executive escalation summary aloud.",
+      "targetSentence": "In spite of our best mitigation efforts, we need a clear decision between Option A and Option B today.",
+      "phoneticTip": "Stress \"mitigation\", \"clear decision\", and \"today\" with calm downward pitch.",
+      "explanation": "Presenting two crisp options makes it easy for leadership to unblock you fast."
+    },
+    {
+      "id": "s304-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika kami tidak menerima keputusan sebelum pukul empat sore, kami akan menjalankan solusi sementara sebagai langkah bawaan.",
+      "prompt": "Translate into English: \"Jika kami tidak menerima keputusan sebelum pukul empat sore, kami akan menjalankan solusi sementara sebagai langkah bawaan.\"",
+      "targetSentence": "If we do not receive a decision by four p.m., we will proceed with the temporary workaround by default.",
+      "options": [
+        "If leadership ignores us until four p.m., we will stop all work on the project immediately.",
+        "If we do not receive a decision by four p.m., we will proceed with the temporary workaround by default.",
+        "We already executed the temporary workaround without asking for any decision.",
+        "By four p.m., we expect everyone to attend an emergency two-hour meeting."
+      ],
+      "correctOption": "If we do not receive a decision by four p.m., we will proceed with the temporary workaround by default.",
+      "explanation": "Menyertakan langkah bawaan (\"by default\") mencegah kebuntuan bila keputusan tidak segera datang."
+    },
+    {
+      "id": "s304-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We could have avoided this escalation if both squads had shared a single dependency tracker.\"",
+      "targetSentence": "Kita sebenarnya bisa menghindari eskalasi ini seandainya kedua tim berbagi satu pelacak ketergantungan yang sama.",
+      "options": [
+        "Pelacak ketergantungan hanya diperlukan setelah proyek mengalami keterlambatan besar.",
+        "Kedua tim sudah menggunakan pelacak yang sama sejak kuartal lalu.",
+        "Kita sebenarnya bisa menghindari eskalasi ini seandainya kedua tim berbagi satu pelacak ketergantungan yang sama.",
+        "Eskalasi ini membuktikan bahwa kedua tim tidak bisa lagi bekerja sama tahun ini."
+      ],
+      "correctOption": "Kita sebenarnya bisa menghindari eskalasi ini seandainya kedua tim berbagi satu pelacak ketergantungan yang sama.",
+      "explanation": "\"Could have avoided\" secara alami berarti \"sebenarnya bisa menghindari\"."
+    },
+    {
+      "id": "s304-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each escalation term with its Indonesian meaning.",
+      "targetSentence": "Matched four escalation writing terms.",
+      "pairs": [
+        {
+          "left": "workaround",
+          "right": "solusi sementara"
+        },
+        {
+          "left": "dependency",
+          "right": "ketergantungan antartim"
+        },
+        {
+          "left": "mitigation",
+          "right": "langkah mitigasi"
+        },
+        {
+          "left": "decision deadline",
+          "right": "batas waktu keputusan"
+        }
+      ],
+      "explanation": "Core vocabulary for structured, blameless escalation messages."
+    },
+    {
+      "id": "s304-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this no-surprise escalation check-in into logical order.",
+      "targetSentence": "PM: Heads-up—I am escalating the SSO dependency to our directors at two o'clock so we can get extra capacity. Security Lead: Thanks for letting me know first; let's make sure the note shows we are short one reviewer. PM: Absolutely—I framed it neutrally with two staffing options and recommended borrowing a contractor for two weeks.",
+      "dialogueLines": [
+        {
+          "speaker": "PM",
+          "text": "Absolutely—I framed it neutrally with two staffing options and recommended borrowing a contractor for two weeks."
+        },
+        {
+          "speaker": "PM",
+          "text": "Heads-up—I am escalating the SSO dependency to our directors at two o'clock so we can get extra capacity."
+        },
+        {
+          "speaker": "Security Lead",
+          "text": "Thanks for letting me know first; let's make sure the note shows we are short one reviewer."
+        }
+      ],
+      "correctOrder": [
+        "PM: Heads-up—I am escalating the SSO dependency to our directors at two o'clock so we can get extra capacity.",
+        "Security Lead: Thanks for letting me know first; let's make sure the note shows we are short one reviewer.",
+        "PM: Absolutely—I framed it neutrally with two staffing options and recommended borrowing a contractor for two weeks."
+      ],
+      "explanation": "Give a respectful heads-up -> incorporate peer context -> confirm neutral, option-driven framing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s304-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 302,
+      "prompt": "[Review from Stage 302] Complete the delegation phrase: \"Agree on budget ___ upfront instead of micromanaging expenses.\"",
+      "targetSentence": "Agree on budget guardrails upfront instead of micromanaging expenses.",
+      "options": [
+        "guardrails",
+        "tangents",
+        "vesting",
+        "archives"
+      ],
+      "correctOption": "guardrails",
+      "explanation": "Reviews Stage 302 autonomy and guardrail vocabulary."
+    },
+    {
+      "id": "s304-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 301,
+      "prompt": "[Review from Stage 301] Choose the right approval term: \"We need security ___ by Thursday to keep Friday's release on track.\"",
+      "targetSentence": "We need security sign-off by Thursday to keep Friday's release on track.",
+      "options": [
+        "punchline",
+        "niche",
+        "blind spot",
+        "sign-off"
+      ],
+      "correctOption": "sign-off",
+      "explanation": "Reviews Stage 301 async update terminology."
+    }
+  ],
+  "contentStatus": "authored"
+}

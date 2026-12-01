@@ -1,0 +1,321 @@
+{
+  "stageId": 399,
+  "stageNumber": 399,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Ellipsis & Substitution for Crisp Flow",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Avoiding clumsy repetition (\"so do we\", \"if so\")",
+  "vocabTheme": "Natural executive dialogue",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Avoiding clumsy repetition (\"so do we\", \"if so\")",
+    "grammarSummary": "Polished executives never repeat long verb phrases verbatim. Combine crisp ellipsis and substitution (\"so do we\", \"nor does Legal\", \"if so\", \"if not\", \"do so\") with C1 inversion, subjunctives, and conditional bargaining.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom do enterprise buyers accept vague SLAs, and neither do their legal teams.",
+      "Finance expects a softer Q3; if so, it is imperative that we trim discretionary spend now.",
+      "Were Procurement to request a phased rollout, Engineering has already agreed to do so."
+    ],
+    "indonesianNote": "Dalam dialog eksekutif tingkat C1, hindari mengulang klausa panjang secara utuh. Gunakan substitusi ringkas seperti \"so do we\", \"if so\", \"if not\", atau \"do so\" bersama struktur formal agar percakapan mengalir cepat, elegan, dan alami.",
+    "vocab": [
+      {
+        "word": "ellipsis",
+        "pos": "noun",
+        "ipa": "/ɪˈlɪpsɪs/",
+        "meaningEn": "Omitting understood repeated words so spoken or written flow stays crisp",
+        "glossId": "pelesapan kata berulang",
+        "example": "Natural ellipsis keeps fast boardroom exchanges concise without losing clarity."
+      },
+      {
+        "word": "substitution",
+        "pos": "noun",
+        "ipa": "/ˌsʌbstɪˈtjuːʃən/",
+        "meaningEn": "Replacing a repeated clause with concise words like \"so\", \"one\", or \"do\"",
+        "glossId": "penggantian frasa ringkas",
+        "example": "Using \"if so\" and \"do so\" eliminates clunky repetition in executive memos."
+      },
+      {
+        "word": "concision",
+        "pos": "noun",
+        "ipa": "/kənˈsɪʒən/",
+        "meaningEn": "Expressing complete, high-value thought without a single wasted word",
+        "glossId": "keringkasan berbahasa",
+        "example": "Senior partners value concision far more than ornate corporate jargon."
+      },
+      {
+        "word": "redundant",
+        "pos": "adjective",
+        "ipa": "/rɪˈdʌndənt/",
+        "meaningEn": "Unnecessarily repeating phrasing or detail already clear from context",
+        "glossId": "berulang dan berlebihan",
+        "example": "Trimming redundant verb phrases immediately sharpens your executive cadence."
+      },
+      {
+        "word": "concur",
+        "pos": "verb",
+        "ipa": "/kənˈkɜːr/",
+        "meaningEn": "To formally agree with another leader's assessment or recommendation",
+        "glossId": "sependapat secara resmi",
+        "example": "Operations backed the phased schedule, and regional sales directors concur."
+      },
+      {
+        "word": "streamline",
+        "pos": "verb",
+        "ipa": "/ˈstriːmlaɪn/",
+        "meaningEn": "To simplify wording or workflows by removing unnecessary friction",
+        "glossId": "menyederhanakan alur",
+        "example": "Well-placed substitution can streamline a dense negotiation reply by half."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s399-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to combine \"if so\" substitution with a mandative subjunctive.",
+      "targetSentence": "If so, it is imperative that we adjust headcount plans immediately.",
+      "wordTiles": [
+        "if",
+        "so",
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "we",
+        "adjust",
+        "headcount",
+        "plans",
+        "immediately",
+        "adjusted",
+        "not"
+      ],
+      "hint": "Open crisply with \"If so,\" before \"it is imperative that\".",
+      "explanation": "\"If so\" replaces an entire preceding condition in just two words."
+    },
+    {
+      "id": "s399-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence pairing negative inversion with crisp \"neither do\" substitution.",
+      "targetSentence": "Seldom do regulators tolerate delayed disclosures, and neither do institutional clients.",
+      "wordTiles": [
+        "seldom",
+        "do",
+        "regulators",
+        "tolerate",
+        "delayed",
+        "disclosures",
+        "and",
+        "neither",
+        "do",
+        "institutional",
+        "clients",
+        "does",
+        "tolerated"
+      ],
+      "hint": "Use \"do\" twice: inverted after \"Seldom\", and inverted after \"neither\".",
+      "explanation": "Double auxiliary inversion avoids repeating \"tolerate delayed disclosures\"."
+    },
+    {
+      "id": "s399-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a conditional offer using \"do so\" to avoid clumsy repetition.",
+      "targetSentence": "Provided that Legal approves the addendum, we are ready to do so.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "legal",
+        "approves",
+        "the",
+        "addendum",
+        "we",
+        "are",
+        "ready",
+        "to",
+        "do",
+        "so",
+        "approved",
+        "does"
+      ],
+      "hint": "End crisply with \"to do so\".",
+      "explanation": "\"Do so\" cleanly substitutes for a previously stated formal action."
+    },
+    {
+      "id": "s399-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the executive dialogue: \"Not only ___ our Jakarta desk support the revision, so did Singapore.\"",
+      "targetSentence": "Not only did our Jakarta desk support the revision, so did Singapore.",
+      "options": [
+        "does",
+        "did",
+        "was",
+        "had"
+      ],
+      "correctOption": "did",
+      "explanation": "Past-tense \"Not only did\" mirrors the elliptical confirmation \"so did Singapore\"."
+    },
+    {
+      "id": "s399-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical substitution: \"___ the supplier to request early settlement, Treasury has already cleared us to do so.\"",
+      "targetSentence": "Were the supplier to request early settlement, Treasury has already cleared us to do so.",
+      "options": [
+        "Were",
+        "Did",
+        "Had",
+        "Should"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were + subject + to + verb\" pairs smoothly with concise \"do so\" substitution."
+    },
+    {
+      "id": "s399-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive error alongside substitution.",
+      "flawedSentence": "If not, it is essential that regional counsel drafts a cleaner exit clause.",
+      "targetSentence": "If not, it is essential that regional counsel draft a cleaner exit clause.",
+      "options": [
+        "If not, it is essential that regional counsel drafted a cleaner exit clause.",
+        "If not, it is essential for regional counsel drafts a cleaner exit clause.",
+        "If not, it is essential that regional counsel draft a cleaner exit clause.",
+        "If not, it is essential that regional counsel drafting a cleaner exit clause."
+      ],
+      "correctOption": "If not, it is essential that regional counsel draft a cleaner exit clause.",
+      "explanation": "Drop third-person -s after \"It is essential that\": \"draft\"."
+    },
+    {
+      "id": "s399-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact elliptical executive response.",
+      "targetSentence": "Had Marketing wanted to reschedule the keynote, they would have done so before Monday.",
+      "hint": "Notice \"Had Marketing wanted\" and \"done so\".",
+      "explanation": "\"Done so\" avoids repeating \"rescheduled the keynote\" while keeping formal polish."
+    },
+    {
+      "id": "s399-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this crisp elliptical statement aloud with natural conversational flow.",
+      "targetSentence": "Rarely does concise ellipsis weaken an argument; on the contrary, it sharpens every point.",
+      "phoneticTip": "Stress \"Rarely\", \"contrary\", and \"sharpens\" with clean rhythmic bounce.",
+      "explanation": "Smooth ellipsis sounds effortless and confident in rapid executive discussions."
+    },
+    {
+      "id": "s399-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika demikian, sangat penting agar kami menyederhanakan proses persetujuan pekan ini.",
+      "prompt": "Translate into formal C1 English: \"Jika demikian, sangat penting agar kami menyederhanakan proses persetujuan pekan ini.\"",
+      "targetSentence": "If so, it is imperative that we streamline the approval workflow this week.",
+      "options": [
+        "If not, it is imperative that we complicated the approval workflow last week.",
+        "Seldom do we streamline the approval workflow even if clients ask.",
+        "If so, it is optional that we streamlining the approval workflow this week.",
+        "If so, it is imperative that we streamline the approval workflow this week."
+      ],
+      "correctOption": "If so, it is imperative that we streamline the approval workflow this week.",
+      "explanation": "\"Jika demikian\" translates crisply to \"If so\"."
+    },
+    {
+      "id": "s399-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Operations prefers a phased rollout, and so do our enterprise partners.\"",
+      "targetSentence": "Tim operasional memilih peluncuran bertahap, dan begitu pula para mitra korporasi kami.",
+      "options": [
+        "Tim operasional memilih peluncuran bertahap, dan begitu pula para mitra korporasi kami.",
+        "Para mitra korporasi meminta peluncuran serentak tanpa melibatkan tim operasional.",
+        "Tim operasional memilih peluncuran bertahap, namun mitra korporasi kami menolaknya.",
+        "Baik tim operasional maupun mitra korporasi sepakat menunda seluruh peluncuran tahun ini."
+      ],
+      "correctOption": "Tim operasional memilih peluncuran bertahap, dan begitu pula para mitra korporasi kami.",
+      "explanation": "\"And so do...\" maps naturally to \"dan begitu pula...\"."
+    },
+    {
+      "id": "s399-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each discourse-flow term with its Indonesian meaning.",
+      "targetSentence": "Matched four executive concision terms.",
+      "pairs": [
+        {
+          "left": "ellipsis",
+          "right": "pelesapan kata berulang"
+        },
+        {
+          "left": "concision",
+          "right": "keringkasan berbahasa"
+        },
+        {
+          "left": "redundant",
+          "right": "berulang dan berlebihan"
+        },
+        {
+          "left": "concur",
+          "right": "sependapat secara resmi"
+        }
+      ],
+      "explanation": "Key vocabulary for crisp, non-repetitive C1 executive dialogue."
+    },
+    {
+      "id": "s399-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this brisk executive sync showcasing natural ellipsis and substitution.",
+      "targetSentence": "COO: Does the finance committee still expect a ten-percent cut in cloud overhead by Q4? VP Eng: They do, and if so, we should consolidate our staging clusters this month. COO: Agreed—provided that uptime stays untouched, please authorize your leads to do so tomorrow.",
+      "dialogueLines": [
+        {
+          "speaker": "VP Eng",
+          "text": "They do, and if so, we should consolidate our staging clusters this month."
+        },
+        {
+          "speaker": "COO",
+          "text": "Agreed—provided that uptime stays untouched, please authorize your leads to do so tomorrow."
+        },
+        {
+          "speaker": "COO",
+          "text": "Does the finance committee still expect a ten-percent cut in cloud overhead by Q4?"
+        }
+      ],
+      "correctOrder": [
+        "COO: Does the finance committee still expect a ten-percent cut in cloud overhead by Q4?",
+        "VP Eng: They do, and if so, we should consolidate our staging clusters this month.",
+        "COO: Agreed—provided that uptime stays untouched, please authorize your leads to do so tomorrow."
+      ],
+      "explanation": "Notice \"They do\", \"if so\", and \"to do so\" keeping the three-turn exchange razor-sharp."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s399-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 397,
+      "prompt": "[Review from Stage 397] Complete the negative governance mandate: \"It is essential that any conflicted director ___ vote on the buyout.\"",
+      "targetSentence": "It is essential that any conflicted director not vote on the buyout.",
+      "options": [
+        "didn't",
+        "won't",
+        "not",
+        "doesn't"
+      ],
+      "correctOption": "not",
+      "explanation": "Reviews negative mandative subjunctive from Stage 397."
+    },
+    {
+      "id": "s399-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 384,
+      "prompt": "[Review from Stage 384] Complete the panel substitution: \"Seldom do rival founders agree on regulation, yet both panelists certainly ___ today.\"",
+      "targetSentence": "Seldom do rival founders agree on regulation, yet both panelists certainly do today.",
+      "options": [
+        "does",
+        "do",
+        "did",
+        "are"
+      ],
+      "correctOption": "do",
+      "explanation": "Reviews verbal substitution alongside negative inversion from Stage 384."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,319 @@
+{
+  "stageId": 324,
+  "stageNumber": 324,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Defending Technical Debt Paydown to PMs",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Translating tech risk into business impact",
+  "vocabTheme": "Velocity, reliability, maintenance",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Translating tech risk into business impact",
+    "grammarSummary": "Product managers prioritize outcomes over code purity. Translate technical debt into delivery velocity, incident risk, and maintenance drag using cleft focus, concessives, and hedged trade-offs.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What hurts our Q4 velocity most is spending forty percent of every sprint patching brittle billing code.",
+      "Despite sounding invisible to users, paying down queue debt cuts pager alerts and speeds up feature work.",
+      "We might want to reserve twenty percent of sprint capacity for reliability before peak holiday load."
+    ],
+    "indonesianNote": "Saat memperjuangkan perbaikan technical debt di hadapan Product Manager, ubah istilah teknis menjadi dampak bisnis: kecepatan rilis (velocity), keandalan (reliability), dan biaya pemeliharaan (maintenance), bukan sekadar \"kode lama perlu dirapikan\".",
+    "vocab": [
+      {
+        "word": "velocity",
+        "pos": "noun",
+        "ipa": "/vəˈlɑːsəti/",
+        "meaningEn": "The steady pace at which a team ships product value",
+        "glossId": "kecepatan pengiriman",
+        "example": "Unresolved schema debt has cut our sprint velocity by nearly a third."
+      },
+      {
+        "word": "reliability",
+        "pos": "noun",
+        "ipa": "/rɪˌlaɪəˈbɪləti/",
+        "meaningEn": "Consistent system performance without unexpected failures",
+        "glossId": "keandalan sistem",
+        "example": "Enterprise renewals depend heavily on checkout reliability."
+      },
+      {
+        "word": "maintenance",
+        "pos": "noun",
+        "ipa": "/ˈmeɪntənəns/",
+        "meaningEn": "Ongoing work required to keep existing software healthy",
+        "glossId": "pemeliharaan sistem",
+        "example": "Legacy script maintenance consumes two full engineering days every week."
+      },
+      {
+        "word": "refactor",
+        "pos": "verb",
+        "ipa": "/ˌriːˈfæktər/",
+        "meaningEn": "To restructure internal code cleanly without altering behavior",
+        "glossId": "menata ulang kode",
+        "example": "Refactoring the auth middleware will halve onboarding time for new devs."
+      },
+      {
+        "word": "brittle",
+        "pos": "adjective",
+        "ipa": "/ˈbrɪtəl/",
+        "meaningEn": "Fragile and prone to breaking from minor changes",
+        "glossId": "rentan rusak",
+        "example": "Our brittle invoice parser breaks whenever a partner adds a field."
+      },
+      {
+        "word": "paydown",
+        "pos": "noun",
+        "ipa": "/ˈpeɪdaʊn/",
+        "meaningEn": "Deliberate effort dedicated to reducing accumulated debt",
+        "glossId": "pelunasan utang teknis",
+        "example": "A two-week paydown sprint will unlock faster Q1 feature delivery."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s324-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to tie technical debt directly to delivery velocity.",
+      "targetSentence": "What slows our roadmap most is maintaining brittle legacy billing code.",
+      "wordTiles": [
+        "what",
+        "slows",
+        "our",
+        "roadmap",
+        "most",
+        "is",
+        "maintaining",
+        "brittle",
+        "legacy",
+        "billing",
+        "code",
+        "slowed",
+        "are"
+      ],
+      "hint": "Start with \"What slows our roadmap most is...\".",
+      "explanation": "A what-cleft links internal code fragility straight to a PM's roadmap timeline."
+    },
+    {
+      "id": "s324-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged capacity proposal for a maintenance sprint.",
+      "targetSentence": "We might want to reserve one sprint for targeted debt paydown.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "reserve",
+        "one",
+        "sprint",
+        "for",
+        "targeted",
+        "debt",
+        "paydown",
+        "reserving",
+        "must"
+      ],
+      "hint": "Begin with \"We might want to reserve\".",
+      "explanation": "\"We might want to\" invites joint planning instead of sounding like an ultimatum."
+    },
+    {
+      "id": "s324-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a concessive argument showing why invisible work protects revenue.",
+      "targetSentence": "Despite adding no visible buttons, refactoring protects holiday checkout reliability.",
+      "wordTiles": [
+        "despite",
+        "adding",
+        "no",
+        "visible",
+        "buttons",
+        "refactoring",
+        "protects",
+        "holiday",
+        "checkout",
+        "reliability",
+        "added",
+        "although"
+      ],
+      "hint": "Start with \"Despite adding no visible buttons\".",
+      "explanation": "Acknowledging the lack of UI changes upfront makes the reliability payoff much more persuasive."
+    },
+    {
+      "id": "s324-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the past-conditional impact statement: \"Had we refactored the queue in May, we ___ avoided three weekend outages.\"",
+      "targetSentence": "Had we refactored the queue in May, we would have avoided three weekend outages.",
+      "options": [
+        "have been",
+        "will have",
+        "would have",
+        "would had"
+      ],
+      "correctOption": "would have",
+      "explanation": "Inverted third conditional (\"Had we + V3, we would have + V3\") illustrates the real cost of deferring paydown."
+    },
+    {
+      "id": "s324-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the diagnosis: \"That brittle retry loop ___ caused half of last quarter's support tickets.\"",
+      "targetSentence": "That brittle retry loop must have caused half of last quarter's support tickets.",
+      "options": [
+        "must had",
+        "must have",
+        "might has",
+        "could causing"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" connects technical debt to measurable customer support load."
+    },
+    {
+      "id": "s324-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the grammatically accurate business-impact explanation.",
+      "flawedSentence": "In spite of skip two cleanup sprints, maintenance overhead doubled velocity.",
+      "targetSentence": "In spite of our best estimates, maintenance overhead eroded sprint velocity.",
+      "options": [
+        "In spite of our best estimates, maintenance overhead eroded sprint velocity.",
+        "In spite of skip two cleanup sprints, maintenance overhead doubled velocity.",
+        "In spite our best estimates, maintenance overhead did eroded velocity.",
+        "Despite of our estimates, maintenance overhead eroding sprint velocity."
+      ],
+      "correctOption": "In spite of our best estimates, maintenance overhead eroded sprint velocity.",
+      "explanation": "\"In spite of\" requires a noun phrase or gerund, followed by a finite past-tense verb."
+    },
+    {
+      "id": "s324-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact trade-off framing.",
+      "targetSentence": "We could have shipped faster this month if legacy maintenance had not tripled.",
+      "hint": "Listen for \"could have shipped\" and \"legacy maintenance\".",
+      "explanation": "Framing debt in terms of lost feature speed resonates immediately with product leads."
+    },
+    {
+      "id": "s324-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this pitch for engineering health aloud with calm, business-focused energy.",
+      "targetSentence": "What matters most for Q1 velocity is paying down brittle auth debt before enterprise volume doubles.",
+      "phoneticTip": "Stress \"Q1 velocity\", \"brittle auth debt\", and \"volume doubles\".",
+      "explanation": "Tying paydown to upcoming volume growth makes the investment urgent and concrete."
+    },
+    {
+      "id": "s324-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun tidak menghadirkan fitur baru, pelunasan utang teknis akan menjaga keandalan sistem saat trafik memuncak.",
+      "prompt": "Translate into English: \"Meskipun tidak menghadirkan fitur baru, pelunasan utang teknis akan menjaga keandalan sistem saat trafik memuncak.\"",
+      "targetSentence": "Despite delivering no new features, debt paydown will protect system reliability during peak traffic.",
+      "options": [
+        "Debt paydown might have broken peak traffic without adding any new features.",
+        "Because it adds many new features, debt paydown will slow reliability during traffic.",
+        "Despite delivering new features, system reliability was ignored during peak traffic.",
+        "Despite delivering no new features, debt paydown will protect system reliability during peak traffic."
+      ],
+      "correctOption": "Despite delivering no new features, debt paydown will protect system reliability during peak traffic.",
+      "explanation": "\"Pelunasan utang teknis\" = \"debt paydown\", and \"keandalan sistem\" = \"system reliability\"."
+    },
+    {
+      "id": "s324-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to allocate twenty percent of every sprint to refactoring brittle modules.\"",
+      "targetSentence": "Sebaiknya kita mengalokasikan dua puluh persen dari setiap sprint untuk menata ulang modul yang rentan rusak.",
+      "options": [
+        "Kita terpaksa menghentikan seluruh sprint demi menghapus modul yang sudah stabil.",
+        "Sebaiknya kita menunda pemeliharaan modul sampai seluruh fitur selesai tahun depan.",
+        "Sebaiknya kita mengalokasikan dua puluh persen dari setiap sprint untuk menata ulang modul yang rentan rusak.",
+        "Dua puluh persen modul baru sudah pasti rusak sebelum sprint dimulai."
+      ],
+      "correctOption": "Sebaiknya kita mengalokasikan dua puluh persen dari setiap sprint untuk menata ulang modul yang rentan rusak.",
+      "explanation": "\"Refactoring brittle modules\" translates naturally as \"menata ulang modul yang rentan rusak\"."
+    },
+    {
+      "id": "s324-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each technical-debt term with its Indonesian gloss.",
+      "targetSentence": "Matched four technical debt terms.",
+      "pairs": [
+        {
+          "left": "velocity",
+          "right": "kecepatan pengiriman"
+        },
+        {
+          "left": "reliability",
+          "right": "keandalan sistem"
+        },
+        {
+          "left": "refactor",
+          "right": "menata ulang kode"
+        },
+        {
+          "left": "brittle",
+          "right": "rentan rusak"
+        }
+      ],
+      "explanation": "Outcome-oriented vocabulary bridges engineering priorities and product roadmaps."
+    },
+    {
+      "id": "s324-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this PM-engineering negotiation over technical debt.",
+      "targetSentence": "Daniel: Why should we spend a full sprint refactoring when Q4 features are waiting? Aisha: Because brittle checkout code cost us six incident hours last month and cut velocity in half. Daniel: Fair point—we might want to run the paydown now so Q4 launches stay smooth.",
+      "dialogueLines": [
+        {
+          "speaker": "Aisha",
+          "text": "Because brittle checkout code cost us six incident hours last month and cut velocity in half."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Fair point—we might want to run the paydown now so Q4 launches stay smooth."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Why should we spend a full sprint refactoring when Q4 features are waiting?"
+        }
+      ],
+      "correctOrder": [
+        "Daniel: Why should we spend a full sprint refactoring when Q4 features are waiting?",
+        "Aisha: Because brittle checkout code cost us six incident hours last month and cut velocity in half.",
+        "Daniel: Fair point—we might want to run the paydown now so Q4 launches stay smooth."
+      ],
+      "explanation": "Challenge the allocation -> quantify business impact -> align on proactive paydown."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s324-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 322,
+      "prompt": "[Review from Stage 322] Complete the polite preference: \"I'd rather you ___ blockers in Slack before noon.\"",
+      "targetSentence": "I'd rather you flagged blockers in Slack before noon.",
+      "options": [
+        "to flag",
+        "will flag",
+        "flagging",
+        "flagged"
+      ],
+      "correctOption": "flagged",
+      "explanation": "\"I'd rather + someone\" takes the past simple verb form (\"flagged\")."
+    },
+    {
+      "id": "s324-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 252,
+      "prompt": "[Review from Stage 252] Choose the objective, non-defensive way to flag a blocker.",
+      "targetSentence": "The billing PR is currently blocked on staging credentials, which shifts our ETA by one day.",
+      "options": [
+        "I am skipping the billing ticket because credentials are annoying.",
+        "The billing PR is currently blocked on staging credentials, which shifts our ETA by one day.",
+        "My work is totally fine, it is purely operations holding everything up.",
+        "Nobody gave me credentials again, so I cannot do anything until they fix it."
+      ],
+      "correctOption": "The billing PR is currently blocked on staging credentials, which shifts our ETA by one day.",
+      "explanation": "Objective blocker framing states the dependency and schedule impact without assigning blame."
+    }
+  ],
+  "contentStatus": "authored"
+}

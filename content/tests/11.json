@@ -1,0 +1,374 @@
+{
+  "testId": 11,
+  "code": "IELTS-LIST",
+  "title": "IELTS-Style Listening Comprehension Practice",
+  "category": "IELTS-Style Practice",
+  "scoringScale": "Deterministic MCQ % + Estimated Band Range",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t11-list-1",
+      "section": "listening",
+      "partLabel": "Section 1 — Everyday Inquiry (Part A)",
+      "prompt": "Which evening class does Hannah decide to enroll in?",
+      "scriptOrPassage": "Receptionist: Good afternoon, Kilnworks Community Pottery Studio, Ben speaking. How can I help? Hannah: Hi Ben, I'd like to sign up for the six-week beginner wheel-throwing course. I saw Tuesday evenings listed on your flyer. Receptionist: Tuesday filled up this morning, I'm afraid. We still have two wheels open on Thursday evenings from 6:30 to 9:00, or a Saturday morning hand-building class. Hannah: I really want wheel-throwing rather than hand-building, so put me down for Thursday evening.",
+      "options": [
+        "Saturday morning hand-building",
+        "Tuesday evening wheel-throwing",
+        "Thursday evening wheel-throwing",
+        "Friday afternoon glazing workshop"
+      ],
+      "correctOption": "Thursday evening wheel-throwing",
+      "explanation": "Tuesday is full and Hannah declines Saturday hand-building, choosing Thursday evening wheel-throwing."
+    },
+    {
+      "id": "t11-list-2",
+      "section": "listening",
+      "partLabel": "Section 1 — Everyday Inquiry (Part B)",
+      "prompt": "What is NOT included in the £185 course fee?",
+      "scriptOrPassage": "Hannah: Does the £185 registration fee cover everything I'll need for the six weeks? Receptionist: Nearly everything. Your first ten-kilogram bag of stoneware clay, studio glazes, and all kiln firings are included. You will just need to bring your own heavy-duty apron, or you can buy a canvas one at the front desk for £14. Tool kits are loaned free of charge during class.",
+      "options": [
+        "A heavy-duty apron",
+        "All studio glazes and kiln firings",
+        "The initial bag of stoneware clay",
+        "A basic wooden and wire tool kit"
+      ],
+      "correctOption": "A heavy-duty apron",
+      "explanation": "Clay, glazes, kiln firings, and loaned tool kits are included, while students must bring or buy an apron."
+    },
+    {
+      "id": "t11-list-3",
+      "section": "listening",
+      "partLabel": "Section 1 — Everyday Inquiry (Part C)",
+      "prompt": "Why does Ben advise Hannah to avoid parking behind the studio?",
+      "scriptOrPassage": "Hannah: Is there free parking in the courtyard behind the building? Receptionist: Normally yes, for evening classes, except the municipal water company is resurfacing the rear lane for the next three weeks, so that gate is locked after 5:00 p.m. Your best option is the Elm Street multi-storey car park two blocks east—it's flat-rate £2 after 6:00 p.m.",
+      "options": [
+        "Streetlights in the courtyard are currently broken",
+        "Courtyard spaces are reserved exclusively for kiln trucks",
+        "The car park charges £14 per evening",
+        "The rear lane is closed for utility resurfacing"
+      ],
+      "correctOption": "The rear lane is closed for utility resurfacing",
+      "explanation": "Ben explains the municipal water company is resurfacing the rear lane for three weeks, locking the gate after 5:00 p.m."
+    },
+    {
+      "id": "t11-list-4",
+      "section": "listening",
+      "partLabel": "Section 1 — Everyday Inquiry (Part D)",
+      "prompt": "What happens if Hannah misses one of the six scheduled sessions?",
+      "scriptOrPassage": "Hannah: I might have to travel for work during week four. Would I lose that session completely? Receptionist: We don't offer partial refunds for missed evenings, and instructors can't run private make-up lessons, but you are entitled to book one two-hour open-studio practice slot on any Sunday afternoon within the same term at no extra charge.",
+      "options": [
+        "Her instructor schedules a private one-on-one session",
+        "She can book one free two-hour Sunday open-studio slot",
+        "Her enrollment automatically rolls over to the next term",
+        "She receives a partial refund for the missed week"
+      ],
+      "correctOption": "She can book one free two-hour Sunday open-studio slot",
+      "explanation": "Missed classes are compensated with one complimentary two-hour Sunday open-studio slot during the same term."
+    },
+    {
+      "id": "t11-list-5",
+      "section": "listening",
+      "partLabel": "Section 1 — Everyday Inquiry (Part E)",
+      "prompt": "Which discount qualifies Hannah for a reduced total fee?",
+      "scriptOrPassage": "Receptionist: Before I process the £50 deposit, do you hold a local library card or a student ID? Students get 15 percent off, and anyone with a borough library card gets 10 percent off. Hannah: I graduated years ago, so no student card, though I do have my borough library card right here in my wallet. Receptionist: Great—just bring it on night one and I'll knock 10 percent off the remaining balance.",
+      "options": [
+        "A waived £50 registration deposit",
+        "A 20 percent early-bird referral voucher",
+        "A 10 percent borough library card discount",
+        "A 15 percent university student discount"
+      ],
+      "correctOption": "A 10 percent borough library card discount",
+      "explanation": "Hannah no longer has a student ID, so she qualifies for the 10 percent discount with her borough library card."
+    },
+    {
+      "id": "t11-list-6",
+      "section": "listening",
+      "partLabel": "Section 1 — Everyday Inquiry (Part F)",
+      "prompt": "How will Hannah know when her final glazed pieces are ready for pickup?",
+      "scriptOrPassage": "Hannah: When will I be able to take my finished mugs home? Receptionist: The final glaze firing finishes about ten days after week six. We used to phone everyone individually, which got chaotic, so now we send an automated text message as soon as your shelf tag is cleared. Please collect pieces within three weeks, otherwise we donate unclaimed items to the charity shop.",
+      "options": [
+        "Pieces are mailed directly to her home address",
+        "A studio volunteer will call her by phone",
+        "She must check a printed list posted outside the gate",
+        "She will receive an automated text message"
+      ],
+      "correctOption": "She will receive an automated text message",
+      "explanation": "Ben notes they replaced phone calls with an automated text message once the shelf tag is cleared."
+    },
+    {
+      "id": "t11-list-7",
+      "section": "listening",
+      "partLabel": "Section 2 — Public Facility Tour (Part A)",
+      "prompt": "Why is the Marshland Boardwalk temporarily closed to visitors this morning?",
+      "scriptOrPassage": "Welcome everyone to the Hawthorn Coastal Wetlands Reserve! Before you head out with your binoculars, a quick operational update. The North Dune Trail and Estuary Loop are both fully open. However, our timber Marshland Boardwalk is closed until 2:00 p.m. today—not because of high tide, as some websites suggested, but because our rangers are replacing rotted cedar handrails along the eastern section.",
+      "options": [
+        "Unusually high tides have flooded the planks",
+        "Rangers are replacing damaged handrails",
+        "A school tour has reserved the boardwalk all day",
+        "Nesting ospreys are blocking the entrance gate"
+      ],
+      "correctOption": "Rangers are replacing damaged handrails",
+      "explanation": "The guide explicitly rules out high tide and states rangers are replacing rotted cedar handrails until 2:00 p.m."
+    },
+    {
+      "id": "t11-list-8",
+      "section": "listening",
+      "partLabel": "Section 2 — Public Facility Tour (Part B)",
+      "prompt": "What is special about the newly upgraded Kingfisher Hide?",
+      "scriptOrPassage": "If you are hoping to photograph wading birds, make sure you stop at the Kingfisher Hide near Marker 4. Thanks to a county accessibility grant last autumn, we widened the entrance ramp for wheelchairs and fitted tinted acoustic glass slits, which let visitors whisper and adjust camera lenses without startling shy herons right outside.",
+      "options": [
+        "It has a wheelchair-accessible ramp and sound-dampening viewing glass",
+        "It offers heated indoor seating and an espresso bar",
+        "It is the only hide where visitors may feed wild ducks",
+        "It sits twenty meters up in an observation tower"
+      ],
+      "correctOption": "It has a wheelchair-accessible ramp and sound-dampening viewing glass",
+      "explanation": "The upgrade added a widened wheelchair ramp and tinted acoustic glass slits to prevent startling birds."
+    },
+    {
+      "id": "t11-list-9",
+      "section": "listening",
+      "partLabel": "Section 2 — Public Facility Tour (Part C)",
+      "prompt": "When does the last electric shuttle depart from the Lighthouse Point stop back to the Visitor Centre?",
+      "scriptOrPassage": "Our quiet electric shuttle runs a circular route between the Visitor Centre, Saltpan Pier, and Lighthouse Point every thirty minutes starting at 9:30 a.m. Please keep an eye on the clock: although the reserve gates stay unlocked until 6:00 p.m., the final shuttle leaves Lighthouse Point at 4:45 p.m. sharp. Anyone who misses it faces a forty-minute walk back along the gravel dike.",
+      "options": [
+        "6:00 p.m.",
+        "5:30 p.m.",
+        "4:15 p.m.",
+        "4:45 p.m."
+      ],
+      "correctOption": "4:45 p.m.",
+      "explanation": "While gates stay open until 6:00 p.m., the final shuttle departs Lighthouse Point at 4:45 p.m. sharp."
+    },
+    {
+      "id": "t11-list-10",
+      "section": "listening",
+      "partLabel": "Section 2 — Public Facility Tour (Part D)",
+      "prompt": "Where can visitors currently buy hot drinks and sandwiches?",
+      "scriptOrPassage": "A quick note about refreshments. Our main Reedbed Cafe inside the Visitor Centre is undergoing kitchen ventilation repairs until Friday, so the dining room is shut. In the meantime, the same catering team is operating a mobile coffee and sandwich kiosk out on the south terrace beside the picnic benches.",
+      "options": [
+        "At a temporary kiosk on the south terrace",
+        "Onboard the electric shuttle bus",
+        "At the gift shop checkout counter",
+        "Inside the main Reedbed Cafe dining room"
+      ],
+      "correctOption": "At a temporary kiosk on the south terrace",
+      "explanation": "With the main cafe closed for ventilation repairs, refreshments are sold from a mobile kiosk on the south terrace."
+    },
+    {
+      "id": "t11-list-11",
+      "section": "listening",
+      "partLabel": "Section 2 — Public Facility Tour (Part E)",
+      "prompt": "What rule applies to visitors bringing dogs onto the reserve?",
+      "scriptOrPassage": "We love welcoming responsible dog owners, and unlike our neighboring cliff sanctuary, dogs aren't banned entirely. However, between March and August, dogs are permitted only on the paved Coastal Promenade on a short lead of two meters or less—they cannot enter the inner reed trails where ground-nesting plovers lay their eggs.",
+      "options": [
+        "Dogs are completely prohibited across the entire reserve year-round",
+        "Only dogs wearing bells may walk near the plover nests",
+        "Dogs are allowed only on the paved promenade on a short lead during nesting season",
+        "Dogs may roam off-lead on the inner reed trails after midday"
+      ],
+      "correctOption": "Dogs are allowed only on the paved promenade on a short lead during nesting season",
+      "explanation": "Between March and August, dogs are restricted to the paved Coastal Promenade on a short lead to protect ground-nesting plovers."
+    },
+    {
+      "id": "t11-list-12",
+      "section": "listening",
+      "partLabel": "Section 2 — Public Facility Tour (Part F)",
+      "prompt": "How can interested visitors join the citizen-science butterfly count?",
+      "scriptOrPassage": "Finally, if you'd like to help our ecologists track coastal fritillary butterflies today, you don't need any prior taxonomy training. Simply pick up a laminated identification card from the ranger desk, snap geotagged photos on your phone, and upload them to the reserve's public biodiversity log before you leave—no paper clipboard forms required anymore.",
+      "options": [
+        "Borrow a nets-and-jars collection kit to capture specimens",
+        "Collect an ID card at the ranger desk and upload geotagged photos to the online log",
+        "Attend a mandatory two-hour taxonomy exam first",
+        "Fill out a carbon-copy paper clipboard form and mail it in"
+      ],
+      "correctOption": "Collect an ID card at the ranger desk and upload geotagged photos to the online log",
+      "explanation": "Visitors grab a laminated ID card and upload geotagged phone photos to the reserve's biodiversity log."
+    },
+    {
+      "id": "t11-list-13",
+      "section": "listening",
+      "partLabel": "Section 3 — Academic Tutorial Discussion (Part A)",
+      "prompt": "What main flaw does Dr. Alvarez identify in Priya and Callum's pilot study design?",
+      "scriptOrPassage": "Dr. Alvarez: I read your draft methodology on how warm-amber LED streetlamps affect nocturnal moth pollination. Your trap placement looks solid, Callum, and Priya's species catalog is thorough. My concern is that you only sampled two nights during a full moon. Bright moonlight naturally suppresses moth flight, which could mask any difference between white and amber lamps.",
+      "options": [
+        "Warm-amber LEDs were not yet installed along the test road",
+        "The moth traps were placed too high above the flowerbeds",
+        "Priya failed to identify the local plant species accurately",
+        "Sampling only during a full moon introduces a confounding light variable"
+      ],
+      "correctOption": "Sampling only during a full moon introduces a confounding light variable",
+      "explanation": "Dr. Alvarez points out that full-moon brightness suppresses moth flight and could mask lamp-color differences."
+    },
+    {
+      "id": "t11-list-14",
+      "section": "listening",
+      "partLabel": "Section 3 — Academic Tutorial Discussion (Part B)",
+      "prompt": "How do the students agree to revise their field-sampling schedule?",
+      "scriptOrPassage": "Priya: So if we shift our main data collection to the new-moon window later this month, we'll get darker baseline skies. Callum: True, though four consecutive nights might be risky if rain rolls in. What if we pair three new-moon nights with three overcast nights in early next month and log ambient lux readings at every site? Dr. Alvarez: Logging ambient lux alongside the lunar phase is much more defensible.",
+      "options": [
+        "Extend the study across twelve consecutive full-moon evenings",
+        "Abandon outdoor fieldwork and run a laboratory simulation instead",
+        "Collect data across new-moon and overcast nights while recording ambient light levels",
+        "Switch from studying moths to studying daytime honeybees"
+      ],
+      "correctOption": "Collect data across new-moon and overcast nights while recording ambient light levels",
+      "explanation": "They agree to sample on new-moon and overcast nights and record ambient lux readings at each site."
+    },
+    {
+      "id": "t11-list-15",
+      "section": "listening",
+      "partLabel": "Section 3 — Academic Tutorial Discussion (Part C)",
+      "prompt": "Why does Callum hesitate to use automated infrared camera traps for every test plot?",
+      "scriptOrPassage": "Priya: Should we replace manual net counts with infrared camera traps across all twelve plots? Callum: I checked the department equipment locker yesterday. We can only borrow four camera units at a time, and honestly, the motion triggers keep firing every time a breeze shakes the clover stems, which leaves us with thousands of blank frames to sort.",
+      "options": [
+        "The university charges a steep daily rental fee per camera",
+        "Equipment supply is limited and wind movement triggers excessive false recordings",
+        "Battery packs cannot last longer than twenty minutes outdoors",
+        "Infrared light permanently damages moth wing pigments"
+      ],
+      "correctOption": "Equipment supply is limited and wind movement triggers excessive false recordings",
+      "explanation": "Callum cites both limited locker availability (only four units) and wind-triggered false motion frames."
+    },
+    {
+      "id": "t11-list-16",
+      "section": "listening",
+      "partLabel": "Section 3 — Academic Tutorial Discussion (Part D)",
+      "prompt": "Which gap in the literature review does Dr. Alvarez advise them to address?",
+      "scriptOrPassage": "Dr. Alvarez: Your literature review summarizes European highway lighting studies very cleanly, especially the 2021 Dutch trial. What's missing is any discussion of municipal retrofit economics—specifically, whether shielded warm-spectrum fixtures actually raise electricity costs for local councils, because that's the first question urban planners will ask at your seminar.",
+      "options": [
+        "The operating and energy-cost implications of warm-spectrum retrofits for councils",
+        "A critique of the 2021 Dutch trial's statistical software",
+        "A comparison of streetlamp pole metals across Europe",
+        "Historical biographies of nineteenth-century entomologists"
+      ],
+      "correctOption": "The operating and energy-cost implications of warm-spectrum retrofits for councils",
+      "explanation": "Dr. Alvarez highlights the lack of municipal retrofit cost/electricity analysis needed to answer planners' questions."
+    },
+    {
+      "id": "t11-list-17",
+      "section": "listening",
+      "partLabel": "Section 3 — Academic Tutorial Discussion (Part E)",
+      "prompt": "What do Priya and Callum decide to cut from their upcoming ten-minute seminar presentation?",
+      "scriptOrPassage": "Priya: We have ten minutes plus two minutes for questions. Right now our slide deck has twenty-two slides, including six slides detailing the chemical wiring of LED phosphor coatings. Callum: Nobody in the ecology cohort needs that deep a dive into semiconductor physics—let's condense the LED mechanism into one visual diagram and give that extra time to our pollen-transfer results.",
+      "options": [
+        "Their opening slide introducing the research question",
+        "The summary of their pollen-transfer results",
+        "The two-minute audience question period",
+        "Five detailed technical slides on LED phosphor chemistry"
+      ],
+      "correctOption": "Five detailed technical slides on LED phosphor chemistry",
+      "explanation": "They decide to condense the six technical LED chemistry slides into a single diagram to make room for ecological results."
+    },
+    {
+      "id": "t11-list-18",
+      "section": "listening",
+      "partLabel": "Section 3 — Academic Tutorial Discussion (Part F)",
+      "prompt": "What immediate next step will Priya complete before Friday's ethics sign-off?",
+      "scriptOrPassage": "Dr. Alvarez: Before you put out a single trap on municipal parkland, remember you need the parks officer's written access letter attached to your university ethics form. Callum: I'll recalibrate the four lux meters in the lab tomorrow. Priya: And I'll email the parks officer this afternoon with our revised plot map so we have her signature before Friday's noon deadline.",
+      "options": [
+        "Email the parks officer with the revised map to obtain written site permission",
+        "Recalibrate the four lux meters in the ecology laboratory",
+        "Submit the final graded dissertation to the registrar",
+        "Print twenty-two handouts for the department seminar"
+      ],
+      "correctOption": "Email the parks officer with the revised map to obtain written site permission",
+      "explanation": "Callum handles lux-meter calibration while Priya emails the parks officer for the required written access letter."
+    },
+    {
+      "id": "t11-list-19",
+      "section": "listening",
+      "partLabel": "Section 4 — University Lecture (Part A)",
+      "prompt": "According to the lecturer, what primary physical principle allows thick rammed-earth walls to stabilize indoor temperatures in arid climates?",
+      "scriptOrPassage": "Today we examine vernacular passive cooling in arid regions, focusing on rammed-earth dwellings and windcatchers across the Iranian plateau and North Africa. Contrary to popular belief, earthen walls do not work primarily as lightweight thermal insulators like fiberglass. Instead, their effectiveness comes from high thermal mass: dense compacted soil absorbs solar heat slowly throughout the scorching afternoon, delaying heat transfer so interiors stay cool until sunset, and then radiates that stored warmth back out during chilly desert nights.",
+      "options": [
+        "Underground refrigerant pipes embedded inside the mud bricks",
+        "Hollow air pockets that mimic synthetic fiberglass insulation",
+        "High thermal mass that absorbs daytime heat slowly and releases it at night",
+        "Reflective white paint that blocks 100 percent of infrared radiation"
+      ],
+      "correctOption": "High thermal mass that absorbs daytime heat slowly and releases it at night",
+      "explanation": "The lecturer explicitly distinguishes earthen walls from lightweight insulators, crediting high thermal mass for the delayed heat cycle."
+    },
+    {
+      "id": "t11-list-20",
+      "section": "listening",
+      "partLabel": "Section 4 — University Lecture (Part B)",
+      "prompt": "How does a traditional badgir, or windcatcher, continue to cool a building even on completely windless afternoons?",
+      "scriptOrPassage": "You might wonder what happens to a traditional windcatcher, or badgir, when the desert air falls dead calm. When prevailing breezes blow, the tower scoops cooler upper-level air down into living quarters. Yet even with zero external wind, solar heating warms the dark upper chimney shaft, causing stale indoor air to rise and escape out the top—a buoyancy-driven chimney effect that draws fresh air in through shaded courtyard doors below.",
+      "options": [
+        "Hidden mechanical fans powered by roof turbines spin automatically",
+        "Solar warming of the upper shaft creates an upward draft that pulls cooler courtyard air inside",
+        "The tower seals shut automatically until night winds resume",
+        "Ice blocks stored in the tower melt and push cold air downward"
+      ],
+      "correctOption": "Solar warming of the upper shaft creates an upward draft that pulls cooler courtyard air inside",
+      "explanation": "In calm air, solar heating of the upper shaft triggers a buoyancy-driven chimney effect that exhausts stale air and draws in shaded courtyard air."
+    },
+    {
+      "id": "t11-list-21",
+      "section": "listening",
+      "partLabel": "Section 4 — University Lecture (Part C)",
+      "prompt": "What additional cooling enhancement was often paired with windcatchers in historic Yazd?",
+      "scriptOrPassage": "In the central Iranian city of Yazd, master builders frequently combined windcatchers with qanats—gently sloping underground aqueducts tapping mountain aquifers. Air funneled down the tower was routed across a subterranean water channel before rising into the basement salon, dropping interior temperatures by up to twelve degrees Celsius through evaporative cooling without consuming a single watt of electricity.",
+      "options": [
+        "Pumping compressed air from neighboring ceramic kilns",
+        "Planting dense tropical vines inside the tower shafts",
+        "Lining the basement walls with imported marble slabs from Italy",
+        "Routing incoming air over subterranean water channels for evaporative cooling"
+      ],
+      "correctOption": "Routing incoming air over subterranean water channels for evaporative cooling",
+      "explanation": "Pairing windcatchers with underground qanat water channels produced evaporative cooling of up to 12°C."
+    },
+    {
+      "id": "t11-list-22",
+      "section": "listening",
+      "partLabel": "Section 4 — University Lecture (Part D)",
+      "prompt": "Why did vernacular earthen construction decline rapidly in many Middle Eastern cities during the mid-twentieth century?",
+      "scriptOrPassage": "Despite centuries of proven comfort, earthen architecture declined sharply after the 1950s. While some assume the shift happened because mud buildings collapsed too easily, the primary drivers were economic and cultural: subsidized electricity made mechanical air-conditioning cheap, poured concrete allowed rapid multi-storey urbanization, and modern municipal building codes lacked standardized testing categories for unfired earth.",
+      "options": [
+        "Government bans prohibiting any courtyard housing",
+        "Cheap electricity for air-conditioning, rapid concrete urbanization, and restrictive building codes",
+        "A sudden regional shortage of clay and sandy subsoil",
+        "Widespread structural collapse of historic windcatchers during mild winds"
+      ],
+      "correctOption": "Cheap electricity for air-conditioning, rapid concrete urbanization, and restrictive building codes",
+      "explanation": "The lecturer identifies subsidized electricity, fast concrete high-rises, and building codes lacking earthen standards as the main drivers."
+    },
+    {
+      "id": "t11-list-23",
+      "section": "listening",
+      "partLabel": "Section 4 — University Lecture (Part E)",
+      "prompt": "What design adaptation allows contemporary architects to integrate passive wind-towers into modern schools and offices?",
+      "scriptOrPassage": "Over the past fifteen years, sustainable architects in Britain, Australia, and the Gulf have adapted windcatcher geometry for contemporary civic buildings. Rather than leaving shafts open year-round—which would admit winter drafts or desert dust storms—modern hybrid towers incorporate automated louvers and CO2 sensors that modulate airflow dynamically and hand off to low-energy chillers only during extreme heatwaves.",
+      "options": [
+        "Automated louvers and sensors that regulate airflow and block dust or cold drafts",
+        "Using manual wooden shutters operated by security guards every hour",
+        "Building towers three times taller than surrounding skyscrapers",
+        "Replacing all office windows with solid brick walls"
+      ],
+      "correctOption": "Automated louvers and sensors that regulate airflow and block dust or cold drafts",
+      "explanation": "Modern hybrid towers use automated louvers and CO2 sensors to control airflow and prevent winter drafts or dust intrusion."
+    },
+    {
+      "id": "t11-list-24",
+      "section": "listening",
+      "partLabel": "Section 4 — University Lecture (Part F)",
+      "prompt": "What limitation does the lecturer caution engineers to bear in mind regarding evaporative wind-towers?",
+      "scriptOrPassage": "Before we wrap up, a critical caveat for your upcoming design studio. Evaporative wind-towers perform brilliantly in hot, dry continental interiors like Yazd or Phoenix. In hot, humid coastal metropolises—think Singapore or coastal Gulf ports in August—ambient air is already saturated with moisture, so evaporative cooling loses efficiency and can actually make indoor spaces feel muggier unless paired with dehumidification.",
+      "options": [
+        "They violate international aviation height restrictions",
+        "They cannot be installed on roofs with solar photovoltaic panels",
+        "They lose effectiveness in hot, humid coastal climates where air is already moisture-saturated",
+        "They require constant hurricane-force winds to circulate air"
+      ],
+      "correctOption": "They lose effectiveness in hot, humid coastal climates where air is already moisture-saturated",
+      "explanation": "Evaporative cooling relies on dry air; in humid coastal climates, moisture-saturated air reduces efficiency and increases mugginess."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

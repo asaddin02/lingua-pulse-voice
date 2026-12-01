@@ -1,0 +1,363 @@
+{
+  "testId": 5,
+  "code": "CEFR-VOCAB",
+  "title": "Vocabulary Range & Collocation Practice",
+  "category": "CEFR Plus Placement",
+  "scoringScale": "Estimated CEFR A1-C2+",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t5-read-1",
+      "section": "reading",
+      "partLabel": "Reading Depth 1",
+      "prompt": "In the passage, what does the phrase \"a double-edged sword\" imply about algorithmic curation?",
+      "scriptOrPassage": "Streaming libraries have transformed how listeners discover independent musicians, yet algorithmic curation remains a double-edged sword. While personalized playlists surface niche artists to global audiences overnight, they also reward tracks engineered to hook listeners within the first ten seconds, nudging songwriters away from slower, atmospheric openings.",
+      "options": [
+        "It brings both wider discovery and creative pressure toward shorter hooks",
+        "It replaces human editors entirely without affecting songwriting",
+        "It prevents independent musicians from earning international royalties",
+        "It guarantees that slower songs receive higher playlist placement"
+      ],
+      "correctOption": "It brings both wider discovery and creative pressure toward shorter hooks",
+      "explanation": "\"A double-edged sword\" signals mixed consequences: broader exposure paired with pressure to optimize song openings for quick retention."
+    },
+    {
+      "id": "t5-read-2",
+      "section": "reading",
+      "partLabel": "Reading Depth 2",
+      "prompt": "Which word is closest in meaning to \"ephemeral\" as used in the passage?",
+      "scriptOrPassage": "Urban historians often lament how ephemeral street signage has become. Hand-painted shopfronts from the 1960s lingered for decades, accumulating layers of neighborhood memory, whereas modern vinyl banners fade or are swapped out within a single retail season.",
+      "options": [
+        "Ornate",
+        "Overpriced",
+        "Short-lived",
+        "Unregulated"
+      ],
+      "correctOption": "Short-lived",
+      "explanation": "The contrast between shopfronts that \"lingered for decades\" and vinyl banners swapped out within a single season confirms \"ephemeral\" means short-lived."
+    },
+    {
+      "id": "t5-read-3",
+      "section": "reading",
+      "partLabel": "Reading Depth 3",
+      "prompt": "Why does the author mention the 19th-century ice trade?",
+      "scriptOrPassage": "Before mechanical refrigeration, harvested lake ice was shipped from New England ponds as far south as Calcutta, packed tightly in pine sawdust. That logistical feat reminds modern supply-chain analysts that cold-chain innovation has always relied as much on simple thermal insulation as on complex machinery.",
+      "options": [
+        "To prove that New England lakes froze more reliably in the 1800s",
+        "To argue that mechanical refrigeration was economically unnecessary",
+        "To explain why sawdust is still preferred over synthetic foam today",
+        "To show that effective cold-chain logistics depends heavily on insulation as well as machinery"
+      ],
+      "correctOption": "To show that effective cold-chain logistics depends heavily on insulation as well as machinery",
+      "explanation": "The second sentence explicitly states the historical example reminds analysts that insulation matters as much as complex machinery."
+    },
+    {
+      "id": "t5-read-4",
+      "section": "reading",
+      "partLabel": "Reading Depth 4",
+      "prompt": "What can be inferred about the committee's reaction to the zoning proposal?",
+      "scriptOrPassage": "When the architectural collective unveiled its plan to convert three vacant warehouses into mixed-income studios, the planning committee greeted the blueprint with cautious enthusiasm. Members praised the adaptive reuse of brick facades but requested an independent traffic study before scheduling a binding vote.",
+      "options": [
+        "They approved the blueprint unconditionally on the same evening",
+        "They favored the concept in principle but wanted traffic data before committing",
+        "They doubted whether the warehouses were genuinely vacant",
+        "They rejected the adaptive reuse of historic brick structures"
+      ],
+      "correctOption": "They favored the concept in principle but wanted traffic data before committing",
+      "explanation": "\"Cautious enthusiasm\" paired with praising the facades while requesting a traffic study before a vote indicates conditional support."
+    },
+    {
+      "id": "t5-read-5",
+      "section": "reading",
+      "partLabel": "Reading Depth 5",
+      "prompt": "What does \"corroborated\" mean in the context of the marine biology study?",
+      "scriptOrPassage": "Fishermen along the northern fjord had reported unusually early herring migrations for three consecutive springs. Their anecdotal logs were eventually corroborated by acoustic buoy arrays, which recorded dense schools entering the inlet nearly three weeks ahead of the fifty-year average.",
+      "options": [
+        "Summarized in an annual census",
+        "Delayed by seasonal currents",
+        "Confirmed by independent evidence",
+        "Discredited by newer instruments"
+      ],
+      "correctOption": "Confirmed by independent evidence",
+      "explanation": "The acoustic buoy recordings backed up what the fishermen had observed, which is the exact sense of \"corroborated.\""
+    },
+    {
+      "id": "t5-read-6",
+      "section": "reading",
+      "partLabel": "Reading Depth 6",
+      "prompt": "According to the passage, why do experienced translators sometimes avoid literal word-for-word equivalence?",
+      "scriptOrPassage": "A novice translator often treats fidelity as a mechanical tally of matching dictionary entries. Seasoned literary translators, by contrast, recognize that clinging rigidly to literal phrasing can drain a proverb of its emotional resonance, leaving readers with an accurate yet lifeless replica.",
+      "options": [
+        "Because strict literalism can strip away the emotional force of an expression",
+        "Because readers prefer modernized slang over traditional proverbs",
+        "Because dictionaries rarely include idioms or proverbs",
+        "Because publishers pay higher rates for shorter paraphrases"
+      ],
+      "correctOption": "Because strict literalism can strip away the emotional force of an expression",
+      "explanation": "The passage explains that rigid literal phrasing can \"drain a proverb of its emotional resonance.\""
+    },
+    {
+      "id": "t5-read-7",
+      "section": "reading",
+      "partLabel": "Reading Depth 7",
+      "prompt": "What is the author's tone toward the newly renovated museum wing?",
+      "scriptOrPassage": "The museum's east wing renovation succeeds admirably in flooding the ceramic galleries with diffused northern light. Yet the decision to replace concise wall placards with mandatory QR-code audio prompts introduces an unwelcome friction for visitors who simply want to linger beside a kiln vessel without staring at a phone screen.",
+      "options": [
+        "Unqualified praise for the digital visitor experience",
+        "Balanced appreciation tempered by a specific criticism",
+        "Bitter dismissal of the entire architectural redesign",
+        "Detached neutrality with no evaluative judgment"
+      ],
+      "correctOption": "Balanced appreciation tempered by a specific criticism",
+      "explanation": "The author praises the lighting (\"succeeds admirably\") before critiquing the mandatory QR-code prompts (\"unwelcome friction\")."
+    },
+    {
+      "id": "t5-read-8",
+      "section": "reading",
+      "partLabel": "Reading Depth 8",
+      "prompt": "In the passage, what does \"parsimonious\" describe about the botanist's explanation?",
+      "scriptOrPassage": "Several rival hypotheses attempted to explain why alpine cushions bloomed along the granite ridge after mild winters. Dr. Lindholm's model prevailed not because it was the most elaborate, but because it was the most parsimonious, accounting for every observation using just snowmelt timing and soil nitrogen.",
+      "options": [
+        "Focused exclusively on rare mountain species",
+        "Overly skeptical of field measurements",
+        "Reluctant to share raw data with peers",
+        "Economical and free of unnecessary assumptions"
+      ],
+      "correctOption": "Economical and free of unnecessary assumptions",
+      "explanation": "In scientific writing, \"parsimonious\" refers to an explanation that accounts for the evidence with the fewest, simplest assumptions."
+    },
+    {
+      "id": "t5-read-9",
+      "section": "reading",
+      "partLabel": "Reading Depth 9",
+      "prompt": "Why did the town council's initial recycling campaign fall short of expectations?",
+      "scriptOrPassage": "Three years ago, Greendale distributed color-coded sorting charts to every household, assuming that clearer instructions would double glass recovery. Contamination rates barely budged until the sanitation department placed transparent collection bins at street corners, making sorting habits visibly social rather than purely private.",
+      "options": [
+        "Residents lacked access to glass collection trucks",
+        "Households refused to pay an extra sanitation fee",
+        "The printed charts contained inaccurate color codes",
+        "Information alone did not change behavior until sorting became publicly visible"
+      ],
+      "correctOption": "Information alone did not change behavior until sorting became publicly visible",
+      "explanation": "The passage contrasts the ineffective charts with transparent street-corner bins that made sorting \"visibly social.\""
+    },
+    {
+      "id": "t5-read-10",
+      "section": "reading",
+      "partLabel": "Reading Depth 10",
+      "prompt": "What does the phrase \"paper over\" suggest about the company's temporary bonus?",
+      "scriptOrPassage": "Offering a one-time retention bonus during peak holiday shipping may paper over scheduling grievances for a few weeks, but it rarely addresses the underlying unpredictability of last-minute shift swaps that drives experienced warehouse leads to resign.",
+      "options": [
+        "Superficially conceal a deeper problem without fixing it",
+        "Permanently resolve a structural dispute",
+        "Reduce payroll paperwork for warehouse supervisors",
+        "Document employee complaints in formal reports"
+      ],
+      "correctOption": "Superficially conceal a deeper problem without fixing it",
+      "explanation": "To \"paper over\" a problem means to disguise or temporarily mask it while leaving its root cause untouched."
+    },
+    {
+      "id": "t5-read-11",
+      "section": "reading",
+      "partLabel": "Reading Depth 11",
+      "prompt": "According to the excerpt, how did nocturnal pollinators differ from daytime bees in the orchard study?",
+      "scriptOrPassage": "Agricultural trials in Valencia tracked both diurnal honeybees and nocturnal moths across forty almond groves. Although moths visited fewer blossoms per hour, they carried pollen over significantly wider distances between orchards, fostering genetic diversity that daytime bees rarely achieved within a single foraging trip.",
+      "options": [
+        "Moths replaced honeybees as the primary source of orchard honey",
+        "Moths transported pollen farther between groves, boosting genetic diversity",
+        "Honeybees avoided almond blossoms during cool evenings",
+        "Moths visited more blossoms per hour than honeybees"
+      ],
+      "correctOption": "Moths transported pollen farther between groves, boosting genetic diversity",
+      "explanation": "The passage notes moths visited fewer flowers per hour but moved pollen across wider distances, increasing genetic diversity."
+    },
+    {
+      "id": "t5-read-12",
+      "section": "reading",
+      "partLabel": "Reading Depth 12",
+      "prompt": "Which statement best captures the central irony described in the passage?",
+      "scriptOrPassage": "Compact hiking stoves designed to save backpackers two hundred grams often require proprietary fuel canisters sold only at specialty outfitters. In remote mountain towns, travelers frequently end up carrying a heavier spare canister simply to hedge against running out—negating the weight advantage that prompted the purchase.",
+      "options": [
+        "Backpackers prefer cooking over open campfires in remote valleys",
+        "Specialty outfitters charge less for fuel than mountain grocery stores",
+        "Effort to trim pack weight can paradoxically add weight when fuel is hard to find",
+        "Ultralight gear is always less durable than traditional steel stoves"
+      ],
+      "correctOption": "Effort to trim pack weight can paradoxically add weight when fuel is hard to find",
+      "explanation": "Carrying a heavier spare canister to avoid running out of proprietary fuel cancels out the stove's original 200-gram savings."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t5-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 1",
+      "prompt": "Choose the most natural verb collocation: \"The investigative report ___ serious doubts about the supplier's safety certificates.\"",
+      "options": [
+        "dropped",
+        "lifted",
+        "threw",
+        "cast"
+      ],
+      "correctOption": "cast",
+      "explanation": "\"Cast doubt(s) on/about\" is the standard idiomatic collocation for calling something into question."
+    },
+    {
+      "id": "t5-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 2",
+      "prompt": "Select the adjective that best fits the context: \"Despite the heated debate, her tone remained remarkably ___ throughout the hearing.\"",
+      "options": [
+        "measured",
+        "counted",
+        "numbered",
+        "calculated"
+      ],
+      "correctOption": "measured",
+      "explanation": "A \"measured tone\" describes calm, controlled, and well-considered speech, especially under pressure."
+    },
+    {
+      "id": "t5-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 3",
+      "prompt": "Choose the accurate phrasal verb: \"After two hours of negotiation, both delegations finally ___ a compromise on customs tariffs.\"",
+      "options": [
+        "broke down",
+        "called off",
+        "hammered out",
+        "arrived into"
+      ],
+      "correctOption": "hammered out",
+      "explanation": "\"Hammer out\" means to reach an agreement or compromise through intense discussion."
+    },
+    {
+      "id": "t5-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 4",
+      "prompt": "Which word accurately completes the sentence? \"The newly discovered letters ___ a side of the composer that biographers had overlooked.\"",
+      "options": [
+        "enlightened on",
+        "illuminated",
+        "illustrated to",
+        "inflamed"
+      ],
+      "correctOption": "illuminated",
+      "explanation": "\"Illuminate\" means to clarify or shed light on an aspect of a subject, and it takes a direct object without a preposition."
+    },
+    {
+      "id": "t5-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 5",
+      "prompt": "Select the strongest collocation: \"Long-term soil degradation can ___ a severe threat to regional grain yields.\"",
+      "options": [
+        "do",
+        "make",
+        "pose",
+        "put"
+      ],
+      "correctOption": "pose",
+      "explanation": "\"Pose a threat\" is the fixed English collocation; \"do\", \"make\", and \"put\" do not collocate naturally with \"threat.\""
+    },
+    {
+      "id": "t5-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 6",
+      "prompt": "Choose the word that correctly distinguishes meaning: \"The charity ensured that every donation was ___ exclusively for pediatric equipment.\"",
+      "options": [
+        "earmarked",
+        "bookmarked",
+        "trademarked",
+        "landmarked"
+      ],
+      "correctOption": "earmarked",
+      "explanation": "\"Earmarked for\" means designated or set aside for a specific purpose or budget line."
+    },
+    {
+      "id": "t5-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 7",
+      "prompt": "Select the most precise adverb: \"The two manuscripts are ___ identical, differing only in a single marginal annotation.\"",
+      "options": [
+        "strictly",
+        "heavily",
+        "severely",
+        "virtually"
+      ],
+      "correctOption": "virtually",
+      "explanation": "\"Virtually identical\" means almost completely identical, matching the minor difference noted in the second clause."
+    },
+    {
+      "id": "t5-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 8",
+      "prompt": "Choose the correct preposition and noun pairing: \"Her research is firmly rooted ___ decades of longitudinal fieldwork.\"",
+      "options": [
+        "by",
+        "in",
+        "at",
+        "for"
+      ],
+      "correctOption": "in",
+      "explanation": "The established phrase is \"rooted in,\" meaning firmly based on or grounded by."
+    },
+    {
+      "id": "t5-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 9",
+      "prompt": "Which verb best completes this formal sentence? \"The revised policy aims to ___ the administrative burden on rural clinics.\"",
+      "options": [
+        "alienate",
+        "alleviate",
+        "allocate",
+        "aggravate"
+      ],
+      "correctOption": "alleviate",
+      "explanation": "\"Alleviate a burden\" means to make a difficulty or workload less severe."
+    },
+    {
+      "id": "t5-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 10",
+      "prompt": "Identify the sentence that uses \"complimentary\" correctly:",
+      "options": [
+        "The two wings of the building form a complimentary geometric symmetry.",
+        "The chef paired the soup with a complimentary dry white wine.",
+        "Guests at the conference receive complimentary shuttle transfers from the station.",
+        "Their skills are complimentary, so they balance each other's weaknesses."
+      ],
+      "correctOption": "Guests at the conference receive complimentary shuttle transfers from the station.",
+      "explanation": "\"Complimentary\" (with an 'i') means free of charge or expressing praise; \"complementary\" (with an 'e') means completing or pairing well together."
+    },
+    {
+      "id": "t5-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 11",
+      "prompt": "Select the idiomatic expression that fits: \"We expected a quick software patch, but the legacy database turned out to be ___.\"",
+      "options": [
+        "a can of worms",
+        "a blessing in disguise",
+        "a breath of fresh air",
+        "a drop in the bucket"
+      ],
+      "correctOption": "a can of worms",
+      "explanation": "\"A can of worms\" describes a situation that creates a tangle of unexpected, complicated problems once opened."
+    },
+    {
+      "id": "t5-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Collocation & Precision 12",
+      "prompt": "Choose the C2-level noun that fits the sentence: \"Even minor changes in interest rates can have far-reaching ___ for first-time homebuyers.\"",
+      "options": [
+        "reclamations",
+        "renovations",
+        "recitations",
+        "ramifications"
+      ],
+      "correctOption": "ramifications",
+      "explanation": "\"Ramifications\" refers to complex, often unwelcome downstream consequences of a decision or event."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

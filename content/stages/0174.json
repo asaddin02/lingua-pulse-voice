@@ -1,0 +1,319 @@
+{
+  "stageId": 174,
+  "stageNumber": 174,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Cause, Effect & Logical Flow",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Because of, due to, therefore, as a result",
+  "vocabTheme": "Delays, trends, habits, productivity",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Linking Causes and Results Clearly",
+    "grammarSummary": "Use \"because of\" or \"due to\" before a noun phrase, and use \"therefore\", \"so\", or \"as a result\" to introduce the logical outcome.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "The ferry departed late because of dense fog, so passengers missed their shuttle.",
+      "Due to constant phone alerts, my afternoon productivity dropped sharply.",
+      "She silenced notifications at work; as a result, she finished it early."
+    ],
+    "indonesianNote": "Bedakan \"because\" dan \"because of / due to\": \"because\" diikuti subjek + kata kerja (\"because it rained\"), sedangkan \"because of\" dan \"due to\" diikuti frasa benda (\"because of the rain\", \"due to heavy traffic\").",
+    "vocab": [
+      {
+        "word": "productivity",
+        "pos": "noun",
+        "ipa": "/ˌproʊdʌkˈtɪvəti/",
+        "meaningEn": "The rate at which useful work is completed efficiently",
+        "glossId": "produktivitas",
+        "example": "Taking short walks between tasks boosted my afternoon productivity."
+      },
+      {
+        "word": "therefore",
+        "pos": "adverb",
+        "ipa": "/ˈðɛərfɔːr/",
+        "meaningEn": "For that reason or as a logical consequence",
+        "glossId": "oleh karena itu",
+        "example": "The printer jammed; therefore, we shared digital handouts instead."
+      },
+      {
+        "word": "distraction",
+        "pos": "noun",
+        "ipa": "/dɪˈstrækʃən/",
+        "meaningEn": "Something that pulls your attention away from your task",
+        "glossId": "gangguan fokus",
+        "example": "Leaving chat tabs open creates a constant distraction during deep study."
+      },
+      {
+        "word": "consequence",
+        "pos": "noun",
+        "ipa": "/ˈkɑːnsəkwəns/",
+        "meaningEn": "A direct result or effect of an earlier action",
+        "glossId": "akibat",
+        "example": "Skipping sleep for three nights had an obvious consequence on focus."
+      },
+      {
+        "word": "outage",
+        "pos": "noun",
+        "ipa": "/ˈaʊtɪdʒ/",
+        "meaningEn": "A temporary loss of electrical power or internet service",
+        "glossId": "pemadaman layanan",
+        "example": "Due to a brief fiber outage, our morning standup moved to audio."
+      },
+      {
+        "word": "bottleneck",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəlnɛk/",
+        "meaningEn": "A narrow stage in a process that slows everything down",
+        "glossId": "hambatan utama",
+        "example": "Manual approvals became a bottleneck and delayed every weekly release."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s174-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain a travel delay with \"because of\".",
+      "targetSentence": "Our train stalled because of heavy storms, so we arrived late.",
+      "wordTiles": [
+        "our",
+        "train",
+        "stalled",
+        "because",
+        "of",
+        "heavy",
+        "storms",
+        "so",
+        "we",
+        "arrived",
+        "late",
+        "due",
+        "stalling"
+      ],
+      "hint": "Follow \"because of\" with the noun phrase \"heavy storms\".",
+      "explanation": "\"Because of\" introduces a noun phrase cause, while \"so\" introduces the result."
+    },
+    {
+      "id": "s174-ex02",
+      "type": "word_bank",
+      "prompt": "Build a logical sentence about workplace productivity.",
+      "targetSentence": "Due to fewer distractions, she finished it ahead of schedule.",
+      "wordTiles": [
+        "due",
+        "to",
+        "fewer",
+        "distractions",
+        "she",
+        "finished",
+        "it",
+        "ahead",
+        "of",
+        "schedule",
+        "because",
+        "less"
+      ],
+      "hint": "Start with \"Due to\" followed by \"fewer distractions\".",
+      "explanation": "\"Due to + noun phrase\" formally states the cause at the start of a sentence."
+    },
+    {
+      "id": "s174-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to link a habit to its result.",
+      "targetSentence": "He tracked daily habits; therefore, his focus and energy improved steadily.",
+      "wordTiles": [
+        "he",
+        "tracked",
+        "daily",
+        "habits",
+        "therefore",
+        "his",
+        "focus",
+        "and",
+        "energy",
+        "improved",
+        "steadily",
+        "because",
+        "improving"
+      ],
+      "hint": "Place \"therefore\" right between the cause clause and the effect clause.",
+      "explanation": "\"Therefore\" signals a clear logical consequence in formal or structured speech."
+    },
+    {
+      "id": "s174-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the right cause connector: \"The regional flight was delayed ___ strong crosswinds and low visibility.\"",
+      "targetSentence": "The regional flight was delayed due to strong crosswinds and low visibility.",
+      "options": [
+        "because",
+        "therefore",
+        "as a result",
+        "due to"
+      ],
+      "correctOption": "due to",
+      "explanation": "\"Strong crosswinds and low visibility\" is a noun phrase, so use \"due to\" (not \"because\")."
+    },
+    {
+      "id": "s174-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the consequence: \"Our team automated weekly invoices; ___, we saved four hours every Friday.\"",
+      "targetSentence": "Our team automated weekly invoices; as a result, we saved four hours every Friday.",
+      "options": [
+        "although",
+        "as a result",
+        "because of",
+        "due to"
+      ],
+      "correctOption": "as a result",
+      "explanation": "\"As a result\" introduces the positive outcome of automating invoices."
+    },
+    {
+      "id": "s174-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the \"because of\" grammar mistake.",
+      "flawedSentence": "We postponed the launch because of the server went offline.",
+      "targetSentence": "We postponed the launch because the server went offline.",
+      "options": [
+        "We postponed the launch therefore the server went offline.",
+        "We postponed the launch because of server going offline yesterday.",
+        "We postponed the launch because the server went offline.",
+        "We postponed the launch due to the server went offline."
+      ],
+      "correctOption": "We postponed the launch because the server went offline.",
+      "explanation": "Use \"because\" (without \"of\") before a full clause with a subject and verb."
+    },
+    {
+      "id": "s174-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the sentence about a workflow bottleneck.",
+      "targetSentence": "Because of the approval bottleneck, clients waited longer and grew frustrated.",
+      "hint": "Starts with \"Because of the approval bottleneck\".",
+      "explanation": "Links a noun-phrase cause directly to two connected outcomes."
+    },
+    {
+      "id": "s174-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this cause-and-effect reflection aloud with a clear pause at the semicolon.",
+      "targetSentence": "I muted alerts during deep work; as a result, my output doubled and felt calmer.",
+      "phoneticTip": "Pause cleanly before \"as a result\" and stress \"doubled\".",
+      "explanation": "Pausing before result markers helps listeners follow your logic effortlessly."
+    },
+    {
+      "id": "s174-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Akibat pemadaman internet, kami memindahkan rapat ke sore hari.",
+      "prompt": "Translate into English: \"Akibat pemadaman internet, kami memindahkan rapat ke sore hari.\"",
+      "targetSentence": "Due to the internet outage, we moved the meeting to the afternoon.",
+      "options": [
+        "Although the internet worked fast, we moved the meeting earlier.",
+        "Therefore the internet outage, we skipped the meeting all month.",
+        "Because the internet outage, we moving the meeting to afternoon.",
+        "Due to the internet outage, we moved the meeting to the afternoon."
+      ],
+      "correctOption": "Due to the internet outage, we moved the meeting to the afternoon.",
+      "explanation": "\"Akibat pemadaman internet\" is a noun phrase, matching \"Due to the internet outage\"."
+    },
+    {
+      "id": "s174-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She prepared her notes early; therefore, the briefing ran smoothly.\"",
+      "targetSentence": "Ia menyiapkan catatannya lebih awal; oleh karena itu, rapat berjalan lancar.",
+      "options": [
+        "Ia menyiapkan catatannya lebih awal; oleh karena itu, rapat berjalan lancar.",
+        "Ia baru menulis catatan setelah seluruh peserta meninggalkan ruangan.",
+        "Meskipun catatannya lengkap, rapat pagi itu tetap ditunda dua hari.",
+        "Ia melupakan catatannya di rumah sehingga rapat dihentikan sementara."
+      ],
+      "correctOption": "Ia menyiapkan catatannya lebih awal; oleh karena itu, rapat berjalan lancar.",
+      "explanation": "\"Therefore\" translates accurately to \"oleh karena itu\"."
+    },
+    {
+      "id": "s174-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each cause-and-effect term with its Indonesian gloss.",
+      "targetSentence": "Matched four cause-and-effect vocabulary terms.",
+      "pairs": [
+        {
+          "left": "productivity",
+          "right": "produktivitas"
+        },
+        {
+          "left": "distraction",
+          "right": "gangguan fokus"
+        },
+        {
+          "left": "outage",
+          "right": "pemadaman layanan"
+        },
+        {
+          "left": "therefore",
+          "right": "oleh karena itu"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for explaining causes, delays, and outcomes."
+    },
+    {
+      "id": "s174-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this project check-in about a shipping delay in order.",
+      "targetSentence": "Grace: Why did the prototype arrive two days behind schedule? Noah: It was held at customs because of a missing invoice page. Grace: Understood, so let us add a checklist before the next shipment.",
+      "dialogueLines": [
+        {
+          "speaker": "Grace",
+          "text": "Understood, so let us add a checklist before the next shipment."
+        },
+        {
+          "speaker": "Grace",
+          "text": "Why did the prototype arrive two days behind schedule?"
+        },
+        {
+          "speaker": "Noah",
+          "text": "It was held at customs because of a missing invoice page."
+        }
+      ],
+      "correctOrder": [
+        "Grace: Why did the prototype arrive two days behind schedule?",
+        "Noah: It was held at customs because of a missing invoice page.",
+        "Grace: Understood, so let us add a checklist before the next shipment."
+      ],
+      "explanation": "Question about delay -> noun-phrase cause -> preventive action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s174-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 169,
+      "prompt": "[Review from Stage 169] Complete the comparison: \"Remote roles save transit time, ___ office roles aid quick mentoring.\"",
+      "targetSentence": "Remote roles save transit time, whereas office roles aid quick mentoring.",
+      "options": [
+        "due to",
+        "whereas",
+        "therefore",
+        "because of"
+      ],
+      "correctOption": "whereas",
+      "explanation": "Reviews Stage 169 contrast connectors."
+    },
+    {
+      "id": "s174-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 152,
+      "prompt": "[Review from Stage 152] Choose the right sequencer: \"First restart the router; ___, check the Wi-Fi light.\"",
+      "targetSentence": "First restart the router; next, check the Wi-Fi light.",
+      "options": [
+        "unless",
+        "whereas",
+        "next",
+        "although"
+      ],
+      "correctOption": "next",
+      "explanation": "Reviews Stage 152 step-by-step sequencers."
+    }
+  ],
+  "contentStatus": "authored"
+}

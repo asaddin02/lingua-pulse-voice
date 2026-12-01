@@ -1,0 +1,312 @@
+{
+  "stageId": 72,
+  "stageNumber": 72,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Describing Your Dream Job Simply",
+  "focusTag": "going_to_future",
+  "grammarFocus": "Want to + verb",
+  "vocabTheme": "Designer, chef, engineer, travel",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Want to + verb",
+    "grammarSummary": "Use \"want to + base verb\" (or \"wants to + base verb\" for he/she) to share your dream job and career goals simply.",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "I want to become a graphic designer.",
+      "My brother wants to work as a hotel chef.",
+      "I am going to study engineering next year."
+    ],
+    "indonesianNote": "Selalu letakkan \"to\" di antara \"want\" dan kata kerja dasar (\"I want to travel\", bukan \"I want travel\"). Untuk subjek tunggal he/she, tambahkan -s menjadi \"wants to\".",
+    "vocab": [
+      {
+        "word": "designer",
+        "pos": "noun",
+        "ipa": "/dɪˈzaɪnər/",
+        "meaningEn": "A person who plans how clothes, websites, or rooms look",
+        "glossId": "desainer",
+        "example": "She wants to become a product designer."
+      },
+      {
+        "word": "chef",
+        "pos": "noun",
+        "ipa": "/ʃɛf/",
+        "meaningEn": "A skilled professional cook in a restaurant kitchen",
+        "glossId": "koki",
+        "example": "Arif wants to train as a pastry chef."
+      },
+      {
+        "word": "engineer",
+        "pos": "noun",
+        "ipa": "/ˌɛndʒɪˈnɪər/",
+        "meaningEn": "A person who designs or builds machines, roads, or software",
+        "glossId": "insinyur",
+        "example": "My cousin works as a civil engineer."
+      },
+      {
+        "word": "travel",
+        "pos": "verb",
+        "ipa": "/ˈtrævəl/",
+        "meaningEn": "To go from one city or country to another",
+        "glossId": "bepergian",
+        "example": "I want to travel for work and meet new teams."
+      },
+      {
+        "word": "dream job",
+        "pos": "noun",
+        "ipa": "/driːm dʒɑːb/",
+        "meaningEn": "The career you hope most to have one day",
+        "glossId": "pekerjaan impian",
+        "example": "Opening a small bakery is my dream job."
+      },
+      {
+        "word": "build",
+        "pos": "verb",
+        "ipa": "/bɪld/",
+        "meaningEn": "To create or put together a structure or app",
+        "glossId": "membangun",
+        "example": "He wants to build helpful mobile apps."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s72-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to share a design career goal.",
+      "targetSentence": "I want to become a web designer.",
+      "wordTiles": [
+        "i",
+        "want",
+        "to",
+        "become",
+        "a",
+        "web",
+        "designer",
+        "wants",
+        "an"
+      ],
+      "hint": "Start with \"I want to become\".",
+      "explanation": "Use \"want to + base verb\" plus \"a\" before a singular job title."
+    },
+    {
+      "id": "s72-ex02",
+      "type": "word_bank",
+      "prompt": "Put this chef dream into the right order.",
+      "targetSentence": "He wants to open a small cafe soon.",
+      "wordTiles": [
+        "he",
+        "wants",
+        "to",
+        "open",
+        "a",
+        "small",
+        "cafe",
+        "soon",
+        "want",
+        "opening"
+      ],
+      "hint": "Use \"He wants to\" before \"open\".",
+      "explanation": "With \"he\", add -s to \"wants\", then keep \"open\" in base form."
+    },
+    {
+      "id": "s72-ex03",
+      "type": "word_bank",
+      "prompt": "Build a sentence about wanting to travel for work.",
+      "targetSentence": "I want to travel and meet new clients.",
+      "wordTiles": [
+        "i",
+        "want",
+        "to",
+        "travel",
+        "and",
+        "meet",
+        "new",
+        "clients",
+        "travels",
+        "meeting"
+      ],
+      "hint": "Connect two base verbs after \"want to\" with \"and\".",
+      "explanation": "One \"want to\" can govern two base verbs joined by \"and\"."
+    },
+    {
+      "id": "s72-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the career goal: \"My sister ___ to work as a software engineer.\"",
+      "targetSentence": "My sister wants to work as a software engineer.",
+      "options": [
+        "is want",
+        "wants",
+        "want",
+        "wanting"
+      ],
+      "correctOption": "wants",
+      "explanation": "Singular \"My sister\" requires \"wants\" in the present simple."
+    },
+    {
+      "id": "s72-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I want ___ learn cooking from a real chef.\"",
+      "targetSentence": "I want to learn cooking from a real chef.",
+      "options": [
+        "at",
+        "for",
+        "to",
+        "in"
+      ],
+      "correctOption": "to",
+      "explanation": "Always place \"to\" between \"want\" and the base verb \"learn\"."
+    },
+    {
+      "id": "s72-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that uses \"want to\" correctly.",
+      "flawedSentence": "She wants build bridges as an engineer.",
+      "targetSentence": "She wants to build bridges as an engineer.",
+      "options": [
+        "She wants build bridges as an engineer.",
+        "She want to build bridges as an engineer.",
+        "She wants to building bridges as an engineer.",
+        "She wants to build bridges as an engineer."
+      ],
+      "correctOption": "She wants to build bridges as an engineer.",
+      "explanation": "Include both third-person \"wants\" and \"to + base verb\"."
+    },
+    {
+      "id": "s72-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact dream job statement.",
+      "targetSentence": "I am going to study design next week.",
+      "hint": "Listen for \"going to study\" and \"next week\".",
+      "explanation": "Links a dream job to a concrete near-future step."
+    },
+    {
+      "id": "s72-ex08",
+      "type": "speak_phrase",
+      "prompt": "Share this career goal aloud with confidence.",
+      "targetSentence": "I want to work as a chef and travel abroad.",
+      "phoneticTip": "Pronounce \"chef\" with smooth /ʃ/ (/ʃɛf/), not /tʃ/.",
+      "explanation": "Clear /ʃ/ in \"chef\" avoids confusion and sounds natural."
+    },
+    {
+      "id": "s72-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya ingin menjadi insinyur dan membangun jembatan.",
+      "prompt": "Translate into English: \"Saya ingin menjadi insinyur dan membangun jembatan.\"",
+      "targetSentence": "I want to become an engineer and build bridges.",
+      "options": [
+        "I want to become an engineer and build bridges.",
+        "I am already a chef at a big hotel.",
+        "They are going to drive over the bridge tonight.",
+        "She wants to draw clothes for a fashion store."
+      ],
+      "correctOption": "I want to become an engineer and build bridges.",
+      "explanation": "\"Saya ingin menjadi insinyur\" = I want to become an engineer."
+    },
+    {
+      "id": "s72-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What is your dream job?\"",
+      "targetSentence": "Apa pekerjaan impianmu?",
+      "options": [
+        "Kapan kamu berangkat kerja?",
+        "Siapa desainer baju ini?",
+        "Apa pekerjaan impianmu?",
+        "Di mana kantor barumu?"
+      ],
+      "correctOption": "Apa pekerjaan impianmu?",
+      "explanation": "\"Dream job\" secara alami diterjemahkan menjadi \"pekerjaan impian\"."
+    },
+    {
+      "id": "s72-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each career word with its Indonesian meaning.",
+      "targetSentence": "Matched four dream job vocabulary words.",
+      "pairs": [
+        {
+          "left": "designer",
+          "right": "desainer"
+        },
+        {
+          "left": "chef",
+          "right": "koki"
+        },
+        {
+          "left": "engineer",
+          "right": "insinyur"
+        },
+        {
+          "left": "dream job",
+          "right": "pekerjaan impian"
+        }
+      ],
+      "explanation": "Core job titles and career vocabulary."
+    },
+    {
+      "id": "s72-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this career chat into natural order.",
+      "targetSentence": "Budi: What is your dream job, Sofia? Sofia: I want to become a hotel chef. Budi: Cool! Would you like to travel abroad too?",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "Cool! Would you like to travel abroad too?"
+        },
+        {
+          "speaker": "Budi",
+          "text": "What is your dream job, Sofia?"
+        },
+        {
+          "speaker": "Sofia",
+          "text": "I want to become a hotel chef."
+        }
+      ],
+      "correctOrder": [
+        "Budi: What is your dream job, Sofia?",
+        "Sofia: I want to become a hotel chef.",
+        "Budi: Cool! Would you like to travel abroad too?"
+      ],
+      "explanation": "Ask about the dream job -> state the goal with \"want to\" -> follow up warmly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s72-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 71,
+      "prompt": "[Review from Stage 71] Complete: \"There ___ many quiet parks in my hometown.\"",
+      "targetSentence": "There are many quiet parks in my hometown.",
+      "options": [
+        "am",
+        "are",
+        "be",
+        "is"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 71 \"There are\" with plural nouns."
+    },
+    {
+      "id": "s72-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 6,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Berapa umur adik laki-lakimu?",
+      "prompt": "[Review from Stage 6] Translate: \"Berapa umur adik laki-lakimu?\"",
+      "targetSentence": "How old is your younger brother?",
+      "options": [
+        "How old are your younger brother?",
+        "How many is your younger brother?",
+        "Where old is your younger brother?",
+        "How old is your younger brother?"
+      ],
+      "correctOption": "How old is your younger brother?",
+      "explanation": "Reviews Stage 6 \"How old is...\" question."
+    }
+  ],
+  "contentStatus": "authored"
+}

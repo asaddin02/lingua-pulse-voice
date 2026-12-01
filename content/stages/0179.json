@@ -1,0 +1,324 @@
+{
+  "stageId": 179,
+  "stageNumber": 179,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Combining All Three Narrative Tenses",
+  "focusTag": "past_continuous_when",
+  "grammarFocus": "Past simple + continuous + perfect",
+  "vocabTheme": "Memorable trips, lucky breaks",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Weaving Past Continuous, Past Simple, and Past Perfect",
+    "grammarSummary": "Use past continuous (was/were + -ing) for the ongoing scene, past simple for the main interrupting event, and past perfect (had + past participle) for what happened earlier.",
+    "grammarFormula": "Subject + was/were + verb-ing + when + subject + past simple",
+    "grammarExamples": [
+      "We were hiking toward the ridge when a sudden fog rolled in, though we had packed headlamps.",
+      "She was checking her luggage when an agent called her name because her bag had arrived early.",
+      "They were waiting outside the gallery when the curator opened the door they had emailed about."
+    ],
+    "indonesianNote": "Dalam cerita yang utuh, gabungkan tiga bentuk lampau sesuai perannya: past continuous untuk latar yang sedang berlangsung, past simple untuk kejadian utama, dan past perfect untuk hal yang sudah terjadi sebelumnya.",
+    "vocab": [
+      {
+        "word": "lucky break",
+        "pos": "noun",
+        "ipa": "/ˈlʌki breɪk/",
+        "meaningEn": "An unexpected piece of good fortune at a helpful moment",
+        "glossId": "keberuntungan tak terduga",
+        "example": "Finding the last train cabin open was a genuine lucky break."
+      },
+      {
+        "word": "downpour",
+        "pos": "noun",
+        "ipa": "/ˈdaʊnpɔːr/",
+        "meaningEn": "A sudden, very heavy fall of rain",
+        "glossId": "hujan deras mendadak",
+        "example": "We were crossing the bridge when a tropical downpour soaked our backpacks."
+      },
+      {
+        "word": "scenic",
+        "pos": "adjective",
+        "ipa": "/ˈsiːnɪk/",
+        "meaningEn": "Offering impressive, attractive views of natural landscapes",
+        "glossId": "berpemandangan indah",
+        "example": "The driver took a scenic coastal route after the highway had flooded."
+      },
+      {
+        "word": "coincidence",
+        "pos": "noun",
+        "ipa": "/koʊˈɪnsɪdəns/",
+        "meaningEn": "Two related events happening together purely by chance",
+        "glossId": "kebetulan",
+        "example": "Running into my college roommate in Lisbon felt like a wild coincidence."
+      },
+      {
+        "word": "sheltered",
+        "pos": "adjective",
+        "ipa": "/ˈʃɛltərd/",
+        "meaningEn": "Protected from wind, rain, or harsh weather",
+        "glossId": "terlindung dari cuaca",
+        "example": "Luckily, we spotted a sheltered cafe patio right as hail started."
+      },
+      {
+        "word": "itinerary",
+        "pos": "noun",
+        "ipa": "/aɪˈtɪnəˌrɛri/",
+        "meaningEn": "A planned route and schedule for a journey",
+        "glossId": "rencana perjalanan",
+        "example": "Even though our itinerary shifted twice, we saw every landmark we wanted."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s179-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to combine all three narrative tenses smoothly.",
+      "targetSentence": "We were boarding the ferry when we realized we had forgotten our jackets.",
+      "wordTiles": [
+        "we",
+        "were",
+        "boarding",
+        "the",
+        "ferry",
+        "when",
+        "we",
+        "realized",
+        "we",
+        "had",
+        "forgotten",
+        "our",
+        "jackets",
+        "was",
+        "have"
+      ],
+      "hint": "Use \"were boarding\" (scene), \"realized\" (event), and \"had forgotten\" (earlier).",
+      "explanation": "Each tense marks a distinct layer of the story timeline."
+    },
+    {
+      "id": "s179-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a lucky break during a sudden downpour.",
+      "targetSentence": "I was walking toward the museum when a sudden downpour began.",
+      "wordTiles": [
+        "i",
+        "was",
+        "walking",
+        "toward",
+        "the",
+        "museum",
+        "when",
+        "a",
+        "sudden",
+        "downpour",
+        "began",
+        "were",
+        "begins"
+      ],
+      "hint": "Pair ongoing \"was walking\" with interrupting past simple \"began\".",
+      "explanation": "Past continuous sets the background interrupted by \"when + past simple\"."
+    },
+    {
+      "id": "s179-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to tell a coincidence story from a trip.",
+      "targetSentence": "She was photographing the harbor when an old classmate she had emailed waved.",
+      "wordTiles": [
+        "she",
+        "was",
+        "photographing",
+        "the",
+        "harbor",
+        "when",
+        "an",
+        "old",
+        "classmate",
+        "she",
+        "had",
+        "emailed",
+        "waved",
+        "were",
+        "waving"
+      ],
+      "hint": "Start with \"She was photographing\" and end with \"waved\".",
+      "explanation": "Weaves ongoing action (\"was photographing\"), earlier contact (\"had emailed\"), and main event (\"waved\")."
+    },
+    {
+      "id": "s179-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the narrative scene: \"They ___ unpacking at the guesthouse when the host brought tea she had brewed.\"",
+      "targetSentence": "They were unpacking at the guesthouse when the host brought tea she had brewed.",
+      "options": [
+        "are",
+        "was",
+        "had",
+        "were"
+      ],
+      "correctOption": "were",
+      "explanation": "Plural \"They\" takes \"were unpacking\" for the ongoing background activity."
+    },
+    {
+      "id": "s179-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the interrupting event: \"We were driving along the scenic cliff when a flat tire ___ our itinerary.\"",
+      "targetSentence": "We were driving along the scenic cliff when a flat tire paused our itinerary.",
+      "options": [
+        "had pause",
+        "paused",
+        "was pausing",
+        "pauses"
+      ],
+      "correctOption": "paused",
+      "explanation": "The sudden interrupting event after \"when\" uses past simple (\"paused\")."
+    },
+    {
+      "id": "s179-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mixed narrative tenses.",
+      "flawedSentence": "He was waiting at platform four when the express train he has booked arrived.",
+      "targetSentence": "He was waiting at platform four when the express train he had booked arrived.",
+      "options": [
+        "He was waiting at platform four when the express train he had booked arrived.",
+        "He were waiting at platform four when the express train he had booked arrived.",
+        "He was waiting at platform four when the express train he booked had arrive.",
+        "He was waited at platform four when the express train he had booked arrived."
+      ],
+      "correctOption": "He was waiting at platform four when the express train he had booked arrived.",
+      "explanation": "Booking happened before waiting in the past, so change \"has booked\" to \"had booked\"."
+    },
+    {
+      "id": "s179-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the lucky travel coincidence.",
+      "targetSentence": "We were searching for a sheltered cafe when a local baker offered us seats.",
+      "hint": "Starts with \"We were searching for\".",
+      "explanation": "Models past continuous background leading into a warm past simple turn."
+    },
+    {
+      "id": "s179-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this memorable travel twist aloud with lively pacing.",
+      "targetSentence": "I was reviewing my itinerary when the front desk called about a wallet I had dropped.",
+      "phoneticTip": "Pause lightly before \"when the front desk called\" and stress \"wallet\".",
+      "explanation": "Demonstrates fluent B1 control across all three narrative tenses."
+    },
+    {
+      "id": "s179-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami sedang menyeberangi alun-alun ketika hujan deras turun mendadak.",
+      "prompt": "Translate into English: \"Kami sedang menyeberangi alun-alun ketika hujan deras turun mendadak.\"",
+      "targetSentence": "We were crossing the square when a sudden downpour started.",
+      "options": [
+        "We are crossing the square when a sudden downpour started.",
+        "We were cross the square when rain starts every afternoon.",
+        "We were crossing the square when a sudden downpour started.",
+        "We crossed the square while a downpour had starting earlier."
+      ],
+      "correctOption": "We were crossing the square when a sudden downpour started.",
+      "explanation": "\"Sedang menyeberangi ... ketika ... turun\" maps directly to \"were crossing ... when ... started\"."
+    },
+    {
+      "id": "s179-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She was ordering coffee when she noticed the ring she had lost earlier.\"",
+      "targetSentence": "Ia sedang memesan kopi ketika ia melihat cincin yang sebelumnya sempat hilang.",
+      "options": [
+        "Ia tidak jadi memesan kopi karena dompetnya tertinggal di stasiun.",
+        "Ia selalu mencari cincinnya setiap kali datang ke kedai kopi itu.",
+        "Ia sudah selesai minum kopi lalu membeli cincin baru di toko sebelah.",
+        "Ia sedang memesan kopi ketika ia melihat cincin yang sebelumnya sempat hilang."
+      ],
+      "correctOption": "Ia sedang memesan kopi ketika ia melihat cincin yang sebelumnya sempat hilang.",
+      "explanation": "Preserves the three-layer timeline clearly in natural Indonesian."
+    },
+    {
+      "id": "s179-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each storytelling word with its Indonesian meaning.",
+      "targetSentence": "Matched four narrative vocabulary terms.",
+      "pairs": [
+        {
+          "left": "lucky break",
+          "right": "keberuntungan tak terduga"
+        },
+        {
+          "left": "downpour",
+          "right": "hujan deras mendadak"
+        },
+        {
+          "left": "coincidence",
+          "right": "kebetulan"
+        },
+        {
+          "left": "itinerary",
+          "right": "rencana perjalanan"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for vivid travel stories."
+    },
+    {
+      "id": "s179-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this travel story recap in logical order.",
+      "targetSentence": "Chloe: How did you end up getting a free ride to the harbor? Mateo: I was waiting in the rain when a tour guide I had met earlier stopped. Chloe: That was such a lucky break right before the last boat!",
+      "dialogueLines": [
+        {
+          "speaker": "Chloe",
+          "text": "That was such a lucky break right before the last boat!"
+        },
+        {
+          "speaker": "Chloe",
+          "text": "How did you end up getting a free ride to the harbor?"
+        },
+        {
+          "speaker": "Mateo",
+          "text": "I was waiting in the rain when a tour guide I had met earlier stopped."
+        }
+      ],
+      "correctOrder": [
+        "Chloe: How did you end up getting a free ride to the harbor?",
+        "Mateo: I was waiting in the rain when a tour guide I had met earlier stopped.",
+        "Chloe: That was such a lucky break right before the last boat!"
+      ],
+      "explanation": "Prompting question -> three-tense narrative answer -> warm reaction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s179-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 177,
+      "prompt": "[Review from Stage 177] Complete the earlier event: \"We felt relieved because we ___ saved copies of our visas.\"",
+      "targetSentence": "We felt relieved because we had saved copies of our visas.",
+      "options": [
+        "had",
+        "have",
+        "were",
+        "did"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews Stage 177 past perfect."
+    },
+    {
+      "id": "s179-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 156,
+      "prompt": "[Review from Stage 156] Complete the road trip plan: \"The coastal road is longer, ___ it has far better views.\"",
+      "targetSentence": "The coastal road is longer, but it has far better views.",
+      "options": [
+        "unless",
+        "but",
+        "because",
+        "therefore"
+      ],
+      "correctOption": "but",
+      "explanation": "Reviews Stage 156 route comparisons."
+    }
+  ],
+  "contentStatus": "authored"
+}

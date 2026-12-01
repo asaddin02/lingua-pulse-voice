@@ -1,0 +1,268 @@
+{
+  "stageId": 68,
+  "stageNumber": 68,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Pronouncing Common Verb-ing Forms",
+  "focusTag": "present_continuous",
+  "grammarFocus": "-ing /ɪŋ/ ending clarity",
+  "vocabTheme": "Working, texting, calling, waiting",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "-ing /ɪŋ/ ending clarity",
+    "grammarSummary": "Pronounce the -ing ending as one smooth nasal sound /ɪŋ/ (like \"ng\" in Indonesian \"yang\"), without adding a hard /g/ burst at the end.",
+    "grammarFormula": "Subject + am / is / are + (not) + verb-ing (right now)",
+    "grammarExamples": [
+      "I am working at my desk right now.",
+      "She is texting her friend outside the station.",
+      "We are waiting for the next bus."
+    ],
+    "indonesianNote": "Bunyi /ɪŋ/ pada akhiran -ing sama dengan bunyi \"ng\" lembut di akhir kata \"datang\". Hindari menambahkan bunyi /g/ keras seperti \"working-g\" atau memotongnya menjadi \"workin\".",
+    "vocab": [
+      {
+        "word": "working",
+        "pos": "verb",
+        "ipa": "/ˈwɜːrkɪŋ/",
+        "meaningEn": "Doing your job or a task right now",
+        "glossId": "sedang bekerja",
+        "example": "Budi is working from home this morning."
+      },
+      {
+        "word": "texting",
+        "pos": "verb",
+        "ipa": "/ˈtɛkstɪŋ/",
+        "meaningEn": "Sending a written message on a mobile phone",
+        "glossId": "sedang mengirim pesan",
+        "example": "She is texting her sister about dinner."
+      },
+      {
+        "word": "calling",
+        "pos": "verb",
+        "ipa": "/ˈkɔːlɪŋ/",
+        "meaningEn": "Speaking to someone on the telephone right now",
+        "glossId": "sedang menelepon",
+        "example": "I am calling the hotel to confirm our room."
+      },
+      {
+        "word": "waiting",
+        "pos": "verb",
+        "ipa": "/ˈweɪtɪŋ/",
+        "meaningEn": "Staying in one place until someone arrives",
+        "glossId": "sedang menunggu",
+        "example": "They are waiting near the front gate."
+      },
+      {
+        "word": "walking",
+        "pos": "verb",
+        "ipa": "/ˈwɔːkɪŋ/",
+        "meaningEn": "Moving forward on foot at a steady pace",
+        "glossId": "sedang berjalan kaki",
+        "example": "We are walking to the corner bakery."
+      },
+      {
+        "word": "listening",
+        "pos": "verb",
+        "ipa": "/ˈlɪsənɪŋ/",
+        "meaningEn": "Paying attention to music or someone speaking",
+        "glossId": "sedang mendengarkan",
+        "example": "He is listening to an English podcast now."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s68-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence with a smooth /ɪŋ/ ending on \"working\".",
+      "targetSentence": "I am working on a small project right now.",
+      "phoneticTip": "Let \"working\" finish softly on /ŋ/ without a hard /g/ pop.",
+      "explanation": "Smooth /ɪŋ/ keeps present continuous speech natural and fluent."
+    },
+    {
+      "id": "s68-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice the crisp /t/ and smooth /ɪŋ/ in \"texting\".",
+      "targetSentence": "She is texting her brother about the train time.",
+      "phoneticTip": "Keep the /ks/ cluster clear in \"tex-ting\" and end softly on /ɪŋ/.",
+      "explanation": "Present continuous describes actions happening at this moment."
+    },
+    {
+      "id": "s68-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with clear stress on \"calling\".",
+      "targetSentence": "He is calling the front desk from his room.",
+      "phoneticTip": "Open the vowel /ɔː/ in \"call-\" and glide gently into /ɪŋ/.",
+      "explanation": "Clear verb-ing endings distinguish ongoing actions from base verbs."
+    },
+    {
+      "id": "s68-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this aloud, keeping \"waiting\" relaxed and clear.",
+      "targetSentence": "We are waiting near the cafe door for you.",
+      "phoneticTip": "Stress \"WAIT-ing\" and keep the second syllable light.",
+      "explanation": "Natural English reduces the auxiliary \"are\" and highlights the -ing verb."
+    },
+    {
+      "id": "s68-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice the silent \"l\" and smooth /ɪŋ/ in \"walking\".",
+      "targetSentence": "They are walking slowly along the quiet street.",
+      "phoneticTip": "Do not pronounce the \"l\" in \"walking\" (/ˈwɔːkɪŋ/).",
+      "explanation": "Silent letters in common -ing verbs are key to natural A1+ pronunciation."
+    },
+    {
+      "id": "s68-ex06",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, dropping the silent \"t\" in \"listening\".",
+      "targetSentence": "I am listening carefully to the station announcement.",
+      "phoneticTip": "Say /ˈlɪsənɪŋ/—the \"t\" in \"listening\" is completely silent.",
+      "explanation": "Accurate stress and silent-letter control boost speaking clarity."
+    },
+    {
+      "id": "s68-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "sit",
+      "options": [
+        "seat",
+        "sit"
+      ],
+      "correctOption": "sit",
+      "minimalPair": {
+        "targetWord": "sit",
+        "contrastWord": "seat",
+        "targetIpa": "/sɪt/",
+        "contrastIpa": "/siːt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Keep the vowel in \"sit\" short and relaxed, just like the /ɪ/ in -ing.",
+      "explanation": "\"Sit\" uses short /ɪ/, while \"seat\" stretches into long /iː/."
+    },
+    {
+      "id": "s68-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "live",
+      "options": [
+        "live",
+        "leave"
+      ],
+      "correctOption": "live",
+      "minimalPair": {
+        "targetWord": "live",
+        "contrastWord": "leave",
+        "targetIpa": "/lɪv/",
+        "contrastIpa": "/liːv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Relax your lips for short /ɪ/ in \"live\" instead of smiling wide for /iː/.",
+      "explanation": "Short /ɪ/ appears in both \"live\" and the -ing suffix."
+    },
+    {
+      "id": "s68-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence you hear.",
+      "targetSentence": "She is waiting outside because the taxi is arriving.",
+      "hint": "Listen for both -ing verbs: \"waiting\" and \"arriving\".",
+      "explanation": "Two ongoing actions linked naturally with \"because\"."
+    },
+    {
+      "id": "s68-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact message.",
+      "targetSentence": "I am calling now, so please answer your phone.",
+      "hint": "Listen for \"I am calling now\".",
+      "explanation": "Common phone phrase combining present continuous and an imperative."
+    },
+    {
+      "id": "s68-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick phone check-in.",
+      "targetSentence": "Dina: Where are you right now? Leo: I am walking past the library. Dina: Great, I am waiting at the cafe.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "Great, I am waiting at the cafe."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Where are you right now?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "I am walking past the library."
+        }
+      ],
+      "correctOrder": [
+        "Dina: Where are you right now?",
+        "Leo: I am walking past the library.",
+        "Dina: Great, I am waiting at the cafe."
+      ],
+      "explanation": "Ask location -> reply with ongoing movement -> confirm waiting spot."
+    },
+    {
+      "id": "s68-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this office desk check-in.",
+      "targetSentence": "Sam: Is Maya busy right now? Putri: Yes, she is calling a client. Sam: Okay, I will come back later.",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "Yes, she is calling a client."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Okay, I will come back later."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Is Maya busy right now?"
+        }
+      ],
+      "correctOrder": [
+        "Sam: Is Maya busy right now?",
+        "Putri: Yes, she is calling a client.",
+        "Sam: Okay, I will come back later."
+      ],
+      "explanation": "Check availability -> explain ongoing call -> respond politely."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s68-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 67,
+      "prompt": "[Review from Stage 67] Complete: \"Please ___ your phone if the screen freezes.\"",
+      "targetSentence": "Please restart your phone if the screen freezes.",
+      "options": [
+        "restarting",
+        "restarted",
+        "restarts",
+        "restart"
+      ],
+      "correctOption": "restart",
+      "explanation": "Reviews Stage 67 base-verb tech instructions."
+    },
+    {
+      "id": "s68-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 14,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia teman yang ramah dan sabar.",
+      "prompt": "[Review from Stage 14] Translate: \"Dia teman yang ramah dan sabar.\"",
+      "targetSentence": "She is a friendly and patient friend.",
+      "options": [
+        "He are a friendly and patient friend.",
+        "She is a friend friendly and patient.",
+        "She is a friendly and patient friend.",
+        "She friendly and patient is friend."
+      ],
+      "correctOption": "She is a friendly and patient friend.",
+      "explanation": "Reviews Stage 14 adjective + noun word order."
+    }
+  ],
+  "contentStatus": "authored"
+}

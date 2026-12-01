@@ -1,0 +1,314 @@
+{
+  "stageId": 194,
+  "stageNumber": 194,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Giving Strong & Gentle Advice",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Had better, ought to, suggest + -ing",
+  "vocabTheme": "Burnout, study plans, finances",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Had better, ought to, suggest + -ing",
+    "grammarSummary": "Match your advice to the situation: use \"ought to\" or \"should\" for helpful recommendations, \"had better\" for urgent warnings about bad consequences, and \"suggest + verb-ing\" for gentle collaborative ideas.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "You ought to take a full weekend off before burnout hits.",
+      "We should review our monthly budget before renewing any subscriptions.",
+      "I suggest breaking your study plan into forty-minute blocks."
+    ],
+    "indonesianNote": "\"Should\" dan \"ought to\" bermakna \"sebaiknya\", sedangkan \"had better\" lebih tegas (ada risiko bila diabaikan). Khusus \"suggest\", langsung diikuti kata kerja bentuk -ing (\"suggest resting\"), bukan \"suggest to rest\".",
+    "vocab": [
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Deep physical and mental exhaustion from overwork",
+        "glossId": "kelelahan kerja berat",
+        "example": "You ought to rest early so burnout does not catch up."
+      },
+      {
+        "word": "savings",
+        "pos": "noun",
+        "ipa": "/ˈseɪvɪŋz/",
+        "meaningEn": "Money kept aside for future needs or emergencies",
+        "glossId": "tabungan",
+        "example": "We should set aside ten percent for emergency savings."
+      },
+      {
+        "word": "pace",
+        "pos": "noun",
+        "ipa": "/peɪs/",
+        "meaningEn": "The speed at which you work, study, or move",
+        "glossId": "kecepatan kerja",
+        "example": "I suggest slowing your pace during exam week."
+      },
+      {
+        "word": "expense",
+        "pos": "noun",
+        "ipa": "/ɪkˈspɛns/",
+        "meaningEn": "Money spent regularly on goods or services",
+        "glossId": "pengeluaran",
+        "example": "You need to track every small expense this month."
+      },
+      {
+        "word": "boundary",
+        "pos": "noun",
+        "ipa": "/ˈbaʊndəri/",
+        "meaningEn": "A clear personal limit protecting your time or energy",
+        "glossId": "batasan pribadi",
+        "example": "Setting a clear boundary after seven helps you recharge."
+      },
+      {
+        "word": "sustainable",
+        "pos": "adjective",
+        "ipa": "/səˈsteɪnəbəl/",
+        "meaningEn": "Able to continue steadily without causing exhaustion",
+        "glossId": "berkelanjutan",
+        "example": "She built a sustainable study plan for the whole semester."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s194-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to give helpful advice on preventing burnout.",
+      "targetSentence": "You ought to protect your evenings from work messages.",
+      "wordTiles": [
+        "you",
+        "ought",
+        "to",
+        "protect",
+        "your",
+        "evenings",
+        "from",
+        "work",
+        "messages",
+        "must",
+        "protecting"
+      ],
+      "hint": "\"Ought to\" is always followed by the base verb.",
+      "explanation": "Use \"ought to + base verb\" for thoughtful, steady advice."
+    },
+    {
+      "id": "s194-ex02",
+      "type": "word_bank",
+      "prompt": "Build a financial reminder using \"should\".",
+      "targetSentence": "We should automate our monthly savings every payday.",
+      "wordTiles": [
+        "we",
+        "should",
+        "automate",
+        "our",
+        "monthly",
+        "savings",
+        "every",
+        "payday",
+        "to",
+        "automating"
+      ],
+      "hint": "Never place \"to\" after \"should\".",
+      "explanation": "\"Should + base verb\" offers clear, practical financial advice."
+    },
+    {
+      "id": "s194-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to advise against a risky study habit.",
+      "targetSentence": "You shouldn't cram all night before an important exam.",
+      "wordTiles": [
+        "you",
+        "shouldn't",
+        "cram",
+        "all",
+        "night",
+        "before",
+        "an",
+        "important",
+        "exam",
+        "cramming",
+        "to"
+      ],
+      "hint": "Pair \"shouldn't\" directly with \"cram\".",
+      "explanation": "\"Shouldn't + base verb\" gently warns against unhelpful habits."
+    },
+    {
+      "id": "s194-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the urgent warning: \"You ___ back up your thesis tonight before the laptop dies.\"",
+      "targetSentence": "You had better back up your thesis tonight before the laptop dies.",
+      "options": [
+        "ought",
+        "need",
+        "suggest",
+        "had better"
+      ],
+      "correctOption": "had better",
+      "explanation": "\"Had better + base verb\" warns about a specific negative consequence."
+    },
+    {
+      "id": "s194-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the gentle suggestion: \"I suggest ___ your weekly expenses in a simple sheet.\"",
+      "targetSentence": "I suggest listing your weekly expenses in a simple sheet.",
+      "options": [
+        "list",
+        "listing",
+        "listed",
+        "to list"
+      ],
+      "correctOption": "listing",
+      "explanation": "Use \"suggest + verb-ing\" (never \"suggest to + verb\")."
+    },
+    {
+      "id": "s194-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the advice grammar error.",
+      "flawedSentence": "You ought review your study plan before next Monday.",
+      "targetSentence": "You ought to review your study plan before next Monday.",
+      "options": [
+        "You should to review your study plan before next Monday.",
+        "You had better to review your study plan before next Monday.",
+        "You ought to review your study plan before next Monday.",
+        "You ought reviewing your study plan before next Monday."
+      ],
+      "correctOption": "You ought to review your study plan before next Monday.",
+      "explanation": "\"Ought\" always requires \"to\" before the base verb, unlike \"should\" and \"had better\"."
+    },
+    {
+      "id": "s194-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact piece of advice.",
+      "targetSentence": "You need to set a firm boundary so burnout stays away.",
+      "hint": "Listen for \"need to set a firm boundary\".",
+      "explanation": "\"Need to\" expresses a practical personal requirement."
+    },
+    {
+      "id": "s194-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this supportive advice aloud with a calm, reassuring tone.",
+      "targetSentence": "You don't have to finish everything tonight—you should rest and pace yourself.",
+      "phoneticTip": "Stress \"don't\", \"rest\", and \"pace\" for an encouraging tone.",
+      "explanation": "\"Don't have to\" removes unnecessary pressure, followed by gentle \"should\"."
+    },
+    {
+      "id": "s194-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kamu sebaiknya mencatat pengeluaran harian agar tabunganmu tetap aman.",
+      "prompt": "Translate into English: \"Kamu sebaiknya mencatat pengeluaran harian agar tabunganmu tetap aman.\"",
+      "targetSentence": "You ought to log daily expenses so your savings stay safe.",
+      "options": [
+        "You suggest to log daily expenses so your savings stay safe.",
+        "You ought logging daily expenses so your savings stay safe.",
+        "You must not log daily expenses so your savings stay safe.",
+        "You ought to log daily expenses so your savings stay safe."
+      ],
+      "correctOption": "You ought to log daily expenses so your savings stay safe.",
+      "explanation": "\"Sebaiknya\" diterjemahkan alami dengan \"ought to + kata kerja dasar\"."
+    },
+    {
+      "id": "s194-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I suggest taking a ten-minute walk after every study session.\"",
+      "targetSentence": "Saya menyarankan berjalan kaki sepuluh menit setelah setiap sesi belajar.",
+      "options": [
+        "Saya menyarankan berjalan kaki sepuluh menit setelah setiap sesi belajar.",
+        "Saya melarang berjalan kaki sebelum ujian semester dimulai.",
+        "Kami sudah mengurangi pengeluaran bulanan untuk liburan keluarga.",
+        "Kamu terpaksa belajar selama sepuluh jam tanpa istirahat malam ini."
+      ],
+      "correctOption": "Saya menyarankan berjalan kaki sepuluh menit setelah setiap sesi belajar.",
+      "explanation": "\"I suggest taking a ten-minute walk\" bermakna \"Saya menyarankan berjalan kaki sepuluh menit\"."
+    },
+    {
+      "id": "s194-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each wellness and finance term with its Indonesian meaning.",
+      "targetSentence": "Matched four wellness and finance terms.",
+      "pairs": [
+        {
+          "left": "burnout",
+          "right": "kelelahan kerja berat"
+        },
+        {
+          "left": "savings",
+          "right": "tabungan"
+        },
+        {
+          "left": "expense",
+          "right": "pengeluaran"
+        },
+        {
+          "left": "boundary",
+          "right": "batasan pribadi"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for advising friends on health, study, and money."
+    },
+    {
+      "id": "s194-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this mentoring conversation into natural order.",
+      "targetSentence": "Putri: I have been studying until two every morning and I feel exhausted. Daniel: You had better cut back soon, or you will hit burnout before finals. Putri: You are right—I should build a more sustainable pace starting tomorrow.",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "You are right—I should build a more sustainable pace starting tomorrow."
+        },
+        {
+          "speaker": "Putri",
+          "text": "I have been studying until two every morning and I feel exhausted."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "You had better cut back soon, or you will hit burnout before finals."
+        }
+      ],
+      "correctOrder": [
+        "Putri: I have been studying until two every morning and I feel exhausted.",
+        "Daniel: You had better cut back soon, or you will hit burnout before finals.",
+        "Putri: You are right—I should build a more sustainable pace starting tomorrow."
+      ],
+      "explanation": "State the burnout problem -> give a strong warning -> accept and plan a better pace."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s194-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 192,
+      "prompt": "[Review from Stage 192] Complete: \"Could you tell me where the quiet study room ___?\"",
+      "targetSentence": "Could you tell me where the quiet study room is?",
+      "options": [
+        "are",
+        "does",
+        "is",
+        "be"
+      ],
+      "correctOption": "is",
+      "explanation": "Reviews Stage 192 indirect question statement order."
+    },
+    {
+      "id": "s194-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 187,
+      "prompt": "[Review from Stage 187] Pick the sentence that uses present perfect continuous correctly.",
+      "flawedSentence": "I have been save money since January.",
+      "targetSentence": "I have been saving money since January.",
+      "options": [
+        "I have being saved money since January.",
+        "I have been saving money since January.",
+        "I am been saving money since January.",
+        "I has been saving money since January."
+      ],
+      "correctOption": "I have been saving money since January.",
+      "explanation": "Reviews Stage 187 \"have been + verb-ing\" for ongoing duration."
+    }
+  ],
+  "contentStatus": "authored"
+}

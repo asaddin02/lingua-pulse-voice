@@ -1,0 +1,327 @@
+{
+  "stageId": 287,
+  "stageNumber": 287,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Handling Price & Timeline Objections",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Acknowledge, isolate & reframe",
+  "vocabTheme": "Phase 1, pilot, total cost of ownership",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Acknowledge, isolate & reframe price or timeline pushback",
+    "grammarSummary": "Respond to buyer hesitation without discounting blindly: validate their constraint, isolate the real blocker, and reframe around total cost of ownership or a phased pilot using \"Despite + -ing\", \"We might want to...\", and \"What matters most is...\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite looking higher upfront, our bundled support lowers total cost of ownership over two years.",
+      "We might want to start with a six-week Phase 1 pilot to prove value before annual commitment.",
+      "What matters most is whether budget timing or implementation speed is the bigger hurdle."
+    ],
+    "indonesianNote": "Saat menghadapi keberatan harga atau tenggat waktu, gunakan pola tiga langkah: akui kekhawatiran klien (acknowledge), pastikan inti hambatannya (isolate), lalu bingkai ulang ke pilot bertahap atau total biaya kepemilikan (reframe).",
+    "vocab": [
+      {
+        "word": "objection",
+        "pos": "noun",
+        "ipa": "/əbˈdʒɛkʃən/",
+        "meaningEn": "A buyer's stated concern about price, timing, or risk",
+        "glossId": "keberatan calon klien",
+        "example": "Listening calmly turned their budget objection into a phased pilot plan."
+      },
+      {
+        "word": "reframe",
+        "pos": "verb",
+        "ipa": "/riːˈfreɪm/",
+        "meaningEn": "To shift perspective toward long-term value or lower risk",
+        "glossId": "membingkai ulang sudut pandang",
+        "example": "She helped the CFO reframe licensing fees against overtime savings."
+      },
+      {
+        "word": "pilot",
+        "pos": "noun",
+        "ipa": "/ˈpaɪlət/",
+        "meaningEn": "A small, time-boxed trial proving impact before full rollout",
+        "glossId": "uji coba terbatas",
+        "example": "A thirty-day regional pilot removed every procurement concern."
+      },
+      {
+        "word": "total cost of ownership",
+        "pos": "noun",
+        "ipa": "/ˈtoʊtəl kɔːst əv ˈoʊnərʃɪp/",
+        "meaningEn": "All purchase, maintenance, and operating expenses across a tool's life",
+        "glossId": "total biaya kepemilikan",
+        "example": "Once hosting and upkeep were added, our total cost of ownership was lower."
+      },
+      {
+        "word": "isolate",
+        "pos": "verb",
+        "ipa": "/ˈaɪsəleɪt/",
+        "meaningEn": "To pinpoint the single root concern holding up a decision",
+        "glossId": "mengisolasi kendala utama",
+        "example": "Ask one clarifying question to isolate whether timeline or price blocks approval."
+      },
+      {
+        "word": "concession",
+        "pos": "noun",
+        "ipa": "/kənˈsɛʃən/",
+        "meaningEn": "A negotiated adjustment traded for a clear buyer commitment",
+        "glossId": "kelonggaran kesepakatan",
+        "example": "We offered a quarterly billing concession in exchange for a two-year term."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s287-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to propose a low-risk Phase 1 pilot.",
+      "targetSentence": "We might want to launch a focused Phase 1 pilot before annual sign-off.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "launch",
+        "a",
+        "focused",
+        "phase",
+        "1",
+        "pilot",
+        "before",
+        "annual",
+        "sign",
+        "off",
+        "after",
+        "cancel"
+      ],
+      "hint": "Start with \"We might want to launch\" and remember to split \"sign-off\".",
+      "explanation": "Proposing a scoped pilot lowers perceived risk without slashing your core rate."
+    },
+    {
+      "id": "s287-ex02",
+      "type": "word_bank",
+      "prompt": "Build a reframing sentence around total cost of ownership.",
+      "targetSentence": "Despite carrying higher upfront licensing, our platform trims total cost of ownership dramatically.",
+      "wordTiles": [
+        "despite",
+        "carrying",
+        "higher",
+        "upfront",
+        "licensing",
+        "our",
+        "platform",
+        "trims",
+        "total",
+        "cost",
+        "of",
+        "ownership",
+        "dramatically",
+        "raises",
+        "although"
+      ],
+      "hint": "Open with \"Despite carrying higher upfront licensing\".",
+      "explanation": "Reframing around total cost of ownership shifts attention from sticker price to net savings."
+    },
+    {
+      "id": "s287-ex03",
+      "type": "word_bank",
+      "prompt": "Put this objection-isolating statement in order.",
+      "targetSentence": "What counts most is knowing whether timeline or budget is the main blocker.",
+      "wordTiles": [
+        "what",
+        "counts",
+        "most",
+        "is",
+        "knowing",
+        "whether",
+        "timeline",
+        "or",
+        "budget",
+        "is",
+        "the",
+        "main",
+        "blocker",
+        "ignoring",
+        "are"
+      ],
+      "hint": "Start with \"What counts most is knowing whether\".",
+      "explanation": "Isolating the primary objection prevents solving the wrong problem."
+    },
+    {
+      "id": "s287-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the empathetic diagnosis: \"Past vendor overruns ___ made your procurement team understandably cautious.\"",
+      "targetSentence": "Past vendor overruns must have made your procurement team understandably cautious.",
+      "options": [
+        "must has",
+        "might has",
+        "must have",
+        "could had"
+      ],
+      "correctOption": "must have",
+      "explanation": "Validating past friction with \"must have\" lowers buyer defensiveness immediately."
+    },
+    {
+      "id": "s287-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the scope-vs-speed trade-off: \"___ facing a tight Q4 freeze, a two-team pilot can still go live in November.\"",
+      "targetSentence": "In spite of facing a tight Q4 freeze, a two-team pilot can still go live in November.",
+      "options": [
+        "In spite of",
+        "Unless",
+        "Although",
+        "Because"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + -ing\" acknowledges calendar freezes while presenting a workable path."
+    },
+    {
+      "id": "s287-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional grammar in a negotiation debrief.",
+      "flawedSentence": "Had we isolated the timeline objection early, we would offered a Phase 1 pilot on Tuesday.",
+      "targetSentence": "Had we isolated the timeline objection early, we would have offered a Phase 1 pilot on Tuesday.",
+      "options": [
+        "Had we isolating the timeline objection early, we would offered a Phase 1 pilot on Tuesday.",
+        "Had we isolated the timeline objection early, we will have offered a Phase 1 pilot on Tuesday.",
+        "Had we isolate the timeline objection early, we would have offered a Phase 1 pilot on Tuesday.",
+        "Had we isolated the timeline objection early, we would have offered a Phase 1 pilot on Tuesday."
+      ],
+      "correctOption": "Had we isolated the timeline objection early, we would have offered a Phase 1 pilot on Tuesday.",
+      "explanation": "Inverted third conditionals require \"would have + past participle\"."
+    },
+    {
+      "id": "s287-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact commercial reframing sentence.",
+      "targetSentence": "Cutting our price immediately could have signaled that our original quote lacked real value.",
+      "hint": "Listen for \"could have signaled\" and \"lacked real value\".",
+      "explanation": "Protecting price integrity maintains credibility during B2B negotiations."
+    },
+    {
+      "id": "s287-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm negotiation boundary aloud.",
+      "targetSentence": "I'd rather you tested a focused Phase 1 pilot than committed to features you do not need yet.",
+      "phoneticTip": "Stress \"Phase 1 pilot\" and \"do not need yet\" with warm, consultative poise.",
+      "explanation": "Suggesting a smaller starting footprint builds trust far faster than aggressive discounting."
+    },
+    {
+      "id": "s287-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kita mungkin perlu membandingkan total biaya kepemilikan selama dua tahun sebelum memutuskan.",
+      "prompt": "Translate into English: \"Kita mungkin perlu membandingkan total biaya kepemilikan selama dua tahun sebelum memutuskan.\"",
+      "targetSentence": "We might want to compare total cost of ownership over two years before deciding.",
+      "options": [
+        "Total cost of ownership never matters when evaluating enterprise software.",
+        "We might want to compare total cost of ownership over two years before deciding.",
+        "We might wanting to ignore total cost of ownership during negotiations.",
+        "We must hide total cost of ownership for two years after signing."
+      ],
+      "correctOption": "We might want to compare total cost of ownership over two years before deciding.",
+      "explanation": "Smoothly renders consultative reframing around multi-year cost."
+    },
+    {
+      "id": "s287-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"What matters most is resolving your timeline concern without compromising launch quality.\"",
+      "targetSentence": "Yang paling penting adalah menyelesaikan kekhawatiran jadwal Anda tanpa mengorbankan kualitas peluncuran.",
+      "options": [
+        "Keberatan jadwal dari klien tidak akan memengaruhi rencana kerja kita.",
+        "Kita harus mempercepat peluncuran meskipun pengujian keamanan belum selesai.",
+        "Yang paling penting adalah menyelesaikan kekhawatiran jadwal Anda tanpa mengorbankan kualitas peluncuran.",
+        "Seluruh proyek percontohan dibatalkan karena perbedaan zona waktu."
+      ],
+      "correctOption": "Yang paling penting adalah menyelesaikan kekhawatiran jadwal Anda tanpa mengorbankan kualitas peluncuran.",
+      "explanation": "Accurately translates \"What matters most is...\" and \"without compromising\"."
+    },
+    {
+      "id": "s287-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each objection-handling term with its Indonesian meaning.",
+      "targetSentence": "Matched four objection-handling terms.",
+      "pairs": [
+        {
+          "left": "objection",
+          "right": "keberatan calon klien"
+        },
+        {
+          "left": "reframe",
+          "right": "membingkai ulang sudut pandang"
+        },
+        {
+          "left": "pilot",
+          "right": "uji coba terbatas"
+        },
+        {
+          "left": "concession",
+          "right": "kelonggaran kesepakatan"
+        }
+      ],
+      "explanation": "Core negotiation vocabulary for addressing price and schedule pushback."
+    },
+    {
+      "id": "s287-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this price-objection exchange into logical order.",
+      "targetSentence": "CFO: Your annual quote is twenty percent above our current Q3 software allocation. AE: That makes sense—aside from this quarter's allocation, is the overall scope aligned with your goals? CFO: Yes, the scope fits well, so we might want to split onboarding into a Phase 1 pilot first.",
+      "dialogueLines": [
+        {
+          "speaker": "AE",
+          "text": "That makes sense—aside from this quarter's allocation, is the overall scope aligned with your goals?"
+        },
+        {
+          "speaker": "CFO",
+          "text": "Yes, the scope fits well, so we might want to split onboarding into a Phase 1 pilot first."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Your annual quote is twenty percent above our current Q3 software allocation."
+        }
+      ],
+      "correctOrder": [
+        "CFO: Your annual quote is twenty percent above our current Q3 software allocation.",
+        "AE: That makes sense—aside from this quarter's allocation, is the overall scope aligned with your goals?",
+        "CFO: Yes, the scope fits well, so we might want to split onboarding into a Phase 1 pilot first."
+      ],
+      "explanation": "Hear objection -> acknowledge and isolate -> converge on a phased pilot."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s287-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 286,
+      "prompt": "[Review from Stage 286] Complete the value-anchored statement: \"Despite carrying a higher monthly ___, the Enterprise tier delivers stronger ROI.\"",
+      "targetSentence": "Despite carrying a higher monthly retainer, the Enterprise tier delivers stronger ROI.",
+      "options": [
+        "retainer",
+        "retaining",
+        "retain",
+        "retained"
+      ],
+      "correctOption": "retainer",
+      "explanation": "Reviews Stage 286 noun \"retainer\" for recurring service fees."
+    },
+    {
+      "id": "s287-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 242,
+      "prompt": "[Review from Stage 242] Choose the balanced softener: \"While the upfront fee looks steep, it ___ offsets two manual workflows.\"",
+      "targetSentence": "While the upfront fee looks steep, it quickly offsets two manual workflows.",
+      "options": [
+        "quicker",
+        "quickly",
+        "quickness",
+        "quick"
+      ],
+      "correctOption": "quickly",
+      "explanation": "An adverb (\"quickly\") modifies the verb \"offsets\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

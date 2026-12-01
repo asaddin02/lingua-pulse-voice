@@ -1,0 +1,320 @@
+{
+  "stageId": 464,
+  "stageNumber": 464,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Navigating Ambiguity & Grey Areas",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Modal nuance (could conceivably, might well)",
+  "vocabTheme": "Contingency, discretion, interpretation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Modal nuance (could conceivably, might well)",
+    "grammarSummary": "In regulatory and contractual grey areas, calibrate epistemic certainty with layered modals (\"might well\", \"could conceivably\") alongside C2 concessives and litotes so you flag risk without overstating legal conclusions.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "A strict regulator might well read that omission as a disclosure gap.",
+      "Notwithstanding the informal guidance, an auditor could conceivably challenge our classification.",
+      "I am not entirely convinced that discretionary carve-out will pan out under scrutiny."
+    ],
+    "indonesianNote": "Di area abu-abu hukum atau kebijakan, hindari pernyataan mutlak; gunakan \"might well\" (sangat mungkin) untuk risiko kuat dan \"could conceivably\" (secara masuk akal bisa saja) untuk skenario tipis namun perlu antisipasi.",
+    "vocab": [
+      {
+        "word": "contingency",
+        "pos": "noun",
+        "ipa": "/kənˈtɪndʒənsi/",
+        "meaningEn": "A possible future event requiring a prepared backup plan",
+        "glossId": "skenario cadangan",
+        "example": "We built a compliance contingency in case the draft decree takes effect early."
+      },
+      {
+        "word": "discretion",
+        "pos": "noun",
+        "ipa": "/dɪˈskrɛʃən/",
+        "meaningEn": "Official freedom to decide how a rule applies in context",
+        "glossId": "kewenangan diskresi",
+        "example": "Enforcement discretion varies widely across regional privacy authorities."
+      },
+      {
+        "word": "interpretation",
+        "pos": "noun",
+        "ipa": "/ɪnˌtɜːrprɪˈteɪʃən/",
+        "meaningEn": "A reasoned reading of how an ambiguous rule operates",
+        "glossId": "penafsiran aturan",
+        "example": "Two appellate panels reached conflicting interpretations of the same clause."
+      },
+      {
+        "word": "conceivably",
+        "pos": "adverb",
+        "ipa": "/kənˈsiːvəbli/",
+        "meaningEn": "Within the realm of plausible or imaginable possibility",
+        "glossId": "secara masuk akal",
+        "example": "A plaintiff could conceivably argue that metadata counts as personal data."
+      },
+      {
+        "word": "ambiguity",
+        "pos": "noun",
+        "ipa": "/ˌæmbɪˈɡjuːəti/",
+        "meaningEn": "Language open to more than one defensible legal meaning",
+        "glossId": "ketidakjelasan makna",
+        "example": "Deliberate ambiguity helps diplomats sign accords, though it complicates enforcement."
+      },
+      {
+        "word": "grey area",
+        "pos": "noun",
+        "ipa": "/ɡreɪ ˈɛəriə/",
+        "meaningEn": "An ill-defined zone where existing rules do not clearly apply",
+        "glossId": "wilayah abu-abu",
+        "example": "Synthetic training data still occupies a regulatory grey area in several markets."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s464-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to express measured doubt about a grey-area policy.",
+      "targetSentence": "I am not entirely convinced that this interpretation will pan out.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "this",
+        "interpretation",
+        "will",
+        "pan",
+        "out",
+        "surely",
+        "fails"
+      ],
+      "hint": "Combine \"not entirely convinced\" with the phrasal verb \"pan out\".",
+      "explanation": "Pairs understated skepticism with idiomatic C2 outcome phrasing."
+    },
+    {
+      "id": "s464-ex02",
+      "type": "word_bank",
+      "prompt": "Build a concessive warning about regulatory discretion.",
+      "targetSentence": "Notwithstanding informal assurances, an auditor could conceivably widen the review.",
+      "wordTiles": [
+        "notwithstanding",
+        "informal",
+        "assurances",
+        "an",
+        "auditor",
+        "could",
+        "conceivably",
+        "widen",
+        "the",
+        "review",
+        "must",
+        "narrow"
+      ],
+      "hint": "Open with \"Notwithstanding\" and follow with \"could conceivably\".",
+      "explanation": "\"Could conceivably\" flags a plausible downside without sounding alarmist."
+    },
+    {
+      "id": "s464-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this understated assessment of a vague contingency plan.",
+      "targetSentence": "Be that as it may, relying on discretion is hardly prudent.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "relying",
+        "on",
+        "discretion",
+        "is",
+        "hardly",
+        "prudent",
+        "always",
+        "binding"
+      ],
+      "hint": "Use \"Be that as it may\" followed by \"hardly prudent\".",
+      "explanation": "Litotes (\"hardly prudent\") critiques a risky strategy with refined restraint."
+    },
+    {
+      "id": "s464-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the modal phrase signaling strong likelihood: \"If the wording stays vague, a court ___ construe the ambiguity against the drafter.\"",
+      "targetSentence": "If the wording stays vague, a court might well construe the ambiguity against the drafter.",
+      "options": [
+        "would hardly",
+        "must never",
+        "can barely",
+        "might well"
+      ],
+      "correctOption": "might well",
+      "explanation": "\"Might well\" indicates a strong, realistic possibility in formal advisory prose."
+    },
+    {
+      "id": "s464-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the concessive sentence: \"___ we might to foresee every contingency, novel edge cases inevitably surface.\"",
+      "targetSentence": "Try as we might to foresee every contingency, novel edge cases inevitably surface.",
+      "options": [
+        "Whereby",
+        "Try as",
+        "Although",
+        "Albeit"
+      ],
+      "correctOption": "Try as",
+      "explanation": "\"Try as [subject] might\" is an inverted C2 concessive structure."
+    },
+    {
+      "id": "s464-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that uses calibrated modal nuance accurately.",
+      "flawedSentence": "The agency could conceivably must reject our filing without notice.",
+      "targetSentence": "The agency could conceivably reject our filing, albeit after a formal inquiry.",
+      "options": [
+        "The agency could conceivably reject our filing, albeit after a formal inquiry.",
+        "The agency might well to reject our filing on discretion.",
+        "The agency conceivably could rejects our filing tomorrow.",
+        "The agency could conceivably must reject our filing without notice."
+      ],
+      "correctOption": "The agency could conceivably reject our filing, albeit after a formal inquiry.",
+      "explanation": "Never stack two central modals (\"could must\"); follow \"could conceivably\" with a bare infinitive."
+    },
+    {
+      "id": "s464-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact advisory summary.",
+      "targetSentence": "Suffice it to say, that grey area leaves far too much to discretion.",
+      "hint": "Listen for \"Suffice it to say\" and \"discretion\".",
+      "explanation": "Summarizes complex regulatory ambiguity in one crisp C2 sentence."
+    },
+    {
+      "id": "s464-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this nuanced risk assessment aloud with calm precision.",
+      "targetSentence": "A cautious board might well demand a contingency plan before signing off.",
+      "phoneticTip": "Give gentle emphasis to \"might well\" and \"contingency\".",
+      "explanation": "Natural vocal weight on \"might well\" signals informed realism."
+    },
+    {
+      "id": "s464-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari pedoman sementara itu, penafsiran yang ketat sangat mungkin memperluas kewajiban pelaporan kami.",
+      "prompt": "Translate into natural C2 English: \"Terlepas dari pedoman sementara itu, penafsiran yang ketat sangat mungkin memperluas kewajiban pelaporan kami.\"",
+      "targetSentence": "Notwithstanding the interim guidance, a strict interpretation might well expand our reporting duties.",
+      "options": [
+        "Whereby the interim guidance applies, our reporting duties stay narrower.",
+        "Because of the interim guidance, our reporting duties have completely vanished.",
+        "Hardly any strict interpretation can change our interim reporting duties.",
+        "Notwithstanding the interim guidance, a strict interpretation might well expand our reporting duties."
+      ],
+      "correctOption": "Notwithstanding the interim guidance, a strict interpretation might well expand our reporting duties.",
+      "explanation": "\"Notwithstanding\" + \"might well\" mirrors the formal nuance of the Indonesian sentence."
+    },
+    {
+      "id": "s464-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Cutting corners in a regulatory grey area could conceivably trigger a full audit.\"",
+      "targetSentence": "Mengambil jalan pintas di wilayah abu-abu regulasi secara masuk akal bisa memicu audit menyeluruh.",
+      "options": [
+        "Wilayah abu-abu regulasi memudahkan perusahaan menghindari audit menyeluruh.",
+        "Audit menyeluruh pasti tidak akan terjadi selama kita berada di wilayah abu-abu.",
+        "Mengambil jalan pintas di wilayah abu-abu regulasi secara masuk akal bisa memicu audit menyeluruh.",
+        "Mengambil jalan pintas selalu diperbolehkan jika pedoman regulasinya belum terbit."
+      ],
+      "correctOption": "Mengambil jalan pintas di wilayah abu-abu regulasi secara masuk akal bisa memicu audit menyeluruh.",
+      "explanation": "\"Could conceivably\" diterjemahkan halus menjadi \"secara masuk akal bisa\"."
+    },
+    {
+      "id": "s464-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each risk-analysis term with its Indonesian meaning.",
+      "targetSentence": "Matched four ambiguity and discretion terms.",
+      "pairs": [
+        {
+          "left": "contingency",
+          "right": "skenario cadangan"
+        },
+        {
+          "left": "discretion",
+          "right": "kewenangan diskresi"
+        },
+        {
+          "left": "interpretation",
+          "right": "penafsiran aturan"
+        },
+        {
+          "left": "grey area",
+          "right": "wilayah abu-abu"
+        }
+      ],
+      "explanation": "Key vocabulary for navigating legal and policy ambiguity."
+    },
+    {
+      "id": "s464-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this risk-committee discussion about a policy grey area.",
+      "targetSentence": "Lead: Does the new AI guideline cover internal prototypes or only public releases? Counsel: Strictly speaking it targets public releases, albeit with ambiguous phrasing around beta pilots. Lead: Suffice it to say, we should draft a contingency before inviting external testers.",
+      "dialogueLines": [
+        {
+          "speaker": "Lead",
+          "text": "Suffice it to say, we should draft a contingency before inviting external testers."
+        },
+        {
+          "speaker": "Lead",
+          "text": "Does the new AI guideline cover internal prototypes or only public releases?"
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Strictly speaking it targets public releases, albeit with ambiguous phrasing around beta pilots."
+        }
+      ],
+      "correctOrder": [
+        "Lead: Does the new AI guideline cover internal prototypes or only public releases?",
+        "Counsel: Strictly speaking it targets public releases, albeit with ambiguous phrasing around beta pilots.",
+        "Lead: Suffice it to say, we should draft a contingency before inviting external testers."
+      ],
+      "explanation": "Clarify scope -> surface grey area with \"albeit\" -> conclude with a contingency plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s464-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 257,
+      "prompt": "[Review from Stage 257] Acknowledge tough feedback professionally: \"Thank you for flagging that gap—let me ___ how we can address it by Friday.\"",
+      "targetSentence": "Thank you for flagging that gap—let me outline how we can address it by Friday.",
+      "options": [
+        "dismiss",
+        "argue",
+        "outline",
+        "ignore"
+      ],
+      "correctOption": "outline",
+      "explanation": "Reviews Stage 257 constructive acknowledgment and next-step framing."
+    },
+    {
+      "id": "s464-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 461,
+      "prompt": "[Review from Stage 461] Choose the sentence that uses \"whereby\" accurately.",
+      "flawedSentence": "They signed a rider whereby it caps damages at one million.",
+      "targetSentence": "They signed a rider whereby damages are capped at one million.",
+      "options": [
+        "They signed a rider whereby damages are capped at one million.",
+        "They signed a rider whereby to cap damages at one million.",
+        "They signed a rider whereby capping damages at one million.",
+        "They signed a rider whereby it caps damages at one million."
+      ],
+      "correctOption": "They signed a rider whereby damages are capped at one million.",
+      "explanation": "Reviews Stage 461 formal qualifier \"whereby\" without a redundant pronoun."
+    }
+  ],
+  "contentStatus": "authored"
+}

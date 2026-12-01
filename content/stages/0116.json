@@ -1,0 +1,311 @@
+{
+  "stageId": 116,
+  "stageNumber": 116,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "House Rules & Roommate Agreements",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Must / mustn't / don't have to",
+  "vocabTheme": "Chores, quiet hours, guests, trash",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Must / mustn't / don't have to",
+    "grammarSummary": "In shared apartments, use \"must\" for strict house rules, \"mustn't\" for things that are forbidden, and \"don't have to\" for things that are optional.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "Everyone must keep music low during quiet hours after ten.",
+      "You mustn't leave dirty dishes in the sink overnight.",
+      "You don't have to cook for me on weekdays."
+    ],
+    "indonesianNote": "Jangan tertukar antara \"mustn't\" (dilarang keras) dan \"don't have to\" (tidak wajib/boleh tidak dilakukan). Contoh: \"You mustn't smoke indoors\" vs \"You don't have to buy groceries today\".",
+    "vocab": [
+      {
+        "word": "chores",
+        "pos": "noun",
+        "ipa": "/tʃɔːrz/",
+        "meaningEn": "Routine cleaning tasks done around the home",
+        "glossId": "pekerjaan rumah",
+        "example": "We share weekly chores like sweeping and mopping."
+      },
+      {
+        "word": "quiet hours",
+        "pos": "noun",
+        "ipa": "/ˈkwaɪət ˈaʊərz/",
+        "meaningEn": "Nighttime hours when residents keep noise very low",
+        "glossId": "jam tenang",
+        "example": "Building quiet hours begin at ten every night."
+      },
+      {
+        "word": "guests",
+        "pos": "noun",
+        "ipa": "/ɡɛsts/",
+        "meaningEn": "Friends or visitors invited to your apartment",
+        "glossId": "tamu",
+        "example": "Please text me before overnight guests stay over."
+      },
+      {
+        "word": "trash",
+        "pos": "noun",
+        "ipa": "/træʃ/",
+        "meaningEn": "Household waste placed in bins for collection",
+        "glossId": "sampah",
+        "example": "We take the kitchen trash out every Tuesday evening."
+      },
+      {
+        "word": "roommate",
+        "pos": "noun",
+        "ipa": "/ˈruːmmeɪt/",
+        "meaningEn": "A person who shares an apartment and rent with you",
+        "glossId": "teman sekamar",
+        "example": "My roommate always washes the pans right after dinner."
+      },
+      {
+        "word": "respect",
+        "pos": "verb",
+        "ipa": "/rɪˈspɛkt/",
+        "meaningEn": "To treat someone's space and rules thoughtfully",
+        "glossId": "menghormati",
+        "example": "Good roommates respect each other's study time."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s116-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a clear nighttime house rule.",
+      "targetSentence": "Everyone must respect quiet hours after ten.",
+      "wordTiles": [
+        "everyone",
+        "must",
+        "respect",
+        "quiet",
+        "hours",
+        "after",
+        "ten",
+        "respects",
+        "before"
+      ],
+      "hint": "Pair \"must\" with the base verb \"respect\".",
+      "explanation": "\"Must + base verb\" states a firm shared-living rule."
+    },
+    {
+      "id": "s116-ex02",
+      "type": "word_bank",
+      "prompt": "Build a strict prohibition about kitchen trash.",
+      "targetSentence": "You mustn't leave trash bags in the hallway.",
+      "wordTiles": [
+        "you",
+        "mustn't",
+        "leave",
+        "trash",
+        "bags",
+        "in",
+        "the",
+        "hallway",
+        "left",
+        "must"
+      ],
+      "hint": "Use \"mustn't leave\" for something forbidden.",
+      "explanation": "\"Mustn't\" expresses a strict rule against doing something."
+    },
+    {
+      "id": "s116-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to explain an optional chore.",
+      "targetSentence": "You don't have to wash my coffee mugs.",
+      "wordTiles": [
+        "you",
+        "don't",
+        "have",
+        "to",
+        "wash",
+        "my",
+        "coffee",
+        "mugs",
+        "mustn't",
+        "washed"
+      ],
+      "hint": "Use \"don't have to\" for something not required.",
+      "explanation": "\"Don't have to\" politely tells a roommate they are not obligated."
+    },
+    {
+      "id": "s116-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the safety rule: \"Residents ___ smoke near the apartment entrance.\"",
+      "targetSentence": "Residents mustn't smoke near the apartment entrance.",
+      "options": [
+        "don't have to",
+        "have to",
+        "should",
+        "mustn't"
+      ],
+      "correctOption": "mustn't",
+      "explanation": "Use \"mustn't\" because smoking there is prohibited, not merely optional."
+    },
+    {
+      "id": "s116-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the chore schedule: \"We ___ to split the bathroom chores every Sunday.\"",
+      "targetSentence": "We have to split the bathroom chores every Sunday.",
+      "options": [
+        "have",
+        "must",
+        "should",
+        "mustn't"
+      ],
+      "correctOption": "have",
+      "explanation": "Only \"have\" pairs with \"to\" before \"split\"."
+    },
+    {
+      "id": "s116-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the house-rule modal mistake.",
+      "flawedSentence": "You mustn't to play loud music at midnight.",
+      "targetSentence": "You mustn't play loud music at midnight.",
+      "options": [
+        "You mustn't playing loud music at midnight.",
+        "You mustn't play loud music at midnight.",
+        "You don't must play loud music at midnight.",
+        "You mustn't played loud music at midnight."
+      ],
+      "correctOption": "You mustn't play loud music at midnight.",
+      "explanation": "Never place \"to\" after \"mustn't\"; use \"mustn't play\"."
+    },
+    {
+      "id": "s116-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact roommate agreement line.",
+      "targetSentence": "We should tell each other before inviting overnight guests.",
+      "hint": "Listen for \"overnight guests\".",
+      "explanation": "Giving advance notice about guests keeps shared apartments harmonious."
+    },
+    {
+      "id": "s116-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this friendly chore offer aloud with warm intonation.",
+      "targetSentence": "You don't have to take the trash out tonight—I've got it.",
+      "phoneticTip": "Blend \"don't have to\" naturally and stress \"tonight\" and \"I've\".",
+      "explanation": "\"Don't have to\" sounds helpful and considerate between roommates."
+    },
+    {
+      "id": "s116-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kita dilarang meninggalkan sampah di koridor apartemen.",
+      "prompt": "Translate into English: \"Kita dilarang meninggalkan sampah di koridor apartemen.\"",
+      "targetSentence": "We mustn't leave trash in the apartment hallway.",
+      "options": [
+        "We mustn't leave trash in the apartment hallway.",
+        "Everyone should wash dishes after breakfast.",
+        "We don't have to invite guests this weekend.",
+        "My roommate finished all the chores early."
+      ],
+      "correctOption": "We mustn't leave trash in the apartment hallway.",
+      "explanation": "\"Dilarang\" is best expressed with \"mustn't\"."
+    },
+    {
+      "id": "s116-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"You don't have to clean the kitchen tonight.\"",
+      "targetSentence": "Kamu tidak perlu membersihkan dapur malam ini.",
+      "options": [
+        "Tamu tidak boleh menginap tanpa pemberitahuan.",
+        "Kita harus membagi pekerjaan rumah setiap akhir pekan.",
+        "Kamu tidak perlu membersihkan dapur malam ini.",
+        "Kamu dilarang memasak setelah jam tenang dimulai."
+      ],
+      "correctOption": "Kamu tidak perlu membersihkan dapur malam ini.",
+      "explanation": "\"Don't have to\" berarti \"tidak perlu\" atau \"tidak harus\"."
+    },
+    {
+      "id": "s116-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each shared-living term with its Indonesian meaning.",
+      "targetSentence": "Matched four roommate agreement words.",
+      "pairs": [
+        {
+          "left": "chores",
+          "right": "pekerjaan rumah"
+        },
+        {
+          "left": "quiet hours",
+          "right": "jam tenang"
+        },
+        {
+          "left": "guests",
+          "right": "tamu"
+        },
+        {
+          "left": "trash",
+          "right": "sampah"
+        }
+      ],
+      "explanation": "Core vocabulary for setting fair roommate rules."
+    },
+    {
+      "id": "s116-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this roommate move-in discussion.",
+      "targetSentence": "Nadia: Should we set quiet hours on weeknights? Putri: Yes, we must keep TV volume low after ten o'clock. Nadia: Sounds fair, and you don't have to worry about early morning noise from me.",
+      "dialogueLines": [
+        {
+          "speaker": "Putri",
+          "text": "Yes, we must keep TV volume low after ten o'clock."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Sounds fair, and you don't have to worry about early morning noise from me."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Should we set quiet hours on weeknights?"
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Should we set quiet hours on weeknights?",
+        "Putri: Yes, we must keep TV volume low after ten o'clock.",
+        "Nadia: Sounds fair, and you don't have to worry about early morning noise from me."
+      ],
+      "explanation": "Propose quiet hours -> agree on rule -> reassure roommate."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s116-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 115,
+      "prompt": "[Review from Stage 115] Complete: \"Our new apartment is as quiet ___ a library.\"",
+      "targetSentence": "Our new apartment is as quiet as a library.",
+      "options": [
+        "to",
+        "than",
+        "from",
+        "as"
+      ],
+      "correctOption": "as",
+      "explanation": "Reviews \"as + adjective + as\" equality comparisons."
+    },
+    {
+      "id": "s116-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 106,
+      "prompt": "[Review from Stage 106] Pick the sentence with correct modal grammar.",
+      "flawedSentence": "Drivers must to carry a valid license.",
+      "targetSentence": "Drivers must carry a valid license.",
+      "options": [
+        "Drivers must carrying a valid license.",
+        "Drivers must carry a valid license.",
+        "Drivers must carried a valid license.",
+        "Drivers musts carry a valid license."
+      ],
+      "correctOption": "Drivers must carry a valid license.",
+      "explanation": "Reviews \"must + base verb\" without \"to\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

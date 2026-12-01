@@ -1,0 +1,317 @@
+{
+  "stageId": 259,
+  "stageNumber": 259,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Speculating About Production Bugs",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Past modals of deduction (must have, might have)",
+  "vocabTheme": "Logs, regression, memory leak, rollback",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past modals of deduction (must have, might have)",
+    "grammarSummary": "During bug triage, express how certain you are about a root cause using past modals of deduction: \"must have + past participle\" for near-certainty based on logs, and \"might have / could have + past participle\" for plausible hypotheses still under investigation.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "The worker pod must have hit a memory leak right after the batch job started.",
+      "That serialization change might have introduced a subtle regression in mobile checkout.",
+      "We might want to trigger a rollback while we inspect the raw error logs."
+    ],
+    "indonesianNote": "Gunakan \"must have + V3\" saat bukti log sudah sangat kuat (\"pasti terjadi\"), sedangkan \"might have / could have + V3\" dipakai ketika dugaan masih perlu diverifikasi (\"mungkin saja terjadi\").",
+    "vocab": [
+      {
+        "word": "regression",
+        "pos": "noun",
+        "ipa": "/rɪˈɡrɛʃən/",
+        "meaningEn": "A bug that breaks a feature that previously worked properly",
+        "glossId": "kemunduran fungsi akibat bug",
+        "example": "The UI update caused a regression in keyboard navigation."
+      },
+      {
+        "word": "memory leak",
+        "pos": "noun",
+        "ipa": "/ˈmɛməri liːk/",
+        "meaningEn": "Unfreed memory that grows until a service slows or crashes",
+        "glossId": "kebocoran memori",
+        "example": "Unclosed WebSocket listeners triggered a slow memory leak overnight."
+      },
+      {
+        "word": "rollback",
+        "pos": "noun",
+        "ipa": "/ˈroʊlbæk/",
+        "meaningEn": "Reverting a deployment back to the last stable release",
+        "glossId": "pengembalian versi stabil",
+        "example": "Executing a rollback restored checkout traffic within three minutes."
+      },
+      {
+        "word": "stack trace",
+        "pos": "noun",
+        "ipa": "/stæk treɪs/",
+        "meaningEn": "The exact sequence of function calls leading up to a crash",
+        "glossId": "jejak panggilan galat",
+        "example": "The stack trace pointed straight to an undefined currency field."
+      },
+      {
+        "word": "intermittent",
+        "pos": "adjective",
+        "ipa": "/ˌɪntərˈmɪtənt/",
+        "meaningEn": "Happening irregularly and hard to reproduce on demand",
+        "glossId": "muncul sesekali tak menentu",
+        "example": "Intermittent gateway timeouts only appeared under high concurrency."
+      },
+      {
+        "word": "logs",
+        "pos": "noun",
+        "ipa": "/lɔːɡz/",
+        "meaningEn": "Timestamped system records showing runtime events and errors",
+        "glossId": "catatan aktivitas sistem",
+        "example": "Filtering production logs by request ID isolated the failing node."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s259-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a strong log-backed deduction.",
+      "targetSentence": "The billing worker must have hit a memory leak overnight.",
+      "wordTiles": [
+        "the",
+        "billing",
+        "worker",
+        "must",
+        "have",
+        "hit",
+        "a",
+        "memory",
+        "leak",
+        "overnight",
+        "hitting",
+        "has"
+      ],
+      "hint": "Use \"must have\" + past participle \"hit\".",
+      "explanation": "\"Must have hit\" communicates high confidence backed by telemetry."
+    },
+    {
+      "id": "s259-ex02",
+      "type": "word_bank",
+      "prompt": "Build a cautious hypothesis about a recent production regression.",
+      "targetSentence": "Yesterday's dependency bump might have triggered this checkout regression.",
+      "wordTiles": [
+        "yesterday's",
+        "dependency",
+        "bump",
+        "might",
+        "have",
+        "triggered",
+        "this",
+        "checkout",
+        "regression",
+        "triggering",
+        "must"
+      ],
+      "hint": "Pair \"might have\" with \"triggered\".",
+      "explanation": "\"Might have + past participle\" signals a testable hypothesis without jumping to conclusions."
+    },
+    {
+      "id": "s259-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to recommend a safe mitigation step.",
+      "targetSentence": "We might want to run a rollback before inspecting the logs.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "run",
+        "a",
+        "rollback",
+        "before",
+        "inspecting",
+        "the",
+        "logs",
+        "running",
+        "had"
+      ],
+      "hint": "Start with \"We might want to\".",
+      "explanation": "Restoring service first and debugging second is standard incident discipline."
+    },
+    {
+      "id": "s259-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the deduction: \"A stale cache key ___ caused those intermittent login failures.\"",
+      "targetSentence": "A stale cache key could have caused those intermittent login failures.",
+      "options": [
+        "could has",
+        "might had",
+        "must causing",
+        "could have"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" expresses a plausible past cause."
+    },
+    {
+      "id": "s259-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the strongest framing: \"___ passing all unit tests, the patch still broke Safari uploads.\"",
+      "targetSentence": "Despite passing all unit tests, the patch still broke Safari uploads.",
+      "options": [
+        "Because",
+        "Whereas",
+        "Despite",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite + gerund\" concisely contrasts green tests with a real production regression."
+    },
+    {
+      "id": "s259-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past modal grammar error.",
+      "flawedSentence": "The retry queue must has overflowed when the payment gateway stalled.",
+      "targetSentence": "The retry queue must have overflowed when the payment gateway stalled.",
+      "options": [
+        "The retry queue must had overflowed when the payment gateway stalled.",
+        "The retry queue must been overflowed when the payment gateway stalled.",
+        "The retry queue must have overflowing when the payment gateway stalled.",
+        "The retry queue must have overflowed when the payment gateway stalled."
+      ],
+      "correctOption": "The retry queue must have overflowed when the payment gateway stalled.",
+      "explanation": "After any modal verb (must/might/could), always use base \"have\" (never \"has\" or \"had\")."
+    },
+    {
+      "id": "s259-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this debugging priority statement.",
+      "targetSentence": "What matters most right now is stabilizing production before we chase the stack trace.",
+      "hint": "Listen for \"What matters most\" and \"stack trace\".",
+      "explanation": "Separates immediate customer recovery from deeper root-cause analysis."
+    },
+    {
+      "id": "s259-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm triage hypothesis aloud as if on a debugging call.",
+      "targetSentence": "The new image parser might have leaked memory whenever users uploaded large files.",
+      "phoneticTip": "Stress \"might have\", \"leaked\", and \"large files\" with an analytical tone.",
+      "explanation": "Clear vocal stress on \"might have\" signals that the theory still needs log proof."
+    },
+    {
+      "id": "s259-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pembaruan malam tadi pasti telah memicu kebocoran memori pada layanan pencarian.",
+      "prompt": "Translate into English: \"Pembaruan malam tadi pasti telah memicu kebocoran memori pada layanan pencarian.\"",
+      "targetSentence": "Last night's release must have triggered a memory leak in the search service.",
+      "options": [
+        "Last night's release might fix the search service before tomorrow morning.",
+        "Last night's release must have triggered a memory leak in the search service.",
+        "Despite the memory leak, we did not deploy anything to search last night.",
+        "We might want to trigger a memory leak to test the search service."
+      ],
+      "correctOption": "Last night's release must have triggered a memory leak in the search service.",
+      "explanation": "\"Pasti telah memicu\" diterjemahkan tepat menjadi \"must have triggered\"."
+    },
+    {
+      "id": "s259-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The intermittent timeout could have come from an unclosed database connection.\"",
+      "targetSentence": "Batas waktu yang muncul sesekali itu mungkin disebabkan oleh koneksi basis data yang tidak ditutup.",
+      "options": [
+        "Batas waktu yang muncul sesekali itu mungkin disebabkan oleh koneksi basis data yang tidak ditutup.",
+        "Batas waktu tersebut sudah diperbaiki sebelum koneksi basis data dibuka.",
+        "Kami harus menutup seluruh basis data karena batas waktu terus berulang.",
+        "Koneksi basis data selalu ditutup sehingga tidak mungkin terjadi batas waktu."
+      ],
+      "correctOption": "Batas waktu yang muncul sesekali itu mungkin disebabkan oleh koneksi basis data yang tidak ditutup.",
+      "explanation": "\"Could have come from\" menunjukkan hipotesis teknis yang masuk akal (\"mungkin disebabkan oleh\")."
+    },
+    {
+      "id": "s259-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each production debugging term with its Indonesian meaning.",
+      "targetSentence": "Matched four production debugging terms.",
+      "pairs": [
+        {
+          "left": "regression",
+          "right": "kemunduran fungsi akibat bug"
+        },
+        {
+          "left": "memory leak",
+          "right": "kebocoran memori"
+        },
+        {
+          "left": "rollback",
+          "right": "pengembalian versi stabil"
+        },
+        {
+          "left": "stack trace",
+          "right": "jejak panggilan galat"
+        }
+      ],
+      "explanation": "Essential vocabulary for investigating live software bugs."
+    },
+    {
+      "id": "s259-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this bug-triage conversation in logical order.",
+      "targetSentence": "Budi: Error rates spiked ten minutes after our 2 p.m. deploy—any idea why? Clara: Looking at the stack trace, the new token middleware might have broken mobile refreshes. Budi: Good call—let's trigger a rollback first, then inspect the full logs safely.",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "Good call—let's trigger a rollback first, then inspect the full logs safely."
+        },
+        {
+          "speaker": "Clara",
+          "text": "Looking at the stack trace, the new token middleware might have broken mobile refreshes."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Error rates spiked ten minutes after our 2 p.m. deploy—any idea why?"
+        }
+      ],
+      "correctOrder": [
+        "Budi: Error rates spiked ten minutes after our 2 p.m. deploy—any idea why?",
+        "Clara: Looking at the stack trace, the new token middleware might have broken mobile refreshes.",
+        "Budi: Good call—let's trigger a rollback first, then inspect the full logs safely."
+      ],
+      "explanation": "Alert observation -> stack-trace hypothesis -> safe rollback decision."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s259-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 256,
+      "prompt": "[Review from Stage 256] Complete the PR note: \"What ___ most is covering the empty-state edge case.\"",
+      "targetSentence": "What matters most is covering the empty-state edge case.",
+      "options": [
+        "matter",
+        "matters",
+        "mattering",
+        "mattered"
+      ],
+      "correctOption": "matters",
+      "explanation": "Reviews Stage 256 cleft emphasis on high-signal review priorities."
+    },
+    {
+      "id": "s259-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 249,
+      "prompt": "[Review from Stage 249] Complete the reported status: \"Support confirmed that the outage ___ affected only one region.\"",
+      "targetSentence": "Support confirmed that the outage had affected only one region.",
+      "options": [
+        "has been",
+        "is",
+        "will",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews Stage 249 backshifted past perfect in reported updates."
+    }
+  ],
+  "contentStatus": "authored"
+}

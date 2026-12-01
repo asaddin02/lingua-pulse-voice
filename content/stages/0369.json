@@ -1,0 +1,323 @@
+{
+  "stageId": 369,
+  "stageNumber": 369,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Briefing Regulators & Compliance Auditors",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Formal precision & evidence citation",
+  "vocabTheme": "Mandate, governance, controls, attestation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Formal precision & evidence citation",
+    "grammarSummary": "Brief regulatory examiners and auditors with exact evidence citation using mandative subjunctive (imperative that...), negative inversion (Not only / Seldom), and inverted conditionals (Were an audit exception to arise...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only have internal controls passed quarterly testing, but independent attestation covers every payment rail.",
+      "It is imperative that compliance officers archive signed evidence logs for seven statutory years.",
+      "Were an audit exception to surface, escalation protocols would trigger within two hours."
+    ],
+    "indonesianNote": "Saat memaparkan laporan kepada regulator atau auditor kepatuhan, ketepatan istilah hukum dan bukti sangat krusial. Gunakan subjunktif mandatif (\"imperative that every control undergo...\") dan syarat ketat (\"Provided that...\") agar bahasa Anda mencerminkan tata kelola yang ketat.",
+    "vocab": [
+      {
+        "word": "mandate",
+        "pos": "noun",
+        "ipa": "/ˈmændeɪt/",
+        "meaningEn": "Official statutory requirement issued by a regulatory authority",
+        "glossId": "mandat kepatuhan resmi",
+        "example": "Our encryption upgrade satisfies every clause of the central bank mandate."
+      },
+      {
+        "word": "attestation",
+        "pos": "noun",
+        "ipa": "/ˌætɛˈsteɪʃən/",
+        "meaningEn": "Formal written verification by an independent auditor confirming compliance",
+        "glossId": "pengesahan audit independen",
+        "example": "External auditors issued a clean SOC 2 attestation last Thursday."
+      },
+      {
+        "word": "controls",
+        "pos": "noun",
+        "ipa": "/kənˈtroʊlz/",
+        "meaningEn": "Documented technical or procedural safeguards preventing compliance failures",
+        "glossId": "pengendalian internal",
+        "example": "Dual-key access controls prevent unilateral changes to production ledgers."
+      },
+      {
+        "word": "statutory",
+        "pos": "adjective",
+        "ipa": "/ˈstætʃətɔːri/",
+        "meaningEn": "Required or established directly by written law or regulation",
+        "glossId": "diwajibkan oleh undang-undang",
+        "example": "All incident reports were filed well ahead of the statutory deadline."
+      },
+      {
+        "word": "remediation log",
+        "pos": "noun phrase",
+        "ipa": "/rɪˌmiːdiˈeɪʃən lɒɡ/",
+        "meaningEn": "Timestamped record documenting how audit findings were resolved",
+        "glossId": "catatan penyelesaian temuan audit",
+        "example": "Examiners inspected our remediation log before closing the inquiry."
+      },
+      {
+        "word": "oversight",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərsaɪt/",
+        "meaningEn": "Structured supervisory review ensuring adherence to governance standards",
+        "glossId": "pengawasan tata kelola",
+        "example": "Board audit committees provide independent oversight over risk controls."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s369-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a formal compliance directive using the mandative subjunctive.",
+      "targetSentence": "It is imperative that every internal control undergo quarterly independent attestation.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "internal",
+        "control",
+        "undergo",
+        "quarterly",
+        "independent",
+        "attestation",
+        "undergoes",
+        "underwent"
+      ],
+      "hint": "Use the bare infinitive \"undergo\" after \"imperative that\".",
+      "explanation": "Mandative subjunctive uses uninflected \"undergo\" for statutory compliance policies."
+    },
+    {
+      "id": "s369-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted C1 statement citing dual regulatory readiness.",
+      "targetSentence": "Not only did we meet the statutory mandate, but oversight logs remain intact.",
+      "wordTiles": [
+        "not",
+        "only",
+        "did",
+        "we",
+        "meet",
+        "the",
+        "statutory",
+        "mandate",
+        "but",
+        "oversight",
+        "logs",
+        "remain",
+        "intact",
+        "met",
+        "remains"
+      ],
+      "hint": "Place \"did\" before \"we\" and keep \"meet\" in base form.",
+      "explanation": "Negative inversion highlights both mandate fulfillment and intact audit trails."
+    },
+    {
+      "id": "s369-ex03",
+      "type": "word_bank",
+      "prompt": "Construct an inverted conditional explaining audit-exception escalation.",
+      "targetSentence": "Were an access control to fail, compliance would notify regulators immediately.",
+      "wordTiles": [
+        "were",
+        "an",
+        "access",
+        "control",
+        "to",
+        "fail",
+        "compliance",
+        "would",
+        "notify",
+        "regulators",
+        "immediately",
+        "was",
+        "notified"
+      ],
+      "hint": "Open with \"Were an access control to fail\".",
+      "explanation": "Inverted second conditional demonstrates proactive regulatory escalation."
+    },
+    {
+      "id": "s369-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the auditor briefing line: \"___ do regulatory examiners accept verbal assurances without timestamped evidence artifacts.\"",
+      "targetSentence": "Seldom do regulatory examiners accept verbal assurances without timestamped evidence artifacts.",
+      "options": [
+        "Often",
+        "Always",
+        "Seldom",
+        "Usually"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "Fronting \"Seldom\" triggers auxiliary-subject inversion (\"Seldom do...\")."
+    },
+    {
+      "id": "s369-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional sign-off: \"___ that our remediation log clears final review, formal attestation will issue on Friday.\"",
+      "targetSentence": "Provided that our remediation log clears final review, formal attestation will issue on Friday.",
+      "options": [
+        "Unless",
+        "Despite",
+        "Whereas",
+        "Provided"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" specifies the exact condition unlocking external attestation."
+    },
+    {
+      "id": "s369-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is essential that our governance charter defines clear escalation duties for every officer.",
+      "targetSentence": "It is essential that our governance charter define clear escalation duties for every officer.",
+      "options": [
+        "It is essential that our governance charter define clear escalation duties for every officer.",
+        "It is essential for our governance charter defines clear escalation duties for every officer.",
+        "It is essential that our governance charter defining clear escalation duties for every officer.",
+        "It is essential that our governance charter defined clear escalation duties for every officer."
+      ],
+      "correctOption": "It is essential that our governance charter define clear escalation duties for every officer.",
+      "explanation": "Mandative subjunctive uses bare infinitive \"define\" after \"essential that\"."
+    },
+    {
+      "id": "s369-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact regulatory briefing sentence.",
+      "targetSentence": "Had we omitted vendor sub-processors from the ledger, our attestation would have been qualified.",
+      "hint": "Notice the inverted third conditional \"Had we omitted\".",
+      "explanation": "Demonstrates precision regarding how audit scope impacts clean attestation."
+    },
+    {
+      "id": "s369-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this formal compliance assurance with measured authority.",
+      "targetSentence": "Rarely does an external audit conclude without findings unless internal controls run continuously.",
+      "phoneticTip": "Stress \"Rarely\", \"findings\", and \"continuously\" with crisp articulation.",
+      "explanation": "Negative inversion underlines continuous control monitoring."
+    },
+    {
+      "id": "s369-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi tim pengawasan untuk memverifikasi seluruh bukti pengendalian sebelum pemeriksaan regulator dimulai.",
+      "prompt": "Translate into formal compliance English: \"Sangat penting bagi tim pengawasan untuk memverifikasi seluruh bukti pengendalian sebelum pemeriksaan regulator dimulai.\"",
+      "targetSentence": "It is imperative that the oversight team verify all control evidence before regulatory inspection begins.",
+      "options": [
+        "It is optional whether the oversight team checks control evidence once regulators depart.",
+        "It is imperative that the oversight team hides all control evidence after regulatory inspection ends.",
+        "It is imperative that the oversight team verify all control evidence before regulatory inspection begins.",
+        "The oversight team rarely verified control evidence while regulators completed their inspection."
+      ],
+      "correctOption": "It is imperative that the oversight team verify all control evidence before regulatory inspection begins.",
+      "explanation": "Uses formal mandative subjunctive \"imperative that the oversight team verify\"."
+    },
+    {
+      "id": "s369-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Independent auditors confirmed that every statutory control operated effectively across all four quarters.\"",
+      "targetSentence": "Auditor independen mengonfirmasi bahwa seluruh pengendalian yang diwajibkan undang-undang berjalan efektif sepanjang empat kuartal.",
+      "options": [
+        "Auditor internal menunda evaluasi pengendalian hingga empat kuartal berikutnya tanpa catatan resmi.",
+        "Auditor independen mengonfirmasi bahwa seluruh pengendalian yang diwajibkan undang-undang berjalan efektif sepanjang empat kuartal.",
+        "Seluruh pengendalian kepatuhan gagal memenuhi standar undang-undang pada kuartal pertama saja.",
+        "Regulator mencabut izin operasional karena tidak ditemukan bukti pengendalian sepanjang tahun."
+      ],
+      "correctOption": "Auditor independen mengonfirmasi bahwa seluruh pengendalian yang diwajibkan undang-undang berjalan efektif sepanjang empat kuartal.",
+      "explanation": "Menerjemahkan \"statutory control\" secara presisi dalam bahasa hukum dan kepatuhan Indonesia."
+    },
+    {
+      "id": "s369-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each regulatory-briefing term with its Indonesian gloss.",
+      "targetSentence": "Matched four regulatory-compliance terms.",
+      "pairs": [
+        {
+          "left": "mandate",
+          "right": "mandat kepatuhan resmi"
+        },
+        {
+          "left": "attestation",
+          "right": "pengesahan audit independen"
+        },
+        {
+          "left": "controls",
+          "right": "pengendalian internal"
+        },
+        {
+          "left": "oversight",
+          "right": "pengawasan tata kelola"
+        }
+      ],
+      "explanation": "Core compliance terminology for formal auditor briefings."
+    },
+    {
+      "id": "s369-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this compliance audit walkthrough between Examiner and Chief Risk Officer.",
+      "targetSentence": "Examiner: Can you cite the exact evidence showing dual approval on treasury transfers? CRO: Certainly—Exhibit Four in our attestation binder logs every cryptographic signature and timestamp. Examiner: Those records satisfy our statutory sampling requirement for this quarter.",
+      "dialogueLines": [
+        {
+          "speaker": "Examiner",
+          "text": "Those records satisfy our statutory sampling requirement for this quarter."
+        },
+        {
+          "speaker": "Examiner",
+          "text": "Can you cite the exact evidence showing dual approval on treasury transfers?"
+        },
+        {
+          "speaker": "CRO",
+          "text": "Certainly—Exhibit Four in our attestation binder logs every cryptographic signature and timestamp."
+        }
+      ],
+      "correctOrder": [
+        "Examiner: Can you cite the exact evidence showing dual approval on treasury transfers?",
+        "CRO: Certainly—Exhibit Four in our attestation binder logs every cryptographic signature and timestamp.",
+        "Examiner: Those records satisfy our statutory sampling requirement for this quarter."
+      ],
+      "explanation": "Evidence request -> exact exhibit citation -> regulatory sign-off."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s369-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 367,
+      "prompt": "[Review from Stage 367] Complete the press-verification clause: \"___ that independent verification completes today, we will publish the audit on the record.\"",
+      "targetSentence": "Provided that independent verification completes today, we will publish the audit on the record.",
+      "options": [
+        "Despite",
+        "Provided",
+        "Unless",
+        "Although"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews Stage 367 conditional commitment \"Provided that\"."
+    },
+    {
+      "id": "s369-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 366,
+      "prompt": "[Review from Stage 366] Choose the sentence that fixes the C1 inversion structure.",
+      "flawedSentence": "Not only our team isolated the affected gateway, but we also issued automated credits.",
+      "targetSentence": "Not only did our team isolate the affected gateway, but we also issued automated credits.",
+      "options": [
+        "Not only our team did isolate the affected gateway, but we also issued automated credits.",
+        "Not only had our team isolate the affected gateway, but we also issued automated credits.",
+        "Not only isolated our team the affected gateway, but we also issued automated credits.",
+        "Not only did our team isolate the affected gateway, but we also issued automated credits."
+      ],
+      "correctOption": "Not only did our team isolate the affected gateway, but we also issued automated credits.",
+      "explanation": "Reviews Stage 366 past-simple negative inversion (\"Not only did + subject + base verb\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

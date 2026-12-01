@@ -1,0 +1,320 @@
+{
+  "stageId": 307,
+  "stageNumber": 307,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Giving Written & Spoken Praise Meaningfully",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Specific impact framing",
+  "vocabTheme": "Shoutout, ownership, craft, execution",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Specific impact framing",
+    "grammarSummary": "Replace generic compliments like \"great job\" with specific recognition that names the exact behavior, explains its team or customer impact, and uses cleft emphasis or past modals to make praise feel genuinely earned.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What stood out most was how calmly you walked the client through the fallback plan.",
+      "It must have taken hours of careful craft to simplify that onboarding flow so cleanly.",
+      "Despite joining the incident bridge late, your root-cause query saved us two hours of guesswork."
+    ],
+    "indonesianNote": "Pujian kerja yang paling bermakna selalu spesifik: sebutkan tindakan nyata rekan kerja, dampak positifnya bagi tim atau pelanggan, lalu sampaikan secara terbuka. Gunakan \"What stood out most was...\" atau \"It must have taken...\" agar terdengar tulus.",
+    "vocab": [
+      {
+        "word": "shoutout",
+        "pos": "noun",
+        "ipa": "/ˈʃaʊtaʊt/",
+        "meaningEn": "Public expression of gratitude or recognition for a teammate's work",
+        "glossId": "apresiasi terbuka",
+        "example": "Give a quick shoutout in the team channel when someone unblocks a launch."
+      },
+      {
+        "word": "craft",
+        "pos": "noun",
+        "ipa": "/kræft/",
+        "meaningEn": "High level of care, skill, and polish shown in one's work",
+        "glossId": "ketelitian kualitas karya",
+        "example": "The micro-interactions in that dashboard reflect remarkable design craft."
+      },
+      {
+        "word": "execution",
+        "pos": "noun",
+        "ipa": "/ˌɛksɪˈkjuːʃən/",
+        "meaningEn": "Disciplined, reliable delivery of a plan from start to finish",
+        "glossId": "eksekusi yang solid",
+        "example": "Flawless cross-team execution turned a risky migration into a quiet launch."
+      },
+      {
+        "word": "unblock",
+        "pos": "verb",
+        "ipa": "/ʌnˈblɑːk/",
+        "meaningEn": "Remove an obstacle so another person or team can move forward",
+        "glossId": "membuka hambatan tim",
+        "example": "Thank you for jumping on a five-minute call to unblock our mobile build."
+      },
+      {
+        "word": "stewardship",
+        "pos": "noun",
+        "ipa": "/ˈstuːərdʃɪp/",
+        "meaningEn": "Responsible long-term care for a shared codebase or product area",
+        "glossId": "tanggung jawab pemeliharaan",
+        "example": "Her quiet stewardship kept our test suite fast and dependable all year."
+      },
+      {
+        "word": "kudos",
+        "pos": "noun",
+        "ipa": "/ˈkuːdoʊz/",
+        "meaningEn": "Warm praise and respect for an impressive achievement",
+        "glossId": "pujian dan penghargaan",
+        "example": "Huge kudos to the support leads for keeping response times under ten minutes."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s307-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to praise a teammate's specific behavior.",
+      "targetSentence": "What impressed most was your calm stewardship during the billing cutover.",
+      "wordTiles": [
+        "what",
+        "impressed",
+        "most",
+        "was",
+        "your",
+        "calm",
+        "stewardship",
+        "during",
+        "the",
+        "billing",
+        "cutover",
+        "which",
+        "impressing"
+      ],
+      "hint": "Start with \"What impressed most was...\".",
+      "explanation": "Naming the exact quality (\"calm stewardship\") and moment makes recognition memorable."
+    },
+    {
+      "id": "s307-ex02",
+      "type": "word_bank",
+      "prompt": "Build an empathetic praise sentence acknowledging hidden effort.",
+      "targetSentence": "That clean API refactor must have taken tremendous patience and craft.",
+      "wordTiles": [
+        "that",
+        "clean",
+        "api",
+        "refactor",
+        "must",
+        "have",
+        "taken",
+        "tremendous",
+        "patience",
+        "and",
+        "craft",
+        "should",
+        "taking"
+      ],
+      "hint": "Use \"must have taken\" to recognize behind-the-scenes work.",
+      "explanation": "Acknowledging invisible effort shows attentive leadership."
+    },
+    {
+      "id": "s307-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to highlight exceptional execution under pressure.",
+      "targetSentence": "Despite inheriting a tight timeline, your squad delivered spotless launch execution.",
+      "wordTiles": [
+        "despite",
+        "inheriting",
+        "a",
+        "tight",
+        "timeline",
+        "your",
+        "squad",
+        "delivered",
+        "spotless",
+        "launch",
+        "execution",
+        "although",
+        "inherited"
+      ],
+      "hint": "Open with \"Despite inheriting...\".",
+      "explanation": "Naming the difficulty overcome amplifies the sincerity of your praise."
+    },
+    {
+      "id": "s307-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the suggestion to amplify a teammate's visibility: \"We ___ highlight Rina's onboarding redesign at Friday's all-hands.\"",
+      "targetSentence": "We might want to highlight Rina's onboarding redesign at Friday's all-hands.",
+      "options": [
+        "must wanting to",
+        "would wanted",
+        "might want to",
+        "might to"
+      ],
+      "correctOption": "might want to",
+      "explanation": "Proposing public recognition elevates a peer's impact across the organization."
+    },
+    {
+      "id": "s307-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the heartfelt conditional praise: \"Had you not stepped in to unblock QA, we ___ missed our partner demo.\"",
+      "targetSentence": "Had you not stepped in to unblock QA, we would have missed our partner demo.",
+      "options": [
+        "will have",
+        "would have",
+        "would had",
+        "have would"
+      ],
+      "correctOption": "would have",
+      "explanation": "Showing what would have gone wrong without their help proves concrete impact."
+    },
+    {
+      "id": "s307-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that replaces vague praise with specific impact framing.",
+      "flawedSentence": "Good job on the meeting today, you are always really nice to work with.",
+      "targetSentence": "Your clear trade-off table during today's review helped engineering and legal align in fifteen minutes.",
+      "options": [
+        "Thanks for being helpful in meetings whenever people talk.",
+        "You did a fine presentation today, very nice slides overall.",
+        "Good job on everything this week, keep doing nice things.",
+        "Your clear trade-off table during today's review helped engineering and legal align in fifteen minutes."
+      ],
+      "correctOption": "Your clear trade-off table during today's review helped engineering and legal align in fifteen minutes.",
+      "explanation": "Specific praise ties an observable action (\"clear trade-off table\") to a concrete outcome (\"align in fifteen minutes\")."
+    },
+    {
+      "id": "s307-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact peer-recognition sentence.",
+      "targetSentence": "In spite of juggling three urgent tickets, you still found time to mentor our newest intern.",
+      "hint": "Listen for \"In spite of juggling\" and \"mentor\".",
+      "explanation": "Recognizing quiet mentorship encourages healthy team culture."
+    },
+    {
+      "id": "s307-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this warm all-hands shoutout aloud with genuine energy.",
+      "targetSentence": "What counts most on this team is quiet ownership, and huge kudos to Maya for unblocking our release.",
+      "phoneticTip": "Stress \"quiet ownership\", \"huge kudos\", and \"unblocking\" warmly.",
+      "explanation": "Tying recognition to team values reinforces what great work looks like."
+    },
+    {
+      "id": "s307-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Apresiasi besar untuk tim desain karena ketelitian karya mereka langsung menurunkan kebingungan pengguna baru.",
+      "prompt": "Translate into English: \"Apresiasi besar untuk tim desain karena ketelitian karya mereka langsung menurunkan kebingungan pengguna baru.\"",
+      "targetSentence": "Huge kudos to the design team because their craft directly reduced confusion for new users.",
+      "options": [
+        "Huge kudos to the design team because their craft directly reduced confusion for new users.",
+        "Thank you to the design team for attending all weekly meetings on time.",
+        "Design craft matters less than shipping new buttons every single afternoon.",
+        "The design team should rework the onboarding flow because new users are still confused."
+      ],
+      "correctOption": "Huge kudos to the design team because their craft directly reduced confusion for new users.",
+      "explanation": "\"Apresiasi besar\" = \"Huge kudos\", dan \"ketelitian karya\" = \"craft\"."
+    },
+    {
+      "id": "s307-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"You could have easily left that edge case for next sprint, yet you fixed it before launch.\"",
+      "targetSentence": "Anda sebenarnya bisa saja menunda kasus khusus itu ke sprint berikutnya, tetapi Anda memilih memperbaikinya sebelum peluncuran.",
+      "options": [
+        "Anda sebenarnya bisa saja menunda kasus khusus itu ke sprint berikutnya, tetapi Anda memilih memperbaikinya sebelum peluncuran.",
+        "Tim memutuskan tidak perlu memeriksa kasus khusus sebelum peluncuran produk.",
+        "Kasus khusus itu seharusnya memang ditunda sampai sprint berikutnya selesai.",
+        "Anda lupa memperbaiki kasus khusus itu sehingga peluncuran terpaksa mundur."
+      ],
+      "correctOption": "Anda sebenarnya bisa saja menunda kasus khusus itu ke sprint berikutnya, tetapi Anda memilih memperbaikinya sebelum peluncuran.",
+      "explanation": "\"Could have easily left\" diterjemahkan secara alami menjadi \"sebenarnya bisa saja menunda\"."
+    },
+    {
+      "id": "s307-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each recognition term with its Indonesian meaning.",
+      "targetSentence": "Matched four workplace praise terms.",
+      "pairs": [
+        {
+          "left": "shoutout",
+          "right": "apresiasi terbuka"
+        },
+        {
+          "left": "craft",
+          "right": "ketelitian kualitas karya"
+        },
+        {
+          "left": "unblock",
+          "right": "membuka hambatan tim"
+        },
+        {
+          "left": "stewardship",
+          "right": "tanggung jawab pemeliharaan"
+        }
+      ],
+      "explanation": "Rich vocabulary for giving concrete, memorable praise."
+    },
+    {
+      "id": "s307-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this post-launch recognition exchange into natural order.",
+      "targetSentence": "Lead: Before we close retro, I want to give a quick shoutout to Arif for his deployment checklist. Arif: Thanks a lot—I just wanted to make sure the regional handoff felt predictable. Lead: It worked—without that craft, our APAC cutover could have dragged past midnight.",
+      "dialogueLines": [
+        {
+          "speaker": "Lead",
+          "text": "It worked—without that craft, our APAC cutover could have dragged past midnight."
+        },
+        {
+          "speaker": "Lead",
+          "text": "Before we close retro, I want to give a quick shoutout to Arif for his deployment checklist."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Thanks a lot—I just wanted to make sure the regional handoff felt predictable."
+        }
+      ],
+      "correctOrder": [
+        "Lead: Before we close retro, I want to give a quick shoutout to Arif for his deployment checklist.",
+        "Arif: Thanks a lot—I just wanted to make sure the regional handoff felt predictable.",
+        "Lead: It worked—without that craft, our APAC cutover could have dragged past midnight."
+      ],
+      "explanation": "Name the specific contribution -> allow a brief gracious reply -> reinforce the concrete team impact."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s307-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 306,
+      "prompt": "[Review from Stage 306] Choose the right AI compliance term: \"Regulators expect an immutable ___ for every production model update.\"",
+      "targetSentence": "Regulators expect an immutable audit trail for every production model update.",
+      "options": [
+        "sign-on bonus",
+        "punchline",
+        "career ladder",
+        "audit trail"
+      ],
+      "correctOption": "audit trail",
+      "explanation": "Reviews Stage 306 AI governance vocabulary."
+    },
+    {
+      "id": "s307-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 302,
+      "prompt": "[Review from Stage 302] Complete the leadership verb: \"Good leads ___ owners to negotiate directly with external vendors.\"",
+      "targetSentence": "Good leads empower owners to negotiate directly with external vendors.",
+      "options": [
+        "desert",
+        "empower",
+        "escalate",
+        "archive"
+      ],
+      "correctOption": "empower",
+      "explanation": "Reviews Stage 302 delegation and ownership vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

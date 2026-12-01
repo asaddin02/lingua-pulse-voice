@@ -1,0 +1,190 @@
+{
+  "stageId": 430,
+  "stageNumber": 430,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Live Banter & Idiom Fluency Roundtable",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Rapid idiomatic response & humor",
+  "vocabTheme": "Culture, work, travel, life",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Rapid idiomatic response & humor",
+    "grammarSummary": "In a lively international roundtable, quick banter thrives on playful callbacks, light self-deprecation, and crisp concessions. Match the table's tempo—never explain your own joke, and let one well-timed idiom carry the laugh.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, my attempt at packing light for Tokyo lasted roughly twelve minutes.",
+      "Be that as it may, jet lag is hardly a valid excuse for ordering three desserts.",
+      "I'm not entirely convinced remote work cured morning commutes—now I just get stuck in kitchen traffic."
+    ],
+    "indonesianNote": "Dalam obrolan santai berkecepatan tinggi (banter) di meja diskusi internasional, humor C2 muncul dari respons tangkas, sindiran halus terhadap diri sendiri, dan idiom ringkas yang langsung menyambung konteks lawan bicara.",
+    "vocab": [
+      {
+        "word": "banter",
+        "pos": "noun",
+        "ipa": "/ˈbæntər/",
+        "meaningEn": "Playful, witty back-and-forth teasing among friendly peers",
+        "glossId": "candaan saling sahut yang cerdas",
+        "example": "Warm banter before the panel helped every speaker relax on stage."
+      },
+      {
+        "word": "repartee",
+        "pos": "noun",
+        "ipa": "/ˌrɛpɑːrˈtiː/",
+        "meaningEn": "Quick, clever, and amusing verbal replies in conversation",
+        "glossId": "balasan cepat nan jenaka",
+        "example": "Their effortless repartee turned a dry Q&A into the highlight of the summit."
+      },
+      {
+        "word": "deadpan",
+        "pos": "adjective",
+        "ipa": "/ˈdɛdpæn/",
+        "meaningEn": "Delivered with a completely straight face to heighten dry humor",
+        "glossId": "datar tanpa ekspresi demi efek lucu",
+        "example": "His deadpan remark about airline peanuts had the whole table laughing."
+      },
+      {
+        "word": "callback",
+        "pos": "noun",
+        "ipa": "/ˈkɔːlbæk/",
+        "meaningEn": "A witty reference back to an earlier joke or comment in the chat",
+        "glossId": "rujukan balik ke lelucon sebelumnya",
+        "example": "A sharp callback to her opening story closed the roundtable brilliantly."
+      },
+      {
+        "word": "riff",
+        "pos": "verb",
+        "ipa": "/rɪf/",
+        "meaningEn": "To improvise playfully off someone else's remark or theme",
+        "glossId": "mengembangkan candaan secara spontan",
+        "example": "Good podcast hosts riff off each other without talking over their guest."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s430-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are joining a lively international roundtable in Melbourne over coffee, trading stories about work-travel disasters.",
+      "npcLine": "Be honest—have any of you actually succeeded at traveling for two weeks with just a carry-on?",
+      "prompt": "Jump into the banter with quick, self-deprecating C2 wit.",
+      "targetSentence": "Suffice it to say, my minimalist packing plan usually unravels the moment I remember shoes exist.",
+      "options": [
+        "Minimalist carry-on packing rarely works in practice, since business travelers inevitably end up buying essentials abroad.",
+        "I generally check a full-sized suitcase on two-week trips because packing adequate formal attire matters for client meetings.",
+        "Suffice it to say, my minimalist packing plan usually unravels the moment I remember shoes exist.",
+        "I actually follow a structured three-tier packing matrix that optimizes garment rotation across multi-city business travel."
+      ],
+      "correctOption": "Suffice it to say, my minimalist packing plan usually unravels the moment I remember shoes exist.",
+      "explanation": "Sets a playful, witty tone immediately with \"Suffice it to say\" and relatable self-deprecation."
+    },
+    {
+      "id": "s430-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another guest from London jokes that hotel Wi-Fi is the true test of human character.",
+      "npcLine": "Nothing reveals your real personality faster than hotel Wi-Fi dropping two minutes before a client pitch.",
+      "prompt": "Riff on their joke with dry understatement.",
+      "targetSentence": "Be that as it may, sprinting to the lobby in slippers for one bar of signal is hardly glamorous.",
+      "options": [
+        "I tend to book properties with dedicated business lounges and carry a dual-SIM hotspot, so dropped calls rarely happen to me.",
+        "Be that as it may, sprinting to the lobby in slippers for one bar of signal is hardly glamorous.",
+        "Whenever hotel bandwidth drops before a client call, the most effective move is requesting a wired ethernet line from management.",
+        "Hotel broadband infrastructure across major business districts really needs substantial capital investment from hospitality chains."
+      ],
+      "correctOption": "Be that as it may, sprinting to the lobby in slippers for one bar of signal is hardly glamorous.",
+      "explanation": "Builds directly on the speaker's premise with vivid imagery and dry \"hardly glamorous\"."
+    },
+    {
+      "id": "s430-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The moderator pivots to remote work culture and asks whether everyone actually takes proper lunch breaks.",
+      "npcLine": "Tell the truth—working from home was supposed to give us calm Mediterranean lunches, right?",
+      "prompt": "Reply with wry skepticism that matches the roundtable's rhythm.",
+      "targetSentence": "I'm not entirely convinced eating cold noodles over a muted Zoom call counts as Mediterranean.",
+      "options": [
+        "I'm not entirely convinced eating cold noodles over a muted Zoom call counts as Mediterranean.",
+        "Traditional Mediterranean lunches typically emphasize fresh seasonal produce, olive oil, and unhurried midday conversation.",
+        "Remote professionals really ought to block a protected sixty-minute lunch slot on their calendar to preserve daily focus.",
+        "Working from home has genuinely improved my midday routine, giving me plenty of unhurried time to cook a proper lunch."
+      ],
+      "correctOption": "I'm not entirely convinced eating cold noodles over a muted Zoom call counts as Mediterranean.",
+      "explanation": "Uses classic litotes (\"not entirely convinced\") for sharp comic contrast."
+    },
+    {
+      "id": "s430-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A designer from Toronto claims she has finally quit checking work chat after 7 p.m.",
+      "npcLine": "I've officially achieved digital enlightenment—zero work messages after seven o'clock!",
+      "prompt": "Tease her warmly with an inverted concession.",
+      "targetSentence": "Try as you might to project Zen serenity, I definitely saw you react to a thread at midnight.",
+      "options": [
+        "Checking work channels late at night is well documented to impair sleep quality and diminish next-day cognitive performance.",
+        "That is genuinely admirable discipline—protecting evening boundaries is one of the hardest habits for remote leaders to keep.",
+        "I have to challenge that claim directly, because I clearly saw your emoji reaction on the design channel around midnight.",
+        "Try as you might to project Zen serenity, I definitely saw you react to a thread at midnight."
+      ],
+      "correctOption": "Try as you might to project Zen serenity, I definitely saw you react to a thread at midnight.",
+      "explanation": "Playful teasing via \"Try as you might\" keeps the banter affectionate rather than sharp."
+    },
+    {
+      "id": "s430-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host wraps up the roundtable and asks what keeps everyone energized despite crazy travel schedules.",
+      "npcLine": "All jokes aside, what actually makes these whirlwind cross-continental trips worth the jet lag?",
+      "prompt": "Land a warm, eloquent callback that ties the whole table together.",
+      "targetSentence": "Notwithstanding terrible airport coffee and rogue Wi-Fi, nothing beats real repartee around an actual table.",
+      "options": [
+        "Notwithstanding terrible airport coffee and rogue Wi-Fi, nothing beats real repartee around an actual table.",
+        "Terminal hospitality has declined noticeably in recent years, making long-haul layovers far less pleasant than they used to be.",
+        "To be candid, with modern video conferencing, we probably could have covered most of this roundtable agenda asynchronously.",
+        "For me, the main upside of cross-continental itineraries is maintaining top-tier airline status and quiet lounge access."
+      ],
+      "correctOption": "Notwithstanding terrible airport coffee and rogue Wi-Fi, nothing beats real repartee around an actual table.",
+      "explanation": "Uses a clean callback to the earlier Wi-Fi joke while pivoting to genuine warmth."
+    },
+    {
+      "id": "s430-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this witty toast with relaxed timing and a warm smile in your voice.",
+      "targetSentence": "Here is to good company, sharp banter, and luggage that actually pans out on the carousel.",
+      "phoneticTip": "Pause half a beat before \"luggage\" so the playful final twist lands cleanly.",
+      "explanation": "Combines parallel cadence with a light callback to travel mishaps."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s430-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 429,
+      "prompt": "[Review from Stage 429] Choose the right adjective: \"Reading a dinner toast from index cards sounded painfully ___.\"",
+      "targetSentence": "Reading a dinner toast from index cards sounded painfully stilted.",
+      "options": [
+        "consultative",
+        "stilted",
+        "deadpan",
+        "colloquial"
+      ],
+      "correctOption": "stilted",
+      "explanation": "Reviews \"stilted\" for overly stiff speech from Stage 429."
+    },
+    {
+      "id": "s430-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 421,
+      "prompt": "[Review from Stage 421] Complete the idiom: \"Running a live show with zero rehearsal was a real ___ by fire.\"",
+      "targetSentence": "Running a live show with zero rehearsal was a real baptism by fire.",
+      "options": [
+        "bullet",
+        "ballpark",
+        "baptism",
+        "lining"
+      ],
+      "correctOption": "baptism",
+      "explanation": "Reviews \"baptism by fire\" from Stage 421."
+    }
+  ],
+  "contentStatus": "authored"
+}

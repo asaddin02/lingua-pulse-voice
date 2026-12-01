@@ -1,0 +1,191 @@
+{
+  "stageId": 190,
+  "stageNumber": 190,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Adding Extra Detail Seamlessly",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Non-defining relative clauses (, which...)",
+  "vocabTheme": "Landmarks, books, mentors",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Non-defining relative clauses (, which...)",
+    "grammarSummary": "Use commas around non-defining relative clauses (, who... / , which... / , where...) to add bonus background detail about a landmark, book, or mentor without changing who or what you mean. Never use \"that\" after a comma.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "I would visit Kota Tua, which has restored colonial architecture.",
+      "My mentor, who used to lead a design studio, gave me this book.",
+      "If you read that memoir, which won two awards, you would enjoy its humor."
+    ],
+    "indonesianNote": "Klausa relatif non-pembatas diapit tanda koma untuk memberi informasi tambahan yang bersifat pelengkap. Ingat: jangan pernah memakai \"that\" setelah koma—selalu gunakan \"which\" untuk benda dan \"who\" untuk orang.",
+    "vocab": [
+      {
+        "word": "landmark",
+        "pos": "noun",
+        "ipa": "/ˈlændmɑːrk/",
+        "meaningEn": "A famous building or place easily recognized in a city",
+        "glossId": "tengara kota",
+        "example": "We walked past the old clock tower, which is a beloved landmark."
+      },
+      {
+        "word": "memoir",
+        "pos": "noun",
+        "ipa": "/ˈmɛmwɑːr/",
+        "meaningEn": "A book written about someone's own life experiences",
+        "glossId": "memoar",
+        "example": "Her memoir, which I finished last night, was deeply inspiring."
+      },
+      {
+        "word": "mentor",
+        "pos": "noun",
+        "ipa": "/ˈmɛntɔːr/",
+        "meaningEn": "An experienced person who guides and advises you",
+        "glossId": "mentor",
+        "example": "My former mentor, who lives in Singapore, still reviews my drafts."
+      },
+      {
+        "word": "heritage",
+        "pos": "noun",
+        "ipa": "/ˈhɛrɪtɪdʒ/",
+        "meaningEn": "Traditions, buildings, and history passed down over generations",
+        "glossId": "warisan budaya",
+        "example": "The museum protects local heritage, which attracts many students."
+      },
+      {
+        "word": "insightful",
+        "pos": "adjective",
+        "ipa": "/ɪnˈsaɪtfəl/",
+        "meaningEn": "Showing a clear and deep understanding of a topic",
+        "glossId": "penuh wawasan",
+        "example": "His talk was insightful, which sparked a lively discussion."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s190-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are hosting a visiting colleague at a bookshop cafe in Jakarta. They ask about a famous spot to visit tomorrow.",
+      "npcLine": "I have one free afternoon tomorrow. Which landmark should I see first?",
+      "prompt": "Recommend a landmark and add a bonus detail with a non-defining clause.",
+      "targetSentence": "I would start at the National Museum, which sits right beside Merdeka Square.",
+      "options": [
+        "I would start at the National Museum, where sits right beside Merdeka Square.",
+        "I would start at the National Museum, that sits right beside Merdeka Square.",
+        "I would start at the National Museum, who sits right beside Merdeka Square.",
+        "I would start at the National Museum, which sits right beside Merdeka Square."
+      ],
+      "correctOption": "I would start at the National Museum, which sits right beside Merdeka Square.",
+      "explanation": "After a comma, use \"which\" (never \"that\") for places or things as the subject."
+    },
+    {
+      "id": "s190-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your colleague notices a paperback on the table and asks how you heard about it.",
+      "npcLine": "That memoir looks intriguing. Who recommended it to you?",
+      "prompt": "Credit your mentor and include an extra detail about their background.",
+      "targetSentence": "My first mentor, who used to edit travel essays, lent it to me.",
+      "options": [
+        "My first mentor, that used to edit travel essays, lent it to me.",
+        "My first mentor, which used to edit travel essays, lent it to me.",
+        "My first mentor, whom used to edit travel essays, lent it to me.",
+        "My first mentor, who used to edit travel essays, lent it to me."
+      ],
+      "correctOption": "My first mentor, who used to edit travel essays, lent it to me.",
+      "explanation": "Use \", who...,\" to add non-defining information about a person."
+    },
+    {
+      "id": "s190-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "They ask whether the book is heavy to read on a flight.",
+      "npcLine": "Is it a dense read, or would it work well on a short flight?",
+      "prompt": "Reassure them while adding a comment about the short chapters.",
+      "targetSentence": "If you picked it up, you would breeze through it, which makes it ideal for flights.",
+      "options": [
+        "If you picked it up, you would breeze through it, where makes it ideal for flights.",
+        "If you picked it up, you would breeze through it, who makes it ideal for flights.",
+        "If you picked it up, you would breeze through it, which makes it ideal for flights.",
+        "If you picked it up, you would breeze through it, that makes it ideal for flights."
+      ],
+      "correctOption": "If you picked it up, you would breeze through it, which makes it ideal for flights.",
+      "explanation": "Use \", which\" to comment on the whole previous clause."
+    },
+    {
+      "id": "s190-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your colleague mentions wanting to explore historic architecture near the cafe.",
+      "npcLine": "Could you tell me where the heritage gallery is? I heard it closes early.",
+      "prompt": "Give the location and add an extra detail about its evening hours.",
+      "targetSentence": "It is on Braga Street, where several old bookstores stay open until nine.",
+      "options": [
+        "It is on Braga Street, who several old bookstores stay open until nine.",
+        "It is on Braga Street, where several old bookstores stay open until nine.",
+        "It is on Braga Street, that several old bookstores stay open until nine.",
+        "It is on Braga Street, which several old bookstores stay open until nine."
+      ],
+      "correctOption": "It is on Braga Street, where several old bookstores stay open until nine.",
+      "explanation": "Use \", where\" to add extra information about what happens at a location."
+    },
+    {
+      "id": "s190-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before leaving, they ask if your mentor gives public talks.",
+      "npcLine": "Would I ever get a chance to hear your mentor speak?",
+      "prompt": "Mention an upcoming community panel with an extra detail.",
+      "targetSentence": "If you stay until Friday, she is hosting a panel, which is open to guests.",
+      "options": [
+        "If you stay until Friday, she is hosting a panel, which is open to guests.",
+        "If you stay until Friday, she is hosting a panel, that is open to guests.",
+        "If you stay until Friday, she is hosting a panel, whose is open to guests.",
+        "If you stay until Friday, she is hosting a panel, who is open to guests."
+      ],
+      "correctOption": "If you stay until Friday, she is hosting a panel, which is open to guests.",
+      "explanation": "Non-defining \", which is open to guests\" smoothly adds helpful context."
+    },
+    {
+      "id": "s190-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your closing invitation aloud with warm, natural pauses around the comma.",
+      "targetSentence": "I would gladly walk you to the heritage library, which has an insightful photo exhibit.",
+      "phoneticTip": "Drop your pitch slightly before \"which\" and stress \"library\" and \"insightful\".",
+      "explanation": "Brief vocal pauses around non-defining clauses help listeners hear the extra detail clearly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s190-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 189,
+      "prompt": "[Review from Stage 189] Complete: \"That is the colleague ___ built our shared wiki.\"",
+      "targetSentence": "That is the colleague who built our shared wiki.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "what"
+      ],
+      "correctOption": "who",
+      "explanation": "Reviews defining relative clauses with \"who\" for people."
+    },
+    {
+      "id": "s190-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 160,
+      "prompt": "[Review from Stage 160] Choose the sentence with clear travel rebooking grammar.",
+      "flawedSentence": "My flight canceled, so I am take the evening train.",
+      "targetSentence": "My flight was canceled, so I am taking the evening train.",
+      "options": [
+        "My flight was cancel, so I am take the evening train.",
+        "My flight is canceled, so I taking the evening train.",
+        "My flight was canceled, so I am taking the evening train.",
+        "My flight were canceled, so I am taking the evening train."
+      ],
+      "correctOption": "My flight was canceled, so I am taking the evening train.",
+      "explanation": "Reviews Stage 160 passive past + present continuous for arrangements."
+    }
+  ],
+  "contentStatus": "authored"
+}

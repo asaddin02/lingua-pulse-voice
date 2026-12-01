@@ -1,0 +1,329 @@
+{
+  "stageId": 309,
+  "stageNumber": 309,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "High-Frequency Workplace Phrasal Verbs",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Roll out, ramp up, iron out, follow through",
+  "vocabTheme": "Launches, onboarding, execution",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Roll out, ramp up, iron out, follow through",
+    "grammarSummary": "Sound idiomatic in product launches and sprint execution by pairing high-frequency phrasal verbs (roll out, ramp up, iron out, follow through) with B2+ hedging, cleft emphasis, and concessive framing.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is ironing out edge cases in beta before we roll out globally.",
+      "We might want to ramp up support coverage two weeks ahead of our Q4 launch.",
+      "Despite facing early onboarding friction, the new engineer ramped up in record time."
+    ],
+    "indonesianNote": "Kata kerja frasa (phrasal verbs) seperti \"roll out\" (meluncurkan bertahap), \"ramp up\" (meningkatkan kapasitas/adaptasi), \"iron out\" (membereskan kendala kecil), dan \"follow through\" (menuntaskan komitmen) jauh lebih alami dalam diskusi kerja sehari-hari daripada kata Latin yang kaku.",
+    "vocab": [
+      {
+        "word": "roll out",
+        "pos": "verb",
+        "ipa": "/roʊl aʊt/",
+        "meaningEn": "Launch a new product, feature, or policy in planned stages",
+        "glossId": "meluncurkan bertahap",
+        "example": "We will roll out the new billing dashboard to ten percent of users first."
+      },
+      {
+        "word": "ramp up",
+        "pos": "verb",
+        "ipa": "/ræmp ʌp/",
+        "meaningEn": "Increase speed, volume, or familiarity steadily over time",
+        "glossId": "meningkatkan kecepatan adaptasi",
+        "example": "Clear architecture docs helped two new hires ramp up within three weeks."
+      },
+      {
+        "word": "iron out",
+        "pos": "verb",
+        "ipa": "/ˈaɪərn aʊt/",
+        "meaningEn": "Resolve remaining minor bugs, wrinkles, or disagreements smoothly",
+        "glossId": "membereskan kendala kecil",
+        "example": "Let's iron out the webhook retry rules before signing off on v2."
+      },
+      {
+        "word": "follow through",
+        "pos": "verb",
+        "ipa": "/ˈfɑːloʊ θruː/",
+        "meaningEn": "Complete a promised commitment reliably all the way to the end",
+        "glossId": "menuntaskan komitmen",
+        "example": "Stakeholders trust leads who consistently follow through on small promises."
+      },
+      {
+        "word": "phase out",
+        "pos": "verb",
+        "ipa": "/feɪz aʊt/",
+        "meaningEn": "Gradually retire an older tool or workflow over time",
+        "glossId": "menghentikan secara bertahap",
+        "example": "We plan to phase out legacy CSV imports by the end of June."
+      },
+      {
+        "word": "scale back",
+        "pos": "verb",
+        "ipa": "/skeɪl bæk/",
+        "meaningEn": "Reduce the size or scope of a plan to protect quality",
+        "glossId": "memangkas cakupan rencana",
+        "example": "We scaled back phase one so core reliability never slipped."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s309-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to prioritize pre-launch quality using a phrasal verb.",
+      "targetSentence": "What matters most is ironing out payment edge cases before we roll out globally.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "ironing",
+        "out",
+        "payment",
+        "edge",
+        "cases",
+        "before",
+        "we",
+        "roll",
+        "out",
+        "globally",
+        "which",
+        "ironed"
+      ],
+      "hint": "Combine \"What matters most is\" with \"ironing out\" and \"roll out\".",
+      "explanation": "Pairs two essential launch phrasal verbs inside natural cleft emphasis."
+    },
+    {
+      "id": "s309-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged suggestion to protect an ambitious deadline.",
+      "targetSentence": "We might want to scale back secondary analytics so engineering can follow through cleanly.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "scale",
+        "back",
+        "secondary",
+        "analytics",
+        "so",
+        "engineering",
+        "can",
+        "follow",
+        "through",
+        "cleanly",
+        "must",
+        "scaling"
+      ],
+      "hint": "Start with \"We might want to scale back...\".",
+      "explanation": "\"Scale back\" and \"follow through\" frame scope reduction as disciplined execution."
+    },
+    {
+      "id": "s309-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to highlight fast onboarding progress.",
+      "targetSentence": "Despite joining mid-quarter, our new designer ramped up on the codebase remarkably fast.",
+      "wordTiles": [
+        "despite",
+        "joining",
+        "mid",
+        "quarter",
+        "our",
+        "new",
+        "designer",
+        "ramped",
+        "up",
+        "on",
+        "the",
+        "codebase",
+        "remarkably",
+        "fast",
+        "although",
+        "ramping"
+      ],
+      "hint": "Open with \"Despite joining...\" and use \"ramped up\".",
+      "explanation": "\"Ramp up\" is the standard workplace phrase for getting up to speed in a new role."
+    },
+    {
+      "id": "s309-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the retrospective deduction: \"The ops team ___ underestimated how fast support volume would ramp up after launch.\"",
+      "targetSentence": "The ops team must have underestimated how fast support volume would ramp up after launch.",
+      "options": [
+        "might had",
+        "should to",
+        "must have",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have underestimated\" diagnoses a capacity surprise without blame."
+    },
+    {
+      "id": "s309-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the clean preference for legacy cleanup: \"I'd ___ phased out the v1 importer before enabling self-serve migrations.\"",
+      "targetSentence": "I'd rather you phased out the v1 importer before enabling self-serve migrations.",
+      "options": [
+        "prefer you",
+        "rather to",
+        "rather that",
+        "rather you"
+      ],
+      "correctOption": "rather you",
+      "explanation": "\"I'd rather you + past simple\" expresses a clear sequencing preference tactfully."
+    },
+    {
+      "id": "s309-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that uses the separable phrasal verb pronoun order correctly.",
+      "flawedSentence": "Once we find the sync bug, we will iron out it before releasing to enterprise.",
+      "targetSentence": "Once we find the sync bug, we will iron it out before releasing to enterprise.",
+      "options": [
+        "Once we find the sync bug, we will iron it out before releasing to enterprise.",
+        "Once we find the sync bug, we will iron out it before releasing to enterprise.",
+        "Once we find the sync bug, we will it iron out before releasing to enterprise.",
+        "Once we find the sync bug, we will ironing it out before releasing to enterprise."
+      ],
+      "correctOption": "Once we find the sync bug, we will iron it out before releasing to enterprise.",
+      "explanation": "With separable phrasal verbs like \"iron out\", object pronouns (\"it\", \"them\") MUST go between the verb and particle."
+    },
+    {
+      "id": "s309-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact launch-lesson sentence.",
+      "targetSentence": "Had we rolled out the pricing change gradually, we would have ironed out billing confusion early.",
+      "hint": "Listen for \"rolled out\" and \"ironed out\".",
+      "explanation": "Combines an inverted past conditional with two core launch phrasal verbs."
+    },
+    {
+      "id": "s309-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this dependable execution statement aloud with firm confidence.",
+      "targetSentence": "In spite of shifting priorities, our squad followed through on every single onboarding milestone.",
+      "phoneticTip": "Stress \"followed through\" and \"every single\" cleanly.",
+      "explanation": "\"Follow through on + noun\" signals high reliability to stakeholders."
+    },
+    {
+      "id": "s309-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kita sebaiknya membereskan kendala kecil pada notifikasi terlebih dahulu sebelum meluncurkannya secara bertahap ke seluruh pengguna.",
+      "prompt": "Translate into English: \"Kita sebaiknya membereskan kendala kecil pada notifikasi terlebih dahulu sebelum meluncurkannya secara bertahap ke seluruh pengguna.\"",
+      "targetSentence": "We might want to iron out notification wrinkles first before rolling it out to all users.",
+      "options": [
+        "We might want to iron out notification wrinkles first before rolling it out to all users.",
+        "We must phase out all user notifications before fixing any minor bugs.",
+        "Notifications were already rolled out before anyone tested them internally.",
+        "We should ignore notification wrinkles and cancel the entire product launch permanently."
+      ],
+      "correctOption": "We might want to iron out notification wrinkles first before rolling it out to all users.",
+      "explanation": "\"Membereskan kendala kecil\" = \"iron out wrinkles\", dan \"meluncurkannya secara bertahap\" = \"rolling it out\"."
+    },
+    {
+      "id": "s309-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We could have ramped up enterprise onboarding faster if our setup checklist had been automated.\"",
+      "targetSentence": "Kita sebenarnya bisa mempercepat adaptasi pelanggan korporasi seandainya daftar persiapan kita sudah diotomatisasi.",
+      "options": [
+        "Pelanggan korporasi menolak menggunakan daftar persiapan otomatis tahun ini.",
+        "Kita baru akan mulai merancang daftar persiapan setelah tahun depan.",
+        "Otomatisasi daftar persiapan justru memperlambat proses adaptasi pelanggan baru.",
+        "Kita sebenarnya bisa mempercepat adaptasi pelanggan korporasi seandainya daftar persiapan kita sudah diotomatisasi."
+      ],
+      "correctOption": "Kita sebenarnya bisa mempercepat adaptasi pelanggan korporasi seandainya daftar persiapan kita sudah diotomatisasi.",
+      "explanation": "\"Ramped up enterprise onboarding faster\" diterjemahkan secara alami sebagai \"mempercepat adaptasi pelanggan korporasi\"."
+    },
+    {
+      "id": "s309-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each workplace phrasal verb with its Indonesian meaning.",
+      "targetSentence": "Matched four workplace phrasal verbs.",
+      "pairs": [
+        {
+          "left": "roll out",
+          "right": "meluncurkan bertahap"
+        },
+        {
+          "left": "iron out",
+          "right": "membereskan kendala kecil"
+        },
+        {
+          "left": "follow through",
+          "right": "menuntaskan komitmen"
+        },
+        {
+          "left": "scale back",
+          "right": "memangkas cakupan rencana"
+        }
+      ],
+      "explanation": "High-frequency phrasal verbs used daily in product and engineering teams."
+    },
+    {
+      "id": "s309-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this phased launch planning chat into natural order.",
+      "targetSentence": "PM: Are we ready to roll out the new invoicing module to all regions on Monday? Tech Lead: Almost—we still need forty-eight hours to iron out two currency rounding edge cases. PM: Fair enough; let's scale back Monday to a five-percent cohort and ramp up once QA clears it.",
+      "dialogueLines": [
+        {
+          "speaker": "PM",
+          "text": "Fair enough; let's scale back Monday to a five-percent cohort and ramp up once QA clears it."
+        },
+        {
+          "speaker": "PM",
+          "text": "Are we ready to roll out the new invoicing module to all regions on Monday?"
+        },
+        {
+          "speaker": "Tech Lead",
+          "text": "Almost—we still need forty-eight hours to iron out two currency rounding edge cases."
+        }
+      ],
+      "correctOrder": [
+        "PM: Are we ready to roll out the new invoicing module to all regions on Monday?",
+        "Tech Lead: Almost—we still need forty-eight hours to iron out two currency rounding edge cases.",
+        "PM: Fair enough; let's scale back Monday to a five-percent cohort and ramp up once QA clears it."
+      ],
+      "explanation": "Check rollout readiness -> flag remaining edge cases -> adjust to a staged ramp-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s309-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 308,
+      "prompt": "[Review from Stage 308] Choose the right workplace idiom: \"Let's ___ on Friday morning to confirm launch readiness.\"",
+      "targetSentence": "Let's touch base on Friday morning to confirm launch readiness.",
+      "options": [
+        "phase out",
+        "touch base",
+        "scale back",
+        "ramp up"
+      ],
+      "correctOption": "touch base",
+      "explanation": "Reviews Stage 308 everyday workplace idioms."
+    },
+    {
+      "id": "s309-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 305,
+      "prompt": "[Review from Stage 305] Complete the retirement term: \"Publish a six-month ___ timeline before retiring v1 endpoints.\"",
+      "targetSentence": "Publish a six-month deprecation timeline before retiring v1 endpoints.",
+      "options": [
+        "calibration",
+        "concision",
+        "deprecation",
+        "stewardship"
+      ],
+      "correctOption": "deprecation",
+      "explanation": "Reviews Stage 305 RFC and lifecycle vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

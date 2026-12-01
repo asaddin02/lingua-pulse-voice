@@ -1,0 +1,317 @@
+{
+  "stageId": 354,
+  "stageNumber": 354,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Breaking a Negotiation Deadlock",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Creative third-option framing (\"What if we structured...\")",
+  "vocabTheme": "Milestone payments, phased scope",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Creative third-option framing (\"What if we structured...\")",
+    "grammarSummary": "When two sides hit a deadlock over upfront price or delivery risk, unlock a creative third option using inverted hypotheses (\"Were we to structure milestone payments...\"), conditional guarantees (\"Provided that phase one validates...\"), and negative inversion.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were we to structure milestone payments around verified deliverables, both cash risk and delivery risk drop.",
+      "Provided that phase one clears security sign-off, phase two activates automatically without renegotiation.",
+      "Not only does a phased scope break the deadlock, it also gives your CFO immediate proof of value."
+    ],
+    "indonesianNote": "Saat negosiasi menemui jalan buntu (deadlock), jangan terus berdebat pada dua posisi yang kaku. Tawarkan opsi ketiga yang kreatif—seperti pembayaran berbasis tonggak (milestone payments) atau cakupan bertahap—dengan \"Were we to...\" dan \"Provided that...\".",
+    "vocab": [
+      {
+        "word": "deadlock",
+        "pos": "noun",
+        "ipa": "/ˈdɛdlɑːk/",
+        "meaningEn": "A negotiation standstill where neither side can accept existing proposals",
+        "glossId": "kebuntuan negosiasi",
+        "example": "Introducing milestone billing broke a three-week procurement deadlock."
+      },
+      {
+        "word": "milestone payment",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn ˈpeɪmənt/",
+        "meaningEn": "An installment triggered upon completing an agreed project deliverable",
+        "glossId": "pembayaran bertahap berbasis capaian",
+        "example": "Tying forty percent to milestone payments reassured the buyer's board."
+      },
+      {
+        "word": "phased scope",
+        "pos": "noun",
+        "ipa": "/feɪzd skoʊp/",
+        "meaningEn": "Dividing a large project into sequential, separately validated stages",
+        "glossId": "cakupan proyek bertahap",
+        "example": "A phased scope lets engineering prove reliability before full rollout."
+      },
+      {
+        "word": "impasse",
+        "pos": "noun",
+        "ipa": "/ˈɪmpæs/",
+        "meaningEn": "A stubborn barrier halting forward progress in commercial talks",
+        "glossId": "jalan buntu pembicaraan",
+        "example": "Reframing payment timing resolved our pricing impasse within an hour."
+      },
+      {
+        "word": "escrow",
+        "pos": "noun",
+        "ipa": "/ˈɛskroʊ/",
+        "meaningEn": "A neutral third-party account holding funds until conditions are met",
+        "glossId": "rekening penampungan bersama",
+        "example": "Placing source code in escrow satisfied the bank's continuity policy."
+      },
+      {
+        "word": "bridge",
+        "pos": "verb",
+        "ipa": "/brɪdʒ/",
+        "meaningEn": "To close a stubborn gap between two competing negotiation positions",
+        "glossId": "menjembatani selisih kesepakatan",
+        "example": "Shared success metrics helped bridge the twenty-percent valuation gap."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s354-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to propose a creative milestone structure.",
+      "targetSentence": "Were we to adopt milestone payments, this deadlock would dissolve.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "adopt",
+        "milestone",
+        "payments",
+        "this",
+        "deadlock",
+        "would",
+        "dissolve",
+        "was",
+        "will"
+      ],
+      "hint": "Begin with \"Were we to adopt\" for a formal third-option pitch.",
+      "explanation": "Inverted conditionals present creative compromises without conceding headline value."
+    },
+    {
+      "id": "s354-ex02",
+      "type": "word_bank",
+      "prompt": "Build a phased-scope bridge using conditional bargaining.",
+      "targetSentence": "Provided that phase one succeeds, full deployment proceeds smoothly.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "phase",
+        "one",
+        "succeeds",
+        "full",
+        "deployment",
+        "proceeds",
+        "smoothly",
+        "succeeded",
+        "proceeding"
+      ],
+      "hint": "Start with \"Provided that\" followed by present simple \"succeeds\".",
+      "explanation": "Conditional phase gates replace binary yes-or-no arguments."
+    },
+    {
+      "id": "s354-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to spotlight dual advantages of a phased scope.",
+      "targetSentence": "Not only does phased scope break the impasse, it lowers risk.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "phased",
+        "scope",
+        "break",
+        "the",
+        "impasse",
+        "it",
+        "lowers",
+        "risk",
+        "do",
+        "breaks"
+      ],
+      "hint": "Invert \"does\" after \"Not only\" with bare infinitive \"break\".",
+      "explanation": "Negative inversion frames the third option as a win for both sides."
+    },
+    {
+      "id": "s354-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the impasse-breaking directive: \"It is imperative that both finance leads ___ objective acceptance criteria for each milestone payment.\"",
+      "targetSentence": "It is imperative that both finance leads define objective acceptance criteria for each milestone payment.",
+      "options": [
+        "defines",
+        "define",
+        "defining",
+        "defined"
+      ],
+      "correctOption": "define",
+      "explanation": "Mandative subjunctive uses the bare infinitive \"define\" after \"imperative that\"."
+    },
+    {
+      "id": "s354-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the reflection on negotiation deadlocks: \"Seldom ___ an impasse resolve itself until someone introduces a new variable.\"",
+      "targetSentence": "Seldom does an impasse resolve itself until someone introduces a new variable.",
+      "options": [
+        "has",
+        "is",
+        "do",
+        "does"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular \"an impasse\" pairs with auxiliary \"does\" and base verb \"resolve\"."
+    },
+    {
+      "id": "s354-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the inverted past conditional.",
+      "flawedSentence": "Had we propose escrow protection earlier, procurement would have signed in May.",
+      "targetSentence": "Had we proposed escrow protection earlier, procurement would have signed in May.",
+      "options": [
+        "Had we proposing escrow protection earlier, procurement would have signed in May.",
+        "Were we proposed escrow protection earlier, procurement would have signed in May.",
+        "Had we proposed escrow protection earlier, procurement would have signed in May.",
+        "Did we proposed escrow protection earlier, procurement would have signed in May."
+      ],
+      "correctOption": "Had we proposed escrow protection earlier, procurement would have signed in May.",
+      "explanation": "Inverted third conditional requires \"Had + subject + past participle\" (\"proposed\")."
+    },
+    {
+      "id": "s354-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this third-option negotiation proposal.",
+      "targetSentence": "It is essential that escrow terms specify exact release triggers for both parties.",
+      "hint": "Notice bare infinitive \"specify\" after \"essential that\".",
+      "explanation": "Clear release triggers keep third-option structures enforceable."
+    },
+    {
+      "id": "s354-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this deadlock-breaking suggestion aloud with collaborative energy.",
+      "targetSentence": "Rarely does splitting the difference satisfy either side, whereas a phased scope bridges both goals.",
+      "phoneticTip": "Stress \"Rarely\", \"phased scope\", and \"bridges\" smoothly.",
+      "explanation": "Contrasting weak compromises with structured third options shows senior skill."
+    },
+    {
+      "id": "s354-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kita menyusun pembayaran bertahap berbasis capaian, kebuntuan negosiasi ini dapat segera teratasi.",
+      "prompt": "Translate into C1 negotiation English: \"Seandainya kita menyusun pembayaran bertahap berbasis capaian, kebuntuan negosiasi ini dapat segera teratasi.\"",
+      "targetSentence": "Were we to structure milestone payments, this negotiation deadlock could be resolved promptly.",
+      "options": [
+        "Were we to structure milestone payments, this negotiation deadlock could be resolved promptly.",
+        "Rarely do milestone payments help resolve negotiation deadlocks.",
+        "Had we rejected milestone payments, both teams would sign today.",
+        "Were we structuring milestone payments, this deadlock will worsen immediately."
+      ],
+      "correctOption": "Were we to structure milestone payments, this negotiation deadlock could be resolved promptly.",
+      "explanation": "\"Seandainya kita menyusun...\" aligns cleanly with \"Were we to structure...\"."
+    },
+    {
+      "id": "s354-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural executive Indonesian: \"Provided that phase one validates latency targets, phase two unlocks automatically.\"",
+      "targetSentence": "Asalkan fase pertama memvalidasi target latensi, fase kedua langsung aktif secara otomatis.",
+      "options": [
+        "Asalkan fase pertama memvalidasi target latensi, fase kedua langsung aktif secara otomatis.",
+        "Target latensi jarang dibahas dalam cakupan proyek bertahap.",
+        "Meskipun fase pertama gagal memvalidasi latensi, fase kedua tetap dibayar penuh.",
+        "Fase pertama tidak lagi diperlukan jika fase kedua sudah dibatalkan."
+      ],
+      "correctOption": "Asalkan fase pertama memvalidasi target latensi, fase kedua langsung aktif secara otomatis.",
+      "explanation": "\"Unlocks automatically\" translates naturally as \"langsung aktif secara otomatis\"."
+    },
+    {
+      "id": "s354-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each deadlock-resolution term with its Indonesian gloss.",
+      "targetSentence": "Matched four deadlock-resolution terms with Indonesian meanings.",
+      "pairs": [
+        {
+          "left": "deadlock",
+          "right": "kebuntuan negosiasi"
+        },
+        {
+          "left": "milestone payment",
+          "right": "pembayaran bertahap berbasis capaian"
+        },
+        {
+          "left": "phased scope",
+          "right": "cakupan proyek bertahap"
+        },
+        {
+          "left": "escrow",
+          "right": "rekening penampungan bersama"
+        }
+      ],
+      "explanation": "Creative deal-structuring vocabulary turns stalemates into executable agreements."
+    },
+    {
+      "id": "s354-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this deadlock-breaking conversation in logical order.",
+      "targetSentence": "CFO: We appear stuck—you need full annual commitment, while our board forbids large upfront cash outlays. VP Sales: Were we to structure three milestone payments tied to live deployment phases, would that bridge the impasse? CFO: Yes—provided that each milestone carries clear sign-off criteria, I can recommend approval tomorrow.",
+      "dialogueLines": [
+        {
+          "speaker": "CFO",
+          "text": "Yes—provided that each milestone carries clear sign-off criteria, I can recommend approval tomorrow."
+        },
+        {
+          "speaker": "CFO",
+          "text": "We appear stuck—you need full annual commitment, while our board forbids large upfront cash outlays."
+        },
+        {
+          "speaker": "VP Sales",
+          "text": "Were we to structure three milestone payments tied to live deployment phases, would that bridge the impasse?"
+        }
+      ],
+      "correctOrder": [
+        "CFO: We appear stuck—you need full annual commitment, while our board forbids large upfront cash outlays.",
+        "VP Sales: Were we to structure three milestone payments tied to live deployment phases, would that bridge the impasse?",
+        "CFO: Yes—provided that each milestone carries clear sign-off criteria, I can recommend approval tomorrow."
+      ],
+      "explanation": "Diagnosed impasse -> inverted third-option structure -> conditional executive endorsement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s354-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 349,
+      "prompt": "[Review from Stage 349] Complete the legal safeguard: \"Provided that indemnity ___ mutual, our counsel can sign off today.\"",
+      "targetSentence": "Provided that indemnity stays mutual, our counsel can sign off today.",
+      "options": [
+        "will stay",
+        "staying",
+        "stayed to",
+        "stays"
+      ],
+      "correctOption": "stays",
+      "explanation": "Reviews Stage 349 present simple in \"Provided that\" legal clauses."
+    },
+    {
+      "id": "s354-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 271,
+      "prompt": "[Review from Stage 271] Complete the cleft focus sentence: \"What broke the deadlock ___ aligning payments with deployment.\"",
+      "targetSentence": "What broke the deadlock was aligning payments with deployment.",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "has"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 271 cleft-sentence emphasis."
+    }
+  ],
+  "contentStatus": "authored"
+}

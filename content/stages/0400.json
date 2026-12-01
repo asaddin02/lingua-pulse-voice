@@ -1,0 +1,199 @@
+{
+  "stageId": 400,
+  "stageNumber": 400,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Advanced Concession Structures",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Much as I appreciate / Albeit / Notwithstanding",
+  "vocabTheme": "Diplomacy, nuance, caveats",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Advanced Concession Structures",
+    "grammarSummary": "High-register executives acknowledge valid counterpoints using concessive openers ('Much as I appreciate...', 'Notwithstanding...') and crisp qualifiers ('albeit') before pivoting to a firm condition or mandate.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Much as I appreciate the regional team's urgency, it is imperative that compliance sign off first.",
+      "Notwithstanding the compressed timeline, provided that Legal approves the indemnity cap, we can close by Friday.",
+      "The pilot delivered solid retention, albeit at a higher acquisition cost than we had projected."
+    ],
+    "indonesianNote": "Dalam forum eksekutif, ungkapan konsesif seperti 'Much as I appreciate...' (meskipun saya sangat menghargai...) dan 'Notwithstanding...' (terlepas dari...) menjaga nada tetap diplomatis sebelum menyampaikan syarat atau batasan tegas.",
+    "vocab": [
+      {
+        "word": "caveat",
+        "pos": "noun",
+        "ipa": "/ˈkæviæt/",
+        "meaningEn": "A specific warning or condition attached to an agreement",
+        "glossId": "catatan syarat",
+        "example": "The board approved the expansion with one caveat regarding currency exposure."
+      },
+      {
+        "word": "notwithstanding",
+        "pos": "preposition",
+        "ipa": "/ˌnɑːtwɪθˈstændɪŋ/",
+        "meaningEn": "In spite of or without being prevented by something",
+        "glossId": "terlepas dari",
+        "example": "Notwithstanding last quarter's supply bottleneck, gross margin expanded by two points."
+      },
+      {
+        "word": "albeit",
+        "pos": "conjunction",
+        "ipa": "/ɔːlˈbiːɪt/",
+        "meaningEn": "Although or even though, used before a short qualifier",
+        "glossId": "meskipun demikian",
+        "example": "Enterprise adoption accelerated across Europe, albeit more gradually in regulated banking."
+      },
+      {
+        "word": "nuance",
+        "pos": "noun",
+        "ipa": "/ˈnuːɑːns/",
+        "meaningEn": "A subtle distinction in meaning, tone, or diplomatic stance",
+        "glossId": "nuansa halus",
+        "example": "Her briefing captured the political nuance behind the ministry's revised guidance."
+      },
+      {
+        "word": "prerogative",
+        "pos": "noun",
+        "ipa": "/prɪˈrɑːɡətɪv/",
+        "meaningEn": "An exclusive right or authority held by a specific role",
+        "glossId": "hak prerogatif",
+        "example": "Final capital allocation remains the prerogative of the audit committee."
+      },
+      {
+        "word": "concession",
+        "pos": "noun",
+        "ipa": "/kənˈsɛʃən/",
+        "meaningEn": "Something granted to reach compromise during formal talks",
+        "glossId": "konsesi kompromi",
+        "example": "We offered a modest pricing concession in exchange for a three-year commitment."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s400-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are chairing a cross-border partnership review in Singapore. The regional VP pushes to skip a secondary security audit to hit Q4 targets.",
+      "npcLine": "If we wait for external penetration testing, we'll miss the December procurement window entirely.",
+      "prompt": "Acknowledge the commercial urgency while holding firm on the audit mandate.",
+      "targetSentence": "Much as I appreciate the December deadline, it is imperative that external auditors verify our controls first.",
+      "options": [
+        "Our security governance policy takes precedence over regional targets, so we will hold procurement until Q1 if needed.",
+        "Not only we appreciate the December deadline, it is also imperative that external auditors verifies our controls first.",
+        "Although the December procurement window is tight, perhaps we could schedule external penetration testing for Q1 instead.",
+        "Much as I appreciate the December deadline, it is imperative that external auditors verify our controls first."
+      ],
+      "correctOption": "Much as I appreciate the December deadline, it is imperative that external auditors verify our controls first.",
+      "explanation": "'Much as I appreciate...' concedes the business pressure diplomatically, while 'it is imperative that + bare infinitive (verify)' sets a non-negotiable standard."
+    },
+    {
+      "id": "s400-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The partner's General Counsel objects to your proposed data-residency clause, claiming it adds operational overhead.",
+      "npcLine": "Hosting duplicate clusters in Frankfurt and Jakarta will raise our infrastructure bill by fourteen percent.",
+      "prompt": "Concede the cost concern and propose a conditional middle ground.",
+      "targetSentence": "Notwithstanding the higher hosting outlay, we can share migration costs provided that your team meets our encryption baseline.",
+      "options": [
+        "Albeit the hosting outlay is fourteen percent higher, we might consider sharing migration expenses if your team prefers.",
+        "Even though dual-region hosting raises your infrastructure bill, your team must carry the full cost to meet our standard terms.",
+        "Notwithstanding the higher hosting outlay, we can share migration costs provided that your team meets our encryption baseline.",
+        "Despite of the higher hosting outlay, we can absorb the entire migration cost without setting any technical prerequisites."
+      ],
+      "correctOption": "Notwithstanding the higher hosting outlay, we can share migration costs provided that your team meets our encryption baseline.",
+      "explanation": "'Notwithstanding + noun phrase' pairs smoothly with 'provided that...' to link a financial concession to a clear compliance condition."
+    },
+    {
+      "id": "s400-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A senior director argues that your phased rollout is too conservative compared with a rival's nationwide launch.",
+      "npcLine": "Our closest competitor went live in six markets overnight—why are we limiting Phase One to two countries?",
+      "prompt": "Use negative inversion and a measured caveat to defend the disciplined rollout.",
+      "targetSentence": "Seldom have rapid multi-market launches succeeded without severe churn, albeit they generate brief headlines.",
+      "options": [
+        "Seldom have rapid multi-market launches succeeded without severe churn, albeit they generate brief headlines.",
+        "Much as rapid expansion generates excitement, our operations team prefers a slower pace to avoid unnecessary strain.",
+        "Our competitor's six-market push is overly aggressive, and we should not let their press coverage dictate our cadence.",
+        "Seldom rapid multi-market launches have succeeded without severe churn, albeit they generate brief headlines."
+      ],
+      "correctOption": "Seldom have rapid multi-market launches succeeded without severe churn, albeit they generate brief headlines.",
+      "explanation": "Negative inversion ('Seldom have...') adds executive authority, while 'albeit' concedes the short-term PR effect without undermining the strategy."
+    },
+    {
+      "id": "s400-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CFO questions whether the joint venture's early pilot metrics justify unlocking the second tranche of funding.",
+      "npcLine": "Pilot conversion looks encouraging on paper, yet enterprise sales cycles still averaged ninety days.",
+      "prompt": "Acknowledge the cycle length and highlight the inverted conditional upside.",
+      "targetSentence": "Had we narrowed our onboarding scope earlier, cycles would have compressed, yet net retention already exceeds our threshold.",
+      "options": [
+        "Ninety-day enterprise cycles are completely standard for this segment, so the early metrics clearly justify tranche two now.",
+        "If we would have narrowed onboarding scope earlier, cycles compressed while net retention already exceeds our threshold.",
+        "Notwithstanding net retention exceeds our threshold, we are still investigating why enterprise cycles averaged ninety days.",
+        "Had we narrowed our onboarding scope earlier, cycles would have compressed, yet net retention already exceeds our threshold."
+      ],
+      "correctOption": "Had we narrowed our onboarding scope earlier, cycles would have compressed, yet net retention already exceeds our threshold.",
+      "explanation": "Inverted third conditional ('Had we narrowed...') shows candid self-assessment before pivoting to the strong retention metric."
+    },
+    {
+      "id": "s400-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Near the end of the session, the partner's CEO asks for exclusivity in Southeast Asia for twenty-four months.",
+      "npcLine": "We're ready to sign today if you grant us two-year regional exclusivity across all enterprise tiers.",
+      "prompt": "Set a firm boundary using an inverted hypothetical and a conditional caveat.",
+      "targetSentence": "Were we to grant broad exclusivity now, we would forfeit strategic optionality; we can offer a twelve-month carve-out provided that quarterly minimums hold.",
+      "options": [
+        "Were we granting broad exclusivity now, we will forfeit strategic optionality and put our regional expansion plan at risk.",
+        "Were we to grant broad exclusivity now, we would forfeit strategic optionality; we can offer a twelve-month carve-out provided that quarterly minimums hold.",
+        "If we granted two-year regional exclusivity today, it would limit our pipeline, so we need to decline exclusivity altogether.",
+        "We can agree to twenty-four months of Southeast Asia exclusivity today as long as your team commits to strong sales effort."
+      ],
+      "correctOption": "Were we to grant broad exclusivity now, we would forfeit strategic optionality; we can offer a twelve-month carve-out provided that quarterly minimums hold.",
+      "explanation": "'Were we to grant...' frames the risk objectively, and 'provided that...' turns a refusal into a structured counterproposal."
+    },
+    {
+      "id": "s400-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing diplomatic alignment statement aloud with calm authority.",
+      "targetSentence": "Not only do we value your regional reach, but we also remain committed to closing this term sheet, albeit with clear governance caveats.",
+      "phoneticTip": "Pause briefly before 'but we also' and before 'albeit' to let the caveat land with composure.",
+      "explanation": "Combines negative inversion ('Not only do we...') with an 'albeit' caveat for a balanced executive close."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s400-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 270,
+      "prompt": "[Review from Stage 270] Choose the natural workplace hedging phrase: \"We ___ revisit the rollout timeline before committing to external dates.\"",
+      "targetSentence": "We might want to revisit the rollout timeline before committing to external dates.",
+      "options": [
+        "might want to",
+        "should to",
+        "must wanting to",
+        "are wanting"
+      ],
+      "correctOption": "might want to",
+      "explanation": "Reviews B2 workplace hedging ('might want to + base verb') for collaborative pushback."
+    },
+    {
+      "id": "s400-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 285,
+      "prompt": "[Review from Stage 285] Select the sentence that fixes the cleft emphasis structure.",
+      "flawedSentence": "What matters most right now are stabilizing the payment gateway.",
+      "targetSentence": "What matters most right now is stabilizing the payment gateway.",
+      "options": [
+        "That matters most right now is stabilizing the payment gateway.",
+        "What matter most right now is stabilize the payment gateway.",
+        "What matters most right now were stabilizing the payment gateway.",
+        "What matters most right now is stabilizing the payment gateway."
+      ],
+      "correctOption": "What matters most right now is stabilizing the payment gateway.",
+      "explanation": "Reviews B2 wh-cleft agreement: a singular 'What...' clause takes singular 'is'."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,311 @@
+{
+  "stageId": 74,
+  "stageNumber": 74,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Comparing Two Simple Choices",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Basic preference (I prefer A to B)",
+  "vocabTheme": "Coffee vs. tea, beach vs. mountain",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Basic preference (I prefer A to B)",
+    "grammarSummary": "State which option you like better using \"I prefer A to B\" for nouns, and add \"because\" to explain your reason simply.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I prefer hot tea to iced coffee in the morning.",
+      "She prefers the beach to the mountain because she loves swimming.",
+      "We like both places, but we prefer the quiet island."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, kata \"prefer\" dipasangkan dengan \"to\" (bukan \"than\"): \"I prefer tea to coffee\" (Saya lebih suka teh daripada kopi). Tambahkan \"because\" untuk memberi alasan singkat.",
+    "vocab": [
+      {
+        "word": "prefer",
+        "pos": "verb",
+        "ipa": "/prɪˈfɜːr/",
+        "meaningEn": "To like one thing or choice more than another",
+        "glossId": "lebih suka",
+        "example": "I prefer warm soup to cold salad for dinner."
+      },
+      {
+        "word": "choice",
+        "pos": "noun",
+        "ipa": "/tʃɔɪs/",
+        "meaningEn": "An option you can pick between two or more things",
+        "glossId": "pilihan",
+        "example": "Taking the train is a comfortable choice today."
+      },
+      {
+        "word": "beach",
+        "pos": "noun",
+        "ipa": "/biːtʃ/",
+        "meaningEn": "A sandy area beside the ocean or sea",
+        "glossId": "pantai",
+        "example": "They love watching the sunset at the beach."
+      },
+      {
+        "word": "mountain",
+        "pos": "noun",
+        "ipa": "/ˈmaʊntən/",
+        "meaningEn": "A very high rocky hill with cool air",
+        "glossId": "gunung",
+        "example": "My parents prefer cool mountain air on holidays."
+      },
+      {
+        "word": "both",
+        "pos": "determiner",
+        "ipa": "/boʊθ/",
+        "meaningEn": "The two people or things together",
+        "glossId": "keduanya",
+        "example": "I enjoy both green tea and black coffee."
+      },
+      {
+        "word": "either",
+        "pos": "pronoun",
+        "ipa": "/ˈiːðər/",
+        "meaningEn": "One or the other of two choices",
+        "glossId": "salah satu",
+        "example": "Either cafe is fine with me this afternoon."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s74-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to compare two morning drinks.",
+      "targetSentence": "I prefer hot tea to black coffee.",
+      "wordTiles": [
+        "i",
+        "prefer",
+        "hot",
+        "tea",
+        "to",
+        "black",
+        "coffee",
+        "than",
+        "prefers"
+      ],
+      "hint": "Use \"prefer A to B\", not \"than\".",
+      "explanation": "Always pair \"prefer\" with \"to\" when comparing two nouns."
+    },
+    {
+      "id": "s74-ex02",
+      "type": "word_bank",
+      "prompt": "Put this vacation preference into the right order.",
+      "targetSentence": "She prefers the beach to the mountain.",
+      "wordTiles": [
+        "she",
+        "prefers",
+        "the",
+        "beach",
+        "to",
+        "the",
+        "mountain",
+        "prefer",
+        "for"
+      ],
+      "hint": "Add -s to \"prefers\" for \"she\".",
+      "explanation": "Third-person singular \"she\" takes \"prefers\" + noun + \"to\" + noun."
+    },
+    {
+      "id": "s74-ex03",
+      "type": "word_bank",
+      "prompt": "Build a preference sentence with a short reason.",
+      "targetSentence": "We prefer trains to buses because they are fast.",
+      "wordTiles": [
+        "we",
+        "prefer",
+        "trains",
+        "to",
+        "buses",
+        "because",
+        "they",
+        "are",
+        "fast",
+        "is",
+        "than"
+      ],
+      "hint": "Connect the reason clause with \"because\".",
+      "explanation": "\"Because\" clearly explains why you prefer one option over another."
+    },
+    {
+      "id": "s74-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the comparison: \"I prefer home cooking ___ fast food.\"",
+      "targetSentence": "I prefer home cooking to fast food.",
+      "options": [
+        "from",
+        "at",
+        "to",
+        "than"
+      ],
+      "correctOption": "to",
+      "explanation": "Use \"to\" (not \"than\") after \"prefer\" with nouns."
+    },
+    {
+      "id": "s74-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I like coffee, ___ I prefer tea at night.\"",
+      "targetSentence": "I like coffee, but I prefer tea at night.",
+      "options": [
+        "but",
+        "because",
+        "or",
+        "to"
+      ],
+      "correctOption": "but",
+      "explanation": "Use \"but\" to show a gentle contrast between two ideas."
+    },
+    {
+      "id": "s74-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that uses \"prefer\" accurately.",
+      "flawedSentence": "I prefer the mountain than the beach.",
+      "targetSentence": "I prefer the mountain to the beach.",
+      "options": [
+        "I am prefer the mountain to the beach.",
+        "I prefer the mountain than the beach.",
+        "I prefers the mountain to the beach.",
+        "I prefer the mountain to the beach."
+      ],
+      "correctOption": "I prefer the mountain to the beach.",
+      "explanation": "Replace \"than\" with \"to\" in \"prefer A to B\"."
+    },
+    {
+      "id": "s74-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact preference sentence.",
+      "targetSentence": "I prefer morning walks because the air is cool.",
+      "hint": "Listen for \"prefer\" and \"because\".",
+      "explanation": "Combines a simple preference with a clear reason."
+    },
+    {
+      "id": "s74-ex08",
+      "type": "speak_phrase",
+      "prompt": "State your preference clearly aloud.",
+      "targetSentence": "I like both options, but I prefer the sunny beach.",
+      "phoneticTip": "Stress \"both\", \"prefer\", and \"beach\" clearly.",
+      "explanation": "Polite way to express a preference while staying flexible."
+    },
+    {
+      "id": "s74-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya lebih suka gunung daripada pantai karena udaranya sejuk.",
+      "prompt": "Translate into English: \"Saya lebih suka gunung daripada pantai karena udaranya sejuk.\"",
+      "targetSentence": "I prefer the mountain to the beach because the air is cool.",
+      "options": [
+        "The coffee at the beach is cooler than the mountain.",
+        "I prefer the mountain to the beach because the air is cool.",
+        "We visited the mountain and the beach last Sunday.",
+        "I prefer the beach to the mountain because the water is warm."
+      ],
+      "correctOption": "I prefer the mountain to the beach because the air is cool.",
+      "explanation": "\"Lebih suka A daripada B\" = prefer A to B; \"karena udaranya sejuk\" = because the air is cool."
+    },
+    {
+      "id": "s74-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Do you prefer coffee or tea with breakfast?\"",
+      "targetSentence": "Apakah kamu lebih suka kopi atau teh saat sarapan?",
+      "options": [
+        "Apakah kamu lebih suka kopi atau teh saat sarapan?",
+        "Di mana kamu membeli kopi dan teh pagi ini?",
+        "Saya selalu minum air putih sebelum tidur.",
+        "Kopi itu terlalu panas untuk diminum sekarang."
+      ],
+      "correctOption": "Apakah kamu lebih suka kopi atau teh saat sarapan?",
+      "explanation": "\"Do you prefer A or B?\" = Apakah kamu lebih suka A atau B?"
+    },
+    {
+      "id": "s74-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each choice word with its Indonesian meaning.",
+      "targetSentence": "Matched four preference vocabulary words.",
+      "pairs": [
+        {
+          "left": "prefer",
+          "right": "lebih suka"
+        },
+        {
+          "left": "choice",
+          "right": "pilihan"
+        },
+        {
+          "left": "beach",
+          "right": "pantai"
+        },
+        {
+          "left": "mountain",
+          "right": "gunung"
+        }
+      ],
+      "explanation": "Key words for comparing everyday preferences."
+    },
+    {
+      "id": "s74-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this drink choice chat into natural order.",
+      "targetSentence": "Liam: Do you prefer coffee or green tea? Hana: I prefer green tea because it feels light. Liam: Great choice, I will order two cups.",
+      "dialogueLines": [
+        {
+          "speaker": "Liam",
+          "text": "Great choice, I will order two cups."
+        },
+        {
+          "speaker": "Hana",
+          "text": "I prefer green tea because it feels light."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Do you prefer coffee or green tea?"
+        }
+      ],
+      "correctOrder": [
+        "Liam: Do you prefer coffee or green tea?",
+        "Hana: I prefer green tea because it feels light.",
+        "Liam: Great choice, I will order two cups."
+      ],
+      "explanation": "Ask between two options -> share preference + reason -> confirm order."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s74-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 5,
+      "prompt": "[Review from Stage 5] Complete: \"No, the station ___ far from our hotel.\"",
+      "targetSentence": "No, the station isn't far from our hotel.",
+      "options": [
+        "am not",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "correctOption": "isn't",
+      "explanation": "Reviews Stage 5 singular negative \"isn't\"."
+    },
+    {
+      "id": "s74-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 69,
+      "prompt": "[Review from Stage 69] Choose the correct near-future plan.",
+      "flawedSentence": "They going to visit Bali next week.",
+      "targetSentence": "They are going to visit Bali next week.",
+      "options": [
+        "They is going to visit Bali next week.",
+        "They are going visit Bali next week.",
+        "They are going to visit Bali next week.",
+        "They going to visit Bali next week."
+      ],
+      "correctOption": "They are going to visit Bali next week.",
+      "explanation": "Reviews Stage 69 \"are going to + base verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

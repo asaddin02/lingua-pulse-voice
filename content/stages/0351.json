@@ -1,0 +1,318 @@
+{
+  "stageId": 351,
+  "stageNumber": 351,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Handling Aggressive Lowball Offers",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Firm non-defensive reframing",
+  "vocabTheme": "Market benchmark, scope reduction, walk-away",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Firm non-defensive reframing",
+    "grammarSummary": "Respond to aggressive lowball bids without irritation by pairing objective market benchmarks with inverted conditionals (\"Were we to match that figure...\") and scope-linked bargaining (\"Provided that we trim scope...\").",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were we to accept that lowball rate, we would have to strip out dedicated compliance engineering.",
+      "Provided that your team is comfortable with a narrower phase-one scope, we can meet your target budget.",
+      "Seldom does deep discounting end well when delivery quality is compromised from day one."
+    ],
+    "indonesianNote": "Menghadapi penawaran harga yang terlalu rendah (lowball) tidak perlu dengan nada emosional. Alihkan diskusi ke perbandingan pasar dan penyesuaian cakupan kerja memakai \"Were we to...\" atau \"Provided that...\".",
+    "vocab": [
+      {
+        "word": "lowball",
+        "pos": "adjective",
+        "ipa": "/ˈloʊbɔːl/",
+        "meaningEn": "Deliberately and unrealistically below fair market value",
+        "glossId": "penawaran jauh di bawah harga wajar",
+        "example": "We stayed calm when procurement opened with a lowball counteroffer."
+      },
+      {
+        "word": "market benchmark",
+        "pos": "noun",
+        "ipa": "/ˈmɑːrkɪt ˈbɛntʃmɑːrk/",
+        "meaningEn": "An objective industry standard used to verify fair pricing",
+        "glossId": "tolok ukur harga pasar",
+        "example": "Our proposal already sits slightly below the regional market benchmark."
+      },
+      {
+        "word": "scope reduction",
+        "pos": "noun",
+        "ipa": "/skoʊp rɪˈdʌkʃən/",
+        "meaningEn": "Removing specific deliverables so price aligns with a smaller budget",
+        "glossId": "pengurangan cakupan pekerjaan",
+        "example": "Meeting their budget cap requires a transparent scope reduction."
+      },
+      {
+        "word": "walk-away point",
+        "pos": "noun",
+        "ipa": "/wɔːk əˈweɪ pɔɪnt/",
+        "meaningEn": "The lowest acceptable terms below which you decline the deal",
+        "glossId": "batas bawah untuk mundur dari kesepakatan",
+        "example": "Knowing our walk-away point kept the team composed under pressure."
+      },
+      {
+        "word": "commodity",
+        "pos": "noun",
+        "ipa": "/kəˈmɑːdəti/",
+        "meaningEn": "An undifferentiated product bought primarily on lowest price",
+        "glossId": "produk komoditas tanpa pembeda",
+        "example": "Mission-critical security architecture should never be priced like a commodity."
+      },
+      {
+        "word": "viable",
+        "pos": "adjective",
+        "ipa": "/ˈvaɪəbəl/",
+        "meaningEn": "Commercially sustainable and capable of succeeding long term",
+        "glossId": "layak secara komersial",
+        "example": "A fifty-percent fee cut is simply not commercially viable."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s351-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to tie a lower budget directly to scope reduction.",
+      "targetSentence": "Were we to match that figure, scope reduction would be unavoidable.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "match",
+        "that",
+        "figure",
+        "scope",
+        "reduction",
+        "would",
+        "be",
+        "unavoidable",
+        "was",
+        "will"
+      ],
+      "hint": "Start with \"Were we to match\" for a calm commercial consequence.",
+      "explanation": "Inverted conditionals link price cuts to scope objectively rather than defensively."
+    },
+    {
+      "id": "s351-ex02",
+      "type": "word_bank",
+      "prompt": "Build a constructive budget-fit alternative using conditional bargaining.",
+      "targetSentence": "Provided that we defer custom analytics, your budget target becomes viable.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "defer",
+        "custom",
+        "analytics",
+        "your",
+        "budget",
+        "target",
+        "becomes",
+        "viable",
+        "deferred",
+        "became"
+      ],
+      "hint": "Pair \"Provided that\" with present simple \"defer\".",
+      "explanation": "Deferring modules preserves unit rate while helping the buyer stay inside budget."
+    },
+    {
+      "id": "s351-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to hold your walk-away boundary with poise.",
+      "targetSentence": "Seldom does a lowball contract sustain reliable enterprise service.",
+      "wordTiles": [
+        "seldom",
+        "does",
+        "a",
+        "lowball",
+        "contract",
+        "sustain",
+        "reliable",
+        "enterprise",
+        "service",
+        "do",
+        "sustains"
+      ],
+      "hint": "Use singular \"does\" after \"Seldom\" with base verb \"sustain\".",
+      "explanation": "Negative inversion frames quality protection as a mutual buyer interest."
+    },
+    {
+      "id": "s351-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sales discipline rule: \"It is imperative that every director ___ our walk-away point before entering final bidding.\"",
+      "targetSentence": "It is imperative that every director respect our walk-away point before entering final bidding.",
+      "options": [
+        "respected",
+        "respecting",
+        "respects",
+        "respect"
+      ],
+      "correctOption": "respect",
+      "explanation": "Mandative subjunctive requires the bare infinitive \"respect\"."
+    },
+    {
+      "id": "s351-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the market defense: \"Not only ___ our quote align with the market benchmark, it also includes full migration.\"",
+      "targetSentence": "Not only does our quote align with the market benchmark, it also includes full migration.",
+      "options": [
+        "does",
+        "has",
+        "do",
+        "is"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular \"our quote\" takes \"does\" + base verb \"align\"."
+    },
+    {
+      "id": "s351-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the inverted past conditional.",
+      "flawedSentence": "Had we accept their lowball bid last quarter, support margins would have collapsed.",
+      "targetSentence": "Had we accepted their lowball bid last quarter, support margins would have collapsed.",
+      "options": [
+        "Did we accept their lowball bid last quarter, support margins would have collapsed.",
+        "Were we accepted their lowball bid last quarter, support margins would have collapsed.",
+        "Had we accepted their lowball bid last quarter, support margins would have collapsed.",
+        "Had we accepting their lowball bid last quarter, support margins would have collapsed."
+      ],
+      "correctOption": "Had we accepted their lowball bid last quarter, support margins would have collapsed.",
+      "explanation": "Inverted third conditional requires \"Had + subject + past participle\" (\"accepted\")."
+    },
+    {
+      "id": "s351-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this non-defensive price defense.",
+      "targetSentence": "Rarely can a vendor cut fees by forty percent without reducing engineering rigor.",
+      "hint": "Listen for \"Rarely can a vendor\" and \"engineering rigor\".",
+      "explanation": "Stating economic reality calmly invites the buyer to reconsider unrealistic cuts."
+    },
+    {
+      "id": "s351-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm walk-away framing aloud without sounding defensive.",
+      "targetSentence": "It is essential that we protect delivery quality rather than price our work like a commodity.",
+      "phoneticTip": "Keep your voice warm and steady, stressing \"delivery quality\" and \"commodity\".",
+      "explanation": "Anchoring on quality keeps walk-away conversations respectful."
+    },
+    {
+      "id": "s351-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kami menerima penawaran rendah tersebut, pengurangan cakupan pekerjaan tidak dapat dihindari.",
+      "prompt": "Translate into C1 commercial English: \"Seandainya kami menerima penawaran rendah tersebut, pengurangan cakupan pekerjaan tidak dapat dihindari.\"",
+      "targetSentence": "Were we to accept that lowball offer, a scope reduction would be unavoidable.",
+      "options": [
+        "Not only did we accept that lowball offer, we doubled the scope.",
+        "Were we to accept that lowball offer, a scope reduction would be unavoidable.",
+        "Were we accepting that lowball offer, scope reduction is forbidden.",
+        "Provided that we raise the price, scope reduction becomes mandatory."
+      ],
+      "correctOption": "Were we to accept that lowball offer, a scope reduction would be unavoidable.",
+      "explanation": "\"Seandainya kami menerima...\" pairs cleanly with inverted \"Were we to accept...\"."
+    },
+    {
+      "id": "s351-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian executive language: \"Provided that we phase implementation across two quarters, your annual budget stays intact.\"",
+      "targetSentence": "Asalkan kita membagi implementasi ke dalam dua kuartal, anggaran tahunan Anda tetap terjaga.",
+      "options": [
+        "Meskipun kita membagi implementasi, anggaran tahunan Anda tetap harus dinaikkan.",
+        "Kita jarang membagi implementasi proyek lintas kuartal bagi klien korporasi.",
+        "Asalkan kita membagi implementasi ke dalam dua kuartal, anggaran tahunan Anda tetap terjaga.",
+        "Karena anggaran Anda terbatas, implementasi tidak dapat dijalankan sama sekali."
+      ],
+      "correctOption": "Asalkan kita membagi implementasi ke dalam dua kuartal, anggaran tahunan Anda tetap terjaga.",
+      "explanation": "\"Phase implementation across two quarters\" translates naturally as \"membagi implementasi ke dalam dua kuartal\"."
+    },
+    {
+      "id": "s351-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each lowball-defense term with its Indonesian gloss.",
+      "targetSentence": "Matched four lowball-defense terms with Indonesian equivalents.",
+      "pairs": [
+        {
+          "left": "market benchmark",
+          "right": "tolok ukur harga pasar"
+        },
+        {
+          "left": "scope reduction",
+          "right": "pengurangan cakupan pekerjaan"
+        },
+        {
+          "left": "walk-away point",
+          "right": "batas bawah untuk mundur dari kesepakatan"
+        },
+        {
+          "left": "viable",
+          "right": "layak secara komersial"
+        }
+      ],
+      "explanation": "Objective terminology keeps price pushback analytical rather than emotional."
+    },
+    {
+      "id": "s351-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this calm lowball counter-negotiation in logical order.",
+      "targetSentence": "Buyer: A rival quoted half your fee, so we need you to match that number today. Director: Were we to match half the market benchmark, we would have to remove security compliance and twenty-four-hour support. Buyer: We cannot lose compliance—provided that we trim custom reporting instead, how close can we get?",
+      "dialogueLines": [
+        {
+          "speaker": "Buyer",
+          "text": "We cannot lose compliance—provided that we trim custom reporting instead, how close can we get?"
+        },
+        {
+          "speaker": "Buyer",
+          "text": "A rival quoted half your fee, so we need you to match that number today."
+        },
+        {
+          "speaker": "Director",
+          "text": "Were we to match half the market benchmark, we would have to remove security compliance and twenty-four-hour support."
+        }
+      ],
+      "correctOrder": [
+        "Buyer: A rival quoted half your fee, so we need you to match that number today.",
+        "Director: Were we to match half the market benchmark, we would have to remove security compliance and twenty-four-hour support.",
+        "Buyer: We cannot lose compliance—provided that we trim custom reporting instead, how close can we get?"
+      ],
+      "explanation": "Lowball pressure -> calm scope-linked reframe -> collaborative scope trade."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s351-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 350,
+      "prompt": "[Review from Stage 350] Complete the pilot opt-out line: \"___ the pilot to miss agreed KPIs, you retain a penalty-free opt-out.\"",
+      "targetSentence": "Were the pilot to miss agreed KPIs, you retain a penalty-free opt-out.",
+      "options": [
+        "Did",
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "correctOption": "Were",
+      "explanation": "Reviews Stage 350 inverted conditional \"Were + subject + to + verb\"."
+    },
+    {
+      "id": "s351-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 286,
+      "prompt": "[Review from Stage 286] Complete the confident value statement: \"Our pricing ___ the engineering reliability your operations require.\"",
+      "targetSentence": "Our pricing reflects the engineering reliability your operations require.",
+      "options": [
+        "reflects",
+        "reflecting",
+        "reflect",
+        "is reflect"
+      ],
+      "correctOption": "reflects",
+      "explanation": "Reviews Stage 286 unapologetic value-anchored pricing language."
+    }
+  ],
+  "contentStatus": "authored"
+}

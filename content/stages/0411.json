@@ -1,0 +1,320 @@
+{
+  "stageId": 411,
+  "stageNumber": 411,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Presenting Annual Guidance to Analysts",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Precision modifiers & cautious optimism",
+  "vocabTheme": "Forecast, headwinds, operating leverage",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Presenting Annual Guidance to Analysts",
+    "grammarSummary": "When presenting annual financial guidance to equity analysts, replace vague adverbs with precision modifiers ('marginally', 'materially', 'modestly') and anchor forward ranges with C1 inversion, subjunctive discipline, and conditional caveats.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only did operating leverage expand materially in Q4, free cash flow also turned sustainably positive.",
+      "Provided that foreign-exchange headwinds remain modest, we project full-year revenue growth of eighteen to twenty percent.",
+      "It is essential that our guidance reflect realistic enterprise renewal timing rather than best-case optimism."
+    ],
+    "indonesianNote": "Saat menyampaikan proyeksi tahunan (annual guidance) kepada analis pasar, gunakan pengubah presisi seperti 'marginally' (tipis), 'modestly' (moderat), dan 'materially' (signifikan) disertai syarat makro agar kredibilitas manajemen terjaga.",
+    "vocab": [
+      {
+        "word": "guidance",
+        "pos": "noun",
+        "ipa": "/ˈɡaɪdəns/",
+        "meaningEn": "Official forward financial projections shared by management with analysts",
+        "glossId": "proyeksi resmi manajemen",
+        "example": "Management raised full-year revenue guidance after stronger enterprise bookings."
+      },
+      {
+        "word": "headwinds",
+        "pos": "noun",
+        "ipa": "/ˈhɛdwɪndz/",
+        "meaningEn": "External economic or market pressures that slow business growth",
+        "glossId": "tekanan pasar eksternal",
+        "example": "Currency headwinds trimmed international revenue growth by roughly two points."
+      },
+      {
+        "word": "operating leverage",
+        "pos": "noun",
+        "ipa": "/ˈɑːpəreɪtɪŋ ˈlɛvərɪdʒ/",
+        "meaningEn": "Profit rising faster than revenue as fixed costs stay disciplined",
+        "glossId": "daya ungkit operasional",
+        "example": "Automated onboarding unlocked substantial operating leverage across mid-market accounts."
+      },
+      {
+        "word": "materially",
+        "pos": "adverb",
+        "ipa": "/məˈtɪriəli/",
+        "meaningEn": "To an extent significant enough to affect financial decisions",
+        "glossId": "secara material signifikan",
+        "example": "The supplier shift did not materially alter our gross margin outlook."
+      },
+      {
+        "word": "marginally",
+        "pos": "adverb",
+        "ipa": "/ˈmɑːrdʒɪnəli/",
+        "meaningEn": "By a very small, narrow amount",
+        "glossId": "secara tipis terbatas",
+        "example": "Customer acquisition cost edged up marginally during the holiday quarter."
+      },
+      {
+        "word": "prudent",
+        "pos": "adjective",
+        "ipa": "/ˈpruːdənt/",
+        "meaningEn": "Careful and conservative when weighing financial risk and uncertainty",
+        "glossId": "hati-hati dan terukur",
+        "example": "Analysts welcomed our prudent forecast given slower European IT budgets."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s411-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight operating leverage with negative inversion.",
+      "targetSentence": "Not only did gross margins widen, operating leverage also improved materially.",
+      "wordTiles": [
+        "not",
+        "only",
+        "did",
+        "gross",
+        "margins",
+        "widen",
+        "operating",
+        "leverage",
+        "also",
+        "improved",
+        "materially",
+        "widened",
+        "does"
+      ],
+      "hint": "Invert 'did' after 'Not only' and keep 'widen' in base form.",
+      "explanation": "Pairs negative inversion with the precision modifier 'materially'."
+    },
+    {
+      "id": "s411-ex02",
+      "type": "word_bank",
+      "prompt": "Build a conditional annual guidance range for analysts.",
+      "targetSentence": "Provided that macro headwinds ease modestly, revenue should climb nineteen percent.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "macro",
+        "headwinds",
+        "ease",
+        "modestly",
+        "revenue",
+        "should",
+        "climb",
+        "nineteen",
+        "percent",
+        "eases",
+        "unless"
+      ],
+      "hint": "Start with 'Provided that' and plural 'macro headwinds'.",
+      "explanation": "'Provided that...' ties forward guidance cleanly to explicit macro assumptions."
+    },
+    {
+      "id": "s411-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a strict forecasting standard.",
+      "targetSentence": "It is imperative that annual guidance remain prudent despite strong demand.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "annual",
+        "guidance",
+        "remain",
+        "prudent",
+        "despite",
+        "strong",
+        "demand",
+        "remains",
+        "remaining"
+      ],
+      "hint": "Use bare infinitive 'remain' after 'imperative that'.",
+      "explanation": "Mandative subjunctive establishes disciplined financial communication."
+    },
+    {
+      "id": "s411-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the earnings-call insight: \"Seldom ___ analysts reward aggressive forecasts that management later has to walk back.\"",
+      "targetSentence": "Seldom do analysts reward aggressive forecasts that management later has to walk back.",
+      "options": [
+        "has",
+        "does",
+        "do",
+        "are"
+      ],
+      "correctOption": "do",
+      "explanation": "Plural subject 'analysts' takes inverted auxiliary 'do' + base verb 'reward'."
+    },
+    {
+      "id": "s411-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the precision modifier: \"Were interest rates to tick up ___, our debt-service schedule would still stay well within covenants.\"",
+      "targetSentence": "Were interest rates to tick up marginally, our debt-service schedule would still stay well within covenants.",
+      "options": [
+        "marginally",
+        "guidance",
+        "prudent",
+        "headwinds"
+      ],
+      "correctOption": "marginally",
+      "explanation": "'Marginally' accurately quantifies a slight upward move in rates."
+    },
+    {
+      "id": "s411-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that corrects the inverted conditional in this analyst briefing.",
+      "flawedSentence": "Had foreign-exchange headwinds persisted through December, full-year earnings would compressed by four percent.",
+      "targetSentence": "Had foreign-exchange headwinds persisted through December, full-year earnings would have compressed by four percent.",
+      "options": [
+        "Had foreign-exchange headwinds persisted through December, full-year earnings will compress by four percent.",
+        "If had foreign-exchange headwinds persisted through December, full-year earnings would have compressed by four percent.",
+        "Had foreign-exchange headwinds persisting through December, full-year earnings compressed by four percent.",
+        "Had foreign-exchange headwinds persisted through December, full-year earnings would have compressed by four percent."
+      ],
+      "correctOption": "Had foreign-exchange headwinds persisted through December, full-year earnings would have compressed by four percent.",
+      "explanation": "Inverted third conditional requires 'would have + past participle' in the main clause."
+    },
+    {
+      "id": "s411-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact financial guidance statement.",
+      "targetSentence": "Rarely has our balance sheet offered greater flexibility to navigate sector headwinds.",
+      "hint": "Listen for 'Rarely has' and 'sector headwinds'.",
+      "explanation": "Projects calm confidence without overpromising."
+    },
+    {
+      "id": "s411-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this earnings-call guidance summary aloud with measured poise.",
+      "targetSentence": "It is essential that we pair cautious top-line guidance with visible operating leverage across every region.",
+      "phoneticTip": "Stress 'cautious', 'visible operating leverage', and 'every region' cleanly.",
+      "explanation": "Balances conservative revenue framing with disciplined margin expansion."
+    },
+    {
+      "id": "s411-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan biaya tetap terkendali, daya ungkit operasional akan meningkat secara signifikan tahun ini.",
+      "prompt": "Translate into analyst-ready English: \"Asalkan biaya tetap terkendali, daya ungkit operasional akan meningkat secara signifikan tahun ini.\"",
+      "targetSentence": "Provided that fixed costs remain disciplined, operating leverage will expand materially this year.",
+      "options": [
+        "Had fixed costs remained disciplined, operating leverage expands next year.",
+        "Provided that fixed costs remaining disciplined, operating leverage expanding this year.",
+        "Provided that fixed costs remain disciplined, operating leverage will expand materially this year.",
+        "Seldom do fixed costs remain disciplined when operating leverage expands."
+      ],
+      "correctOption": "Provided that fixed costs remain disciplined, operating leverage will expand materially this year.",
+      "explanation": "Maps 'secara signifikan' to 'materially' and 'asalkan' to 'Provided that'."
+    },
+    {
+      "id": "s411-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Our prudent guidance accounts for modest currency headwinds across Europe.\"",
+      "targetSentence": "Proyeksi kami yang hati-hati dan terukur sudah memperhitungkan tekanan nilai tukar moderat di Eropa.",
+      "options": [
+        "Proyeksi kami yang hati-hati dan terukur sudah memperhitungkan tekanan nilai tukar moderat di Eropa.",
+        "Kami mengabaikan fluktuasi nilai tukar Eropa karena proyeksi tahun ini sangat agresif.",
+        "Tekanan nilai tukar di Eropa membuat kami membatalkan seluruh proyeksi tahunan.",
+        "Analis meminta kami menaikkan proyeksi Eropa tanpa mempertimbangkan risiko kurs."
+      ],
+      "correctOption": "Proyeksi kami yang hati-hati dan terukur sudah memperhitungkan tekanan nilai tukar moderat di Eropa.",
+      "explanation": "Menerjemahkan 'prudent guidance' dan 'currency headwinds' secara tepat untuk konteks keuangan."
+    },
+    {
+      "id": "s411-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each analyst-guidance term with its Indonesian gloss.",
+      "targetSentence": "Matched four annual guidance terms.",
+      "pairs": [
+        {
+          "left": "guidance",
+          "right": "proyeksi resmi manajemen"
+        },
+        {
+          "left": "headwinds",
+          "right": "tekanan pasar eksternal"
+        },
+        {
+          "left": "operating leverage",
+          "right": "daya ungkit operasional"
+        },
+        {
+          "left": "materially",
+          "right": "secara material signifikan"
+        }
+      ],
+      "explanation": "Core vocabulary for investor and analyst briefings."
+    },
+    {
+      "id": "s411-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this earnings-call analyst exchange in logical order.",
+      "targetSentence": "Analyst: Why does your full-year margin guidance sit only marginally above Q4 levels? CFO: We modeled modest cloud-cost inflation alongside planned European hiring in the first half. Analyst: That conservative framing makes sense, especially if enterprise renewals accelerate in Q3.",
+      "dialogueLines": [
+        {
+          "speaker": "Analyst",
+          "text": "That conservative framing makes sense, especially if enterprise renewals accelerate in Q3."
+        },
+        {
+          "speaker": "Analyst",
+          "text": "Why does your full-year margin guidance sit only marginally above Q4 levels?"
+        },
+        {
+          "speaker": "CFO",
+          "text": "We modeled modest cloud-cost inflation alongside planned European hiring in the first half."
+        }
+      ],
+      "correctOrder": [
+        "Analyst: Why does your full-year margin guidance sit only marginally above Q4 levels?",
+        "CFO: We modeled modest cloud-cost inflation alongside planned European hiring in the first half.",
+        "Analyst: That conservative framing makes sense, especially if enterprise renewals accelerate in Q3."
+      ],
+      "explanation": "Analyst probe -> transparent cost assumptions -> analyst validation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s411-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 410,
+      "prompt": "[Review from Stage 410] Choose the executive-hiring noun: \"Her documented ___ scaling global finance teams impressed the committee.\"",
+      "targetSentence": "Her documented track record scaling global finance teams impressed the committee.",
+      "options": [
+        "royalty",
+        "track record",
+        "premise",
+        "deadlock"
+      ],
+      "correctOption": "track record",
+      "explanation": "Reviews 'track record' from Stage 410."
+    },
+    {
+      "id": "s411-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 274,
+      "prompt": "[Review from Stage 274] Complete the contrast clause: \"___ higher server demand, uptime held steady at ninety-nine point nine percent.\"",
+      "targetSentence": "In spite of higher server demand, uptime held steady at ninety-nine point nine percent.",
+      "options": [
+        "Even though",
+        "In spite of",
+        "Despite of",
+        "Although"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "Reviews B2 'In spite of + noun phrase'."
+    }
+  ],
+  "contentStatus": "authored"
+}

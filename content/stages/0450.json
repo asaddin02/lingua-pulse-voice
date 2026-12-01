@@ -1,0 +1,198 @@
+{
+  "stageId": 450,
+  "stageNumber": 450,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Oxford-Style Live Debate",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Opening argument, rebuttal & closing rhetoric",
+  "vocabTheme": "Ethics, society, technology",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Opening argument, rebuttal & closing rhetoric",
+    "grammarSummary": "In an Oxford-style debate, command the chamber with disciplined structure: state your thesis cleanly, concede worthy opposing points via \"Notwithstanding\" or \"Be that as it may\", rebut with understated precision, and close on a memorable principle.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the opposition's eloquence, this motion asks who bears the risk when automated systems fail.",
+      "Be that as it may, speed without accountability can hardly be mistaken for genuine social progress.",
+      "Suffice it to say, citizens deserve institutions that serve human dignity rather than algorithmic convenience."
+    ],
+    "indonesianNote": "Debat bergaya Oxford mengutamakan ketajaman logika, kesantunan retoris, dan pengendalian emosi. Alih-alih menyerang pribadi lawan, gunakan konsesi elegan seperti \"Notwithstanding...\" dan penutup yang berwibawa untuk memenangkan suara audiens.",
+    "vocab": [
+      {
+        "word": "motion",
+        "pos": "noun",
+        "ipa": "/ˈmoʊʃən/",
+        "meaningEn": "The formal proposition being debated and voted on by an assembly",
+        "glossId": "mosi debat",
+        "example": "Tonight's motion asks whether public algorithms should face mandatory independent audits."
+      },
+      {
+        "word": "rebuttal",
+        "pos": "noun",
+        "ipa": "/rɪˈbʌtəl/",
+        "meaningEn": "A structured counterargument dismantling a rival speaker's core claim",
+        "glossId": "tanggapan sanggahan",
+        "example": "Her crisp rebuttal exposed the hidden assumption behind the opposition's budget forecast."
+      },
+      {
+        "word": "concession",
+        "pos": "noun",
+        "ipa": "/kənˈsɛʃən/",
+        "meaningEn": "A strategic admission that an opponent's point holds partial validity",
+        "glossId": "pengakuan strategis",
+        "example": "Opening with a brief concession disarmed skeptical voters in the gallery."
+      },
+      {
+        "word": "red herring",
+        "pos": "idiom",
+        "ipa": "/rɛd ˈhɛrɪŋ/",
+        "meaningEn": "A distracting issue introduced to divert attention from the central question",
+        "glossId": "pengalih perhatian",
+        "example": "Debating hypothetical sci-fi scenarios tonight is a red herring from real consumer harm."
+      },
+      {
+        "word": "burden of proof",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrdən əv pruːf/",
+        "meaningEn": "The obligation to provide convincing evidence for a disputed claim",
+        "glossId": "beban pembuktian",
+        "example": "The burden of proof rests squarely on whoever proposes suspending privacy safeguards."
+      },
+      {
+        "word": "persuasive",
+        "pos": "adjective",
+        "ipa": "/pərˈsweɪsɪv/",
+        "meaningEn": "Capable of winning over an undecided audience through logic and poise",
+        "glossId": "meyakinkan secara logis",
+        "example": "Calm precision often proves more persuasive in a debate hall than theatrical volume."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s450-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are arguing in favor of the motion: \"Public-sector AI tools must pass independent civic audits before deployment.\" The chair invites your opening framing.",
+      "npcLine": "The floor recognizes the proposition for your opening statement on tonight's motion.",
+      "prompt": "Deliver a poised, C2 opening argument that frames the stakes without hyperbole.",
+      "targetSentence": "Notwithstanding the undeniable efficiency of automated systems, public trust can hardly survive black-box governance.",
+      "options": [
+        "Tonight I will outline several technical reasons why automated public-sector software occasionally produces inaccurate administrative outcomes.",
+        "The evidence before this house is unmistakable: unverified algorithmic systems pose unacceptable risks and warrant an immediate moratorium.",
+        "Our opponents' resistance to independent audits reveals a troubling indifference toward basic democratic accountability for citizens.",
+        "Notwithstanding the undeniable efficiency of automated systems, public trust can hardly survive black-box governance."
+      ],
+      "correctOption": "Notwithstanding the undeniable efficiency of automated systems, public trust can hardly survive black-box governance.",
+      "explanation": "Opens with a gracious concession (\"Notwithstanding...\") and anchors the motion on public trust."
+    },
+    {
+      "id": "s450-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The opposition speaker interrupts with a point of information, arguing that mandatory audits will slow life-saving hospital software.",
+      "npcLine": "Point of information: wouldn't mandatory civic audits delay urgent medical triage tools by months?",
+      "prompt": "Acknowledge the concern while dismantling the false trade-off cleanly.",
+      "targetSentence": "Be that as it may, cutting corners on clinical validation creates far deadlier delays once faulty models fail in wards.",
+      "options": [
+        "I will address medical deployment timelines during rebuttal, so I ask the opposition to hold further interruptions until then.",
+        "That objection misrepresents clinical reality, since public hospitals rarely rely on automated triage tools for urgent care decisions.",
+        "Be that as it may, cutting corners on clinical validation creates far deadlier delays once faulty models fail in wards.",
+        "Regulatory rollout timelines are a secondary administrative detail compared to establishing binding statutory oversight over public AI."
+      ],
+      "correctOption": "Be that as it may, cutting corners on clinical validation creates far deadlier delays once faulty models fail in wards.",
+      "explanation": "Accepts the urgency via \"Be that as it may\" and reframes safety validation as protecting, not harming, patients."
+    },
+    {
+      "id": "s450-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "During rebuttal, the opposition claims that voluntary corporate ethics boards already provide adequate oversight.",
+      "npcLine": "Industry ethics councils already review these deployments internally—why duplicate their work with public audits?",
+      "prompt": "Deliver an understated C2 rebuttal pointing out the conflict of interest.",
+      "targetSentence": "Try as internal boards might to remain impartial, I am not entirely convinced self-policing meets the burden of proof for public infrastructure.",
+      "options": [
+        "Rather than debating corporate governance structures, this house should focus its attention on the broader macroeconomic impact of AI.",
+        "Corporate ethics councils inevitably prioritize commercial launch schedules over public safety, rendering their internal reviews fundamentally unreliable.",
+        "Try as internal boards might to remain impartial, I am not entirely convinced self-policing meets the burden of proof for public infrastructure.",
+        "Where voluntary ethics councils already maintain rigorous technical reviews, independent public audits may indeed duplicate existing oversight."
+      ],
+      "correctOption": "Try as internal boards might to remain impartial, I am not entirely convinced self-policing meets the burden of proof for public infrastructure.",
+      "explanation": "Combines \"Try as... might\", \"not entirely convinced\", and \"burden of proof\" for surgical Oxford-style rebuttal."
+    },
+    {
+      "id": "s450-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "An audience member asks whether public audits might stifle smaller domestic startups compared to global tech giants.",
+      "npcLine": "Won't compliance audits crush smaller local startups while giant vendors absorb the paperwork effortlessly?",
+      "prompt": "Offer a nuanced policy safeguard that acknowledges the risk honestly.",
+      "targetSentence": "That risk is real, albeit avoidable if regulators offer tiered, publicly funded audit sandboxes for smaller teams.",
+      "options": [
+        "If an early-stage vendor lacks the capital to fund independent civic audits, it should not be bidding on public-sector contracts.",
+        "Claims that compliance audits burden small developers are largely overstated by industry trade groups seeking deregulation.",
+        "That concern about startup market share is tangential to tonight's motion, which addresses citizen safety rather than industrial policy.",
+        "That risk is real, albeit avoidable if regulators offer tiered, publicly funded audit sandboxes for smaller teams."
+      ],
+      "correctOption": "That risk is real, albeit avoidable if regulators offer tiered, publicly funded audit sandboxes for smaller teams.",
+      "explanation": "Validates the voter's concern and resolves it with a concrete, realistic mechanism using \"albeit\"."
+    },
+    {
+      "id": "s450-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The bell rings for closing remarks. You have one final sentence to swing undecided voters before the chamber votes.",
+      "npcLine": "Thirty seconds remaining for the proposition's closing appeal to the house.",
+      "prompt": "Close with memorable, principled Oxford-style rhetoric.",
+      "targetSentence": "Suffice it to say, we audit bridges before traffic crosses them—and civic algorithms warrant no less vigilance.",
+      "options": [
+        "The opposition has offered little beyond commercial anxiety tonight, leaving this chamber with a clear duty to reject their case.",
+        "Suffice it to say, we audit bridges before traffic crosses them—and civic algorithms warrant no less vigilance.",
+        "In conclusion, public-sector technology carries both opportunities and risks, so policymakers must proceed with thoughtful care.",
+        "Suffice it to say, the proposition has answered every objection raised tonight, and I urge the house to vote with us."
+      ],
+      "correctOption": "Suffice it to say, we audit bridges before traffic crosses them—and civic algorithms warrant no less vigilance.",
+      "explanation": "A crisp concrete analogy paired with \"Suffice it to say\" delivers an unforgettable closing punch."
+    },
+    {
+      "id": "s450-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final chamber appeal aloud with resonant, measured cadence.",
+      "targetSentence": "Notwithstanding rapid innovation, democratic trust only pans out when power remains accountable.",
+      "phoneticTip": "Pause briefly after \"innovation\" and land firmly on \"accountable\" with a calm falling tone.",
+      "explanation": "Polishes spoken C2 closing rhetoric with strong stress and controlled rhythm."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s450-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 449,
+      "prompt": "[Review from Stage 449] Complete the synthesis line: \"Urban leaders must ___ rapid growth with livable green space.\"",
+      "targetSentence": "Urban leaders must reconcile rapid growth with livable green space.",
+      "options": [
+        "reconcile",
+        "unravel",
+        "probe",
+        "scrutinize"
+      ],
+      "correctOption": "reconcile",
+      "explanation": "Reviews Stage 449 verb \"reconcile\"."
+    },
+    {
+      "id": "s450-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 280,
+      "prompt": "[Review from Stage 280] Complete the executive Q&A reply: \"What our pilot data ___ is a twelve-percent drop in support tickets.\"",
+      "targetSentence": "What our pilot data shows is a twelve-percent drop in support tickets.",
+      "options": [
+        "showing",
+        "shows",
+        "are showing",
+        "showed to"
+      ],
+      "correctOption": "shows",
+      "explanation": "Reviews B2 cleft framing for clear Q&A delivery."
+    }
+  ],
+  "contentStatus": "authored"
+}

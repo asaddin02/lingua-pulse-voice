@@ -1,0 +1,319 @@
+{
+  "stageId": 271,
+  "stageNumber": 271,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Framing the User Problem Before the Demo",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Cleft sentences (\"What users struggle with is...\")",
+  "vocabTheme": "Pain points, friction, workflow",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Cleft sentences (\"What users struggle with is...\")",
+    "grammarSummary": "Great product demos never open with a random tour of buttons. Hook your audience in thirty seconds by framing the customer pain point with wh-cleft emphasis (\"What users struggle with most is...\", \"What slows teams down most is...\"), then show how the new workflow removes that friction.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What frustrates finance teams most is manually reconciling PDF invoices across three tabs.",
+      "Before I click into the prototype, what matters most is seeing where friction hits today's workflow.",
+      "Despite having powerful filters, our old dashboard forced admins through six extra clicks."
+    ],
+    "indonesianNote": "Sebelum menampilkan demo produk, jangan langsung menekan tombol satu per satu. Gunakan kalimat cleft (\"What frustrates users most is...\", \"What matters most is...\") untuk menyoroti masalah utama pengguna terlebih dahulu agar audiens langsung paham nilai solusimu.",
+    "vocab": [
+      {
+        "word": "pain point",
+        "pos": "noun",
+        "ipa": "/peɪn pɔɪnt/",
+        "meaningEn": "A recurring frustration or obstacle users face in a workflow",
+        "glossId": "titik kendala utama pengguna",
+        "example": "Slow invoice approvals emerged as our customers' top pain point."
+      },
+      {
+        "word": "friction",
+        "pos": "noun",
+        "ipa": "/ˈfrɪkʃən/",
+        "meaningEn": "Unnecessary steps or effort that slow users down in a product",
+        "glossId": "hambatan alur penggunaan",
+        "example": "Auto-filling company tax IDs removed major onboarding friction."
+      },
+      {
+        "word": "workflow",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkfloʊ/",
+        "meaningEn": "The end-to-end sequence of steps a user follows to finish a job",
+        "glossId": "alur kerja pengguna",
+        "example": "The redesigned workflow trims expense submission from ten minutes to two."
+      },
+      {
+        "word": "workaround",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkəraʊnd/",
+        "meaningEn": "A temporary manual trick users invent to bypass a product gap",
+        "glossId": "cara akal-akalan sementara",
+        "example": "Half our enterprise clients built spreadsheet workarounds for bulk edits."
+      },
+      {
+        "word": "drop-off",
+        "pos": "noun",
+        "ipa": "/ˈdrɑːpɔːf/",
+        "meaningEn": "The point where users abandon a flow before completing a task",
+        "glossId": "tingkat pengguna berhenti",
+        "example": "Simplifying step two cut mobile signup drop-off by eighteen percent."
+      },
+      {
+        "word": "streamline",
+        "pos": "verb",
+        "ipa": "/ˈstriːmlaɪn/",
+        "meaningEn": "To make a process simpler, faster, and free of wasted steps",
+        "glossId": "menyederhanakan alur proses",
+        "example": "Our new approval drawer streamlines weekly payroll reviews."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s271-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to spotlight the customer's biggest pain point before a demo.",
+      "targetSentence": "What frustrates users most is switching between three billing tabs.",
+      "wordTiles": [
+        "what",
+        "frustrates",
+        "users",
+        "most",
+        "is",
+        "switching",
+        "between",
+        "three",
+        "billing",
+        "tabs",
+        "frustrated",
+        "which"
+      ],
+      "hint": "Start with the cleft phrase \"What frustrates users most is\".",
+      "explanation": "Wh-cleft sentences focus executive attention on the exact friction your demo solves."
+    },
+    {
+      "id": "s271-ex02",
+      "type": "word_bank",
+      "prompt": "Build a demo opener that sets context before sharing your screen.",
+      "targetSentence": "What matters most before the demo is understanding the current workflow friction.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "before",
+        "the",
+        "demo",
+        "is",
+        "understanding",
+        "the",
+        "current",
+        "workflow",
+        "friction",
+        "understood",
+        "that"
+      ],
+      "hint": "Use \"What matters most before the demo is\".",
+      "explanation": "Framing the problem first makes every UI improvement feel purposeful."
+    },
+    {
+      "id": "s271-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to contrast an old feature with real user drop-off.",
+      "targetSentence": "Despite having rich reports, admins still relied on spreadsheet workarounds.",
+      "wordTiles": [
+        "despite",
+        "having",
+        "rich",
+        "reports",
+        "admins",
+        "still",
+        "relied",
+        "on",
+        "spreadsheet",
+        "workarounds",
+        "although",
+        "relying"
+      ],
+      "hint": "Begin with \"Despite having rich reports\".",
+      "explanation": "Showing why users invented workarounds proves the problem is urgent and real."
+    },
+    {
+      "id": "s271-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the demo transition: \"We ___ want to walk through the old five-step flow briefly so the contrast stands out.\"",
+      "targetSentence": "We might want to walk through the old five-step flow briefly so the contrast stands out.",
+      "options": [
+        "might",
+        "did",
+        "have",
+        "must"
+      ],
+      "correctOption": "might",
+      "explanation": "\"We might want to\" smoothly introduces a short before-and-after demo comparison."
+    },
+    {
+      "id": "s271-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right deduction: \"That extra verification screen ___ caused half of our mobile signup drop-off.\"",
+      "targetSentence": "That extra verification screen must have caused half of our mobile signup drop-off.",
+      "options": [
+        "might causing",
+        "must has",
+        "could had",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have caused\" connects user analytics cleanly to the UI friction you are about to fix."
+    },
+    {
+      "id": "s271-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the cleft sentence grammar error.",
+      "flawedSentence": "What slows support agents most are copying ticket IDs by hand.",
+      "targetSentence": "What slows support agents most is copying ticket IDs by hand.",
+      "options": [
+        "Which slows support agents most is copying ticket IDs by hand.",
+        "What slows support agents most is copying ticket IDs by hand.",
+        "What slows support agents most being copying ticket IDs by hand.",
+        "What slow support agents most is copying ticket IDs by hand."
+      ],
+      "correctOption": "What slows support agents most is copying ticket IDs by hand.",
+      "explanation": "A wh-cleft clause focusing on a single gerund activity (\"copying...\") takes the singular verb \"is\"."
+    },
+    {
+      "id": "s271-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this crisp problem-first demo introduction.",
+      "targetSentence": "What helps customers most in this release is streamlining approval into a single click.",
+      "hint": "Listen for \"What helps customers most\" and \"streamlining approval\".",
+      "explanation": "Links user benefit directly to the core workflow improvement."
+    },
+    {
+      "id": "s271-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this engaging pre-demo hook aloud before clicking into your slides.",
+      "targetSentence": "In spite of loving our core product, managers still lose twenty minutes every Friday to manual exports.",
+      "phoneticTip": "Pause briefly after \"product\" and emphasize \"twenty minutes every Friday\".",
+      "explanation": "Quantifying lost time makes your upcoming demo immediately memorable."
+    },
+    {
+      "id": "s271-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling menyulitkan pengguna saat ini adalah alur verifikasi manual yang memicu banyak pengguna berhenti.",
+      "prompt": "Translate into English: \"Yang paling menyulitkan pengguna saat ini adalah alur verifikasi manual yang memicu banyak pengguna berhenti.\"",
+      "targetSentence": "What frustrates users most today is the manual verification workflow driving high drop-off.",
+      "options": [
+        "Despite having zero drop-off, users asked for more manual verification steps.",
+        "Manual verification workflows already solved every pain point for our users.",
+        "What frustrates users most today is the manual verification workflow driving high drop-off.",
+        "We might want to add three extra verification steps before the demo."
+      ],
+      "correctOption": "What frustrates users most today is the manual verification workflow driving high drop-off.",
+      "explanation": "\"Yang paling menyulitkan pengguna\" diterjemahkan tajam dengan struktur cleft \"What frustrates users most...\"."
+    },
+    {
+      "id": "s271-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Before I share my screen, let me highlight the exact pain point that forced teams into spreadsheet workarounds.\"",
+      "targetSentence": "Sebelum saya membagikan layar, izinkan saya menyoroti titik kendala utama yang memaksa tim memakai cara akal-akalan di spreadsheet.",
+      "options": [
+        "Sebelum saya membagikan layar, izinkan saya menyoroti titik kendala utama yang memaksa tim memakai cara akal-akalan di spreadsheet.",
+        "Setelah saya membagikan layar, kita akan membahas spreadsheet tanpa melihat kendala pengguna.",
+        "Saya tidak perlu membagikan layar karena semua kendala pengguna sudah selesai kemarin.",
+        "Tim tidak pernah menggunakan spreadsheet karena alur kerja lama sudah sangat cepat."
+      ],
+      "correctOption": "Sebelum saya membagikan layar, izinkan saya menyoroti titik kendala utama yang memaksa tim memakai cara akal-akalan di spreadsheet.",
+      "explanation": "\"Pain point\" = \"titik kendala utama\", dan \"workarounds\" = \"cara akal-akalan sementara\"."
+    },
+    {
+      "id": "s271-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each product-demo term with its Indonesian meaning.",
+      "targetSentence": "Matched four product-demo framing terms.",
+      "pairs": [
+        {
+          "left": "pain point",
+          "right": "titik kendala utama pengguna"
+        },
+        {
+          "left": "friction",
+          "right": "hambatan alur penggunaan"
+        },
+        {
+          "left": "workaround",
+          "right": "cara akal-akalan sementara"
+        },
+        {
+          "left": "streamline",
+          "right": "menyederhanakan alur proses"
+        }
+      ],
+      "explanation": "Core vocabulary for framing user problems compellingly before demos."
+    },
+    {
+      "id": "s271-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this pre-demo coaching exchange in logical order.",
+      "targetSentence": "Emma: Should I open Friday's stakeholder demo by walking through all six new settings? Mark: We might want to hold the settings tour—what hooks executives most is seeing the pain point first. Emma: Great tip—I will open with the twelve-minute workaround story, then show how one click streamlines it.",
+      "dialogueLines": [
+        {
+          "speaker": "Emma",
+          "text": "Great tip—I will open with the twelve-minute workaround story, then show how one click streamlines it."
+        },
+        {
+          "speaker": "Emma",
+          "text": "Should I open Friday's stakeholder demo by walking through all six new settings?"
+        },
+        {
+          "speaker": "Mark",
+          "text": "We might want to hold the settings tour—what hooks executives most is seeing the pain point first."
+        }
+      ],
+      "correctOrder": [
+        "Emma: Should I open Friday's stakeholder demo by walking through all six new settings?",
+        "Mark: We might want to hold the settings tour—what hooks executives most is seeing the pain point first.",
+        "Emma: Great tip—I will open with the twelve-minute workaround story, then show how one click streamlines it."
+      ],
+      "explanation": "Feature-tour instinct -> problem-first coaching -> sharp narrative demo plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s271-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 270,
+      "prompt": "[Review from Stage 270] Complete the roadmap alignment line: \"Locking the API contract lets frontend and backend ___ development.\"",
+      "targetSentence": "Locking the API contract lets frontend and backend parallelize development.",
+      "options": [
+        "rollback",
+        "concede",
+        "parallelize",
+        "escalate"
+      ],
+      "correctOption": "parallelize",
+      "explanation": "Reviews Stage 270 cross-functional sequencing vocabulary."
+    },
+    {
+      "id": "s271-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "prompt": "[Review from Stage 269] Choose the right noun: \"A twenty-percent drop in churn became our strongest ___ for leadership.\"",
+      "targetSentence": "A twenty-percent drop in churn became our strongest proof point for leadership.",
+      "options": [
+        "guard clause",
+        "parking lot",
+        "blind spot",
+        "proof point"
+      ],
+      "correctOption": "proof point",
+      "explanation": "Reviews Stage 269 evidence-backed stakeholder persuasion."
+    }
+  ],
+  "contentStatus": "authored"
+}

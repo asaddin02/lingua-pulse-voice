@@ -1,0 +1,310 @@
+{
+  "stageId": 49,
+  "stageNumber": 49,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Inside Your Home & Rooms",
+  "focusTag": "there_is_are",
+  "grammarFocus": "There isn't / There aren't any",
+  "vocabTheme": "Kitchen, balcony, hallway, bathroom",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "There isn't / There aren't any",
+    "grammarSummary": "Use \"There isn't a/an...\" to say one thing is missing in a room, and \"There aren't any...\" when plural items are not there.",
+    "grammarFormula": "There is (isn't) + a/an + singular noun | There are (aren't) + plural noun",
+    "grammarExamples": [
+      "There isn't a balcony in my studio apartment.",
+      "There aren't any chairs in the narrow hallway.",
+      "Is there a clean towel in the bathroom?"
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia kita cukup memakai \"tidak ada\" untuk tunggal maupun jamak, tetapi bahasa Inggris membedakan \"There isn't a...\" (tunggal) dan \"There aren't any...\" (jamak).",
+    "vocab": [
+      {
+        "word": "kitchen",
+        "pos": "noun",
+        "ipa": "/ˈkɪtʃɪn/",
+        "meaningEn": "The room where you cook and prepare meals",
+        "glossId": "dapur",
+        "example": "There is a bright window above the kitchen sink."
+      },
+      {
+        "word": "balcony",
+        "pos": "noun",
+        "ipa": "/ˈbælkəni/",
+        "meaningEn": "An outdoor platform attached to an upper floor",
+        "glossId": "balkon",
+        "example": "We drink morning coffee on the small balcony."
+      },
+      {
+        "word": "hallway",
+        "pos": "noun",
+        "ipa": "/ˈhɔːlweɪ/",
+        "meaningEn": "A long narrow passage connecting rooms inside",
+        "glossId": "lorong",
+        "example": "Leave your wet shoes neatly in the hallway."
+      },
+      {
+        "word": "bathroom",
+        "pos": "noun",
+        "ipa": "/ˈbæθruːm/",
+        "meaningEn": "A room with a shower, sink, and toilet",
+        "glossId": "kamar mandi",
+        "example": "There is a big mirror inside the bathroom."
+      },
+      {
+        "word": "window",
+        "pos": "noun",
+        "ipa": "/ˈwɪndoʊ/",
+        "meaningEn": "A glass opening in a wall for light",
+        "glossId": "jendela",
+        "example": "Open the bedroom window for fresh air."
+      },
+      {
+        "word": "closet",
+        "pos": "noun",
+        "ipa": "/ˈklɑːzɪt/",
+        "meaningEn": "A built-in space for hanging clothes",
+        "glossId": "lemari pakaian",
+        "example": "Hang your winter coat inside the closet."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s49-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say the apartment has no balcony.",
+      "targetSentence": "There isn't a balcony in this room.",
+      "wordTiles": [
+        "there",
+        "isn't",
+        "a",
+        "balcony",
+        "in",
+        "this",
+        "room",
+        "aren't",
+        "any"
+      ],
+      "hint": "Use \"isn't a\" for a singular room feature.",
+      "explanation": "Singular \"balcony\" pairs with \"There isn't a\"."
+    },
+    {
+      "id": "s49-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence saying there are no rugs in the hallway.",
+      "targetSentence": "There aren't any rugs in the hallway.",
+      "wordTiles": [
+        "there",
+        "aren't",
+        "any",
+        "rugs",
+        "in",
+        "the",
+        "hallway",
+        "isn't",
+        "a"
+      ],
+      "hint": "Use \"aren't any\" before plural \"rugs\".",
+      "explanation": "Plural negatives use \"There aren't any\" + plural noun."
+    },
+    {
+      "id": "s49-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about a kitchen window.",
+      "targetSentence": "Is there a window in the kitchen?",
+      "wordTiles": [
+        "is",
+        "there",
+        "a",
+        "window",
+        "in",
+        "the",
+        "kitchen",
+        "are",
+        "any"
+      ],
+      "hint": "Start a singular question with \"Is there\".",
+      "explanation": "Invert \"there is\" to \"Is there\" for questions."
+    },
+    {
+      "id": "s49-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"There ___ a closet near the front door.\"",
+      "targetSentence": "There isn't a closet near the front door.",
+      "options": [
+        "isn't",
+        "aren't",
+        "don't",
+        "not"
+      ],
+      "correctOption": "isn't",
+      "explanation": "Use \"isn't\" with singular \"a closet\"."
+    },
+    {
+      "id": "s49-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"There aren't ___ clean glasses in the kitchen.\"",
+      "targetSentence": "There aren't any clean glasses in the kitchen.",
+      "options": [
+        "is",
+        "a",
+        "any",
+        "an"
+      ],
+      "correctOption": "any",
+      "explanation": "Use \"any\" in negative plural sentences with \"There aren't\"."
+    },
+    {
+      "id": "s49-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the singular/plural agreement error.",
+      "flawedSentence": "There isn't any shelves in the bathroom.",
+      "targetSentence": "There aren't any shelves in the bathroom.",
+      "options": [
+        "There aren't a shelf in the bathroom.",
+        "There aren't any shelves in the bathroom.",
+        "There isn't a shelves in the bathroom.",
+        "There not any shelves in the bathroom."
+      ],
+      "correctOption": "There aren't any shelves in the bathroom.",
+      "explanation": "\"Shelves\" is plural, so it requires \"There aren't any\"."
+    },
+    {
+      "id": "s49-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type what the landlord says.",
+      "targetSentence": "There is a bright kitchen and a clean bathroom.",
+      "hint": "Listen for \"kitchen\" and \"bathroom\".",
+      "explanation": "Positive \"There is\" introduces singular rooms clearly."
+    },
+    {
+      "id": "s49-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud clearly to describe a small flat.",
+      "targetSentence": "There aren't any stairs, so the hallway is easy to walk.",
+      "phoneticTip": "Link \"aren't any\" smoothly and stress \"stairs\" and \"hallway\".",
+      "explanation": "Natural pronunciation of \"aren't any\" helps in apartment tours."
+    },
+    {
+      "id": "s49-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tidak ada balkon di kamar tidur ini.",
+      "prompt": "Translate into English: \"Tidak ada balkon di kamar tidur ini.\"",
+      "targetSentence": "There isn't a balcony in this bedroom.",
+      "options": [
+        "There aren't any balconies in the kitchen.",
+        "This balcony isn't in the hallway.",
+        "There is a big balcony in this bedroom.",
+        "There isn't a balcony in this bedroom."
+      ],
+      "correctOption": "There isn't a balcony in this bedroom.",
+      "explanation": "\"Tidak ada balkon\" (tunggal) = \"There isn't a balcony\"."
+    },
+    {
+      "id": "s49-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"There aren't any chairs on the balcony.\"",
+      "targetSentence": "Tidak ada kursi sama sekali di balkon.",
+      "options": [
+        "Tidak ada kursi sama sekali di balkon.",
+        "Ada dua kursi baru di dapur.",
+        "Kursi di kamar mandi sangat bersih.",
+        "Tidak ada jendela besar di lorong."
+      ],
+      "correctOption": "Tidak ada kursi sama sekali di balkon.",
+      "explanation": "\"There aren't any chairs\" diterjemahkan alami menjadi \"Tidak ada kursi sama sekali\"."
+    },
+    {
+      "id": "s49-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each room or home feature with its Indonesian meaning.",
+      "targetSentence": "Matched four home and room words.",
+      "pairs": [
+        {
+          "left": "kitchen",
+          "right": "dapur"
+        },
+        {
+          "left": "balcony",
+          "right": "balkon"
+        },
+        {
+          "left": "hallway",
+          "right": "lorong"
+        },
+        {
+          "left": "closet",
+          "right": "lemari pakaian"
+        }
+      ],
+      "explanation": "Core vocabulary for describing rooms inside a home."
+    },
+    {
+      "id": "s49-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this apartment viewing exchange into natural order.",
+      "targetSentence": "Renter: Is there a closet in the bedroom? Agent: Yes, there is a wide closet beside the window. Renter: Nice, and there aren't any noisy pipes here.",
+      "dialogueLines": [
+        {
+          "speaker": "Agent",
+          "text": "Yes, there is a wide closet beside the window."
+        },
+        {
+          "speaker": "Renter",
+          "text": "Nice, and there aren't any noisy pipes here."
+        },
+        {
+          "speaker": "Renter",
+          "text": "Is there a closet in the bedroom?"
+        }
+      ],
+      "correctOrder": [
+        "Renter: Is there a closet in the bedroom?",
+        "Agent: Yes, there is a wide closet beside the window.",
+        "Renter: Nice, and there aren't any noisy pipes here."
+      ],
+      "explanation": "Ask about the room feature first, hear the answer, then react."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s49-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 10,
+      "prompt": "[Review from Stage 10] Complete the check-in question: \"___ this your room key?\"",
+      "targetSentence": "Is this your room key?",
+      "options": [
+        "Are",
+        "Is",
+        "Do",
+        "Am"
+      ],
+      "correctOption": "Is",
+      "explanation": "Singular \"this\" takes \"Is\" in Yes/No questions."
+    },
+    {
+      "id": "s49-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 48,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tolong duduk di kursi depan.",
+      "prompt": "[Review from Stage 48] Translate: \"Tolong duduk di kursi depan.\"",
+      "targetSentence": "Please sit in the front seat.",
+      "options": [
+        "Please cross the old bridge.",
+        "Please take the morning ferry.",
+        "Please leave the front street.",
+        "Please sit in the front seat."
+      ],
+      "correctOption": "Please sit in the front seat.",
+      "explanation": "Reviews Stage 48 \"sit\" vs. \"seat\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

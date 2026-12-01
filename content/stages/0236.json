@@ -1,0 +1,321 @@
+{
+  "stageId": 236,
+  "stageNumber": 236,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Structuring a 2-Minute Mini Presentation",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Signposting (First, Moving on, To wrap up)",
+  "vocabTheme": "Topics, transitions, conclusions",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Signposting (First, Moving on, To wrap up)",
+    "grammarSummary": "Guide listeners effortlessly through a two-minute talk using clear signposting phrases for your opening, main transitions, and final takeaway.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "First, I'd like to outline why our onboarding checklist needs a simpler flow.",
+      "Moving on to costs, if we reused existing templates, we would save twenty percent.",
+      "To wrap up, please let me know if you have any questions about the timeline."
+    ],
+    "indonesianNote": "Kata penanda alur (signposting) seperti \"First\", \"Moving on to...\", dan \"To wrap up\" membantu audiens mengikuti perpindahan topik tanpa bingung selama presentasi singkat.",
+    "vocab": [
+      {
+        "word": "signpost",
+        "pos": "verb",
+        "ipa": "/ˈsaɪnpoʊst/",
+        "meaningEn": "To signal clearly what comes next in a talk",
+        "glossId": "memberi penanda alur",
+        "example": "Strong speakers signpost each transition so listeners stay engaged."
+      },
+      {
+        "word": "outline",
+        "pos": "verb",
+        "ipa": "/ˈaʊtlaɪn/",
+        "meaningEn": "To summarize the main structure of a topic briefly",
+        "glossId": "memaparkan garis besar",
+        "example": "Let me outline three quick steps before we dive into details."
+      },
+      {
+        "word": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "meaningEn": "A smooth bridge from one section of a talk to another",
+        "glossId": "peralihan topik",
+        "example": "A clean transition prevents your presentation from feeling abrupt."
+      },
+      {
+        "word": "wrap up",
+        "pos": "phrasal verb",
+        "ipa": "/ræp ʌp/",
+        "meaningEn": "To bring a speech or meeting to a neat close",
+        "glossId": "menutup pembahasan",
+        "example": "To wrap up, I will share our target launch date."
+      },
+      {
+        "word": "audience",
+        "pos": "noun",
+        "ipa": "/ˈɔːdiəns/",
+        "meaningEn": "The group of people listening to a presentation",
+        "glossId": "audiens",
+        "example": "Keep eye contact with your audience during key numbers."
+      },
+      {
+        "word": "recap",
+        "pos": "verb",
+        "ipa": "/ˈriːkæp/",
+        "meaningEn": "To restate the main points briefly at the end",
+        "glossId": "merangkum ulang",
+        "example": "Before closing, let's recap the two recommendations on this slide."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s236-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open a two-minute talk clearly.",
+      "targetSentence": "First, I would like to outline our new onboarding plan.",
+      "wordTiles": [
+        "first",
+        "i",
+        "would",
+        "like",
+        "to",
+        "outline",
+        "our",
+        "new",
+        "onboarding",
+        "plan",
+        "will",
+        "outlining"
+      ],
+      "hint": "Start with \"First,\" followed by \"I would like to outline...\".",
+      "explanation": "\"First, I would like to outline...\" sets clear expectations at the start of a talk."
+    },
+    {
+      "id": "s236-ex02",
+      "type": "word_bank",
+      "prompt": "Build a transition sentence connecting budget and impact.",
+      "targetSentence": "Moving on to budget, if we simplified packaging, we would save money.",
+      "wordTiles": [
+        "moving",
+        "on",
+        "to",
+        "budget",
+        "if",
+        "we",
+        "simplified",
+        "packaging",
+        "we",
+        "would",
+        "save",
+        "money",
+        "move",
+        "saving"
+      ],
+      "hint": "Begin with \"Moving on to budget,\".",
+      "explanation": "\"Moving on to...\" signals a clean shift to the next presentation section."
+    },
+    {
+      "id": "s236-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask your audience for a quick check-in.",
+      "targetSentence": "Could you tell me if the slide text is easy to read?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "if",
+        "the",
+        "slide",
+        "text",
+        "is",
+        "easy",
+        "to",
+        "read",
+        "are",
+        "reading"
+      ],
+      "hint": "Use \"Could you tell me if...\" before checking readability.",
+      "explanation": "Polite indirect questions engage the audience before diving into data."
+    },
+    {
+      "id": "s236-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the closing signpost: \"To ___ up, our pilot cut support wait times in half.\"",
+      "targetSentence": "To wrap up, our pilot cut support wait times in half.",
+      "options": [
+        "wrap",
+        "turn",
+        "make",
+        "bring"
+      ],
+      "correctOption": "wrap",
+      "explanation": "\"To wrap up\" is the standard idiomatic signpost for closing a short presentation."
+    },
+    {
+      "id": "s236-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional benefit: \"If we launched next month, regional branches ___ have time to train.\"",
+      "targetSentence": "If we launched next month, regional branches would have time to train.",
+      "options": [
+        "will",
+        "have",
+        "were",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "Second conditional \"If we launched..., ... would have\" frames a realistic proposal."
+    },
+    {
+      "id": "s236-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the transition phrasing.",
+      "flawedSentence": "Move on the next point, I would like to share customer feedback.",
+      "targetSentence": "Moving on to the next point, I would like to share customer feedback.",
+      "options": [
+        "Moving on the next point, I will like to share customer feedback.",
+        "Moving at the next point, I would like to share customer feedback.",
+        "Moving on to the next point, I would like to share customer feedback.",
+        "Moved on to the next point, I would like sharing customer feedback."
+      ],
+      "correctOption": "Moving on to the next point, I would like to share customer feedback.",
+      "explanation": "The correct transition phrase is \"Moving on to + noun phrase\"."
+    },
+    {
+      "id": "s236-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact presentation closing line.",
+      "targetSentence": "To recap, we have three goals and a realistic budget.",
+      "hint": "Starts with \"To recap,\".",
+      "explanation": "\"To recap\" tells the audience you are summarizing your main points."
+    },
+    {
+      "id": "s236-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this signposted transition aloud with a brief pause after the comma.",
+      "targetSentence": "That brings me to my final point, which would save everyone an hour weekly.",
+      "phoneticTip": "Pause lightly after \"final point\" and emphasize \"save everyone\".",
+      "explanation": "Pausing right after a signpost lets the audience reset their attention."
+    },
+    {
+      "id": "s236-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sebagai penutup, mari kita rangkum dua langkah utama untuk bulan depan.",
+      "prompt": "Translate into English: \"Sebagai penutup, mari kita rangkum dua langkah utama untuk bulan depan.\"",
+      "targetSentence": "To wrap up, let's recap the two main steps for next month.",
+      "options": [
+        "To wrap up, let's recap the two main steps for next month.",
+        "Moving on, we started two extra steps last month.",
+        "To wrap up, let's delay every step until next year.",
+        "First of all, let's skip the two steps for next month."
+      ],
+      "correctOption": "To wrap up, let's recap the two main steps for next month.",
+      "explanation": "\"Sebagai penutup\" maps naturally to \"To wrap up\", and \"rangkum\" to \"recap\"."
+    },
+    {
+      "id": "s236-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"First, I will outline the problem; then we will look at solutions.\"",
+      "targetSentence": "Pertama, saya akan memaparkan garis besar masalahnya; lalu kita akan melihat solusinya.",
+      "options": [
+        "Selanjutnya, kita tidak perlu membahas masalah yang muncul.",
+        "Pertama, saya akan memaparkan garis besar masalahnya; lalu kita akan melihat solusinya.",
+        "Pertama, audiens akan menulis ulang seluruh jadwal rapat kita.",
+        "Terakhir, saya sudah menutup masalahnya tanpa membahas solusi."
+      ],
+      "correctOption": "Pertama, saya akan memaparkan garis besar masalahnya; lalu kita akan melihat solusinya.",
+      "explanation": "\"Outline\" diterjemahkan sebagai \"memaparkan garis besar\" agar terasa alami dalam presentasi."
+    },
+    {
+      "id": "s236-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each presentation term with its Indonesian meaning.",
+      "targetSentence": "Matched four presentation structure terms.",
+      "pairs": [
+        {
+          "left": "outline",
+          "right": "memaparkan garis besar"
+        },
+        {
+          "left": "transition",
+          "right": "peralihan topik"
+        },
+        {
+          "left": "wrap up",
+          "right": "menutup pembahasan"
+        },
+        {
+          "left": "recap",
+          "right": "merangkum ulang"
+        }
+      ],
+      "explanation": "Core vocabulary for organizing a crisp two-minute presentation."
+    },
+    {
+      "id": "s236-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this mini-presentation rehearsal feedback in logical order.",
+      "targetSentence": "Coach: Your opening sounded clear, though the middle felt slightly rushed. Nadia: If I added a short pause before moving on, would that help? Coach: Definitely—clear transitions give your audience time to absorb each point.",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Definitely—clear transitions give your audience time to absorb each point."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Your opening sounded clear, though the middle felt slightly rushed."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "If I added a short pause before moving on, would that help?"
+        }
+      ],
+      "correctOrder": [
+        "Coach: Your opening sounded clear, though the middle felt slightly rushed.",
+        "Nadia: If I added a short pause before moving on, would that help?",
+        "Coach: Definitely—clear transitions give your audience time to absorb each point."
+      ],
+      "explanation": "Identify pacing issue -> propose a transition pause -> confirm the improvement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s236-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 235,
+      "prompt": "[Review from Stage 235] Complete the deduction: \"She ___ have left early because her coat is gone.\"",
+      "targetSentence": "She must have left early because her coat is gone.",
+      "options": [
+        "can't",
+        "would",
+        "used to",
+        "must"
+      ],
+      "correctOption": "must",
+      "explanation": "Reviews Stage 235 strong past deduction with \"must have + past participle\"."
+    },
+    {
+      "id": "s236-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 145,
+      "prompt": "[Review from Stage 145] Complete the casual suggestion: \"___ we grab sushi before the seven o'clock show?\"",
+      "targetSentence": "Shall we grab sushi before the seven o'clock show?",
+      "options": [
+        "Do",
+        "Shall",
+        "Would",
+        "Are"
+      ],
+      "correctOption": "Shall",
+      "explanation": "Reviews Stage 145 polite suggestions with \"Shall we...?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

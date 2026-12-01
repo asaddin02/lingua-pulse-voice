@@ -1,0 +1,320 @@
+{
+  "stageId": 404,
+  "stageNumber": 404,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Handling Hostile or Loaded Questions",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Reframing the premise calmly",
+  "vocabTheme": "Press, debates, tough boards",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Handling Hostile or Loaded Questions",
+    "grammarSummary": "When journalists or skeptical directors embed an unfair assumption in a question, decline the flawed premise calmly, pivot to verified facts, and anchor your reply with C1 inversion, subjunctive standards, or conditional framing.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom is a complex operational trade-off as binary as that question implies.",
+      "It is imperative that we examine the full audit record rather than a single isolated quarter.",
+      "Had we ignored customer privacy concerns, independent regulators would never have certified our platform."
+    ],
+    "indonesianNote": "Saat menghadapi pertanyaan menjebak (loaded question) dari media atau dewan, jangan langsung menerima asumsi salahnya; koreksi premis dengan tenang lalu arahkan kembali ke data yang terverifikasi.",
+    "vocab": [
+      {
+        "word": "premise",
+        "pos": "noun",
+        "ipa": "/ˈprɛmɪs/",
+        "meaningEn": "An underlying assumption on which a question or claim rests",
+        "glossId": "asumsi dasar",
+        "example": "I have to respectfully challenge the premise that growth stalled last quarter."
+      },
+      {
+        "word": "reframe",
+        "pos": "verb",
+        "ipa": "/ˌriːˈfreɪm/",
+        "meaningEn": "To shift the perspective of a debate onto fairer terms",
+        "glossId": "membingkai ulang",
+        "example": "She calmly reframed the journalist's critique around long-term patient safety."
+      },
+      {
+        "word": "composure",
+        "pos": "noun",
+        "ipa": "/kəmˈpoʊʒər/",
+        "meaningEn": "Steady self-control and calm demeanor under intense pressure",
+        "glossId": "ketenangan diri",
+        "example": "Maintaining composure during hostile press Q&A protects executive credibility."
+      },
+      {
+        "word": "unsubstantiated",
+        "pos": "adjective",
+        "ipa": "/ˌʌnsəbˈstænʃieɪtɪd/",
+        "meaningEn": "Not backed by verifiable evidence or documented facts",
+        "glossId": "tidak berdasar bukti",
+        "example": "We do not comment on unsubstantiated market rumors before filings are public."
+      },
+      {
+        "word": "deflect",
+        "pos": "verb",
+        "ipa": "/dɪˈflɛkt/",
+        "meaningEn": "To evade a direct question rather than addressing its substance",
+        "glossId": "mengelak pertanyaan",
+        "example": "Audiences notice immediately when a spokesperson tries to deflect instead of answering."
+      },
+      {
+        "word": "verifiable",
+        "pos": "adjective",
+        "ipa": "/ˈvɛrɪfaɪəbəl/",
+        "meaningEn": "Capable of being independently checked and confirmed as true",
+        "glossId": "dapat diverifikasi",
+        "example": "Every compliance figure in our briefing is backed by verifiable audit logs."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s404-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to challenge a loaded premise with calm authority.",
+      "targetSentence": "Seldom does a loaded question capture the full operational reality.",
+      "wordTiles": [
+        "seldom",
+        "does",
+        "a",
+        "loaded",
+        "question",
+        "capture",
+        "the",
+        "full",
+        "operational",
+        "reality",
+        "captures",
+        "do"
+      ],
+      "hint": "Start with negative inversion 'Seldom does'.",
+      "explanation": "Inverting 'does' before the singular subject requires the base verb 'capture'."
+    },
+    {
+      "id": "s404-ex02",
+      "type": "word_bank",
+      "prompt": "Build a principled press-briefing standard using the mandative subjunctive.",
+      "targetSentence": "It is imperative that our response rely on verifiable facts alone.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "our",
+        "response",
+        "rely",
+        "on",
+        "verifiable",
+        "facts",
+        "alone",
+        "relies",
+        "relying"
+      ],
+      "hint": "Use the bare infinitive 'rely' after 'imperative that'.",
+      "explanation": "Formal press standards use the mandative subjunctive ('rely', not 'relies')."
+    },
+    {
+      "id": "s404-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to counter an unfair accusation with an inverted conditional.",
+      "targetSentence": "Had we concealed the outage, independent monitors would have flagged it immediately.",
+      "wordTiles": [
+        "had",
+        "we",
+        "concealed",
+        "the",
+        "outage",
+        "independent",
+        "monitors",
+        "would",
+        "have",
+        "flagged",
+        "it",
+        "immediately",
+        "if",
+        "has"
+      ],
+      "hint": "Begin directly with 'Had we concealed' (no 'if').",
+      "explanation": "Inverted third conditional refutes an accusation with a logical counterfactual."
+    },
+    {
+      "id": "s404-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the press rebuttal: \"Not only ___ those allegations unsubstantiated, they also contradict our published filings.\"",
+      "targetSentence": "Not only are those allegations unsubstantiated, they also contradict our published filings.",
+      "options": [
+        "is",
+        "did",
+        "do",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "With plural subject 'those allegations' and adjective 'unsubstantiated', invert 'are'."
+    },
+    {
+      "id": "s404-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional boundary: \"We are happy to share raw benchmarks ___ that journalists cite the full methodology.\"",
+      "targetSentence": "We are happy to share raw benchmarks provided that journalists cite the full methodology.",
+      "options": [
+        "seldom",
+        "provided",
+        "rarely",
+        "albeit"
+      ],
+      "correctOption": "provided",
+      "explanation": "'Provided that' sets a fair transparency condition during media exchanges."
+    },
+    {
+      "id": "s404-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional inversion error.",
+      "flawedSentence": "Were we accepting that flawed premise, we would mislead our own shareholders.",
+      "targetSentence": "Were we to accept that flawed premise, we would mislead our own shareholders.",
+      "options": [
+        "Were we accept that flawed premise, we would mislead our own shareholders.",
+        "Were we to accepted that flawed premise, we would mislead our own shareholders.",
+        "If were we to accept that flawed premise, we would mislead our own shareholders.",
+        "Were we to accept that flawed premise, we would mislead our own shareholders."
+      ],
+      "correctOption": "Were we to accept that flawed premise, we would mislead our own shareholders.",
+      "explanation": "Inverted second conditional uses 'Were + subject + to + base verb'."
+    },
+    {
+      "id": "s404-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact calm reframing statement.",
+      "targetSentence": "Rarely does interrupting a critic with anger strengthen your position on live television.",
+      "hint": "Listen for 'Rarely does' and 'strengthen'.",
+      "explanation": "Highlights composure as a strategic advantage under media scrutiny."
+    },
+    {
+      "id": "s404-ex08",
+      "type": "speak_phrase",
+      "prompt": "Practice delivering this composed premise-reframe aloud.",
+      "targetSentence": "It is essential that we separate unsubstantiated speculation from the documented timeline before drawing conclusions.",
+      "phoneticTip": "Keep an even, unhurried tempo on 'unsubstantiated speculation' and land firmly on 'conclusions'.",
+      "explanation": "Models poised redirection without sounding evasive or defensive."
+    },
+    {
+      "id": "s404-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kami mengabaikan peringatan audit, masalah itu tidak akan terselesaikan dalam sehari.",
+      "prompt": "Translate into formal C1 English: \"Seandainya kami mengabaikan peringatan audit, masalah itu tidak akan terselesaikan dalam sehari.\"",
+      "targetSentence": "Had we ignored the audit alert, the issue would not have been resolved within a day.",
+      "options": [
+        "Provided that we ignored the audit alert, the issue remained unsolved.",
+        "Had we ignored the audit alert, the issue would not have been resolved within a day.",
+        "Seldom did we ignore the audit alert, so the issue was solved quickly.",
+        "Had we ignoring the audit alert, the issue did not resolve in a day."
+      ],
+      "correctOption": "Had we ignored the audit alert, the issue would not have been resolved within a day.",
+      "explanation": "'Seandainya kami mengabaikan...' maps cleanly to inverted third conditional 'Had we ignored...'."
+    },
+    {
+      "id": "s404-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"I need to reframe that premise before addressing your question about pricing.\"",
+      "targetSentence": "Saya perlu meluruskan asumsi dasar tersebut sebelum menjawab pertanyaan Anda mengenai harga.",
+      "options": [
+        "Saya perlu meluruskan asumsi dasar tersebut sebelum menjawab pertanyaan Anda mengenai harga.",
+        "Harga produk kami akan segera disesuaikan berdasarkan saran wartawan hari ini.",
+        "Saya menolak menjawab pertanyaan Anda mengenai harga karena terlalu sensitif.",
+        "Pertanyaan Anda mengenai harga sudah dijelaskan secara rinci dalam brosur lama."
+      ],
+      "correctOption": "Saya perlu meluruskan asumsi dasar tersebut sebelum menjawab pertanyaan Anda mengenai harga.",
+      "explanation": "Menerjemahkan 'reframe that premise' secara diplomatis dan alami menjadi 'meluruskan asumsi dasar tersebut'."
+    },
+    {
+      "id": "s404-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each debate and press-handling word with its Indonesian gloss.",
+      "targetSentence": "Matched four press-handling terms.",
+      "pairs": [
+        {
+          "left": "premise",
+          "right": "asumsi dasar"
+        },
+        {
+          "left": "composure",
+          "right": "ketenangan diri"
+        },
+        {
+          "left": "unsubstantiated",
+          "right": "tidak berdasar bukti"
+        },
+        {
+          "left": "verifiable",
+          "right": "dapat diverifikasi"
+        }
+      ],
+      "explanation": "Builds precision vocabulary for high-pressure Q&A."
+    },
+    {
+      "id": "s404-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this live press Q&A exchange in logical order.",
+      "targetSentence": "Reporter: Why did leadership wait until shareholders complained before auditing safety? Spokesperson: I must clarify that premise—our internal audit began six weeks before the inquiry. Reporter: In that case, when will you publish the independent findings?",
+      "dialogueLines": [
+        {
+          "speaker": "Reporter",
+          "text": "In that case, when will you publish the independent findings?"
+        },
+        {
+          "speaker": "Reporter",
+          "text": "Why did leadership wait until shareholders complained before auditing safety?"
+        },
+        {
+          "speaker": "Spokesperson",
+          "text": "I must clarify that premise—our internal audit began six weeks before the inquiry."
+        }
+      ],
+      "correctOrder": [
+        "Reporter: Why did leadership wait until shareholders complained before auditing safety?",
+        "Spokesperson: I must clarify that premise—our internal audit began six weeks before the inquiry.",
+        "Reporter: In that case, when will you publish the independent findings?"
+      ],
+      "explanation": "Loaded question -> calm premise correction with timeline -> constructive follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s404-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 402,
+      "prompt": "[Review from Stage 402] Choose the concise executive noun: \"Stakeholders respected her ___ when discussing the delayed launch.\"",
+      "targetSentence": "Stakeholders respected her candor when discussing the delayed launch.",
+      "options": [
+        "obfuscate",
+        "jargon",
+        "candor",
+        "cadence"
+      ],
+      "correctOption": "candor",
+      "explanation": "Reviews 'candor' (honest, direct expression) from Stage 402."
+    },
+    {
+      "id": "s404-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 400,
+      "prompt": "[Review from Stage 400] Complete the concessive opening: \"___ the tight schedule, we refused to waive third-party testing.\"",
+      "targetSentence": "Notwithstanding the tight schedule, we refused to waive third-party testing.",
+      "options": [
+        "Provided",
+        "Albeit",
+        "Seldom",
+        "Notwithstanding"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "Reviews 'Notwithstanding + noun phrase' from Stage 400."
+    }
+  ],
+  "contentStatus": "authored"
+}

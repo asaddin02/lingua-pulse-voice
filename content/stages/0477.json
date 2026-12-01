@@ -1,0 +1,324 @@
+{
+  "stageId": 477,
+  "stageNumber": 477,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Turning Complex Data into a Human Story",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Zooming from macro stat to single narrative",
+  "vocabTheme": "Impact, empathy, persuasion",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Zooming from macro stat to single narrative",
+    "grammarSummary": "Raw statistics inform, whereas a single human vignette persuades: zoom smoothly from macro trend to one lived moment, using C2 concessives (\"notwithstanding\", \"albeit\") and litotes (\"hardly\", \"not entirely convinced\") to keep emotional stories grounded in truth.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding a forty-percent drop in clinic wait times, the real measure is one nurse finally making dinner on time.",
+      "A dashboard tells you what shifted, albeit rarely why it mattered to a single household.",
+      "Suffice it to say, raw spreadsheets hardly move hearts until you name the human stake."
+    ],
+    "indonesianNote": "Angka makro menunjukkan skala, tetapi kisah satu individu menghidupkan makna: gunakan transisi \"notwithstanding\" atau \"albeit\" untuk beralih mulus dari statistik ke cerita manusia yang konkret tanpa kehilangan akurasi data.",
+    "vocab": [
+      {
+        "word": "vignette",
+        "pos": "noun",
+        "ipa": "/vɪnˈjɛt/",
+        "meaningEn": "A brief, evocative real-life scene illustrating a larger trend",
+        "glossId": "cuplikan kisah nyata",
+        "example": "Opening with a thirty-second vignette made the national literacy data unforgettable."
+      },
+      {
+        "word": "macro trend",
+        "pos": "noun",
+        "ipa": "/ˈmækroʊ trɛnd/",
+        "meaningEn": "A broad statistical shift unfolding across an entire market or population",
+        "glossId": "tren statistik makro",
+        "example": "Every macro trend hides thousands of quiet daily decisions by ordinary families."
+      },
+      {
+        "word": "humanize",
+        "pos": "verb",
+        "ipa": "/ˈhjuːmənaɪz/",
+        "meaningEn": "To bring relatable human faces and lived stakes to abstract figures",
+        "glossId": "menghidupkan sisi manusiawi",
+        "example": "A single clinic nurse's diary helped humanize our regional telemedicine metrics."
+      },
+      {
+        "word": "anecdote",
+        "pos": "noun",
+        "ipa": "/ˈænɪkdoʊt/",
+        "meaningEn": "A short personal story illuminating an insight or turning point",
+        "glossId": "anekdot yang relevan",
+        "example": "Pair one representative anecdote with verified data so persuasion stays honest."
+      },
+      {
+        "word": "resonance",
+        "pos": "noun",
+        "ipa": "/ˈrɛzənəns/",
+        "meaningEn": "Deep emotional staying power that lingers with listeners long afterward",
+        "glossId": "daya gema emosional",
+        "example": "Numbers earn agreement, yet human resonance inspires people to act."
+      },
+      {
+        "word": "outlier",
+        "pos": "noun",
+        "ipa": "/ˈaʊtlaɪər/",
+        "meaningEn": "An unusual data point far removed from the typical pattern",
+        "glossId": "data pencilan",
+        "example": "Never present a dramatic outlier as though it represented the median customer."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s477-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to zoom from a macro metric to human impact.",
+      "targetSentence": "Notwithstanding impressive quarterly growth, one rural clinic vignette captured the real impact.",
+      "wordTiles": [
+        "notwithstanding",
+        "impressive",
+        "quarterly",
+        "growth",
+        "one",
+        "rural",
+        "clinic",
+        "vignette",
+        "captured",
+        "the",
+        "real",
+        "impact",
+        "outlier",
+        "hardly"
+      ],
+      "hint": "Open with \"Notwithstanding\" to pivot from growth figures to a human scene.",
+      "explanation": "Bridges abstract scale to one vivid, relatable human outcome."
+    },
+    {
+      "id": "s477-ex02",
+      "type": "word_bank",
+      "prompt": "Build a restrained critique of data-only presentations.",
+      "targetSentence": "I am not entirely convinced that raw charts alone spark lasting empathy.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "raw",
+        "charts",
+        "alone",
+        "spark",
+        "lasting",
+        "empathy",
+        "always",
+        "vignette"
+      ],
+      "hint": "Use litotes (\"not entirely convinced\") to argue for narrative framing.",
+      "explanation": "Respects quantitative rigor while explaining why human stories matter."
+    },
+    {
+      "id": "s477-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this ethical boundary for data-driven storytelling.",
+      "targetSentence": "Be that as it may, cherry-picking an outlier hardly honors honest persuasion.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "cherry",
+        "picking",
+        "an",
+        "outlier",
+        "hardly",
+        "honors",
+        "honest",
+        "persuasion",
+        "always",
+        "macro"
+      ],
+      "hint": "Split \"cherry-picking\" into two tiles and pair \"Be that as it may\" with \"hardly\".",
+      "explanation": "Great storytelling stays faithful to the underlying distribution rather than distorting it."
+    },
+    {
+      "id": "s477-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the narrative-data bridge: \"The macro trend showed a 30% time savings, ___ felt most vividly by night-shift nurses.\"",
+      "targetSentence": "The macro trend showed a 30% time savings, albeit felt most vividly by night-shift nurses.",
+      "options": [
+        "unless",
+        "because",
+        "albeit",
+        "whereby"
+      ],
+      "correctOption": "albeit",
+      "explanation": "\"Albeit\" zooms gracefully from a broad percentage to a specific human group."
+    },
+    {
+      "id": "s477-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the C2 summary opener: \"___, humanizing a dense dataset without cutting corners on accuracy takes craft.\"",
+      "targetSentence": "Suffice it to say, humanizing a dense dataset without cutting corners on accuracy takes craft.",
+      "options": [
+        "As though",
+        "Suffice it to say",
+        "Whereby",
+        "Provided that"
+      ],
+      "correctOption": "Suffice it to say",
+      "explanation": "Combines \"Suffice it to say\" with \"cutting corners\" to balance heart and rigor."
+    },
+    {
+      "id": "s477-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that pairs macro evidence with a representative human story cleanly.",
+      "flawedSentence": "Try as analysts might to stack twenty bar charts, but audiences forget numbers without faces.",
+      "targetSentence": "Try as analysts might to stack twenty bar charts, audiences remember the face behind the trend.",
+      "options": [
+        "Try as analysts might to stack twenty bar charts, audiences remember the face behind the trend.",
+        "Trying as analysts might, so audiences remember faces instead of charts.",
+        "Try as analysts might to stack twenty bar charts, but audiences forget numbers without faces.",
+        "Try although analysts might to stack charts, audiences remember faces."
+      ],
+      "correctOption": "Try as analysts might to stack twenty bar charts, audiences remember the face behind the trend.",
+      "explanation": "Avoid pairing inverted concessive \"Try as... might\" with a redundant \"but\"."
+    },
+    {
+      "id": "s477-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact data-storytelling insight.",
+      "targetSentence": "A sharp anecdote works best when it illuminates a verified macro trend rather than an outlier.",
+      "hint": "Listen for \"anecdote\", \"macro trend\", and \"outlier\".",
+      "explanation": "Captures the golden rule of honest data narrative."
+    },
+    {
+      "id": "s477-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this zoom-in transition aloud with warmth and deliberate pacing.",
+      "targetSentence": "Behind that twelve-percent latency drop sits a small merchant in Bandung closing books an hour earlier.",
+      "phoneticTip": "Pause half a beat after \"drop\" and warm your voice on \"a small merchant in Bandung\".",
+      "explanation": "Concrete geography and daily detail turn abstract percentages into lived impact."
+    },
+    {
+      "id": "s477-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Singkat kata, angka statistik memberi keyakinan logis, tetapi cuplikan kisah nyata menumbuhkan empati.",
+      "prompt": "Translate into natural C2 English: \"Singkat kata, angka statistik memberi keyakinan logis, tetapi cuplikan kisah nyata menumbuhkan empati.\"",
+      "targetSentence": "Suffice it to say, statistics build logical conviction, yet a human vignette sparks empathy.",
+      "options": [
+        "Suffice it to say, human vignettes replace the need for verified statistics.",
+        "Statistics hardly ever contribute to logical conviction in persuasive talks.",
+        "Notwithstanding empathy, human vignettes confuse logical statistical arguments.",
+        "Suffice it to say, statistics build logical conviction, yet a human vignette sparks empathy."
+      ],
+      "correctOption": "Suffice it to say, statistics build logical conviction, yet a human vignette sparks empathy.",
+      "explanation": "\"Cuplikan kisah nyata\" translates naturally as \"a human vignette\"."
+    },
+    {
+      "id": "s477-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Humanizing a macro trend helps donors grasp the urgency without distorting the underlying numbers.\"",
+      "targetSentence": "Menghidupkan sisi manusiawi dari tren makro membantu para donatur menangkap urgensinya tanpa mendistorsi data dasarnya.",
+      "options": [
+        "Menghidupkan sisi manusiawi dari tren makro membantu para donatur menangkap urgensinya tanpa mendistorsi data dasarnya.",
+        "Tren makro tidak lagi relevan setelah kisah satu individu diceritakan.",
+        "Menghidupkan sisi manusiawi berarti kita boleh mengubah data dasar demi menarik donatur.",
+        "Para donatur hanya memperhatikan angka makro dan tidak membutuhkan kisah manusia."
+      ],
+      "correctOption": "Menghidupkan sisi manusiawi dari tren makro membantu para donatur menangkap urgensinya tanpa mendistorsi data dasarnya.",
+      "explanation": "\"Humanizing a macro trend\" = menghidupkan sisi manusiawi dari tren makro."
+    },
+    {
+      "id": "s477-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each data-storytelling term with its Indonesian equivalent.",
+      "targetSentence": "Matched four data storytelling terms.",
+      "pairs": [
+        {
+          "left": "vignette",
+          "right": "cuplikan kisah nyata"
+        },
+        {
+          "left": "macro trend",
+          "right": "tren statistik makro"
+        },
+        {
+          "left": "humanize",
+          "right": "menghidupkan sisi manusiawi"
+        },
+        {
+          "left": "outlier",
+          "right": "data pencilan"
+        }
+      ],
+      "explanation": "Key vocabulary for turning complex analytics into persuasive human narratives."
+    },
+    {
+      "id": "s477-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this keynote deck review into natural sequence.",
+      "targetSentence": "Analyst: Slide four already shows our two-million-hour time savings—why add a customer story? Lead: Numbers prove scale, albeit without showing what an extra hour feels like to a tired clinician. Analyst: Got it—I will pair the macro chart with a twenty-second vignette from Surabaya.",
+      "dialogueLines": [
+        {
+          "speaker": "Analyst",
+          "text": "Got it—I will pair the macro chart with a twenty-second vignette from Surabaya."
+        },
+        {
+          "speaker": "Analyst",
+          "text": "Slide four already shows our two-million-hour time savings—why add a customer story?"
+        },
+        {
+          "speaker": "Lead",
+          "text": "Numbers prove scale, albeit without showing what an extra hour feels like to a tired clinician."
+        }
+      ],
+      "correctOrder": [
+        "Analyst: Slide four already shows our two-million-hour time savings—why add a customer story?",
+        "Lead: Numbers prove scale, albeit without showing what an extra hour feels like to a tired clinician.",
+        "Analyst: Got it—I will pair the macro chart with a twenty-second vignette from Surabaya."
+      ],
+      "explanation": "Question narrative need -> contrast scale with lived feeling -> pair chart with vignette."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s477-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 476,
+      "prompt": "[Review from Stage 476] Complete the executive synthesis habit: \"Lead with your ___ within thirty seconds before opening the appendix.\"",
+      "targetSentence": "Lead with your core thesis within thirty seconds before opening the appendix.",
+      "options": [
+        "cure period",
+        "outlier",
+        "core thesis",
+        "detente"
+      ],
+      "correctOption": "core thesis",
+      "explanation": "Reviews Stage 476 executive synthesis anchor \"core thesis\"."
+    },
+    {
+      "id": "s477-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 285,
+      "prompt": "[Review from Stage 285] Confirm a stakeholder's core priority: \"To make sure we are aligned, reducing clinician burnout is your top ___ this year.\"",
+      "targetSentence": "To make sure we are aligned, reducing clinician burnout is your top priority this year.",
+      "options": [
+        "tangent",
+        "waiver",
+        "rumor",
+        "priority"
+      ],
+      "correctOption": "priority",
+      "explanation": "Reviews Stage 285 active-listening confirmation on discovery calls."
+    }
+  ],
+  "contentStatus": "authored"
+}

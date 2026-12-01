@@ -1,0 +1,319 @@
+{
+  "stageId": 422,
+  "stageNumber": 422,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Business & Strategy Metaphors",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Extended metaphors without mixing them",
+  "vocabTheme": "Move the needle, low-hanging fruit, tailwind",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Extended metaphors without mixing them",
+    "grammarSummary": "Strong executive communicators sustain one coherent metaphorical domain—aviation (tailwind, headwind, runway) or agriculture (low-hanging fruit, harvest)—instead of colliding images like \"sailing past low-hanging fruit\". Anchor metaphors with C2 concessions to keep strategic claims disciplined.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding strong regulatory tailwinds, our enterprise unit still faces pricing headwinds.",
+      "I am not entirely convinced that chasing low-hanging fruit will genuinely move the needle.",
+      "Be that as it may, extending our cash runway buys engineering time to build a real moat."
+    ],
+    "indonesianNote": "Dalam bahasa bisnis C2, jaga konsistensi satu ranah metafora (misalnya istilah penerbangan seperti \"tailwind\" dan \"headwind\") agar tidak terjadi metafora campur aduk yang terdengar janggal di ruang rapat eksekutif.",
+    "vocab": [
+      {
+        "word": "move the needle",
+        "pos": "verb phrase",
+        "ipa": "/muːv ðə ˈniːdəl/",
+        "meaningEn": "To produce a measurable, meaningful shift in key results",
+        "glossId": "membawa perubahan berdampak nyata",
+        "example": "Tweaking button colors will rarely move the needle on annual churn."
+      },
+      {
+        "word": "low-hanging fruit",
+        "pos": "noun phrase",
+        "ipa": "/ˌloʊ ˈhæŋɪŋ fruːt/",
+        "meaningEn": "Easy, quick wins that require minimal effort to capture",
+        "glossId": "peluang mudah diraih",
+        "example": "Automating invoice reminders was the most obvious low-hanging fruit on our list."
+      },
+      {
+        "word": "tailwind",
+        "pos": "noun",
+        "ipa": "/ˈteɪlwɪnd/",
+        "meaningEn": "An external trend or force that accelerates growth",
+        "glossId": "faktor pendorong eksternal",
+        "example": "Lower cloud compute costs provided an unexpected tailwind for small AI startups."
+      },
+      {
+        "word": "headwind",
+        "pos": "noun",
+        "ipa": "/ˈhɛdwɪnd/",
+        "meaningEn": "An external obstacle or macro pressure that slows progress",
+        "glossId": "hambatan eksternal pasar",
+        "example": "Currency volatility remained a stubborn headwind across emerging markets."
+      },
+      {
+        "word": "runway",
+        "pos": "noun",
+        "ipa": "/ˈrʌnweɪ/",
+        "meaningEn": "The number of months a company can operate before cash runs out",
+        "glossId": "napas kas operasional",
+        "example": "Trimming discretionary spend stretched our runway from ten months to eighteen."
+      },
+      {
+        "word": "moat",
+        "pos": "noun",
+        "ipa": "/moʊt/",
+        "meaningEn": "A durable competitive advantage that protects market share",
+        "glossId": "keunggulan kompetitif tahan lama",
+        "example": "Proprietary logistics data gradually became the firm's deepest moat."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s422-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to deliver a disciplined strategic skepticism statement.",
+      "targetSentence": "I am not entirely convinced those cosmetic tweaks will move the needle.",
+      "wordTiles": [
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "those",
+        "cosmetic",
+        "tweaks",
+        "will",
+        "move",
+        "the",
+        "needle",
+        "push",
+        "fully"
+      ],
+      "hint": "Use \"not entirely convinced\" followed by \"move the needle\".",
+      "explanation": "Combines polite C2 skepticism with the strategy idiom \"move the needle\"."
+    },
+    {
+      "id": "s422-ex02",
+      "type": "word_bank",
+      "prompt": "Order the tiles to sustain a consistent aviation metaphor.",
+      "targetSentence": "Notwithstanding fierce macro headwinds, our cash runway remains remarkably sturdy.",
+      "wordTiles": [
+        "notwithstanding",
+        "fierce",
+        "macro",
+        "headwinds",
+        "our",
+        "cash",
+        "runway",
+        "remains",
+        "remarkably",
+        "sturdy",
+        "despite",
+        "tailwinds"
+      ],
+      "hint": "Keep both aviation terms—\"headwinds\" and \"runway\"—in one coherent sentence.",
+      "explanation": "Sustaining a single aviation domain avoids mixed metaphors while sounding crisp."
+    },
+    {
+      "id": "s422-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a C2 concession about competitive moats.",
+      "targetSentence": "Try as newcomers might, replicating our distribution moat takes years.",
+      "wordTiles": [
+        "try",
+        "as",
+        "newcomers",
+        "might",
+        "replicating",
+        "our",
+        "distribution",
+        "moat",
+        "takes",
+        "years",
+        "could",
+        "months"
+      ],
+      "hint": "Open with \"Try as newcomers might\".",
+      "explanation": "\"Try as [subject] might\" elevates a competitive defense into authoritative boardroom English."
+    },
+    {
+      "id": "s422-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the coherent aviation metaphor: \"Suffice it to say, declining interest rates gave our property portfolio a welcome ___.\"",
+      "targetSentence": "Suffice it to say, declining interest rates gave our property portfolio a welcome tailwind.",
+      "options": [
+        "tailwind",
+        "headwind",
+        "bottleneck",
+        "footprint"
+      ],
+      "correctOption": "tailwind",
+      "explanation": "A \"tailwind\" pushes forward momentum, matching the positive effect of lower rates."
+    },
+    {
+      "id": "s422-ex05",
+      "type": "fill_blank",
+      "prompt": "Select the exact phrase to complete the operational review: \"Be that as it may, we have already harvested the ___ fruit in North America.\"",
+      "targetSentence": "Be that as it may, we have already harvested the low-hanging fruit in North America.",
+      "options": [
+        "fast-growing",
+        "easy-falling",
+        "soft-picking",
+        "low-hanging"
+      ],
+      "correctOption": "low-hanging",
+      "explanation": "Pairing \"harvested\" with \"low-hanging fruit\" keeps the agricultural metaphor seamless."
+    },
+    {
+      "id": "s422-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that eliminates mixed metaphors cleanly.",
+      "flawedSentence": "Notwithstanding strong tailwinds, we must harvest the runway before our competitors move the moat.",
+      "targetSentence": "Notwithstanding strong tailwinds, we must protect our runway before macro headwinds intensify.",
+      "options": [
+        "Notwithstanding strong tailwinds, we must protect our runway before macro headwinds intensify.",
+        "Notwithstanding strong tailwinds, we must harvest the runway before competitors move the moat.",
+        "Notwithstanding strong tailwinds, our ship will climb the low-hanging fruit quickly.",
+        "Notwithstanding strong tailwinds, we should bake the low-hanging moat across our runway."
+      ],
+      "correctOption": "Notwithstanding strong tailwinds, we must protect our runway before macro headwinds intensify.",
+      "explanation": "All three metaphors—tailwinds, runway, and headwinds—belong cleanly to the aviation domain."
+    },
+    {
+      "id": "s422-ex07",
+      "type": "listen_type",
+      "prompt": "Listen closely and transcribe this boardroom observation.",
+      "targetSentence": "Discounting may capture quick wins, albeit it hardly widens our long-term moat.",
+      "hint": "Notice \"albeit\" and \"hardly widens our long-term moat\".",
+      "explanation": "Contrasts short-term tactics against durable strategic advantage."
+    },
+    {
+      "id": "s422-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this strategic assessment with steady, authoritative pacing.",
+      "targetSentence": "Be that as it may, without a wider moat, even generous tailwinds eventually fade.",
+      "phoneticTip": "Pause cleanly after \"moat\" so \"even generous tailwinds\" lands with weight.",
+      "explanation": "Weaves concession and strategy metaphors into a memorable executive closing."
+    },
+    {
+      "id": "s422-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Cukup dikatakan bahwa diskon sementara jarang membawa perubahan berdampak nyata pada retensi pelanggan.",
+      "prompt": "Translate into sharp C2 business English: \"Cukup dikatakan bahwa diskon sementara jarang membawa perubahan berdampak nyata pada retensi pelanggan.\"",
+      "targetSentence": "Suffice it to say, temporary discounts rarely move the needle on customer retention.",
+      "options": [
+        "Try as discounts might, our cash runway already doubled customer retention.",
+        "Notwithstanding temporary discounts, customer retention is the easiest low-hanging fruit.",
+        "Suffice it to say, temporary discounts rarely move the needle on customer retention.",
+        "Suffice it to say, temporary discounts always create a massive regulatory tailwind."
+      ],
+      "correctOption": "Suffice it to say, temporary discounts rarely move the needle on customer retention.",
+      "explanation": "\"Membawa perubahan berdampak nyata\" translates idiomatically to \"move the needle\"."
+    },
+    {
+      "id": "s422-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Notwithstanding currency headwinds, our regional expansion is beginning to pan out.\"",
+      "targetSentence": "Terlepas dari hambatan nilai tukar, ekspansi regional kita mulai membuahkan hasil.",
+      "options": [
+        "Meskipun nilai tukar stabil, tim regional kita belum memulai rencana ekspansi.",
+        "Karena angin kencang di bandara, ekspansi regional kita harus ditunda sampai tahun depan.",
+        "Berkat dukungan nilai tukar, ekspansi regional kita akhirnya dihentikan seluruhnya.",
+        "Terlepas dari hambatan nilai tukar, ekspansi regional kita mulai membuahkan hasil."
+      ],
+      "correctOption": "Terlepas dari hambatan nilai tukar, ekspansi regional kita mulai membuahkan hasil.",
+      "explanation": "\"Currency headwinds\" berarti hambatan nilai tukar, dan \"pan out\" berarti mulai membuahkan hasil."
+    },
+    {
+      "id": "s422-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each business strategy metaphor with its Indonesian equivalent.",
+      "targetSentence": "Matched four core executive strategy metaphors.",
+      "pairs": [
+        {
+          "left": "move the needle",
+          "right": "membawa perubahan berdampak nyata"
+        },
+        {
+          "left": "low-hanging fruit",
+          "right": "peluang mudah diraih"
+        },
+        {
+          "left": "tailwind",
+          "right": "faktor pendorong eksternal"
+        },
+        {
+          "left": "runway",
+          "right": "napas kas operasional"
+        }
+      ],
+      "explanation": "Builds instant recognition of everyday executive strategy metaphors."
+    },
+    {
+      "id": "s422-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quarterly strategy exchange between the CFO and VP of Growth.",
+      "targetSentence": "Nadia: Should we double ad spend on self-serve signups to capture the remaining low-hanging fruit? Marcus: I am not entirely convinced paid ads will move the needle now that acquisition costs are rising. Nadia: Fair point—let us protect our runway and invest in product features that deepen our moat.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "Fair point—let us protect our runway and invest in product features that deepen our moat."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Should we double ad spend on self-serve signups to capture the remaining low-hanging fruit?"
+        },
+        {
+          "speaker": "Marcus",
+          "text": "I am not entirely convinced paid ads will move the needle now that acquisition costs are rising."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Should we double ad spend on self-serve signups to capture the remaining low-hanging fruit?",
+        "Marcus: I am not entirely convinced paid ads will move the needle now that acquisition costs are rising.",
+        "Nadia: Fair point—let us protect our runway and invest in product features that deepen our moat."
+      ],
+      "explanation": "Growth proposal -> understated pushback -> disciplined capital reallocation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s422-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 421,
+      "prompt": "[Review from Stage 421] Complete the idiom: \"Give me a rough ___ figure before we finalize the vendor shortlist.\"",
+      "targetSentence": "Give me a rough ballpark figure before we finalize the vendor shortlist.",
+      "options": [
+        "silver",
+        "ballpark",
+        "bullet",
+        "corner"
+      ],
+      "correctOption": "ballpark",
+      "explanation": "Reviews \"ballpark figure\" for approximate estimates."
+    },
+    {
+      "id": "s422-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 405,
+      "prompt": "[Review from Stage 405] Complete the conditional bargaining clause: \"___ that we lock in annual billing, we can include priority support.\"",
+      "targetSentence": "Provided that we lock in annual billing, we can include priority support.",
+      "options": [
+        "Unless",
+        "Providingly",
+        "Provided",
+        "Despite"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews \"Provided that\" for formal executive conditions."
+    }
+  ],
+  "contentStatus": "authored"
+}

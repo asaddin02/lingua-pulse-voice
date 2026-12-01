@@ -1,0 +1,198 @@
+{
+  "stageId": 295,
+  "stageNumber": 295,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "System Design Verbalization Basics",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Structuring top-down (requirements -> components)",
+  "vocabTheme": "Load balancer, queue, sharding, SLA",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Structuring top-down (requirements -> components)",
+    "grammarSummary": "Walk interviewers through a system design from top to bottom—clarifying constraints first, then justifying each architectural trade-off with hedging, cleft emphasis, and concessive framing.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is clarifying read-to-write ratios before sketching any database boxes.",
+      "We might want to place a message queue between checkout and email notifications.",
+      "Despite adding operational complexity, regional sharding keeps our p99 latency under our SLA."
+    ],
+    "indonesianNote": "Dalam wawancara desain sistem, jangan langsung menggambar komponen. Mulailah dengan menyepakati kebutuhan utama (\"What matters most is...\"), lalu usulkan arsitektur secara bertahap dengan bahasa kompromi seperti \"We might want to...\" dan \"Despite...\".",
+    "vocab": [
+      {
+        "word": "load balancer",
+        "pos": "noun",
+        "ipa": "/loʊd ˈbælənsər/",
+        "meaningEn": "Component that distributes incoming traffic across multiple servers",
+        "glossId": "penyeimbang beban",
+        "example": "A regional load balancer routes requests away from unhealthy nodes."
+      },
+      {
+        "word": "queue",
+        "pos": "noun",
+        "ipa": "/kjuː/",
+        "meaningEn": "Buffer holding asynchronous tasks until workers process them",
+        "glossId": "antrean pesan",
+        "example": "Decoupling billing webhooks through a queue absorbs sudden traffic bursts."
+      },
+      {
+        "word": "sharding",
+        "pos": "noun",
+        "ipa": "/ˈʃɑːrdɪŋ/",
+        "meaningEn": "Splitting a large database horizontally across independent servers",
+        "glossId": "pemecahan basis data",
+        "example": "We postponed sharding until write throughput actually threatened a single primary."
+      },
+      {
+        "word": "throughput",
+        "pos": "noun",
+        "ipa": "/ˈθruːpʊt/",
+        "meaningEn": "Number of requests a system processes per second",
+        "glossId": "kapasitas pemrosesan",
+        "example": "Peak flash-sale throughput requires horizontal autoscaling on the API tier."
+      },
+      {
+        "word": "bottleneck",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəlnɛk/",
+        "meaningEn": "Single constrained component that slows the entire pipeline",
+        "glossId": "titik hambatan",
+        "example": "Synchronous PDF rendering became our primary bottleneck under heavy load."
+      },
+      {
+        "word": "redundancy",
+        "pos": "noun",
+        "ipa": "/rɪˈdʌndənsi/",
+        "meaningEn": "Backup capacity that keeps services running during failures",
+        "glossId": "cadangan berlapis",
+        "example": "Multi-zone redundancy guarantees our 99.95% uptime SLA."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s295-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are in a 45-minute system design interview. The staff engineer asks you to design a global notification service.",
+      "npcLine": "Let's design a notification service for ten million daily active users. Where would you like to start?",
+      "prompt": "Open top-down by clarifying functional and non-functional requirements.",
+      "targetSentence": "What matters most is confirming our delivery SLA and peak throughput before choosing components.",
+      "options": [
+        "Before discussing throughput or SLAs, I want to sketch out the mobile push SDKs and email template rendering pipeline.",
+        "What matters most is confirming our delivery SLA and peak throughput before choosing components.",
+        "Since most global notification services share the same push architecture, let's jump straight into the API and schema design.",
+        "I would start by provisioning ten sharded PostgreSQL clusters behind a Redis cache so we guarantee high throughput."
+      ],
+      "correctOption": "What matters most is confirming our delivery SLA and peak throughput before choosing components.",
+      "explanation": "Top-down system design always anchors on requirements, scale, and SLA before picking infrastructure."
+    },
+    {
+      "id": "s295-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The interviewer confirms traffic spikes sharply during flash sales and asks how you prevent the API servers from crashing.",
+      "npcLine": "When a promotion drops, traffic jumps tenfold in seconds. How does your ingestion layer stay upright?",
+      "prompt": "Propose a load balancer and asynchronous queue with hedged architectural phrasing.",
+      "targetSentence": "We might want to front the API with a load balancer and push spikes into a durable queue.",
+      "options": [
+        "We might wanting to place a load balancer ahead of the API and buffer spikes in a durable message queue.",
+        "During flash sales, we could rate-limit incoming notification requests at the API gateway and ask callers to retry later.",
+        "We might want to front the API with a load balancer and push spikes into a durable queue.",
+        "Scaling the primary database vertically and running synchronous worker threads should absorb tenfold flash-sale bursts."
+      ],
+      "correctOption": "We might want to front the API with a load balancer and push spikes into a durable queue.",
+      "explanation": "\"We might want to...\" introduces a sound decoupling pattern collaboratively."
+    },
+    {
+      "id": "s295-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The interviewer probes your database strategy and asks whether you would shard on day one.",
+      "npcLine": "Would you shard the notification log database immediately, or keep a single primary with read replicas?",
+      "prompt": "Explain the trade-off using concessive framing.",
+      "targetSentence": "Despite offering higher write scale, sharding adds cross-partition headaches we can defer until needed.",
+      "options": [
+        "Sharding on day one gives us unlimited write throughput, so it is safer to partition the database before writing code.",
+        "Despite it offers higher write scale, sharding is complex enough that we should avoid relational storage altogether here.",
+        "Despite offering higher write scale, sharding adds cross-partition headaches we can defer until needed.",
+        "Adding enough read replicas will absorb both read and write growth, which means sharding is rarely necessary at this scale."
+      ],
+      "correctOption": "Despite offering higher write scale, sharding adds cross-partition headaches we can defer until needed.",
+      "explanation": "Acknowledging both upside and operational cost demonstrates mature B2+ engineering judgment."
+    },
+    {
+      "id": "s295-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The interviewer points to a past outage scenario where duplicate alerts annoyed enterprise customers.",
+      "npcLine": "In a previous version, users received the same SMS four times during a retry storm. What went wrong?",
+      "prompt": "Deduce the root cause using a past modal of deduction.",
+      "targetSentence": "The workers must have retried failed jobs without checking an idempotency key first.",
+      "options": [
+        "The load balancer probably dropped the client acknowledgment, causing the mobile carrier to resend the same alert.",
+        "The workers must be retrying failed SMS jobs without verifying an idempotency key in production.",
+        "Message queues inherently guarantee at-least-once delivery, so duplicate SMS bursts are unavoidable during traffic spikes.",
+        "The workers must have retried failed jobs without checking an idempotency key first."
+      ],
+      "correctOption": "The workers must have retried failed jobs without checking an idempotency key first.",
+      "explanation": "\"Must have + past participle\" expresses a logical technical deduction clearly."
+    },
+    {
+      "id": "s295-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "With five minutes left, the interviewer asks what you would prioritize if an availability zone goes dark.",
+      "npcLine": "Suppose one cloud region loses power mid-campaign. How does your architecture meet its uptime SLA?",
+      "prompt": "Recommend multi-zone redundancy with a clear trade-off.",
+      "targetSentence": "In spite of the extra hosting spend, multi-zone redundancy keeps failover automatic and protects our SLA.",
+      "options": [
+        "In spite of the extra hosting spend, multi-zone redundancy keeps failover automatic and protects our SLA.",
+        "In spite of the extra hosting cost, taking daily cross-region snapshots is usually enough to protect a real-time SLA.",
+        "If an entire zone goes offline, we can manually spin up backup instances in another region and notify affected clients.",
+        "Keeping all services in a single availability zone reduces network latency and simplifies recovery once power returns."
+      ],
+      "correctOption": "In spite of the extra hosting spend, multi-zone redundancy keeps failover automatic and protects our SLA.",
+      "explanation": "\"In spite of...\" explicitly balances cost against reliability."
+    },
+    {
+      "id": "s295-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your concise closing summary of the design aloud.",
+      "targetSentence": "What counts most is keeping ingestion decoupled so our bottleneck never cascades into an outage.",
+      "phoneticTip": "Stress \"counts most\", \"decoupled\", and \"cascades\" with confident downward intonation.",
+      "explanation": "Closing with a crisp architectural principle leaves a strong senior impression."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s295-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 294,
+      "prompt": "[Review from Stage 294] Complete the mixed conditional: \"Had we enabled rate limits, we ___ have avoided the outage.\"",
+      "targetSentence": "Had we enabled rate limits, we would have avoided the outage.",
+      "options": [
+        "did",
+        "would",
+        "had",
+        "will"
+      ],
+      "correctOption": "would",
+      "explanation": "Reviews Stage 294 inverted conditional pairing \"Had we...\" with \"would have\"."
+    },
+    {
+      "id": "s295-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 279,
+      "prompt": "[Review from Stage 279] Choose the plain-English analogy phrase: \"Think of a queue ___ a waiting room for incoming orders.\"",
+      "targetSentence": "Think of a queue as a waiting room for incoming orders.",
+      "options": [
+        "like to",
+        "being",
+        "as",
+        "for"
+      ],
+      "correctOption": "as",
+      "explanation": "Reviews Stage 279 \"Think of X as Y\" for simplifying technical concepts."
+    }
+  ],
+  "contentStatus": "authored"
+}

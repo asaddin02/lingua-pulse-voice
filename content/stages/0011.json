@@ -1,0 +1,306 @@
+{
+  "stageId": 11,
+  "stageNumber": 11,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Immediate Family Members",
+  "focusTag": "possessive_adjectives",
+  "grammarFocus": "Possessive adjectives (my, your, his, her)",
+  "vocabTheme": "Parents, siblings, spouse, children",
+  "stageType": "lesson",
+  "contentStatus": "authored",
+  "tips": {
+    "grammarTitle": "Possessive adjectives (my, your, his, her)",
+    "grammarSummary": "Put my, your, his, her, our, or their directly before a noun to show who someone or something belongs to.",
+    "grammarFormula": "my / your / his / her / its / our / their + noun",
+    "grammarExamples": [
+      "My mother is a nurse, and my father is a baker.",
+      "Is your sister at home today?",
+      "He loves his kids, and she calls her parents every Sunday."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, kata ganti milik selalu diletakkan SEBELUM kata benda (my sister = adik perempuanku), bukan sesudahnya. Gunakan \"his\" untuk pemilik laki-laki dan \"her\" untuk pemilik perempuan.",
+    "vocab": [
+      {
+        "word": "parents",
+        "pos": "noun",
+        "ipa": "/ˈpɛrənts/",
+        "meaningEn": "Your mother and father together",
+        "glossId": "orang tua",
+        "example": "My parents live in a small house near the river."
+      },
+      {
+        "word": "brother",
+        "pos": "noun",
+        "ipa": "/ˈbrʌðər/",
+        "meaningEn": "A boy or man with the same parents as you",
+        "glossId": "saudara laki-laki",
+        "example": "Her brother plays football every weekend."
+      },
+      {
+        "word": "sister",
+        "pos": "noun",
+        "ipa": "/ˈsɪstər/",
+        "meaningEn": "A girl or woman with the same parents as you",
+        "glossId": "saudara perempuan",
+        "example": "My sister is a music teacher."
+      },
+      {
+        "word": "husband",
+        "pos": "noun",
+        "ipa": "/ˈhʌzbənd/",
+        "meaningEn": "The man someone is married to",
+        "glossId": "suami",
+        "example": "Her husband cooks dinner on Fridays."
+      },
+      {
+        "word": "wife",
+        "pos": "noun",
+        "ipa": "/waɪf/",
+        "meaningEn": "The woman someone is married to",
+        "glossId": "istri",
+        "example": "His wife works at a flower shop."
+      },
+      {
+        "word": "children",
+        "pos": "noun",
+        "ipa": "/ˈtʃɪldrən/",
+        "meaningEn": "Sons and daughters of any age",
+        "glossId": "anak-anak",
+        "example": "Their children walk to school together."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s11-ex01",
+      "type": "word_bank",
+      "prompt": "Build a sentence introducing your parents.",
+      "targetSentence": "My parents live in a quiet town.",
+      "wordTiles": [
+        "my",
+        "parents",
+        "live",
+        "in",
+        "a",
+        "quiet",
+        "town",
+        "me",
+        "lives"
+      ],
+      "hint": "Start with \"My parents\".",
+      "explanation": "Use \"my\" before a noun to show possession."
+    },
+    {
+      "id": "s11-ex02",
+      "type": "word_bank",
+      "prompt": "Arrange the words to talk about a woman's husband.",
+      "targetSentence": "Her husband is a kind doctor.",
+      "wordTiles": [
+        "her",
+        "husband",
+        "is",
+        "a",
+        "kind",
+        "doctor",
+        "she",
+        "are"
+      ],
+      "hint": "Use \"Her\" (not \"She\") before \"husband\".",
+      "explanation": "\"Her\" is the possessive adjective for a female owner."
+    },
+    {
+      "id": "s11-ex03",
+      "type": "word_bank",
+      "prompt": "Put the sentence about a family in order.",
+      "targetSentence": "Their children are happy at school.",
+      "wordTiles": [
+        "their",
+        "children",
+        "are",
+        "happy",
+        "at",
+        "school",
+        "they",
+        "is"
+      ],
+      "hint": "Use \"Their\" before \"children\".",
+      "explanation": "\"Their\" shows possession for \"they\"."
+    },
+    {
+      "id": "s11-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete: \"Budi is here with ___ wife.\"",
+      "targetSentence": "Budi is here with his wife.",
+      "options": [
+        "his",
+        "he",
+        "him",
+        "her"
+      ],
+      "correctOption": "his",
+      "explanation": "Because Budi is male, use \"his\" before \"wife\"."
+    },
+    {
+      "id": "s11-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete: \"We visit ___ parents every Sunday.\"",
+      "targetSentence": "We visit our parents every Sunday.",
+      "options": [
+        "their",
+        "us",
+        "our",
+        "we"
+      ],
+      "correctOption": "our",
+      "explanation": "\"We\" corresponds to the possessive adjective \"our\"."
+    },
+    {
+      "id": "s11-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the pronoun error.",
+      "flawedSentence": "She sister works at the bakery.",
+      "targetSentence": "Her sister works at the bakery.",
+      "options": [
+        "Hers sister works at the bakery.",
+        "Him sister works at the bakery.",
+        "Her sister works at the bakery.",
+        "She's sister works at the bakery."
+      ],
+      "correctOption": "Her sister works at the bakery.",
+      "explanation": "Before a noun, use \"Her\", never the subject pronoun \"She\"."
+    },
+    {
+      "id": "s11-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the family sentence.",
+      "targetSentence": "My brother and his wife live near the park.",
+      "hint": "Listen for \"My\" and \"his\".",
+      "explanation": "Combines two possessive adjectives cleanly."
+    },
+    {
+      "id": "s11-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence about your family aloud.",
+      "targetSentence": "My sister is a nurse, and my father is a driver.",
+      "phoneticTip": "Keep \"my\" light and stress the family words \"SIS-ter\" and \"FA-ther\".",
+      "explanation": "Content nouns carry stronger stress than possessive adjectives."
+    },
+    {
+      "id": "s11-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Orang tua saya tinggal di dekat pantai.",
+      "prompt": "Translate into English: \"Orang tua saya tinggal di dekat pantai.\"",
+      "targetSentence": "My parents live near the beach.",
+      "options": [
+        "Your parents live near the beach.",
+        "My parents live near the beach.",
+        "His brother lives near the beach.",
+        "Our children swim at the beach."
+      ],
+      "correctOption": "My parents live near the beach.",
+      "explanation": "\"Orang tua saya\" = My parents."
+    },
+    {
+      "id": "s11-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Their children are very friendly.\"",
+      "targetSentence": "Anak-anak mereka sangat ramah.",
+      "options": [
+        "Saudara laki-laki mereka sangat tinggi.",
+        "Istri saya sangat ramah.",
+        "Orang tua mereka sangat sibuk.",
+        "Anak-anak mereka sangat ramah."
+      ],
+      "correctOption": "Anak-anak mereka sangat ramah.",
+      "explanation": "\"Their children\" = anak-anak mereka."
+    },
+    {
+      "id": "s11-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each family word with its Indonesian meaning.",
+      "targetSentence": "Matched four immediate family words.",
+      "pairs": [
+        {
+          "left": "parents",
+          "right": "orang tua"
+        },
+        {
+          "left": "husband",
+          "right": "suami"
+        },
+        {
+          "left": "wife",
+          "right": "istri"
+        },
+        {
+          "left": "children",
+          "right": "anak-anak"
+        }
+      ],
+      "explanation": "Core immediate family vocabulary."
+    },
+    {
+      "id": "s11-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this chat about family.",
+      "targetSentence": "A: Do you have any brothers or sisters? B: Yes, my younger sister lives in Bali. A: That's nice! Does she visit your parents often?",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "That's nice! Does she visit your parents often?"
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have any brothers or sisters?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, my younger sister lives in Bali."
+        }
+      ],
+      "correctOrder": [
+        "A: Do you have any brothers or sisters?",
+        "B: Yes, my younger sister lives in Bali.",
+        "A: That's nice! Does she visit your parents often?"
+      ],
+      "explanation": "Ask about siblings -> share detail -> follow-up question."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s11-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 6,
+      "prompt": "[Review from Stage 6] Complete: \"How ___ are the twins?\"",
+      "targetSentence": "How old are the twins?",
+      "options": [
+        "old",
+        "much",
+        "many",
+        "age"
+      ],
+      "correctOption": "old",
+      "explanation": "Reviews asking about age from Stage 6."
+    },
+    {
+      "id": "s11-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Complete: \"Could you ___ the door, please?\"",
+      "targetSentence": "Could you hold the door, please?",
+      "options": [
+        "to hold",
+        "holding",
+        "hold",
+        "holds"
+      ],
+      "correctOption": "hold",
+      "explanation": "Reviews polite requests with \"Could you\" from Stage 9."
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "testId": 1,
+  "code": "CEFR-FULL",
+  "title": "Full CEFR-Style Placement Practice (A1 to C2+)",
+  "category": "CEFR Plus Placement",
+  "scoringScale": "Estimated CEFR A1 to C2+",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t1-list-1",
+      "section": "listening",
+      "partLabel": "Listening 1 (A1 — Everyday Announcement)",
+      "prompt": "What time does the bakery close on Sundays?",
+      "scriptOrPassage": "Hello, thank you for calling Maple Street Bakery. From Monday to Saturday, we are open from seven in the morning until six in the evening. On Sundays, we open at eight and close early at two in the afternoon.",
+      "options": [
+        "At 8:00 p.m.",
+        "At 2:00 p.m.",
+        "At 6:00 p.m.",
+        "At 7:00 p.m."
+      ],
+      "correctOption": "At 2:00 p.m.",
+      "explanation": "The recorded message states that on Sundays the bakery closes early at two in the afternoon."
+    },
+    {
+      "id": "t1-list-2",
+      "section": "listening",
+      "partLabel": "Listening 2 (A2 — Travel Desk)",
+      "prompt": "Why does the passenger need to visit Counter 4?",
+      "scriptOrPassage": "Agent: Good afternoon. Your suitcase is slightly over the twenty-kilogram allowance for standard economy. You can either move three kilograms into your cabin bag, or pay the overweight baggage fee over at Counter 4 before checking in here.",
+      "options": [
+        "To request a window seat near the emergency exit",
+        "To pick up a delayed suitcase from another flight",
+        "To pay an overweight baggage fee if she keeps the extra weight",
+        "To collect a replacement boarding pass"
+      ],
+      "correctOption": "To pay an overweight baggage fee if she keeps the extra weight",
+      "explanation": "The agent explains that Counter 4 is where the passenger can pay the fee for an overweight suitcase."
+    },
+    {
+      "id": "t1-list-3",
+      "section": "listening",
+      "partLabel": "Listening 3 (B1 — Workplace Voicemail)",
+      "prompt": "What does Samir ask Claire to do before 3:00 p.m.?",
+      "scriptOrPassage": "Hi Claire, it's Samir. The printer technicians finished replacing the roller in the second-floor copy room, so we don't need to send the workshop booklets to an outside shop after all. Could you upload the final PDF to the shared folder before three so I can run forty copies before I head out?",
+      "options": [
+        "Upload the finalized workshop booklet PDF to the shared folder",
+        "Call an outside print shop to request forty rush copies",
+        "Deliver the printed booklets to the conference venue",
+        "Escort the printer technicians to the second-floor copy room"
+      ],
+      "correctOption": "Upload the finalized workshop booklet PDF to the shared folder",
+      "explanation": "Samir asks Claire to upload the final PDF to the shared folder before three o'clock so he can print the copies in-house."
+    },
+    {
+      "id": "t1-list-4",
+      "section": "listening",
+      "partLabel": "Listening 4 (B1+ — Museum Audio Guide)",
+      "prompt": "What caused the ship's timber hull to remain intact for centuries?",
+      "scriptOrPassage": "Look closely at the dark oak planks along the left wall. Unlike wooden vessels lost in warm tropical seas, this seventeenth-century merchant ship sank into cold, low-oxygen Baltic silt. Because shipworms cannot survive in that brackish water, nearly eighty percent of the original hull survived intact.",
+      "options": [
+        "Mineral-rich volcanic ash that hardened the oak into stone",
+        "Quick recovery by local fishermen within ten years of sinking",
+        "A thick coat of copper plating applied before its final voyage",
+        "Cold, low-oxygen brackish water that kept wood-eating shipworms away"
+      ],
+      "correctOption": "Cold, low-oxygen brackish water that kept wood-eating shipworms away",
+      "explanation": "The audio guide attributes the preservation to cold, low-oxygen Baltic silt and brackish water where shipworms cannot survive."
+    },
+    {
+      "id": "t1-list-5",
+      "section": "listening",
+      "partLabel": "Listening 5 (B2 — Radio Interview)",
+      "prompt": "According to the guest, why did the neighborhood tool library struggle during its first six months?",
+      "scriptOrPassage": "Host: Your community tool library now has over nine hundred members. Was adoption instant? Guest: Not at all. People assumed it was only for professional contractors, and our original Tuesday-afternoon hours excluded anyone working a standard nine-to-five. Once we added Saturday mornings and hosted beginner repair clinics, sign-ups tripled.",
+      "options": [
+        "Residents thought it was for contractors and the weekday hours were inconvenient",
+        "Local hardware stores lobbied the city to restrict its operating permit",
+        "Most donated power tools arrived broken and needed costly parts",
+        "Membership fees were higher than renting equipment commercially"
+      ],
+      "correctOption": "Residents thought it was for contractors and the weekday hours were inconvenient",
+      "explanation": "The guest explains two early barriers: the misconception that it was for contractors and weekday-only hours that conflicted with nine-to-five schedules."
+    },
+    {
+      "id": "t1-list-6",
+      "section": "listening",
+      "partLabel": "Listening 6 (B2+ — Project Debrief)",
+      "prompt": "What is the speakers' main concern about rolling out the new scheduling portal immediately?",
+      "scriptOrPassage": "Nadia: The engineering benchmarks look solid—page loads dropped below half a second. Tomas: Agreed, technically it's ready. My hesitation is that the regional clinic coordinators haven't seen the shift-swap workflow yet, and if we flip the switch on Monday without a walk-through, our support line will be swamped all week.",
+      "options": [
+        "The support team is scheduled to be on holiday next Monday",
+        "The portal still suffers from slow page-loading times under traffic",
+        "Clinic staff prefer paper schedules over any digital tool",
+        "Regional coordinators lack training on the new shift-swap workflow"
+      ],
+      "correctOption": "Regional coordinators lack training on the new shift-swap workflow",
+      "explanation": "Tomas acknowledges the portal is technically ready but warns that launching without walking coordinators through the shift-swap workflow will overwhelm support."
+    },
+    {
+      "id": "t1-list-7",
+      "section": "listening",
+      "partLabel": "Listening 7 (C1 — Academic Seminar)",
+      "prompt": "What limitation in earlier sleep-deprivation studies does the professor point out?",
+      "scriptOrPassage": "For decades, laboratory trials measured cognitive decline by keeping undergraduates awake for thirty-six hours straight. While dramatic, that protocol tells us surprisingly little about real-world fatigue, where people routinely lose ninety minutes of sleep per night over several weeks. Chronic partial restriction erodes reaction times just as severely, yet participants gradually lose the ability to perceive how impaired they have become.",
+      "options": [
+        "They excluded university students in favor of older shift workers",
+        "They allowed participants to consume unlimited caffeine during trials",
+        "They focused on acute total sleep loss rather than cumulative partial sleep restriction",
+        "They failed to measure reaction times with digital instruments"
+      ],
+      "correctOption": "They focused on acute total sleep loss rather than cumulative partial sleep restriction",
+      "explanation": "The professor contrasts 36-hour total deprivation protocols with real-world chronic partial sleep loss, which causes unnoticed cumulative impairment."
+    },
+    {
+      "id": "t1-list-8",
+      "section": "listening",
+      "partLabel": "Listening 8 (C2 — Policy Panel Discussion)",
+      "prompt": "What paradox does the economist identify in municipal congestion pricing?",
+      "scriptOrPassage": "Panelist: Critics often assume congestion tolls are politically radioactive before implementation, and polling usually bears that out. Yet in Stockholm and Milan, public approval flipped decisively once commuters experienced shorter bus headways and clearer air firsthand. The paradox is that the policy only earns the public mandate it needs after a city absorbs the political risk of enacting it anyway.",
+      "options": [
+        "Congestion tolls raise less revenue than predicted because drivers switch to electric vehicles",
+        "Public support tends to emerge only after leaders take the unpopular step of implementing the tolls",
+        "Voters approve congestion pricing in polls but reject it in binding referendums",
+        "Bus networks become slower after tolls are introduced due to higher passenger boarding times"
+      ],
+      "correctOption": "Public support tends to emerge only after leaders take the unpopular step of implementing the tolls",
+      "explanation": "The panelist notes that public approval flips only after residents experience the benefits, meaning leaders must enact the policy before winning popular support."
+    }
+  ],
+  "readingItems": [
+    {
+      "id": "t1-read-1",
+      "section": "reading",
+      "partLabel": "Reading 1 (A1 — Notice)",
+      "prompt": "Where should visitors leave their umbrellas?",
+      "scriptOrPassage": "Welcome to the Botanical Conservatory. Wet umbrellas and large backpacks are not allowed inside the glasshouse. Please place umbrellas in the metal stand beside the ticket desk and use the free lockers near the garden exit for backpacks.",
+      "options": [
+        "At the outdoor café across the path",
+        "Inside the free lockers near the garden exit",
+        "With the security guard inside the glasshouse",
+        "In the metal stand beside the ticket desk"
+      ],
+      "correctOption": "In the metal stand beside the ticket desk",
+      "explanation": "The notice directs visitors to put umbrellas in the metal stand beside the ticket desk, while lockers are for backpacks."
+    },
+    {
+      "id": "t1-read-2",
+      "section": "reading",
+      "partLabel": "Reading 2 (A2 — Email)",
+      "prompt": "Why is the Saturday cycling trip starting at a different location?",
+      "scriptOrPassage": "Hi everyone, just a quick update for Saturday's coastal bike ride. Because the main bridge by Harbor Park is closed for repaving this weekend, we will meet at the Riverside Ferry Pier at 7:30 a.m. instead. The route distance will stay the same—about twenty-four kilometers round trip.",
+      "options": [
+        "The main bridge near Harbor Park is closed for repaving",
+        "The ferry pier has a larger bicycle repair station",
+        "The group decided to shorten the route to twelve kilometers",
+        "Harbor Park is hosting a morning marathon"
+      ],
+      "correctOption": "The main bridge near Harbor Park is closed for repaving",
+      "explanation": "The email explains that the meeting point moved to Riverside Ferry Pier because the Harbor Park bridge is being repaved."
+    },
+    {
+      "id": "t1-read-3",
+      "section": "reading",
+      "partLabel": "Reading 3 (B1 — Short Article)",
+      "prompt": "Why do some urban beekeepers prefer placing hives on hotel rooftops?",
+      "scriptOrPassage": "Across Europe and North America, boutique hotels are partnering with local apiarists to host honeybee colonies on flat roofs. Elevated hives stay safely away from pedestrian traffic, receive ample morning sunlight, and give bees access to a surprisingly diverse range of ornamental trees and balcony flowers that bloom longer than single-crop rural fields.",
+      "options": [
+        "Honey produced on rooftops requires no filtering before bottling",
+        "Rooftops keep bees away from foot traffic and near diverse urban blooms",
+        "Hotel guests are required to tend the hives as part of eco-tours",
+        "City regulations prohibit keeping bees at ground level in all districts"
+      ],
+      "correctOption": "Rooftops keep bees away from foot traffic and near diverse urban blooms",
+      "explanation": "The passage highlights safety from pedestrians, morning sun, and longer-blooming diverse urban flora."
+    },
+    {
+      "id": "t1-read-4",
+      "section": "reading",
+      "partLabel": "Reading 4 (B1+ — Consumer Report)",
+      "prompt": "What does the report recommend before buying a refurbished laptop?",
+      "scriptOrPassage": "Factory-refurbished laptops can save buyers thirty to forty percent compared with new models, particularly when purchased directly from the manufacturer's certified outlet. However, battery wear varies widely across third-party resellers. Always verify the remaining charge-cycle count and confirm that at least a twelve-month warranty covers both the battery and the motherboard.",
+      "options": [
+        "Purchase only models released within the last ninety days",
+        "Replace the motherboard immediately after delivery",
+        "Check the battery charge-cycle count and warranty coverage",
+        "Avoid manufacturer outlets because they charge full retail prices"
+      ],
+      "correctOption": "Check the battery charge-cycle count and warranty coverage",
+      "explanation": "The report advises checking the battery's charge-cycle count and confirming a minimum 12-month warranty covering battery and motherboard."
+    },
+    {
+      "id": "t1-read-5",
+      "section": "reading",
+      "partLabel": "Reading 5 (B2 — Science Brief)",
+      "prompt": "How do desert beetles in the Namib Desert harvest drinking water?",
+      "scriptOrPassage": "In the arid Namib Desert, rainfall is scarce, yet coastal fog rolls inland most mornings. Certain darkling beetles climb dune crests and tilt their wing covers toward the wind. Microscopic water-attracting bumps on their backs capture tiny fog droplets until they coalesce and roll down waxy, water-repelling channels straight toward the insect's mouth.",
+      "options": [
+        "By digging deep tunnels to tap underground aquifers",
+        "By absorbing moisture through their legs from damp coastal sand",
+        "By using textured wing covers that condense fog and channel droplets to their mouths",
+        "By storing rainwater inside hollow desert grasses overnight"
+      ],
+      "correctOption": "By using textured wing covers that condense fog and channel droplets to their mouths",
+      "explanation": "The passage describes hydrophilic bumps capturing fog droplets and waxy channels directing them to the beetle's mouth."
+    },
+    {
+      "id": "t1-read-6",
+      "section": "reading",
+      "partLabel": "Reading 6 (B2+ — Business Case)",
+      "prompt": "What unintended consequence did the airline's strict on-time bonus create?",
+      "scriptOrPassage": "Seeking to climb industry punctuality rankings, a regional carrier tied gate agents' quarterly bonuses strictly to pushing aircraft back from the gate by the scheduled minute. Within two quarters, departure metrics improved by nine percent, yet customer complaints surged: agents routinely closed boarding doors early, stranding connecting passengers whose incoming flights were only minutes behind.",
+      "options": [
+        "Aircraft maintenance checks were delayed to save fuel",
+        "Gate agents closed boarding early and left connecting passengers behind",
+        "Pilots flew faster than recommended cruising speeds",
+        "Ticket prices rose sharply to fund the quarterly bonuses"
+      ],
+      "correctOption": "Gate agents closed boarding early and left connecting passengers behind",
+      "explanation": "Rewarding gate pushback time alone incentivized agents to shut boarding doors early, stranding slightly delayed connecting passengers."
+    },
+    {
+      "id": "t1-read-7",
+      "section": "reading",
+      "partLabel": "Reading 7 (C1 — Architectural Essay)",
+      "prompt": "What argument does the author make about adaptive reuse of industrial warehouses?",
+      "scriptOrPassage": "Preserving nineteenth-century brick warehouses by converting them into cultural studios is often praised solely on aesthetic grounds. Yet lifecycle carbon accounting reveals a more pragmatic case: demolishing a structurally sound masonry frame and pouring fresh reinforced concrete releases an immediate spike of embodied carbon that energy-efficient new glazing can take forty years to offset.",
+      "options": [
+        "Cultural studios require less natural light than modern office towers",
+        "New concrete structures are always cheaper to heat than converted masonry buildings",
+        "Adaptive reuse is justified primarily by nostalgia for historical brickwork",
+        "Demolishing sound warehouses creates an upfront carbon debt that takes decades to offset"
+      ],
+      "correctOption": "Demolishing sound warehouses creates an upfront carbon debt that takes decades to offset",
+      "explanation": "The author emphasizes lifecycle carbon accounting: tearing down a sound masonry frame and pouring new concrete creates embodied emissions that take decades to offset."
+    },
+    {
+      "id": "t1-read-8",
+      "section": "reading",
+      "partLabel": "Reading 8 (C2 — Literary & Media Criticism)",
+      "prompt": "What does the critic imply about algorithmic recommendation feeds?",
+      "scriptOrPassage": "Supporters of algorithmic curation celebrate its frictionless precision, promising readers an endless stream of essays calibrated to their past clicks. What vanishes in that smooth mirror is productive serendipity—the jarring encounter with an unfamiliar discipline or an unfashionable argument that forces a mind to revise its own premises rather than merely polish them.",
+      "options": [
+        "They optimize for familiarity at the expense of intellectually challenging discoveries",
+        "They have completely eliminated the need for human magazine editors",
+        "They fail because they recommend articles from too many unrelated fields",
+        "They work best when readers disable click-tracking cookies"
+      ],
+      "correctOption": "They optimize for familiarity at the expense of intellectually challenging discoveries",
+      "explanation": "The critic argues that matching past clicks removes 'productive serendipity'—unfamiliar encounters that challenge existing assumptions."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t1-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 1 (A1 — Present Simple)",
+      "prompt": "Choose the correct option: My sister ___ to work by train every morning.",
+      "options": [
+        "going",
+        "go",
+        "is go",
+        "goes"
+      ],
+      "correctOption": "goes",
+      "explanation": "Third-person singular subjects ('My sister') take the -es ending in the present simple for habitual actions."
+    },
+    {
+      "id": "t1-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 2 (A2 — Past Simple vs. Continuous)",
+      "prompt": "Choose the correct option: We ___ dinner when the lights suddenly went out.",
+      "options": [
+        "were cooking",
+        "cooked",
+        "have cooked",
+        "are cooking"
+      ],
+      "correctOption": "were cooking",
+      "explanation": "The past continuous ('were cooking') describes an ongoing background action interrupted by a past simple event ('went out')."
+    },
+    {
+      "id": "t1-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 3 (B1 — Present Perfect with 'Since')",
+      "prompt": "Choose the correct option: Elena ___ in this neighborhood since she graduated from university.",
+      "options": [
+        "lived",
+        "has lived",
+        "lives",
+        "is living"
+      ],
+      "correctOption": "has lived",
+      "explanation": "Use the present perfect ('has lived') with 'since' to describe a state that started in the past and continues into the present."
+    },
+    {
+      "id": "t1-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 4 (B1+ — Gerund vs. Infinitive)",
+      "prompt": "Choose the correct option: The committee suggested ___ the launch until the translated manuals arrive.",
+      "options": [
+        "to postpone",
+        "postpone",
+        "postponing",
+        "to be postponing"
+      ],
+      "correctOption": "postponing",
+      "explanation": "The verb 'suggest' is followed by a gerund (-ing form) or a 'that'-clause, not a 'to'-infinitive."
+    },
+    {
+      "id": "t1-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 5 (B2 — Mixed Conditional)",
+      "prompt": "Choose the correct option: If Marcus had backed up the database last night, the team ___ scrambling to rebuild those records right now.",
+      "options": [
+        "isn't",
+        "wouldn't be",
+        "wouldn't have been",
+        "won't be"
+      ],
+      "correctOption": "wouldn't be",
+      "explanation": "A mixed conditional links a past counterfactual condition ('had backed up') to a present ongoing result ('wouldn't be scrambling right now')."
+    },
+    {
+      "id": "t1-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 6 (B2+ — Formal Collocation)",
+      "prompt": "Choose the most natural collocation: The audit uncovered several discrepancies that ___ serious doubt on the supplier's safety claims.",
+      "options": [
+        "dropped",
+        "throwed",
+        "pushed",
+        "cast"
+      ],
+      "correctOption": "cast",
+      "explanation": "'Cast doubt on something' is the standard idiomatic collocation meaning to make something appear uncertain or questionable."
+    },
+    {
+      "id": "t1-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 7 (C1 — Negative Inversion)",
+      "prompt": "Choose the grammatically accurate sentence opening: ___ had the ferry cleared the breakwater than a sudden squall reduced visibility to fifty meters.",
+      "options": [
+        "No sooner",
+        "Hardly",
+        "Barely",
+        "Scarcely"
+      ],
+      "correctOption": "No sooner",
+      "explanation": "'No sooner ... than' is the exact correlative pair; 'hardly', 'scarcely', and 'barely' pair with 'when'."
+    },
+    {
+      "id": "t1-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Grammar & Vocab 8 (C2 — Nuanced Lexical Precision)",
+      "prompt": "Choose the word that best fits the context: Although the treaty's wording seemed ___ on first reading, legal scholars quickly spotted three clauses that left enforcement entirely voluntary.",
+      "options": [
+        "derivative",
+        "perfunctory",
+        "stringent",
+        "negligible"
+      ],
+      "correctOption": "stringent",
+      "explanation": "'Stringent' (strict and exacting) creates the intended contrast with clauses that leave enforcement voluntary."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t1-spk-1",
+      "partLabel": "CEFR A1 — Personal Introduction",
+      "prompt": "Introduce yourself briefly: tell me your name, where you live, and two things you enjoy doing on weekends.",
+      "bulletPoints": [
+        "Name and city or town",
+        "Two weekend activities you enjoy"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 30
+    },
+    {
+      "id": "t1-spk-2",
+      "partLabel": "CEFR A1+ — Everyday Surroundings",
+      "prompt": "Tell me about your favorite room in your home. What furniture is in it, and what do you usually do there?",
+      "bulletPoints": [
+        "Which room it is",
+        "Key furniture or objects",
+        "What you do in that room"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 35
+    },
+    {
+      "id": "t1-spk-3",
+      "partLabel": "CEFR A2 — Daily Routine",
+      "prompt": "Walk me through a typical weekday morning for you, from the time you wake up until you start work or study.",
+      "bulletPoints": [
+        "Wake-up time and breakfast",
+        "How you commute or prepare for the day"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t1-spk-4",
+      "partLabel": "CEFR A2+ — Past Weekend Recount",
+      "prompt": "Tell me about a meal you recently cooked or shared with friends or family. What did you eat, and why did you enjoy it?",
+      "bulletPoints": [
+        "Who you were with",
+        "What food was served",
+        "Why it stood out"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t1-spk-5",
+      "partLabel": "CEFR B1 — Practical Problem Solving",
+      "prompt": "Imagine a visitor from abroad is spending two days in your city on a modest budget. Recommend a practical itinerary and explain how they should get around.",
+      "bulletPoints": [
+        "One cultural or outdoor stop",
+        "Local food recommendation",
+        "Best public transport option"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t1-spk-6",
+      "partLabel": "CEFR B1+ — Personal Experience & Reflection",
+      "prompt": "Talk about a practical skill you learned outside of school—such as cooking, repairing something, or using a software tool. What was hardest at the beginning?",
+      "bulletPoints": [
+        "Why you decided to learn it",
+        "Initial obstacles you faced",
+        "How you use the skill today"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t1-spk-7",
+      "partLabel": "CEFR B2 — Weighing Pros and Cons",
+      "prompt": "Many companies now offer a four-day workweek with longer daily shifts. Weigh the main advantages and drawbacks of this schedule for both employees and employers.",
+      "bulletPoints": [
+        "Impact on productivity and burnout",
+        "Challenges for customer-facing industries",
+        "Your own preference with reasons"
+      ],
+      "prepSeconds": 25,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t1-spk-8",
+      "partLabel": "CEFR B2+ — Explaining a Trend",
+      "prompt": "Why do you think secondhand clothing and electronics markets have grown so rapidly in recent years? Discuss economic and environmental factors.",
+      "bulletPoints": [
+        "Cost-of-living pressures",
+        "Sustainability awareness",
+        "Role of online resale platforms"
+      ],
+      "prepSeconds": 25,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t1-spk-9",
+      "partLabel": "CEFR C1 — Structured Argumentation",
+      "prompt": "Some educators argue that handwriting instruction should be scaled back in primary schools to make room for digital literacy and coding. Present a structured argument for or against this shift, addressing one strong counterargument.",
+      "bulletPoints": [
+        "Clear thesis statement",
+        "Cognitive or practical evidence",
+        "Rebuttal to an opposing view"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t1-spk-10",
+      "partLabel": "CEFR C1+ — Policy Trade-Off Analysis",
+      "prompt": "Cities with booming tourism often face rising rents and crowded public services. Propose two balanced measures a municipality could adopt to protect long-term residents without harming local businesses.",
+      "bulletPoints": [
+        "Housing or short-term rental regulation",
+        "Revenue reinvestment in local infrastructure",
+        "Potential unintended side effects"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t1-spk-11",
+      "partLabel": "CEFR C2 — Abstract Synthesis",
+      "prompt": "To what extent does instant translation technology reduce the motivation to learn foreign languages—or does it reveal aspects of communication that software cannot replicate?",
+      "bulletPoints": [
+        "Transactional utility vs. cultural nuance",
+        "Trust, humor, and pragmatic subtlety",
+        "Long-term implications for language education"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 105
+    },
+    {
+      "id": "t1-spk-12",
+      "partLabel": "CEFR C2+ — Nuanced Ethical Debate",
+      "prompt": "When automated systems make high-stakes recommendations in healthcare or hiring, should human reviewers be legally required to override or justify every decision? Discuss the trade-offs between accountability, speed, and human bias.",
+      "bulletPoints": [
+        "Meaningful oversight vs. rubber-stamping",
+        "Liability and transparency standards",
+        "Where automation genuinely outperforms human judgment"
+      ],
+      "prepSeconds": 30,
+      "speakSeconds": 120
+    }
+  ],
+  "writingPrompts": []
+}

@@ -1,0 +1,324 @@
+{
+  "stageId": 286,
+  "stageNumber": 286,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Presenting Pricing & Value Without Apology",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Value-anchored framing & confident tone",
+  "vocabTheme": "ROI, tiers, retainer, licensing",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Value-anchored pricing & confident commercial framing",
+    "grammarSummary": "Anchor pricing to measurable ROI before stating the fee, using cleft emphasis (\"What matters most is...\"), concessive framing (\"Despite + -ing\"), and calm option guidance (\"We might want to...\") without apologetic filler.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is that the Enterprise tier recovers its annual licensing fee within four months.",
+      "Despite sitting above basic tools in upfront cost, our retainer eliminates two full-time manual workflows.",
+      "We might want to compare the Growth and Enterprise tiers side by side against your seat forecast."
+    ],
+    "indonesianNote": "Saat menyampaikan harga, hindari kata-kata yang merendahkan nilai seperti \"sorry it's a bit expensive\". Kaitkan harga langsung pada ROI dan penghematan kerja dengan nada lugas dan percaya diri.",
+    "vocab": [
+      {
+        "word": "retainer",
+        "pos": "noun",
+        "ipa": "/rɪˈteɪnər/",
+        "meaningEn": "A recurring monthly fee securing ongoing advisory or support",
+        "glossId": "biaya langganan berkala",
+        "example": "Their quarterly retainer includes dedicated architecture reviews and priority support."
+      },
+      {
+        "word": "licensing",
+        "pos": "noun",
+        "ipa": "/ˈlaɪsənsɪŋ/",
+        "meaningEn": "Paid authorization to use software under defined seat terms",
+        "glossId": "lisensi penggunaan perangkat",
+        "example": "Annual licensing lowers the per-seat rate by fifteen percent."
+      },
+      {
+        "word": "tier",
+        "pos": "noun",
+        "ipa": "/tɪər/",
+        "meaningEn": "A packaged pricing level offering a defined set of features",
+        "glossId": "tingkatan paket harga",
+        "example": "Most mid-market clients select our Growth tier for API access."
+      },
+      {
+        "word": "ROI",
+        "pos": "noun",
+        "ipa": "/ˌɑːr oʊ ˈaɪ/",
+        "meaningEn": "Return on investment comparing financial gain against total cost",
+        "glossId": "imbal hasil investasi",
+        "example": "Cutting invoice errors delivered a three-to-one ROI in year one."
+      },
+      {
+        "word": "payback period",
+        "pos": "noun",
+        "ipa": "/ˈpeɪbæk ˈpɪriəd/",
+        "meaningEn": "The time required for savings to cover an upfront fee",
+        "glossId": "masa balik modal",
+        "example": "Automating compliance reports creates a five-month payback period."
+      },
+      {
+        "word": "value-anchored",
+        "pos": "adjective",
+        "ipa": "/ˈvæljuː ˈæŋkərd/",
+        "meaningEn": "Framed around measurable business outcomes rather than raw cost",
+        "glossId": "berbasis nilai hasil",
+        "example": "A value-anchored quote focuses finance leaders on hours saved."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s286-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to anchor an annual fee to its payback period.",
+      "targetSentence": "What matters most is that annual licensing reaches full payback within five months.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "that",
+        "annual",
+        "licensing",
+        "reaches",
+        "full",
+        "payback",
+        "within",
+        "five",
+        "months",
+        "years",
+        "misses"
+      ],
+      "hint": "Start with \"What matters most is that\".",
+      "explanation": "Anchoring price to a concrete payback window keeps the tone commercial and confident."
+    },
+    {
+      "id": "s286-ex02",
+      "type": "word_bank",
+      "prompt": "Build a confident contrast between upfront cost and long-term ROI.",
+      "targetSentence": "Despite carrying a higher monthly retainer, the Enterprise tier delivers stronger ROI.",
+      "wordTiles": [
+        "despite",
+        "carrying",
+        "a",
+        "higher",
+        "monthly",
+        "retainer",
+        "the",
+        "enterprise",
+        "tier",
+        "delivers",
+        "stronger",
+        "roi",
+        "weaker",
+        "although"
+      ],
+      "hint": "Open with \"Despite carrying a higher monthly retainer\".",
+      "explanation": "\"Despite + -ing\" addresses higher price head-on without sounding defensive."
+    },
+    {
+      "id": "s286-ex03",
+      "type": "word_bank",
+      "prompt": "Put this collaborative pricing comparison suggestion in order.",
+      "targetSentence": "We might want to model both licensing tiers against your projected headcount.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "model",
+        "both",
+        "licensing",
+        "tiers",
+        "against",
+        "your",
+        "projected",
+        "headcount",
+        "hide",
+        "past"
+      ],
+      "hint": "Start with \"We might want to model\".",
+      "explanation": "Inviting the buyer to co-model tiers shifts the talk from haggling to fit."
+    },
+    {
+      "id": "s286-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the commercial insight: \"Their legacy per-hour vendor ___ cost twice as much as our predictable retainer.\"",
+      "targetSentence": "Their legacy per-hour vendor must have cost twice as much as our predictable retainer.",
+      "options": [
+        "might has",
+        "should had",
+        "must has",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" highlights the hidden cost of the status quo."
+    },
+    {
+      "id": "s286-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the value-first presentation line: \"___ including dedicated onboarding support, the Growth tier stays under fifty thousand annually.\"",
+      "targetSentence": "In spite of including dedicated onboarding support, the Growth tier stays under fifty thousand annually.",
+      "options": [
+        "Unless",
+        "In spite of",
+        "Because",
+        "Although"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + -ing\" emphasizes generous bundled value at a clear price ceiling."
+    },
+    {
+      "id": "s286-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional error in a pricing recap.",
+      "flawedSentence": "Had we framed our quote around ROI first, the buyer would approved the retainer faster.",
+      "targetSentence": "Had we framed our quote around ROI first, the buyer would have approved the retainer faster.",
+      "options": [
+        "Had we framed our quote around ROI first, the buyer will have approved the retainer faster.",
+        "Had we framing our quote around ROI first, the buyer would approved the retainer faster.",
+        "Had we framed our quote around ROI first, the buyer would have approved the retainer faster.",
+        "Had we frame our quote around ROI first, the buyer would have approved the retainer faster."
+      ],
+      "correctOption": "Had we framed our quote around ROI first, the buyer would have approved the retainer faster.",
+      "explanation": "Third conditionals require \"would have + past participle\" in the result clause."
+    },
+    {
+      "id": "s286-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact value-anchored pricing statement.",
+      "targetSentence": "An apologetic tone could have undermined confidence in our Enterprise licensing value.",
+      "hint": "Listen for \"could have undermined\" and \"Enterprise licensing\".",
+      "explanation": "Calm, matter-of-fact delivery signals that your pricing reflects genuine impact."
+    },
+    {
+      "id": "s286-ex08",
+      "type": "speak_phrase",
+      "prompt": "State this pricing tier recommendation with calm, unapologetic clarity.",
+      "targetSentence": "I'd rather you evaluated the three-year ROI before comparing headline monthly retainers.",
+      "phoneticTip": "Keep your voice level and firm on \"three-year ROI\" and \"monthly retainers\".",
+      "explanation": "Redirecting from sticker price to multi-year return strengthens commercial positioning."
+    },
+    {
+      "id": "s286-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling penting adalah paket ini menghasilkan imbal hasil investasi dalam enam bulan.",
+      "prompt": "Translate into English: \"Yang paling penting adalah paket ini menghasilkan imbal hasil investasi dalam enam bulan.\"",
+      "targetSentence": "What matters most is that this tier delivers ROI within six months.",
+      "options": [
+        "We apologize that this tier costs more than six months of budget.",
+        "This tier never delivers measurable ROI for enterprise clients.",
+        "What matter most is this tier delivering ROI after six years.",
+        "What matters most is that this tier delivers ROI within six months."
+      ],
+      "correctOption": "What matters most is that this tier delivers ROI within six months.",
+      "explanation": "Direct, value-anchored translation without apologetic hedging."
+    },
+    {
+      "id": "s286-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to align licensing tiers with the actual teams launching in Q1.\"",
+      "targetSentence": "Kita mungkin perlu menyelaraskan tingkatan lisensi dengan tim yang benar-benar mulai pada Q1.",
+      "options": [
+        "Semua klien wajib membeli paket tertinggi tanpa melihat jumlah pengguna.",
+        "Kami terpaksa memotong seluruh layanan dukungan demi menurunkan harga tahunan.",
+        "Kita mungkin perlu menyelaraskan tingkatan lisensi dengan tim yang benar-benar mulai pada Q1.",
+        "Biaya langganan berkala tidak mencakup pembaruan keamanan apa pun."
+      ],
+      "correctOption": "Kita mungkin perlu menyelaraskan tingkatan lisensi dengan tim yang benar-benar mulai pada Q1.",
+      "explanation": "Translates consultative tier matching into natural Indonesian business prose."
+    },
+    {
+      "id": "s286-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each B2B pricing term with its Indonesian meaning.",
+      "targetSentence": "Matched four B2B pricing terms.",
+      "pairs": [
+        {
+          "left": "retainer",
+          "right": "biaya langganan berkala"
+        },
+        {
+          "left": "licensing",
+          "right": "lisensi penggunaan perangkat"
+        },
+        {
+          "left": "tier",
+          "right": "tingkatan paket harga"
+        },
+        {
+          "left": "payback period",
+          "right": "masa balik modal"
+        }
+      ],
+      "explanation": "Core commercial terms for presenting software and service quotes."
+    },
+    {
+      "id": "s286-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this confident pricing presentation exchange.",
+      "targetSentence": "Buyer: Walk me through how the Enterprise tier is priced for eighty seats. AE: Annual licensing is forty-eight thousand, which includes priority support and recovers its cost in four months. Buyer: That payback period looks solid—we might want to share that math with our CFO.",
+      "dialogueLines": [
+        {
+          "speaker": "AE",
+          "text": "Annual licensing is forty-eight thousand, which includes priority support and recovers its cost in four months."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "That payback period looks solid—we might want to share that math with our CFO."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Walk me through how the Enterprise tier is priced for eighty seats."
+        }
+      ],
+      "correctOrder": [
+        "Buyer: Walk me through how the Enterprise tier is priced for eighty seats.",
+        "AE: Annual licensing is forty-eight thousand, which includes priority support and recovers its cost in four months.",
+        "Buyer: That payback period looks solid—we might want to share that math with our CFO."
+      ],
+      "explanation": "Pricing question -> direct quote anchored to payback -> buyer buys into ROI math."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s286-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 275,
+      "prompt": "[Review from Stage 275] Complete the ROI relative clause: \"Dedicated onboarding, ___ speeds up adoption by forty percent, is bundled in Growth.\"",
+      "targetSentence": "Dedicated onboarding, which speeds up adoption by forty percent, is bundled in Growth.",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "that"
+      ],
+      "correctOption": "which",
+      "explanation": "Reviews Stage 275 non-defining \", which...\" for ROI context."
+    },
+    {
+      "id": "s286-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 284,
+      "prompt": "[Review from Stage 284] Complete the scope line: \"We might want to keep custom billing reports in a separate ___.\"",
+      "targetSentence": "We might want to keep custom billing reports in a separate milestone.",
+      "options": [
+        "milestoning",
+        "milestone",
+        "milestoned",
+        "milestones"
+      ],
+      "correctOption": "milestone",
+      "explanation": "Reviews Stage 284 singular countable noun after \"a separate\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

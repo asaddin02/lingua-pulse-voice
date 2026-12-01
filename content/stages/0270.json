@@ -1,0 +1,198 @@
+{
+  "stageId": 270,
+  "stageNumber": 270,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Cross-Functional Roadmap Alignment",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Synthesizing engineering, product & design views",
+  "vocabTheme": "Milestones, dependencies, sign-off",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Synthesizing engineering, product & design views",
+    "grammarSummary": "In cross-functional roadmap reviews, engineering cares about reliability, product cares about launch dates, and design cares about user polish. Synthesize all three viewpoints using \"What matters most is...\", \"We might want to...\", \"Despite + -ing\", and \"could have\" to reach clear milestone sign-off.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most across engineering, product, and design is hitting our June beta without sacrificing onboarding polish.",
+      "We might want to sequence the API dependency in Sprint 1 so design and frontend can build in parallel.",
+      "Despite different priorities in the room, we now have full sign-off on all three Q3 milestones."
+    ],
+    "indonesianNote": "Saat menyelaraskan roadmap lintas divisi (engineering, product, design), rangkum kebutuhan inti masing-masing pihak sebelum menawarkan urutan milestone. Cara ini menunjukkan kepemimpinan kolaboratif dan mempercepat persetujuan (sign-off).",
+    "vocab": [
+      {
+        "word": "roadmap",
+        "pos": "noun",
+        "ipa": "/ˈroʊdmæp/",
+        "meaningEn": "A strategic timeline outlining upcoming product themes and milestones",
+        "glossId": "peta jalan produk",
+        "example": "Our Q3 roadmap balances enterprise security with mobile speed."
+      },
+      {
+        "word": "synthesize",
+        "pos": "verb",
+        "ipa": "/ˈsɪnθəsaɪz/",
+        "meaningEn": "To combine multiple viewpoints into one clear, unified plan",
+        "glossId": "merangkum berbagai sudut pandang",
+        "example": "She synthesized feedback from three leads into a single launch plan."
+      },
+      {
+        "word": "sequence",
+        "pos": "verb",
+        "ipa": "/ˈsiːkwəns/",
+        "meaningEn": "To arrange interdependent tasks in the smartest execution order",
+        "glossId": "menyusun urutan eksekusi",
+        "example": "Sequencing auth before billing prevented two weeks of rework."
+      },
+      {
+        "word": "sign-off",
+        "pos": "noun",
+        "ipa": "/ˈsaɪnɔːf/",
+        "meaningEn": "Official agreement from each functional lead to lock a plan",
+        "glossId": "persetujuan lintas divisi",
+        "example": "We secured sign-off from engineering, product, and design by noon."
+      },
+      {
+        "word": "parallelize",
+        "pos": "verb",
+        "ipa": "/ˈpærəlelaɪz/",
+        "meaningEn": "To run independent workstreams simultaneously to save calendar time",
+        "glossId": "menjalankan alur kerja serentak",
+        "example": "Mocking the API contract let frontend and backend parallelize development."
+      },
+      {
+        "word": "deliverable",
+        "pos": "noun",
+        "ipa": "/dɪˈlɪvərəbəl/",
+        "meaningEn": "A tangible output or feature completed at a project milestone",
+        "glossId": "hasil kerja terukur",
+        "example": "Finalized Figma prototypes are design's key deliverable for Milestone 1."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s270-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are facilitating Q3 roadmap alignment. Product wants an early July launch, design wants usability testing first, and engineering wants to pay down auth debt.",
+      "npcLine": "We're pulling in three directions—how are we supposed to agree on one Q3 roadmap?",
+      "prompt": "Synthesize all three perspectives around a shared anchor.",
+      "targetSentence": "What matters most is aligning all three goals—shipping our July beta cleanly while unblocking auth and usability testing first.",
+      "options": [
+        "What matters most is aligning all three goals—shipping our July beta cleanly while unblocking auth and usability testing first.",
+        "What matters most is protecting the early July launch date first, then letting engineering and design fit their work in afterward.",
+        "Perhaps each function should draft its own Q3 milestone plan this week so we can reconvene next Monday to compare timelines.",
+        "To keep momentum high, we ought to prioritize the revenue-facing product deliverables and defer auth debt to Q4 planning."
+      ],
+      "correctOption": "What matters most is aligning all three goals—shipping our July beta cleanly while unblocking auth and usability testing first.",
+      "explanation": "Synthesizing every team's core goal turns a tug-of-war into a sequencing problem."
+    },
+    {
+      "id": "s270-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The design lead worries that waiting for backend auth refactoring will leave designers idle and compress usability testing.",
+      "npcLine": "If we wait three weeks for backend auth to finish, design won't have time to run user tests!",
+      "prompt": "Propose a smart way to parallelize workstreams using hedging.",
+      "targetSentence": "We might want to lock the mock API contract this week so design and frontend can parallelize user testing.",
+      "options": [
+        "Backend needs to pause auth refactoring for three weeks so design can complete usability testing on schedule.",
+        "We might wanting to run usability testing right after backend finishes auth refactoring in late July.",
+        "We might want to lock the mock API contract this week so design and frontend can parallelize user testing.",
+        "Design should hold off on user research until backend auth is completely stable so prototypes do not need rework."
+      ],
+      "correctOption": "We might want to lock the mock API contract this week so design and frontend can parallelize user testing.",
+      "explanation": "Decoupling dependencies with a shared contract unlocks parallel progress."
+    },
+    {
+      "id": "s270-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The engineering manager points out that last quarter's rushed handoff caused expensive rework.",
+      "npcLine": "Remember Q1? We had to rewrite half the onboarding flow after launch because specs kept shifting.",
+      "prompt": "Validate the lesson from Q1 constructively using a past deduction.",
+      "targetSentence": "Skipping early design freeze must have cost us two full sprints of rework—let's build a formal spec freeze into Milestone 1.",
+      "options": [
+        "Skipping early design freeze must has cost us extra sprint cycles, though Q1 had unusual external dependencies as well.",
+        "Skipping early design freeze must have cost us two full sprints of rework—let's build a formal spec freeze into Milestone 1.",
+        "Rather than revisiting Q1 delays, let's trust each squad to communicate spec updates informally during weekly standups.",
+        "While Q1 was frustrating, locking specs too early this quarter could prevent product from reacting to customer feedback."
+      ],
+      "correctOption": "Skipping early design freeze must have cost us two full sprints of rework—let's build a formal spec freeze into Milestone 1.",
+      "explanation": "Turning past pain into a concrete milestone guardrail earns engineering's immediate trust."
+    },
+    {
+      "id": "s270-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The product lead asks whether squeezing in an extra analytics export is possible before the July 15th milestone.",
+      "npcLine": "One last ask—can we fit custom CSV exports into July 15th without hurting quality?",
+      "prompt": "Protect the aligned roadmap with a clean, transparent trade-off.",
+      "targetSentence": "Despite wanting CSV exports early, adding them now would slip auth stability—let's sequence them cleanly into Milestone 2.",
+      "options": [
+        "Engineering cannot support any analytics exports this quarter, so we should remove them from the Q3 roadmap entirely.",
+        "In spite of we want CSV exports early, fitting them into July 15th would require compressing our QA cycle slightly.",
+        "If CSV exports are important to product, we can probably squeeze them into July 15th by trimming usability testing.",
+        "Despite wanting CSV exports early, adding them now would slip auth stability—let's sequence them cleanly into Milestone 2."
+      ],
+      "correctOption": "Despite wanting CSV exports early, adding them now would slip auth stability—let's sequence them cleanly into Milestone 2.",
+      "explanation": "Sequencing secondary asks into Milestone 2 protects both quality and trust."
+    },
+    {
+      "id": "s270-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "All three leads nod at the sequenced plan. You need formal sign-off before updating leadership.",
+      "npcLine": "This sequenced plan actually addresses our biggest dependencies—are we ready to lock it?",
+      "prompt": "Confirm explicit sign-off from every function before closing.",
+      "targetSentence": "I would rather we confirmed explicit sign-off from product, design, and engineering right now before sharing the Q3 roadmap upstairs.",
+      "options": [
+        "I would rather we confirming formal sign-off from each department over email after I circulate the executive deck.",
+        "I would rather we confirmed explicit sign-off from product, design, and engineering right now before sharing the Q3 roadmap upstairs.",
+        "Since everyone nodded during the walkthrough, I will treat the roadmap as approved unless someone flags a concern by Friday.",
+        "Product can sign off on the sequenced Q3 dates today while engineering and design finalize their capacity estimates next week."
+      ],
+      "correctOption": "I would rather we confirmed explicit sign-off from product, design, and engineering right now before sharing the Q3 roadmap upstairs.",
+      "explanation": "Explicit verbal sign-off in the room prevents silent misalignment afterward."
+    },
+    {
+      "id": "s270-turn06",
+      "type": "speak_phrase",
+      "prompt": "Close the roadmap alignment session aloud by summarizing the shared commitment.",
+      "targetSentence": "Despite competing priorities at the start, we now have cross-functional sign-off on our Q3 milestones and clear dependencies.",
+      "phoneticTip": "Stress \"cross-functional sign-off\" and \"Q3 milestones\" with warm, decisive energy.",
+      "explanation": "Cements collective ownership across engineering, product, and design."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s270-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "prompt": "[Review from Stage 269] Complete the concessive opener: \"___ that upfront effort is real, our pilot data proves a fast payback.\"",
+      "targetSentence": "Granted that upfront effort is real, our pilot data proves a fast payback.",
+      "options": [
+        "Whereas",
+        "Despite",
+        "Granted",
+        "In spite"
+      ],
+      "correctOption": "Granted",
+      "explanation": "Reviews Stage 269 \"Granted that\" for handling skeptical pushback."
+    },
+    {
+      "id": "s270-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 266,
+      "prompt": "[Review from Stage 266] Choose the right verb: \"To protect our July milestone, we agreed to ___ custom themes.\"",
+      "targetSentence": "To protect our July milestone, we agreed to deprioritize custom themes.",
+      "options": [
+        "mute",
+        "rollback",
+        "escalate",
+        "deprioritize"
+      ],
+      "correctOption": "deprioritize",
+      "explanation": "Reviews Stage 266 backlog prioritization vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

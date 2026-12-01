@@ -1,0 +1,320 @@
+{
+  "stageId": 402,
+  "stageNumber": 402,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Avoiding Corporate Buzzword Bloat",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Translating jargon into vivid plain English",
+  "vocabTheme": "Clarity, honesty, precision",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Avoiding Corporate Buzzword Bloat",
+    "grammarSummary": "True executive clarity strips away empty buzzwords ('synergize paradigms', 'boil the ocean') and replaces them with concrete verbs, measurable facts, and crisp C1 structures like negative inversion and subjunctive mandates.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom does vague corporate jargon persuade a skeptical board; concrete unit costs do.",
+      "It is imperative that our quarterly memo state exactly which initiatives we are cutting.",
+      "Not only did plain-language updates speed up approvals, they also reduced miscommunication across engineering."
+    ],
+    "indonesianNote": "Komunikasi eksekutif tingkat C1+ justru menghindari jargon kosong yang berbelit; gunakan kata kerja konkret, angka terukur, dan struktur kalimat tajam agar keputusan mudah dipahami lintas divisi.",
+    "vocab": [
+      {
+        "word": "candor",
+        "pos": "noun",
+        "ipa": "/ˈkændər/",
+        "meaningEn": "Direct, honest expression without evasive language",
+        "glossId": "keterusterangan",
+        "example": "Investors rewarded management's candor about the missed enterprise target."
+      },
+      {
+        "word": "jargon",
+        "pos": "noun",
+        "ipa": "/ˈdʒɑːrɡən/",
+        "meaningEn": "Overly technical or hollow buzzwords that obscure meaning",
+        "glossId": "jargon berbelit",
+        "example": "Stripping jargon from the onboarding deck cut customer questions in half."
+      },
+      {
+        "word": "lucid",
+        "pos": "adjective",
+        "ipa": "/ˈluːsɪd/",
+        "meaningEn": "Expressed clearly and effortlessly easy to follow",
+        "glossId": "jernih dan jelas",
+        "example": "Her lucid breakdown of cash flow settled the committee's doubts immediately."
+      },
+      {
+        "word": "obfuscate",
+        "pos": "verb",
+        "ipa": "/ˈɑːbfʌskeɪt/",
+        "meaningEn": "To deliberately make an issue unclear or harder to verify",
+        "glossId": "mengaburkan fakta",
+        "example": "Inflated metrics only obfuscate operational weaknesses until it is too late."
+      },
+      {
+        "word": "concise",
+        "pos": "adjective",
+        "ipa": "/kənˈsaɪs/",
+        "meaningEn": "Giving complete information in as few words as possible",
+        "glossId": "ringkas padat",
+        "example": "A concise two-page memo outperforms a rambling forty-slide deck."
+      },
+      {
+        "word": "concrete",
+        "pos": "adjective",
+        "ipa": "/kɑːnˈkriːt/",
+        "meaningEn": "Specific, verifiable, and grounded in observable reality",
+        "glossId": "nyata terukur",
+        "example": "Replace vague promises with concrete milestones and named owners."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s402-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to critique empty corporate buzzwords using negative inversion.",
+      "targetSentence": "Rarely does hollow jargon inspire genuine trust among senior stakeholders.",
+      "wordTiles": [
+        "rarely",
+        "does",
+        "hollow",
+        "jargon",
+        "inspire",
+        "genuine",
+        "trust",
+        "among",
+        "senior",
+        "stakeholders",
+        "inspires",
+        "do"
+      ],
+      "hint": "Pair 'Rarely does' with the base verb 'inspire'.",
+      "explanation": "After inverted auxiliary 'does', the main verb stays in base form ('inspire')."
+    },
+    {
+      "id": "s402-ex02",
+      "type": "word_bank",
+      "prompt": "Build a direct executive standard for quarterly reporting.",
+      "targetSentence": "It is essential that every team lead present concrete numbers openly.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "every",
+        "team",
+        "lead",
+        "present",
+        "concrete",
+        "numbers",
+        "openly",
+        "presents",
+        "presented"
+      ],
+      "hint": "Use bare infinitive 'present' after 'essential that'.",
+      "explanation": "Formal mandates take the mandative subjunctive ('present', not 'presents')."
+    },
+    {
+      "id": "s402-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to show the dual payoff of plain English.",
+      "targetSentence": "Not only did lucid memos save hours, they also prevented costly errors.",
+      "wordTiles": [
+        "not",
+        "only",
+        "did",
+        "lucid",
+        "memos",
+        "save",
+        "hours",
+        "they",
+        "also",
+        "prevented",
+        "costly",
+        "errors",
+        "saved",
+        "were"
+      ],
+      "hint": "Invert 'did' after 'Not only' and keep 'save' in base form.",
+      "explanation": "'Not only did + subject + base verb' emphasizes two concrete benefits cleanly."
+    },
+    {
+      "id": "s402-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the plain-English replacement: \"Had we written in direct language instead of ___ the bottleneck, engineering would have fixed it days ago.\"",
+      "targetSentence": "Had we written in direct language instead of obfuscating the bottleneck, engineering would have fixed it days ago.",
+      "options": [
+        "obfuscating",
+        "ideating",
+        "synergizing",
+        "leveraging"
+      ],
+      "correctOption": "obfuscating",
+      "explanation": "'Obfuscating' accurately names the problem of hiding a real operational issue behind vague words."
+    },
+    {
+      "id": "s402-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional standard: \"___ that our product updates stay concise, customers will actually read the release notes.\"",
+      "targetSentence": "Provided that our product updates stay concise, customers will actually read the release notes.",
+      "options": [
+        "Seldom",
+        "Little",
+        "Albeit",
+        "Provided"
+      ],
+      "correctOption": "Provided",
+      "explanation": "'Provided that' introduces the condition required for the outcome."
+    },
+    {
+      "id": "s402-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that corrects the inversion error in this plain-English critique.",
+      "flawedSentence": "Little did the authors realized that buzzwords obscured their strongest argument.",
+      "targetSentence": "Little did the authors realize that buzzwords obscured their strongest argument.",
+      "options": [
+        "Little the authors did realize that buzzwords obscured their strongest argument.",
+        "Little were the authors realize that buzzwords obscured their strongest argument.",
+        "Little did the authors realize that buzzwords obscured their strongest argument.",
+        "Little did the authors realizing that buzzwords obscured their strongest argument."
+      ],
+      "correctOption": "Little did the authors realize that buzzwords obscured their strongest argument.",
+      "explanation": "After inverted 'did', use the base verb 'realize', not past 'realized'."
+    },
+    {
+      "id": "s402-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact plain-language guideline.",
+      "targetSentence": "Were we to replace vague slogans with candor, cross-team alignment would improve overnight.",
+      "hint": "Notice the inverted conditional 'Were we to replace...'.",
+      "explanation": "Pairs an inverted hypothetical with a clear cause-and-effect claim."
+    },
+    {
+      "id": "s402-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this editorial reminder aloud with crisp, direct energy.",
+      "targetSentence": "It is imperative that our annual letter explain both wins and setbacks in plain English.",
+      "phoneticTip": "Stress 'explain', 'wins', 'setbacks', and 'plain English' with a firm downward finish.",
+      "explanation": "Demonstrates direct executive candor without buzzword clutter."
+    },
+    {
+      "id": "s402-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jarang sekali jargon korporat yang rumit membantu tim mengambil keputusan lebih cepat.",
+      "prompt": "Translate into crisp C1 English: \"Jarang sekali jargon korporat yang rumit membantu tim mengambil keputusan lebih cepat.\"",
+      "targetSentence": "Seldom does tangled corporate jargon help teams reach faster decisions.",
+      "options": [
+        "Seldom tangled corporate jargon helps teams reaching faster decisions.",
+        "Seldom does tangled corporate jargon help teams reach faster decisions.",
+        "Not only does corporate jargon help teams reach faster decisions.",
+        "Always corporate jargon makes teams slow when deciding things."
+      ],
+      "correctOption": "Seldom does tangled corporate jargon help teams reach faster decisions.",
+      "explanation": "'Jarang sekali...' translates naturally to inverted 'Seldom does + subject + base verb'."
+    },
+    {
+      "id": "s402-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Direct candor earns more credibility than polished corporate slogans.\"",
+      "targetSentence": "Keterusterangan yang lugas lebih membangun kredibilitas daripada slogan korporat yang dipoles.",
+      "options": [
+        "Slogan korporat yang panjang selalu lebih meyakinkan daripada laporan jujur.",
+        "Kredibilitas perusahaan hanya bergantung pada presentasi pemasaran yang meriah.",
+        "Keterusterangan yang lugas lebih membangun kredibilitas daripada slogan korporat yang dipoles.",
+        "Bahasa korporat yang rumit membantu menjaga rahasia strategi internal tim."
+      ],
+      "correctOption": "Keterusterangan yang lugas lebih membangun kredibilitas daripada slogan korporat yang dipoles.",
+      "explanation": "Memadankan 'direct candor' dengan 'keterusterangan yang lugas' secara alami dalam bahasa Indonesia."
+    },
+    {
+      "id": "s402-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each clarity-focused term with its Indonesian meaning.",
+      "targetSentence": "Matched four executive clarity terms.",
+      "pairs": [
+        {
+          "left": "candor",
+          "right": "keterusterangan"
+        },
+        {
+          "left": "lucid",
+          "right": "jernih dan jelas"
+        },
+        {
+          "left": "obfuscate",
+          "right": "mengaburkan fakta"
+        },
+        {
+          "left": "concise",
+          "right": "ringkas padat"
+        }
+      ],
+      "explanation": "Reinforces precision vocabulary for clear executive writing."
+    },
+    {
+      "id": "s402-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this memo-editing conversation into natural order.",
+      "targetSentence": "VP: What does 'driving holistic paradigm alignment' actually mean for Q2? PM: Frankly, it means cutting two low-usage features to focus on mobile speed. VP: Then write that exact sentence—the board will thank you for the candor.",
+      "dialogueLines": [
+        {
+          "speaker": "VP",
+          "text": "Then write that exact sentence—the board will thank you for the candor."
+        },
+        {
+          "speaker": "VP",
+          "text": "What does 'driving holistic paradigm alignment' actually mean for Q2?"
+        },
+        {
+          "speaker": "PM",
+          "text": "Frankly, it means cutting two low-usage features to focus on mobile speed."
+        }
+      ],
+      "correctOrder": [
+        "VP: What does 'driving holistic paradigm alignment' actually mean for Q2?",
+        "PM: Frankly, it means cutting two low-usage features to focus on mobile speed.",
+        "VP: Then write that exact sentence—the board will thank you for the candor."
+      ],
+      "explanation": "Challenge buzzword -> translate into concrete action -> endorse plain English."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s402-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 401,
+      "prompt": "[Review from Stage 401] Complete the inverted sentence: \"Seldom ___ the consolidation of regional teams reduced overhead so decisively.\"",
+      "targetSentence": "Seldom has the consolidation of regional teams reduced overhead so decisively.",
+      "options": [
+        "did",
+        "were",
+        "have",
+        "has"
+      ],
+      "correctOption": "has",
+      "explanation": "Reviews Stage 401 singular nominalized head noun ('consolidation') with inverted 'has'."
+    },
+    {
+      "id": "s402-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 278,
+      "prompt": "[Review from Stage 278] Choose the modal of deduction: \"The sudden drop in checkout latency ___ come from the caching patch.\"",
+      "targetSentence": "The sudden drop in checkout latency must have come from the caching patch.",
+      "options": [
+        "must have",
+        "might had",
+        "must has",
+        "could to have"
+      ],
+      "correctOption": "must have",
+      "explanation": "Reviews B2 past modal of strong deduction ('must have + past participle')."
+    }
+  ],
+  "contentStatus": "authored"
+}

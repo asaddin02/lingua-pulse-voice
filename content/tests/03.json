@@ -1,0 +1,350 @@
+{
+  "testId": 3,
+  "code": "CEFR-GRAM",
+  "title": "Grammar & Syntax Precision Practice",
+  "category": "CEFR Plus Placement",
+  "scoringScale": "Estimated CEFR A1-C2+",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t3-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 1 (A1 — Articles)",
+      "prompt": "Choose the correct article: She wants to become ___ architect after finishing college.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "no article"
+      ],
+      "correctOption": "an",
+      "explanation": "Singular professions take the indefinite article, and 'architect' starts with a vowel sound, requiring 'an'."
+    },
+    {
+      "id": "t3-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 2 (A1 — Prepositions of Time)",
+      "prompt": "Choose the correct preposition: The community swimming pool opens ___ May 1st every year.",
+      "options": [
+        "in",
+        "by",
+        "at",
+        "on"
+      ],
+      "correctOption": "on",
+      "explanation": "Use 'on' before specific calendar dates such as May 1st."
+    },
+    {
+      "id": "t3-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 3 (A1+ — Quantifiers)",
+      "prompt": "Choose the correct quantifier: We don't have ___ luggage, so we can easily take the airport shuttle.",
+      "options": [
+        "a few",
+        "many",
+        "much",
+        "several"
+      ],
+      "correctOption": "much",
+      "explanation": "'Luggage' is an uncountable noun in English, so negative sentences pair it with 'much' rather than 'many' or 'a few'."
+    },
+    {
+      "id": "t3-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 4 (A2 — Comparative Structures)",
+      "prompt": "Choose the accurate comparison: The express ferry is slightly ___ than the local boat, though it costs twice as much.",
+      "options": [
+        "faster",
+        "fastest",
+        "as fast",
+        "more fast"
+      ],
+      "correctOption": "faster",
+      "explanation": "One-syllable adjectives like 'fast' form the comparative with '-er' ('faster') before 'than'."
+    },
+    {
+      "id": "t3-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 5 (A2 — Obligation vs. Lack of Necessity)",
+      "prompt": "Choose the modal that matches the meaning: Entrance to the botanical garden is free on Tuesdays, so you ___ buy a ticket.",
+      "options": [
+        "mustn't",
+        "shouldn't have",
+        "couldn't",
+        "don't have to"
+      ],
+      "correctOption": "don't have to",
+      "explanation": "'Don't have to' expresses lack of necessity, whereas 'mustn't' expresses prohibition."
+    },
+    {
+      "id": "t3-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 6 (A2+ — Time Clauses with Future Meaning)",
+      "prompt": "Choose the correct verb form: I will text you the warehouse code as soon as the courier ___ at the gate.",
+      "options": [
+        "will arrive",
+        "arrives",
+        "arrived",
+        "is going to arrive"
+      ],
+      "correctOption": "arrives",
+      "explanation": "In future time clauses introduced by 'as soon as', 'when', or 'until', English uses the present simple rather than 'will'."
+    },
+    {
+      "id": "t3-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 7 (B1 — Past Simple Passive)",
+      "prompt": "Choose the correct passive form: Three historic bridges along the canal ___ during the autumn restoration project.",
+      "options": [
+        "were repaired",
+        "have repaired",
+        "were repairing",
+        "repaired"
+      ],
+      "correctOption": "were repaired",
+      "explanation": "The bridges received the action in a finished past period, requiring the past simple passive ('were repaired')."
+    },
+    {
+      "id": "t3-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 8 (B1 — Possessive Relative Clause)",
+      "prompt": "Choose the correct relative pronoun: We hired a photographer ___ studio specializes in architectural lighting.",
+      "options": [
+        "who's",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "correctOption": "whose",
+      "explanation": "'Whose' is the possessive relative determiner linking 'a photographer' to 'studio'."
+    },
+    {
+      "id": "t3-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 9 (B1 — Reported Speech)",
+      "prompt": "Choose the accurately reported version of 'We finished the safety audit yesterday': The inspector confirmed that they ___ the safety audit the day before.",
+      "options": [
+        "are finishing",
+        "would finish",
+        "have finished",
+        "had finished"
+      ],
+      "correctOption": "had finished",
+      "explanation": "When backshifting reported speech after a past reporting verb ('confirmed'), past simple typically shifts to past perfect ('had finished')."
+    },
+    {
+      "id": "t3-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 10 (B1+ — 'Be Used To' vs. 'Used To')",
+      "prompt": "Choose the correct structure: After working night shifts for two years, Jonas is finally used to ___ during daylight hours.",
+      "options": [
+        "sleep",
+        "be sleeping",
+        "sleeping",
+        "slept"
+      ],
+      "correctOption": "sleeping",
+      "explanation": "In 'be used to' (accustomed to), 'to' is a preposition and must be followed by a noun or gerund ('sleeping')."
+    },
+    {
+      "id": "t3-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 11 (B1+ — Second Conditional)",
+      "prompt": "Choose the correct verb form: If the ferry ran every twenty minutes instead of every hour, far more commuters ___ their cars at home.",
+      "options": [
+        "had left",
+        "would leave",
+        "will leave",
+        "left"
+      ],
+      "correctOption": "would leave",
+      "explanation": "The second conditional ('If + past simple, ... would + base verb') expresses a hypothetical present or future situation."
+    },
+    {
+      "id": "t3-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 12 (B2 — Past Perfect Sequence)",
+      "prompt": "Choose the form that clarifies the sequence: By the time the rescue crew reached the ridge, the hikers ___ a shelter out of fallen pine branches.",
+      "options": [
+        "had already built",
+        "were already building",
+        "have already built",
+        "already built"
+      ],
+      "correctOption": "had already built",
+      "explanation": "'By the time + past simple' pairs with the past perfect ('had already built') to show an action completed before that past reference point."
+    },
+    {
+      "id": "t3-gv-13",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 13 (B2 — Causative Structure)",
+      "prompt": "Choose the accurate causative sentence: Before opening the café, the owners had the vintage espresso machine ___ by a specialist in Milan.",
+      "options": [
+        "overhaul",
+        "overhauled",
+        "overhauling",
+        "to overhaul"
+      ],
+      "correctOption": "overhauled",
+      "explanation": "The passive causative structure 'have + object + past participle' ('had the machine overhauled') indicates arranging for someone else to perform a service."
+    },
+    {
+      "id": "t3-gv-14",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 14 (B2 — Concession Connectors)",
+      "prompt": "Choose the connector that fits grammatically: ___ the steep drop in wholesale cocoa prices, artisanal chocolatiers kept their retail margins steady.",
+      "options": [
+        "Despite",
+        "Whereas",
+        "Although",
+        "Even though"
+      ],
+      "correctOption": "Despite",
+      "explanation": "'Despite' is a preposition that takes a noun phrase ('the steep drop...'), whereas 'although', 'even though', and 'whereas' require a full clause with a subject and verb."
+    },
+    {
+      "id": "t3-gv-15",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 15 (B2+ — Past Regret with 'Wish')",
+      "prompt": "Choose the form expressing regret about a past action: Looking at the cramped booth, Nora wished she ___ the corner exhibition space last month.",
+      "options": [
+        "would book",
+        "has booked",
+        "booked",
+        "had booked"
+      ],
+      "correctOption": "had booked",
+      "explanation": "'Wish + past perfect' ('had booked') expresses regret about something that did or did not happen in the past."
+    },
+    {
+      "id": "t3-gv-16",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 16 (B2+ — Perfect Participle Clause)",
+      "prompt": "Choose the clause that avoids a dangling modifier: ___, the curator immediately noticed a faint watermark beneath the varnish.",
+      "options": [
+        "While inspected under ultraviolet light",
+        "Examined under ultraviolet light",
+        "Examining the canvas under ultraviolet light",
+        "Having been examined under ultraviolet light"
+      ],
+      "correctOption": "Examining the canvas under ultraviolet light",
+      "explanation": "The subject of the main clause is 'the curator', who performed the action, so the active participle clause ('Examining the canvas...') matches the subject cleanly."
+    },
+    {
+      "id": "t3-gv-17",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 17 (C1 — Mandative Subjunctive)",
+      "prompt": "Choose the formal subjunctive verb form: The maritime regulator recommended that every vessel in the strait ___ an updated collision-avoidance beacon.",
+      "options": [
+        "will carry",
+        "carried",
+        "carry",
+        "carries"
+      ],
+      "correctOption": "carry",
+      "explanation": "In formal English, verbs like 'recommend', 'insist', and 'require' followed by 'that' take the bare infinitive mandative subjunctive ('carry'), regardless of singular subject."
+    },
+    {
+      "id": "t3-gv-18",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 18 (C1 — Inverted Conditional)",
+      "prompt": "Choose the formally inverted conditional: ___ the municipal council to approve the rezoning tonight, construction could not legally begin until spring.",
+      "options": [
+        "Would",
+        "Were",
+        "Had",
+        "Should"
+      ],
+      "correctOption": "Were",
+      "explanation": "'Were + subject + to-infinitive' ('Were the council to approve...') is the formal inverted equivalent of 'If the council were to approve...'."
+    },
+    {
+      "id": "t3-gv-19",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 19 (C1 — Preposition + Relative Pronoun)",
+      "prompt": "Choose the precise formal connector: The archive released forty letters, the earliest ___ dates back to the winter of 1884.",
+      "options": [
+        "of which",
+        "whose",
+        "of that",
+        "of them"
+      ],
+      "correctOption": "of which",
+      "explanation": "In a non-defining relative clause joined by a comma, 'of which' connects 'the earliest' to 'forty letters' without creating a comma splice."
+    },
+    {
+      "id": "t3-gv-20",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 20 (C1+ — Fronted Concessive Clause)",
+      "prompt": "Choose the grammatically well-formed concessive opening: ___ the quarterly forecast may appear, the underlying cash-flow statement remains fragile.",
+      "options": [
+        "However encouragingly",
+        "Despite encouraging",
+        "Although encouraging",
+        "Encouraging though"
+      ],
+      "correctOption": "Encouraging though",
+      "explanation": "Fronting a predicative adjective before 'though' or 'as' ('Encouraging though the forecast may appear') is a C1+/C2 concessive structure."
+    },
+    {
+      "id": "t3-gv-21",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 21 (C1+ — Verbal Substitution)",
+      "prompt": "Choose the concise formal substitution: The board authorized management to renegotiate the lease, and the chief financial officer intends to ___ before the end of the quarter.",
+      "options": [
+        "have so",
+        "make so",
+        "be so",
+        "do so"
+      ],
+      "correctOption": "do so",
+      "explanation": "'Do so' substitutes cleanly for a previously mentioned active verb phrase ('renegotiate the lease') in formal prose."
+    },
+    {
+      "id": "t3-gv-22",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 22 (C2 — Correlative Inversion)",
+      "prompt": "Choose the sentence with accurate negative inversion: Not only ___ the desalination plant cut energy draw by twelve percent, but it also reduced brine salinity.",
+      "options": [
+        "did",
+        "the desalination plant did",
+        "has been",
+        "was"
+      ],
+      "correctOption": "did",
+      "explanation": "When 'Not only' fronts a clause, subject-auxiliary inversion is required: 'Not only did the desalination plant cut...'."
+    },
+    {
+      "id": "t3-gv-23",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 23 (C2 — Future Perfect Continuous)",
+      "prompt": "Choose the exact tense aspect: By the time the observatory closes for mirror resurfacing next November, the telescope ___ uninterrupted sky surveys for fourteen years.",
+      "options": [
+        "will conduct",
+        "would have conducted",
+        "will have been conducting",
+        "has been conducting"
+      ],
+      "correctOption": "will have been conducting",
+      "explanation": "The future perfect continuous ('will have been conducting') highlights the ongoing duration of an activity up to a specified future deadline ('next November')."
+    },
+    {
+      "id": "t3-gv-24",
+      "section": "grammar_vocab",
+      "partLabel": "Syntax 24 (C2+ — Syntactic Complementation)",
+      "prompt": "Choose the complementation pattern that is idiomatically and grammatically exact: While the revised charter does not expressly preclude local chapters ___ independent grants, it requires quarterly disclosure.",
+      "options": [
+        "against to solicit",
+        "from soliciting",
+        "of soliciting",
+        "to solicit"
+      ],
+      "correctOption": "from soliciting",
+      "explanation": "The formal verb 'preclude' takes the pattern 'preclude + object + from + gerund' ('preclude local chapters from soliciting')."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

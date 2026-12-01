@@ -1,0 +1,317 @@
+{
+  "stageId": 227,
+  "stageNumber": 227,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Describing Trends & Charts Simply",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Increase, decrease, stay steady + adverbs",
+  "vocabTheme": "Sales, traffic, growth, drop",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Increase, decrease, stay steady + adverbs",
+    "grammarSummary": "Describe chart movement cleanly by pairing trend verbs (increase, rise, decrease, drop, stay steady) with speed or size adverbs (sharply, gradually, slightly, steadily).",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Online sales increased sharply in November after we launched holiday bundles.",
+      "If mobile traffic stays steady this quarter, monthly revenue would hit our target.",
+      "Could you tell me why newsletter sign-ups dropped slightly in August?"
+    ],
+    "indonesianNote": "Untuk menjelaskan grafik dengan ringkas, gabungkan kata kerja arah tren (increase, decrease, drop, stay steady) dengan kata keterangan (sharply = tajam, gradually = bertahap, slightly = sedikit). Gunakan adverbia (-ly) setelah kata kerja, bukan kata sifat.",
+    "vocab": [
+      {
+        "word": "sales",
+        "pos": "noun",
+        "ipa": "/seɪlz/",
+        "meaningEn": "The total revenue or number of units sold over a period",
+        "glossId": "penjualan",
+        "example": "Weekend store sales rose gradually throughout the spring campaign."
+      },
+      {
+        "word": "traffic",
+        "pos": "noun",
+        "ipa": "/ˈtræfɪk/",
+        "meaningEn": "The volume of visitors coming to a website or shop",
+        "glossId": "kunjungan situs",
+        "example": "Organic search traffic doubled after they published helpful guides."
+      },
+      {
+        "word": "growth",
+        "pos": "noun",
+        "ipa": "/ɡroʊθ/",
+        "meaningEn": "A positive upward expansion in numbers, users, or income",
+        "glossId": "pertumbuhan",
+        "example": "Steady subscriber growth kept the small magazine profitable."
+      },
+      {
+        "word": "drop",
+        "pos": "noun",
+        "ipa": "/drɑːp/",
+        "meaningEn": "A noticeable downward fall in a measured figure",
+        "glossId": "penurunan",
+        "example": "The chart shows a brief drop in orders during mid-February."
+      },
+      {
+        "word": "gradually",
+        "pos": "adverb",
+        "ipa": "/ˈɡrædʒuəli/",
+        "meaningEn": "Changing slowly and smoothly over a stretch of time",
+        "glossId": "secara bertahap",
+        "example": "Shipping costs decreased gradually once regional warehouses opened."
+      },
+      {
+        "word": "sharply",
+        "pos": "adverb",
+        "ipa": "/ˈʃɑːrpli/",
+        "meaningEn": "Rising or falling suddenly by a large amount",
+        "glossId": "secara tajam",
+        "example": "Downloads jumped sharply on the morning of the product launch."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s227-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a conditional sales forecast.",
+      "targetSentence": "If website traffic increases gradually, monthly sales would grow steadily.",
+      "wordTiles": [
+        "if",
+        "website",
+        "traffic",
+        "increases",
+        "gradually",
+        "monthly",
+        "sales",
+        "would",
+        "grow",
+        "steadily",
+        "gradual",
+        "grew"
+      ],
+      "hint": "Use adverbs \"gradually\" and \"steadily\" after their verbs.",
+      "explanation": "Pairs trend verbs with -ly adverbs inside a clear conditional."
+    },
+    {
+      "id": "s227-ex02",
+      "type": "word_bank",
+      "prompt": "Build an indirect question about a sudden chart dip.",
+      "targetSentence": "Could you tell me why mobile traffic dropped sharply yesterday?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "why",
+        "mobile",
+        "traffic",
+        "dropped",
+        "sharply",
+        "yesterday",
+        "did",
+        "sharp"
+      ],
+      "hint": "Use statement order \"why mobile traffic dropped sharply\".",
+      "explanation": "Polite way to ask for the cause behind a sudden drop on a dashboard."
+    },
+    {
+      "id": "s227-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to contrast past volatility with today's flat line.",
+      "targetSentence": "Sales used to swing wildly, yet weekly orders stayed steady.",
+      "wordTiles": [
+        "sales",
+        "used",
+        "to",
+        "swing",
+        "wildly",
+        "yet",
+        "weekly",
+        "orders",
+        "stayed",
+        "steady",
+        "using",
+        "steadily"
+      ],
+      "hint": "Use \"stayed steady\" (linking verb + adjective) for a flat trend.",
+      "explanation": "\"Stay\" is a linking verb, so it takes the adjective \"steady\"."
+    },
+    {
+      "id": "s227-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the trend line: \"If we simplify checkout, cart abandonment would decrease ___.\"",
+      "targetSentence": "If we simplify checkout, cart abandonment would decrease significantly.",
+      "options": [
+        "significant",
+        "signify",
+        "significance",
+        "significantly"
+      ],
+      "correctOption": "significantly",
+      "explanation": "Modify the action verb \"decrease\" with the adverb \"significantly\"."
+    },
+    {
+      "id": "s227-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right phrase: \"Even during the holiday slowdown, subscriber retention ___ steady.\"",
+      "targetSentence": "Even during the holiday slowdown, subscriber retention stayed steady.",
+      "options": [
+        "dropped",
+        "fell",
+        "stayed",
+        "spiked"
+      ],
+      "correctOption": "stayed",
+      "explanation": "\"Stayed steady\" describes a flat, stable metric without major ups or downs."
+    },
+    {
+      "id": "s227-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the adjective/adverb error in chart commentary.",
+      "flawedSentence": "If the ad runs all week, blog traffic would rise sharp.",
+      "targetSentence": "If the ad runs all week, blog traffic would rise sharply.",
+      "options": [
+        "If the ad runs all week, blog traffic would rose sharply.",
+        "If the ad runs all week, blog traffic would sharply rising.",
+        "If the ad runs all week, blog traffic would rise sharp.",
+        "If the ad runs all week, blog traffic would rise sharply."
+      ],
+      "correctOption": "If the ad runs all week, blog traffic would rise sharply.",
+      "explanation": "Use the adverb \"sharply\" to describe how the verb \"rise\" happens."
+    },
+    {
+      "id": "s227-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the analyst's chart summary.",
+      "targetSentence": "Quarterly growth stayed steady even though retail traffic dipped slightly.",
+      "hint": "Listen for \"stayed steady\" and \"dipped slightly\".",
+      "explanation": "Contrasts overall stability against a minor dip in one channel."
+    },
+    {
+      "id": "s227-ex08",
+      "type": "speak_phrase",
+      "prompt": "Present this trend observation aloud clearly as if sharing a slide.",
+      "targetSentence": "If return rates drop gradually, our net margin would climb by summer.",
+      "phoneticTip": "Stress \"drop gradually\" and \"climb by summer\" with an upbeat, analytical tone.",
+      "explanation": "Links a downward cost trend directly to an upward profit outcome."
+    },
+    {
+      "id": "s227-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Penjualan daring meningkat secara bertahap setelah kunjungan situs tetap stabil.",
+      "prompt": "Translate into English: \"Penjualan daring meningkat secara bertahap setelah kunjungan situs tetap stabil.\"",
+      "targetSentence": "Online sales increased gradually after website traffic stayed steady.",
+      "options": [
+        "Offline sales stayed steady after prices fell sharply.",
+        "Online sales increased gradually after website traffic stayed steady.",
+        "Online sales dropped sharply while website traffic disappeared.",
+        "Store growth paused because monthly traffic rose overnight."
+      ],
+      "correctOption": "Online sales increased gradually after website traffic stayed steady.",
+      "explanation": "\"Meningkat secara bertahap\" = \"increased gradually\" and \"tetap stabil\" = \"stayed steady\"."
+    },
+    {
+      "id": "s227-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"There was a slight drop in app downloads before growth recovered.\"",
+      "targetSentence": "Terjadi sedikit penurunan pada unduhan aplikasi sebelum pertumbuhan kembali pulih.",
+      "options": [
+        "Terjadi sedikit penurunan pada unduhan aplikasi sebelum pertumbuhan kembali pulih.",
+        "Penjualan menurun drastis karena biaya pengiriman naik dua kali lipat.",
+        "Kunjungan situs tetap stabil meskipun semua iklan dihentikan.",
+        "Unduhan aplikasi meningkat tajam sepanjang bulan lalu tanpa jeda."
+      ],
+      "correctOption": "Terjadi sedikit penurunan pada unduhan aplikasi sebelum pertumbuhan kembali pulih.",
+      "explanation": "\"A slight drop\" diterjemahkan secara alami menjadi \"sedikit penurunan\"."
+    },
+    {
+      "id": "s227-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each chart and trend term with its Indonesian meaning.",
+      "targetSentence": "Matched four trend-description terms.",
+      "pairs": [
+        {
+          "left": "sales",
+          "right": "penjualan"
+        },
+        {
+          "left": "growth",
+          "right": "pertumbuhan"
+        },
+        {
+          "left": "gradually",
+          "right": "secara bertahap"
+        },
+        {
+          "left": "sharply",
+          "right": "secara tajam"
+        }
+      ],
+      "explanation": "Core vocabulary for explaining graphs and monthly metrics."
+    },
+    {
+      "id": "s227-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short metrics review into natural order.",
+      "targetSentence": "Aisha: Could you tell me what caused that sharp jump in June sales? Lucas: Our summer referral offer drove traffic up by forty percent. Aisha: Nice—if retention stays steady now, third-quarter growth would look strong.",
+      "dialogueLines": [
+        {
+          "speaker": "Aisha",
+          "text": "Nice—if retention stays steady now, third-quarter growth would look strong."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "Could you tell me what caused that sharp jump in June sales?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Our summer referral offer drove traffic up by forty percent."
+        }
+      ],
+      "correctOrder": [
+        "Aisha: Could you tell me what caused that sharp jump in June sales?",
+        "Lucas: Our summer referral offer drove traffic up by forty percent.",
+        "Aisha: Nice—if retention stays steady now, third-quarter growth would look strong."
+      ],
+      "explanation": "Question about a spike -> identify driver -> forward-looking conditional."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s227-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 226,
+      "prompt": "[Review from Stage 226] Complete the deduction: \"That ___ be the updated chart—the May figures are still missing.\"",
+      "targetSentence": "That can't be the updated chart—the May figures are still missing.",
+      "options": [
+        "shouldn't",
+        "can't",
+        "don't",
+        "mustn't"
+      ],
+      "correctOption": "can't",
+      "explanation": "Reviews Stage 226 negative modal of deduction \"can't be\"."
+    },
+    {
+      "id": "s227-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 212,
+      "prompt": "[Review from Stage 212] Complete the balanced summary: \"Downloads rose quickly; ___, paid upgrades grew more slowly.\"",
+      "targetSentence": "Downloads rose quickly; however, paid upgrades grew more slowly.",
+      "options": [
+        "however",
+        "because",
+        "unless",
+        "therefore"
+      ],
+      "correctOption": "however",
+      "explanation": "Reviews Stage 212 contrast linker \"however\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

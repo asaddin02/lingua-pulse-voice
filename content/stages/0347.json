@@ -1,0 +1,319 @@
+{
+  "stageId": 347,
+  "stageNumber": 347,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Making Strategic Concessions",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Reciprocal framing (\"If we move on X, we'd need Y\")",
+  "vocabTheme": "Give-and-get, terms, flexibility",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Reciprocal framing (\"If we move on X, we'd need Y\")",
+    "grammarSummary": "Never grant unilateral discounts in senior negotiations. Pair every concession with an explicit reciprocal get using \"Provided that...\", \"Were we to adjust...\", and \"It is essential that...\" to preserve deal integrity.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were we to extend payment terms to net sixty, we would need an annual upfront commitment.",
+      "Provided that your legal team signs off by Friday, we can absorb onboarding customization.",
+      "Seldom do unilateral concessions build respect; balanced give-and-get trades close faster."
+    ],
+    "indonesianNote": "Dalam negosiasi strategis, setiap kelonggaran (concession) harus selalu berpasangan dengan imbal balik yang jelas (give-and-get). Gunakan inversi \"Were we to...\" atau \"Provided that...\" agar fleksibilitas Anda tetap menjaga posisi tawar.",
+    "vocab": [
+      {
+        "word": "concession",
+        "pos": "noun",
+        "ipa": "/kənˈsɛʃən/",
+        "meaningEn": "A deliberate compromise granted in exchange for reciprocal value",
+        "glossId": "konsesi atau kelonggaran negosiasi",
+        "example": "Every pricing concession was paired with a longer contract term."
+      },
+      {
+        "word": "reciprocal",
+        "pos": "adjective",
+        "ipa": "/rɪˈsɪprəkəl/",
+        "meaningEn": "Mutual and balanced, with both sides giving something of value",
+        "glossId": "timbal balik yang seimbang",
+        "example": "Reciprocal adjustments keep both negotiation teams invested in closing."
+      },
+      {
+        "word": "payment terms",
+        "pos": "noun",
+        "ipa": "/ˈpeɪmənt tɜːrmz/",
+        "meaningEn": "The agreed schedule and conditions for settling invoices",
+        "glossId": "ketentuan jadwal pembayaran",
+        "example": "Moving from net-thirty to net-sixty payment terms affects working capital."
+      },
+      {
+        "word": "unilateral",
+        "pos": "adjective",
+        "ipa": "/ˌjuːnɪˈlætərəl/",
+        "meaningEn": "Done by one side alone without receiving anything in return",
+        "glossId": "sepihak tanpa imbal balik",
+        "example": "Unilateral price cuts erode credibility before procurement even responds."
+      },
+      {
+        "word": "flexibility",
+        "pos": "noun",
+        "ipa": "/ˌflɛksəˈbɪləti/",
+        "meaningEn": "Willingness to adjust secondary deal terms while protecting core value",
+        "glossId": "keluwesan bernegosiasi",
+        "example": "We showed flexibility on rollout dates while holding firm on unit rates."
+      },
+      {
+        "word": "case study",
+        "pos": "noun",
+        "ipa": "/keɪs ˈstʌdi/",
+        "meaningEn": "A published client success story used as a non-cash negotiation trade",
+        "glossId": "studi kasus pelanggan resmi",
+        "example": "Securing a joint case study offset our modest implementation discount."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s347-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame a balanced give-and-get trade.",
+      "targetSentence": "Were we to trim setup fees, we would require quarterly case study rights.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "trim",
+        "setup",
+        "fees",
+        "we",
+        "would",
+        "require",
+        "quarterly",
+        "case",
+        "study",
+        "rights",
+        "was",
+        "will"
+      ],
+      "hint": "Start with \"Were we to trim\" for formal reciprocal framing.",
+      "explanation": "Inverted conditionals present trade-offs calmly and professionally."
+    },
+    {
+      "id": "s347-ex02",
+      "type": "word_bank",
+      "prompt": "Build a strict give-and-get rule using conditional bargaining.",
+      "targetSentence": "Provided that you accelerate signature, we can offer flexible payment terms.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "you",
+        "accelerate",
+        "signature",
+        "we",
+        "can",
+        "offer",
+        "flexible",
+        "payment",
+        "terms",
+        "accelerated",
+        "offering"
+      ],
+      "hint": "Pair \"Provided that\" with present simple \"accelerate\".",
+      "explanation": "Linking payment flexibility to signature timing prevents endless drift."
+    },
+    {
+      "id": "s347-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to reject unilateral discounting with executive poise.",
+      "targetSentence": "Seldom do unilateral concessions produce durable commercial partnerships.",
+      "wordTiles": [
+        "seldom",
+        "do",
+        "unilateral",
+        "concessions",
+        "produce",
+        "durable",
+        "commercial",
+        "partnerships",
+        "does",
+        "produced"
+      ],
+      "hint": "Use plural auxiliary \"do\" after \"Seldom\".",
+      "explanation": "Negative inversion states negotiation principles with calm authority."
+    },
+    {
+      "id": "s347-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sales leadership rule: \"It is imperative that every account executive ___ a reciprocal get before granting any concession.\"",
+      "targetSentence": "It is imperative that every account executive secure a reciprocal get before granting any concession.",
+      "options": [
+        "secured",
+        "secure",
+        "securing",
+        "secures"
+      ],
+      "correctOption": "secure",
+      "explanation": "Mandative subjunctive uses bare infinitive \"secure\" after \"imperative that\"."
+    },
+    {
+      "id": "s347-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the deal post-mortem: \"Had we ___ on net-thirty payment terms alone, procurement would have stalled for weeks.\"",
+      "targetSentence": "Had we insisted on net-thirty payment terms alone, procurement would have stalled for weeks.",
+      "options": [
+        "insisting",
+        "insists",
+        "insisted",
+        "insist"
+      ],
+      "correctOption": "insisted",
+      "explanation": "Inverted third conditional \"Had we...\" takes the past participle \"insisted\"."
+    },
+    {
+      "id": "s347-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the negative inversion error.",
+      "flawedSentence": "Not only this flexibility preserves our margin, it also speeds up buyer approval.",
+      "targetSentence": "Not only does this flexibility preserve our margin, it also speeds up buyer approval.",
+      "options": [
+        "Not only does this flexibility preserve our margin, it also speeds up buyer approval.",
+        "Not only is this flexibility preserve our margin, it also speeds up buyer approval.",
+        "Not only do this flexibility preserve our margin, it also speeds up buyer approval.",
+        "Not only does this flexibility preserves our margin, it also speeds up buyer approval."
+      ],
+      "correctOption": "Not only does this flexibility preserve our margin, it also speeds up buyer approval.",
+      "explanation": "Fronted \"Not only\" requires auxiliary \"does\" before \"this flexibility\" plus base verb \"preserve\"."
+    },
+    {
+      "id": "s347-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this reciprocal concession offer.",
+      "targetSentence": "It is essential that both parties document every reciprocal concession in writing.",
+      "hint": "Notice bare infinitive \"document\" after \"essential that\".",
+      "explanation": "Documenting reciprocal trades prevents scope ambiguity at signature."
+    },
+    {
+      "id": "s347-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this calm give-and-get offer aloud.",
+      "targetSentence": "Rarely can we unlock quarterly billing, yet provided that you expand seats, we will make an exception.",
+      "phoneticTip": "Pause lightly before \"yet\" and stress \"expand seats\" and \"exception\".",
+      "explanation": "Framing a concession as a conditional exception elevates its perceived value."
+    },
+    {
+      "id": "s347-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kami melonggarkan jadwal pembayaran, kami memerlukan komitmen studi kasus bersama.",
+      "prompt": "Translate into C1 negotiation English: \"Seandainya kami melonggarkan jadwal pembayaran, kami memerlukan komitmen studi kasus bersama.\"",
+      "targetSentence": "Were we to relax payment terms, we would need a joint case study commitment.",
+      "options": [
+        "Were we relaxing payment terms, we will refuse a joint case study commitment.",
+        "Were we to relax payment terms, we would need a joint case study commitment.",
+        "Had we relaxed payment terms, case studies would be unnecessary.",
+        "Rarely do we relax payment terms even with case studies."
+      ],
+      "correctOption": "Were we to relax payment terms, we would need a joint case study commitment.",
+      "explanation": "\"Seandainya kami melonggarkan...\" aligns with inverted hypothetical \"Were we to relax...\"."
+    },
+    {
+      "id": "s347-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural executive Indonesian: \"Provided that your team approves the reference call, we will waive migration charges.\"",
+      "targetSentence": "Asalkan tim Anda menyetujui sesi referensi pelanggan, kami akan menghapus biaya migrasi.",
+      "options": [
+        "Karena biaya migrasi sangat mahal, sesi referensi tidak perlu dijadwalkan.",
+        "Meskipun tim Anda menolak sesi referensi, biaya migrasi tetap kami gandakan.",
+        "Asalkan tim Anda menyetujui sesi referensi pelanggan, kami akan menghapus biaya migrasi.",
+        "Kami jarang menghapus biaya migrasi walaupun pelanggan meminta kelonggaran."
+      ],
+      "correctOption": "Asalkan tim Anda menyetujui sesi referensi pelanggan, kami akan menghapus biaya migrasi.",
+      "explanation": "\"Waive migration charges\" translates cleanly as \"menghapus biaya migrasi\"."
+    },
+    {
+      "id": "s347-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each negotiation concession term with its Indonesian gloss.",
+      "targetSentence": "Matched four strategic concession terms with Indonesian meanings.",
+      "pairs": [
+        {
+          "left": "concession",
+          "right": "konsesi atau kelonggaran negosiasi"
+        },
+        {
+          "left": "reciprocal",
+          "right": "timbal balik yang seimbang"
+        },
+        {
+          "left": "unilateral",
+          "right": "sepihak tanpa imbal balik"
+        },
+        {
+          "left": "payment terms",
+          "right": "ketentuan jadwal pembayaran"
+        }
+      ],
+      "explanation": "Clear vocabulary keeps concession discussions structured and mutual."
+    },
+    {
+      "id": "s347-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this concession negotiation exchange in natural sequence.",
+      "targetSentence": "Procurement: Can you waive the fifteen-thousand-dollar onboarding fee to help us clear budget? VP Sales: Were we to waive onboarding, we would need net-fifteen payment terms and a published case study. Procurement: That works for finance—provided that legal clears the case study draft first, we can sign Thursday.",
+      "dialogueLines": [
+        {
+          "speaker": "Procurement",
+          "text": "That works for finance—provided that legal clears the case study draft first, we can sign Thursday."
+        },
+        {
+          "speaker": "VP Sales",
+          "text": "Were we to waive onboarding, we would need net-fifteen payment terms and a published case study."
+        },
+        {
+          "speaker": "Procurement",
+          "text": "Can you waive the fifteen-thousand-dollar onboarding fee to help us clear budget?"
+        }
+      ],
+      "correctOrder": [
+        "Procurement: Can you waive the fifteen-thousand-dollar onboarding fee to help us clear budget?",
+        "VP Sales: Were we to waive onboarding, we would need net-fifteen payment terms and a published case study.",
+        "Procurement: That works for finance—provided that legal clears the case study draft first, we can sign Thursday."
+      ],
+      "explanation": "Discount request -> reciprocal inverted offer -> mutual conditional acceptance."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s347-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 346,
+      "prompt": "[Review from Stage 346] Complete the pricing anchor: \"Not only ___ this tier include analytics, it also caps renewal uplift.\"",
+      "targetSentence": "Not only does this tier include analytics, it also caps renewal uplift.",
+      "options": [
+        "is",
+        "has",
+        "do",
+        "does"
+      ],
+      "correctOption": "does",
+      "explanation": "Reviews Stage 346 negative inversion \"Not only does...\"."
+    },
+    {
+      "id": "s347-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 291,
+      "prompt": "[Review from Stage 291] Complete the STAR past-perfect setup: \"Before joining the turnaround, I ___ led three regional launches.\"",
+      "targetSentence": "Before joining the turnaround, I had led three regional launches.",
+      "options": [
+        "had",
+        "was",
+        "have",
+        "did"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews Stage 291 past perfect for establishing prior context."
+    }
+  ],
+  "contentStatus": "authored"
+}

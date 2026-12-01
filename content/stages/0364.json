@@ -1,0 +1,326 @@
+{
+  "stageId": 364,
+  "stageNumber": 364,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Closing the Pitch with a Clear Ask",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Direct future-oriented commitment language",
+  "vocabTheme": "Use of funds, 18-month milestones",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Direct future-oriented commitment language",
+    "grammarSummary": "Close an investor pitch decisively by tying capital deployment to measurable 18-month milestones using conditional commitment (Provided that...), mandative subjunctive (imperative that...), and negative inversion (Not only...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that we close this twelve-million round in May, engineering will ship multi-currency settlement by Q4.",
+      "Not only does our use of funds prioritize enterprise sales, but forty percent goes directly to core R&D.",
+      "It is imperative that every tranche unlock verifiable Series B readiness milestones."
+    ],
+    "indonesianNote": "Penutupan presentasi investor harus tegas dan terukur. Kaitkan alokasi dana (use of funds) dengan target 18 bulan menggunakan \"Provided that...\" dan \"Not only will this capital...\" agar investor melihat rencana eksekusi yang konkret.",
+    "vocab": [
+      {
+        "word": "use of funds",
+        "pos": "noun phrase",
+        "ipa": "/juːs ʌv fʌndz/",
+        "meaningEn": "Detailed breakdown showing how newly raised capital will be allocated",
+        "glossId": "rencana alokasi dana",
+        "example": "Our use of funds allocates half of the round to product engineering."
+      },
+      {
+        "word": "runway",
+        "pos": "noun",
+        "ipa": "/ˈrʌnweɪ/",
+        "meaningEn": "Months a company can operate before needing additional external capital",
+        "glossId": "ketahanan kas operasional",
+        "example": "This financing extends our operational runway to twenty-four full months."
+      },
+      {
+        "word": "deployment",
+        "pos": "noun",
+        "ipa": "/dɪˈplɔɪmənt/",
+        "meaningEn": "Strategic allocation of capital or resources toward operational targets",
+        "glossId": "penyaluran modal strategis",
+        "example": "Disciplined capital deployment protects margins during regional expansion."
+      },
+      {
+        "word": "tranche",
+        "pos": "noun",
+        "ipa": "/trɑːntʃ/",
+        "meaningEn": "A distinct portion of investment capital released upon specific milestones",
+        "glossId": "tahap pencairan dana",
+        "example": "The second tranche releases once annual recurring revenue crosses five million."
+      },
+      {
+        "word": "allocation",
+        "pos": "noun",
+        "ipa": "/ˌæləˈkeɪʃən/",
+        "meaningEn": "Assigned share of budget or equity dedicated to a specific purpose",
+        "glossId": "pembagian anggaran modal",
+        "example": "Clear budget allocation reassures investors that hiring remains targeted."
+      },
+      {
+        "word": "readiness",
+        "pos": "noun",
+        "ipa": "/ˈrɛdinəs/",
+        "meaningEn": "State of being fully prepared to meet institutional benchmarks",
+        "glossId": "kesiapan tahap lanjutan",
+        "example": "These milestones establish unmistakable Series B readiness within eighteen months."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s364-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to tie funding closure directly to an 18-month milestone.",
+      "targetSentence": "Provided that we close by June, annual revenue will triple within 18 months.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "close",
+        "by",
+        "june",
+        "annual",
+        "revenue",
+        "will",
+        "triple",
+        "within",
+        "18",
+        "months",
+        "unless",
+        "tripled"
+      ],
+      "hint": "Start with \"Provided that we close by June\".",
+      "explanation": "Links timing of the close directly to a measurable 18-month revenue target."
+    },
+    {
+      "id": "s364-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted C1 statement summarizing dual capital impact.",
+      "targetSentence": "Not only will this allocation extend runway, but it funds regional hiring.",
+      "wordTiles": [
+        "not",
+        "only",
+        "will",
+        "this",
+        "allocation",
+        "extend",
+        "runway",
+        "but",
+        "it",
+        "funds",
+        "regional",
+        "hiring",
+        "would",
+        "extends"
+      ],
+      "hint": "Place \"will\" right after \"Not only\" before \"this allocation\".",
+      "explanation": "Future negative inversion (\"Not only will + subject + base verb\") closes with strong momentum."
+    },
+    {
+      "id": "s364-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a mandative subjunctive commitment on capital discipline.",
+      "targetSentence": "It is essential that our use of funds prioritize core engineering hires.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "our",
+        "use",
+        "of",
+        "funds",
+        "prioritize",
+        "core",
+        "engineering",
+        "hires",
+        "prioritizes",
+        "prioritized"
+      ],
+      "hint": "Keep \"prioritize\" in bare infinitive form after \"essential that\".",
+      "explanation": "Mandative subjunctive conveys firm executive discipline over capital deployment."
+    },
+    {
+      "id": "s364-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the inverted conditional: \"___ we to unlock the second tranche early, enterprise onboarding capacity would double.\"",
+      "targetSentence": "Were we to unlock the second tranche early, enterprise onboarding capacity would double.",
+      "options": [
+        "Had",
+        "Was",
+        "Were",
+        "Did"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were we to unlock\" presents upside capital deployment cleanly."
+    },
+    {
+      "id": "s364-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the executive inversion: \"___ does a disciplined Series A ask leave any ambiguity around milestone ownership.\"",
+      "targetSentence": "Seldom does a disciplined Series A ask leave any ambiguity around milestone ownership.",
+      "options": [
+        "Seldom",
+        "Usually",
+        "Often",
+        "Always"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "\"Seldom does\" emphasizes crisp accountability in closing the pitch."
+    },
+    {
+      "id": "s364-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that corrects the C1 subjunctive verb error.",
+      "flawedSentence": "It is imperative that every department ties quarterly spending to Series B readiness.",
+      "targetSentence": "It is imperative that every department tie quarterly spending to Series B readiness.",
+      "options": [
+        "It is imperative that every department tied quarterly spending to Series B readiness.",
+        "It is imperative that every department tying quarterly spending to Series B readiness.",
+        "It is imperative for every department ties quarterly spending to Series B readiness.",
+        "It is imperative that every department tie quarterly spending to Series B readiness."
+      ],
+      "correctOption": "It is imperative that every department tie quarterly spending to Series B readiness.",
+      "explanation": "Use bare infinitive \"tie\" after \"imperative that\"."
+    },
+    {
+      "id": "s364-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact pitch-closing commitment.",
+      "targetSentence": "Had we raised less capital, our regional compliance launch would have slipped into next year.",
+      "hint": "Listen for the inverted third conditional \"Had we raised\".",
+      "explanation": "Justifies the exact round size by showing what underfunding would delay."
+    },
+    {
+      "id": "s364-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver your direct funding ask with clear, steady conviction.",
+      "targetSentence": "Rarely do we see such clear line of sight from ten million in capital to market leadership.",
+      "phoneticTip": "Stress \"Rarely\", \"ten million\", and \"market leadership\" with a firm falling close.",
+      "explanation": "Combines inversion with a concrete capital-to-outcome link."
+    },
+    {
+      "id": "s364-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Asalkan pencairan dana berjalan sesuai jadwal, kami akan mencapai kesiapan Seri B dalam delapan belas bulan.",
+      "prompt": "Translate into executive English: \"Asalkan pencairan dana berjalan sesuai jadwal, kami akan mencapai kesiapan Seri B dalam delapan belas bulan.\"",
+      "targetSentence": "Provided that capital deployment stays on schedule, we will achieve Series B readiness in eighteen months.",
+      "options": [
+        "Although capital deployment ran behind schedule, we achieved Series B readiness yesterday.",
+        "Provided that capital deployment stays on schedule, we will achieve Series B readiness in eighteen months.",
+        "Provided that we pause hiring indefinitely, Series B readiness will remain uncertain.",
+        "Unless capital deployment stalls completely, we will abandon Series B readiness next month."
+      ],
+      "correctOption": "Provided that capital deployment stays on schedule, we will achieve Series B readiness in eighteen months.",
+      "explanation": "Maps \"Asalkan\" to \"Provided that\" and \"kesiapan Seri B\" to \"Series B readiness\"."
+    },
+    {
+      "id": "s364-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Our use of funds dedicates fifty percent to engineering and thirty percent to regional enterprise sales.\"",
+      "targetSentence": "Rencana alokasi dana kami mengarahkan lima puluh persen untuk rekayasa produk dan tiga puluh persen untuk penjualan korporasi regional.",
+      "options": [
+        "Seluruh dana investasi akan disimpan sebagai cadangan tanpa dialokasikan untuk tim produk maupun penjualan.",
+        "Kami mengalokasikan delapan puluh persen dana untuk pemasaran ritel dan menghentikan pengembangan produk.",
+        "Rencana alokasi dana kami mengarahkan lima puluh persen untuk rekayasa produk dan tiga puluh persen untuk penjualan korporasi regional.",
+        "Alokasi dana tahun ini belum ditentukan karena tim rekayasa dan penjualan belum menyepakati target."
+      ],
+      "correctOption": "Rencana alokasi dana kami mengarahkan lima puluh persen untuk rekayasa produk dan tiga puluh persen untuk penjualan korporasi regional.",
+      "explanation": "Terjemahan alami dan profesional untuk rincian \"use of funds\"."
+    },
+    {
+      "id": "s364-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each pitch-closing term with its Indonesian gloss.",
+      "targetSentence": "Matched four pitch-closing capital terms.",
+      "pairs": [
+        {
+          "left": "use of funds",
+          "right": "rencana alokasi dana"
+        },
+        {
+          "left": "runway",
+          "right": "ketahanan kas operasional"
+        },
+        {
+          "left": "tranche",
+          "right": "tahap pencairan dana"
+        },
+        {
+          "left": "readiness",
+          "right": "kesiapan tahap lanjutan"
+        }
+      ],
+      "explanation": "Key vocabulary for closing fundraising rounds clearly."
+    },
+    {
+      "id": "s364-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this closing pitch ask and next-step confirmation.",
+      "targetSentence": "Founder: We are raising ten million to fund eighteen months of product expansion and three APAC country launches. Partner: How soon can your team share the detailed hiring allocation and cohort model? Founder: We have already uploaded both to the data room, and we can walk through them Thursday morning.",
+      "dialogueLines": [
+        {
+          "speaker": "Founder",
+          "text": "We have already uploaded both to the data room, and we can walk through them Thursday morning."
+        },
+        {
+          "speaker": "Founder",
+          "text": "We are raising ten million to fund eighteen months of product expansion and three APAC country launches."
+        },
+        {
+          "speaker": "Partner",
+          "text": "How soon can your team share the detailed hiring allocation and cohort model?"
+        }
+      ],
+      "correctOrder": [
+        "Founder: We are raising ten million to fund eighteen months of product expansion and three APAC country launches.",
+        "Partner: How soon can your team share the detailed hiring allocation and cohort model?",
+        "Founder: We have already uploaded both to the data room, and we can walk through them Thursday morning."
+      ],
+      "explanation": "Clear capital ask -> diligence request -> proactive data-room readiness and concrete next step."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s364-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 362,
+      "prompt": "[Review from Stage 362] Complete the round-dynamics clause: \"It is imperative that founder ___ stay within healthy institutional benchmarks.\"",
+      "targetSentence": "It is imperative that founder dilution stay within healthy institutional benchmarks.",
+      "options": [
+        "dilution",
+        "diluted",
+        "diluting",
+        "dilute"
+      ],
+      "correctOption": "dilution",
+      "explanation": "Reviews Stage 362 vocabulary \"dilution\" inside a mandative subjunctive clause."
+    },
+    {
+      "id": "s364-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 265,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya akan membagikan akses ruang data lengkap malam ini agar tim Anda bisa meninjaunya sebelum Kamis.",
+      "prompt": "[Review from Stage 265] Translate: \"Saya akan membagikan akses ruang data lengkap malam ini agar tim Anda bisa meninjaunya sebelum Kamis.\"",
+      "targetSentence": "I will share full data-room access tonight so your team can review it before Thursday.",
+      "options": [
+        "Your team already lost access to our data room earlier this week.",
+        "I will withhold the data room until next month so nobody reviews it early.",
+        "I might eventually upload partial spreadsheets sometime after Thursday.",
+        "I will share full data-room access tonight so your team can review it before Thursday."
+      ],
+      "correctOption": "I will share full data-room access tonight so your team can review it before Thursday.",
+      "explanation": "Reviews Stage 265 clear action-item ownership and deadline."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,318 @@
+{
+  "stageId": 492,
+  "stageNumber": 492,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Nuanced Persuasion Across Cultures",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Adapting rhetoric to global audiences",
+  "vocabTheme": "Diplomacy, empathy, universality",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Adapting rhetoric to global audiences",
+    "grammarSummary": "Persuading an international room demands reading high-context versus low-context norms: balancing direct evidence with gracious concession, face-saving understatement, and shared human framing.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Be that as it may, a hard-sell pitch that lands in New York can backfire badly in Tokyo or Jakarta.",
+      "Notwithstanding our regional differences, every delegation responds to transparent reciprocity.",
+      "I'm not entirely convinced blunt ultimatums ever pan out in multilateral diplomacy."
+    ],
+    "indonesianNote": "Persuasi lintas budaya menuntut kepekaan membaca audiens: budaya berorientasi langsung (low-context) menghargai data ringkas di awal, sementara budaya berorientasi konteks tinggi (high-context) menghargai konsesi halus dan penjagaan marwah (face-saving) sebelum masuk ke kritik.",
+    "vocab": [
+      {
+        "word": "reciprocity",
+        "pos": "noun",
+        "ipa": "/ˌrɛsəˈprɑːsəti/",
+        "meaningEn": "Mutual exchange of concessions or goodwill between partners",
+        "glossId": "asas timbal balik",
+        "example": "Durable trade agreements rest on visible reciprocity rather than one-sided leverage."
+      },
+      {
+        "word": "tact",
+        "pos": "noun",
+        "ipa": "/tækt/",
+        "meaningEn": "Delicate skill in handling sensitive issues without giving offense",
+        "glossId": "kebijaksanaan menjaga perasaan",
+        "example": "She reframed the budget objection with extraordinary diplomatic tact."
+      },
+      {
+        "word": "common ground",
+        "pos": "noun",
+        "ipa": "/ˌkɑːmən ˈɡraʊnd/",
+        "meaningEn": "Shared principles or interests that bridge opposing sides",
+        "glossId": "titik temu bersama",
+        "example": "Opening with shared safety goals immediately created common ground."
+      },
+      {
+        "word": "high-context",
+        "pos": "adjective",
+        "ipa": "/ˌhaɪ ˈkɑːntɛkst/",
+        "meaningEn": "Relying heavily on tone, relationship, and implicit cues",
+        "glossId": "berkonteks budaya tinggi",
+        "example": "In high-context rooms, a quiet pause often signals polite dissent."
+      },
+      {
+        "word": "conciliatory",
+        "pos": "adjective",
+        "ipa": "/kənˈsɪliətɔːri/",
+        "meaningEn": "Intended to calm tension and restore cooperative goodwill",
+        "glossId": "bersifat mendamaikan",
+        "example": "His conciliatory opening defused hours of tense committee deadlock."
+      },
+      {
+        "word": "unilateral",
+        "pos": "adjective",
+        "ipa": "/ˌjuːnəˈlætərəl/",
+        "meaningEn": "Decided by one side alone without consulting partners",
+        "glossId": "sepihak",
+        "example": "Unilateral pricing shifts erode trust across global distribution networks."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s492-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to express diplomatic skepticism about one-sided pressure.",
+      "targetSentence": "I'm not entirely convinced unilateral ultimatums pan out across cultures.",
+      "wordTiles": [
+        "i'm",
+        "not",
+        "entirely",
+        "convinced",
+        "unilateral",
+        "ultimatums",
+        "pan",
+        "out",
+        "across",
+        "cultures",
+        "mutual",
+        "in"
+      ],
+      "hint": "Combine \"not entirely convinced\" with \"pan out\".",
+      "explanation": "Models poised C2 disagreement suited to global negotiations."
+    },
+    {
+      "id": "s492-ex02",
+      "type": "word_bank",
+      "prompt": "Build a concessive bridge acknowledging differing communication styles.",
+      "targetSentence": "Be that as it may, quiet tact hardly signals weakness.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "quiet",
+        "tact",
+        "hardly",
+        "signals",
+        "weakness",
+        "strength",
+        "signal"
+      ],
+      "hint": "Open with \"Be that as it may\" and use \"hardly\" for litotes.",
+      "explanation": "Defends high-context diplomacy with crisp, understated confidence."
+    },
+    {
+      "id": "s492-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a C2 reflection on forcing a single rhetorical playbook everywhere.",
+      "targetSentence": "Try as negotiators might, one rigid script rarely persuades every room.",
+      "wordTiles": [
+        "try",
+        "as",
+        "negotiators",
+        "might",
+        "one",
+        "rigid",
+        "script",
+        "rarely",
+        "persuades",
+        "every",
+        "room",
+        "flexible",
+        "persuade"
+      ],
+      "hint": "Start with \"Try as negotiators might\".",
+      "explanation": "Inverted concession highlights why rhetorical adaptability is indispensable."
+    },
+    {
+      "id": "s492-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the diplomatic synthesis: \"___ distinct legal traditions, both delegations converged on transparent reciprocity.\"",
+      "targetSentence": "Notwithstanding distinct legal traditions, both delegations converged on transparent reciprocity.",
+      "options": [
+        "Notwithstanding",
+        "Whereby",
+        "Because",
+        "Unless"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "\"Notwithstanding\" frames cultural divergence gracefully before naming shared alignment."
+    },
+    {
+      "id": "s492-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the understated summary: \"___, cutting corners on local consultation stalled the treaty for nine months.\"",
+      "targetSentence": "Suffice it to say, cutting corners on local consultation stalled the treaty for nine months.",
+      "options": [
+        "Suffices to say",
+        "Suffice it to say",
+        "Suffice it saying",
+        "Sufficient to say"
+      ],
+      "correctOption": "Suffice it to say",
+      "explanation": "Fixed subjunctive opener \"Suffice it to say\" introduces a sobering lesson cleanly."
+    },
+    {
+      "id": "s492-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that corrects the flawed concessive grammar.",
+      "flawedSentence": "The envoy adopted a conciliatory tone, albeit she stood firm on safety.",
+      "targetSentence": "The envoy adopted a conciliatory tone, albeit firm on safety.",
+      "options": [
+        "The envoy adopted a conciliatory tone, notwithstanding she stood firm on safety.",
+        "The envoy adopted a conciliatory tone, albeit she stood firm on safety.",
+        "The envoy adopted a conciliatory tone, albeit firmly standing did she on safety.",
+        "The envoy adopted a conciliatory tone, albeit firm on safety."
+      ],
+      "correctOption": "The envoy adopted a conciliatory tone, albeit firm on safety.",
+      "explanation": "\"Albeit\" connects concisely to an adjectival phrase (\"firm on safety\") without a finite verb."
+    },
+    {
+      "id": "s492-ex07",
+      "type": "listen_type",
+      "prompt": "Listen closely and type this observation on cross-cultural persuasion.",
+      "targetSentence": "Finding common ground early lowers defensiveness in high-context negotiations.",
+      "hint": "Notice \"common ground\" and \"high-context\".",
+      "explanation": "Reinforces natural phrasing around intercultural persuasion dynamics."
+    },
+    {
+      "id": "s492-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this conciliatory pivot aloud with warm, steady conviction.",
+      "targetSentence": "Be that as it may, our shared stake in regional stability gives us ample common ground.",
+      "phoneticTip": "Keep your pitch warm and level on \"shared stake\" and finish steadily on \"common ground\".",
+      "explanation": "Combines formal concession with unifying rhetoric."
+    },
+    {
+      "id": "s492-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun gaya negosiasi kita berbeda, asas timbal balik tetap menjadi fondasi kepercayaan jangka panjang.",
+      "prompt": "Translate into diplomatic C2 English: \"Meskipun gaya negosiasi kita berbeda, asas timbal balik tetap menjadi fondasi kepercayaan jangka panjang.\"",
+      "targetSentence": "Notwithstanding our differing negotiation styles, reciprocity remains the bedrock of lasting trust.",
+      "options": [
+        "Unilateral demands usually build stronger partnerships than shared concessions.",
+        "Notwithstanding our differing negotiation styles, reciprocity remains the bedrock of lasting trust.",
+        "Because every country negotiates identically, trust never requires compromise.",
+        "Although reciprocity sounds polite, contracts only depend on rapid deadlines."
+      ],
+      "correctOption": "Notwithstanding our differing negotiation styles, reciprocity remains the bedrock of lasting trust.",
+      "explanation": "Elevates \"fondasi\" to \"bedrock\" alongside \"Notwithstanding\" and \"reciprocity\"."
+    },
+    {
+      "id": "s492-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"In high-context settings, diplomatic tact accomplishes what blunt pressure cannot.\"",
+      "targetSentence": "Dalam lingkungan berkonteks budaya tinggi, kebijaksanaan menjaga perasaan mencapai hal yang gagal diraih tekanan lugas.",
+      "options": [
+        "Lingkungan lintas budaya sebaiknya menghindari diskusi tentang perbedaan pandangan.",
+        "Kebijaksanaan diplomatis hanya diperlukan saat rapat berlangsung daring.",
+        "Dalam lingkungan berkonteks budaya tinggi, kebijaksanaan menjaga perasaan mencapai hal yang gagal diraih tekanan lugas.",
+        "Tekanan langsung selalu lebih efektif daripada sikap santun di semua negara."
+      ],
+      "correctOption": "Dalam lingkungan berkonteks budaya tinggi, kebijaksanaan menjaga perasaan mencapai hal yang gagal diraih tekanan lugas.",
+      "explanation": "Renders the contrast between \"diplomatic tact\" and \"blunt pressure\" naturally in Indonesian."
+    },
+    {
+      "id": "s492-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each intercultural persuasion term with its Indonesian gloss.",
+      "targetSentence": "Matched four cross-cultural diplomacy terms.",
+      "pairs": [
+        {
+          "left": "reciprocity",
+          "right": "asas timbal balik"
+        },
+        {
+          "left": "conciliatory",
+          "right": "bersifat mendamaikan"
+        },
+        {
+          "left": "unilateral",
+          "right": "sepihak"
+        },
+        {
+          "left": "common ground",
+          "right": "titik temu bersama"
+        }
+      ],
+      "explanation": "Solidifies high-level vocabulary for global diplomacy and leadership."
+    },
+    {
+      "id": "s492-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pre-summit strategy briefing between two regional leads.",
+      "targetSentence": "Farhan: Should we open with our toughest compliance redlines right away? Elena: I'm hardly convinced that bluntness will land well—let's anchor on shared outcomes first. Farhan: Agreed; a conciliatory opener buys us far more goodwill when we reach the fine print.",
+      "dialogueLines": [
+        {
+          "speaker": "Farhan",
+          "text": "Agreed; a conciliatory opener buys us far more goodwill when we reach the fine print."
+        },
+        {
+          "speaker": "Farhan",
+          "text": "Should we open with our toughest compliance redlines right away?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "I'm hardly convinced that bluntness will land well—let's anchor on shared outcomes first."
+        }
+      ],
+      "correctOrder": [
+        "Farhan: Should we open with our toughest compliance redlines right away?",
+        "Elena: I'm hardly convinced that bluntness will land well—let's anchor on shared outcomes first.",
+        "Farhan: Agreed; a conciliatory opener buys us far more goodwill when we reach the fine print."
+      ],
+      "explanation": "Tactical question -> cultural calibration -> aligned diplomatic strategy."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s492-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 491,
+      "prompt": "[Review from Stage 491] Complete the stylistics note: \"Good editors prize ___ over ornate, bloated wording.\"",
+      "targetSentence": "Good editors prize lucidity over ornate, bloated wording.",
+      "options": [
+        "lucidity",
+        "elision",
+        "affectation",
+        "tangent"
+      ],
+      "correctOption": "lucidity",
+      "explanation": "\"Lucidity\" means effortless clarity of expression."
+    },
+    {
+      "id": "s492-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 290,
+      "prompt": "[Review from Stage 290] Complete the client proposal hedge: \"We ___ want to run a two-week pilot before full rollout.\"",
+      "targetSentence": "We might want to run a two-week pilot before full rollout.",
+      "options": [
+        "can to",
+        "musted",
+        "might",
+        "ought"
+      ],
+      "correctOption": "might",
+      "explanation": "\"Might want to\" softens strategic proposals politely."
+    }
+  ],
+  "contentStatus": "authored"
+}

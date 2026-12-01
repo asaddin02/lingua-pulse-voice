@@ -1,0 +1,314 @@
+{
+  "stageId": 147,
+  "stageNumber": 147,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Weather Forecasts & Packing Smart",
+  "focusTag": "weather_seasons",
+  "grammarFocus": "Will / won't for predictions",
+  "vocabTheme": "Storm, umbrella, layers, sunny",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Will / won't for predictions",
+    "grammarSummary": "Use \"will\" and \"won't\" + base verb to make weather predictions and decide what to pack for sunny, windy, rainy, or chilly days.",
+    "grammarFormula": "It is + weather adj / It's raining | Let's + base verb | in spring/summer/autumn/winter",
+    "grammarExamples": [
+      "The forecast says it will be sunny and warm all afternoon.",
+      "It won't rain in the morning, but pack an umbrella for the evening storm.",
+      "It is chilly in winter, so let's pack warm layers."
+    ],
+    "indonesianNote": "Gunakan \"will\" atau \"won't\" diikuti kata kerja dasar (tanpa \"to\") untuk memprediksi cuaca, misalnya \"It will be windy\" atau \"It won't snow tonight\".",
+    "vocab": [
+      {
+        "word": "forecast",
+        "pos": "noun",
+        "ipa": "/ˈfɔːrkæst/",
+        "meaningEn": "A report predicting upcoming weather conditions",
+        "glossId": "prakiraan cuaca",
+        "example": "Check the weather forecast before you zip your suitcase."
+      },
+      {
+        "word": "storm",
+        "pos": "noun",
+        "ipa": "/stɔːrm/",
+        "meaningEn": "Heavy rain with strong winds and thunder",
+        "glossId": "badai",
+        "example": "A coastal storm will hit the island late tonight."
+      },
+      {
+        "word": "umbrella",
+        "pos": "noun",
+        "ipa": "/ʌmˈbrɛlə/",
+        "meaningEn": "A folding cover held up to block rain",
+        "glossId": "payung",
+        "example": "Keep a compact umbrella inside your daypack."
+      },
+      {
+        "word": "layers",
+        "pos": "noun",
+        "ipa": "/ˈleɪərz/",
+        "meaningEn": "Multiple thin pieces of clothing worn over each other",
+        "glossId": "pakaian berlapis",
+        "example": "Pack light layers because mountain mornings feel chilly."
+      },
+      {
+        "word": "chilly",
+        "pos": "adjective",
+        "ipa": "/ˈtʃɪli/",
+        "meaningEn": "Uncomfortably cool, requiring a light jacket",
+        "glossId": "agak dingin",
+        "example": "It will get chilly near the lake after sunset."
+      },
+      {
+        "word": "raincoat",
+        "pos": "noun",
+        "ipa": "/ˈreɪnkoʊt/",
+        "meaningEn": "A waterproof jacket worn during wet weather",
+        "glossId": "jas hujan",
+        "example": "A hooded raincoat works better than an umbrella in strong wind."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s147-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to make a weather prediction.",
+      "targetSentence": "It will be sunny and warm all morning.",
+      "wordTiles": [
+        "it",
+        "will",
+        "be",
+        "sunny",
+        "and",
+        "warm",
+        "all",
+        "morning",
+        "is",
+        "being"
+      ],
+      "hint": "Use \"will be\" before weather adjectives.",
+      "explanation": "After \"will\", always use the base verb \"be\" before adjectives like \"sunny\"."
+    },
+    {
+      "id": "s147-ex02",
+      "type": "word_bank",
+      "prompt": "Build a packing reminder using \"won't\".",
+      "targetSentence": "You won't need heavy winter boots in summer.",
+      "wordTiles": [
+        "you",
+        "won't",
+        "need",
+        "heavy",
+        "winter",
+        "boots",
+        "in",
+        "summer",
+        "needed",
+        "to"
+      ],
+      "hint": "Place \"won't\" directly before \"need\".",
+      "explanation": "\"Won't\" is the contraction of \"will not\" and takes the base verb \"need\"."
+    },
+    {
+      "id": "s147-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to suggest packing an umbrella.",
+      "targetSentence": "Let's pack an umbrella because the storm looks close.",
+      "wordTiles": [
+        "let's",
+        "pack",
+        "an",
+        "umbrella",
+        "because",
+        "the",
+        "storm",
+        "looks",
+        "close",
+        "a",
+        "packed"
+      ],
+      "hint": "Use \"an\" before vowel-initial \"umbrella\".",
+      "explanation": "\"Let's + base verb\" gives a practical packing suggestion."
+    },
+    {
+      "id": "s147-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the forecast: \"The coast ___ be windy tomorrow afternoon.\"",
+      "targetSentence": "The coast will be windy tomorrow afternoon.",
+      "options": [
+        "does",
+        "is",
+        "was",
+        "will"
+      ],
+      "correctOption": "will",
+      "explanation": "Use \"will\" + \"be\" to predict tomorrow's weather."
+    },
+    {
+      "id": "s147-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the advice: \"It ___ chilly at night, so bring warm layers.\"",
+      "targetSentence": "It is chilly at night, so bring warm layers.",
+      "options": [
+        "are",
+        "is",
+        "be",
+        "will"
+      ],
+      "correctOption": "is",
+      "explanation": "Use \"It is + adjective\" for general weather facts."
+    },
+    {
+      "id": "s147-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the future prediction error.",
+      "flawedSentence": "The forecast says it will raining during our hike.",
+      "targetSentence": "The forecast says it will rain during our hike.",
+      "options": [
+        "The forecast says it will to rain during our hike.",
+        "The forecast says it will rains during our hike.",
+        "The forecast says it will rain during our hike.",
+        "The forecast says it won't rained during our hike."
+      ],
+      "correctOption": "The forecast says it will rain during our hike.",
+      "explanation": "Modal \"will\" is followed directly by the base verb \"rain\"."
+    },
+    {
+      "id": "s147-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact packing prediction.",
+      "targetSentence": "It won't snow in autumn, but pack a raincoat.",
+      "hint": "Listen for \"won't snow\" and \"raincoat\".",
+      "explanation": "Negative predictions use \"won't + base verb\"."
+    },
+    {
+      "id": "s147-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this travel weather update aloud clearly.",
+      "targetSentence": "It's cloudy right now, and a cool breeze will arrive soon.",
+      "phoneticTip": "Stress \"cloudy\", \"breeze\", and \"soon\" for natural weather-report rhythm.",
+      "explanation": "Combining present observation (\"It's cloudy\") with \"will\" sounds natural."
+    },
+    {
+      "id": "s147-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Udara akan terasa agak dingin malam ini, jadi bawalah pakaian berlapis.",
+      "prompt": "Translate into English: \"Udara akan terasa agak dingin malam ini, jadi bawalah pakaian berlapis.\"",
+      "targetSentence": "It will feel chilly tonight, so bring warm layers.",
+      "options": [
+        "It will feel chilly tonight, so bring warm layers.",
+        "It is raining heavily, so open your umbrella.",
+        "It felt sunny yesterday, so bring sunglasses.",
+        "It won't feel chilly tonight, so leave your coat."
+      ],
+      "correctOption": "It will feel chilly tonight, so bring warm layers.",
+      "explanation": "\"Akan terasa agak dingin\" = will feel chilly, \"pakaian berlapis\" = layers."
+    },
+    {
+      "id": "s147-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The storm will pass before noon, so let's wait inside.\"",
+      "targetSentence": "Badai akan berlalu sebelum siang, jadi mari kita tunggu di dalam.",
+      "options": [
+        "Hujan tidak akan berhenti besok, jadi batalkan perjalanan kita.",
+        "Angin bertiup kencang kemarin, jadi kami pulang lebih cepat.",
+        "Badai akan berlalu sebelum siang, jadi mari kita tunggu di dalam.",
+        "Matahari akan terbit sore ini, jadi mari kita keluar sekarang."
+      ],
+      "correctOption": "Badai akan berlalu sebelum siang, jadi mari kita tunggu di dalam.",
+      "explanation": "\"The storm will pass\" = Badai akan berlalu, \"before noon\" = sebelum siang."
+    },
+    {
+      "id": "s147-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each weather and packing word with its Indonesian meaning.",
+      "targetSentence": "Matched four weather and packing words.",
+      "pairs": [
+        {
+          "left": "forecast",
+          "right": "prakiraan cuaca"
+        },
+        {
+          "left": "storm",
+          "right": "badai"
+        },
+        {
+          "left": "umbrella",
+          "right": "payung"
+        },
+        {
+          "left": "raincoat",
+          "right": "jas hujan"
+        }
+      ],
+      "explanation": "Key vocabulary for checking forecasts and packing smart."
+    },
+    {
+      "id": "s147-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this packing conversation into natural order.",
+      "targetSentence": "Nadia: Did you check the weekend weather forecast? Bima: Yes, it will be rainy on Saturday afternoon. Nadia: Okay, I'll pack my raincoat and a folding umbrella.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "Okay, I'll pack my raincoat and a folding umbrella."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Did you check the weekend weather forecast?"
+        },
+        {
+          "speaker": "Bima",
+          "text": "Yes, it will be rainy on Saturday afternoon."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Did you check the weekend weather forecast?",
+        "Bima: Yes, it will be rainy on Saturday afternoon.",
+        "Nadia: Okay, I'll pack my raincoat and a folding umbrella."
+      ],
+      "explanation": "Ask about the forecast -> share the prediction -> decide what to pack."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s147-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 146,
+      "prompt": "[Review from Stage 146] Complete the fact: \"If you water herbs too much, the roots ___.\"",
+      "targetSentence": "If you water herbs too much, the roots rot.",
+      "options": [
+        "rotting",
+        "rotted",
+        "will rot",
+        "rot"
+      ],
+      "correctOption": "rot",
+      "explanation": "Zero conditional uses present simple in both clauses."
+    },
+    {
+      "id": "s147-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 47,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Di musim panas, udara sangat panas dan lembap.",
+      "prompt": "[Review from Stage 47] Translate: \"Di musim panas, udara sangat panas dan lembap.\"",
+      "targetSentence": "In summer, the weather is very hot and humid.",
+      "options": [
+        "In summer, the weather is very hot and humid.",
+        "In autumn, the leaves are falling slowly.",
+        "In winter, the weather is freezing and dry.",
+        "In spring, the weather was windy and cool."
+      ],
+      "correctOption": "In summer, the weather is very hot and humid.",
+      "explanation": "Reviews season prepositions (\"in summer\") and weather adjectives."
+    }
+  ],
+  "contentStatus": "authored"
+}

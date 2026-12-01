@@ -1,0 +1,307 @@
+{
+  "stageId": 7,
+  "stageNumber": 7,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Numbers 21 to 100 & Prices",
+  "focusTag": "prices_singular_plural",
+  "grammarFocus": "\"How much is this?\" & singular/plural",
+  "vocabTheme": "Dollars, cents, price tags, change",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"How much is this?\" & singular/plural",
+    "grammarSummary": "Ask \"How much is this...?\" for one item and \"How much are these...?\" for two or more items.",
+    "grammarFormula": "How much is this [singular]? / How much are these [plural]? -> It is / They are $[amount]",
+    "grammarExamples": [
+      "How much is this notebook? — It's twenty-five dollars.",
+      "How much are these postcards? — They are four dollars fifty cents.",
+      "Here is sixty dollars; please keep the change."
+    ],
+    "indonesianNote": "Gunakan \"is this\" untuk satu barang (How much is this mug?) dan \"are these\" untuk lebih dari satu barang (How much are these socks?).",
+    "vocab": [
+      {
+        "word": "price tag",
+        "pos": "noun",
+        "ipa": "/praɪs tæɡ/",
+        "meaningEn": "A small label showing what an item costs",
+        "glossId": "label harga",
+        "example": "The price tag says thirty-five dollars."
+      },
+      {
+        "word": "change",
+        "pos": "noun",
+        "ipa": "/tʃeɪndʒ/",
+        "meaningEn": "Money returned to you after paying",
+        "glossId": "uang kembalian",
+        "example": "Here is your five dollars in change."
+      },
+      {
+        "word": "fifty",
+        "pos": "number",
+        "ipa": "/ˈfɪfti/",
+        "meaningEn": "The number 50",
+        "glossId": "lima puluh",
+        "example": "That canvas backpack costs fifty dollars."
+      },
+      {
+        "word": "hundred",
+        "pos": "number",
+        "ipa": "/ˈhʌndrəd/",
+        "meaningEn": "The number 100",
+        "glossId": "seratus",
+        "example": "A monthly rail pass is one hundred dollars."
+      },
+      {
+        "word": "cashier",
+        "pos": "noun",
+        "ipa": "/kæˈʃɪr/",
+        "meaningEn": "The shop worker who handles payments",
+        "glossId": "kasir",
+        "example": "The cashier handed me a printed receipt."
+      },
+      {
+        "word": "cheap",
+        "pos": "adjective",
+        "ipa": "/tʃiːp/",
+        "meaningEn": "Low in price and easy to afford",
+        "glossId": "murah",
+        "example": "These bamboo pens are surprisingly cheap."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s7-ex01",
+      "type": "word_bank",
+      "prompt": "Build a price question for one single item.",
+      "targetSentence": "How much is this leather notebook?",
+      "wordTiles": [
+        "how",
+        "much",
+        "is",
+        "this",
+        "leather",
+        "notebook",
+        "are",
+        "these"
+      ],
+      "hint": "Use singular \"is this\".",
+      "explanation": "Use \"How much is this\" for a singular object."
+    },
+    {
+      "id": "s7-ex02",
+      "type": "word_bank",
+      "prompt": "Build a price question for plural items.",
+      "targetSentence": "How much are these cotton socks?",
+      "wordTiles": [
+        "how",
+        "much",
+        "are",
+        "these",
+        "cotton",
+        "socks",
+        "is",
+        "this"
+      ],
+      "hint": "Use plural \"are these\".",
+      "explanation": "Pair \"are these\" with plural nouns like \"socks\"."
+    },
+    {
+      "id": "s7-ex03",
+      "type": "word_bank",
+      "prompt": "Put the price answer in order.",
+      "targetSentence": "They are forty-two dollars and fifty cents.",
+      "wordTiles": [
+        "they",
+        "are",
+        "forty",
+        "two",
+        "dollars",
+        "and",
+        "fifty",
+        "cents",
+        "it",
+        "is"
+      ],
+      "hint": "Start with \"They are\".",
+      "explanation": "Use \"They are\" to state the price of plural items."
+    },
+    {
+      "id": "s7-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete: \"How much ___ this ceramic mug?\"",
+      "targetSentence": "How much is this ceramic mug?",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "cost"
+      ],
+      "correctOption": "is",
+      "explanation": "\"This ceramic mug\" is singular, so use \"is\"."
+    },
+    {
+      "id": "s7-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete: \"Those sunglasses ___ eighty dollars.\"",
+      "targetSentence": "Those sunglasses are eighty dollars.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctOption": "are",
+      "explanation": "\"Sunglasses\" is always plural in English and takes \"are\"."
+    },
+    {
+      "id": "s7-ex06",
+      "type": "error_spotter",
+      "prompt": "Fix the singular/plural agreement error.",
+      "flawedSentence": "How much is these two postcards?",
+      "targetSentence": "How much are these two postcards?",
+      "options": [
+        "How much is this two postcards?",
+        "How much be these two postcards?",
+        "How much are these two postcards?",
+        "How many is these two postcards?"
+      ],
+      "correctOption": "How much are these two postcards?",
+      "explanation": "\"These two postcards\" is plural and requires \"are\"."
+    },
+    {
+      "id": "s7-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the total price you hear.",
+      "targetSentence": "Your total is sixty-five dollars, and here is your change.",
+      "hint": "Listen for the number sixty-five.",
+      "explanation": "Common checkout phrasing at shops and markets."
+    },
+    {
+      "id": "s7-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask about a price tag aloud.",
+      "targetSentence": "Excuse me, how much is this umbrella?",
+      "phoneticTip": "Stress \"much\" and \"um-BREL-la\", with falling pitch at the end.",
+      "explanation": "Polite shop question combining \"Excuse me\" and \"How much is this?\"."
+    },
+    {
+      "id": "s7-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Berapa harga jaket biru ini?",
+      "prompt": "Translate into English: \"Berapa harga jaket biru ini?\"",
+      "targetSentence": "How much is this blue jacket?",
+      "options": [
+        "How much is this blue jacket?",
+        "How old is this blue jacket?",
+        "How much are this blue jacket?",
+        "Where is that blue jacket?"
+      ],
+      "correctOption": "How much is this blue jacket?",
+      "explanation": "\"Berapa harga ... ini?\" = How much is this...?"
+    },
+    {
+      "id": "s7-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Here is thirty dollars in change.\"",
+      "targetSentence": "Ini uang kembaliannya, tiga puluh dolar.",
+      "options": [
+        "Total belanja Anda seratus dolar hari ini.",
+        "Saya ingin membayar dengan kartu kredit.",
+        "Label harganya tidak terbaca dengan jelas.",
+        "Ini uang kembaliannya, tiga puluh dolar."
+      ],
+      "correctOption": "Ini uang kembaliannya, tiga puluh dolar.",
+      "explanation": "\"Change\" = uang kembalian; \"thirty dollars\" = tiga puluh dolar."
+    },
+    {
+      "id": "s7-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each shopping term with its Indonesian meaning.",
+      "targetSentence": "Matched four shopping and price terms.",
+      "pairs": [
+        {
+          "left": "price tag",
+          "right": "label harga"
+        },
+        {
+          "left": "change",
+          "right": "uang kembalian"
+        },
+        {
+          "left": "cashier",
+          "right": "kasir"
+        },
+        {
+          "left": "cheap",
+          "right": "murah"
+        }
+      ],
+      "explanation": "Core vocabulary for buying items and checking prices."
+    },
+    {
+      "id": "s7-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this bookstore checkout conversation.",
+      "targetSentence": "Shopper: How much is this paperback? Cashier: It's twenty-four dollars. Shopper: Great, here is thirty dollars.",
+      "dialogueLines": [
+        {
+          "speaker": "Shopper",
+          "text": "Great, here is thirty dollars."
+        },
+        {
+          "speaker": "Shopper",
+          "text": "How much is this paperback?"
+        },
+        {
+          "speaker": "Cashier",
+          "text": "It's twenty-four dollars."
+        }
+      ],
+      "correctOrder": [
+        "Shopper: How much is this paperback?",
+        "Cashier: It's twenty-four dollars.",
+        "Shopper: Great, here is thirty dollars."
+      ],
+      "explanation": "Ask price -> receive price -> hand over payment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s7-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 6,
+      "prompt": "[Review from Stage 6] Complete: \"I ___ eighteen years old today.\"",
+      "targetSentence": "I am eighteen years old today.",
+      "options": [
+        "am",
+        "has",
+        "have",
+        "is"
+      ],
+      "correctOption": "am",
+      "explanation": "Reviews using \"to be\" for age from Stage 6."
+    },
+    {
+      "id": "s7-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 2,
+      "prompt": "[Review from Stage 2] Complete: \"My ___ is Sinta.\"",
+      "targetSentence": "My name is Sinta.",
+      "options": [
+        "called",
+        "call",
+        "meet",
+        "name"
+      ],
+      "correctOption": "name",
+      "explanation": "Reviews introductions from Stage 2."
+    }
+  ],
+  "contentStatus": "authored"
+}

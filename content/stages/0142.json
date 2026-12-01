@@ -1,0 +1,317 @@
+{
+  "stageId": 142,
+  "stageNumber": 142,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Podcasts & YouTube",
+  "focusTag": "frequency_adverbs",
+  "grammarFocus": "Frequency expressions (twice a week)",
+  "vocabTheme": "Channel, episode, host, topic",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Frequency expressions (twice a week)",
+    "grammarSummary": "Place frequency adverbs (always, usually, often, sometimes) before the main verb, and place exact frequency phrases (once a day, twice a week, three times a month) at the end of the sentence.",
+    "grammarFormula": "Subject + always/usually/often/sometimes/never + main verb (or be + adverb)",
+    "grammarExamples": [
+      "I usually listen to an English podcast every morning on the bus.",
+      "This science YouTube channel often uploads new videos twice a week.",
+      "My favorite host always explains complex topics in clear, everyday language."
+    ],
+    "indonesianNote": "Kata keterangan frekuensi seperti \"usually\" atau \"often\" diletakkan sebelum kata kerja utama, sedangkan ungkapan frekuensi spesifik seperti \"twice a week\" (dua kali seminggu) diletakkan di akhir kalimat.",
+    "vocab": [
+      {
+        "word": "channel",
+        "pos": "noun",
+        "ipa": "/ˈtʃænəl/",
+        "meaningEn": "A creator's dedicated page for publishing videos on YouTube",
+        "glossId": "saluran video",
+        "example": "I subscribe to a cooking channel that posts quick weekday recipes."
+      },
+      {
+        "word": "episode",
+        "pos": "noun",
+        "ipa": "/ˈɛpɪsoʊd/",
+        "meaningEn": "A single audio or video installment in a regular series",
+        "glossId": "episode tayangan",
+        "example": "Each podcast episode lasts about twenty minutes, ideal for commuting."
+      },
+      {
+        "word": "host",
+        "pos": "noun",
+        "ipa": "/hoʊst/",
+        "meaningEn": "The main speaker who leads a podcast or interviews guests",
+        "glossId": "pembawa acara",
+        "example": "The podcast host always asks thoughtful follow-up questions."
+      },
+      {
+        "word": "topic",
+        "pos": "noun",
+        "ipa": "/ˈtɑːpɪk/",
+        "meaningEn": "The main subject discussed in an episode or video",
+        "glossId": "topik bahasan",
+        "example": "Today's topic covers simple ways to improve sleep quality."
+      },
+      {
+        "word": "subscribe",
+        "pos": "verb",
+        "ipa": "/səbˈskraɪb/",
+        "meaningEn": "To follow a channel or podcast so new releases appear automatically",
+        "glossId": "berlangganan saluran",
+        "example": "I usually subscribe right away when a channel teaches practical skills."
+      },
+      {
+        "word": "subtitles",
+        "pos": "noun",
+        "ipa": "/ˈsʌbtaɪtəlz/",
+        "meaningEn": "On-screen text showing spoken dialogue as you watch",
+        "glossId": "takarir",
+        "example": "I often turn on English subtitles when the host speaks quickly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s142-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your podcast routine.",
+      "targetSentence": "I usually listen to a short podcast every morning.",
+      "wordTiles": [
+        "i",
+        "usually",
+        "listen",
+        "to",
+        "a",
+        "short",
+        "podcast",
+        "every",
+        "morning",
+        "listens",
+        "never"
+      ],
+      "hint": "Place \"usually\" directly before \"listen\".",
+      "explanation": "Frequency adverbs go before the main verb; \"every morning\" goes at the end."
+    },
+    {
+      "id": "s142-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about how often a YouTube channel posts.",
+      "targetSentence": "Her tech channel always uploads a new episode twice a week.",
+      "wordTiles": [
+        "her",
+        "tech",
+        "channel",
+        "always",
+        "uploads",
+        "a",
+        "new",
+        "episode",
+        "twice",
+        "a",
+        "week",
+        "upload",
+        "two"
+      ],
+      "hint": "Say \"twice a week\", not \"two times week\".",
+      "explanation": "\"Twice a week\" is the natural frequency expression at the end of the clause."
+    },
+    {
+      "id": "s142-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to talk about using subtitles.",
+      "targetSentence": "We sometimes watch travel channels with English subtitles every night.",
+      "wordTiles": [
+        "we",
+        "sometimes",
+        "watch",
+        "travel",
+        "channels",
+        "with",
+        "english",
+        "subtitles",
+        "every",
+        "night",
+        "watches",
+        "always"
+      ],
+      "hint": "Put \"sometimes\" before \"watch\".",
+      "explanation": "Combines a mid-sentence adverb (\"sometimes\") with an end-position time phrase."
+    },
+    {
+      "id": "s142-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the frequency phrase: \"That history host releases bonus episodes ___ a month.\"",
+      "targetSentence": "That history host releases bonus episodes once a month.",
+      "options": [
+        "first",
+        "once",
+        "one",
+        "ever"
+      ],
+      "correctOption": "once",
+      "explanation": "Use \"once a month\" (never \"one time month\")."
+    },
+    {
+      "id": "s142-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I ___ skip the intro ads when I play a podcast while cooking.\"",
+      "targetSentence": "I often skip the intro ads when I play a podcast while cooking.",
+      "options": [
+        "once",
+        "twice",
+        "every",
+        "often"
+      ],
+      "correctOption": "often",
+      "explanation": "\"Often\" sits naturally right before the main verb \"skip\"."
+    },
+    {
+      "id": "s142-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the word order of the frequency adverb.",
+      "flawedSentence": "My favorite host picks always a practical topic for beginners.",
+      "targetSentence": "My favorite host always picks a practical topic for beginners.",
+      "options": [
+        "Always my favorite host picks a practical topic for beginners.",
+        "My favorite host always picks a practical topic for beginners.",
+        "My favorite host picks a practical topic always for beginners.",
+        "My favorite host pick always a practical topic for beginners."
+      ],
+      "correctOption": "My favorite host always picks a practical topic for beginners.",
+      "explanation": "Place \"always\" before the main verb \"picks\", never after it."
+    },
+    {
+      "id": "s142-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the listening habit you hear.",
+      "targetSentence": "I rarely watch long videos, but I listen to podcasts every day.",
+      "hint": "Listen for \"rarely\" and \"every day\".",
+      "explanation": "Contrasts two media habits using \"rarely\" and \"every day\"."
+    },
+    {
+      "id": "s142-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this channel recommendation aloud smoothly.",
+      "targetSentence": "This design channel never wastes time and usually posts twice a week.",
+      "phoneticTip": "Stress \"never\", \"usually\", and \"twice a week\" clearly.",
+      "explanation": "Highlights reliability and upload schedule naturally."
+    },
+    {
+      "id": "s142-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya biasanya mendengarkan podcast bahasa Inggris setiap pagi saat sarapan.",
+      "prompt": "Translate into English: \"Saya biasanya mendengarkan podcast bahasa Inggris setiap pagi saat sarapan.\"",
+      "targetSentence": "I usually listen to an English podcast every morning during breakfast.",
+      "options": [
+        "I never listen to music or podcasts during breakfast.",
+        "I sometimes watch action movies at midnight on Sunday.",
+        "I usually listen to an English podcast every morning during breakfast.",
+        "I recorded my own English podcast episode yesterday morning."
+      ],
+      "correctOption": "I usually listen to an English podcast every morning during breakfast.",
+      "explanation": "\"Biasanya\" = usually; \"setiap pagi\" = every morning."
+    },
+    {
+      "id": "s142-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"How often does that science channel upload a new episode?\"",
+      "targetSentence": "Seberapa sering saluran sains itu mengunggah episode baru?",
+      "options": [
+        "Kapan kamu pertama kali berlangganan saluran sains itu?",
+        "Siapa pembawa acara favoritmu di saluran sains itu?",
+        "Berapa durasi setiap episode di saluran sains itu?",
+        "Seberapa sering saluran sains itu mengunggah episode baru?"
+      ],
+      "correctOption": "Seberapa sering saluran sains itu mengunggah episode baru?",
+      "explanation": "\"How often\" = seberapa sering; \"upload\" = mengunggah."
+    },
+    {
+      "id": "s142-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each podcast and YouTube term with its Indonesian meaning.",
+      "targetSentence": "Matched four podcast and video terms.",
+      "pairs": [
+        {
+          "left": "channel",
+          "right": "saluran video"
+        },
+        {
+          "left": "host",
+          "right": "pembawa acara"
+        },
+        {
+          "left": "topic",
+          "right": "topik bahasan"
+        },
+        {
+          "left": "subtitles",
+          "right": "takarir"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing online audio and video shows."
+    },
+    {
+      "id": "s142-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation about a favorite learning podcast.",
+      "targetSentence": "Chloe: How often do you listen to English podcasts? Arif: I usually play one episode every morning while walking to the station. Chloe: Smart habit—which host do you recommend for daily topics?",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "I usually play one episode every morning while walking to the station."
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Smart habit—which host do you recommend for daily topics?"
+        },
+        {
+          "speaker": "Chloe",
+          "text": "How often do you listen to English podcasts?"
+        }
+      ],
+      "correctOrder": [
+        "Chloe: How often do you listen to English podcasts?",
+        "Arif: I usually play one episode every morning while walking to the station.",
+        "Chloe: Smart habit—which host do you recommend for daily topics?"
+      ],
+      "explanation": "Ask frequency -> describe routine -> follow up for a recommendation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s142-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 141,
+      "prompt": "[Review from Stage 141] Pick the right relative pronoun: \"That's the host ___ interviews local chefs.\"",
+      "targetSentence": "That's the host who interviews local chefs.",
+      "options": [
+        "who",
+        "when",
+        "where",
+        "which"
+      ],
+      "correctOption": "who",
+      "explanation": "Reviews \"who\" for referring to a person."
+    },
+    {
+      "id": "s142-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 129,
+      "prompt": "[Review from Stage 129] Complete the purpose phrase: \"I download episodes ___ listen offline on the train.\"",
+      "targetSentence": "I download episodes to listen offline on the train.",
+      "options": [
+        "by",
+        "for",
+        "to",
+        "at"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews infinitive of purpose (\"to listen\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

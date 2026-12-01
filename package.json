@@ -1,0 +1,65 @@
+{
+  "name": "lingua-pulse",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Hybrid offline-first English learning app with a 500-stage static CEFR+ curriculum, 36 exam-style practice banks, deterministic grading, SM-2 SRS, and optional Gemini AI coaching.",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/lingua-pulse.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:push": "drizzle-kit push",
+    "db:seed": "npx tsx src/db/seed.ts",
+    "content:generate": "npx tsx scripts/generate-content.ts",
+    "content:validate": "npx tsx scripts/validate-content.ts",
+    "audio:generate": "npx tsx scripts/generate-audio.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "content:audit": "npx tsx scripts/audit-quality.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^0.14.0",
+    "@huggingface/transformers": "3.8.1",
+    "better-sqlite3": "^11.7.0",
+    "canvas-confetti": "^1.9.3",
+    "drizzle-orm": "^0.38.4",
+    "lucide-react": "^0.469.0",
+    "next": "14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^20.17.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "drizzle-kit": "^0.30.1",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true,
+    "esbuild@0.18.20": true,
+    "esbuild@0.19.12": true,
+    "esbuild@0.28.2": true,
+    "esbuild@0.21.5": true
+  }
+}

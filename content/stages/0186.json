@@ -1,0 +1,317 @@
+{
+  "stageId": 186,
+  "stageNumber": 186,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Talking About Ongoing Projects",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect continuous (for / since)",
+  "vocabTheme": "Side projects, fitness, coding, study",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present Perfect Continuous for Ongoing Efforts",
+    "grammarSummary": "Use \"have/has been + verb-ing\" with \"for\" (a duration) or \"since\" (a starting point) to highlight ongoing side projects, training, and study habits that started in the past and continue now.",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "I have been building a budget tracker app for four months.",
+      "She has been training for a half marathon since early January.",
+      "We haven't been sleeping enough lately because finals are approaching."
+    ],
+    "indonesianNote": "Gunakan present perfect continuous (\"have/has been + verb-ing\") untuk kegiatan yang dimulai di masa lalu dan masih berlangsung sampai sekarang, dipadukan dengan \"for\" (durasi: for six weeks) atau \"since\" (titik awal: since March).",
+    "vocab": [
+      {
+        "word": "prototype",
+        "pos": "noun",
+        "ipa": "/ˈproʊtətaɪp/",
+        "meaningEn": "An early working model built to test a new idea",
+        "glossId": "purwarupa",
+        "example": "I have been testing a clickable prototype with five classmates."
+      },
+      {
+        "word": "stamina",
+        "pos": "noun",
+        "ipa": "/ˈstæmɪnə/",
+        "meaningEn": "Physical or mental strength to keep going for a long time",
+        "glossId": "daya tahan tubuh",
+        "example": "Running three times weekly has been building my stamina steadily."
+      },
+      {
+        "word": "debug",
+        "pos": "verb",
+        "ipa": "/diːˈbʌɡ/",
+        "meaningEn": "To locate and fix errors inside computer code",
+        "glossId": "memperbaiki kutu kode",
+        "example": "He has been debugging the checkout script since breakfast."
+      },
+      {
+        "word": "milestone",
+        "pos": "noun",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "meaningEn": "A significant checkpoint marking progress in a long project",
+        "glossId": "tonggak pencapaian",
+        "example": "Reaching ten active beta users felt like a huge milestone."
+      },
+      {
+        "word": "consistent",
+        "pos": "adjective",
+        "ipa": "/kənˈsɪstənt/",
+        "meaningEn": "Steady and regular in effort without skipping sessions",
+        "glossId": "konsisten",
+        "example": "Staying consistent for ninety days transformed her sketching speed."
+      },
+      {
+        "word": "refactor",
+        "pos": "verb",
+        "ipa": "/riːˈfæktər/",
+        "meaningEn": "To reorganize existing code cleanly without changing behavior",
+        "glossId": "merapikan struktur kode",
+        "example": "Our small team has been refactoring older modules all week."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s186-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to talk about an ongoing coding side project.",
+      "targetSentence": "I have been building a flashcard app for three months.",
+      "wordTiles": [
+        "i",
+        "have",
+        "been",
+        "building",
+        "a",
+        "flashcard",
+        "app",
+        "for",
+        "three",
+        "months",
+        "since",
+        "build"
+      ],
+      "hint": "Use \"have been building\" with \"for three months\".",
+      "explanation": "Present perfect continuous + \"for\" highlights duration up to the present."
+    },
+    {
+      "id": "s186-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a fitness routine with \"since\".",
+      "targetSentence": "She has been training for a marathon since early April.",
+      "wordTiles": [
+        "she",
+        "has",
+        "been",
+        "training",
+        "for",
+        "a",
+        "marathon",
+        "since",
+        "early",
+        "april",
+        "have",
+        "trained"
+      ],
+      "hint": "Pair singular \"She\" with \"has been training\" and \"since\".",
+      "explanation": "Use \"since\" before a specific starting point like \"early April\"."
+    },
+    {
+      "id": "s186-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask about a friend's study streak.",
+      "targetSentence": "How long have you been preparing for the architecture exam?",
+      "wordTiles": [
+        "how",
+        "long",
+        "have",
+        "you",
+        "been",
+        "preparing",
+        "for",
+        "the",
+        "architecture",
+        "exam",
+        "has",
+        "prepared"
+      ],
+      "hint": "Start with \"How long have you been...\".",
+      "explanation": "\"How long have you been + verb-ing?\" asks about ongoing duration."
+    },
+    {
+      "id": "s186-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose \"for\" or \"since\": \"We have been debugging this payment prototype ___ nine o'clock this morning.\"",
+      "targetSentence": "We have been debugging this payment prototype since nine o'clock this morning.",
+      "options": [
+        "during",
+        "for",
+        "since",
+        "from"
+      ],
+      "correctOption": "since",
+      "explanation": "\"Nine o'clock this morning\" is a starting point, so use \"since\"."
+    },
+    {
+      "id": "s186-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the ongoing habit: \"My brother ___ been practicing watercolor sketches every evening for six weeks.\"",
+      "targetSentence": "My brother has been practicing watercolor sketches every evening for six weeks.",
+      "options": [
+        "was",
+        "has",
+        "have",
+        "is"
+      ],
+      "correctOption": "has",
+      "explanation": "Third-person singular \"My brother\" takes \"has been + verb-ing\"."
+    },
+    {
+      "id": "s186-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the tense and duration word.",
+      "flawedSentence": "I am studying Python since two years for my data portfolio.",
+      "targetSentence": "I have been studying Python for two years for my data portfolio.",
+      "options": [
+        "I has been studying Python for two years for my data portfolio.",
+        "I have been studying Python since two years for my data portfolio.",
+        "I am been studying Python for two years for my data portfolio.",
+        "I have been studying Python for two years for my data portfolio."
+      ],
+      "correctOption": "I have been studying Python for two years for my data portfolio.",
+      "explanation": "Use \"have been studying\" (not \"am studying\") and \"for\" (not \"since\") with \"two years\"."
+    },
+    {
+      "id": "s186-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the update about a team refactor.",
+      "targetSentence": "Our developers have been refactoring the mobile dashboard since last Tuesday.",
+      "hint": "Listen for \"have been refactoring\" and \"since last Tuesday\".",
+      "explanation": "Shows an active engineering task that is still in progress."
+    },
+    {
+      "id": "s186-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this fitness update aloud with smooth contraction on \"I've been\".",
+      "targetSentence": "I've been swimming laps before breakfast for two months to build stamina.",
+      "phoneticTip": "Pronounce \"been\" lightly as /bɪn/ and stress \"swimming\", \"two months\", and \"stamina\".",
+      "explanation": "Reducing \"been\" makes present perfect continuous sound effortless."
+    },
+    {
+      "id": "s186-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya sudah mengerjakan proyek sampingan ini sejak bulan Januari.",
+      "prompt": "Translate into English: \"Saya sudah mengerjakan proyek sampingan ini sejak bulan Januari.\"",
+      "targetSentence": "I have been working on this side project since January.",
+      "options": [
+        "I worked on this side project since January next year.",
+        "I has been working on this side project since January.",
+        "I am working on this side project for January.",
+        "I have been working on this side project since January."
+      ],
+      "correctOption": "I have been working on this side project since January.",
+      "explanation": "\"Sudah mengerjakan ... sejak Januari\" maps to \"have been working on ... since January\"."
+    },
+    {
+      "id": "s186-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"They have been recording a weekly design podcast for over a year.\"",
+      "targetSentence": "Mereka sudah merekam siniar desain mingguan selama lebih dari setahun.",
+      "options": [
+        "Mereka sudah berhenti membuat siniar desain sejak bulan pertama.",
+        "Mereka hanya mendengarkan siniar desain saat perjalanan ke kantor.",
+        "Mereka sudah merekam siniar desain mingguan selama lebih dari setahun.",
+        "Mereka baru berencana membeli mikrofon siniar pada akhir tahun depan."
+      ],
+      "correctOption": "Mereka sudah merekam siniar desain mingguan selama lebih dari setahun.",
+      "explanation": "Captures the ongoing duration (\"for over a year\") accurately in Indonesian."
+    },
+    {
+      "id": "s186-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each project-and-fitness word with its Indonesian gloss.",
+      "targetSentence": "Matched four ongoing-project terms.",
+      "pairs": [
+        {
+          "left": "prototype",
+          "right": "purwarupa"
+        },
+        {
+          "left": "stamina",
+          "right": "daya tahan tubuh"
+        },
+        {
+          "left": "debug",
+          "right": "memperbaiki kutu kode"
+        },
+        {
+          "left": "milestone",
+          "right": "tonggak pencapaian"
+        }
+      ],
+      "explanation": "Key B1 vocabulary for talking about coding, study, and fitness goals."
+    },
+    {
+      "id": "s186-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this weekend catch-up about personal projects.",
+      "targetSentence": "Paul: How long have you been building that plant-watering sensor? Mia: I've been tinkering with the prototype since October on weekends. Paul: That is awesome—let me know when you hit your next milestone!",
+      "dialogueLines": [
+        {
+          "speaker": "Paul",
+          "text": "That is awesome—let me know when you hit your next milestone!"
+        },
+        {
+          "speaker": "Paul",
+          "text": "How long have you been building that plant-watering sensor?"
+        },
+        {
+          "speaker": "Mia",
+          "text": "I've been tinkering with the prototype since October on weekends."
+        }
+      ],
+      "correctOrder": [
+        "Paul: How long have you been building that plant-watering sensor?",
+        "Mia: I've been tinkering with the prototype since October on weekends.",
+        "Paul: That is awesome—let me know when you hit your next milestone!"
+      ],
+      "explanation": "Duration question -> ongoing project update -> encouraging close."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s186-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 162,
+      "prompt": "[Review from Stage 162] Choose the right present perfect signal: \"Have you ___ shipped a solo side project before?\"",
+      "targetSentence": "Have you ever shipped a solo side project before?",
+      "options": [
+        "ever",
+        "since",
+        "ago",
+        "yet"
+      ],
+      "correctOption": "ever",
+      "explanation": "Reviews Stage 162: use \"ever\" in present perfect experience questions."
+    },
+    {
+      "id": "s186-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 184,
+      "prompt": "[Review from Stage 184] Complete the passive launch news: \"Our beta app ___ downloaded five hundred times last weekend.\"",
+      "targetSentence": "Our beta app was downloaded five hundred times last weekend.",
+      "options": [
+        "has",
+        "was",
+        "did",
+        "were"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 184 past simple passive."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,199 @@
+{
+  "stageId": 15,
+  "stageNumber": 15,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Family Photo Album Show-and-Tell",
+  "focusTag": "demonstratives",
+  "grammarFocus": "This is / These are for introductions",
+  "vocabTheme": "Photos, ages, relationships",
+  "stageType": "boss_roleplay",
+  "contentStatus": "authored",
+  "tips": {
+    "grammarTitle": "This is / These are for introductions",
+    "grammarSummary": "When pointing to people in a photo or introducing them in person, use \"This is...\" for one person and \"These are...\" for two or more people.",
+    "grammarFormula": "This / That + is + singular noun | These / Those + are + plural noun",
+    "grammarExamples": [
+      "This is my younger sister, Nadia.",
+      "These are my grandparents on holiday in Bali.",
+      "Who is that boy in the blue shirt?"
+    ],
+    "indonesianNote": "Gunakan \"This is\" untuk menunjuk satu orang (\"Ini adikku\") dan \"These are\" untuk dua orang atau lebih (\"Ini orang tuaku\"). Untuk orang yang lebih jauh, gunakan \"That is\" atau \"Those are\".",
+    "vocab": [
+      {
+        "word": "photo",
+        "pos": "noun",
+        "ipa": "/ˈfoʊtoʊ/",
+        "meaningEn": "A picture taken with a camera or phone",
+        "glossId": "foto",
+        "example": "This photo is from my sister's birthday."
+      },
+      {
+        "word": "album",
+        "pos": "noun",
+        "ipa": "/ˈælbəm/",
+        "meaningEn": "A book or folder that holds photos",
+        "glossId": "album foto",
+        "example": "We keep old family pictures in a blue album."
+      },
+      {
+        "word": "smile",
+        "pos": "noun",
+        "ipa": "/smaɪl/",
+        "meaningEn": "A happy curve of the mouth",
+        "glossId": "senyum",
+        "example": "My grandmother has a bright smile in this picture."
+      },
+      {
+        "word": "twins",
+        "pos": "noun",
+        "ipa": "/twɪnz/",
+        "meaningEn": "Two children born to the same mother at the same time",
+        "glossId": "anak kembar",
+        "example": "These two boys are my cousin's twins."
+      },
+      {
+        "word": "middle",
+        "pos": "noun",
+        "ipa": "/ˈmɪdəl/",
+        "meaningEn": "The center position between left and right",
+        "glossId": "tengah",
+        "example": "That tall woman in the middle is my aunt."
+      },
+      {
+        "word": "shirt",
+        "pos": "noun",
+        "ipa": "/ʃɜːrt/",
+        "meaningEn": "A piece of clothing worn on the upper body",
+        "glossId": "kemeja",
+        "example": "This boy in the red shirt is my nephew."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s15-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are showing a friend family photos on your phone over tea. They point to a picture of your mother.",
+      "npcLine": "What a lovely picture! Who is this smiling woman?",
+      "prompt": "Introduce your mother naturally using \"This is\".",
+      "targetSentence": "This is my mother—she loves cooking for the whole family.",
+      "options": [
+        "These is my mother—she loves cooking for the whole family.",
+        "This is my mother—she loves cooking for the whole family.",
+        "Those is my mother—she cooks for the whole family.",
+        "This are my mother—she loves cooking for our family."
+      ],
+      "correctOption": "This is my mother—she loves cooking for the whole family.",
+      "explanation": "Use singular \"This is\" when introducing one person."
+    },
+    {
+      "id": "s15-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend swipes to a photo of two cheerful boys playing in a yard.",
+      "npcLine": "Aww, who are these two little boys?",
+      "prompt": "Introduce both boys using \"These are\".",
+      "targetSentence": "These are my uncle's twins; they are six years old.",
+      "options": [
+        "These are my uncle's twins; they are six years old.",
+        "These is my uncle's twins; they are six years old.",
+        "That is my uncle's twins; they are six years old.",
+        "This are my uncle's twins; they are six years old."
+      ],
+      "correctOption": "These are my uncle's twins; they are six years old.",
+      "explanation": "Plural \"twins\" requires \"These are\"."
+    },
+    {
+      "id": "s15-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend points to a man standing in the back row of a group photo.",
+      "npcLine": "And who is that tall man standing in the back?",
+      "prompt": "Identify him using \"That is\" (or \"That's\").",
+      "targetSentence": "That's my older brother—he's a math teacher.",
+      "options": [
+        "These are my older brother—he's a math teacher.",
+        "Those is my older brother—he's a math teacher.",
+        "That's my older brother—he's a math teacher.",
+        "That are my older brother—he's a math teacher."
+      ],
+      "correctOption": "That's my older brother—he's a math teacher.",
+      "explanation": "\"That's\" (That is) matches the question \"Who is that...?\"."
+    },
+    {
+      "id": "s15-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You turn the page to an older black-and-white picture of two people.",
+      "npcLine": "Are those your grandparents on the left?",
+      "prompt": "Confirm and share a warm detail using \"Yes, those are\".",
+      "targetSentence": "Yes, those are my grandparents in their hometown.",
+      "options": [
+        "Yes, those is my grandparents in their hometown.",
+        "Yes, that is my grandparents in their hometown.",
+        "Yes, this are my grandparents in their hometown.",
+        "Yes, those are my grandparents in their hometown."
+      ],
+      "correctOption": "Yes, those are my grandparents in their hometown.",
+      "explanation": "\"Those are\" pairs with plural \"grandparents\"."
+    },
+    {
+      "id": "s15-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend spots a small brown dog sitting beside you in the last photo.",
+      "npcLine": "Wait—is this your family's dog?",
+      "prompt": "Introduce the dog warmly using \"this is\".",
+      "targetSentence": "Yes, this is Coco—he is very friendly and playful.",
+      "options": [
+        "Yes, this are Coco—he is very friendly and playful.",
+        "Yes, this is Coco—he is very friendly and playful.",
+        "Yes, those is Coco—he is very friendly and playful.",
+        "Yes, these are Coco—he is very friendly and playful."
+      ],
+      "correctOption": "Yes, this is Coco—he is very friendly and playful.",
+      "explanation": "Singular \"this is\" introduces one pet or person."
+    },
+    {
+      "id": "s15-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this photo introduction aloud clearly.",
+      "targetSentence": "These are my cousins, and this is our family home.",
+      "phoneticTip": "Contrast long /iː/ in \"these\" with short /ɪ/ in \"this\".",
+      "explanation": "Clear /iː/ vs /ɪ/ separates \"these\" (/ðiːz/) from \"this\" (/ðɪs/)."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s15-rev1",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 14,
+      "prompt": "[Review from Stage 14] Fix the adjective placement.",
+      "flawedSentence": "Budi is a friend funny from school.",
+      "targetSentence": "Budi is a funny friend from school.",
+      "options": [
+        "Budi are a funny friend from school.",
+        "Budi is a friend funnies from school.",
+        "Budi is a funny friend from school.",
+        "Budi is funny a friend from school."
+      ],
+      "correctOption": "Budi is a funny friend from school.",
+      "explanation": "Reviews adjective + noun order from Stage 14."
+    },
+    {
+      "id": "s15-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Complete: \"My ___ aunt visits us every holiday.\"",
+      "targetSentence": "My friend's aunt visits us every holiday.",
+      "options": [
+        "friend's",
+        "friend",
+        "friendly",
+        "friends of"
+      ],
+      "correctOption": "friend's",
+      "explanation": "Reviews possessive 's from Stage 12."
+    }
+  ]
+}

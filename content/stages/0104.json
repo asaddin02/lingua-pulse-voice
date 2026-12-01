@@ -1,0 +1,312 @@
+{
+  "stageId": 104,
+  "stageNumber": 104,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Hotel Check-In & Room Upgrades",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Polite inquiries about amenities",
+  "vocabTheme": "Breakfast, Wi-Fi, late checkout, view",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Polite inquiries about amenities",
+    "grammarSummary": "At hotel reception, use \"Could I...\", \"Could you...\", and \"Excuse me\" to ask about breakfast hours, Wi-Fi passwords, room views, and late checkout.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, could you tell me the Wi-Fi password, please?",
+      "Can I request a late checkout tomorrow afternoon?",
+      "Could we upgrade to a room with a garden view?"
+    ],
+    "indonesianNote": "Saat check-in hotel, pertanyaan sopan seperti \"Could I request...\" atau \"Could you tell me...\" terdengar jauh lebih natural daripada perintah langsung.",
+    "vocab": [
+      {
+        "word": "breakfast",
+        "pos": "noun",
+        "ipa": "/ˈbrɛkfəst/",
+        "meaningEn": "The first meal served in the morning",
+        "glossId": "sarapan",
+        "example": "Is breakfast included in our room rate?"
+      },
+      {
+        "word": "Wi-Fi",
+        "pos": "noun",
+        "ipa": "/ˈwaɪ faɪ/",
+        "meaningEn": "Wireless internet connection inside the hotel",
+        "glossId": "internet nirkabel",
+        "example": "Could you write down the Wi-Fi password for me?"
+      },
+      {
+        "word": "late checkout",
+        "pos": "noun",
+        "ipa": "/leɪt ˈtʃɛkaʊt/",
+        "meaningEn": "Permission to leave your hotel room after the usual time",
+        "glossId": "keluar kamar lebih lambat",
+        "example": "We asked for a late checkout at two o'clock."
+      },
+      {
+        "word": "view",
+        "pos": "noun",
+        "ipa": "/vjuː/",
+        "meaningEn": "What you can see outside your window",
+        "glossId": "pemandangan",
+        "example": "Our corner room has a lovely city view."
+      },
+      {
+        "word": "upgrade",
+        "pos": "verb",
+        "ipa": "/ˈʌpɡreɪd/",
+        "meaningEn": "To move to a better or larger room",
+        "glossId": "meningkatkan kelas kamar",
+        "example": "Could we upgrade to a room with two beds?"
+      },
+      {
+        "word": "included",
+        "pos": "adjective",
+        "ipa": "/ɪnˈkluːdɪd/",
+        "meaningEn": "Already covered in the total price you pay",
+        "glossId": "sudah termasuk",
+        "example": "Gym access and morning coffee are included."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s104-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for the internet password politely.",
+      "targetSentence": "Could you share the Wi-Fi password, please?",
+      "wordTiles": [
+        "could",
+        "you",
+        "share",
+        "the",
+        "wi",
+        "fi",
+        "password",
+        "please",
+        "shared",
+        "your"
+      ],
+      "hint": "Start with \"Could you share\".",
+      "explanation": "Use \"Could you + base verb\" to make a polite hotel inquiry."
+    },
+    {
+      "id": "s104-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite question about leaving the room later.",
+      "targetSentence": "Can I request a late checkout tomorrow, please?",
+      "wordTiles": [
+        "can",
+        "i",
+        "request",
+        "a",
+        "late",
+        "checkout",
+        "tomorrow",
+        "please",
+        "requested",
+        "early"
+      ],
+      "hint": "Pair \"Can I\" with \"request\".",
+      "explanation": "\"Can I request..., please?\" is clear and polite at reception."
+    },
+    {
+      "id": "s104-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask for a better room.",
+      "targetSentence": "Excuse me, could I upgrade to a quiet room?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "could",
+        "i",
+        "upgrade",
+        "to",
+        "a",
+        "quiet",
+        "room",
+        "upgraded",
+        "noisy"
+      ],
+      "hint": "Begin with \"Excuse me, could I\".",
+      "explanation": "Use \"upgrade to + room type\" when asking for a nicer room."
+    },
+    {
+      "id": "s104-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the reception question: \"Excuse me, ___ you hold our bags until noon?\"",
+      "targetSentence": "Excuse me, could you hold our bags until noon?",
+      "options": [
+        "does",
+        "have",
+        "were",
+        "could"
+      ],
+      "correctOption": "could",
+      "explanation": "\"Could you hold...\" politely asks the front desk to store luggage."
+    },
+    {
+      "id": "s104-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the amenity check: \"May I ___ an extra pillow for tonight?\"",
+      "targetSentence": "May I get an extra pillow for tonight?",
+      "options": [
+        "got",
+        "get",
+        "getting",
+        "gets"
+      ],
+      "correctOption": "get",
+      "explanation": "After \"May I\", always use the base verb \"get\"."
+    },
+    {
+      "id": "s104-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the polite request error.",
+      "flawedSentence": "Could you telling me when breakfast starts?",
+      "targetSentence": "Could you tell me when breakfast starts?",
+      "options": [
+        "Could you tells me when breakfast starts?",
+        "Could you to tell me when breakfast starts?",
+        "Could you told me when breakfast starts?",
+        "Could you tell me when breakfast starts?"
+      ],
+      "correctOption": "Could you tell me when breakfast starts?",
+      "explanation": "Use the base verb \"tell\" directly after \"Could you\"."
+    },
+    {
+      "id": "s104-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact reception request.",
+      "targetSentence": "Could I have a room with a pool view, please?",
+      "hint": "Listen for \"pool view\".",
+      "explanation": "Specifying your preferred view helps the clerk check availability."
+    },
+    {
+      "id": "s104-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this breakfast inquiry aloud with friendly intonation.",
+      "targetSentence": "Excuse me, is breakfast included with our booking?",
+      "phoneticTip": "Link \"is breakfast\" smoothly and stress \"included\".",
+      "explanation": "Asking whether breakfast is included avoids surprise charges at checkout."
+    },
+    {
+      "id": "s104-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bisakah saya meminta keluar kamar lebih lambat besok?",
+      "prompt": "Translate into English: \"Permisi, bisakah saya meminta keluar kamar lebih lambat besok?\"",
+      "targetSentence": "Excuse me, could I request a late checkout tomorrow?",
+      "options": [
+        "Excuse me, could I request a late checkout tomorrow?",
+        "Excuse me, did I pay for breakfast yesterday?",
+        "Thank you, the Wi-Fi works very fast here.",
+        "Sorry, our room has no window view today."
+      ],
+      "correctOption": "Excuse me, could I request a late checkout tomorrow?",
+      "explanation": "\"Keluar kamar lebih lambat\" in hotel English is \"late checkout\"."
+    },
+    {
+      "id": "s104-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Breakfast is served from six to ten.\"",
+      "targetSentence": "Sarapan disajikan dari pukul enam sampai sepuluh.",
+      "options": [
+        "Kami bisa meningkatkan kamar Anda malam ini.",
+        "Pemandangan taman terlihat jelas dari balkon.",
+        "Sarapan disajikan dari pukul enam sampai sepuluh.",
+        "Kata sandi internet ada di kartu kunci kamar."
+      ],
+      "correctOption": "Sarapan disajikan dari pukul enam sampai sepuluh.",
+      "explanation": "\"Breakfast is served from six to ten\" berarti \"Sarapan disajikan dari pukul enam sampai sepuluh\"."
+    },
+    {
+      "id": "s104-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each hotel word with its Indonesian meaning.",
+      "targetSentence": "Matched four hotel check-in words.",
+      "pairs": [
+        {
+          "left": "breakfast",
+          "right": "sarapan"
+        },
+        {
+          "left": "view",
+          "right": "pemandangan"
+        },
+        {
+          "left": "included",
+          "right": "sudah termasuk"
+        },
+        {
+          "left": "late checkout",
+          "right": "keluar kamar lebih lambat"
+        }
+      ],
+      "explanation": "Useful vocabulary for checking into any hotel."
+    },
+    {
+      "id": "s104-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hotel check-in dialogue in logical order.",
+      "targetSentence": "Guest: Hello, I have a reservation under Dewi Putra. Clerk: Welcome! Would you like an upgrade with a sea view? Guest: Yes, please, if the price is reasonable.",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "Yes, please, if the price is reasonable."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Welcome! Would you like an upgrade with a sea view?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Hello, I have a reservation under Dewi Putra."
+        }
+      ],
+      "correctOrder": [
+        "Guest: Hello, I have a reservation under Dewi Putra.",
+        "Clerk: Welcome! Would you like an upgrade with a sea view?",
+        "Guest: Yes, please, if the price is reasonable."
+      ],
+      "explanation": "Give booking name -> receive upgrade offer -> reply politely."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s104-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 102,
+      "prompt": "[Review from Stage 102] Complete the request: \"Could you ___ a fragile sticker on this bag?\"",
+      "targetSentence": "Could you put a fragile sticker on this bag?",
+      "options": [
+        "puts",
+        "putting",
+        "put",
+        "to put"
+      ],
+      "correctOption": "put",
+      "explanation": "Reviews bare infinitive verbs after \"Could you\" from Stage 102."
+    },
+    {
+      "id": "s104-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 35,
+      "prompt": "[Review from Stage 35] Complete the payment question: \"Can I pay ___ credit card?\"",
+      "targetSentence": "Can I pay by credit card?",
+      "options": [
+        "at",
+        "by",
+        "from",
+        "on"
+      ],
+      "correctOption": "by",
+      "explanation": "Use \"by\" before payment methods like \"credit card\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

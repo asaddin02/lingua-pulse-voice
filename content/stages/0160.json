@@ -1,0 +1,198 @@
+{
+  "stageId": 160,
+  "stageNumber": 160,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Emergency Travel Rebooking",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Past explanation + future arrangements",
+  "vocabTheme": "Train strike, hotel, refund",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Past explanation + future arrangements",
+    "grammarSummary": "When travel plans break down, explain what happened in the past and state your new plan clearly by linking clauses with \"because\", \"so\", \"but\", and \"and\" plus pronouns (it, them).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "The morning train stopped running because of a strike, so I need to rebook it.",
+      "I booked two hotel nights, but I will arrive tomorrow and ask for a partial refund.",
+      "Could you check the next coach and reserve it for me?"
+    ],
+    "indonesianNote": "Saat mengubah jadwal perjalanan darurat, jelaskan penyebabnya secara singkat dengan \"because\" lalu sebutkan solusi atau permintaanmu dengan \"so\" atau \"and\" agar petugas cepat membantu.",
+    "vocab": [
+      {
+        "word": "strike",
+        "pos": "noun",
+        "ipa": "/straɪk/",
+        "meaningEn": "A period when workers stop operating services in protest",
+        "glossId": "mogok kerja",
+        "example": "A sudden rail strike stopped all trains to the coast."
+      },
+      {
+        "word": "rebook",
+        "pos": "verb",
+        "ipa": "/ˌriːˈbʊk/",
+        "meaningEn": "To arrange a new ticket or room for another date",
+        "glossId": "memesan ulang",
+        "example": "The desk clerk helped me rebook my seat for Saturday."
+      },
+      {
+        "word": "refund",
+        "pos": "noun",
+        "ipa": "/ˈriːfʌnd/",
+        "meaningEn": "Money returned to you when a service is not provided",
+        "glossId": "pengembalian dana",
+        "example": "Passengers can request a full refund at the ticket counter."
+      },
+      {
+        "word": "voucher",
+        "pos": "noun",
+        "ipa": "/ˈvaʊtʃər/",
+        "meaningEn": "A printed or digital credit used toward a future booking",
+        "glossId": "kupon pengganti",
+        "example": "The rail office offered a travel voucher for next month."
+      },
+      {
+        "word": "coach",
+        "pos": "noun",
+        "ipa": "/koʊtʃ/",
+        "meaningEn": "A comfortable long-distance bus between cities",
+        "glossId": "bus antarkota",
+        "example": "I took an express coach because no trains were running."
+      },
+      {
+        "word": "late check-in",
+        "pos": "noun",
+        "ipa": "/leɪt ˈtʃɛk ɪn/",
+        "meaningEn": "Arriving at a hotel after the standard check-in hours",
+        "glossId": "masuk kamar terlambat",
+        "example": "Please call the hotel to confirm a late check-in."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s160-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You arrive at the central train station and learn that a rail strike has halted all afternoon departures to York. You step up to the ticket counter.",
+      "npcLine": "Hello! Are you holding a ticket for one of today's York trains?",
+      "prompt": "Explain that your 2:00 PM train stopped running and ask about a refund or rebooking.",
+      "targetSentence": "Yes, my two o'clock train stopped because of the strike, so I need to rebook it.",
+      "options": [
+        "No, I'm looking to buy a new ticket for tomorrow morning's train to York.",
+        "Yes, my two o'clock train stopped because of the strike, so I need to rebook it.",
+        "Yes, my two o'clock train stopped, but of the strike, so I need to rebook them.",
+        "Your rail strike ruined my whole afternoon—give me a refund right now."
+      ],
+      "correctOption": "Yes, my two o'clock train stopped because of the strike, so I need to rebook it.",
+      "explanation": "Clearly links the past cause (\"because of the strike\") with the needed action (\"so I need to rebook it\")."
+    },
+    {
+      "id": "s160-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The rail clerk offers either a full refund to your card or a voucher for tomorrow's morning train.",
+      "npcLine": "I can issue a full refund today, or give you a voucher for tomorrow morning's service. Which do you prefer?",
+      "prompt": "Choose a refund because you plan to take an express coach tonight instead.",
+      "targetSentence": "I prefer a full refund because I will take an express coach tonight.",
+      "options": [
+        "I don't want a voucher—just put the money back on my card immediately.",
+        "I prefer the travel voucher because I can just wait until tomorrow morning.",
+        "I prefer a full refund because I will take an express coach tonight.",
+        "I prefer a full refund, but I will taking an express coach tonight."
+      ],
+      "correctOption": "I prefer a full refund because I will take an express coach tonight.",
+      "explanation": "States your choice (\"I prefer...\") and explains your backup arrangement with \"because\"."
+    },
+    {
+      "id": "s160-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You buy a seat on the 6:00 PM express coach, which arrives in York at 10:30 PM. You call your hotel front desk right away.",
+      "npcLine": "Riverview Hotel reception, this is Sam speaking. How may I assist you?",
+      "prompt": "Explain your delay and ask the hotel to hold your room for a late check-in.",
+      "targetSentence": "My train stopped due to the strike, so I will arrive late—please hold my room.",
+      "options": [
+        "My train stopped due to the strike, so I will arrive late—please hold my room.",
+        "My train stopped because the strike, so I arriving late—please hold my room.",
+        "My train was canceled, so I'd like to cancel my hotel booking for tonight.",
+        "I'm calling to check whether breakfast is included with my room tomorrow."
+      ],
+      "correctOption": "My train stopped due to the strike, so I will arrive late—please hold my room.",
+      "explanation": "Explains the cause concisely and makes a clear request so the hotel won't release your room."
+    },
+    {
+      "id": "s160-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The hotel receptionist confirms they will keep your reservation and asks if you need anything for your late arrival.",
+      "npcLine": "No problem at all, we have noted your late check-in. Would you like directions from the coach station?",
+      "prompt": "Thank them and ask whether taxis wait outside the coach station at night.",
+      "targetSentence": "Yes, please—and are taxis still waiting outside at half past ten?",
+      "options": [
+        "No thanks, I already know how to walk there from the train station.",
+        "Yes, please—and is taxis still waiting outside at half past ten?",
+        "Yes, please—and what time does the hotel restaurant close tonight?",
+        "Yes, please—and are taxis still waiting outside at half past ten?"
+      ],
+      "correctOption": "Yes, please—and are taxis still waiting outside at half past ten?",
+      "explanation": "Accepting help politely and checking late-night transport avoids surprises on arrival."
+    },
+    {
+      "id": "s160-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "At the coach terminal, the boarding agent asks for your booking confirmation and luggage tag.",
+      "npcLine": "Good evening! May I see your coach ticket and check your suitcase?",
+      "prompt": "Hand over your digital ticket and ask where you will collect your bag.",
+      "targetSentence": "Here it is on my phone, and where do I collect my bag in York?",
+      "options": [
+        "Here is my phone—how long is the coach ride from here to York?",
+        "I haven't bought a coach ticket yet—can I pay the driver onboard?",
+        "Here it is on my phone, and where do I collect my bag in York?",
+        "Here they are on my phone, and where does I collect my bag in York?"
+      ],
+      "correctOption": "Here it is on my phone, and where do I collect my bag in York?",
+      "explanation": "Uses \"it\" naturally for the ticket and asks a practical arrival question."
+    },
+    {
+      "id": "s160-turn06",
+      "type": "speak_phrase",
+      "prompt": "Send a quick voice message to your friend in York updating them on your new arrival time.",
+      "targetSentence": "The trains stopped because of a strike, but I caught the coach and I'll reach York at ten thirty.",
+      "phoneticTip": "Pause lightly before \"but\" and stress \"coach\" and \"ten thirty\" clearly.",
+      "explanation": "Combines past problem and future arrival smoothly in one update."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s160-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 159,
+      "prompt": "[Review from Stage 159] Complete: \"The trains stopped, so we ___ take the express coach.\"",
+      "targetSentence": "The trains stopped, so we have to take the express coach.",
+      "options": [
+        "has to",
+        "have to",
+        "must to",
+        "should to"
+      ],
+      "correctOption": "have to",
+      "explanation": "Use \"have to + base verb\" with \"we\" for necessity."
+    },
+    {
+      "id": "s160-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 155,
+      "prompt": "[Review from Stage 155] Complete: \"___ the rail desk email your refund receipt?\"",
+      "targetSentence": "Did the rail desk email your refund receipt?",
+      "options": [
+        "Did",
+        "Have",
+        "Were",
+        "Was"
+      ],
+      "correctOption": "Did",
+      "explanation": "Past simple yes/no questions with main verbs begin with \"Did\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

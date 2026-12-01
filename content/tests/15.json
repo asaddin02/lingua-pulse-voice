@@ -1,0 +1,502 @@
+{
+  "testId": 15,
+  "code": "TOEFL-SPK-1",
+  "title": "TOEFL-Style Speaking Task 1 (Independent Choice)",
+  "category": "TOEFL-Style Practice",
+  "scoringScale": "Estimated 0-30 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t15-list-1",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 1",
+      "prompt": "Why does the speaker prefer studying in small groups before exams?",
+      "scriptOrPassage": "Honestly, I'd much rather review for finals with two or three classmates than study completely alone. First, explaining a tough theorem out loud immediately reveals any gaps in my own understanding. For instance, last semester I thought I understood macroeconomics graphs until a partner asked why the curve shifted, and talking it through saved me on the midterm.",
+      "options": [
+        "Group sessions guarantee shorter study hours with less reading.",
+        "Studying alone is prohibited in the campus library.",
+        "Classmates always share copies of previous exam answer keys.",
+        "Explaining concepts aloud exposes hidden gaps in understanding."
+      ],
+      "correctOption": "Explaining concepts aloud exposes hidden gaps in understanding.",
+      "explanation": "The speaker states that explaining a tough theorem out loud reveals gaps in understanding and backs it up with a macroeconomics example."
+    },
+    {
+      "id": "t15-list-2",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 2",
+      "prompt": "How does the speaker structure the second half of this 45-second response?",
+      "scriptOrPassage": "I strongly agree that first-year university students should live in campus dorms. On top of making daily classes easier to reach, dorm life pushes you to meet peers outside your major. Take my freshman year: my roommate studied marine biology while I majored in architecture, and our late-night conversations completely broadened how I approach sustainability projects.",
+      "options": [
+        "By repeating the question prompt word for word to fill time.",
+        "By introducing a second reason with 'On top of...' and supporting it with a personal example.",
+        "By contradicting the opening stance and arguing for off-campus apartments.",
+        "By listing five unrelated dorm rules without giving any example."
+      ],
+      "correctOption": "By introducing a second reason with 'On top of...' and supporting it with a personal example.",
+      "explanation": "The speaker uses 'On top of...' to bridge from the first point to the second, then anchors it with a concrete roommate example."
+    },
+    {
+      "id": "t15-list-3",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 3",
+      "prompt": "What transition strategy makes this spoken rebuttal effective?",
+      "scriptOrPassage": "Granted, taking a gap year before college can delay graduation by twelve months. Still, working a full-time job or volunteering during that year gives students much sharper clarity about what they actually want to study, so they are far less likely to switch majors halfway through.",
+      "options": [
+        "Using 'Granted... Still...' to concede a drawback before pivoting to the stronger benefit.",
+        "Reading a dictionary definition of the phrase 'gap year'.",
+        "Ending the response immediately after stating the drawback.",
+        "Dismissing the opposing view as foolish without mentioning any drawback."
+      ],
+      "correctOption": "Using 'Granted... Still...' to concede a drawback before pivoting to the stronger benefit.",
+      "explanation": "'Granted... Still...' is a crisp, natural spoken concession-rebuttal frame ideal for TOEFL Task 1."
+    },
+    {
+      "id": "t15-list-4",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 4",
+      "prompt": "What is the main reason the speaker favors recorded lecture replays?",
+      "scriptOrPassage": "Between attending a fast-paced live lecture with no recordings and having access to archived videos, I definitely prefer courses that post recordings. When a professor covers dense statistical formulas, being able to pause and rewind for thirty seconds prevents me from falling behind for the rest of the hour.",
+      "options": [
+        "Live lectures never include statistical formulas.",
+        "Archived videos allow students to skip all final exams.",
+        "Professors speak more slowly in recorded videos.",
+        "Pausing and rewinding dense sections prevents falling behind on complex material."
+      ],
+      "correctOption": "Pausing and rewinding dense sections prevents falling behind on complex material.",
+      "explanation": "The speaker highlights pausing and rewinding during dense statistical formulas to avoid losing track of the rest of the lecture."
+    },
+    {
+      "id": "t15-list-5",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 5",
+      "prompt": "Why does the speaker support requiring community service for high school graduation?",
+      "scriptOrPassage": "I agree that high schoolers should complete a short community service requirement before graduating. Beyond helping local shelters or parks, it exposes teenagers to real workplace teamwork early on. When I volunteered at a neighborhood food pantry, I learned how to coordinate inventory with adults from completely different backgrounds.",
+      "options": [
+        "It pays students an hourly wage to save for college tuition.",
+        "It guarantees automatic admission to every university.",
+        "It helps local organizations while giving teenagers early experience in real-world teamwork.",
+        "It replaces the need for mathematics and science courses."
+      ],
+      "correctOption": "It helps local organizations while giving teenagers early experience in real-world teamwork.",
+      "explanation": "The speaker pairs civic impact with early workplace teamwork, illustrated by volunteering at a food pantry."
+    },
+    {
+      "id": "t15-list-6",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 6",
+      "prompt": "Which flaw weakens the following TOEFL Task 1 spoken sample?",
+      "scriptOrPassage": "Um, I think living in a big city is better than a small town. Big cities are very good and convenient. There are many good things to do and lots of good places to go. Also, big cities have many people and nice buildings. That is why big cities are better.",
+      "options": [
+        "It relies on vague, repetitive adjectives ('good', 'nice') with no specific reasons or concrete examples.",
+        "It fails to state whether the speaker prefers a big city or a small town.",
+        "It exceeds the 45-second speaking window by three minutes.",
+        "It uses overly technical legal terminology."
+      ],
+      "correctOption": "It relies on vague, repetitive adjectives ('good', 'nice') with no specific reasons or concrete examples.",
+      "explanation": "High TOEFL Speaking scores require concrete reasoning and specific illustrative details rather than circular generalities."
+    },
+    {
+      "id": "t15-list-7",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 7",
+      "prompt": "What specific contrast does the speaker draw between paper books and e-readers?",
+      "scriptOrPassage": "When I'm reading a long novel for pleasure, I prefer an e-reader over a heavy paperback. The main reason is portability—I can carry four books in my jacket pocket on the subway. Plus, being able to tap an unfamiliar word for an instant definition keeps me immersed without breaking my rhythm.",
+      "options": [
+        "E-readers display larger color photographs than hardcover textbooks.",
+        "E-readers offer compact portability and instant word lookup compared with bulky paperbacks.",
+        "Paperbacks are cheaper to recharge during subway commutes.",
+        "Paperbacks cannot be carried on public transportation."
+      ],
+      "correctOption": "E-readers offer compact portability and instant word lookup compared with bulky paperbacks.",
+      "explanation": "The speaker gives two crisp reasons: jacket-pocket portability and tap-to-define vocabulary lookup."
+    },
+    {
+      "id": "t15-list-8",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 8",
+      "prompt": "Why does the speaker argue against grading participation strictly by how often a student raises a hand?",
+      "scriptOrPassage": "I disagree with grading class participation solely on how frequently students speak up. Some thoughtful students need a moment to organize their ideas, and rewarding sheer volume encourages people to talk just for points. Instead, professors should also count written discussion posts or small-group contributions.",
+      "options": [
+        "Students who raise their hands never read the assigned textbook.",
+        "Small-group discussions take up too little class time.",
+        "Counting frequency alone penalizes reflective thinkers and rewards talking purely for points.",
+        "Written discussion posts are impossible for professors to evaluate."
+      ],
+      "correctOption": "Counting frequency alone penalizes reflective thinkers and rewards talking purely for points.",
+      "explanation": "The speaker notes that reflective students need time to formulate ideas and frequency-based grading incentivizes filler comments."
+    },
+    {
+      "id": "t15-list-9",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 9",
+      "prompt": "How does the speaker illustrate the value of taking a morning class?",
+      "scriptOrPassage": "Given the choice, I'd much rather schedule my toughest lectures in the morning than late at night. My concentration peaks right after breakfast, so I absorb complex material much faster. In fact, when I switched my organic chemistry lab from 7 p.m. to 9 a.m., my quiz scores jumped by nearly fifteen percent.",
+      "options": [
+        "By explaining that professors cancel morning classes more frequently.",
+        "By stating that the chemistry building closes before 5 p.m.",
+        "By claiming evening students are never allowed to eat dinner.",
+        "By citing a concrete improvement in organic chemistry quiz scores after moving from an evening to a morning slot."
+      ],
+      "correctOption": "By citing a concrete improvement in organic chemistry quiz scores after moving from an evening to a morning slot.",
+      "explanation": "A brief, believable personal result anchors the abstract claim about morning concentration."
+    },
+    {
+      "id": "t15-list-10",
+      "section": "listening",
+      "partLabel": "Speaking Model Analysis 10",
+      "prompt": "What conclusion does the speaker reach about choosing a career based on passion versus salary?",
+      "scriptOrPassage": "If I had to choose, I'd prioritize genuine interest over a slightly higher paycheck. You spend roughly forty hours a week at work, and burning out in a job you dread isn't sustainable. Even if a field you enjoy starts modestly, staying motivated usually helps you grow into senior roles over time.",
+      "options": [
+        "Prioritizing genuine interest prevents burnout and supports long-term career growth.",
+        "Workers who enjoy their jobs never receive promotions.",
+        "High-paying jobs require fewer than twenty hours of work per week.",
+        "Salary should be ignored completely even if it cannot cover basic rent."
+      ],
+      "correctOption": "Prioritizing genuine interest prevents burnout and supports long-term career growth.",
+      "explanation": "The speaker links sustained motivation to avoiding burnout and advancing into senior roles."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t15-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "TOEFL Opening Stance",
+      "prompt": "Which opening sentence states a clear TOEFL Task 1 preference concisely and naturally?",
+      "options": [
+        "Whether teamwork or solo work is better is a very complicated philosophical question for everyone.",
+        "In this 45-second speech, I will now begin to tell you my personal thoughts regarding the prompt.",
+        "There are many different opinions in modern society about teamwork and solo work since ancient times.",
+        "I'd much rather work on a collaborative team project than complete an assignment entirely on my own."
+      ],
+      "correctOption": "I'd much rather work on a collaborative team project than complete an assignment entirely on my own.",
+      "explanation": "With only 45 seconds, TOEFL Task 1 openings should declare a crisp stance immediately without throat-clearing."
+    },
+    {
+      "id": "t15-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Transition Markers",
+      "prompt": "Choose the most natural spoken transition to introduce a second supporting reason: 'First, biking to campus saves money on parking. ___, it builds twenty minutes of exercise right into my morning.'",
+      "options": [
+        "On the contrary",
+        "In spite of that",
+        "On top of that",
+        "Heretofore"
+      ],
+      "correctOption": "On top of that",
+      "explanation": "'On top of that' is natural, idiomatic, and additive in spoken English; 'Heretofore' is stiff and archaic."
+    },
+    {
+      "id": "t15-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Introducing Concrete Examples",
+      "prompt": "Which phrase smoothly pivots from a general reason to a personal illustration in TOEFL Speaking?",
+      "options": [
+        "Here is my mandatory illustration number one:",
+        "Take last semester, for example: when I...",
+        "To exemplify the aforementioned phenomenon:",
+        "According to the example that I will now recite:"
+      ],
+      "correctOption": "Take last semester, for example: when I...",
+      "explanation": "'Take X, for example' sounds fluent, spontaneous, and conversational yet articulate."
+    },
+    {
+      "id": "t15-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Would Rather Grammar",
+      "prompt": "Select the grammatically accurate 'would rather' sentence.",
+      "options": [
+        "I'd rather taking a hands-on lab course than sitting through pure theory.",
+        "I'd rather take a hands-on lab course to sitting through pure theory.",
+        "I'd rather to take a hands-on lab course than to sit through pure theory.",
+        "I'd rather take a hands-on lab course than sit through three hours of pure theory."
+      ],
+      "correctOption": "I'd rather take a hands-on lab course than sit through three hours of pure theory.",
+      "explanation": "'Would rather' takes a bare infinitive ('take') paired with 'than' + bare infinitive ('sit')."
+    },
+    {
+      "id": "t15-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Prefer Structure",
+      "prompt": "Choose the sentence that uses 'prefer' with accurate parallel syntax.",
+      "options": [
+        "I prefer to cook simple meals at home than eating out every night.",
+        "I prefer cooking simple meals at home than eating out every night.",
+        "I prefer cooking simple meals at home to eating out every night.",
+        "I prefer cook simple meals at home over eat out every night."
+      ],
+      "correctOption": "I prefer cooking simple meals at home to eating out every night.",
+      "explanation": "'Prefer + -ing + to + -ing' (or 'rather than') is standard; 'prefer X than Y' is ungrammatical."
+    },
+    {
+      "id": "t15-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Concession",
+      "prompt": "Complete the spoken concession cleanly: '___ living off campus offers more privacy, commuting through rush-hour traffic eats up valuable study time.'",
+      "options": [
+        "Despite",
+        "While",
+        "Unless",
+        "Because"
+      ],
+      "correctOption": "While",
+      "explanation": "'While' introduces a concessive clause ('While living off campus offers...') cleanly in spoken academic English."
+    },
+    {
+      "id": "t15-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Cause-and-Effect Flow",
+      "prompt": "Choose the most natural spoken phrasing to link an action to its payoff: 'Reviewing notes right after class locks in key details; ___, you spend far less time cramming before midterms.'",
+      "options": [
+        "as a result",
+        "by contrast",
+        "nevertheless",
+        "even so"
+      ],
+      "correctOption": "as a result",
+      "explanation": "'As a result' clearly marks the causal payoff of reviewing notes promptly."
+    },
+    {
+      "id": "t15-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Hypothetical Framing",
+      "prompt": "Select the grammatically sound second conditional for a Task 1 choice prompt.",
+      "options": [
+        "If universities abolished attendance policies, many freshmen will struggle to stay on pace.",
+        "If universities would abolish attendance policies, many freshmen struggled to stay on pace.",
+        "If universities abolish attendance policies, many freshmen would struggled to stay on pace.",
+        "If universities abolished attendance policies, many freshmen would struggle to stay on pace."
+      ],
+      "correctOption": "If universities abolished attendance policies, many freshmen would struggle to stay on pace.",
+      "explanation": "Second conditional pairs simple past in the 'if' clause ('abolished') with 'would + base verb' ('would struggle')."
+    },
+    {
+      "id": "t15-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Academic-Spoken Collocation",
+      "prompt": "Which verb phrase best completes: 'Volunteering abroad helps students ___ firsthand perspective on unfamiliar cultures.'?",
+      "options": [
+        "arrive",
+        "gain",
+        "do",
+        "make"
+      ],
+      "correctOption": "gain",
+      "explanation": "'Gain perspective' is the standard natural collocation."
+    },
+    {
+      "id": "t15-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Clarifying & Paraphrasing",
+      "prompt": "Which spoken discourse marker best signals a crisp restatement of a complex point?",
+      "options": [
+        "In other words,",
+        "Even though,",
+        "Whereas,",
+        "Instead of,"
+      ],
+      "correctOption": "In other words,",
+      "explanation": "'In other words,' naturally signals a clearer, more direct restatement in spoken delivery."
+    },
+    {
+      "id": "t15-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Hedging Absolute Claims",
+      "prompt": "Which sentence sounds most credible and well-calibrated in TOEFL Independent Speaking?",
+      "options": [
+        "Strict phone bans 100% guarantee that every single student gets an A+ immediately.",
+        "Nobody in history has ever learned anything with a phone in their pocket.",
+        "Strict phone bans tend to reduce classroom distractions, especially during dense lectures.",
+        "Strict phone bans are always totally useless for everybody on Earth."
+      ],
+      "correctOption": "Strict phone bans tend to reduce classroom distractions, especially during dense lectures.",
+      "explanation": "Calibrated phrasing ('tend to', 'especially') sounds thoughtful and avoids exaggerated overstatements."
+    },
+    {
+      "id": "t15-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Concise Wrap-Up",
+      "prompt": "Which brief closing sentence wraps up a 45-second response cleanly without sounding robotic?",
+      "options": [
+        "Therefore, in conclusion, to summarize my aforementioned thesis, thank you for listening to my speech today.",
+        "So yeah, whatever people pick is fine I guess.",
+        "For both of those reasons, I'd definitely choose a small seminar over a large lecture hall.",
+        "And that is the end of my 45 seconds, so I will stop talking now."
+      ],
+      "correctOption": "For both of those reasons, I'd definitely choose a small seminar over a large lecture hall.",
+      "explanation": "A brief, natural tie-back reinforces coherence without wasting seconds on memorized filler."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t15-spk-1",
+      "partLabel": "TOEFL Task 1: Preference (Study Style)",
+      "prompt": "Some students prefer to prepare for major exams by studying alone in a quiet space, while others prefer studying in a small group with classmates. Which do you prefer and why? Use specific reasons and examples to support your opinion.",
+      "bulletPoints": [
+        "State your clear preference in the first 5 seconds",
+        "Give 1–2 concrete reasons (e.g., focus vs. active discussion)",
+        "Support with a brief personal example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-2",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (Campus Housing)",
+      "prompt": "Do you agree or disagree with the following statement? All first-year university students should be required to live in on-campus dormitories. Use specific reasons and examples to support your response.",
+      "bulletPoints": [
+        "Take a direct agree or disagree stance",
+        "Address community/adjustment or cost/independence",
+        "Include a specific example or scenario"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-3",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (Gap Year)",
+      "prompt": "Do you agree or disagree with the following statement? Taking a one-year break between high school and university to work or travel is better than enrolling directly in college. Use specific reasons and details to explain your view.",
+      "bulletPoints": [
+        "State your position clearly",
+        "Compare maturity/clarity against academic momentum",
+        "Give a concrete supporting example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-4",
+      "partLabel": "TOEFL Task 1: Preference (Class Format)",
+      "prompt": "When taking a challenging university course, would you rather enroll in a large lecture taught by a famous researcher or a small seminar led by a teaching assistant? Explain your choice with specific reasons and examples.",
+      "bulletPoints": [
+        "Choose one format decisively",
+        "Contrast direct feedback with cutting-edge expertise",
+        "Back up your point with a classroom example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-5",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (Community Service)",
+      "prompt": "Do you agree or disagree with the following statement? High schools should require students to complete at least 20 hours of unpaid community service before graduating. Use specific reasons and examples to support your opinion.",
+      "bulletPoints": [
+        "Declare your stance immediately",
+        "Discuss civic empathy/skills or time-pressure trade-offs",
+        "Illustrate with a specific volunteering scenario"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-6",
+      "partLabel": "TOEFL Task 1: Preference (Assessment Style)",
+      "prompt": "Some professors base a student's entire course grade on two major exams, while others assign weekly quizzes and short projects throughout the semester. Which grading system do you prefer and why?",
+      "bulletPoints": [
+        "State your preferred grading model",
+        "Contrast steady feedback with lower weekly workload",
+        "Give a real or realistic course example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-7",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (Laptops in Class)",
+      "prompt": "Do you agree or disagree with the following statement? University professors should ban laptops and smartphones during lectures so students stay focused. Use specific reasons and examples to explain your view.",
+      "bulletPoints": [
+        "State clearly whether you agree or disagree",
+        "Consider distraction vs. digital note-taking/accessibility",
+        "Include a concrete lecture example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-8",
+      "partLabel": "TOEFL Task 1: Preference (Workplace Size)",
+      "prompt": "After graduating, some people prefer to start their careers at a large, well-established corporation, while others prefer joining a small startup. Which would you choose and why? Use specific reasons and details.",
+      "bulletPoints": [
+        "Pick either a large corporation or a small startup",
+        "Compare mentorship/stability against broad hands-on ownership",
+        "Support with a concrete career detail"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-9",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (General Education)",
+      "prompt": "Do you agree or disagree with the following statement? University students should only take courses directly related to their chosen major rather than general education electives. Support your opinion with specific reasons and examples.",
+      "bulletPoints": [
+        "Take a clear side right away",
+        "Weigh depth/efficiency against interdisciplinary breadth",
+        "Add a specific example of an elective or major course"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-10",
+      "partLabel": "TOEFL Task 1: Preference (Reading Format)",
+      "prompt": "When reading for pleasure, some people prefer physical printed books, while others prefer digital e-readers or audiobooks. Which format do you prefer and why? Use specific reasons and examples.",
+      "bulletPoints": [
+        "State your preferred format clearly",
+        "Highlight two practical advantages (e.g., focus, portability, eye strain)",
+        "Anchor with a quick personal reading habit"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-11",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (Morning Schedules)",
+      "prompt": "Do you agree or disagree with the following statement? High schools and universities should start classes no earlier than 9:30 a.m. to align with students' natural sleep schedules. Explain your position with specific reasons.",
+      "bulletPoints": [
+        "State agree or disagree immediately",
+        "Address sleep/alertness or afternoon extracurricular/job conflicts",
+        "Support with a specific schedule example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-12",
+      "partLabel": "TOEFL Task 1: Preference (Feedback Style)",
+      "prompt": "When you finish a draft of an important presentation, would you rather receive direct, blunt criticism highlighting every flaw, or gentle feedback that focuses mostly on what went well? Explain your preference.",
+      "bulletPoints": [
+        "Choose your preferred feedback style",
+        "Explain how it affects improvement and confidence",
+        "Give a brief example of revising a presentation or paper"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-13",
+      "partLabel": "TOEFL Task 1: Agree / Disagree (Public Speaking Course)",
+      "prompt": "Do you agree or disagree with the following statement? Every university student, regardless of major, should be required to pass a public speaking course before graduation. Use specific reasons and examples.",
+      "bulletPoints": [
+        "State your position directly",
+        "Link to interviews/teamwork or specialized technical paths",
+        "Illustrate with a specific situation"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t15-spk-14",
+      "partLabel": "TOEFL Task 1: Preference (Travel Planning)",
+      "prompt": "When visiting a new city on vacation, some travelers prefer following a detailed hour-by-hour itinerary, while others prefer exploring spontaneously with no fixed schedule. Which style do you prefer and why?",
+      "bulletPoints": [
+        "Declare your travel style preference",
+        "Compare maximizing key sights vs. discovering unexpected places",
+        "Support with a brief trip example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    }
+  ],
+  "writingPrompts": []
+}

@@ -1,0 +1,198 @@
+{
+  "stageId": 60,
+  "stageNumber": 60,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Clothing Store Checkout Roleplay",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Asking sizes, colors & trying on",
+  "vocabTheme": "Small, large, receipt, discount",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Asking sizes, colors & trying on",
+    "grammarSummary": "At a clothing shop or checkout counter, soften your requests with \"Excuse me\", \"Could I try on...?\", \"Can I get...?\", and \"please\" so every interaction sounds warm and polite.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, could I try on this sweater in small, please?",
+      "Can I pay by card and get a paper receipt?",
+      "Could you check if this jacket has a weekend discount?"
+    ],
+    "indonesianNote": "Di toko pakaian, awali pertanyaan dengan \"Excuse me\" lalu gunakan \"Could I...\" atau \"Can I...\" ditambah \"please\" di akhir agar terdengar sopan dan natural kepada staf toko.",
+    "vocab": [
+      {
+        "word": "small",
+        "pos": "adjective",
+        "ipa": "/smɔːl/",
+        "meaningEn": "A compact clothing size for a closer fit",
+        "glossId": "ukuran kecil",
+        "example": "Could I try this white shirt in small, please?"
+      },
+      {
+        "word": "large",
+        "pos": "adjective",
+        "ipa": "/lɑːrdʒ/",
+        "meaningEn": "A roomy clothing size bigger than medium",
+        "glossId": "ukuran besar",
+        "example": "Do you have this raincoat in large?"
+      },
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "ipa": "/rɪˈsiːt/",
+        "meaningEn": "A printed slip showing proof of your purchase",
+        "glossId": "struk belanja",
+        "example": "Could I have a paper receipt in the bag, please?"
+      },
+      {
+        "word": "discount",
+        "pos": "noun",
+        "ipa": "/ˈdɪskaʊnt/",
+        "meaningEn": "A lower price taken off the regular cost",
+        "glossId": "potongan harga",
+        "example": "There is a twenty percent discount on winter coats."
+      },
+      {
+        "word": "try on",
+        "pos": "verb",
+        "ipa": "/traɪ ɑːn/",
+        "meaningEn": "To put clothes on briefly to check fit",
+        "glossId": "mencoba pakai",
+        "example": "May I try on these two pairs of jeans?"
+      },
+      {
+        "word": "cashier",
+        "pos": "noun",
+        "ipa": "/kæˈʃɪər/",
+        "meaningEn": "The store staff member who takes your payment",
+        "glossId": "kasir",
+        "example": "The friendly cashier folded my jacket neatly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s60-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are browsing a downtown clothing store and find a navy sweater, but you only see size large on the rack.",
+      "npcLine": "Hi there! Let me know if you need help finding a size.",
+      "prompt": "Politely ask if they have the sweater in small.",
+      "targetSentence": "Excuse me, could you check if you have this in small, please?",
+      "options": [
+        "Go get me this navy sweater in size small right now.",
+        "Excuse me, do you have this sweater in large on the rack?",
+        "Excuse me, could you checking if you have this in small?",
+        "Excuse me, could you check if you have this in small, please?"
+      ],
+      "correctOption": "Excuse me, could you check if you have this in small, please?",
+      "explanation": "\"Excuse me, could you... please?\" is polite and natural with store staff."
+    },
+    {
+      "id": "s60-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The staff member brings you both a small sweater and a green jacket in large.",
+      "npcLine": "Here is the small sweater and the green jacket. Would you like to check the fit?",
+      "prompt": "Ask politely if you can try both items on.",
+      "targetSentence": "Yes, thank you—may I try on both of these in the fitting room?",
+      "options": [
+        "Yes, thank you—may I trying on both of these in the fitting room?",
+        "Yes, thank you—may I to try on both of these in the fitting room?",
+        "No thanks, I will just buy both items without checking the fit.",
+        "Yes, thank you—may I try on both of these in the fitting room?"
+      ],
+      "correctOption": "Yes, thank you—may I try on both of these in the fitting room?",
+      "explanation": "\"May I try on...\" is a polite way to ask to use the fitting room."
+    },
+    {
+      "id": "s60-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The sweater fits great, and you walk up to the checkout counter where a sale sign sits near the register.",
+      "npcLine": "Did everything fit okay? Ready to check out?",
+      "prompt": "Ask politely whether the sweater is included in the store discount.",
+      "targetSentence": "Yes, I'll take the sweater—could you tell me if it has a discount?",
+      "options": [
+        "Yes, I'll take the sweater—give me the weekend discount on it now.",
+        "Yes, I'll take the sweater—could you telling me if it has a discount?",
+        "Yes, I'll take the sweater—could you tell me if it has a discount?",
+        "Yes, I'll take the green jacket—could you check the price of it?"
+      ],
+      "correctOption": "Yes, I'll take the sweater—could you tell me if it has a discount?",
+      "explanation": "\"Could you tell me if...\" politely checks sale pricing."
+    },
+    {
+      "id": "s60-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The cashier applies a fifteen percent discount and tells you the new total.",
+      "npcLine": "Yes, it is fifteen percent off, so your total comes to thirty-four dollars.",
+      "prompt": "Ask politely if you can pay with your bank card.",
+      "targetSentence": "Great, thank you! Can I pay by card, please?",
+      "options": [
+        "Great, thank you! Can I pay in cash, please?",
+        "Great, thank you! Can I pay by card, please?",
+        "Take my bank card and charge thirty-four dollars now.",
+        "Great, thank you! Can I paying by card, please?"
+      ],
+      "correctOption": "Great, thank you! Can I pay by card, please?",
+      "explanation": "\"Can I pay by card, please?\" is clear and courteous at checkout."
+    },
+    {
+      "id": "s60-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your card payment goes through and the cashier puts the folded sweater into a paper bag.",
+      "npcLine": "All set! Would you like your receipt printed or sent by email?",
+      "prompt": "Politely ask for a printed paper receipt.",
+      "targetSentence": "Could I have a paper receipt inside the bag, please?",
+      "options": [
+        "Could I have a paper receipt inside the bag, please?",
+        "Could I having a paper receipt inside the bag, please?",
+        "Put a paper receipt inside the bag right now.",
+        "Could you send the receipt to my email instead, please?"
+      ],
+      "correctOption": "Could I have a paper receipt inside the bag, please?",
+      "explanation": "\"Could I have... please?\" is ideal for checkout requests."
+    },
+    {
+      "id": "s60-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your polite farewell aloud as you pick up your shopping bag.",
+      "targetSentence": "Thank you so much for your help today—have a great afternoon!",
+      "phoneticTip": "Sound warm by stressing \"Thank you\", \"help\", and \"great\".",
+      "explanation": "Ending a store visit with \"Thank you\" leaves a friendly impression."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s60-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 59,
+      "prompt": "[Review from Stage 59] Complete: \"___ this store have a fitting room?\"",
+      "targetSentence": "Does this store have a fitting room?",
+      "options": [
+        "Does",
+        "Are",
+        "Is",
+        "Do"
+      ],
+      "correctOption": "Does",
+      "explanation": "Reviews Stage 59 singular \"Does\" + base verb \"have\"."
+    },
+    {
+      "id": "s60-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 57,
+      "prompt": "[Review from Stage 57] Complete: \"I am ___ my new sneakers today.\"",
+      "targetSentence": "I am wearing my new sneakers today.",
+      "options": [
+        "wears",
+        "wearing",
+        "wore",
+        "wear"
+      ],
+      "correctOption": "wearing",
+      "explanation": "Reviews Stage 57 present continuous \"am wearing\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

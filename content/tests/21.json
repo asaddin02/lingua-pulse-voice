@@ -1,0 +1,458 @@
+{
+  "testId": 21,
+  "code": "TOEIC-SPK-FULL",
+  "title": "TOEIC-Style Speaking (Read Aloud & Business Solution)",
+  "category": "TOEIC-Style Workplace",
+  "scoringScale": "Estimated 0-200 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "simplifiedFormatNote": "Read-Aloud and workplace solution prompts in text format (no photo prompts).",
+  "listeningItems": [
+    {
+      "id": "t21-list-1",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Voicemail",
+      "prompt": "Why is Elena calling Mr. Sato?",
+      "scriptOrPassage": "Hi Kenji, this is Elena from Northstar Freight. Your pallet of packaging film cleared customs ahead of schedule, so our driver can drop it at your West Dock tomorrow morning at nine instead of Thursday. Please call dispatch if you need us to hold it until the original slot.",
+      "options": [
+        "To offer an earlier delivery window for a cleared shipment",
+        "To request a revised customs declaration form",
+        "To report that a shipment was damaged in transit",
+        "To confirm that the West Dock will be closed on Thursday"
+      ],
+      "correctOption": "To offer an earlier delivery window for a cleared shipment",
+      "explanation": "Elena explains the pallet cleared customs early and can be delivered tomorrow morning instead of Thursday."
+    },
+    {
+      "id": "t21-list-2",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Office Announcement",
+      "prompt": "What are employees asked to do before leaving on Friday?",
+      "scriptOrPassage": "Attention all floor staff. Facilities will be shampooing the carpets in the north wing this Saturday starting at seven a.m. Before you log off on Friday afternoon, please lift any power strips, cardboard boxes, and personal footwear off the floor so the crew can work uninterrupted.",
+      "options": [
+        "Move their desks into the south conference room",
+        "Submit a facilities access badge renewal",
+        "Turn off the building air-conditioning system",
+        "Clear items off the floor in the north wing"
+      ],
+      "correctOption": "Clear items off the floor in the north wing",
+      "explanation": "Staff are instructed to lift power strips, boxes, and footwear off the floor before Friday afternoon."
+    },
+    {
+      "id": "t21-list-3",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Short Dialogue",
+      "prompt": "What does the woman suggest doing about the projector?",
+      "scriptOrPassage": "Man: The HDMI cable in Boardroom C keeps flickering, and the regional directors arrive in twenty minutes. Woman: Maintenance won't be able to swap the ceiling mount that fast. Let's grab the portable laser projector from the media closet and set it on the center table instead.",
+      "options": [
+        "Moving the presentation to the cafeteria",
+        "Using a portable projector from the media closet",
+        "Waiting for maintenance to replace the ceiling mount",
+        "Postponing the directors' meeting by one hour"
+      ],
+      "correctOption": "Using a portable projector from the media closet",
+      "explanation": "She recommends grabbing the portable laser projector from the media closet and placing it on the center table."
+    },
+    {
+      "id": "t21-list-4",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Customer Call",
+      "prompt": "What is the caller's main request?",
+      "scriptOrPassage": "Good afternoon, I'm calling on behalf of Harborview Dental. We ordered twelve ergonomic stools last month under purchase order 7741, and two of the hydraulic levers won't lock into place. Could you send replacement cylinders under the two-year warranty?",
+      "options": [
+        "An on-site ergonomics consultation for clinic staff",
+        "Warranty replacement cylinders for two faulty stools",
+        "A copy of purchase order 7741 for tax filing",
+        "A full refund for all twelve ergonomic stools"
+      ],
+      "correctOption": "Warranty replacement cylinders for two faulty stools",
+      "explanation": "The caller asks for replacement cylinders under the two-year warranty for the two stools with faulty levers."
+    },
+    {
+      "id": "t21-list-5",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Team Stand-Up",
+      "prompt": "Why is the billing update being delayed by one day?",
+      "scriptOrPassage": "Quick update on the automated invoicing rollout: QA signed off on the PDF templates, and the email queue is green. However, our payment gateway partner scheduled emergency database maintenance tonight, so we're pushing the live switch from Tuesday to Wednesday morning.",
+      "options": [
+        "The payment gateway partner has emergency maintenance tonight",
+        "QA found formatting bugs in the PDF templates",
+        "The email queue exceeded its daily limit",
+        "Accounting asked to review the pricing tiers again"
+      ],
+      "correctOption": "The payment gateway partner has emergency maintenance tonight",
+      "explanation": "The speaker states the rollout is pushed to Wednesday because of the payment gateway partner's emergency maintenance."
+    },
+    {
+      "id": "t21-list-6",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Trade Show Briefing",
+      "prompt": "Where should booth volunteers pick up their exhibitor badges?",
+      "scriptOrPassage": "Welcome to the Midwest Manufacturing Expo briefing. If you haven't picked up your exhibitor lanyard yet, skip the main attendee desk in Hall A and head straight to the Industry Partner counter beside the east escalators. Bring a photo ID and your booth number, 412.",
+      "options": [
+        "At the hotel concierge desk across the street",
+        "At the main attendee desk in Hall A",
+        "Inside booth 412 before the doors open",
+        "At the Industry Partner counter near the east escalators"
+      ],
+      "correctOption": "At the Industry Partner counter near the east escalators",
+      "explanation": "Volunteers are told to skip Hall A and go to the Industry Partner counter beside the east escalators."
+    },
+    {
+      "id": "t21-list-7",
+      "section": "listening",
+      "partLabel": "Workplace Listening — HR Briefing",
+      "prompt": "What change takes effect next month for commuter benefits?",
+      "scriptOrPassage": "Starting on the first of next month, employees who enroll in the transit subsidy can load funds directly onto their mobile rail cards rather than picking up paper vouchers at reception. Any unused paper vouchers from this quarter remain valid until December thirty-first.",
+      "options": [
+        "Paper vouchers will expire immediately on the first",
+        "Reception will extend voucher pickup hours to weekends",
+        "Funds can be loaded directly onto mobile rail cards",
+        "Commuter subsidies will be discontinued at year-end"
+      ],
+      "correctOption": "Funds can be loaded directly onto mobile rail cards",
+      "explanation": "Employees will be able to load transit funds directly onto mobile rail cards instead of collecting paper vouchers."
+    },
+    {
+      "id": "t21-list-8",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Short Dialogue",
+      "prompt": "What problem do the speakers identify with the training manual?",
+      "scriptOrPassage": "Woman: Have you reviewed the updated warehouse safety manual before we send it to the printer? Man: Yes, the forklift checklists look solid, but pages eighteen and nineteen still show the old emergency exit map from before we expanded Loading Bay B.",
+      "options": [
+        "Two pages still display an outdated emergency exit map",
+        "The print vendor quoted double the usual rate",
+        "The forklift checklists are missing from the appendix",
+        "Loading Bay B has not been approved by inspectors"
+      ],
+      "correctOption": "Two pages still display an outdated emergency exit map",
+      "explanation": "The man points out that pages 18 and 19 still show the old emergency exit map prior to the Loading Bay B expansion."
+    },
+    {
+      "id": "t21-list-9",
+      "section": "listening",
+      "partLabel": "Workplace Listening — Client Reception",
+      "prompt": "What will happen immediately after the plant tour?",
+      "scriptOrPassage": "Thank you all for visiting our robotics assembly facility in Nagoya. Our floor tour will wrap up at eleven-thirty, after which we've arranged a working lunch in the Skyline Room where our lead engineer will demonstrate the new vision-sensor calibration tool.",
+      "options": [
+        "The lead engineer will lead a second floor tour",
+        "A working lunch and sensor demonstration will take place",
+        "Guests will board a shuttle back to the station",
+        "Visitors will sign non-disclosure agreements at reception"
+      ],
+      "correctOption": "A working lunch and sensor demonstration will take place",
+      "explanation": "Immediately after the 11:30 tour, guests will have a working lunch with a demonstration in the Skyline Room."
+    },
+    {
+      "id": "t21-list-10",
+      "section": "listening",
+      "partLabel": "Workplace Listening — IT Helpdesk",
+      "prompt": "What must staff do to complete the security update?",
+      "scriptOrPassage": "This is a recorded reminder from Corporate IT. Tonight's VPN certificate update will install automatically while your laptop is docked, but you will need to restart your device once tomorrow morning before connecting to the shared finance drive.",
+      "options": [
+        "Reset their email passwords before docking tonight",
+        "Manually download a new VPN installer from the intranet",
+        "Bring their laptops to the IT desk before noon",
+        "Restart their laptops once the next morning"
+      ],
+      "correctOption": "Restart their laptops once the next morning",
+      "explanation": "The update installs automatically, but users must restart their device once tomorrow morning before accessing the finance drive."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t21-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Grammar — Connectors",
+      "prompt": "_____ the supplier's warehouse was closed for inventory, our regional team fulfilled all priority orders from buffer stock.",
+      "options": [
+        "In addition to",
+        "Despite",
+        "Even though",
+        "Because of"
+      ],
+      "correctOption": "Even though",
+      "explanation": "'Even though' is a subordinating conjunction followed by a full clause ('the supplier's warehouse was closed')."
+    },
+    {
+      "id": "t21-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Vocabulary — Collocations",
+      "prompt": "Before finalizing the lease renewal, legal counsel asked to _____ the maintenance clause in Section 4.",
+      "options": [
+        "clarify",
+        "clarification",
+        "clarity",
+        "clearly"
+      ],
+      "correctOption": "clarify",
+      "explanation": "After 'asked to', a base verb ('clarify') is required."
+    },
+    {
+      "id": "t21-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Grammar — Verb Tense",
+      "prompt": "By the time the quarterly audit concludes on Friday, the compliance team _____ every vendor invoice from Q2.",
+      "options": [
+        "has reviewed",
+        "is reviewing",
+        "will have reviewed",
+        "reviewed"
+      ],
+      "correctOption": "will have reviewed",
+      "explanation": "'By the time + present simple' referring to a future deadline pairs with the future perfect ('will have reviewed')."
+    },
+    {
+      "id": "t21-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Vocabulary — Scheduling",
+      "prompt": "Due to a scheduling conflict with the board briefing, Ms. Lin asked if we could _____ the vendor demo to Thursday afternoon.",
+      "options": [
+        "persist",
+        "postpone",
+        "prevent",
+        "prohibit"
+      ],
+      "correctOption": "postpone",
+      "explanation": "'Postpone' means to reschedule an event to a later time."
+    },
+    {
+      "id": "t21-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Grammar — Prepositions",
+      "prompt": "All expense receipts must be uploaded to the portal _____ ten business days of returning from a client trip.",
+      "options": [
+        "among",
+        "toward",
+        "between",
+        "within"
+      ],
+      "correctOption": "within",
+      "explanation": "'Within ten business days' expresses a deadline window."
+    },
+    {
+      "id": "t21-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Vocabulary — Spoken Register",
+      "prompt": "When responding to a client complaint on the phone, which phrase sounds most professional and solution-oriented?",
+      "options": [
+        "That's not my department, so you'll have to call someone else.",
+        "I apologize for the inconvenience; let me look into this right away and follow up by three o'clock.",
+        "You probably misread the shipping confirmation we sent.",
+        "Our system is always slow on Mondays, so just wait a bit."
+      ],
+      "correctOption": "I apologize for the inconvenience; let me look into this right away and follow up by three o'clock.",
+      "explanation": "Taking ownership, apologizing concisely, and giving a specific follow-up time is standard workplace etiquette."
+    },
+    {
+      "id": "t21-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Grammar — Subject-Verb Agreement",
+      "prompt": "A detailed breakdown of regional shipping surcharges _____ attached to the updated freight quote.",
+      "options": [
+        "were",
+        "are",
+        "have been",
+        "is"
+      ],
+      "correctOption": "is",
+      "explanation": "The head noun of the subject is singular ('A detailed breakdown'), so it takes the singular verb 'is'."
+    },
+    {
+      "id": "t21-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Vocabulary — Word Form",
+      "prompt": "The new onboarding checklist significantly improved the _____ of data entry across all three branch offices.",
+      "options": [
+        "accuracy",
+        "accurate",
+        "accurately",
+        "accuracies"
+      ],
+      "correctOption": "accuracy",
+      "explanation": "After 'the' and before 'of', the uncountable noun 'accuracy' fits grammatically and idiomatically."
+    },
+    {
+      "id": "t21-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Grammar — Conditionals",
+      "prompt": "_____ you require an accessible seating arrangement for the annual summit, please notify event staff by May 10.",
+      "options": [
+        "Had",
+        "Despite",
+        "Should",
+        "Unless"
+      ],
+      "correctOption": "Should",
+      "explanation": "Inverted first conditional 'Should you require...' is a polite, formal equivalent of 'If you require...'."
+    },
+    {
+      "id": "t21-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Vocabulary — Logistics",
+      "prompt": "Because the customs broker filed the paperwork ahead of schedule, the consignment cleared inspection without any _____.",
+      "options": [
+        "delights",
+        "delays",
+        "delegates",
+        "demands"
+      ],
+      "correctOption": "delays",
+      "explanation": "'Without any delays' is the standard business collocation for timely clearance."
+    },
+    {
+      "id": "t21-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Grammar — Relative Clauses",
+      "prompt": "The project coordinator _____ led the ERP migration last autumn has been promoted to Operations Manager.",
+      "options": [
+        "whose",
+        "which",
+        "who",
+        "whom"
+      ],
+      "correctOption": "who",
+      "explanation": "'Who' is the subject relative pronoun referring to a person ('The project coordinator')."
+    },
+    {
+      "id": "t21-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Workplace Vocabulary — Meeting Facilitation",
+      "prompt": "Which transition best signals that you are moving to the final agenda item in a team call?",
+      "options": [
+        "You should already know the last item on the sheet.",
+        "I forgot what we were talking about earlier, anyway.",
+        "That point is irrelevant, so let's skip it.",
+        "Before we wrap up, let's briefly review the Q3 hiring timeline."
+      ],
+      "correctOption": "Before we wrap up, let's briefly review the Q3 hiring timeline.",
+      "explanation": "'Before we wrap up, let's briefly review...' is clear, polite, and structured for meeting facilitation."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t21-spk-1",
+      "partLabel": "Q1: Read a Text Aloud — Store Announcement",
+      "prompt": "Read the following announcement aloud clearly, paying attention to pacing, stress, and natural intonation:\n\n\"Good afternoon, shoppers, and thank you for visiting Cedar Creek Home Goods. Our seasonal kitchenware demonstration begins in ten minutes at the center pavilion on the second floor. Today's chef will showcase energy-saving induction cookware and share quick weeknight meal tips. All attendees will receive a fifteen-percent voucher valid through Sunday.\"",
+      "prepSeconds": 45,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t21-spk-2",
+      "partLabel": "Q2: Read a Text Aloud — Conference Welcome",
+      "prompt": "Read the following welcome message aloud clearly, using appropriate pauses and emphasis:\n\n\"Welcome to the Asia-Pacific Supply Chain Forum in Singapore. Before our keynote panel begins, please silence your mobile devices and verify that your workshop selections appear on the back of your badge. Refreshments are available in the harbor atrium, and live translation headsets may be checked out at the registration desk.\"",
+      "prepSeconds": 45,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t21-spk-3",
+      "partLabel": "Q3: Read a Text Aloud — Voicemail Greeting",
+      "prompt": "Read the following recorded business message aloud smoothly and professionally:\n\n\"Thank you for calling Crestline Business Solutions. Our customer support specialists are currently assisting other callers, or you have reached us outside our regular hours of eight a.m. to six p.m. Eastern Time. For urgent server outages, press two to reach our on-call engineering desk; otherwise, leave your name, account number, and a brief message after the tone.\"",
+      "prepSeconds": 45,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t21-spk-4",
+      "partLabel": "Q4: Describe a Picture — Co-Working Lounge",
+      "prompt": "Describe the following workplace photograph in as much detail as you can, covering the main people, actions, objects, and background:\n\n[Scene Description: A bright glass-walled co-working space. In the foreground, three colleagues sit around a light oak table with open laptops, reusable coffee tumblers, and a spread of architectural floor plans. A woman in a navy blazer points to a diagram while a man in glasses takes notes on a tablet. Behind them, floor-to-ceiling windows overlook a city street, and a potted fiddle-leaf fig stands beside a whiteboard covered in sticky notes.]",
+      "bulletPoints": [
+        "Start with an overview of the setting",
+        "Describe what the people in the foreground are doing",
+        "Mention background objects and atmosphere"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 30
+    },
+    {
+      "id": "t21-spk-5",
+      "partLabel": "Q5: Describe a Picture — Warehouse Fulfillment Floor",
+      "prompt": "Describe the following workplace photograph in as much detail as you can, covering the main people, actions, objects, and background:\n\n[Scene Description: Inside a clean, high-ceilinged distribution warehouse. In the center aisle, two workers wearing neon safety vests and hard hats inspect a stacked wooden pallet of labeled cardboard boxes. One worker holds a handheld barcode scanner while the other checks a clipboard. Tall metal shelving racks lined with shrink-wrapped crates stretch into the background, and a yellow forklift is parked near an open loading bay door.]",
+      "bulletPoints": [
+        "State where the photo is taken",
+        "Describe the workers' clothing and tasks",
+        "Note the equipment and background layout"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 30
+    },
+    {
+      "id": "t21-spk-6",
+      "partLabel": "Q6: Respond to Questions — Office Commuting (1/3)",
+      "prompt": "Imagine a local transit research firm is conducting a telephone survey about commuting habits.\n\nQuestion: How do you usually travel to work or school, and how long does a typical one-way trip take?",
+      "prepSeconds": 3,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t21-spk-7",
+      "partLabel": "Q7: Respond to Questions — Office Commuting (2/3)",
+      "prompt": "Continuing the telephone survey on commuting habits:\n\nQuestion: What is the biggest frustration you face during your daily commute, and how do you usually deal with it?",
+      "prepSeconds": 3,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t21-spk-8",
+      "partLabel": "Q8: Respond to Questions — Office Commuting (3/3)",
+      "prompt": "Final question in the telephone survey on commuting habits:\n\nQuestion: If your employer offered either a monthly public-transit pass or flexible start times to avoid rush hour, which benefit would you prefer and why?",
+      "prepSeconds": 3,
+      "speakSeconds": 30
+    },
+    {
+      "id": "t21-spk-9",
+      "partLabel": "Q9: Respond Using Information Provided — Workshop Schedule (1/3)",
+      "prompt": "Use the schedule below to answer the caller's question accurately.\n\nMERIDIAN DIGITAL MARKETING WORKSHOP — Tuesday, October 14 (Grand Oak Hotel)\n- 08:30–09:00 | Check-in & Continental Breakfast (Lobby Atrium)\n- 09:00–10:30 | Opening Session: Analytics Dashboards — Hannah Cho (Ballroom A)\n- 10:45–12:15 | Breakout: Paid Search Budgeting — David Okafor (Room 204 — FULL)\n- 10:45–12:15 | Breakout: Email Retention Flows — Priya Nair (Room 208 — 6 seats left)\n- 12:15–13:30 | Catered Lunch & Networking (Garden Terrace)\n- 13:30–15:00 | Hands-On Lab: Landing Page Audits — Marcus Bell (Room 210, laptop required)\n\nCaller Question: \"Hi, I just registered for Tuesday's workshop. What time does check-in start, and who is leading the opening session?\"",
+      "prepSeconds": 3,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t21-spk-10",
+      "partLabel": "Q10: Respond Using Information Provided — Workshop Schedule (2/3)",
+      "prompt": "Use the same Meridian Digital Marketing Workshop schedule to answer the caller's second question:\n\n- 10:45–12:15 | Breakout: Paid Search Budgeting — David Okafor (Room 204 — FULL)\n- 10:45–12:15 | Breakout: Email Retention Flows — Priya Nair (Room 208 — 6 seats left)\n- 13:30–15:00 | Hands-On Lab: Landing Page Audits — Marcus Bell (Room 210, laptop required)\n\nCaller Question: \"I was hoping to attend David Okafor's Paid Search Budgeting breakout at 10:45. Is there still space in that session?\"",
+      "prepSeconds": 3,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t21-spk-11",
+      "partLabel": "Q11: Respond Using Information Provided — Workshop Schedule (3/3)",
+      "prompt": "Use the same Meridian Digital Marketing Workshop schedule to answer the caller's final question:\n\n- 12:15–13:30 | Catered Lunch & Networking (Garden Terrace)\n- 13:30–15:00 | Hands-On Lab: Landing Page Audits — Marcus Bell (Room 210, laptop required)\n\nCaller Question: \"Could you give me all the details about what happens from 12:15 onward, including anything I need to bring?\"",
+      "prepSeconds": 3,
+      "speakSeconds": 30
+    },
+    {
+      "id": "t21-spk-12",
+      "partLabel": "Q12: Express an Opinion — Hybrid Work Policy",
+      "prompt": "Some companies require all employees to work in the office at least three days a week, while others allow teams to stay fully remote if they meet their targets. Which policy do you think is better for a growing company? Give specific reasons and examples to support your opinion.",
+      "bulletPoints": [
+        "State a clear position in your opening sentence",
+        "Give two concrete workplace reasons (e.g., onboarding, collaboration, or retention)",
+        "Include a brief example and concluding summary"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t21-spk-13",
+      "partLabel": "Q13: Express an Opinion — Internal Promotion vs. External Hiring",
+      "prompt": "When a management position opens up, do you think organizations should prioritize promoting current employees from within, or hiring experienced managers from outside the company? Explain your preference with clear reasons and examples.",
+      "bulletPoints": [
+        "State your stance clearly",
+        "Compare institutional knowledge against fresh perspectives",
+        "Support your argument with a realistic workplace example"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t21-spk-14",
+      "partLabel": "Q14: Express an Opinion — Paid Skill-Building Hours",
+      "prompt": "Do you agree or disagree that employers should set aside two paid hours every week specifically for employees to learn new software or job-related skills? Use specific reasons and examples to support your opinion.",
+      "bulletPoints": [
+        "Take a clear agree or disagree position",
+        "Weigh short-term productivity against long-term capability",
+        "Provide a concrete example of how structured learning pays off"
+      ],
+      "prepSeconds": 45,
+      "speakSeconds": 60
+    }
+  ],
+  "writingPrompts": []
+}

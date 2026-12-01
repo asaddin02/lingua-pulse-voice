@@ -1,0 +1,324 @@
+{
+  "stageId": 289,
+  "stageNumber": 289,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Delivering Bad News to a Client Early",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Transparency + immediate mitigation plan",
+  "vocabTheme": "Delay, root cause, revised ETA",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Early transparency & mitigation framing for client delays",
+    "grammarSummary": "Flag risks before deadlines slip by owning the root cause clearly, stating a realistic revised ETA, and centering your mitigation plan with \"What matters most is...\", \"Despite + -ing\", and \"We might want to...\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is flagging this three-day delay early so your launch marketing stays protected.",
+      "An upstream bank API change must have broken our sandbox sync overnight.",
+      "Despite shifting the final connector to Thursday, we can still hand off core reporting on Monday."
+    ],
+    "indonesianNote": "Klien jauh lebih menghargai kabar keterlambatan yang disampaikan sejak dini disertai rencana mitigasi nyata daripada kejutan di hari tenggat. Jelaskan akar masalah (root cause) secara jujur, berikan estimasi baru (revised ETA), dan tunjukkan langkah pemulihannya.",
+    "vocab": [
+      {
+        "word": "root cause",
+        "pos": "noun",
+        "ipa": "/ruːt kɔːz/",
+        "meaningEn": "The fundamental technical or process issue behind a problem",
+        "glossId": "akar penyebab masalah",
+        "example": "Our engineers isolated the root cause within two hours of the alert."
+      },
+      {
+        "word": "mitigation",
+        "pos": "noun",
+        "ipa": "/ˌmɪtɪˈɡeɪʃən/",
+        "meaningEn": "Concrete steps taken to reduce the impact of a setback",
+        "glossId": "langkah mitigasi risiko",
+        "example": "Every delay update should pair honest timing with a clear mitigation plan."
+      },
+      {
+        "word": "revised ETA",
+        "pos": "noun",
+        "ipa": "/rɪˈvaɪzd ˌiː tiː ˈeɪ/",
+        "meaningEn": "An updated, realistic estimated time of completion or delivery",
+        "glossId": "estimasi waktu selesai terbaru",
+        "example": "We shared a revised ETA of Thursday noon after adding extra QA."
+      },
+      {
+        "word": "transparency",
+        "pos": "noun",
+        "ipa": "/trænsˈpærənsi/",
+        "meaningEn": "Open, timely honesty about risks and current project status",
+        "glossId": "keterbukaan informasi",
+        "example": "Early transparency preserved client trust even when a vendor slipped."
+      },
+      {
+        "word": "slippage",
+        "pos": "noun",
+        "ipa": "/ˈslɪpɪdʒ/",
+        "meaningEn": "An unplanned shift past a scheduled milestone date",
+        "glossId": "pergeseran jadwal kerja",
+        "example": "Adding a second engineer contained schedule slippage to forty-eight hours."
+      },
+      {
+        "word": "contingency",
+        "pos": "noun",
+        "ipa": "/kənˈtɪndʒənsi/",
+        "meaningEn": "A backup action ready to deploy if a primary plan stalls",
+        "glossId": "rencana kontingensi",
+        "example": "We activated our manual import contingency so billing ran uninterrupted."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s289-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to prioritize early transparency with a client.",
+      "targetSentence": "What matters most is giving you a realistic revised ETA right away.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "giving",
+        "you",
+        "a",
+        "realistic",
+        "revised",
+        "eta",
+        "right",
+        "away",
+        "hiding",
+        "later"
+      ],
+      "hint": "Start with \"What matters most is giving\".",
+      "explanation": "Giving a reliable new date immediately helps clients adjust downstream plans."
+    },
+    {
+      "id": "s289-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that pairs a delay notice with immediate mitigation.",
+      "targetSentence": "Despite hitting a two-day slippage, our contingency keeps payroll exports running smoothly.",
+      "wordTiles": [
+        "despite",
+        "hitting",
+        "a",
+        "two",
+        "day",
+        "slippage",
+        "our",
+        "contingency",
+        "keeps",
+        "payroll",
+        "exports",
+        "running",
+        "smoothly",
+        "stops",
+        "although"
+      ],
+      "hint": "Open with \"Despite hitting a two-day slippage\" (split hyphenated \"two-day\").",
+      "explanation": "Pairing bad news with an active contingency prevents client panic."
+    },
+    {
+      "id": "s289-ex03",
+      "type": "word_bank",
+      "prompt": "Put this proactive status-cadence suggestion in order.",
+      "targetSentence": "We might want to send daily mitigation checkpoints until the fix ships.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "send",
+        "daily",
+        "mitigation",
+        "checkpoints",
+        "until",
+        "the",
+        "fix",
+        "ships",
+        "monthly",
+        "skip"
+      ],
+      "hint": "Start with \"We might want to send daily\".",
+      "explanation": "Increasing communication frequency during a slip rebuilds confidence rapidly."
+    },
+    {
+      "id": "s289-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the root-cause update: \"The third-party gateway patch ___ broken our authentication tokens overnight.\"",
+      "targetSentence": "The third-party gateway patch must have broken our authentication tokens overnight.",
+      "options": [
+        "must has",
+        "should had",
+        "must have",
+        "might has"
+      ],
+      "correctOption": "must have",
+      "explanation": "Use \"must have + past participle\" to explain a verified technical deduction."
+    },
+    {
+      "id": "s289-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the transparent accountability line: \"___ discovering the root cause late Tuesday, we reassigned two senior engineers immediately.\"",
+      "targetSentence": "In spite of discovering the root cause late Tuesday, we reassigned two senior engineers immediately.",
+      "options": [
+        "Unless",
+        "Although",
+        "Because",
+        "In spite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + -ing\" highlights fast corrective action despite difficult timing."
+    },
+    {
+      "id": "s289-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional grammar in a post-incident review.",
+      "flawedSentence": "Had we flagged the vendor delay on Monday, the client would adjusted their launch email.",
+      "targetSentence": "Had we flagged the vendor delay on Monday, the client would have adjusted their launch email.",
+      "options": [
+        "Had we flagged the vendor delay on Monday, the client would have adjusted their launch email.",
+        "Had we flagged the vendor delay on Monday, the client will have adjusted their launch email.",
+        "Had we flagging the vendor delay on Monday, the client would adjusted their launch email.",
+        "Had we flag the vendor delay on Monday, the client would have adjusted their launch email."
+      ],
+      "correctOption": "Had we flagged the vendor delay on Monday, the client would have adjusted their launch email.",
+      "explanation": "Inverted third conditionals require \"would have + past participle\"."
+    },
+    {
+      "id": "s289-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact transparency takeaway.",
+      "targetSentence": "Waiting until Friday could have eroded far more trust than an honest Tuesday call.",
+      "hint": "Listen for \"could have eroded\" and \"honest Tuesday call\".",
+      "explanation": "Bad news ages poorly—early honesty protects long-term client partnerships."
+    },
+    {
+      "id": "s289-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this proactive preference to a project lead calmly and clearly.",
+      "targetSentence": "I'd rather you shared a conservative revised ETA today than missed a rushed promise tomorrow.",
+      "phoneticTip": "Stress \"conservative revised ETA\" and \"rushed promise\" clearly.",
+      "explanation": "Under-promising and over-delivering restores trust after a setback."
+    },
+    {
+      "id": "s289-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling penting adalah menyampaikan akar masalah dan rencana mitigasi seawal mungkin.",
+      "prompt": "Translate into English: \"Yang paling penting adalah menyampaikan akar masalah dan rencana mitigasi seawal mungkin.\"",
+      "targetSentence": "What matters most is sharing the root cause and mitigation plan as early as possible.",
+      "options": [
+        "What matters most is hiding the root cause until after the deadline passes.",
+        "What matters most is sharing the root cause and mitigation plan as early as possible.",
+        "What matter most is share the root cause without any mitigation plan.",
+        "Our team prefers waiting until next month before sharing a revised ETA."
+      ],
+      "correctOption": "What matters most is sharing the root cause and mitigation plan as early as possible.",
+      "explanation": "Directly expresses the core principle of proactive client communication."
+    },
+    {
+      "id": "s289-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite moving the analytics connector to Thursday, our team will protect Monday's core launch.\"",
+      "targetSentence": "Meskipun memindahkan konektor analitik ke hari Kamis, tim kami akan menjaga peluncuran inti pada hari Senin.",
+      "options": [
+        "Seluruh peluncuran inti hari Senin terpaksa ditunda sampai bulan depan.",
+        "Konektor analitik sudah selesai lebih cepat dari jadwal semula.",
+        "Meskipun memindahkan konektor analitik ke hari Kamis, tim kami akan menjaga peluncuran inti pada hari Senin.",
+        "Kami tidak memiliki rencana kontingensi untuk melindungi jadwal klien."
+      ],
+      "correctOption": "Meskipun memindahkan konektor analitik ke hari Kamis, tim kami akan menjaga peluncuran inti pada hari Senin.",
+      "explanation": "Captures both the honest slip on one component and the protection of the core date."
+    },
+    {
+      "id": "s289-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each risk-communication term with its Indonesian meaning.",
+      "targetSentence": "Matched four client risk-communication terms.",
+      "pairs": [
+        {
+          "left": "root cause",
+          "right": "akar penyebab masalah"
+        },
+        {
+          "left": "mitigation",
+          "right": "langkah mitigasi risiko"
+        },
+        {
+          "left": "revised ETA",
+          "right": "estimasi waktu selesai terbaru"
+        },
+        {
+          "left": "transparency",
+          "right": "keterbukaan informasi"
+        }
+      ],
+      "explanation": "Essential terms for handling schedule slips professionally."
+    },
+    {
+      "id": "s289-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this proactive client delay call into logical order.",
+      "targetSentence": "PM: I wanted to flag a forty-eight-hour slippage on the SSO module early—a library conflict was the root cause. Client: Thanks for telling me today; how does that affect our Monday training? PM: Despite shifting SSO to Wednesday, our sandbox contingency keeps Monday's training fully on track.",
+      "dialogueLines": [
+        {
+          "speaker": "Client",
+          "text": "Thanks for telling me today; how does that affect our Monday training?"
+        },
+        {
+          "speaker": "PM",
+          "text": "Despite shifting SSO to Wednesday, our sandbox contingency keeps Monday's training fully on track."
+        },
+        {
+          "speaker": "PM",
+          "text": "I wanted to flag a forty-eight-hour slippage on the SSO module early—a library conflict was the root cause."
+        }
+      ],
+      "correctOrder": [
+        "PM: I wanted to flag a forty-eight-hour slippage on the SSO module early—a library conflict was the root cause.",
+        "Client: Thanks for telling me today; how does that affect our Monday training?",
+        "PM: Despite shifting SSO to Wednesday, our sandbox contingency keeps Monday's training fully on track."
+      ],
+      "explanation": "Flag slip and root cause early -> address client's downstream concern -> show active mitigation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s289-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 182,
+      "prompt": "[Review from Stage 182] Choose the right reporting verb: \"The lead engineer ___ us that the vendor patch could break nightly syncs.\"",
+      "targetSentence": "The lead engineer warned us that the vendor patch could break nightly syncs.",
+      "options": [
+        "said",
+        "explained",
+        "suggested",
+        "warned"
+      ],
+      "correctOption": "warned",
+      "explanation": "\"Warn\" takes a direct object pronoun (\"warned us that...\")."
+    },
+    {
+      "id": "s289-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 277,
+      "prompt": "[Review from Stage 277] Complete the calm recovery line: \"We might want to switch to our ___ plan so the rollout stays on schedule.\"",
+      "targetSentence": "We might want to switch to our fallback plan so the rollout stays on schedule.",
+      "options": [
+        "fallback",
+        "fell",
+        "falling",
+        "fallen"
+      ],
+      "correctOption": "fallback",
+      "explanation": "Reviews Stage 277 \"fallback\" for backup execution plans."
+    }
+  ],
+  "contentStatus": "authored"
+}

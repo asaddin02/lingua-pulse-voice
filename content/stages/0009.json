@@ -1,0 +1,308 @@
+{
+  "stageId": 9,
+  "stageNumber": 9,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Polite Requests & Magic Words",
+  "focusTag": "polite_requests",
+  "grammarFocus": "\"Please\", \"Excuse me\", \"Can I...\"",
+  "vocabTheme": "Apologies, thanks, polite attention",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Please\", \"Excuse me\", \"Can I...\"",
+    "grammarSummary": "Use \"Excuse me\" to get someone's attention politely, \"Can I / Could you... please?\" to make a request, and \"Sorry\" to apologize.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, can I borrow a pen, please?",
+      "Could you open the window, please? — Sure, no problem!",
+      "I'm sorry I bumped your chair."
+    ],
+    "indonesianNote": "Bedakan \"Excuse me\" (permisi—untuk menarik perhatian atau lewat) dengan \"Sorry\" (maaf—setelah melakukan kesalahan atau mengganggu).",
+    "vocab": [
+      {
+        "word": "excuse me",
+        "pos": "phrase",
+        "ipa": "/ɪkˈskjuːz miː/",
+        "meaningEn": "Polite phrase to get attention or pass by someone",
+        "glossId": "permisi",
+        "example": "Excuse me, is this seat taken?"
+      },
+      {
+        "word": "borrow",
+        "pos": "verb",
+        "ipa": "/ˈbɑːroʊ/",
+        "meaningEn": "To use something for a short time and return it",
+        "glossId": "meminjam",
+        "example": "Can I borrow your charger for ten minutes?"
+      },
+      {
+        "word": "apologize",
+        "pos": "verb",
+        "ipa": "/əˈpɑːlədʒaɪz/",
+        "meaningEn": "To say you are sorry for a mistake",
+        "glossId": "meminta maaf",
+        "example": "I want to apologize for arriving late."
+      },
+      {
+        "word": "you're welcome",
+        "pos": "phrase",
+        "ipa": "/jʊr ˈwɛlkəm/",
+        "meaningEn": "Polite response after someone thanks you",
+        "glossId": "sama-sama",
+        "example": "Thank you for holding the door! — You're welcome."
+      },
+      {
+        "word": "pardon",
+        "pos": "interjection",
+        "ipa": "/ˈpɑːrdən/",
+        "meaningEn": "Polite way to ask someone to repeat what they said",
+        "glossId": "maaf, bisa diulang",
+        "example": "Pardon me, could you say that again slowly?"
+      },
+      {
+        "word": "favor",
+        "pos": "noun",
+        "ipa": "/ˈfeɪvər/",
+        "meaningEn": "A kind helpful action you do for someone",
+        "glossId": "bantuan",
+        "example": "Could I ask you a quick favor?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s9-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the words into a polite request.",
+      "targetSentence": "Excuse me, can I sit here please?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "can",
+        "i",
+        "sit",
+        "here",
+        "please",
+        "am",
+        "sits"
+      ],
+      "hint": "Start with \"Excuse me\".",
+      "explanation": "After \"can\", always use the base verb \"sit\"."
+    },
+    {
+      "id": "s9-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite request to borrow an item.",
+      "targetSentence": "Could I borrow your blue pen, please?",
+      "wordTiles": [
+        "could",
+        "i",
+        "borrow",
+        "your",
+        "blue",
+        "pen",
+        "please",
+        "borrows",
+        "me"
+      ],
+      "hint": "\"Could I...\" is even softer than \"Can I...\".",
+      "explanation": "\"Could I + base verb + please?\" sounds very polite."
+    },
+    {
+      "id": "s9-ex03",
+      "type": "word_bank",
+      "prompt": "Build a warm response to \"Thank you\".",
+      "targetSentence": "You're welcome, happy to help anytime.",
+      "wordTiles": [
+        "you're",
+        "welcome",
+        "happy",
+        "to",
+        "help",
+        "anytime",
+        "your",
+        "sorry"
+      ],
+      "hint": "Use \"You're\", not \"Your\".",
+      "explanation": "\"You're welcome\" is the contraction of \"You are welcome\"."
+    },
+    {
+      "id": "s9-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete: \"___ me, where is the nearest elevator?\"",
+      "targetSentence": "Excuse me, where is the nearest elevator?",
+      "options": [
+        "Sorry",
+        "Excuse",
+        "Thanks",
+        "Welcome"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "Use \"Excuse me\" to politely get a stranger's attention."
+    },
+    {
+      "id": "s9-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete: \"Could you ___ the door, please?\"",
+      "targetSentence": "Could you hold the door, please?",
+      "options": [
+        "hold",
+        "holds",
+        "to hold",
+        "holding"
+      ],
+      "correctOption": "hold",
+      "explanation": "Modal verbs like \"could\" are followed by the bare base verb."
+    },
+    {
+      "id": "s9-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the grammatically correct polite request.",
+      "flawedSentence": "Can I to have a glass of water, please?",
+      "targetSentence": "Can I have a glass of water, please?",
+      "options": [
+        "Can me have a glass of water, please?",
+        "Can I having a glass of water, please?",
+        "Can I have a glass of water, please?",
+        "Can I has a glass of water, please?"
+      ],
+      "correctOption": "Can I have a glass of water, please?",
+      "explanation": "Never put \"to\" after \"can\"—say \"Can I have...\"."
+    },
+    {
+      "id": "s9-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the polite apology you hear.",
+      "targetSentence": "I'm really sorry I stepped on your shoe.",
+      "hint": "Listen for \"I'm really sorry\".",
+      "explanation": "Use \"sorry\" when apologizing for an accident."
+    },
+    {
+      "id": "s9-ex08",
+      "type": "speak_phrase",
+      "prompt": "Make this polite request with warm rising pitch.",
+      "targetSentence": "Excuse me, could you repeat that, please?",
+      "phoneticTip": "Lift your voice gently on \"please\" so the request sounds warm.",
+      "explanation": "Rising intonation on \"please\" softens requests."
+    },
+    {
+      "id": "s9-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, bolehkah saya meminjam pulpenmu?",
+      "prompt": "Translate into English: \"Permisi, bolehkah saya meminjam pulpenmu?\"",
+      "targetSentence": "Excuse me, can I borrow your pen?",
+      "options": [
+        "Sorry, you can buy my pen.",
+        "Thank you, where is your pen?",
+        "Goodbye, I have a blue pen.",
+        "Excuse me, can I borrow your pen?"
+      ],
+      "correctOption": "Excuse me, can I borrow your pen?",
+      "explanation": "\"Permisi\" = Excuse me; \"bolehkah saya meminjam\" = can I borrow."
+    },
+    {
+      "id": "s9-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Thank you so much! — You're welcome.\"",
+      "targetSentence": "Terima kasih banyak! — Sama-sama.",
+      "options": [
+        "Permisi! — Silakan duduk di sini.",
+        "Selamat pagi! — Sampai jumpa lagi.",
+        "Terima kasih banyak! — Sama-sama.",
+        "Maaf sekali! — Tidak apa-apa."
+      ],
+      "correctOption": "Terima kasih banyak! — Sama-sama.",
+      "explanation": "\"You're welcome\" translates to \"Sama-sama\"."
+    },
+    {
+      "id": "s9-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each polite word with its Indonesian meaning.",
+      "targetSentence": "Matched four polite request words.",
+      "pairs": [
+        {
+          "left": "excuse me",
+          "right": "permisi"
+        },
+        {
+          "left": "borrow",
+          "right": "meminjam"
+        },
+        {
+          "left": "you're welcome",
+          "right": "sama-sama"
+        },
+        {
+          "left": "favor",
+          "right": "bantuan"
+        }
+      ],
+      "explanation": "Everyday polite expressions."
+    },
+    {
+      "id": "s9-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this polite train seat exchange.",
+      "targetSentence": "A: Excuse me, is this seat free? B: Yes, please go ahead and sit down. A: Thank you very much!",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "Thank you very much!"
+        },
+        {
+          "speaker": "A",
+          "text": "Excuse me, is this seat free?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, please go ahead and sit down."
+        }
+      ],
+      "correctOrder": [
+        "A: Excuse me, is this seat free?",
+        "B: Yes, please go ahead and sit down.",
+        "A: Thank you very much!"
+      ],
+      "explanation": "Get attention -> grant permission -> express thanks."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s9-rev1",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Fix the agreement error.",
+      "flawedSentence": "How much is these two postcards?",
+      "targetSentence": "How much are these two postcards?",
+      "options": [
+        "How many is these two postcards?",
+        "How much be these two postcards?",
+        "How much is this two postcards?",
+        "How much are these two postcards?"
+      ],
+      "correctOption": "How much are these two postcards?",
+      "explanation": "Reviews plural price questions from Stage 7."
+    },
+    {
+      "id": "s9-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 1,
+      "prompt": "[Review from Stage 1] Complete: \"Hi, I ___ your new neighbor.\"",
+      "targetSentence": "Hi, I am your new neighbor.",
+      "options": [
+        "be",
+        "am",
+        "are",
+        "is"
+      ],
+      "correctOption": "am",
+      "explanation": "Reviews Stage 1 \"I am\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

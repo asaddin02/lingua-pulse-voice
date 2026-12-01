@@ -1,0 +1,321 @@
+{
+  "stageId": 342,
+  "stageNumber": 342,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Explaining a Strategic Pivot Clearly",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Reframing sunk costs into forward momentum",
+  "vocabTheme": "Inflection point, conviction, reallocation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Reframing sunk costs into forward momentum",
+    "grammarSummary": "Communicate a strategic pivot with clarity by using inverted past conditionals (\"Had we clung to...\") to frame sunk costs objectively and mandative subjunctive (\"It is imperative that we reallocate...\") to rally teams around the new inflection point.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Had we clung to legacy hardware sales, we would have missed this enterprise inflection point.",
+      "It is imperative that leadership reallocate capital toward recurring software revenue.",
+      "Not only does this pivot preserve core conviction, it also unlocks faster payback."
+    ],
+    "indonesianNote": "Saat menjelaskan perubahan arah bisnis (pivot), hindari nada defensif atas biaya masa lalu. Gunakan inversi \"Had we...\" untuk menunjukkan konsekuensi jika tidak berubah, lalu arahkan tim dengan \"It is imperative that...\" pada peluang baru.",
+    "vocab": [
+      {
+        "word": "inflection point",
+        "pos": "noun",
+        "ipa": "/ɪnˈflɛkʃən pɔɪnt/",
+        "meaningEn": "A decisive turning point that fundamentally alters a business trajectory",
+        "glossId": "titik balik strategis",
+        "example": "Generative AI adoption marks a structural inflection point for our industry."
+      },
+      {
+        "word": "reallocation",
+        "pos": "noun",
+        "ipa": "/ˌriːæləˈkeɪʃən/",
+        "meaningEn": "Shifting budget and talent from older bets to higher-return priorities",
+        "glossId": "realokasi sumber daya",
+        "example": "Disciplined reallocation freed twelve engineers for our flagship enterprise suite."
+      },
+      {
+        "word": "sunk cost",
+        "pos": "noun",
+        "ipa": "/sʌŋk kɔːst/",
+        "meaningEn": "Past expenditure that cannot be recovered and should not bias decisions",
+        "glossId": "biaya hangus masa lalu",
+        "example": "Treating legacy tooling as a sunk cost helped us pivot decisively."
+      },
+      {
+        "word": "sunset",
+        "pos": "verb",
+        "ipa": "/ˈsʌnsɛt/",
+        "meaningEn": "To phase out an older product or service deliberately",
+        "glossId": "menghentikan secara bertahap",
+        "example": "We will sunset the consumer app smoothly over six months."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "Deep, evidence-backed confidence in a strategic direction",
+        "glossId": "keyakinan strategis",
+        "example": "Strong customer pull gives us full conviction in this pivot."
+      },
+      {
+        "word": "momentum",
+        "pos": "noun",
+        "ipa": "/moʊˈmɛntəm/",
+        "meaningEn": "Sustained forward energy built through consecutive wins",
+        "glossId": "momentum pertumbuhan",
+        "example": "Early enterprise pilots created undeniable momentum across the team."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s342-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame why staying still was riskier than pivoting.",
+      "targetSentence": "Had we protected sunk costs, we would have missed this inflection point.",
+      "wordTiles": [
+        "had",
+        "we",
+        "protected",
+        "sunk",
+        "costs",
+        "we",
+        "would",
+        "have",
+        "missed",
+        "this",
+        "inflection",
+        "point",
+        "did",
+        "will"
+      ],
+      "hint": "Start with \"Had we protected\" to omit \"if\".",
+      "explanation": "Inverted third conditional contrasts past inaction with the current strategic opening."
+    },
+    {
+      "id": "s342-ex02",
+      "type": "word_bank",
+      "prompt": "Build a decisive directive explaining resource reallocation.",
+      "targetSentence": "It is imperative that every squad reallocate focus toward enterprise momentum.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "squad",
+        "reallocate",
+        "focus",
+        "toward",
+        "enterprise",
+        "momentum",
+        "reallocates",
+        "reallocated"
+      ],
+      "hint": "Use bare infinitive \"reallocate\" after \"imperative that\".",
+      "explanation": "Mandative subjunctive communicates clarity and urgency during organizational shifts."
+    },
+    {
+      "id": "s342-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to spotlight dual benefits of sunsetting a legacy line.",
+      "targetSentence": "Not only does this reallocation sharpen conviction, it also accelerates delivery.",
+      "wordTiles": [
+        "not",
+        "only",
+        "does",
+        "this",
+        "reallocation",
+        "sharpen",
+        "conviction",
+        "it",
+        "also",
+        "accelerates",
+        "delivery",
+        "do",
+        "sharpens"
+      ],
+      "hint": "Use \"Not only does\" + subject + base verb \"sharpen\".",
+      "explanation": "Negative inversion frames a tough sunset decision as a positive catalyst."
+    },
+    {
+      "id": "s342-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the town-hall pivot message: \"Provided that we ___ the legacy app responsibly, existing users will transition smoothly.\"",
+      "targetSentence": "Provided that we sunset the legacy app responsibly, existing users will transition smoothly.",
+      "options": [
+        "sunsetting",
+        "will sunset",
+        "sunset",
+        "sunsets"
+      ],
+      "correctOption": "sunset",
+      "explanation": "After \"Provided that\", use the present simple \"sunset\" to state the condition."
+    },
+    {
+      "id": "s342-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the executive reflection: \"Rarely ___ an organization reach an inflection point without shedding older habits.\"",
+      "targetSentence": "Rarely does an organization reach an inflection point without shedding older habits.",
+      "options": [
+        "do",
+        "does",
+        "is",
+        "has"
+      ],
+      "correctOption": "does",
+      "explanation": "Singular \"an organization\" pairs with \"does\" and bare infinitive \"reach\"."
+    },
+    {
+      "id": "s342-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the inverted conditional error.",
+      "flawedSentence": "Were we to kept funding low-margin tiers, our conviction would erode quickly.",
+      "targetSentence": "Were we to keep funding low-margin tiers, our conviction would erode quickly.",
+      "options": [
+        "Were we to keep funding low-margin tiers, our conviction would erode quickly.",
+        "Were we keeping funding low-margin tiers, our conviction will erode quickly.",
+        "Was we to keep funding low-margin tiers, our conviction would erode quickly.",
+        "Had we to keep funding low-margin tiers, our conviction would erode quickly."
+      ],
+      "correctOption": "Were we to keep funding low-margin tiers, our conviction would erode quickly.",
+      "explanation": "Inverted second conditional requires \"Were + subject + to + bare infinitive\" (\"to keep\")."
+    },
+    {
+      "id": "s342-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this leadership statement on sunk costs.",
+      "targetSentence": "It is essential that managers treat prior spend as a sunk cost.",
+      "hint": "Notice the bare infinitive \"treat\" after \"essential that\".",
+      "explanation": "Clear subjunctive framing keeps teams focused on future returns instead of past spend."
+    },
+    {
+      "id": "s342-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this pivot rationale aloud with calm conviction.",
+      "targetSentence": "Seldom do strategic pivots feel comfortable, yet this reallocation secures our future.",
+      "phoneticTip": "Stress \"Seldom\", \"reallocation\", and land firmly on \"future\".",
+      "explanation": "Acknowledging discomfort before naming the upside builds authentic employee trust."
+    },
+    {
+      "id": "s342-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kita mempertahankan biaya hangus itu, kita pasti kehilangan momentum titik balik ini.",
+      "prompt": "Translate into C1 English: \"Seandainya kita mempertahankan biaya hangus itu, kita pasti kehilangan momentum titik balik ini.\"",
+      "targetSentence": "Had we defended those sunk costs, we would have lost momentum at this inflection point.",
+      "options": [
+        "Not only did we keep sunk costs, we also delayed this inflection point.",
+        "Had we defend those sunk costs, we will lose momentum at this inflection point.",
+        "Provided that we keep sunk costs, our momentum will double immediately.",
+        "Had we defended those sunk costs, we would have lost momentum at this inflection point."
+      ],
+      "correctOption": "Had we defended those sunk costs, we would have lost momentum at this inflection point.",
+      "explanation": "\"Seandainya kita mempertahankan...\" maps naturally to inverted \"Had we defended...\"."
+    },
+    {
+      "id": "s342-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural executive Indonesian: \"It is imperative that we sunset underperforming features with full transparency.\"",
+      "targetSentence": "Sangat penting bagi kita untuk menghentikan fitur berkinerja rendah secara bertahap dengan transparansi penuh.",
+      "options": [
+        "Asalkan fitur lama dipertahankan, tim produk akan bekerja jauh lebih cepat.",
+        "Kita jarang membahas fitur berkinerja rendah secara terbuka bersama pelanggan.",
+        "Sangat penting bagi kita untuk menghentikan fitur berkinerja rendah secara bertahap dengan transparansi penuh.",
+        "Tidak perlu bagi kita untuk menghentikan fitur lama meskipun biayanya terus membengkak."
+      ],
+      "correctOption": "Sangat penting bagi kita untuk menghentikan fitur berkinerja rendah secara bertahap dengan transparansi penuh.",
+      "explanation": "\"Sunset\" translates cleanly as \"menghentikan secara bertahap\" in Indonesian business prose."
+    },
+    {
+      "id": "s342-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each strategic pivot term with its Indonesian equivalent.",
+      "targetSentence": "Matched four strategic pivot terms with Indonesian glosses.",
+      "pairs": [
+        {
+          "left": "inflection point",
+          "right": "titik balik strategis"
+        },
+        {
+          "left": "reallocation",
+          "right": "realokasi sumber daya"
+        },
+        {
+          "left": "sunk cost",
+          "right": "biaya hangus masa lalu"
+        },
+        {
+          "left": "sunset",
+          "right": "menghentikan secara bertahap"
+        }
+      ],
+      "explanation": "Core pivot vocabulary frames tough transitions with precision."
+    },
+    {
+      "id": "s342-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this town-hall pivot Q&A into logical order.",
+      "targetSentence": "Employee: Does sunsetting the consumer app mean our past engineering work was wasted? CEO: Not at all—had we not built that engine, we would never have reached this enterprise inflection point. Employee: That makes sense, and reallocating those learnings into enterprise gives the team clear momentum.",
+      "dialogueLines": [
+        {
+          "speaker": "Employee",
+          "text": "That makes sense, and reallocating those learnings into enterprise gives the team clear momentum."
+        },
+        {
+          "speaker": "Employee",
+          "text": "Does sunsetting the consumer app mean our past engineering work was wasted?"
+        },
+        {
+          "speaker": "CEO",
+          "text": "Not at all—had we not built that engine, we would never have reached this enterprise inflection point."
+        }
+      ],
+      "correctOrder": [
+        "Employee: Does sunsetting the consumer app mean our past engineering work was wasted?",
+        "CEO: Not at all—had we not built that engine, we would never have reached this enterprise inflection point.",
+        "Employee: That makes sense, and reallocating those learnings into enterprise gives the team clear momentum."
+      ],
+      "explanation": "Concern over sunk effort -> inverted reframing honoring past work -> renewed team alignment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s342-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 341,
+      "prompt": "[Review from Stage 341] Complete the financial highlight: \"Not only ___ gross margin expand substantially, burn rate also dropped.\"",
+      "targetSentence": "Not only did gross margin expand substantially, burn rate also dropped.",
+      "options": [
+        "did",
+        "is",
+        "was",
+        "has"
+      ],
+      "correctOption": "did",
+      "explanation": "Reviews Stage 341 negative inversion \"Not only did... expand\"."
+    },
+    {
+      "id": "s342-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the concise status update: \"We ___ completed the migration and will verify latency today.\"",
+      "targetSentence": "We have completed the migration and will verify latency today.",
+      "options": [
+        "having",
+        "had to",
+        "are",
+        "have"
+      ],
+      "correctOption": "have",
+      "explanation": "Reviews Stage 251 present perfect + next-step standup framing."
+    }
+  ],
+  "contentStatus": "authored"
+}

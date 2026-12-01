@@ -1,0 +1,318 @@
+{
+  "stageId": 462,
+  "stageNumber": 462,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Intellectual Property & Licensing Nuance",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Precise scope & carve-out clauses",
+  "vocabTheme": "Attribution, derivative, royalty, open-source",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Precise scope & carve-out clauses",
+    "grammarSummary": "When negotiating IP ownership and software licenses, pair concessive qualifiers (\"albeit\", \"notwithstanding\", \"be that as it may\") with tight carve-out phrasing so background IP never leaks into deliverables.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the broad license grant, pre-existing tooling remains exclusively ours.",
+      "The library is open-source, albeit subject to strict attribution rules.",
+      "Be that as it may, derivative models still trigger a tiered royalty."
+    ],
+    "indonesianNote": "Dalam negosiasi hak kekayaan intelektual (HKI), gunakan \"albeit\" (meskipun dengan syarat) dan \"notwithstanding\" untuk memisahkan aset bawaan (background IP) dari karya turunan (derivative works).",
+    "vocab": [
+      {
+        "word": "attribution",
+        "pos": "noun",
+        "ipa": "/ˌætrɪˈbjuːʃən/",
+        "meaningEn": "Formal credit acknowledging the original creator of a work",
+        "glossId": "pencantuman kredit pencipta",
+        "example": "Every redistributed module must preserve the original author's attribution notice."
+      },
+      {
+        "word": "derivative work",
+        "pos": "noun",
+        "ipa": "/dɪˈrɪvətɪv wɜːrk/",
+        "meaningEn": "A new creation adapted or built upon existing protected material",
+        "glossId": "karya turunan",
+        "example": "Fine-tuning the weights on proprietary data may still count as a derivative work."
+      },
+      {
+        "word": "royalty-free",
+        "pos": "adjective",
+        "ipa": "/ˈrɔɪəlti friː/",
+        "meaningEn": "Licensed for use without ongoing per-unit or usage payments",
+        "glossId": "bebas royalti",
+        "example": "The agreement grants a worldwide, royalty-free license solely for internal testing."
+      },
+      {
+        "word": "carve-out",
+        "pos": "noun",
+        "ipa": "/ˈkɑːrv aʊt/",
+        "meaningEn": "An explicit exception excluding specific assets from a broad clause",
+        "glossId": "klausul pengecualian khusus",
+        "example": "Our IP carve-out protects foundational frameworks developed prior to this engagement."
+      },
+      {
+        "word": "open-source",
+        "pos": "adjective",
+        "ipa": "/ˌoʊpən ˈsɔːrs/",
+        "meaningEn": "Released under a license allowing inspection, modification, and sharing",
+        "glossId": "sumber terbuka",
+        "example": "Commercializing an open-source kernel requires auditing every copyleft dependency."
+      },
+      {
+        "word": "sublicense",
+        "pos": "verb",
+        "ipa": "/ˌsʌbˈlaɪsəns/",
+        "meaningEn": "To grant usage rights to a third party under one's own license",
+        "glossId": "memberi sublisensi",
+        "example": "Enterprise customers may not sublicense the API keys to external agencies."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s462-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a clean IP carve-out.",
+      "targetSentence": "Notwithstanding the assignment clause, our background code stays ours.",
+      "wordTiles": [
+        "notwithstanding",
+        "the",
+        "assignment",
+        "clause",
+        "our",
+        "background",
+        "code",
+        "stays",
+        "ours",
+        "derivative",
+        "theirs"
+      ],
+      "hint": "Start with \"Notwithstanding\" to override the broad assignment.",
+      "explanation": "Carve-outs often open with \"Notwithstanding\" to protect pre-existing assets."
+    },
+    {
+      "id": "s462-ex02",
+      "type": "word_bank",
+      "prompt": "Build a precise qualification about an open-source license.",
+      "targetSentence": "The framework is open-source, albeit with strict attribution terms.",
+      "wordTiles": [
+        "the",
+        "framework",
+        "is",
+        "open",
+        "source",
+        "albeit",
+        "with",
+        "strict",
+        "attribution",
+        "terms",
+        "royalty",
+        "without"
+      ],
+      "hint": "Use \"albeit\" before the prepositional phrase \"with strict attribution terms\".",
+      "explanation": "\"Albeit\" attaches concisely to a phrase without needing a full subject and verb."
+    },
+    {
+      "id": "s462-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble this skeptical reaction to a sweeping licensing request.",
+      "targetSentence": "We are not entirely convinced that perpetual sublicensing makes sense.",
+      "wordTiles": [
+        "we",
+        "are",
+        "not",
+        "entirely",
+        "convinced",
+        "that",
+        "perpetual",
+        "sublicensing",
+        "makes",
+        "sense",
+        "hardly",
+        "revokes"
+      ],
+      "hint": "Use the diplomatic understatement \"not entirely convinced\".",
+      "explanation": "Litotes signals strong commercial pushback while keeping negotiations constructive."
+    },
+    {
+      "id": "s462-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the licensing concession: \"___, we cannot waive attribution requirements for commercial redistribution.\"",
+      "targetSentence": "Be that as it may, we cannot waive attribution requirements for commercial redistribution.",
+      "options": [
+        "Inasmuch as",
+        "Be that as it may",
+        "Whereby",
+        "Provided that"
+      ],
+      "correctOption": "Be that as it may",
+      "explanation": "\"Be that as it may\" concedes the previous point before drawing a firm legal boundary."
+    },
+    {
+      "id": "s462-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the understated qualifier: \"Embedding a copyleft library inside a closed binary is ___ a minor oversight.\"",
+      "targetSentence": "Embedding a copyleft library inside a closed binary is hardly a minor oversight.",
+      "options": [
+        "whereby",
+        "notwithstanding",
+        "albeit",
+        "hardly"
+      ],
+      "correctOption": "hardly",
+      "explanation": "\"Hardly\" creates sharp understatement meaning \"definitely not\"."
+    },
+    {
+      "id": "s462-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the concessive phrasing around derivative works.",
+      "flawedSentence": "Albeit it is royalty-free, the vendor still restricts derivative works.",
+      "targetSentence": "The dataset is royalty-free, albeit restricted to non-commercial derivative works.",
+      "options": [
+        "Albeit that it is royalty-free, derivative works are banned.",
+        "Albeit it is royalty-free, the vendor still restricts derivative works.",
+        "Notwithstanding it is royalty-free, derivative works stay restricted.",
+        "The dataset is royalty-free, albeit restricted to non-commercial derivative works."
+      ],
+      "correctOption": "The dataset is royalty-free, albeit restricted to non-commercial derivative works.",
+      "explanation": "\"Albeit\" introduces a phrase or participle (\"albeit restricted...\"), not a full finite clause."
+    },
+    {
+      "id": "s462-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact IP assessment.",
+      "targetSentence": "Suffice it to say, cutting corners on license audits rarely pans out.",
+      "hint": "Listen for \"Suffice it to say\", \"cutting corners\", and \"pans out\".",
+      "explanation": "Combines high-register summary with natural idiomatic phrasing."
+    },
+    {
+      "id": "s462-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this firm carve-out statement aloud with steady cadence.",
+      "targetSentence": "Try as they might to claim joint ownership, our core engine sits outside scope.",
+      "phoneticTip": "Emphasize \"joint ownership\" and pause briefly before \"our core engine\".",
+      "explanation": "\"Try as they might\" highlights that the counterparty's broad claim will not succeed."
+    },
+    {
+      "id": "s462-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun begitu, karya turunan tetap wajib mencantumkan kredit pencipta asli.",
+      "prompt": "Translate into natural C2 English: \"Meskipun begitu, karya turunan tetap wajib mencantumkan kredit pencipta asli.\"",
+      "targetSentence": "Be that as it may, derivative works must still carry original attribution.",
+      "options": [
+        "Because of that, derivative works no longer need original attribution.",
+        "Suffice it to say, original attribution removes all derivative works.",
+        "Be that as it may, derivative works must still carry original attribution.",
+        "Whereby derivative works exist, original attribution becomes optional."
+      ],
+      "correctOption": "Be that as it may, derivative works must still carry original attribution.",
+      "explanation": "\"Be that as it may\" renders \"Meskipun begitu\" in a crisp C2 legal register."
+    },
+    {
+      "id": "s462-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Our carve-out ensures that pre-existing libraries remain royalty-free for our internal teams.\"",
+      "targetSentence": "Klausul pengecualian khusus kami memastikan pustaka yang sudah ada tetap bebas royalti bagi tim internal kami.",
+      "options": [
+        "Klausul pengecualian khusus kami memastikan pustaka yang sudah ada tetap bebas royalti bagi tim internal kami.",
+        "Semua karya turunan dari pustaka lama otomatis menjadi milik pihak eksternal.",
+        "Klausul pengecualian khusus kami mewajibkan tim internal membayar royalti atas pustaka lama.",
+        "Tim internal kami tidak diizinkan memakai pustaka sumber terbuka tanpa membayar lisensi penuh."
+      ],
+      "correctOption": "Klausul pengecualian khusus kami memastikan pustaka yang sudah ada tetap bebas royalti bagi tim internal kami.",
+      "explanation": "\"Carve-out\" = klausul pengecualian khusus; \"royalty-free\" = bebas royalti."
+    },
+    {
+      "id": "s462-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each IP and licensing term with its Indonesian equivalent.",
+      "targetSentence": "Matched four intellectual property terms.",
+      "pairs": [
+        {
+          "left": "attribution",
+          "right": "pencantuman kredit pencipta"
+        },
+        {
+          "left": "derivative work",
+          "right": "karya turunan"
+        },
+        {
+          "left": "royalty-free",
+          "right": "bebas royalti"
+        },
+        {
+          "left": "carve-out",
+          "right": "klausul pengecualian khusus"
+        }
+      ],
+      "explanation": "Essential licensing terms for software and content agreements."
+    },
+    {
+      "id": "s462-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this licensing negotiation exchange into natural order.",
+      "targetSentence": "Client: Does the enterprise tier allow us to redistribute modified SDK builds? Counsel: It does, albeit solely to affiliates listed in Schedule C. Client: Fair enough—and notwithstanding any upgrades, our proprietary templates stay excluded, right?",
+      "dialogueLines": [
+        {
+          "speaker": "Client",
+          "text": "Fair enough—and notwithstanding any upgrades, our proprietary templates stay excluded, right?"
+        },
+        {
+          "speaker": "Counsel",
+          "text": "It does, albeit solely to affiliates listed in Schedule C."
+        },
+        {
+          "speaker": "Client",
+          "text": "Does the enterprise tier allow us to redistribute modified SDK builds?"
+        }
+      ],
+      "correctOrder": [
+        "Client: Does the enterprise tier allow us to redistribute modified SDK builds?",
+        "Counsel: It does, albeit solely to affiliates listed in Schedule C.",
+        "Client: Fair enough—and notwithstanding any upgrades, our proprietary templates stay excluded, right?"
+      ],
+      "explanation": "Scope question -> narrow \"albeit\" qualification -> \"notwithstanding\" carve-out confirmation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s462-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 461,
+      "prompt": "[Review from Stage 461] Complete the formal override: \"___ the narrow cure period, late payment interest accrues daily.\"",
+      "targetSentence": "Notwithstanding the narrow cure period, late payment interest accrues daily.",
+      "options": [
+        "Whereby",
+        "Notwithstanding",
+        "Albeit",
+        "Hardly"
+      ],
+      "correctOption": "Notwithstanding",
+      "explanation": "Reviews Stage 461 \"Notwithstanding + noun phrase\"."
+    },
+    {
+      "id": "s462-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 265,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Rina akan menuntaskan daftar pengecualian HKI sebelum Kamis siang.",
+      "prompt": "[Review from Stage 265] Translate into English: \"Rina akan menuntaskan daftar pengecualian HKI sebelum Kamis siang.\"",
+      "targetSentence": "Rina will finalize the IP carve-out list by Thursday noon.",
+      "options": [
+        "Rina will review the marketing slides after Friday evening.",
+        "Someone might eventually draft an IP list next month.",
+        "Rina will finalize the IP carve-out list by Thursday noon.",
+        "Rina finalized the IP list last Thursday morning."
+      ],
+      "correctOption": "Rina will finalize the IP carve-out list by Thursday noon.",
+      "explanation": "Reviews Stage 265 precise action-item ownership and deadlines."
+    }
+  ],
+  "contentStatus": "authored"
+}

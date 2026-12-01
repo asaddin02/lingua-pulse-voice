@@ -1,0 +1,322 @@
+{
+  "stageId": 274,
+  "stageNumber": 274,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Describing Metric Surges & Plateaus",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Verbs & prepositions of change (surge by, dip to)",
+  "vocabTheme": "Conversion, retention, churn, ARR",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Verbs & prepositions of change with workplace hedging",
+    "grammarSummary": "Pair precise trend verbs and prepositions (surge by, dip to, plateau at) with B2 deduction and emphasis structures to explain what drove metric movements.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Annual recurring revenue surged by eighteen percent after the enterprise tier launched.",
+      "Trial conversion dipped to twelve percent, which might have resulted from the longer signup form.",
+      "Despite plateauing in July, ninety-day retention climbed steadily throughout August."
+    ],
+    "indonesianNote": "Perhatikan perbedaan preposisi angka: gunakan \"by\" untuk besarnya perubahan (surged by 15%), dan \"to\" atau \"at\" untuk angka akhir yang dicapai (dipped to 4%, plateaued at 82%).",
+    "vocab": [
+      {
+        "word": "conversion",
+        "pos": "noun",
+        "ipa": "/kənˈvɜːrʒən/",
+        "meaningEn": "The percentage of visitors who complete a target action",
+        "glossId": "tingkat konversi",
+        "example": "Checkout conversion climbed by four points after we added local wallets."
+      },
+      {
+        "word": "retention",
+        "pos": "noun",
+        "ipa": "/rɪˈtɛnʃən/",
+        "meaningEn": "The share of customers who continue using a product",
+        "glossId": "retensi pelanggan",
+        "example": "Quarterly retention plateaued at eighty-six percent across mid-market accounts."
+      },
+      {
+        "word": "churn",
+        "pos": "noun",
+        "ipa": "/tʃɜːrn/",
+        "meaningEn": "The rate at which subscribers cancel their plans",
+        "glossId": "tingkat berhenti berlangganan",
+        "example": "Monthly churn dipped to two percent once proactive check-ins began."
+      },
+      {
+        "word": "plateau",
+        "pos": "verb",
+        "ipa": "/plæˈtoʊ/",
+        "meaningEn": "To level off and stay flat after a period of growth",
+        "glossId": "melandai stabil",
+        "example": "Weekly active users began to plateau after the initial launch campaign."
+      },
+      {
+        "word": "surge",
+        "pos": "verb",
+        "ipa": "/sɜːrdʒ/",
+        "meaningEn": "To rise sharply and suddenly within a short period",
+        "glossId": "melonjak tajam",
+        "example": "Enterprise signups surged by thirty percent following the conference."
+      },
+      {
+        "word": "ARR",
+        "pos": "noun",
+        "ipa": "/ˌeɪ ɑːr ˈɑːr/",
+        "meaningEn": "Annual recurring revenue earned from ongoing subscriptions",
+        "glossId": "pendapatan berulang tahunan",
+        "example": "Net new ARR crossed four million dollars ahead of the Q3 forecast."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s274-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain a possible cause for a dip in conversion.",
+      "targetSentence": "The extra billing step might have caused conversion to dip to eleven percent.",
+      "wordTiles": [
+        "the",
+        "extra",
+        "billing",
+        "step",
+        "might",
+        "have",
+        "caused",
+        "conversion",
+        "to",
+        "dip",
+        "to",
+        "eleven",
+        "percent",
+        "by",
+        "surged"
+      ],
+      "hint": "Use \"might have caused\" followed by \"dip to\".",
+      "explanation": "\"Dip to\" specifies the resulting level, while \"might have\" hedges the diagnosis."
+    },
+    {
+      "id": "s274-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that contrasts flat traffic with rising revenue.",
+      "targetSentence": "Despite plateauing in traffic, our annual recurring revenue surged by twenty percent.",
+      "wordTiles": [
+        "despite",
+        "plateauing",
+        "in",
+        "traffic",
+        "our",
+        "annual",
+        "recurring",
+        "revenue",
+        "surged",
+        "by",
+        "twenty",
+        "percent",
+        "at",
+        "although"
+      ],
+      "hint": "Start with \"Despite plateauing\" and pair \"surged\" with \"by\".",
+      "explanation": "Use \"surged by\" to express the magnitude of growth."
+    },
+    {
+      "id": "s274-ex03",
+      "type": "word_bank",
+      "prompt": "Put the strategic metric focus statement in order.",
+      "targetSentence": "What matters most is keeping monthly churn below three percent.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "keeping",
+        "monthly",
+        "churn",
+        "below",
+        "three",
+        "percent",
+        "above",
+        "did"
+      ],
+      "hint": "Open with \"What matters most is\".",
+      "explanation": "Cleft framing signals which KPI carries the highest executive priority."
+    },
+    {
+      "id": "s274-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the trend report: \"Free-to-paid conversion surged ___ fourteen percent after the pricing refresh.\"",
+      "targetSentence": "Free-to-paid conversion surged by fourteen percent after the pricing refresh.",
+      "options": [
+        "at",
+        "for",
+        "by",
+        "on"
+      ],
+      "correctOption": "by",
+      "explanation": "Use \"by\" after change verbs like \"surge\", \"rise\", or \"drop\" to state the amount of change."
+    },
+    {
+      "id": "s274-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the cautious next step: \"We ___ segment churn by plan tier before adjusting renewal discounts.\"",
+      "targetSentence": "We might want to segment churn by plan tier before adjusting renewal discounts.",
+      "options": [
+        "might want to",
+        "might wanting to",
+        "must wanting to",
+        "would want"
+      ],
+      "correctOption": "might want to",
+      "explanation": "\"We might want to + base verb\" offers a diplomatic, data-driven recommendation."
+    },
+    {
+      "id": "s274-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the deduction and preposition error.",
+      "flawedSentence": "The seasonal slowdown must has pulled retention down by eighty percent.",
+      "targetSentence": "The seasonal slowdown must have pulled retention down to eighty percent.",
+      "options": [
+        "The seasonal slowdown must have pull retention down by eighty percent.",
+        "The seasonal slowdown must has pulled retention down to eighty percent.",
+        "The seasonal slowdown must have pulled retention down to eighty percent.",
+        "The seasonal slowdown must had pulled retention down at eighty percent."
+      ],
+      "correctOption": "The seasonal slowdown must have pulled retention down to eighty percent.",
+      "explanation": "Use \"must have + past participle\" and \"down to\" for the resulting retention figure."
+    },
+    {
+      "id": "s274-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact analytics observation.",
+      "targetSentence": "Had we fixed the mobile bug earlier, retention would have stayed above ninety percent.",
+      "hint": "Listen for the inverted third conditional \"Had we fixed...\".",
+      "explanation": "Inverted conditionals concisely link a missed fix to a metric drop."
+    },
+    {
+      "id": "s274-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this metric summary aloud with steady executive emphasis.",
+      "targetSentence": "In spite of rising ad costs, net ARR climbed by twelve percent this quarter.",
+      "phoneticTip": "Stress \"rising\", \"ARR\", and \"twelve percent\" clearly.",
+      "explanation": "Pairing \"In spite of\" with a concrete growth figure frames performance positively."
+    },
+    {
+      "id": "s274-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun pendaftaran sempat melandai, retensi pelanggan justru meningkat tajam.",
+      "prompt": "Translate into English: \"Meskipun pendaftaran sempat melandai, retensi pelanggan justru meningkat tajam.\"",
+      "targetSentence": "Despite signups plateauing briefly, customer retention actually climbed sharply.",
+      "options": [
+        "Although signups plateauing briefly, customer retention fell behind.",
+        "Despite signups plateaued briefly, customer retention never changed.",
+        "Because signups surged rapidly, customer retention dropped completely.",
+        "Despite signups plateauing briefly, customer retention actually climbed sharply."
+      ],
+      "correctOption": "Despite signups plateauing briefly, customer retention actually climbed sharply.",
+      "explanation": "\"Meskipun pendaftaran sempat melandai\" translates naturally as \"Despite signups plateauing briefly\"."
+    },
+    {
+      "id": "s274-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Quarterly churn could have risen after the price update.\"",
+      "targetSentence": "Tingkat berhenti berlangganan per kuartal mungkin saja naik setelah pembaruan harga.",
+      "options": [
+        "Rasio klik iklan tetap datar sepanjang minggu pertama bulan ini.",
+        "Tingkat berhenti berlangganan per kuartal mungkin saja naik setelah pembaruan harga.",
+        "Tim pemasaran sudah membatalkan seluruh diskon langganan sejak Januari.",
+        "Pendapatan tahunan pasti turun drastis sebelum peluncuran aplikasi baru."
+      ],
+      "correctOption": "Tingkat berhenti berlangganan per kuartal mungkin saja naik setelah pembaruan harga.",
+      "explanation": "\"Could have risen\" expresses a plausible past possibility (\"mungkin saja naik\")."
+    },
+    {
+      "id": "s274-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each SaaS growth metric with its Indonesian meaning.",
+      "targetSentence": "Matched four core SaaS growth metrics.",
+      "pairs": [
+        {
+          "left": "conversion",
+          "right": "tingkat konversi"
+        },
+        {
+          "left": "retention",
+          "right": "retensi pelanggan"
+        },
+        {
+          "left": "churn",
+          "right": "tingkat berhenti berlangganan"
+        },
+        {
+          "left": "ARR",
+          "right": "pendapatan berulang tahunan"
+        }
+      ],
+      "explanation": "Essential B2 business vocabulary for revenue and growth reviews."
+    },
+    {
+      "id": "s274-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this weekly metrics review into logical order.",
+      "targetSentence": "Analyst: Trial signups surged by twenty-two percent right after the webinar. VP: That is encouraging—did paid conversion keep pace with the spike? Analyst: Not quite yet, so we might want to tighten our follow-up emails.",
+      "dialogueLines": [
+        {
+          "speaker": "VP",
+          "text": "That is encouraging—did paid conversion keep pace with the spike?"
+        },
+        {
+          "speaker": "Analyst",
+          "text": "Not quite yet, so we might want to tighten our follow-up emails."
+        },
+        {
+          "speaker": "Analyst",
+          "text": "Trial signups surged by twenty-two percent right after the webinar."
+        }
+      ],
+      "correctOrder": [
+        "Analyst: Trial signups surged by twenty-two percent right after the webinar.",
+        "VP: That is encouraging—did paid conversion keep pace with the spike?",
+        "Analyst: Not quite yet, so we might want to tighten our follow-up emails."
+      ],
+      "explanation": "Report the surge -> answer the follow-up question -> propose a measured next action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s274-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 174,
+      "prompt": "[Review from Stage 174] Complete the cause-and-effect sentence: \"___ the server migration, checkout load times fell by half.\"",
+      "targetSentence": "Because of the server migration, checkout load times fell by half.",
+      "options": [
+        "Although",
+        "Because of",
+        "Therefore",
+        "Because"
+      ],
+      "correctOption": "Because of",
+      "explanation": "\"Because of\" introduces a noun phrase (\"the server migration\")."
+    },
+    {
+      "id": "s274-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 272,
+      "prompt": "[Review from Stage 272] Complete the demo focus line: \"What ___ most is reducing dashboard latency for mobile teams.\"",
+      "targetSentence": "What matters most is reducing dashboard latency for mobile teams.",
+      "options": [
+        "matter",
+        "mattered",
+        "mattering",
+        "matters"
+      ],
+      "correctOption": "matters",
+      "explanation": "Reviews Stage 272 cleft emphasis \"What matters most is...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,318 @@
+{
+  "stageId": 211,
+  "stageNumber": 211,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Understanding Warranty & Return Terms",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Conditionals with \"unless\" & \"as long as\"",
+  "vocabTheme": "Coverage, wear and tear, proof",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Conditionals with \"unless\" & \"as long as\"",
+    "grammarSummary": "Use \"unless\" to mean \"if... not\" when stating exceptions, and \"as long as\" to state a strict condition that must stay true for a warranty or return policy to apply.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "The store would not accept a return unless you bring proof of purchase.",
+      "As long as the seal stays unbroken, you can exchange the headphones within fourteen days.",
+      "Could you tell me if battery wear falls under the two-year coverage?"
+    ],
+    "indonesianNote": "\"Unless\" berarti \"kecuali jika\" (menggantikan \"if ... not\"), sehingga jangan menambahkan \"not\" lagi di dalam klausa \"unless\". Sementara itu, \"as long as\" berarti \"selama / asalkan\" untuk menegaskan syarat utama garansi.",
+    "vocab": [
+      {
+        "word": "coverage",
+        "pos": "noun",
+        "ipa": "/ˈkʌvərɪdʒ/",
+        "meaningEn": "The range of defects or repairs protected by a warranty",
+        "glossId": "cakupan garansi",
+        "example": "Standard coverage includes motor faults but excludes cracked screens."
+      },
+      {
+        "word": "wear and tear",
+        "pos": "noun",
+        "ipa": "/ˌwɛər ənd ˈtɛər/",
+        "meaningEn": "Normal damage caused by regular everyday use over time",
+        "glossId": "keausan wajar",
+        "example": "Scratches on the outer case count as normal wear and tear."
+      },
+      {
+        "word": "proof",
+        "pos": "noun",
+        "ipa": "/pruːf/",
+        "meaningEn": "Evidence such as a receipt showing when you bought something",
+        "glossId": "bukti pembelian",
+        "example": "Keep a photo of the invoice as proof for future claims."
+      },
+      {
+        "word": "refund",
+        "pos": "noun",
+        "ipa": "/ˈriːfʌnd/",
+        "meaningEn": "Money returned to a buyer after canceling or returning an item",
+        "glossId": "pengembalian dana",
+        "example": "The retailer issued a full refund to her debit card."
+      },
+      {
+        "word": "defect",
+        "pos": "noun",
+        "ipa": "/ˈdiːfɛkt/",
+        "meaningEn": "A fault or flaw present from manufacturing",
+        "glossId": "cacat produksi",
+        "example": "Factory defects qualify for a free replacement within one year."
+      },
+      {
+        "word": "eligible",
+        "pos": "adjective",
+        "ipa": "/ˈɛlɪdʒəbəl/",
+        "meaningEn": "Meeting all required conditions to receive a benefit",
+        "glossId": "memenuhi syarat",
+        "example": "Opened software boxes are rarely eligible for store returns."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s211-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a return exception using \"unless\".",
+      "targetSentence": "The shop would refuse a refund unless you show proof.",
+      "wordTiles": [
+        "the",
+        "shop",
+        "would",
+        "refuse",
+        "a",
+        "refund",
+        "unless",
+        "you",
+        "show",
+        "proof",
+        "showing",
+        "don't"
+      ],
+      "hint": "Remember that \"unless\" already carries a negative meaning.",
+      "explanation": "\"Unless you show proof\" means \"if you do not show proof\"."
+    },
+    {
+      "id": "s211-ex02",
+      "type": "word_bank",
+      "prompt": "Build a warranty sentence using \"as long as\".",
+      "targetSentence": "Coverage would remain valid as long as you register online.",
+      "wordTiles": [
+        "coverage",
+        "would",
+        "remain",
+        "valid",
+        "as",
+        "long",
+        "as",
+        "you",
+        "register",
+        "online",
+        "registered",
+        "unless"
+      ],
+      "hint": "Place \"as long as\" before the required condition.",
+      "explanation": "\"As long as\" introduces a condition that keeps the warranty active."
+    },
+    {
+      "id": "s211-ex03",
+      "type": "word_bank",
+      "prompt": "Put the tiles in order to ask about return eligibility.",
+      "targetSentence": "Could you tell me if opened earbuds are eligible for exchange?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "if",
+        "opened",
+        "earbuds",
+        "are",
+        "eligible",
+        "for",
+        "exchange",
+        "were",
+        "unless"
+      ],
+      "hint": "Use \"if\" after \"Could you tell me\" for a yes/no indirect question.",
+      "explanation": "Indirect yes/no questions use \"if\" or \"whether\" plus normal subject-verb order."
+    },
+    {
+      "id": "s211-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the policy: \"They would repair the blender for free ___ the fault is a factory defect.\"",
+      "targetSentence": "They would repair the blender for free as long as the fault is a factory defect.",
+      "options": [
+        "as long as",
+        "although",
+        "unless",
+        "despite"
+      ],
+      "correctOption": "as long as",
+      "explanation": "\"As long as\" sets the required condition for a free repair."
+    },
+    {
+      "id": "s211-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the connector that fits: \"Normal wear and tear is excluded ___ you buy extended coverage.\"",
+      "targetSentence": "Normal wear and tear is excluded unless you buy extended coverage.",
+      "options": [
+        "because",
+        "while",
+        "unless",
+        "as long as"
+      ],
+      "correctOption": "unless",
+      "explanation": "\"Unless\" introduces the single exception to the exclusion rule."
+    },
+    {
+      "id": "s211-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the double negative with \"unless\".",
+      "flawedSentence": "You would not get a replacement unless you do not keep the box.",
+      "targetSentence": "You would not get a replacement unless you keep the box.",
+      "options": [
+        "You would not get a replacement unless you do not keep the box.",
+        "You would not get a replacement unless you keeping the box.",
+        "You would not get a replacement unless not keep the box.",
+        "You would not get a replacement unless you keep the box."
+      ],
+      "correctOption": "You would not get a replacement unless you keep the box.",
+      "explanation": "Use an affirmative verb after \"unless\" because \"unless\" already means \"if not\"."
+    },
+    {
+      "id": "s211-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the store clerk's warranty explanation.",
+      "targetSentence": "If the defect appears within thirty days, we would swap the unit immediately.",
+      "hint": "Listen for \"defect\", \"thirty days\", and \"swap\".",
+      "explanation": "Clear conditional explanation of an early-defect replacement window."
+    },
+    {
+      "id": "s211-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask this policy question aloud with polite, natural rhythm.",
+      "targetSentence": "Could you tell me whether water damage voids the standard coverage?",
+      "phoneticTip": "Stress \"water damage\" and \"voids\" so the key terms stand out.",
+      "explanation": "Indirect questions sound courteous when checking warranty exclusions."
+    },
+    {
+      "id": "s211-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Selama Anda menyimpan bukti pembelian, garansi akan menanggung cacat produksi.",
+      "prompt": "Translate into English: \"Selama Anda menyimpan bukti pembelian, garansi akan menanggung cacat produksi.\"",
+      "targetSentence": "As long as you keep proof of purchase, the warranty would cover manufacturing defects.",
+      "options": [
+        "Unless you keep proof of purchase, the warranty covers normal wear and tear.",
+        "As long as you keep proof of purchase, the warranty would cover manufacturing defects.",
+        "Although you lost the receipt, the store will refund every scratch.",
+        "Whenever you buy a new case, the warranty expires tomorrow."
+      ],
+      "correctOption": "As long as you keep proof of purchase, the warranty would cover manufacturing defects.",
+      "explanation": "\"Selama Anda menyimpan\" translates naturally as \"As long as you keep\"."
+    },
+    {
+      "id": "s211-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The service center will not accept the watch unless the serial number matches.\"",
+      "targetSentence": "Pusat servis tidak akan menerima jam tangan itu kecuali jika nomor serinya cocok.",
+      "options": [
+        "Pusat servis tidak akan menerima jam tangan itu kecuali jika nomor serinya cocok.",
+        "Jam tangan ini rusak karena keausan wajar setelah lima tahun.",
+        "Selama nomor serinya hilang, Anda tetap berhak mendapat pengembalian dana.",
+        "Pusat servis selalu mengganti baterai jam tangan secara gratis."
+      ],
+      "correctOption": "Pusat servis tidak akan menerima jam tangan itu kecuali jika nomor serinya cocok.",
+      "explanation": "\"Unless\" diterjemahkan secara tepat menjadi \"kecuali jika\"."
+    },
+    {
+      "id": "s211-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each warranty term with its Indonesian meaning.",
+      "targetSentence": "Matched four warranty and return terms.",
+      "pairs": [
+        {
+          "left": "coverage",
+          "right": "cakupan garansi"
+        },
+        {
+          "left": "wear and tear",
+          "right": "keausan wajar"
+        },
+        {
+          "left": "defect",
+          "right": "cacat produksi"
+        },
+        {
+          "left": "eligible",
+          "right": "memenuhi syarat"
+        }
+      ],
+      "explanation": "Essential terms found on store receipts and warranty cards."
+    },
+    {
+      "id": "s211-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this customer service return desk conversation.",
+      "targetSentence": "Buyer: Could you tell me if this kettle is eligible for a refund? Clerk: Yes, as long as you still have the receipt and original box. Buyer: Great, I brought both proof of purchase and the box today.",
+      "dialogueLines": [
+        {
+          "speaker": "Buyer",
+          "text": "Great, I brought both proof of purchase and the box today."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, as long as you still have the receipt and original box."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "Could you tell me if this kettle is eligible for a refund?"
+        }
+      ],
+      "correctOrder": [
+        "Buyer: Could you tell me if this kettle is eligible for a refund?",
+        "Clerk: Yes, as long as you still have the receipt and original box.",
+        "Buyer: Great, I brought both proof of purchase and the box today."
+      ],
+      "explanation": "Ask about eligibility, hear the \"as long as\" condition, then confirm you meet it."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s211-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 209,
+      "prompt": "[Review from Stage 209] Complete the diagnostic step: \"If you ___ the app, the sync error usually disappears.\"",
+      "targetSentence": "If you restart the app, the sync error usually disappears.",
+      "options": [
+        "restarting",
+        "restarted",
+        "restart",
+        "will restart"
+      ],
+      "correctOption": "restart",
+      "explanation": "Reviews Stage 209 zero conditional structure for tech troubleshooting."
+    },
+    {
+      "id": "s211-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 135,
+      "prompt": "[Review from Stage 135] Complete the shipping request: \"Could you ___ a tracking number for this return parcel?\"",
+      "targetSentence": "Could you provide a tracking number for this return parcel?",
+      "options": [
+        "provide",
+        "provided",
+        "provides",
+        "providing"
+      ],
+      "correctOption": "provide",
+      "explanation": "Reviews Stage 135 polite requests with \"Could you + base verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

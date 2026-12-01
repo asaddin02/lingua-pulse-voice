@@ -1,0 +1,199 @@
+{
+  "stageId": 55,
+  "stageNumber": 55,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Planning a Rainy Day Hangout",
+  "focusTag": "weather_seasons",
+  "grammarFocus": "\"Let's...\" & basic suggestions",
+  "vocabTheme": "Museum, movie, cafe, umbrella",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "\"Let's...\" & basic suggestions",
+    "grammarSummary": "When sudden rain changes your outdoor plans, make friendly indoor suggestions using \"Let's + base verb\" (for example, \"Let's visit the museum\" or \"Let's watch a movie\").",
+    "grammarFormula": "It is + weather adj / It's raining | Let's + base verb | in spring/summer/autumn/winter",
+    "grammarExamples": [
+      "It's raining hard, so let's visit the art museum instead.",
+      "Let's grab hot tea at the corner cafe.",
+      "Let's share my big umbrella to reach the cinema."
+    ],
+    "indonesianNote": "Gunakan \"Let's + kata kerja dasar\" (artinya \"Ayo...\") untuk mengajak teman melakukan aktivitas bersama. Hindari menambahkan \"to\" setelah \"Let's\" (cukup \"Let's go\", bukan \"Let's to go\").",
+    "vocab": [
+      {
+        "word": "museum",
+        "pos": "noun",
+        "ipa": "/mjuːˈziːəm/",
+        "meaningEn": "A building displaying art, history, or science",
+        "glossId": "gedung museum",
+        "example": "Let's explore the city museum while it rains."
+      },
+      {
+        "word": "movie",
+        "pos": "noun",
+        "ipa": "/ˈmuːvi/",
+        "meaningEn": "A film shown in a cinema or on screen",
+        "glossId": "film",
+        "example": "Let's watch a funny movie this afternoon."
+      },
+      {
+        "word": "cafe",
+        "pos": "noun",
+        "ipa": "/kæˈfeɪ/",
+        "meaningEn": "A cozy shop serving coffee, tea, and snacks",
+        "glossId": "kafe",
+        "example": "Let's sit inside the warm cafe near the square."
+      },
+      {
+        "word": "umbrella",
+        "pos": "noun",
+        "ipa": "/ʌmˈbrɛlə/",
+        "meaningEn": "A folding cover that keeps rain off you",
+        "glossId": "payung",
+        "example": "Bring an umbrella because the sky is dark."
+      },
+      {
+        "word": "indoor",
+        "pos": "adjective",
+        "ipa": "/ˈɪndɔːr/",
+        "meaningEn": "Happening inside a building rather than outside",
+        "glossId": "dalam ruangan",
+        "example": "Let's pick an indoor activity for this rainy Saturday."
+      },
+      {
+        "word": "board game",
+        "pos": "noun",
+        "ipa": "/bɔːrd ɡeɪm/",
+        "meaningEn": "A tabletop game played with pieces or cards",
+        "glossId": "permainan papan",
+        "example": "Let's play a board game while we wait."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s55-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You and your friend planned a picnic in the park, but heavy rain starts right as you meet at the bus stop.",
+      "npcLine": "Oh no, it's pouring! We can't have a picnic in this rain.",
+      "prompt": "Suggest going to the nearby museum instead.",
+      "targetSentence": "It's raining hard, so let's visit the art museum instead.",
+      "options": [
+        "It's raining hard, so let's still have our picnic in the park.",
+        "It's raining hard, so let's visiting the art museum instead.",
+        "It's raining hard, so let's visit the art museum instead.",
+        "It's raining hard, so let's to visit the art museum instead."
+      ],
+      "correctOption": "It's raining hard, so let's visit the art museum instead.",
+      "explanation": "Use \"Let's\" + base verb (\"visit\") without \"to\" or \"-ing\"."
+    },
+    {
+      "id": "s55-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend realizes they left their umbrella at home while rain splashes on the sidewalk.",
+      "npcLine": "Wait, I forgot my umbrella! How will we walk two blocks?",
+      "prompt": "Offer to share your umbrella so you both stay dry.",
+      "targetSentence": "No worries—let's share my big umbrella to the corner.",
+      "options": [
+        "No worries—let's to share my big umbrella to the corner.",
+        "No worries—let's share my big umbrella to the corner.",
+        "No worries—let's sharing my big umbrella to the corner.",
+        "Sorry, I only have one umbrella, so walk quickly behind me."
+      ],
+      "correctOption": "No worries—let's share my big umbrella to the corner.",
+      "explanation": "\"Let's share\" is a warm, natural suggestion."
+    },
+    {
+      "id": "s55-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "After walking through the museum for an hour, you both feel hungry and a little chilly.",
+      "npcLine": "That exhibit was cool, and now I'm freezing. What should we do next?",
+      "prompt": "Suggest warming up with hot drinks at a cozy cafe.",
+      "targetSentence": "It's chilly today, so let's get warm drinks at that cafe.",
+      "options": [
+        "It's chilly today, so let's get warm drinks at that cafe.",
+        "It's chilly today, so let's stay outside and walk around the park.",
+        "It's chilly today, so let's to get warm drinks at that cafe.",
+        "It's chilly today, so let's getting warm drinks at that cafe."
+      ],
+      "correctOption": "It's chilly today, so let's get warm drinks at that cafe.",
+      "explanation": "Connects the weather (\"It's chilly\") with \"let's get\"."
+    },
+    {
+      "id": "s55-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You sit by the cafe window sipping tea. It is still raining outside at four o'clock.",
+      "npcLine": "The rain still hasn't stopped. Do you want to do one more indoor thing?",
+      "prompt": "Suggest watching an early evening movie at the cinema.",
+      "targetSentence": "Yes! Let's watch a comedy movie at the theater next door.",
+      "options": [
+        "Yes! Let's to watch a comedy movie at the theater next door.",
+        "No thanks, let's just go home before the rain stops.",
+        "Yes! Let's watching a comedy movie at the theater next door.",
+        "Yes! Let's watch a comedy movie at the theater next door."
+      ],
+      "correctOption": "Yes! Let's watch a comedy movie at the theater next door.",
+      "explanation": "\"Let's watch\" + noun is the standard way to suggest a movie."
+    },
+    {
+      "id": "s55-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The movie tickets start in forty minutes, so you have some spare time at the cafe table.",
+      "npcLine": "We have forty minutes before the movie starts. Look, they have games on that shelf!",
+      "prompt": "Suggest playing a quick board game while waiting.",
+      "targetSentence": "Let's play a quick board game while we wait for the show.",
+      "options": [
+        "Let's playing a quick board game while we wait for the show.",
+        "Let's to play a quick board game while we wait for the show.",
+        "Let's play a quick board game while we wait for the show.",
+        "Let's plays a quick board game while we wait for the show."
+      ],
+      "correctOption": "Let's play a quick board game while we wait for the show.",
+      "explanation": "\"Let's play\" + base form keeps the suggestion crisp and natural."
+    },
+    {
+      "id": "s55-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your cheerful closing suggestion aloud as you head to the cinema.",
+      "targetSentence": "Let's grab our umbrellas and buy warm popcorn before the movie!",
+      "phoneticTip": "Stress \"umbrellas\", \"warm popcorn\", and \"movie\".",
+      "explanation": "Practices a smooth, friendly \"Let's...\" sentence aloud."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s55-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 54,
+      "prompt": "[Review from Stage 54] Complete: \"___ windy and cloudy outside right now.\"",
+      "targetSentence": "It's windy and cloudy outside right now.",
+      "options": [
+        "It's",
+        "We're",
+        "Is",
+        "There's"
+      ],
+      "correctOption": "It's",
+      "explanation": "Reviews Stage 54 \"It's\" + weather adjectives."
+    },
+    {
+      "id": "s55-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 53,
+      "prompt": "[Review from Stage 53] Choose the grammatically correct ability sentence.",
+      "flawedSentence": "She can to play guitar very well.",
+      "targetSentence": "She can play guitar very well.",
+      "options": [
+        "She can plays guitar very well.",
+        "She can play guitar very well.",
+        "She can playing guitar very well.",
+        "She is can play guitar very well."
+      ],
+      "correctOption": "She can play guitar very well.",
+      "explanation": "Reviews Stage 53 modal \"can\" + base verb without \"to\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

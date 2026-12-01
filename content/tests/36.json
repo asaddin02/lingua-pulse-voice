@@ -1,0 +1,518 @@
+{
+  "testId": 36,
+  "code": "PROSODY-C2",
+  "title": "Intonation & Prosody Practice Check",
+  "category": "PTE, DET & Global Practice",
+  "scoringScale": "Practice Index 0-100 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t36-list-1",
+      "section": "listening",
+      "partLabel": "Contrastive Stress 1",
+      "prompt": "What does the speaker's tonic stress on 'SAID' imply?",
+      "scriptOrPassage": "Speaker: Look, I know he SAID he'd sign off on the restructuring before Friday—I'm just waiting to see the ink dry.",
+      "options": [
+        "She wants someone else to review the restructuring first.",
+        "She doubts his verbal promise will turn into actual written approval.",
+        "She is correcting the day of the week from Thursday to Friday.",
+        "She is clarifying that he spoke rather than emailed."
+      ],
+      "correctOption": "She doubts his verbal promise will turn into actual written approval.",
+      "explanation": "Placing heavy contrastive stress on 'SAID' contrasts verbal assurances with actual follow-through."
+    },
+    {
+      "id": "t36-list-2",
+      "section": "listening",
+      "partLabel": "Contrastive Stress 2",
+      "prompt": "Based on the stress placement, what is the speaker correcting?",
+      "scriptOrPassage": "Colleague: So you're recommending we cut the Berlin research budget?\nSpeaker: No—I recommended we pause the BERLIN expansion, not the research budget.",
+      "options": [
+        "Which city's expansion is being paused, as well as distinguishing expansion from research",
+        "Whether the pause starts this quarter or next year",
+        "Whether they should cut or double the budget",
+        "Who originally authored the recommendation"
+      ],
+      "correctOption": "Which city's expansion is being paused, as well as distinguishing expansion from research",
+      "explanation": "Contrastive nuclear stress on 'BERLIN' narrows the scope to a specific regional expansion rather than the overall research budget."
+    },
+    {
+      "id": "t36-list-3",
+      "section": "listening",
+      "partLabel": "Fall-Rise Reservation Intonation 3",
+      "prompt": "When a British executive says 'It's an INTERESTING proposal' with a prolonged fall-rise contour on 'interesting', what is she signaling?",
+      "scriptOrPassage": "Presenter: What did you think of our plan to double prices overnight?\nExecutive: Well... it's certainly an ↘↗INteresting proposal. Have we modeled churn?",
+      "options": [
+        "Confusion about what the presenter just said",
+        "Confirmation that churn has already been modeled",
+        "Polite skepticism and an unstated reservation",
+        "Unconditional enthusiasm for the price increase"
+      ],
+      "correctOption": "Polite skepticism and an unstated reservation",
+      "explanation": "A fall-rise tone on a positive evaluative adjective ('interesting', 'ambitious', 'bold') is a classic C2 prosodic marker of diplomatic doubt."
+    },
+    {
+      "id": "t36-list-4",
+      "section": "listening",
+      "partLabel": "Dry Irony & Pitch Compression 4",
+      "prompt": "What does the speaker's flat, deadpan delivery convey?",
+      "scriptOrPassage": "Analyst (flat, compressed pitch, slow cadence): Another mandatory three-hour alignment meeting with no agenda. Truly the highlight of my quarter.",
+      "options": [
+        "Dry, weary sarcasm regarding an unproductive meeting",
+        "Genuine excitement about cross-team alignment",
+        "Urgent panic about missing the meeting start time",
+        "Gratitude toward the meeting organizer"
+      ],
+      "correctOption": "Dry, weary sarcasm regarding an unproductive meeting",
+      "explanation": "Compressed pitch range and deliberately slowed tempo paired with hyperbole ('highlight of my quarter') signal dry irony."
+    },
+    {
+      "id": "t36-list-5",
+      "section": "listening",
+      "partLabel": "Tag Question Intonation 5",
+      "prompt": "The panel moderator ends with a FALLING pitch on 'didn't they?'. What pragmatic function does this intonation perform?",
+      "scriptOrPassage": "Moderator (falling tone on tag): The central bank warned about housing leverage two years ago, ↘didn't they?",
+      "options": [
+        "Politely inviting the guest to change the subject",
+        "Asking a genuine open question because she forgot the date",
+        "Expressing surprise that the central bank existed",
+        "Asserting an established fact and pressing the guest to concede it"
+      ],
+      "correctOption": "Asserting an established fact and pressing the guest to concede it",
+      "explanation": "A falling tag question ('↘didn't they?') does not seek information; it demands confirmation of a point the speaker treats as indisputable."
+    },
+    {
+      "id": "t36-list-6",
+      "section": "listening",
+      "partLabel": "Diplomatic Hedging 6",
+      "prompt": "Why does the negotiator insert the prosodic pause and softener 'I wonder if...'?",
+      "scriptOrPassage": "Negotiator: Your timeline is ambitious—[brief pause, softer volume]—I wonder if we might build in a two-week buffer for customs clearance so neither side gets burned.",
+      "options": [
+        "Because she lost her train of thought mid-sentence",
+        "To signal that she is willing to accept the original timeline unchanged",
+        "To soften a direct pushback and preserve collaborative rapport while securing a concrete concession",
+        "Because she is uncertain whether customs clearance exists"
+      ],
+      "correctOption": "To soften a direct pushback and preserve collaborative rapport while securing a concrete concession",
+      "explanation": "Dropping volume slightly and using 'I wonder if we might...' frames a firm counterproposal as shared risk management."
+    },
+    {
+      "id": "t36-list-7",
+      "section": "listening",
+      "partLabel": "Register Shift 7",
+      "prompt": "Why does the keynote speaker abruptly shift from formal academic register to plain vernacular?",
+      "scriptOrPassage": "Speaker: Longitudinal macroeconomic models indicate persistent structural friction in cross-border settlement. [Pause, drops pitch, conversational tone] In plain English: small exporters wait ten days for their own money.",
+      "options": [
+        "To mock economists in the audience.",
+        "To create rhetorical punch and make an abstract problem immediately visceral for the audience.",
+        "To fill extra time before the Q&A session.",
+        "She forgot the technical terminology midway through the talk."
+      ],
+      "correctOption": "To create rhetorical punch and make an abstract problem immediately visceral for the audience.",
+      "explanation": "Strategic register shifting—paired with a beat of silence and lower conversational pitch—anchors abstract authority in relatable human impact."
+    },
+    {
+      "id": "t36-list-8",
+      "section": "listening",
+      "partLabel": "Contrastive Stress 8",
+      "prompt": "What is implied by stressing 'WE' rather than 'NEED' in this boardroom exchange?",
+      "scriptOrPassage": "Director: We don't need to convince the regulators—WE need to convince the underwriters.",
+      "options": [
+        "The speaker wants to delay contacting both groups.",
+        "Regulators have already rejected the application.",
+        "No one in the industry needs to speak to underwriters.",
+        "The speaker is emphasizing that the team itself (as opposed to another group) bears responsibility, or contrasting two target audiences depending on the second stress on 'underwriters'."
+      ],
+      "correctOption": "The speaker is emphasizing that the team itself (as opposed to another group) bears responsibility, or contrasting two target audiences depending on the second stress on 'underwriters'.",
+      "explanation": "Dual contrastive focus highlights both agency ('WE') and the true priority stakeholder ('underwriters')."
+    },
+    {
+      "id": "t36-list-9",
+      "section": "listening",
+      "partLabel": "Parenthetical Pitch Drop 9",
+      "prompt": "How does a skilled speaker prosodically mark an aside so listeners don't lose the main clause?",
+      "scriptOrPassage": "Speaker: The merger—and let's be candid, few analysts gave it even odds last spring—has already delivered twelve percent in procurement savings.",
+      "options": [
+        "By stopping completely for five seconds after every word",
+        "By raising pitch steadily until the end of the sentence",
+        "By lowering pitch and slightly quickening tempo during the aside, then returning to the baseline pitch for 'has already delivered'",
+        "By shouting the aside louder than the main sentence"
+      ],
+      "correctOption": "By lowering pitch and slightly quickening tempo during the aside, then returning to the baseline pitch for 'has already delivered'",
+      "explanation": "Prosodic parenthesis uses a lower pitch register and slightly brisker pace to tuck commentary neatly inside a complex sentence."
+    },
+    {
+      "id": "t36-list-10",
+      "section": "listening",
+      "partLabel": "Rhetorical Escalation & Tricolon 10",
+      "prompt": "How does intonation typically shape a classic three-part list (tricolon) in persuasive speaking?",
+      "scriptOrPassage": "Speaker: We built it to be faster, we built it to be safer, and we built it to outlast every legacy standard on the market.",
+      "options": [
+        "Falling pitch on the first two items and rising pitch on the final item",
+        "Sustained non-final rising/level pitch on the first two clauses, followed by a decisive downward cadence on the third",
+        "Monotone pitch across all three clauses with no pauses",
+        "Whispering the final clause so it sounds tentative"
+      ],
+      "correctOption": "Sustained non-final rising/level pitch on the first two clauses, followed by a decisive downward cadence on the third",
+      "explanation": "Non-final pitch on items 1 and 2 builds momentum, while a decisive fall on item 3 signals authority and closure."
+    },
+    {
+      "id": "t36-list-11",
+      "section": "listening",
+      "partLabel": "Understated Rebuke 11",
+      "prompt": "What is the committee chair actually conveying with her measured understatement?",
+      "scriptOrPassage": "Chair (calm, even tempo): I think it's fair to say the vendor's disclosure timeline left rather a lot to be desired.",
+      "options": [
+        "The vendor's disclosure timeline was seriously inadequate and unacceptable.",
+        "She has not yet reviewed the vendor's disclosure timeline.",
+        "The vendor's disclosure timeline was acceptable with minor tweaks.",
+        "She hopes the vendor will submit more proposals next year."
+      ],
+      "correctOption": "The vendor's disclosure timeline was seriously inadequate and unacceptable.",
+      "explanation": "'Left rather a lot to be desired' delivered in an even, unhurried tone is formal litotes/understatement expressing sharp dissatisfaction."
+    },
+    {
+      "id": "t36-list-12",
+      "section": "listening",
+      "partLabel": "Live Interview Pivot 12",
+      "prompt": "How does the spokesperson neutralize a hostile premise without sounding evasive?",
+      "scriptOrPassage": "Journalist: Isn't it true your company simply ignored safety warnings to hit quarterly targets?\nSpokesperson (steady pitch, slight pause): That's a serious charge, and it deserves a straight answer. We escalated the sensor alert within four hours—here is the audit log.",
+      "options": [
+        "By agreeing with the journalist's premise completely",
+        "By raising her voice and interrupting the journalist mid-question",
+        "By acknowledging the gravity of the question in a calm downward cadence before pivoting directly to verifiable evidence",
+        "By refusing to comment and ending the interview immediately"
+      ],
+      "correctOption": "By acknowledging the gravity of the question in a calm downward cadence before pivoting directly to verifiable evidence",
+      "explanation": "A brief pause plus steady, low-pitched acknowledgment projects composure and credibility before refuting the premise with facts."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t36-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Concession 1",
+      "prompt": "Choose the idiomatic C2 concessive structure: \"___ I admire the elegance of the theory, the empirical data simply do not bear it out.\"",
+      "options": [
+        "Although as",
+        "Despite that",
+        "However much of",
+        "Much as"
+      ],
+      "correctOption": "Much as",
+      "explanation": "'Much as + subject + verb' is a high-register concessive structure meaning 'Although I greatly...'."
+    },
+    {
+      "id": "t36-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Inversion in Concession 2",
+      "prompt": "Complete the formal concessive clause: \"Compelling ___ the draft treaty may appear on paper, enforcement mechanisms remain toothless.\"",
+      "options": [
+        "as",
+        "that",
+        "which",
+        "like"
+      ],
+      "correctOption": "as",
+      "explanation": "Fronting an adjective before 'as' or 'though' ('Compelling as the draft treaty may appear') creates an authoritative C2 concession."
+    },
+    {
+      "id": "t36-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Understatement (Litotes) 3",
+      "prompt": "Which sentence uses natural C2 understatement to express strong skepticism about a forecast?",
+      "options": [
+        "The projection is completely crazy and totally wrong.",
+        "To call those revenue assumptions optimistic would be putting it mildly.",
+        "The revenue assumptions are mildly good and super accurate.",
+        "It is not impossible that the forecast is 100% flawless."
+      ],
+      "correctOption": "To call those revenue assumptions optimistic would be putting it mildly.",
+      "explanation": "'Would be putting it mildly' is classic C2 rhetorical understatement that carries far more gravitas than blunt hyperbole."
+    },
+    {
+      "id": "t36-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Discourse Pivot 4",
+      "prompt": "Choose the exact transitional phrase to concede a prior point before introducing a decisive counterpoint: \"The pilot did cut onboarding time by twenty percent. ___, we cannot ignore the three-fold jump in support tickets.\"",
+      "options": [
+        "By the same token",
+        "Be that as it may",
+        "As a consequence of",
+        "In light of which"
+      ],
+      "correctOption": "Be that as it may",
+      "explanation": "'Be that as it may' gracefully concedes the truth of the preceding statement while pivoting to a more decisive consideration."
+    },
+    {
+      "id": "t36-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Concessive Subordinator 5",
+      "prompt": "Select the sentence that uses \"albeit\" with full grammatical precision:",
+      "options": [
+        "Albeit of the slow start, the recovery accelerated.",
+        "Albeit the recovery was steady, markets remained cautious.",
+        "The recovery was steady, albeit slower than markets had priced in.",
+        "The recovery was steady, albeit it was slower than expected."
+      ],
+      "correctOption": "The recovery was steady, albeit slower than markets had priced in.",
+      "explanation": "'Albeit' introduces an adjectival, adverbial, or prepositional phrase—never a full finite clause with a subject and finite verb."
+    },
+    {
+      "id": "t36-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Rhetorical Concession 6",
+      "prompt": "Complete the sentence: \"Try ___ they might, the mediators could not bridge the gap over sovereign debt relief.\"",
+      "options": [
+        "how",
+        "so",
+        "even",
+        "as"
+      ],
+      "correctOption": "as",
+      "explanation": "'Try as + subject + might' is a fixed C2 concessive idiom meaning 'No matter how hard they tried'."
+    },
+    {
+      "id": "t36-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Nuanced Understatement 7",
+      "prompt": "Choose the phrase that best conveys faint praise masking serious doubt: \"The auditor's final footnote was ___ of the CFO's accounting treatment.\"",
+      "options": [
+        "hardly a ringing endorsement",
+        "scarcely a cheerful cheer",
+        "barely an enthusiastic shout",
+        "a loud applause"
+      ],
+      "correctOption": "hardly a ringing endorsement",
+      "explanation": "'Hardly a ringing endorsement' is an idiomatic C2 litotes signaling lukewarm or skeptical reception."
+    },
+    {
+      "id": "t36-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Diplomatic Softening 8",
+      "prompt": "Which phrasing most effectively softens a blunt disagreement in an executive committee without weakening the substance?",
+      "options": [
+        "No offense, but that timeline makes zero sense.",
+        "Maybe you might possibly be a tiny bit mistaken, sorry to bother you.",
+        "You are wrong about the European rollout timeline.",
+        "I take your point on speed to market, though I'd question whether our compliance team can absorb that pace without risking fines."
+      ],
+      "correctOption": "I take your point on speed to market, though I'd question whether our compliance team can absorb that pace without risking fines.",
+      "explanation": "'I take your point..., though I'd question whether...' validates the colleague's goal while lodging a firm, unemotional objection."
+    },
+    {
+      "id": "t36-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Prepositional Concession 9",
+      "prompt": "Choose the formal post-positioned concessive preposition: \"Initial reservations ___, the consortium voted unanimously to fund the coastal barrier.\"",
+      "options": [
+        "notwithstanding",
+        "whereas",
+        "irrespective",
+        "nonetheless"
+      ],
+      "correctOption": "notwithstanding",
+      "explanation": "'Notwithstanding' can follow its noun phrase ('Initial reservations notwithstanding') to mean 'in spite of'."
+    },
+    {
+      "id": "t36-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Precision & Register 10",
+      "prompt": "Complete the nuanced rhetorical critique: \"Her keynote was ___ its merits, yet it sidestepped the thorniest governance question on the docket.\"",
+      "options": [
+        "never beside",
+        "hardly above",
+        "not without",
+        "scarcely into"
+      ],
+      "correctOption": "not without",
+      "explanation": "'Not without its merits' is a refined double-negative (litotes) structure acknowledging partial strength before delivering a critique."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t36-spk-1",
+      "partLabel": "Contrastive Stress 1 — Shifting Meaning Across One Sentence",
+      "prompt": "Read the sentence 'We never promised to deliver the firmware by Tuesday' three times in a row, shifting your nuclear stress each time to convey: (1) someone else promised it, (2) we discussed it informally without promising, and (3) Tuesday was the wrong day. Briefly state each implied meaning after reading.",
+      "bulletPoints": [
+        "First reading: stress 'WE' with crisp downward-upward contrast",
+        "Second reading: stress 'PROMISED' to contrast against informal discussion",
+        "Third reading: stress 'TUESDAY' to signal a later deadline",
+        "Keep unstressed words smoothly reduced"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 50
+    },
+    {
+      "id": "t36-spk-2",
+      "partLabel": "Contrastive Stress 2 — Correcting a Misquote in a Hearing",
+      "prompt": "A committee member claims you advocated banning open-weight AI models entirely. Deliver a 45-second correction using sharp contrastive stress to distinguish between banning models and auditing high-risk deployments.",
+      "bulletPoints": [
+        "Use contrastive stress to separate 'banning' from 'auditing'",
+        "Keep vocal tone calm and authoritative rather than defensive",
+        "Use a brief pause before the core corrective contrast",
+        "Close on a decisive falling cadence"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 50
+    },
+    {
+      "id": "t36-spk-3",
+      "partLabel": "Contrastive Stress 3 — Highlighting Hidden Trade-Offs",
+      "prompt": "Explain to a product leadership team why a proposed redesign solves the engineers' maintenance headache rather than the customers' checkout friction, using contrastive stress to land the distinction cleanly.",
+      "bulletPoints": [
+        "Contrast 'INTERNAL convenience' against 'CUSTOMER friction'",
+        "Use a brief rhetorical pause before your recommendation",
+        "Avoid monotone delivery across multi-clause sentences",
+        "End with a clear, grounded next step"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t36-spk-4",
+      "partLabel": "Contrastive Stress 4 — Strategic Parenthetical Aside",
+      "prompt": "Deliver a 50-second economic commentary that weaves in two parenthetical asides—dropping pitch and quickening tempo during each aside, then cleanly resuming your main-clause pitch contour.",
+      "bulletPoints": [
+        "State a clear main thesis about global supply chains or energy transition",
+        "Insert two crisp parenthetical remarks marked by lower pitch register",
+        "Return smoothly to your primary syntactic thread without losing listeners",
+        "Land the final clause with measured weight"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t36-spk-5",
+      "partLabel": "Diplomatic Softening 1 — Rejecting a Senior Partner's Proposal",
+      "prompt": "A senior partner proposes expanding into three new countries simultaneously next quarter. Decline the proposal diplomatically in 60 seconds using C2 concessions ('Much as...', 'I take your point...') and measured pacing.",
+      "bulletPoints": [
+        "Validate the strategic ambition first without empty flattery",
+        "Introduce resource constraints with a soft modal or hedge",
+        "Propose a focused single-country pilot as a face-saving alternative",
+        "Maintain warm, steady vocal composure throughout"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t36-spk-6",
+      "partLabel": "Diplomatic Softening 2 — Delivering Tough Performance Feedback",
+      "prompt": "You are mentoring a brilliant principal architect whose abrupt tone in design reviews is alienating junior engineers. Deliver a 60-second constructive intervention balancing high respect with clear behavioral expectations.",
+      "bulletPoints": [
+        "Open by affirming their technical standard directly",
+        "Use understatement and concrete observation rather than personal labels",
+        "Pause gently to let the core message land",
+        "Frame the behavioral shift as unlocking greater organizational leverage"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t36-spk-7",
+      "partLabel": "Diplomatic Softening 3 — Renegotiating a Client Scope Creep",
+      "prompt": "A flagship enterprise client expects four unbudgeted custom integrations before launch at no extra fee. Push back gracefully while preserving the long-term relationship.",
+      "bulletPoints": [
+        "Express alignment with their launch goal",
+        "Use diplomatic hedging to separate contracted scope from new requests",
+        "Offer two structured paths (Phase 2 inclusion or formal change order)",
+        "Keep intonation collaborative and unhurried"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t36-spk-8",
+      "partLabel": "Live Media Rebuttal 1 — Refuting a Loaded Question",
+      "prompt": "A broadcast journalist asks: 'Isn't your company's new climate pledge just greenwashing while your data-center emissions keep rising?' Deliver a 55-second live rebuttal that stays composed, rejects the premise, and cites concrete milestones.",
+      "bulletPoints": [
+        "Take a half-second composed pause before answering",
+        "Reframe the loaded premise calmly without sounding rattled",
+        "Present two concrete operational facts with steady falling intonation",
+        "Acknowledge remaining gaps candidly to build credibility"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t36-spk-9",
+      "partLabel": "Live Media Rebuttal 2 — Crisis Press Briefing",
+      "prompt": "Following a 3-hour payment outage affecting retail merchants, answer a reporter asking whether customers should switch to a rival processor. Deliver a poised 60-second response.",
+      "bulletPoints": [
+        "Own the merchant disruption directly with sincere, unhurried tone",
+        "Clarify that zero customer funds or data were compromised",
+        "State the exact technical fix deployed and fee-waiver remedy",
+        "Close with confident, grounded accountability"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t36-spk-10",
+      "partLabel": "Live Media Rebuttal 3 — Handling a Hostile Interruption",
+      "prompt": "Mid-answer during a policy debate, an opponent interrupts to accuse you of ignoring small businesses. Reclaim the floor politely yet firmly, then complete your argument.",
+      "bulletPoints": [
+        "Use a calm, low-pitched floor-holding phrase ('If I may finish that thought...')",
+        "Avoid escalating volume or speaking faster",
+        "Directly address the small-business point with a concrete counter-example",
+        "Close with a clean, authoritative cadence"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t36-spk-11",
+      "partLabel": "Live Media Rebuttal 4 — Clarifying an Out-of-Context Quote",
+      "prompt": "An interviewer reads a single sentence from your leaked internal memo suggesting you doubted a product's readiness. Contextualize the quote calmly without sounding evasive.",
+      "bulletPoints": [
+        "Acknowledge the exact words without denying the memo",
+        "Provide the full timeline and engineering context concisely",
+        "Use contrastive stress to distinguish early prototype critique from shipping quality",
+        "Maintain poised, conversational authority"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t36-spk-12",
+      "partLabel": "Keynote Cadence 1 — Opening Hook & Register Shift",
+      "prompt": "Deliver a 70-second keynote opening on the future of human-AI collaboration. Start with a high-register framing, then execute a deliberate pause and register shift into a vivid, plain-spoken story.",
+      "bulletPoints": [
+        "Establish gravitas with measured pacing in the opening two sentences",
+        "Use a deliberate 1.5-second silence before shifting to plain vernacular",
+        "Vary pitch range and tempo between abstract claim and human detail",
+        "End the opening with a crisp thesis line"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t36-spk-13",
+      "partLabel": "Keynote Cadence 2 — Persuasive Tricolon & Rhythmic Build",
+      "prompt": "Deliver a 65-second persuasive argument at a global summit advocating for open scientific infrastructure, incorporating at least two rhythmic tricolons (three-part parallel structures) and deliberate pauses.",
+      "bulletPoints": [
+        "Use rising/level non-final pitch on parts 1 and 2 of each tricolon",
+        "Drop decisively on part 3 for rhetorical resolution",
+        "Control breathing so long clauses never sound rushed",
+        "Pause cleanly after your strongest line"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 70
+    },
+    {
+      "id": "t36-spk-14",
+      "partLabel": "Keynote Cadence 3 — Memorable Closing Peroration",
+      "prompt": "Deliver the final 60 seconds of a conference closing address urging engineers and policymakers to design technology for longevity rather than short-term hype. Slow your cadence intentionally on the final two sentences.",
+      "bulletPoints": [
+        "Recap the central tension in one concise antithesis",
+        "Gradually broaden your pauses and lower your final pitch contour",
+        "Avoid trailing off or rushing the last five words",
+        "End on a resonant, unhurried final syllable"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 65
+    }
+  ],
+  "writingPrompts": []
+}

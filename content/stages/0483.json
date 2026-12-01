@@ -1,0 +1,258 @@
+{
+  "stageId": 483,
+  "stageNumber": 483,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Native Intonation for Nuanced Emotion",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Conveying surprise, relief, irony & warmth",
+  "vocabTheme": "Subtle tonal shifts",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Conveying surprise, relief, irony & warmth",
+    "grammarSummary": "At C2+, identical words can convey warmth, dry irony, genuine surprise, or quiet relief solely through pitch contour, vowel lengthening, and nuclear stress placement.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "You actually pulled it off on the first try? ↗ (genuine surprise)",
+      "Well, that's certainly one way to handle a deadline. ↘ (dry irony)",
+      "Thank goodness they made it back safe before the storm. ↘ (warm relief)"
+    ],
+    "indonesianNote": "Dalam bahasa Inggris tingkat lanjut, satu kalimat yang sama bisa terdengar tulus atau sarkastis tergantung kontur nada (pitch contour). Nada naik-tajam di akhir menandakan keterkejutan tulus, sedangkan nada datar lalu turun perlahan sering dipakai untuk ironi halus.",
+    "vocab": [
+      {
+        "word": "pitch contour",
+        "pos": "noun",
+        "ipa": "/pɪtʃ ˈkɑːntʊər/",
+        "meaningEn": "The rising and falling melody pattern across a phrase",
+        "glossId": "kontur nada suara",
+        "example": "A subtle rise-fall pitch contour turns polite praise into playful irony."
+      },
+      {
+        "word": "deadpan",
+        "pos": "adjective",
+        "ipa": "/ˈdɛdpæn/",
+        "meaningEn": "Delivered with an intentionally flat, expressionless tone",
+        "glossId": "datar tanpa ekspresi",
+        "example": "Her deadpan remark made the entire dinner table burst out laughing."
+      },
+      {
+        "word": "inflection",
+        "pos": "noun",
+        "ipa": "/ɪnˈflɛkʃən/",
+        "meaningEn": "A deliberate change in vocal pitch to signal attitude",
+        "glossId": "lekukan intonasi",
+        "example": "The slightest upward inflection turned his statement into an incredulous question."
+      },
+      {
+        "word": "nuclear stress",
+        "pos": "noun",
+        "ipa": "/ˈnjuːkliər strɛs/",
+        "meaningEn": "The primary accent on the most important word in a clause",
+        "glossId": "tekanan utama kalimat",
+        "example": "Shifting nuclear stress onto \"you\" completely changes who you are praising."
+      },
+      {
+        "word": "wry",
+        "pos": "adjective",
+        "ipa": "/raɪ/",
+        "meaningEn": "Using dry, understated humor to show mild amusement",
+        "glossId": "jenaka secara halus",
+        "example": "He offered a wry chuckle when the projector died mid-sentence."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s483-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this line with genuine surprise by lifting your pitch sharply on \"three\".",
+      "targetSentence": "Wait, you really negotiated all three contracts in a single afternoon? ↗",
+      "phoneticTip": "Keep /θ/ crisp in \"three\" and sweep upward cleanly across \"afternoon\".",
+      "explanation": "A high-rising contour on a declarative question signals authentic amazement."
+    },
+    {
+      "id": "s483-ex02",
+      "type": "speak_phrase",
+      "prompt": "Deliver this sentence with quiet, genuine relief on a gentle downward glide.",
+      "targetSentence": "I'm so glad they made it back safe before the ferry closed. ↘",
+      "phoneticTip": "Exhale softly on \"glad\" and distinguish final /f/ in \"safe\" from /v/ in \"save\".",
+      "explanation": "A relaxed falling pitch with slightly lengthened vowels conveys heartfelt relief."
+    },
+    {
+      "id": "s483-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice dry, understated irony with a narrow pitch range and flat finish.",
+      "targetSentence": "Well, scheduling a five-hour budget review on Friday sounds positively thrilling. ↘",
+      "phoneticTip": "Stretch the first syllable of \"THRILL-ing\" slightly while keeping your pitch low and level.",
+      "explanation": "Compressed pitch range over an enthusiastic adjective is the hallmark of deadpan English irony."
+    },
+    {
+      "id": "s483-ex04",
+      "type": "speak_phrase",
+      "prompt": "Speak with sincere warmth, placing nuclear stress on \"right\" and \"think\".",
+      "targetSentence": "I really think you made the right call stepping up for the team. ↘",
+      "phoneticTip": "Keep /θ/ clean in \"think\" and /r/ curled back in \"right\" with a warm, rounded tone.",
+      "explanation": "Warmth combines steady chest resonance with a gentle rise-fall on the key praise words."
+    },
+    {
+      "id": "s483-ex05",
+      "type": "speak_phrase",
+      "prompt": "Use a fall-rise contour to express polite reservation without sounding blunt.",
+      "targetSentence": "The proposal looks very thorough, though I'm not quite sure about the timing. ↗",
+      "phoneticTip": "Dip down on \"sure\" and lift slightly on \"timing\" to signal an unspoken caveat.",
+      "explanation": "A fall-rise intonation invites further discussion while softening disagreement."
+    },
+    {
+      "id": "s483-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver playful disbelief by stressing \"really\" and rising gently at the end.",
+      "targetSentence": "You mean they worked through midnight just to redesign the seat chart? ↗",
+      "phoneticTip": "Keep \"worked\" one crisp syllable (/wɜːrkt/) and stretch /iː/ in \"seat\".",
+      "explanation": "Pairing contrastive stress on \"seat\" with a rising contour highlights affectionate amusement."
+    },
+    {
+      "id": "s483-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "save",
+      "options": [
+        "save",
+        "safe"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Listen for the slightly longer vowel and voiced vibration on final /v/ in \"save\".",
+      "explanation": "Voiced final /v/ lengthens the preceding diphthong compared to voiceless /f/ in \"safe\"."
+    },
+    {
+      "id": "s483-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "leave",
+      "options": [
+        "live",
+        "leave"
+      ],
+      "correctOption": "leave",
+      "minimalPair": {
+        "targetWord": "leave",
+        "contrastWord": "live",
+        "targetIpa": "/liːv/",
+        "contrastIpa": "/lɪv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Notice the tense, stretched /iː/ vowel in \"leave\" versus crisp, relaxed /ɪ/ in \"live\".",
+      "explanation": "Maintaining clear vowel tension prevents emotional remarks like \"don't leave\" from blurring."
+    },
+    {
+      "id": "s483-ex09",
+      "type": "listen_type",
+      "prompt": "Listen to the tonal shift and type the exact sentence.",
+      "targetSentence": "Her wry pitch contour made everyone realize she was gently teasing.",
+      "hint": "Listen for \"wry\" and \"pitch contour\".",
+      "explanation": "Reinforces auditory recognition of intonation terminology in natural prose."
+    },
+    {
+      "id": "s483-ex10",
+      "type": "listen_type",
+      "prompt": "Listen closely and type the sentence about contrastive stress.",
+      "targetSentence": "Even a tiny shift in syllable stress can turn sincere praise into irony.",
+      "hint": "Notice \"syllable stress\" and \"sincere praise\".",
+      "explanation": "Highlights how prosody carries attitude beyond literal dictionary meaning."
+    },
+    {
+      "id": "s483-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this backstage exchange about reading emotional subtext.",
+      "targetSentence": "Nadia: Did the critic actually like our premiere, or was that pure irony? Kenji: Listen to his warm cadence on the closing line—he sounded genuinely moved. Nadia: What a relief, because his deadpan opening had me worried sick.",
+      "dialogueLines": [
+        {
+          "speaker": "Nadia",
+          "text": "What a relief, because his deadpan opening had me worried sick."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Did the critic actually like our premiere, or was that pure irony?"
+        },
+        {
+          "speaker": "Kenji",
+          "text": "Listen to his warm cadence on the closing line—he sounded genuinely moved."
+        }
+      ],
+      "correctOrder": [
+        "Nadia: Did the critic actually like our premiere, or was that pure irony?",
+        "Kenji: Listen to his warm cadence on the closing line—he sounded genuinely moved.",
+        "Nadia: What a relief, because his deadpan opening had me worried sick."
+      ],
+      "explanation": "Question about irony -> tonal evidence -> expression of relief."
+    },
+    {
+      "id": "s483-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this coaching conversation on diplomatic intonation.",
+      "targetSentence": "Coach: Try landing with a gentle fall-rise instead of a sharp drop at the end. Tariq: Like this—the draft looks solid, though we might revisit the rhythm? Coach: Much better, because now your sound feels collaborative rather than dismissive.",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Much better, because now your sound feels collaborative rather than dismissive."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Like this—the draft looks solid, though we might revisit the rhythm?"
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try landing with a gentle fall-rise instead of a sharp drop at the end."
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try landing with a gentle fall-rise instead of a sharp drop at the end.",
+        "Tariq: Like this—the draft looks solid, though we might revisit the rhythm?",
+        "Coach: Much better, because now your sound feels collaborative rather than dismissive."
+      ],
+      "explanation": "Coaching cue -> live attempt -> positive tonal feedback."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s483-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 482,
+      "prompt": "[Review from Stage 482] Complete the smooth mid-sentence repair: \"The timeline slipped—___, we added a week for final QA.\"",
+      "targetSentence": "The timeline slipped—or rather, we added a week for final QA.",
+      "options": [
+        "as rather",
+        "or else",
+        "or rather",
+        "unless rather"
+      ],
+      "correctOption": "or rather",
+      "explanation": "\"Or rather\" reframes an imprecise statement with calm accuracy."
+    },
+    {
+      "id": "s483-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 293,
+      "prompt": "[Review from Stage 293] Choose the verb stressed on the first syllable for resume impact: \"She ___ the regional migration.\"",
+      "targetSentence": "She spearheaded the regional migration.",
+      "options": [
+        "spearheaded",
+        "had spearhead",
+        "spearhead",
+        "spearheading"
+      ],
+      "correctOption": "spearheaded",
+      "explanation": "\"SPEAR-headed\" carries strong initial stress and concise executive impact."
+    }
+  ],
+  "contentStatus": "authored"
+}

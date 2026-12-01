@@ -1,0 +1,308 @@
+{
+  "stageId": 39,
+  "stageNumber": 39,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Basic Dietary Preferences",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "\"I don't eat...\" & \"I'm allergic to...\"",
+  "vocabTheme": "Vegetarian, nuts, dairy, gluten",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"I don't eat...\" & \"I'm allergic to...\"",
+    "grammarSummary": "Explain food restrictions clearly at restaurants using \"I don't eat [food]\", \"I'm vegetarian\", or \"I'm allergic to [ingredient]\", then ask politely about the menu.",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "I'm allergic to peanuts, so please hold the sauce.",
+      "I'm vegetarian, so I'd like the tofu salad, please.",
+      "Does this menu item have any dairy or gluten?"
+    ],
+    "indonesianNote": "Gunakan \"I'm allergic to...\" (jangan lupa kata \"to\") untuk alergi makanan agar pelayan langsung paham, dan \"I don't eat...\" atau \"I'm vegetarian\" untuk pilihan diet sehari-hari.",
+    "vocab": [
+      {
+        "word": "vegetarian",
+        "pos": "adjective",
+        "ipa": "/ˌvɛdʒəˈtɛriən/",
+        "meaningEn": "Not eating meat, poultry, or fish",
+        "glossId": "tanpa daging",
+        "example": "My friend is vegetarian and loves vegetable curry."
+      },
+      {
+        "word": "allergic",
+        "pos": "adjective",
+        "ipa": "/əˈlɜːrdʒɪk/",
+        "meaningEn": "Having a harmful physical reaction to a food",
+        "glossId": "alergi",
+        "example": "I am allergic to shellfish and tree nuts."
+      },
+      {
+        "word": "dairy",
+        "pos": "noun",
+        "ipa": "/ˈdɛri/",
+        "meaningEn": "Foods made from milk such as cheese and butter",
+        "glossId": "produk susu",
+        "example": "He avoids dairy and drinks soy milk instead."
+      },
+      {
+        "word": "gluten",
+        "pos": "noun",
+        "ipa": "/ˈɡluːtən/",
+        "meaningEn": "A protein found in wheat, bread, and pasta",
+        "glossId": "protein gandum",
+        "example": "Do you have rice noodles without gluten?"
+      },
+      {
+        "word": "peanuts",
+        "pos": "noun",
+        "ipa": "/ˈpiːnʌts/",
+        "meaningEn": "Common nuts often used in sauces and snacks",
+        "glossId": "kacang tanah",
+        "example": "Please check if this dressing contains peanuts."
+      },
+      {
+        "word": "meat",
+        "pos": "noun",
+        "ipa": "/miːt/",
+        "meaningEn": "Animal flesh such as beef, lamb, or chicken",
+        "glossId": "daging",
+        "example": "I don't eat red meat on weekdays."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s39-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a peanut allergy clearly.",
+      "targetSentence": "I am allergic to peanuts, please check.",
+      "wordTiles": [
+        "i",
+        "am",
+        "allergic",
+        "to",
+        "peanuts",
+        "please",
+        "check",
+        "for",
+        "is"
+      ],
+      "hint": "Always pair \"allergic\" with \"to\".",
+      "explanation": "The correct preposition after \"allergic\" is \"to\"."
+    },
+    {
+      "id": "s39-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite vegetarian meal order.",
+      "targetSentence": "I'd like the vegetarian noodle bowl, please.",
+      "wordTiles": [
+        "i'd",
+        "like",
+        "the",
+        "vegetarian",
+        "noodle",
+        "bowl",
+        "please",
+        "am",
+        "meat"
+      ],
+      "hint": "Start with \"I'd like\".",
+      "explanation": "\"I'd like... please\" is a clear, polite way to order a vegetarian dish."
+    },
+    {
+      "id": "s39-ex03",
+      "type": "word_bank",
+      "prompt": "Put this dairy-free request in order.",
+      "targetSentence": "Can I have my coffee without dairy?",
+      "wordTiles": [
+        "can",
+        "i",
+        "have",
+        "my",
+        "coffee",
+        "without",
+        "dairy",
+        "with",
+        "are"
+      ],
+      "hint": "Use \"without\" to ask for no dairy.",
+      "explanation": "\"Can I have... without dairy?\" clearly communicates a dairy-free request."
+    },
+    {
+      "id": "s39-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the allergy notice: \"My brother is allergic ___ tree nuts.\"",
+      "targetSentence": "My brother is allergic to tree nuts.",
+      "options": [
+        "to",
+        "with",
+        "from",
+        "at"
+      ],
+      "correctOption": "to",
+      "explanation": "Always say \"allergic to\" + the allergen."
+    },
+    {
+      "id": "s39-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the menu question: \"Do you have any ___ dishes on the menu?\"",
+      "targetSentence": "Do you have any vegetarian dishes on the menu?",
+      "options": [
+        "allergic",
+        "vegetarian",
+        "dairy",
+        "gluten"
+      ],
+      "correctOption": "vegetarian",
+      "explanation": "\"Vegetarian dishes\" are meals made without meat or fish."
+    },
+    {
+      "id": "s39-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the allergy grammar mistake.",
+      "flawedSentence": "I am allergy with dairy, please no cheese.",
+      "targetSentence": "I am allergic to dairy, please no cheese.",
+      "options": [
+        "I am allergy to dairy, please no cheese.",
+        "I have allergic to dairy, please no cheese.",
+        "I am allergic to dairy, please no cheese.",
+        "I am allergic with dairy, please no cheese."
+      ],
+      "correctOption": "I am allergic to dairy, please no cheese.",
+      "explanation": "Use the adjective \"allergic\" + \"to\" after \"am\" (not the noun \"allergy\")."
+    },
+    {
+      "id": "s39-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact dietary question.",
+      "targetSentence": "Does this menu have anything without gluten?",
+      "hint": "Listen for \"menu\" and \"without gluten\".",
+      "explanation": "Useful question when checking wheat-free options."
+    },
+    {
+      "id": "s39-ex08",
+      "type": "speak_phrase",
+      "prompt": "State your food preference clearly to a server.",
+      "targetSentence": "I don't eat meat, so I'd like the tofu.",
+      "phoneticTip": "Stress \"don't\", \"meat\", and \"tofu\" clearly.",
+      "explanation": "Combining \"I don't eat...\" with \"I'd like...\" makes ordering quick."
+    },
+    {
+      "id": "s39-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya alergi kacang, tolong tanpa saus kacang.",
+      "prompt": "Translate into English: \"Saya alergi kacang, tolong tanpa saus kacang.\"",
+      "targetSentence": "I'm allergic to nuts, please no peanut sauce.",
+      "options": [
+        "I don't drink dairy, please bring extra butter.",
+        "I'm vegetarian, please bring grilled beef.",
+        "I'm allergic with nuts, please add peanut sauce.",
+        "I'm allergic to nuts, please no peanut sauce."
+      ],
+      "correctOption": "I'm allergic to nuts, please no peanut sauce.",
+      "explanation": "\"Saya alergi kacang\" = I'm allergic to nuts; \"tolong tanpa saus kacang\" = please no peanut sauce."
+    },
+    {
+      "id": "s39-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I don't eat dairy, so can I have oat milk?\"",
+      "targetSentence": "Saya tidak mengonsumsi produk susu, jadi bolehkah saya minta susu gandum?",
+      "options": [
+        "Apakah menu makan siang ini mengandung kacang tanah?",
+        "Saya tidak mengonsumsi produk susu, jadi bolehkah saya minta susu gandum?",
+        "Saya suka sekali keju dan mentega di atas roti panggang.",
+        "Saya alergi daging ayam, jadi tolong ganti dengan ikan."
+      ],
+      "correctOption": "Saya tidak mengonsumsi produk susu, jadi bolehkah saya minta susu gandum?",
+      "explanation": "\"Dairy\" = produk susu; \"can I have oat milk?\" = bolehkah saya minta susu gandum?"
+    },
+    {
+      "id": "s39-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each dietary word with its Indonesian meaning.",
+      "targetSentence": "Matched four core dietary words.",
+      "pairs": [
+        {
+          "left": "allergic",
+          "right": "alergi"
+        },
+        {
+          "left": "dairy",
+          "right": "produk susu"
+        },
+        {
+          "left": "peanuts",
+          "right": "kacang tanah"
+        },
+        {
+          "left": "meat",
+          "right": "daging"
+        }
+      ],
+      "explanation": "Important vocabulary for communicating allergies and food choices."
+    },
+    {
+      "id": "s39-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this restaurant allergy check into natural order.",
+      "targetSentence": "Guest: Excuse me, I'm allergic to nuts. Server: Thanks for telling me—our soup is nut-free. Guest: Great, I'd like that order, please.",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "Great, I'd like that order, please."
+        },
+        {
+          "speaker": "Guest",
+          "text": "Excuse me, I'm allergic to nuts."
+        },
+        {
+          "speaker": "Server",
+          "text": "Thanks for telling me—our soup is nut-free."
+        }
+      ],
+      "correctOrder": [
+        "Guest: Excuse me, I'm allergic to nuts.",
+        "Server: Thanks for telling me—our soup is nut-free.",
+        "Guest: Great, I'd like that order, please."
+      ],
+      "explanation": "Inform the server of your allergy -> receive safe option -> place order."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s39-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 34,
+      "prompt": "[Review from Stage 34] Complete: \"We ___ eat heavy fried food late at night.\"",
+      "targetSentence": "We don't eat heavy fried food late at night.",
+      "options": [
+        "aren't",
+        "doesn't",
+        "isn't",
+        "don't"
+      ],
+      "correctOption": "don't",
+      "explanation": "Reviews Stage 34 negative present simple \"don't\" with \"we\"."
+    },
+    {
+      "id": "s39-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 6,
+      "prompt": "[Review from Stage 6] Complete the age question: \"How ___ is your younger sister?\"",
+      "targetSentence": "How old is your younger sister?",
+      "options": [
+        "much",
+        "many",
+        "old",
+        "long"
+      ],
+      "correctOption": "old",
+      "explanation": "Reviews Stage 6 age question \"How old is...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

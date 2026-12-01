@@ -1,0 +1,319 @@
+{
+  "stageId": 329,
+  "stageNumber": 329,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Handling Live Q&A on Tough Trade-Offs",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Concession-then-pivot framing",
+  "vocabTheme": "Roadmap cuts, resource limits",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Concession-then-pivot framing",
+    "grammarSummary": "When fielding tough live Q&A on roadmap cuts or resource limits, validate the questioner's concern first with \"Despite + -ing\" or \"In spite of...\", then pivot cleanly to your strategic anchor with \"What matters most is...\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite deferring offline mobile mode this quarter, what matters most is stabilizing core sync for every user.",
+      "In spite of tight headcount, we might want to revisit custom exports once Q1 billing wraps.",
+      "We could have tried shipping both features at once, though quality would have suffered across the board."
+    ],
+    "indonesianNote": "Saat menghadapi pertanyaan sulit di sesi Q&A langsung tentang pemangkasan roadmap, gunakan teknik \"concession-then-pivot\": akui dulu nilai permintaan penanya (Despite..., In spite of...), lalu alihkan ke prioritas strategis dengan tenang.",
+    "vocab": [
+      {
+        "word": "defer",
+        "pos": "verb",
+        "ipa": "/dɪˈfɜːr/",
+        "meaningEn": "To postpone a planned feature to a later release cycle",
+        "glossId": "menunda ke siklus berikut",
+        "example": "We chose to defer dark mode until accessibility checks are complete."
+      },
+      {
+        "word": "concession",
+        "pos": "noun",
+        "ipa": "/kənˈsɛʃən/",
+        "meaningEn": "Acknowledging a valid point in someone's challenge before pivoting",
+        "glossId": "pengakuan argumen lawan",
+        "example": "A brief concession lowers tension during executive Q&A sessions."
+      },
+      {
+        "word": "bandwidth",
+        "pos": "noun",
+        "ipa": "/ˈbændwɪdθ/",
+        "meaningEn": "Available team time and energy to take on extra work",
+        "glossId": "kapasitas kerja tim",
+        "example": "Given current engineering bandwidth, adding two integrations is unrealistic."
+      },
+      {
+        "word": "deprioritize",
+        "pos": "verb",
+        "ipa": "/ˌdiːpraɪˈɔːrətaɪz/",
+        "meaningEn": "To intentionally move a task lower on the roadmap queue",
+        "glossId": "menurunkan prioritas",
+        "example": "Leadership agreed to deprioritize legacy PDF templates this quarter."
+      },
+      {
+        "word": "rationale",
+        "pos": "noun",
+        "ipa": "/ˌræʃəˈnæl/",
+        "meaningEn": "The underlying logic explaining why a decision was made",
+        "glossId": "alasan mendasar",
+        "example": "Sharing our prioritization rationale upfront prevented repeated Q&A pushback."
+      },
+      {
+        "word": "pivot",
+        "pos": "verb",
+        "ipa": "/ˈpɪvət/",
+        "meaningEn": "To transition smoothly from an objection back to core priorities",
+        "glossId": "mengalihkan fokus",
+        "example": "Acknowledge the budget concern, then pivot directly to customer impact."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s329-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to deliver a clean concession-then-pivot answer.",
+      "targetSentence": "Despite deferring mobile offline mode, we are accelerating core sync reliability.",
+      "wordTiles": [
+        "despite",
+        "deferring",
+        "mobile",
+        "offline",
+        "mode",
+        "we",
+        "are",
+        "accelerating",
+        "core",
+        "sync",
+        "reliability",
+        "deferred",
+        "although"
+      ],
+      "hint": "Start with \"Despite deferring mobile offline mode\".",
+      "explanation": "Conceding the deferred item upfront shows transparency before highlighting the active gain."
+    },
+    {
+      "id": "s329-ex02",
+      "type": "word_bank",
+      "prompt": "Build a cleft sentence that anchors a tough Q&A reply on customer outcomes.",
+      "targetSentence": "What guided our roadmap cut most was protecting enterprise uptime.",
+      "wordTiles": [
+        "what",
+        "guided",
+        "our",
+        "roadmap",
+        "cut",
+        "most",
+        "was",
+        "protecting",
+        "enterprise",
+        "uptime",
+        "guiding",
+        "were"
+      ],
+      "hint": "Use \"What guided our roadmap cut most was...\".",
+      "explanation": "A what-cleft frames a cut as a principled choice rather than an arbitrary omission."
+    },
+    {
+      "id": "s329-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a hedged commitment to revisit a deprioritized request.",
+      "targetSentence": "We might want to revisit custom themes once Q1 bandwidth opens.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "revisit",
+        "custom",
+        "themes",
+        "once",
+        "q1",
+        "bandwidth",
+        "opens",
+        "revisiting",
+        "must"
+      ],
+      "hint": "Begin with \"We might want to revisit\".",
+      "explanation": "Hedging future revisit windows keeps expectations realistic without shutting the door."
+    },
+    {
+      "id": "s329-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the trade-off explanation: \"We ___ stretched the team across four launches, yet reliability would have slipped.\"",
+      "targetSentence": "We could have stretched the team across four launches, yet reliability would have slipped.",
+      "options": [
+        "will have",
+        "could had",
+        "could have",
+        "might has"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" shows you considered the alternative and explains why you rejected it."
+    },
+    {
+      "id": "s329-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the live Q&A reply: \"___ strong requests from two regional offices, our current bandwidth supports only one migration.\"",
+      "targetSentence": "In spite of strong requests from two regional offices, our current bandwidth supports only one migration.",
+      "options": [
+        "Despite of",
+        "Although",
+        "Even though",
+        "In spite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" connects cleanly to the noun phrase \"strong requests from two regional offices\"."
+    },
+    {
+      "id": "s329-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the grammatically accurate trade-off conditional for a Q&A session.",
+      "flawedSentence": "Had we kept every legacy widget, our Q4 launch will have missed October.",
+      "targetSentence": "Had we kept every legacy widget, our Q4 launch would have missed October.",
+      "options": [
+        "Have we kept every legacy widget, our Q4 launch would have missed October.",
+        "Had we kept every legacy widget, our Q4 launch would have missed October.",
+        "Had we keeping every legacy widget, our Q4 launch would missed October.",
+        "Had we kept every legacy widget, our Q4 launch will have missed October."
+      ],
+      "correctOption": "Had we kept every legacy widget, our Q4 launch would have missed October.",
+      "explanation": "Inverted third conditional pairs \"Had + subject + V3\" with \"would have + V3\"."
+    },
+    {
+      "id": "s329-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact Q&A rationale.",
+      "targetSentence": "Sales might have hoped for custom dashboards, though our rationale prioritizes core search speed.",
+      "hint": "Listen for \"might have hoped\" and \"rationale\".",
+      "explanation": "Validating stakeholder disappointment with \"might have hoped\" softens tough prioritization calls."
+    },
+    {
+      "id": "s329-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this live Q&A concession-and-pivot aloud with calm, composed authority.",
+      "targetSentence": "Despite deprioritizing custom reports this quarter, what matters most is delivering rock-solid billing accuracy first.",
+      "phoneticTip": "Pause briefly after \"this quarter\" and stress \"rock-solid billing accuracy\".",
+      "explanation": "A brief pause between concession and pivot lets your strategic anchor stand out."
+    },
+    {
+      "id": "s329-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun menunda integrasi baru kuartal ini, yang paling penting adalah menjaga kualitas peluncuran utama.",
+      "prompt": "Translate into English: \"Meskipun menunda integrasi baru kuartal ini, yang paling penting adalah menjaga kualitas peluncuran utama.\"",
+      "targetSentence": "Despite deferring new integrations this quarter, what matters most is protecting core launch quality.",
+      "options": [
+        "Because we added ten integrations this quarter, launch quality no longer matters.",
+        "Despite deferring new integrations this quarter, what matters most is protecting core launch quality.",
+        "Despite launching new integrations, we might have forgotten core quality.",
+        "Although deferring integrations, we will drop core launch quality as well."
+      ],
+      "correctOption": "Despite deferring new integrations this quarter, what matters most is protecting core launch quality.",
+      "explanation": "\"Meskipun menunda\" = \"Despite deferring\", and \"yang paling penting adalah\" = \"what matters most is\"."
+    },
+    {
+      "id": "s329-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"In spite of limited engineering bandwidth, our rationale remains transparent to every stakeholder.\"",
+      "targetSentence": "Meskipun kapasitas kerja tim teknik terbatas, alasan mendasar kami tetap transparan bagi setiap pemangku kepentingan.",
+      "options": [
+        "Meskipun kapasitas kerja tim teknik terbatas, alasan mendasar kami tetap transparan bagi setiap pemangku kepentingan.",
+        "Pemangku kepentingan menolak mendengar alasan kami mengenai kapasitas kerja tim teknik.",
+        "Meskipun tim teknik tidak sibuk, semua proyek tetap dihentikan tanpa alasan.",
+        "Karena kapasitas kerja tim teknik berlebih, alasan kami dirahasiakan dari pemangku kepentingan."
+      ],
+      "correctOption": "Meskipun kapasitas kerja tim teknik terbatas, alasan mendasar kami tetap transparan bagi setiap pemangku kepentingan.",
+      "explanation": "\"Engineering bandwidth\" = \"kapasitas kerja tim teknik\", and \"rationale\" = \"alasan mendasar\"."
+    },
+    {
+      "id": "s329-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each Q&A trade-off term with its Indonesian gloss.",
+      "targetSentence": "Matched four roadmap trade-off terms.",
+      "pairs": [
+        {
+          "left": "defer",
+          "right": "menunda ke siklus berikut"
+        },
+        {
+          "left": "bandwidth",
+          "right": "kapasitas kerja tim"
+        },
+        {
+          "left": "deprioritize",
+          "right": "menurunkan prioritas"
+        },
+        {
+          "left": "rationale",
+          "right": "alasan mendasar"
+        }
+      ],
+      "explanation": "Precise prioritization vocabulary keeps tough Q&A discussions constructive."
+    },
+    {
+      "id": "s329-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this live town-hall Q&A exchange.",
+      "targetSentence": "Zara: Why was the mobile offline mode cut from our Q4 roadmap? Ben: Despite knowing how much field reps want it, our rationale is to fix core sync reliability first. Zara: That makes sense—we might want to share that timeline in Friday's sales digest.",
+      "dialogueLines": [
+        {
+          "speaker": "Ben",
+          "text": "Despite knowing how much field reps want it, our rationale is to fix core sync reliability first."
+        },
+        {
+          "speaker": "Zara",
+          "text": "That makes sense—we might want to share that timeline in Friday's sales digest."
+        },
+        {
+          "speaker": "Zara",
+          "text": "Why was the mobile offline mode cut from our Q4 roadmap?"
+        }
+      ],
+      "correctOrder": [
+        "Zara: Why was the mobile offline mode cut from our Q4 roadmap?",
+        "Ben: Despite knowing how much field reps want it, our rationale is to fix core sync reliability first.",
+        "Zara: That makes sense—we might want to share that timeline in Friday's sales digest."
+      ],
+      "explanation": "Field the hard question -> concede and explain rationale -> align on clear follow-up communication."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s329-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 327,
+      "prompt": "[Review from Stage 327] Choose the best quantified customer-feedback phrasing.",
+      "targetSentence": "Nearly two-thirds of enterprise detractors cited export speed as their main pain point.",
+      "options": [
+        "Export speed was never mentioned by any customer in any survey.",
+        "Every single human being hates our export button without exception.",
+        "Maybe a bunch of random people complained about something yesterday.",
+        "Nearly two-thirds of enterprise detractors cited export speed as their main pain point."
+      ],
+      "correctOption": "Nearly two-thirds of enterprise detractors cited export speed as their main pain point.",
+      "explanation": "Calibrated quantifiers make qualitative feedback summaries credible."
+    },
+    {
+      "id": "s329-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 264,
+      "prompt": "[Review from Stage 264] Pick the most diplomatic way to steer a drifting Q&A discussion back on topic.",
+      "targetSentence": "That is a great point—let's park it for our follow-up doc so we can finish Q4 priorities.",
+      "options": [
+        "I am ignoring your question because we are out of time.",
+        "Stop talking about that topic because it is completely irrelevant right now.",
+        "That is a great point—let's park it for our follow-up doc so we can finish Q4 priorities.",
+        "Let's spend the next hour debating that side issue and skip the roadmap."
+      ],
+      "correctOption": "That is a great point—let's park it for our follow-up doc so we can finish Q4 priorities.",
+      "explanation": "Parking off-topic points politely respects the speaker while protecting meeting focus."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,266 @@
+{
+  "stageId": 38,
+  "stageNumber": 38,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Pronouncing Tricky Food Words",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Silent letters & vowel clarity (salmon, bread)",
+  "vocabTheme": "Chocolate, vegetable, biscuit, fruit",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Silent letters & vowel clarity (salmon, bread)",
+    "grammarSummary": "Many everyday food words drop a letter or shorten a vowel: \"salmon\" has a silent L (/ˈsæmən/), \"bread\" uses short /ɛ/ (/brɛd/), and \"chocolate\" has two syllables (/ˈtʃɑːklət/).",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Salmon is pronounced with a silent L: /ˈsæmən/.",
+      "Vegetable has three crisp syllables, not four: /ˈvɛdʒtəbəl/.",
+      "Biscuit and fruit both skip a written vowel sound."
+    ],
+    "indonesianNote": "Beberapa kata makanan dalam bahasa Inggris ejaannya berbeda jauh dari pengucapannya: \"salmon\" tidak membunyikan huruf L (/ˈsæmən/), \"bread\" dibaca pendek /brɛd/ (bukan /briːd/), \"chocolate\" cukup 2 suku kata (/ˈtʃɑːklət/), dan \"vegetable\" 3 suku kata (/ˈvɛdʒtəbəl/).",
+    "vocab": [
+      {
+        "word": "salmon",
+        "pos": "noun",
+        "ipa": "/ˈsæmən/",
+        "meaningEn": "A pink fish pronounced without the letter L",
+        "glossId": "ikan salmon",
+        "example": "We grilled fresh salmon with lemon for dinner."
+      },
+      {
+        "word": "bread",
+        "pos": "noun",
+        "ipa": "/brɛd/",
+        "meaningEn": "A baked loaf made from flour and water",
+        "glossId": "roti",
+        "example": "She toasted two slices of warm brown bread."
+      },
+      {
+        "word": "chocolate",
+        "pos": "noun",
+        "ipa": "/ˈtʃɑːklət/",
+        "meaningEn": "A rich sweet food made from roasted cocoa beans",
+        "glossId": "cokelat",
+        "example": "Dark chocolate goes well with black coffee."
+      },
+      {
+        "word": "vegetable",
+        "pos": "noun",
+        "ipa": "/ˈvɛdʒtəbəl/",
+        "meaningEn": "An edible plant such as broccoli, carrot, or spinach",
+        "glossId": "sayuran",
+        "example": "Try to add a green vegetable to every meal."
+      },
+      {
+        "word": "biscuit",
+        "pos": "noun",
+        "ipa": "/ˈbɪskɪt/",
+        "meaningEn": "A small crisp baked cookie or soft bread roll",
+        "glossId": "biskuit",
+        "example": "He ate a butter biscuit with his afternoon tea."
+      },
+      {
+        "word": "fruit",
+        "pos": "noun",
+        "ipa": "/fruːt/",
+        "meaningEn": "Sweet edible produce like apples, pears, or berries",
+        "glossId": "buah-buahan",
+        "example": "The market sells sweet tropical fruit every morning."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s38-ex01",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud and drop the silent L in \"salmon\".",
+      "targetSentence": "They share very fresh grilled salmon on Fridays.",
+      "phoneticTip": "Say \"SAM-un\" (/ˈsæmən/) with zero /l/ sound.",
+      "explanation": "The L in \"salmon\" is completely silent in standard English."
+    },
+    {
+      "id": "s38-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice the short /ɛ/ vowel in \"bread\" clearly.",
+      "targetSentence": "Please pack warm brown bread for our day trip.",
+      "phoneticTip": "Keep \"bread\" short (/brɛd/), rhyming with \"red\" and \"bed\".",
+      "explanation": "The spelling \"ea\" in \"bread\" is pronounced short /ɛ/, not long /iː/."
+    },
+    {
+      "id": "s38-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say \"chocolate\" smoothly in two natural syllables.",
+      "targetSentence": "I love a full cup of hot chocolate tonight.",
+      "phoneticTip": "Pronounce \"CHOCK-lit\" (/ˈtʃɑːklət/), skipping the middle O.",
+      "explanation": "Native speakers compress \"chocolate\" into two crisp syllables."
+    },
+    {
+      "id": "s38-ex04",
+      "type": "speak_phrase",
+      "prompt": "Keep \"vegetable\" to three clean syllables aloud.",
+      "targetSentence": "We cooked three light vegetable dishes for lunch.",
+      "phoneticTip": "Say \"VEJ-tuh-bul\" (/ˈvɛdʒtəbəl/) instead of four syllables.",
+      "explanation": "Reducing the middle syllable makes \"vegetable\" sound fluent."
+    },
+    {
+      "id": "s38-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice the silent U in \"biscuit\" clearly.",
+      "targetSentence": "Sit down and enjoy a sweet biscuit with tea.",
+      "phoneticTip": "Say \"BIS-kit\" (/ˈbɪskɪt/) without pronouncing the U.",
+      "explanation": "The U in \"biscuit\" only keeps the C hard as /k/ and is not pronounced."
+    },
+    {
+      "id": "s38-ex06",
+      "type": "speak_phrase",
+      "prompt": "Pronounce \"fruit\" with a smooth long /uː/ vowel.",
+      "targetSentence": "I think fresh fruit tastes right after a meal.",
+      "phoneticTip": "Round your lips for /uː/ in \"fruit\" (/fruːt/), ignoring the written I.",
+      "explanation": "\"Fruit\" rhymes with \"boot\" and \"suit\"."
+    },
+    {
+      "id": "s38-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "bad",
+      "options": [
+        "bad",
+        "bed"
+      ],
+      "correctOption": "bad",
+      "minimalPair": {
+        "targetWord": "bad",
+        "contrastWord": "bed",
+        "targetIpa": "/bæd/",
+        "contrastIpa": "/bɛd/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Drop your jaw wide for /æ/ in \"bad\"; keep it mid-open for /ɛ/ in \"bed\".",
+      "explanation": "Mastering /æ/ vs /ɛ/ helps you keep \"salmon\" (/æ/) distinct from \"bread\" (/ɛ/)."
+    },
+    {
+      "id": "s38-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/p/ vs /b/).",
+      "targetSentence": "pear",
+      "options": [
+        "bear",
+        "pear"
+      ],
+      "correctOption": "pear",
+      "minimalPair": {
+        "targetWord": "pear",
+        "contrastWord": "bear",
+        "targetIpa": "/pɛər/",
+        "contrastIpa": "/bɛər/",
+        "phonemeContrast": "/p/ vs /b/"
+      },
+      "phoneticTip": "Release a clear puff of air on /p/ in \"pear\".",
+      "explanation": "\"Pear\" starts with voiceless aspirated /p/, unlike voiced /b/ in \"bear\"."
+    },
+    {
+      "id": "s38-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the food sentence you hear.",
+      "targetSentence": "How do you pronounce salmon and biscuit clearly?",
+      "hint": "Check the silent letters in \"salmon\" and \"biscuit\".",
+      "explanation": "Connecting spoken sound to tricky English spelling builds listening confidence."
+    },
+    {
+      "id": "s38-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the bakery order accurately.",
+      "targetSentence": "They bought fresh bread, fruit, and dark chocolate.",
+      "hint": "Listen for the three food nouns in the list.",
+      "explanation": "All three nouns have silent or unexpected vowel spellings."
+    },
+    {
+      "id": "s38-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pronunciation tip conversation at a cafe.",
+      "targetSentence": "Tia: Wait, is the L in salmon silent? Sam: Yes, you say SAM-un with no L sound. Tia: Thanks, that sounds much more natural!",
+      "dialogueLines": [
+        {
+          "speaker": "Sam",
+          "text": "Yes, you say SAM-un with no L sound."
+        },
+        {
+          "speaker": "Tia",
+          "text": "Thanks, that sounds much more natural!"
+        },
+        {
+          "speaker": "Tia",
+          "text": "Wait, is the L in salmon silent?"
+        }
+      ],
+      "correctOrder": [
+        "Tia: Wait, is the L in salmon silent?",
+        "Sam: Yes, you say SAM-un with no L sound.",
+        "Tia: Thanks, that sounds much more natural!"
+      ],
+      "explanation": "Question about silent L -> clear pronunciation tip -> thanks."
+    },
+    {
+      "id": "s38-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick kitchen pronunciation check.",
+      "targetSentence": "Raka: Why does bread rhyme with red? Claire: English ea often makes a short e sound. Raka: Got it, like breakfast and ready too!",
+      "dialogueLines": [
+        {
+          "speaker": "Raka",
+          "text": "Got it, like breakfast and ready too!"
+        },
+        {
+          "speaker": "Raka",
+          "text": "Why does bread rhyme with red?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "English ea often makes a short e sound."
+        }
+      ],
+      "correctOrder": [
+        "Raka: Why does bread rhyme with red?",
+        "Claire: English ea often makes a short e sound.",
+        "Raka: Got it, like breakfast and ready too!"
+      ],
+      "explanation": "Ask about the vowel -> explain short /ɛ/ -> connect to similar words."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s38-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 37,
+      "prompt": "[Review from Stage 37] Complete: \"Could you ___ the napkins, please?\"",
+      "targetSentence": "Could you pass the napkins, please?",
+      "options": [
+        "passes",
+        "passing",
+        "passed",
+        "pass"
+      ],
+      "correctOption": "pass",
+      "explanation": "Reviews Stage 37 base verb after \"Could you\"."
+    },
+    {
+      "id": "s38-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 15,
+      "prompt": "[Review from Stage 15] Complete: \"___ are my family photos from Bali.\"",
+      "targetSentence": "These are my family photos from Bali.",
+      "options": [
+        "It",
+        "These",
+        "This",
+        "That"
+      ],
+      "correctOption": "These",
+      "explanation": "Reviews Stage 15 plural demonstrative \"These are\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

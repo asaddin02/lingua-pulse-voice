@@ -1,0 +1,492 @@
+{
+  "testId": 34,
+  "code": "TECH-STD",
+  "title": "Aviation / Tech International Comms Practice",
+  "category": "PTE, DET & Global Practice",
+  "scoringScale": "Practice Level 1-6 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t34-list-1",
+      "section": "listening",
+      "partLabel": "ATC Clearance Listening 1",
+      "prompt": "What altitude restriction must Pacific 418 comply with before passing waypoint KOPAR?",
+      "scriptOrPassage": "Approach: Pacific 418, descend and maintain flight level one-niner-zero, cross KOPAR at or below flight level two-two-zero, reduce speed to two-five-zero knots.\nPilot: Descend and maintain flight level one-niner-zero, cross KOPAR at or below two-two-zero, speed two-five-zero knots, Pacific 418.",
+      "options": [
+        "At or below FL220",
+        "At or above FL250",
+        "Exactly FL190 at KOPAR",
+        "Maintain FL240 until KOPAR"
+      ],
+      "correctOption": "At or below FL220",
+      "explanation": "ATC cleared Pacific 418 to descend to FL190 with a crossing restriction at KOPAR of 'at or below flight level two-two-zero'."
+    },
+    {
+      "id": "t34-list-2",
+      "section": "listening",
+      "partLabel": "Ground Control Listening 2",
+      "prompt": "Where must Garuda 702 stop during taxi?",
+      "scriptOrPassage": "Ground: Garuda 702, taxi to Runway Two-Seven Left via Alpha and Bravo, hold short of Runway Two-Seven Right, give way to company Airbus crossing left to right.\nPilot: Taxi Runway Two-Seven Left via Alpha, Bravo, holding short Runway Two-Seven Right, giving way to the Airbus, Garuda 702.",
+      "options": [
+        "At Gate Alpha until pushback clearance",
+        "Short of Runway 27 Right",
+        "At the intersection of Charlie and Delta",
+        "On Runway 27 Left threshold"
+      ],
+      "correctOption": "Short of Runway 27 Right",
+      "explanation": "Ground explicitly instructed Garuda 702 to 'hold short of Runway Two-Seven Right'."
+    },
+    {
+      "id": "t34-list-3",
+      "section": "listening",
+      "partLabel": "Abnormal Radio Call 3",
+      "prompt": "What immediate assistance does the crew of SkyLine 88 request on landing?",
+      "scriptOrPassage": "Pilot: Pan-Pan, Pan-Pan, Pan-Pan. Tower, SkyLine 88, we have a green hydraulic system low-pressure indication. Gear extension will be via gravity drop; braking distance will be increased. Request longest available runway and fire services on standby.\nTower: SkyLine 88, roger Pan-Pan, cleared straight-in Runway Zero-Niner, length three-thousand-eight-hundred meters, emergency vehicles standing by.",
+      "options": [
+        "A tug to tow the aircraft before touchdown",
+        "Fuel dumping clearance over the bay",
+        "Immediate priority vector to an alternate airport",
+        "The longest available runway and fire services on standby"
+      ],
+      "correctOption": "The longest available runway and fire services on standby",
+      "explanation": "Due to increased braking distance from hydraulic low pressure, the crew requested the longest runway and fire services on standby."
+    },
+    {
+      "id": "t34-list-4",
+      "section": "listening",
+      "partLabel": "Weather Advisory Listening 4",
+      "prompt": "Why did Tower advise inbound aircraft of a windshear alert?",
+      "scriptOrPassage": "Tower: Attention all aircraft on approach Runway Three-Six. Preceding Boeing 737 reported microburst windshear on two-mile final, airspeed loss twenty knots at four hundred feet. Expect possible go-around.",
+      "options": [
+        "A preceding Boeing 737 experienced a 20-knot airspeed loss on two-mile final.",
+        "Runway 36 lighting failed during heavy rain.",
+        "Crosswinds exceeded 45 knots on the apron.",
+        "Bird activity was sighted near the approach threshold."
+      ],
+      "correctOption": "A preceding Boeing 737 experienced a 20-knot airspeed loss on two-mile final.",
+      "explanation": "Tower relayed a pilot report of a 20-knot airspeed loss at 400 feet on two-mile final."
+    },
+    {
+      "id": "t34-list-5",
+      "section": "listening",
+      "partLabel": "Runway Incursion Prevention 5",
+      "prompt": "What action must Metro 314 take immediately?",
+      "scriptOrPassage": "Tower: Metro 314, cancel takeoff clearance! I say again, cancel takeoff clearance! Vehicle on Runway One-Eight at intersection Delta. Stop immediately.\nPilot: Stopping, rejecting takeoff, Metro 314.",
+      "options": [
+        "Expedite takeoff before reaching intersection Delta",
+        "Continue climb to 2,000 feet and enter a holding pattern",
+        "Abort takeoff and bring the aircraft to a stop",
+        "Turn left onto Taxiway Delta at high speed"
+      ],
+      "correctOption": "Abort takeoff and bring the aircraft to a stop",
+      "explanation": "Tower issued an urgent 'cancel takeoff clearance' and 'stop immediately' due to a vehicle on Runway 18."
+    },
+    {
+      "id": "t34-list-6",
+      "section": "listening",
+      "partLabel": "Maintenance Handover Radio 6",
+      "prompt": "What remains incomplete before the aircraft can be signed off for service?",
+      "scriptOrPassage": "Lead Engineer: Hangar 4 to Line Control. We replaced the number-two bleed-air valve on tail PK-GMR and completed the leak check at idle power. We still need an independent dual-inspection sign-off on the torque seals before releasing the aircraft to the gate.",
+      "options": [
+        "The idle-power leak check",
+        "An independent dual-inspection sign-off on the torque seals",
+        "Replacement of the number-two bleed-air valve",
+        "Towing the aircraft into Hangar 4"
+      ],
+      "correctOption": "An independent dual-inspection sign-off on the torque seals",
+      "explanation": "Both valve replacement and leak check are done; the dual-inspection sign-off on torque seals is still required."
+    },
+    {
+      "id": "t34-list-7",
+      "section": "listening",
+      "partLabel": "Substation Lockout-Tagout 7",
+      "prompt": "Why does the grid operator refuse to re-energize Feeder B4?",
+      "scriptOrPassage": "Field Tech: Dispatch, Field Crew Two at North Substation. We've finished replacing the faulty insulator on Feeder B4. Request permission to close breaker 402.\nDispatch: Negative, Field Crew Two. Our SCADA board still shows two personal safety locks logged under Crew Three on the downstream pole. Confirm Crew Three clearance before any switching.",
+      "options": [
+        "Breaker 402 is mechanically jammed.",
+        "SCADA telemetry is offline across North Substation.",
+        "The replacement insulator failed voltage testing.",
+        "Crew Three still has active personal safety locks on the downstream line."
+      ],
+      "correctOption": "Crew Three still has active personal safety locks on the downstream line.",
+      "explanation": "Dispatch denied switching because two personal safety locks belonging to Crew Three are still logged downstream."
+    },
+    {
+      "id": "t34-list-8",
+      "section": "listening",
+      "partLabel": "Offshore Platform Safety Call 8",
+      "prompt": "What protocol is triggered by the H2S sensor alarm in Module C?",
+      "scriptOrPassage": "Control Room: Attention all personnel on Platform Bravo. Gas detector C-14 in Compressor Module C has confirmed 15 parts per million hydrogen sulfide. Non-essential staff muster immediately at upwind Lifeboat Station One. Emergency response team don breathing apparatus and isolate Valve CV-09.",
+      "options": [
+        "All personnel remain inside Module C until the sensor resets.",
+        "The helicopter deck opens for routine crew rotation.",
+        "Non-essential staff must muster upwind while the response team isolates Valve CV-09.",
+        "Compressor Module C increases pressure to vent the gas."
+      ],
+      "correctOption": "Non-essential staff must muster upwind while the response team isolates Valve CV-09.",
+      "explanation": "The control room orders upwind mustering for non-essential personnel and BA-equipped valve isolation by the emergency team."
+    },
+    {
+      "id": "t34-list-9",
+      "section": "listening",
+      "partLabel": "Data Center Incident Bridge 9",
+      "prompt": "What prevented a full regional outage during the database failover?",
+      "scriptOrPassage": "SRE Lead: Incident Bridge update at 04:12 UTC. Primary storage array in EU-West-1A dropped two NVMe controllers simultaneously. Automated quorum fenced the degraded node within nine seconds and promoted the synchronous standby in Zone 1B. Write latency spiked to 850 milliseconds for forty seconds, but zero committed transactions were lost.",
+      "options": [
+        "Automated quorum fencing and promotion of the synchronous standby in Zone 1B",
+        "Manual reboot of the NVMe controllers by on-site technicians",
+        "Redirecting all customer writes to a read-only cache",
+        "Shutting down EU-West-1B to match Zone 1A"
+      ],
+      "correctOption": "Automated quorum fencing and promotion of the synchronous standby in Zone 1B",
+      "explanation": "Automated quorum isolated the degraded node and promoted the synchronous standby in nine seconds, preserving all committed transactions."
+    },
+    {
+      "id": "t34-list-10",
+      "section": "listening",
+      "partLabel": "Maritime VTS Traffic Control 10",
+      "prompt": "What maneuver does Vessel Traffic Service instruct MV Horizon Star to perform?",
+      "scriptOrPassage": "VTS Harbor: MV Horizon Star, this is Harbor VTS on VHF Channel 12. Dredger Poseidon is restricted in ability to maneuver at Buoy Six, east side of the channel. Reduce speed to eight knots and pass well clear to the west of Buoy Six.",
+      "options": [
+        "Increase speed to twelve knots and pass east of Buoy Six",
+        "Slow to eight knots and pass to the west of Buoy Six",
+        "Switch to VHF Channel 16 and await tug escort",
+        "Anchor immediately north of the harbor entrance"
+      ],
+      "correctOption": "Slow to eight knots and pass to the west of Buoy Six",
+      "explanation": "VTS instructs the vessel to reduce speed to eight knots and pass west of Buoy Six to stay clear of the dredger."
+    },
+    {
+      "id": "t34-list-11",
+      "section": "listening",
+      "partLabel": "Cabin Decompression Coordination 11",
+      "prompt": "Why does the flight crew request a heading change to the right of track?",
+      "scriptOrPassage": "Pilot: Center, Ocean Air 509, Mayday, Mayday, Mayday. Rapid cabin depressurization at flight level three-six-zero. Initiating emergency descent to flight level one-zero-zero. Request immediate turn thirty degrees right of track to stay clear of airway traffic.",
+      "options": [
+        "To avoid a thunderstorm cell directly ahead",
+        "To align directly with the destination runway",
+        "Because the left aileron is jammed",
+        "To stay clear of other aircraft on the airway during emergency descent"
+      ],
+      "correctOption": "To stay clear of other aircraft on the airway during emergency descent",
+      "explanation": "Offsetting 30 degrees right of track during an emergency descent keeps the aircraft clear of opposite-direction or lower airway traffic."
+    },
+    {
+      "id": "t34-list-12",
+      "section": "listening",
+      "partLabel": "Semiconductor Cleanroom Alert 12",
+      "prompt": "What must operators in Lithography Bay 2 do following the pressure drop?",
+      "scriptOrPassage": "Facilities Control: Cleanroom Dispatch to Lithography Bay 2. Differential positive pressure dropped from 15 Pascals to 4 Pascals after Air Handler 3 tripped. Pause wafer lot loading immediately, keep airlock doors sealed, and hold current lots in sealed FOUP pods until particle counts return to ISO Class 3.",
+      "options": [
+        "Open the airlock doors to equalize pressure quickly",
+        "Pause loading, keep airlocks sealed, and hold lots in sealed pods",
+        "Continue loading wafers at half speed",
+        "Evacuate the entire building via the loading dock"
+      ],
+      "correctOption": "Pause loading, keep airlocks sealed, and hold lots in sealed pods",
+      "explanation": "Facilities Control directs operators to halt wafer loading, keep airlocks sealed, and protect wafers in sealed FOUP pods until ISO Class 3 is restored."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t34-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Safety Phraseology 1",
+      "prompt": "In ICAO standard radiotelephony, which response confirms that you both understood an instruction AND will comply with it?",
+      "options": [
+        "Wilco",
+        "Say again",
+        "Roger",
+        "Stand by"
+      ],
+      "correctOption": "Wilco",
+      "explanation": "'Wilco' ('will comply') means the message is understood and will be carried out, whereas 'Roger' only confirms receipt."
+    },
+    {
+      "id": "t34-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Safety Phraseology 2",
+      "prompt": "Why should pilots avoid saying \"Roger\" alone in response to an altitude clearance?",
+      "options": [
+        "ATC frequencies automatically filter out single-word replies.",
+        "\"Roger\" means the crew is unable to comply.",
+        "Altitude clearances require a full readback of the assigned level to verify there was no hearback error.",
+        "\"Roger\" is only used during ground taxiing."
+      ],
+      "correctOption": "Altitude clearances require a full readback of the assigned level to verify there was no hearback error.",
+      "explanation": "Safety-critical clearances (altitude, heading, runway, hold-short) require explicit readback so controllers can catch misheard numbers."
+    },
+    {
+      "id": "t34-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Unambiguous SOP Writing 3",
+      "prompt": "Which instruction in a turbine maintenance checklist is the clearest and least ambiguous?",
+      "options": [
+        "Ensure no valve remains not closed prior to startup.",
+        "Do not fail to avoid leaving the bleed valve unclosed before pressurization.",
+        "The bleed valve should probably be checked for closure around pressurization.",
+        "Verify the bleed valve is fully closed before pressurizing the manifold."
+      ],
+      "correctOption": "Verify the bleed valve is fully closed before pressurizing the manifold.",
+      "explanation": "Active imperative phrasing ('Verify... before...') eliminates double negatives and weak modals ('should probably')."
+    },
+    {
+      "id": "t34-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Safety Phraseology 4",
+      "prompt": "In aviation radio communications, what does the phrase \"Hold short of Runway 09\" strictly require?",
+      "options": [
+        "Stop before the painted holding-position markings and do not enter the runway.",
+        "Reduce taxi speed to five knots while crossing the threshold.",
+        "Cross Runway 09 quickly before traffic lands.",
+        "Line up on Runway 09 and wait for takeoff clearance."
+      ],
+      "correctOption": "Stop before the painted holding-position markings and do not enter the runway.",
+      "explanation": "'Hold short' is an absolute prohibition against crossing the designated runway holding line."
+    },
+    {
+      "id": "t34-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Technical Precision 5",
+      "prompt": "Choose the unambiguous replacement for \"The coolant level must not be below 40% or above 85%\" in a high-stress control-room placard:",
+      "options": [
+        "Coolant should not be non-compliant with 40% or 85%.",
+        "Avoid coolant outside the usual middle zone.",
+        "Keep coolant level within 40%–85%.",
+        "Do not allow coolant to deviate from nominal levels."
+      ],
+      "correctOption": "Keep coolant level within 40%–85%.",
+      "explanation": "Positive numeric bounds ('within 40%–85%') are processed faster under stress than negated ranges or vague terms like 'nominal'."
+    },
+    {
+      "id": "t34-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Safety Phraseology 6",
+      "prompt": "Which phrase should a pilot use to ask ATC to repeat an unintelligible clearance?",
+      "options": [
+        "Over and out",
+        "Say again",
+        "Come back",
+        "Repeat"
+      ],
+      "correctOption": "Say again",
+      "explanation": "Standard radiotelephony uses 'Say again' to request repetition ('Repeat' is avoided because in military/artillery usage it means fire again)."
+    },
+    {
+      "id": "t34-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Incident Report Grammar 7",
+      "prompt": "Select the sentence that states causal sequence without ambiguity:",
+      "options": [
+        "Tripping Breaker 12, the backup generator was not engaged by the switch.",
+        "The breaker tripped while failing to engage the backup generator.",
+        "Having tripped the breaker, the backup generator failed to engage the transfer switch.",
+        "After Breaker 12 tripped, the automatic transfer switch failed to engage the backup generator."
+      ],
+      "correctOption": "After Breaker 12 tripped, the automatic transfer switch failed to engage the backup generator.",
+      "explanation": "The other options contain dangling participles that falsely imply the generator or switch tripped the breaker."
+    },
+    {
+      "id": "t34-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Technical Modals 8",
+      "prompt": "In ISO/IEC technical standards, which modal verb denotes a mandatory compliance requirement rather than a recommendation?",
+      "options": [
+        "shall",
+        "should",
+        "may",
+        "might"
+      ],
+      "correctOption": "shall",
+      "explanation": "In engineering and aviation standards, 'shall' indicates a binding requirement, 'should' indicates a recommendation, and 'may' indicates permission."
+    },
+    {
+      "id": "t34-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Safety Phraseology 9",
+      "prompt": "Why does ICAO standard phraseology use \"Affirm\" and \"Negative\" instead of \"Yes\" and \"No\"?",
+      "options": [
+        "They are required only when speaking to non-native controllers.",
+        "They are shorter to type in ACARS text messages.",
+        "They automatically log the transmission in flight data recorders.",
+        "They are acoustically distinct and less likely to be clipped or confused over noisy VHF radio."
+      ],
+      "correctOption": "They are acoustically distinct and less likely to be clipped or confused over noisy VHF radio.",
+      "explanation": "Two- and three-syllable standardized words ('Affirm', 'Negative') resist radio static clipping far better than single-syllable 'yes/no'."
+    },
+    {
+      "id": "t34-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Unambiguous Escalation 10",
+      "prompt": "Which sentence in a post-incident root-cause brief avoids vague attribution and specifies an actionable owner?",
+      "options": [
+        "Someone in operations should probably review firmware checks before next release.",
+        "Mistakes were made during the firmware rollout and will be looked into soon.",
+        "Firmware v4.2 lacked a rollback checksum; Platform Reliability will enforce automated pre-deploy checksum gates by Friday 18:00 UTC.",
+        "It was noticed that firmware issues caused things to degrade unexpectedly."
+      ],
+      "correctOption": "Firmware v4.2 lacked a rollback checksum; Platform Reliability will enforce automated pre-deploy checksum gates by Friday 18:00 UTC.",
+      "explanation": "Safety-critical engineering communication names the exact defect, responsible team, concrete corrective control, and deadline."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t34-spk-1",
+      "partLabel": "Readback Verification 1 — IFR Departure Clearance",
+      "prompt": "You are the First Officer of Meridian 214. Read back the following clearance accurately and calmly: 'Meridian 214, cleared to Singapore via KUBAR Two Alpha departure, climb and maintain flight level one-two-zero, squawk four-three-two-one, departure frequency one-two-four decimal seven.'",
+      "bulletPoints": [
+        "State destination and SID name clearly",
+        "Confirm assigned flight level digit by digit",
+        "Read back transponder squawk code and departure frequency",
+        "End with your full callsign"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 35
+    },
+    {
+      "id": "t34-spk-2",
+      "partLabel": "Readback Verification 2 — Complex Taxi & Hold-Short",
+      "prompt": "You are taxiing CargoJet 905 in low visibility. Read back: 'CargoJet 905, taxi to Runway Zero-Seven Right via November, cross Runway Zero-Seven Left at November Three, hold short of Runway Zero-Seven Right, contact Tower on one-one-eight decimal niner when holding short.'",
+      "bulletPoints": [
+        "Distinguish clearly between Runway 07 Left (cross) and Runway 07 Right (hold short)",
+        "State taxiway routing accurately",
+        "Confirm Tower frequency and reporting trigger",
+        "Maintain steady, clipped pacing"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 35
+    },
+    {
+      "id": "t34-spk-3",
+      "partLabel": "Readback Verification 3 — High-Voltage Switching Order",
+      "prompt": "You are a substation field engineer receiving a switching order over radio. Read back and request confirmation: 'Open Isolator S-14 on Busbar B, verify zero voltage on all three phases, apply portable earth clamp E-07, and log permit number 8842.'",
+      "bulletPoints": [
+        "Repeat each step in exact sequence",
+        "Pronounce alphanumeric identifiers distinctly",
+        "Confirm safety verification step (zero voltage) before earthing",
+        "Close with a clear confirmation request"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t34-spk-4",
+      "partLabel": "Readback Verification 4 — Missed Approach & Holding",
+      "prompt": "You are flying Oceanic 612. Read back: 'Oceanic 612, go around, climb straight ahead to three thousand feet, then turn left heading two-niner-zero to intercept radial zero-four-five to VOR BALI, hold as published.'",
+      "bulletPoints": [
+        "Confirm go-around action immediately",
+        "Read back altitude, turn direction, and heading",
+        "Confirm radial, navaid, and holding instruction",
+        "Include callsign cleanly"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 35
+    },
+    {
+      "id": "t34-spk-5",
+      "partLabel": "Abnormal Situation Reporting 1 — Bird Strike After Rotation",
+      "prompt": "You are Pilot Monitoring on AeroLink 304. Two minutes after takeoff at 3,500 feet, you experienced a bird strike on the number-one engine with elevated vibration but stable thrust. Report the situation to Departure Control and request vectors for an immediate return.",
+      "bulletPoints": [
+        "Use appropriate urgency prefix (Pan-Pan) and callsign",
+        "State position/altitude and exact nature of the abnormality",
+        "Specify current engine status (vibration vs. available thrust)",
+        "State souls on board, fuel endurance, and requested runway/assistance"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t34-spk-6",
+      "partLabel": "Abnormal Situation Reporting 2 — Medical Diversion",
+      "prompt": "A passenger on your transoceanic flight has suffered suspected cardiac arrest; an onboard physician recommends landing within 40 minutes. Brief Oceanic Center on your diversion request to the nearest suitable airport.",
+      "bulletPoints": [
+        "Declare urgency clearly and identify callsign",
+        "State nature of medical emergency concisely without patient PII",
+        "Request direct routing and priority approach to your chosen alternate",
+        "Request paramedics to meet the aircraft at the arrival gate"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t34-spk-7",
+      "partLabel": "Abnormal Situation Reporting 3 — Chemical Spill in Lab",
+      "prompt": "You are the shift supervisor at a battery materials facility. A 20-liter electrolyte drum cracked during forklift transfer in Bay 3, producing irritating fumes. Deliver a 45-second emergency radio report to Site Safety Control.",
+      "bulletPoints": [
+        "State exact location, substance, and estimated volume",
+        "Confirm personnel evacuation and headcount status",
+        "Report ventilation/containment actions already taken",
+        "Specify immediate hazmat resources needed"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 50
+    },
+    {
+      "id": "t34-spk-8",
+      "partLabel": "Abnormal Situation Reporting 4 — Cloud Region Network Partition",
+      "prompt": "You are the Incident Commander on a live voice bridge. A fiber cut between Availability Zones A and B has caused 18% payment API errors. Deliver a crisp 50-second status update to engineering leads and executive observers.",
+      "bulletPoints": [
+        "State incident severity, customer impact, and start timestamp (UTC)",
+        "Summarize confirmed symptoms vs. unverified hypotheses",
+        "Announce the immediate mitigation action (traffic drain from Zone A)",
+        "Set the exact time for the next bridge update"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 55
+    },
+    {
+      "id": "t34-spk-9",
+      "partLabel": "Root-Cause Incident Briefing 1 — Runway Excursion Investigation",
+      "prompt": "Brief an aviation safety review board on a minor runway excursion where a regional turboprop slid 15 meters past the wet runway end. Present the contributing factors objectively without blaming individuals.",
+      "bulletPoints": [
+        "State the sequence of factual events (weather, touchdown point, braking action)",
+        "Distinguish primary technical/environmental causes from procedural gaps",
+        "Keep tone neutral, blameless, and evidence-based",
+        "Propose two concrete corrective controls"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t34-spk-10",
+      "partLabel": "Root-Cause Incident Briefing 2 — Production Database Lockout",
+      "prompt": "Deliver a 70-second blameless postmortem briefing explaining how an unindexed schema migration locked the checkout table for 14 minutes during peak traffic.",
+      "bulletPoints": [
+        "Explain the technical trigger in plain, unambiguous terms",
+        "State why pre-production staging tests failed to catch the lock",
+        "Outline how service was restored",
+        "Detail two engineering guardrails with clear owners"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t34-spk-11",
+      "partLabel": "Root-Cause Incident Briefing 3 — Wind Turbine Gearbox Failure",
+      "prompt": "You are a reliability engineer briefing operations management on an offshore turbine shutdown caused by a clogged lubrication filter that triggered an over-temperature trip.",
+      "bulletPoints": [
+        "Report the failure timeline and sensor readings accurately",
+        "Explain why the early-warning telemetry alert was missed",
+        "Estimate downtime and parts replacement lead time",
+        "Recommend preventive fleet-wide inspection steps"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t34-spk-12",
+      "partLabel": "Root-Cause Incident Briefing 4 — Automated Warehouse Conveyor Collision",
+      "prompt": "Deliver a concise safety briefing after a barcode scanner misread routed two heavy pallets onto the same merge lane, halting operations for 35 minutes with zero injuries.",
+      "bulletPoints": [
+        "Confirm zero injuries and immediate safety lockout status",
+        "Trace the sensor failure and PLC fallback behavior",
+        "Explain the temporary manual verification workaround",
+        "State the permanent firmware and hardware remediation plan"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 75
+    }
+  ],
+  "writingPrompts": []
+}

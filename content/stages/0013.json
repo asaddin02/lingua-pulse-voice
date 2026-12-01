@@ -1,0 +1,266 @@
+{
+  "stageId": 13,
+  "stageNumber": 13,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Stress in Family & Job Nouns",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Two-syllable noun stress patterns",
+  "vocabTheme": "Teacher, doctor, student, cousin",
+  "stageType": "speaking_drill",
+  "contentStatus": "authored",
+  "tips": {
+    "grammarTitle": "Two-syllable noun stress patterns",
+    "grammarSummary": "Most two-syllable English nouns place strong stress on the FIRST syllable (TEA-cher, DOC-tor, STU-dent, COU-sin) while keeping the second syllable short and relaxed.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "My COUS-in is a DOC-tor at the local clinic.",
+      "That STU-dent asked the TEA-cher a smart question.",
+      "Her FA-ther and MO-ther run a small shop."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia tekanan suku kata cenderung rata, sedangkan dalam bahasa Inggris kata benda dua suku kata hampir selalu menekan suku kata PERTAMA (TEA-cher, bukan tea-CHER).",
+    "vocab": [
+      {
+        "word": "teacher",
+        "pos": "noun",
+        "ipa": "/ˈtiːtʃər/",
+        "meaningEn": "A person who helps students learn",
+        "glossId": "guru",
+        "example": "Our English teacher speaks slowly and clearly."
+      },
+      {
+        "word": "doctor",
+        "pos": "noun",
+        "ipa": "/ˈdɑːktər/",
+        "meaningEn": "A trained person who treats sick people",
+        "glossId": "dokter",
+        "example": "My uncle is a family doctor."
+      },
+      {
+        "word": "student",
+        "pos": "noun",
+        "ipa": "/ˈstuːdənt/",
+        "meaningEn": "Someone who learns at a school or college",
+        "glossId": "pelajar",
+        "example": "Every student has a desk by the window."
+      },
+      {
+        "word": "driver",
+        "pos": "noun",
+        "ipa": "/ˈdraɪvər/",
+        "meaningEn": "Someone whose job is driving a bus or car",
+        "glossId": "sopir",
+        "example": "The bus driver smiled and greeted us."
+      },
+      {
+        "word": "baker",
+        "pos": "noun",
+        "ipa": "/ˈbeɪkər/",
+        "meaningEn": "A person who bakes bread and cakes",
+        "glossId": "pembuat roti",
+        "example": "The baker opens the shop at five a.m."
+      },
+      {
+        "word": "artist",
+        "pos": "noun",
+        "ipa": "/ˈɑːrtɪst/",
+        "meaningEn": "Someone who paints, draws, or creates art",
+        "glossId": "seniman",
+        "example": "Her older brother is a street artist."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s13-ex01",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud, placing clear stress on the first syllable of each job noun.",
+      "targetSentence": "Stress the first syllable: my teacher and doctor live nearby.",
+      "phoneticTip": "Say TEA-cher and DOC-tor with a strong, slightly higher first beat.",
+      "explanation": "First-syllable stress makes two-syllable nouns immediately recognizable."
+    },
+    {
+      "id": "s13-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice syllable rhythm with family and job words.",
+      "targetSentence": "Keep the rhythm smooth: that student wants to live near the park.",
+      "phoneticTip": "Say STU-dent cleanly and keep the short /ɪ/ in \"live\".",
+      "explanation": "Short relaxed second syllables create natural English rhythm."
+    },
+    {
+      "id": "s13-ex03",
+      "type": "speak_phrase",
+      "prompt": "Speak this contrast sentence aloud cleanly.",
+      "targetSentence": "Watch the pitch: the baker works right beside the quiet road.",
+      "phoneticTip": "Drop your pitch on \"road\" at the end of a statement.",
+      "explanation": "Declarative statements normally end with falling pitch."
+    },
+    {
+      "id": "s13-ex04",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence focusing on /θ/ and syllable stress.",
+      "targetSentence": "I think three cousins want to sit in the front seat.",
+      "phoneticTip": "Contrast short /ɪ/ in \"sit\" with long /iː/ in \"seat\".",
+      "explanation": "Combines first-syllable stress on \"COUS-ins\" with vowel length contrast."
+    },
+    {
+      "id": "s13-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read this sentence aloud with clear final sounds.",
+      "targetSentence": "Pronounce each sound: they worked hard and wanted a safe trip.",
+      "phoneticTip": "Say \"worked\" as one syllable (/wɜːrkt/) and \"wanted\" as two (/ˈwɑːntɪd/).",
+      "explanation": "Clean -ed endings and stressed syllables keep speech crisp."
+    },
+    {
+      "id": "s13-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice rising pitch on this Yes/No question.",
+      "targetSentence": "Does the driver live near the ship pier? ↗",
+      "phoneticTip": "Let your pitch rise on \"pier\" to signal a Yes/No question.",
+      "explanation": "Rising pitch distinguishes polite Yes/No questions."
+    },
+    {
+      "id": "s13-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "seat",
+      "options": [
+        "sit",
+        "seat"
+      ],
+      "correctOption": "seat",
+      "minimalPair": {
+        "targetWord": "seat",
+        "contrastWord": "sit",
+        "targetIpa": "/siːt/",
+        "contrastIpa": "/sɪt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Stretch your lips wide for long /iː/ in \"seat\".",
+      "explanation": "\"Seat\" has a long /iː/ vowel, whereas \"sit\" has a short /ɪ/."
+    },
+    {
+      "id": "s13-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen and pick the word you hear (/æ/ vs /ɛ/).",
+      "targetSentence": "men",
+      "options": [
+        "men",
+        "man"
+      ],
+      "correctOption": "men",
+      "minimalPair": {
+        "targetWord": "men",
+        "contrastWord": "man",
+        "targetIpa": "/mɛn/",
+        "contrastIpa": "/mæn/",
+        "phonemeContrast": "/æ/ vs /ɛ/"
+      },
+      "phoneticTip": "Keep your jaw mid-open for /ɛ/ in \"men\" (wider for /æ/ in \"man\").",
+      "explanation": "Distinct /æ/ and /ɛ/ vowels separate singular \"man\" from plural \"men\"."
+    },
+    {
+      "id": "s13-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence.",
+      "targetSentence": "The young artist and the doctor sit on the bench.",
+      "hint": "Listen for \"artist\", \"doctor\", and \"sit\".",
+      "explanation": "Practices hearing first-syllable stressed job nouns."
+    },
+    {
+      "id": "s13-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the family-job sentence.",
+      "targetSentence": "Her brother is a baker who leaves home at five.",
+      "hint": "Listen for \"baker\" and \"leaves\".",
+      "explanation": "Long /iː/ in \"leaves\" contrasts with short /ɪ/ in \"lives\"."
+    },
+    {
+      "id": "s13-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this conversation about family jobs.",
+      "targetSentence": "A: What does your sister do? B: She is a teacher at a primary school. A: That sounds rewarding!",
+      "dialogueLines": [
+        {
+          "speaker": "A",
+          "text": "That sounds rewarding!"
+        },
+        {
+          "speaker": "A",
+          "text": "What does your sister do?"
+        },
+        {
+          "speaker": "B",
+          "text": "She is a teacher at a primary school."
+        }
+      ],
+      "correctOrder": [
+        "A: What does your sister do?",
+        "B: She is a teacher at a primary school.",
+        "A: That sounds rewarding!"
+      ],
+      "explanation": "Job question -> answer -> warm reaction."
+    },
+    {
+      "id": "s13-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick clinic chat.",
+      "targetSentence": "A: Is your uncle a doctor here? B: Yes, he works right across the hall. A: Great, I will say hello to him.",
+      "dialogueLines": [
+        {
+          "speaker": "B",
+          "text": "Yes, he works right across the hall."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, I will say hello to him."
+        },
+        {
+          "speaker": "A",
+          "text": "Is your uncle a doctor here?"
+        }
+      ],
+      "correctOrder": [
+        "A: Is your uncle a doctor here?",
+        "B: Yes, he works right across the hall.",
+        "A: Great, I will say hello to him."
+      ],
+      "explanation": "Question -> confirmation -> polite closing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s13-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Complete: \"That smiling man is ___ father.\"",
+      "targetSentence": "That smiling man is Sari's father.",
+      "options": [
+        "Saris",
+        "Sari's",
+        "of Sari",
+        "Sari"
+      ],
+      "correctOption": "Sari's",
+      "explanation": "Reviews possessive 's from Stage 12."
+    },
+    {
+      "id": "s13-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Complete: \"We visit ___ parents every Sunday.\"",
+      "targetSentence": "We visit our parents every Sunday.",
+      "options": [
+        "our",
+        "we",
+        "us",
+        "their"
+      ],
+      "correctOption": "our",
+      "explanation": "Reviews possessive \"our\" from Stage 11."
+    }
+  ]
+}

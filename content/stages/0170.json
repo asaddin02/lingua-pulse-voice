@@ -1,0 +1,198 @@
+{
+  "stageId": 170,
+  "stageNumber": 170,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Town Hall Community Debate",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "First conditional for real consequences",
+  "vocabTheme": "Public parks, transit, local budget",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "First Conditional for Real Policy Consequences",
+    "grammarSummary": "Use \"If + present simple, will/can/might + base verb\" to explain realistic outcomes during community meetings and budget debates.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If the city expands the bus lane, morning commuters will reach downtown faster.",
+      "If we cut park maintenance now, repair costs will double next year.",
+      "If residents vote for bike paths, local shops will see more foot traffic."
+    ],
+    "indonesianNote": "Pada first conditional, klausa setelah \"if\" selalu memakai present simple (bukan \"will\"): katakan \"If the council builds a park, families will visit\", bukan \"If the council will build a park...\".",
+    "vocab": [
+      {
+        "word": "council",
+        "pos": "noun",
+        "ipa": "/ˈkaʊnsəl/",
+        "meaningEn": "An elected group that manages a city or town",
+        "glossId": "dewan kota",
+        "example": "The city council meets every Tuesday to review neighborhood proposals."
+      },
+      {
+        "word": "transit",
+        "pos": "noun",
+        "ipa": "/ˈtrænzɪt/",
+        "meaningEn": "Public transportation systems such as buses and trains",
+        "glossId": "transportasi umum",
+        "example": "Reliable transit helps residents reach work without owning a car."
+      },
+      {
+        "word": "resident",
+        "pos": "noun",
+        "ipa": "/ˈrɛzɪdənt/",
+        "meaningEn": "A person who lives permanently in a neighborhood",
+        "glossId": "warga setempat",
+        "example": "Every resident can speak for two minutes during the open forum."
+      },
+      {
+        "word": "funding",
+        "pos": "noun",
+        "ipa": "/ˈfʌndɪŋ/",
+        "meaningEn": "Money allocated by a government or group for a project",
+        "glossId": "pendanaan",
+        "example": "Community centers depend on steady local funding for youth classes."
+      },
+      {
+        "word": "pedestrian",
+        "pos": "noun",
+        "ipa": "/pəˈdɛstriən/",
+        "meaningEn": "A person walking rather than traveling in a vehicle",
+        "glossId": "pejalan kaki",
+        "example": "Wider sidewalks keep every pedestrian safer near the elementary school."
+      },
+      {
+        "word": "proposal",
+        "pos": "noun",
+        "ipa": "/prəˈpoʊzəl/",
+        "meaningEn": "A formal plan suggested for discussion and approval",
+        "glossId": "usulan",
+        "example": "Neighbors submitted a detailed proposal to light the riverside trail."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s170-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are at a neighborhood town hall debating the annual budget. The moderator opens the floor on public transit.",
+      "npcLine": "Some residents want to widen the highway instead of funding more buses. What do you think will happen if we invest in buses first?",
+      "prompt": "Explain the realistic benefit using a clear first conditional.",
+      "targetSentence": "If we add more express buses, downtown traffic will ease within months.",
+      "options": [
+        "If we add more express buses, downtown traffic eased within a few months.",
+        "If we add more express buses, downtown traffic will ease within months.",
+        "If we will add more express buses, downtown traffic will ease within months.",
+        "If we added more express buses, downtown traffic will ease within months."
+      ],
+      "correctOption": "If we add more express buses, downtown traffic will ease within months.",
+      "explanation": "Use present simple (\"add\") in the if-clause and \"will + base verb\" in the result clause."
+    },
+    {
+      "id": "s170-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A council member asks about reducing the public park maintenance budget to save money.",
+      "npcLine": "If we freeze park repairs for one year, we can shift that funding elsewhere. Do you see any risk?",
+      "prompt": "Warn politely about the practical consequence.",
+      "targetSentence": "If we delay park repairs now, broken paths will cost twice as much later.",
+      "options": [
+        "If we delay park repairs now, broken paths will cost twice as much later.",
+        "If we freeze park repairs this year, residents will probably not notice any damage.",
+        "If we will delay park repairs now, broken paths will cost twice as much later.",
+        "If we delayed park repairs now, broken paths will cost twice as much later."
+      ],
+      "correctOption": "If we delay park repairs now, broken paths will cost twice as much later.",
+      "explanation": "First conditional cleanly connects a present decision (\"delay\") to a likely future cost (\"will cost\")."
+    },
+    {
+      "id": "s170-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A small business owner worries that creating a pedestrian plaza will hurt local shops.",
+      "npcLine": "I run a bakery on Oak Street. What happens to my customers if cars cannot park right outside?",
+      "prompt": "Reassure the shop owner with a realistic positive consequence.",
+      "targetSentence": "If the street becomes pedestrian friendly, more families will stroll past your bakery.",
+      "options": [
+        "If the street becomes pedestrian friendly, drivers will find cheaper parking on Oak Street.",
+        "If the street became pedestrian friendly, more families will stroll past your bakery.",
+        "If the street becomes pedestrian friendly, more families will stroll past your bakery.",
+        "If the street will become pedestrian friendly, more families will stroll past your bakery."
+      ],
+      "correctOption": "If the street becomes pedestrian friendly, more families will stroll past your bakery.",
+      "explanation": "Links \"becomes\" (present simple) with \"will stroll\" to address a real business concern."
+    },
+    {
+      "id": "s170-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The treasurer asks how the town can keep the budget balanced while funding both parks and transit.",
+      "npcLine": "We cannot pay for both projects in full this spring. How should we phase the proposal?",
+      "prompt": "Suggest a phased approach using a first conditional.",
+      "targetSentence": "If we split the work into two phases, the local budget will stay balanced.",
+      "options": [
+        "If we split the work into two phases, the local budget would stay balanced.",
+        "If we will split the work into two phases, the local budget will stay balanced.",
+        "If we fund both projects in full this spring, the city will avoid any delays.",
+        "If we split the work into two phases, the local budget will stay balanced."
+      ],
+      "correctOption": "If we split the work into two phases, the local budget will stay balanced.",
+      "explanation": "\"If we split... will stay\" proposes a constructive, balanced solution."
+    },
+    {
+      "id": "s170-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Before the final vote, the moderator asks what residents should expect if the proposal passes tonight.",
+      "npcLine": "Could you summarize the timeline for everyone if the council approves this plan tonight?",
+      "prompt": "State the immediate next step clearly.",
+      "targetSentence": "If the council approves it tonight, crews can install the new crosswalks by autumn.",
+      "options": [
+        "If the council approves it tonight, crews can install the new crosswalks by autumn.",
+        "If the council approved it tonight, crews can install the new crosswalks by autumn.",
+        "If the council approve it tonight, crews will installed the new crosswalks by autumn.",
+        "If the council will approve it tonight, crews can install the new crosswalks by autumn."
+      ],
+      "correctOption": "If the council approves it tonight, crews can install the new crosswalks by autumn.",
+      "explanation": "Modal \"can\" in the result clause expresses a realistic capability."
+    },
+    {
+      "id": "s170-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing appeal to the town hall aloud with confident pacing.",
+      "targetSentence": "If we invest in safe streets today, our whole neighborhood will benefit tomorrow.",
+      "phoneticTip": "Pause lightly after \"today\" and emphasize \"whole neighborhood\" and \"benefit\".",
+      "explanation": "A strong first conditional makes public-speaking conclusions memorable and persuasive."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s170-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 169,
+      "prompt": "[Review from Stage 169] Choose the contrast connector: \"___ the park is small, neighbors gather there daily.\"",
+      "targetSentence": "Although the park is small, neighbors gather there daily.",
+      "options": [
+        "Despite",
+        "Because",
+        "Although",
+        "Therefore"
+      ],
+      "correctOption": "Although",
+      "explanation": "Reviews Stage 169: \"Although\" introduces a full contrasting clause."
+    },
+    {
+      "id": "s170-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 167,
+      "prompt": "[Review from Stage 167] Choose the tactful softener: \"I see your point; ___, bus riders need shade too.\"",
+      "targetSentence": "I see your point; however, bus riders need shade too.",
+      "options": [
+        "unless",
+        "because",
+        "since",
+        "however"
+      ],
+      "correctOption": "however",
+      "explanation": "Reviews Stage 167 diplomatic contrast connectors."
+    }
+  ],
+  "contentStatus": "authored"
+}

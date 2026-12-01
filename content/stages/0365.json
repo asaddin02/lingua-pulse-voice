@@ -1,0 +1,199 @@
+{
+  "stageId": 365,
+  "stageNumber": 365,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Series A Partner Pitch & Grill",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Full investor presentation & tough Q&A",
+  "vocabTheme": "Thesis, traction, moat, unit economics",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full investor presentation & tough Q&A",
+    "grammarSummary": "Synthesize your thesis, traction, moat, and unit economics under rapid partner scrutiny using C1 inversion (Not only / Seldom), inverted conditionals (Were / Had), mandative subjunctive, and conditional bargaining (Provided that).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only has net revenue tripled year over year, but our enterprise payback now clears in seven months.",
+      "Were we to pause outbound hiring tomorrow, existing account expansion would still drive forty percent growth.",
+      "It is imperative that our Series A thesis stay anchored in verifiable retention rather than vanity sign-ups."
+    ],
+    "indonesianNote": "Dalam simulasi rapat mitra Seri A, investor menguji konsistensi tesis, traksi, parit pertahanan, dan ekonomi unit secara beruntun. Jawab setiap keberatan dengan struktur C1 yang terukur tanpa kehilangan ketenangan.",
+    "vocab": [
+      {
+        "word": "thesis",
+        "pos": "noun",
+        "ipa": "/ˈθiːsɪs/",
+        "meaningEn": "Core strategic conviction explaining why a venture will win its market",
+        "glossId": "tesis investasi utama",
+        "example": "Our core thesis centers on automated regulatory verification across supply chains."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "Deep, evidence-backed confidence in an investment decision",
+        "glossId": "keyakinan berbasis bukti",
+        "example": "Cohort retention data gave the investment committee strong conviction."
+      },
+      {
+        "word": "capital efficiency",
+        "pos": "noun phrase",
+        "ipa": "/ˈkæpɪtəl ɪˈfɪʃənsi/",
+        "meaningEn": "Ratio of durable recurring revenue generated per dollar of cash burned",
+        "glossId": "efisiensi penggunaan modal",
+        "example": "Superior capital efficiency distinguished our Series A from overfunded peers."
+      },
+      {
+        "word": "unit economics",
+        "pos": "noun phrase",
+        "ipa": "/ˈjuːnɪt ˌɛkəˈnɒmɪks/",
+        "meaningEn": "Direct revenues and costs measured on a single customer basis",
+        "glossId": "ekonomi per unit pelanggan",
+        "example": "Healthy unit economics ensure scale amplifies profit rather than losses."
+      },
+      {
+        "word": "expansion velocity",
+        "pos": "noun phrase",
+        "ipa": "/ɪkˈspænʃən vəˈlɒsəti/",
+        "meaningEn": "Speed at which existing accounts upgrade seats or adopt new modules",
+        "glossId": "kecepatan ekspansi akun",
+        "example": "Rising expansion velocity offset longer legal reviews at global banks."
+      },
+      {
+        "word": "governance",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvərnəns/",
+        "meaningEn": "Formal oversight structure guiding board accountability and shareholder rights",
+        "glossId": "tata kelola perusahaan",
+        "example": "Clean board governance keeps founder and investor incentives aligned."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s365-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are standing before five Series A partners in Jakarta. The managing partner opens the grill by questioning your overarching market thesis.",
+      "npcLine": "Walk us through why your thesis wins now when two earlier startups stalled in this exact category.",
+      "prompt": "Frame your thesis with sharp C1 negative inversion.",
+      "targetSentence": "Not only did mandatory e-invoicing take effect this quarter, but mid-market finance teams now demand automated audit trails.",
+      "options": [
+        "Not only mandatory e-invoicing took effect this quarter, but mid-market finance teams now demand automated audit trails.",
+        "While we have not analyzed every prior entrant's post-mortem, our inbound enterprise velocity validates strong current demand.",
+        "Not only did mandatory e-invoicing take effect this quarter, but mid-market finance teams now demand automated audit trails.",
+        "Those earlier startups entered with under-resourced go-to-market teams and lacked the regional partnerships we built."
+      ],
+      "correctOption": "Not only did mandatory e-invoicing take effect this quarter, but mid-market finance teams now demand automated audit trails.",
+      "explanation": "\"Not only did...\" pairs a concrete regulatory trigger with verified buyer demand."
+    },
+    {
+      "id": "s365-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A finance-focused partner flips straight to your traction chart and questions whether your recent growth relies on unsustainable discounts.",
+      "npcLine": "Your ARR tripled, sure—but how do we know you didn't buy that traction with heavy discounting?",
+      "prompt": "Defend capital efficiency and unit economics using an inverted past conditional.",
+      "targetSentence": "Had we relied on heavy discounting, our gross margin would never have climbed to eighty-one percent.",
+      "options": [
+        "Strategic introductory discounting is standard at Series A to accelerate logo velocity before optimizing margins later.",
+        "Had we relied on heavy discounting, our gross margin would never have climbed to eighty-one percent.",
+        "We are still finalizing our cohort-level gross margin audit with finance, though headline ARR growth remains strong.",
+        "Had we relied on heavy discounting, our annual bookings velocity would have slowed significantly before Series A."
+      ],
+      "correctOption": "Had we relied on heavy discounting, our gross margin would never have climbed to eighty-one percent.",
+      "explanation": "Inverted third conditional proves traction quality with hard margin evidence."
+    },
+    {
+      "id": "s365-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The technical partner presses you on whether a rival ERP suite could absorb your workflow as a free add-on.",
+      "npcLine": "Why won't an ERP giant neutralize your moat by adding a native reconciliation tab next year?",
+      "prompt": "Respond with an inverted second conditional highlighting deep defensibility.",
+      "targetSentence": "Were an ERP vendor to ship a native tab, they would still lack cross-bank real-time verification across forty local institutions.",
+      "options": [
+        "Were an ERP vendor to ship a native tab, they would still lack cross-bank real-time verification across forty local institutions.",
+        "Legacy ERP suites typically move slowly on localized banking features, so a native reconciliation tab is unlikely soon.",
+        "Were an ERP vendor shipping a native tab, they would still lack cross-bank real-time verification across forty institutions.",
+        "Were an ERP giant to launch a native reconciliation tab, we would position ourselves as an attractive acquisition target."
+      ],
+      "correctOption": "Were an ERP vendor to ship a native tab, they would still lack cross-bank real-time verification across forty local institutions.",
+      "explanation": "\"Were an ERP vendor to ship...\" concedes surface overlap while proving structural integration depth."
+    },
+    {
+      "id": "s365-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Another partner tests your capital discipline and asks what happens if enterprise conversion slows during a macro downturn.",
+      "npcLine": "What keeps your burn from spiraling if Q3 enterprise pipeline slows down by thirty percent?",
+      "prompt": "State a firm operational guardrail using the mandative subjunctive.",
+      "targetSentence": "It is imperative that every new sales pod clear a nine-month payback threshold before we unlock additional headcount.",
+      "options": [
+        "If Q3 enterprise pipeline softens by thirty percent, we would raise an insider bridge round to preserve hiring momentum.",
+        "It is imperative that every new sales pod clear a nine-month payback threshold before we unlock additional headcount.",
+        "We prefer staffing sales pods ahead of demand so territory coverage is already in place when procurement rebounds.",
+        "It is imperative that every new sales pod clears a nine-month payback threshold before we unlock additional headcount."
+      ],
+      "correctOption": "It is imperative that every new sales pod clear a nine-month payback threshold before we unlock additional headcount.",
+      "explanation": "Mandative subjunctive (\"imperative that every new sales pod clear\") signals rigorous capital efficiency."
+    },
+    {
+      "id": "s365-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The managing partner closes the Q&A by probing your round terms and board governance expectations.",
+      "npcLine": "If we submit a lead term sheet by Monday, what matters most to you in finalizing this round?",
+      "prompt": "Signal conditional alignment with executive tact.",
+      "targetSentence": "Provided that governance remains balanced and milestone expectations align, we are ready to move swiftly toward a close.",
+      "options": [
+        "Securing the cleanest headline valuation is our main priority, and we can work through board governance details post-close.",
+        "Provided that the initial wire closes on schedule, we are comfortable adopting your standard governance terms unchanged.",
+        "We plan to run a broader six-week process with several regional funds before committing to any lead term sheet.",
+        "Provided that governance remains balanced and milestone expectations align, we are ready to move swiftly toward a close."
+      ],
+      "correctOption": "Provided that governance remains balanced and milestone expectations align, we are ready to move swiftly toward a close.",
+      "explanation": "\"Provided that...\" projects readiness while protecting clean board governance."
+    },
+    {
+      "id": "s365-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final Series A closing statement to the partner table.",
+      "targetSentence": "Seldom do you encounter eighty-percent margins paired with organic enterprise expansion—we would be honored to build this category together.",
+      "phoneticTip": "Pause cleanly at the dash and finish \"together\" with warm, grounded downward pitch.",
+      "explanation": "Blends C1 inversion with a composed, partnership-focused closing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s365-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 364,
+      "prompt": "[Review from Stage 364] Complete the pitch closing: \"___ that this tranche clears in May, our Singapore hub opens in Q3.\"",
+      "targetSentence": "Provided that this tranche clears in May, our Singapore hub opens in Q3.",
+      "options": [
+        "Provided",
+        "Whereas",
+        "Unless",
+        "Despite"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews Stage 364 conditional milestone commitment."
+    },
+    {
+      "id": "s365-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 359,
+      "prompt": "[Review from Stage 359] Select the sentence with accurate C1 negative inversion.",
+      "flawedSentence": "Rarely our enterprise cohorts churn once treasury teams automate monthly reconciliation.",
+      "targetSentence": "Rarely do our enterprise cohorts churn once treasury teams automate monthly reconciliation.",
+      "options": [
+        "Rarely does our enterprise cohorts churn once treasury teams automate monthly reconciliation.",
+        "Rarely our enterprise cohorts do churn once treasury teams automate monthly reconciliation.",
+        "Rarely do our enterprise cohorts churn once treasury teams automate monthly reconciliation.",
+        "Rarely churned our enterprise cohorts once treasury teams automate monthly reconciliation."
+      ],
+      "correctOption": "Rarely do our enterprise cohorts churn once treasury teams automate monthly reconciliation.",
+      "explanation": "Reviews Stage 359 negative inversion with plural subject \"our enterprise cohorts\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

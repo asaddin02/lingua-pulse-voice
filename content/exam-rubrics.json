@@ -1,0 +1,36 @@
+{
+  "disclaimer": "Estimated - not an official score. Practice band ranges are derived from publicly published rubric descriptors and cannot replace official proctored exams.",
+  "ielts_speaking": {
+    "sourceReference": "Publicly published IELTS Speaking Band Descriptors (Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, Pronunciation)",
+    "criteria": [
+      { "name": "Fluency & Coherence", "band5": "Maintains flow with noticeable repetition or self-correction; overuses certain connectives.", "band7": "Speaks at length without noticeable effort; uses a range of connectives flexibly.", "band9": "Speaks fluently with only rare hesitation; develops topics coherently and naturally." },
+      { "name": "Lexical Resource", "band5": "Manages familiar topics but lacks flexibility on unfamiliar ones.", "band7": "Uses vocabulary flexibly including some less common and idiomatic items.", "band9": "Uses vocabulary with full flexibility, precision, and idiomatic naturalness." },
+      { "name": "Grammatical Range & Accuracy", "band5": "Produces basic sentence forms accurately; complex structures often contain errors.", "band7": "Uses a range of complex structures with frequent error-free sentences.", "band9": "Uses a full range of structures naturally and consistently accurately." },
+      { "name": "Pronunciation", "band5": "Generally intelligible; some mispronunciations reduce clarity.", "band7": "Easy to understand with effective use of stress and intonation.", "band9": "Effortless to understand with full range of pronunciation features." }
+    ],
+    "rangeWidth": 0.5
+  },
+  "ielts_writing": {
+    "sourceReference": "Publicly published IELTS Writing Band Descriptors (Task Achievement/Response, Coherence & Cohesion, Lexical Resource, Grammatical Range & Accuracy)",
+    "criteria": [
+      { "name": "Task Response / Achievement", "band5": "Addresses the task partially; position may be unclear or underdeveloped.", "band7": "Addresses all parts of the task with a clear position and relevant support.", "band9": "Fully addresses all parts with a fully developed, well-supported position." },
+      { "name": "Coherence & Cohesion", "band5": "Some organization, but cohesive devices may be repetitive or mechanical.", "band7": "Logically organizes information with clear progression and varied cohesive devices.", "band9": "Uses cohesion effortlessly; paragraphing is skillful and transparent." },
+      { "name": "Lexical Resource", "band5": "Limited range; occasional spelling/word-formation errors cause strain.", "band7": "Sufficient range for flexibility and precision; awareness of style and collocation.", "band9": "Wide, sophisticated lexical range with natural control." },
+      { "name": "Grammatical Range & Accuracy", "band5": "Limited range of structures; complex sentences less accurate than simple ones.", "band7": "Variety of complex structures with frequent error-free sentences.", "band9": "Wide range of structures with full flexibility and accuracy." }
+    ],
+    "rangeWidth": 0.5
+  },
+  "toefl_speaking_writing": {
+    "sourceReference": "Publicly published TOEFL iBT Speaking & Writing Rubrics (0-4 per task, scaled 0-30)",
+    "criteria": [
+      { "name": "Delivery / Organization", "low": "Frequent pauses or unclear progression.", "mid": "Generally clear with minor pacing or cohesion lapses.", "high": "Well-paced, fluid, and logically structured." },
+      { "name": "Language Use", "low": "Limited grammar and vocabulary range.", "mid": "Effective use of basic and some complex structures.", "high": "Precise, varied grammar and academic vocabulary." },
+      { "name": "Topic Development", "low": "Incomplete or loosely connected ideas.", "mid": "Clear response with relevant details.", "high": "Thorough, well-supported synthesis and reasoning." }
+    ],
+    "rangeWidth": 2
+  },
+  "cefr_general": {
+    "sourceReference": "Council of Europe CEFR Global Scale (A1-C2)",
+    "bands": ["A1", "A1+", "A2", "A2+", "B1", "B1+", "B2", "B2+", "C1", "C1+", "C2", "C2+"]
+  }
+}

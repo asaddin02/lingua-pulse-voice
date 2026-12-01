@@ -1,0 +1,307 @@
+{
+  "stageId": 27,
+  "stageNumber": 27,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Evening & Bedtime Routines",
+  "focusTag": "frequency_adverbs",
+  "grammarFocus": "Frequency adverbs (always, usually, never)",
+  "vocabTheme": "Dinner, reading, TV, sleep",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Frequency adverbs (always, usually, never)",
+    "grammarSummary": "Place frequency adverbs (always, usually, often, sometimes, rarely, never) BEFORE the main verb, but AFTER the verb \"to be\" (am/is/are).",
+    "grammarFormula": "Subject + always/usually/often/sometimes/never + main verb (or be + adverb)",
+    "grammarExamples": [
+      "I usually cook a light dinner at seven.",
+      "She always reads a book before sleep.",
+      "He is never late for bed on weekdays."
+    ],
+    "indonesianNote": "Kata keterangan frekuensi (always, usually, often, sometimes, never) diletakkan SEBELUM kata kerja utama (\"I usually watch TV\"), tetapi SESUDAH \"to be\" (\"I am always tired at ten\").",
+    "vocab": [
+      {
+        "word": "always",
+        "pos": "adverb",
+        "ipa": "/ˈɔːlweɪz/",
+        "meaningEn": "Every single time without exception",
+        "glossId": "selalu",
+        "example": "I always turn off my phone before sleep."
+      },
+      {
+        "word": "usually",
+        "pos": "adverb",
+        "ipa": "/ˈjuːʒuəli/",
+        "meaningEn": "Most of the time as a regular habit",
+        "glossId": "biasanya",
+        "example": "We usually eat dinner around seven."
+      },
+      {
+        "word": "sometimes",
+        "pos": "adverb",
+        "ipa": "/ˈsʌmtaɪmz/",
+        "meaningEn": "On some days, but not every day",
+        "glossId": "kadang-kadang",
+        "example": "They sometimes watch a comedy show together."
+      },
+      {
+        "word": "never",
+        "pos": "adverb",
+        "ipa": "/ˈnɛvər/",
+        "meaningEn": "Not at any time; zero percent",
+        "glossId": "tidak pernah",
+        "example": "She never drinks coffee after eight p.m."
+      },
+      {
+        "word": "dinner",
+        "pos": "noun",
+        "ipa": "/ˈdɪnər/",
+        "meaningEn": "The main meal eaten in the evening",
+        "glossId": "makan malam",
+        "example": "My dad often prepares warm soup for dinner."
+      },
+      {
+        "word": "sleep",
+        "pos": "verb",
+        "ipa": "/sliːp/",
+        "meaningEn": "To rest with your eyes closed at night",
+        "glossId": "tidur",
+        "example": "I rarely sleep past eleven on weeknights."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s27-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles with the frequency adverb before the main verb.",
+      "targetSentence": "I usually cook dinner at seven.",
+      "wordTiles": [
+        "i",
+        "usually",
+        "cook",
+        "dinner",
+        "at",
+        "seven",
+        "cooks",
+        "on"
+      ],
+      "hint": "Put \"usually\" right before \"cook\".",
+      "explanation": "Frequency adverbs go before main verbs: \"I usually cook\"."
+    },
+    {
+      "id": "s27-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a bedtime reading habit.",
+      "targetSentence": "She always reads before going to sleep.",
+      "wordTiles": [
+        "she",
+        "always",
+        "reads",
+        "before",
+        "going",
+        "to",
+        "sleep",
+        "read",
+        "never"
+      ],
+      "hint": "Place \"always\" before \"reads\".",
+      "explanation": "Keep the -s on \"reads\" for \"She\" and put \"always\" before it."
+    },
+    {
+      "id": "s27-ex03",
+      "type": "word_bank",
+      "prompt": "Put this evening rule in natural word order.",
+      "targetSentence": "We never watch loud TV at night.",
+      "wordTiles": [
+        "we",
+        "never",
+        "watch",
+        "loud",
+        "tv",
+        "at",
+        "night",
+        "watches",
+        "in"
+      ],
+      "hint": "Place \"never\" between \"We\" and \"watch\".",
+      "explanation": "\"Never\" already makes the sentence negative—do not add \"don't\"."
+    },
+    {
+      "id": "s27-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the right word order: \"My roommate ___ tired after work.\"",
+      "targetSentence": "My roommate is often tired after work.",
+      "options": [
+        "is often",
+        "often are",
+        "are often",
+        "often is"
+      ],
+      "correctOption": "is often",
+      "explanation": "With \"to be\", place the frequency adverb AFTER \"is\" (\"is often\")."
+    },
+    {
+      "id": "s27-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I ___ drink herbal tea before bed.\"",
+      "targetSentence": "I sometimes drink herbal tea before bed.",
+      "options": [
+        "sometime",
+        "am sometimes",
+        "never not",
+        "sometimes"
+      ],
+      "correctOption": "sometimes",
+      "explanation": "Use \"sometimes\" (with -s) directly before the main verb \"drink\"."
+    },
+    {
+      "id": "s27-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the adverb placement error.",
+      "flawedSentence": "They eat usually dinner together at home.",
+      "targetSentence": "They usually eat dinner together at home.",
+      "options": [
+        "They usually eat dinner together at home.",
+        "They eat usually dinner together at home.",
+        "Usually eat they dinner together at home.",
+        "They are usually eat dinner at home."
+      ],
+      "correctOption": "They usually eat dinner together at home.",
+      "explanation": "Place \"usually\" before the main verb \"eat\", not after it."
+    },
+    {
+      "id": "s27-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact bedtime habit.",
+      "targetSentence": "He rarely checks his phone every night.",
+      "hint": "Listen for \"rarely\" and \"every night\".",
+      "explanation": "\"Rarely\" means very seldom, placed before \"checks\"."
+    },
+    {
+      "id": "s27-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this evening routine aloud with natural stress.",
+      "targetSentence": "I always stretch and usually sleep by ten.",
+      "phoneticTip": "Give \"usually\" three smooth syllables (/ˈjuːʒuəli/) and stress \"ten\".",
+      "explanation": "Combining two frequency adverbs describes a realistic nightly habit."
+    },
+    {
+      "id": "s27-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya tidak pernah minum kopi di malam hari.",
+      "prompt": "Translate into English: \"Saya tidak pernah minum kopi di malam hari.\"",
+      "targetSentence": "I never drink coffee at night.",
+      "options": [
+        "I drink never coffee in night.",
+        "I don't never drink coffee at night.",
+        "I never drink coffee at night.",
+        "I always drink coffee at night."
+      ],
+      "correctOption": "I never drink coffee at night.",
+      "explanation": "Gunakan \"I never drink\" tanpa \"don't\" agar tidak terjadi negasi ganda."
+    },
+    {
+      "id": "s27-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We often read quiet stories before going to bed.\"",
+      "targetSentence": "Kami sering membaca cerita ringan sebelum tidur.",
+      "options": [
+        "Mereka selalu memasak makan malam pukul enam.",
+        "Kami sering membaca cerita ringan sebelum tidur.",
+        "Kami tidak pernah menonton televisi di ruang tamu.",
+        "Dia jarang bangun pagi pada hari kerja."
+      ],
+      "correctOption": "Kami sering membaca cerita ringan sebelum tidur.",
+      "explanation": "\"Often\" berarti \"sering\" dan \"before going to bed\" berarti \"sebelum tidur\"."
+    },
+    {
+      "id": "s27-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each frequency adverb with its Indonesian meaning.",
+      "targetSentence": "Matched four frequency adverbs.",
+      "pairs": [
+        {
+          "left": "always",
+          "right": "selalu"
+        },
+        {
+          "left": "usually",
+          "right": "biasanya"
+        },
+        {
+          "left": "sometimes",
+          "right": "kadang-kadang"
+        },
+        {
+          "left": "never",
+          "right": "tidak pernah"
+        }
+      ],
+      "explanation": "Core frequency adverbs from 100% to 0%."
+    },
+    {
+      "id": "s27-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this evening routine chat into natural order.",
+      "targetSentence": "Grace: How do you relax after dinner? Omar: I usually read for twenty minutes. Grace: That sounds nice—I often listen to calm music.",
+      "dialogueLines": [
+        {
+          "speaker": "Omar",
+          "text": "I usually read for twenty minutes."
+        },
+        {
+          "speaker": "Grace",
+          "text": "That sounds nice—I often listen to calm music."
+        },
+        {
+          "speaker": "Grace",
+          "text": "How do you relax after dinner?"
+        }
+      ],
+      "correctOrder": [
+        "Grace: How do you relax after dinner?",
+        "Omar: I usually read for twenty minutes.",
+        "Grace: That sounds nice—I often listen to calm music."
+      ],
+      "explanation": "Ask about the habit -> answer with \"usually\" -> share your own routine."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s27-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 26,
+      "prompt": "[Review from Stage 26] Complete: \"She ___ her English notes every evening.\"",
+      "targetSentence": "She studies her English notes every evening.",
+      "options": [
+        "studys",
+        "studying",
+        "study",
+        "studies"
+      ],
+      "correctOption": "studies",
+      "explanation": "Reviews Stage 26: consonant + y becomes -ies for \"she\"."
+    },
+    {
+      "id": "s27-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 17,
+      "prompt": "[Review from Stage 17] Complete: \"___ lamp beside my bed is very bright.\"",
+      "targetSentence": "This lamp beside my bed is very bright.",
+      "options": [
+        "Those",
+        "They",
+        "This",
+        "These"
+      ],
+      "correctOption": "This",
+      "explanation": "Reviews Stage 17 singular nearby demonstrative \"This\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

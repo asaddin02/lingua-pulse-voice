@@ -1,0 +1,322 @@
+{
+  "stageId": 276,
+  "stageNumber": 276,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Explaining A/B Test Results Objectively",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Distinguishing correlation vs. causation",
+  "vocabTheme": "Variant, sample size, uplift, baseline",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Distinguishing correlation vs. causation in experiments",
+    "grammarSummary": "Avoid overclaiming causality by hedging uncertain outcomes with \"might have\" or \"could have\", contrasting weak signals with \"Despite + -ing\", and guiding next steps with \"We might want to...\".",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Holiday traffic might have inflated Variant B's uplift rather than the headline change itself.",
+      "Despite showing a four-percent lift over baseline, the sample size remains too narrow for a rollout.",
+      "We might want to extend the experiment another week before calling a winner."
+    ],
+    "indonesianNote": "Saat memaparkan hasil uji A/B, hindari klaim sebab-akibat yang terlalu mutlak jika sampel masih kecil. Gunakan modal deduksi seperti \"might have\" atau \"could have\" untuk membedakan korelasi dari penyebab pasti.",
+    "vocab": [
+      {
+        "word": "variant",
+        "pos": "noun",
+        "ipa": "/ˈvɛriənt/",
+        "meaningEn": "An experimental version of a page or feature being tested",
+        "glossId": "varian pengujian",
+        "example": "Variant B simplified the pricing table from five rows to three."
+      },
+      {
+        "word": "sample size",
+        "pos": "noun",
+        "ipa": "/ˈsæmpəl saɪz/",
+        "meaningEn": "The total number of users included in an experiment",
+        "glossId": "ukuran sampel",
+        "example": "A small sample size makes early conversion jumps unreliable."
+      },
+      {
+        "word": "uplift",
+        "pos": "noun",
+        "ipa": "/ˈʌplɪft/",
+        "meaningEn": "A measurable percentage gain over the control group",
+        "glossId": "peningkatan performa",
+        "example": "The cleaner signup button produced a steady six-percent uplift."
+      },
+      {
+        "word": "baseline",
+        "pos": "noun",
+        "ipa": "/ˈbeɪslaɪn/",
+        "meaningEn": "The starting measurement used as a comparison benchmark",
+        "glossId": "tolok ukur awal",
+        "example": "We measured every checkout test against our March baseline."
+      },
+      {
+        "word": "correlation",
+        "pos": "noun",
+        "ipa": "/ˌkɔːrəˈleɪʃən/",
+        "meaningEn": "A statistical link between two trends without proving cause",
+        "glossId": "hubungan korelasi",
+        "example": "Higher ad spend showed correlation with clicks but not with paid upgrades."
+      },
+      {
+        "word": "confounder",
+        "pos": "noun",
+        "ipa": "/kənˈfaʊndər/",
+        "meaningEn": "An outside factor that distorts an experiment's observed results",
+        "glossId": "faktor pengganggu data",
+        "example": "A weekend flash sale acted as a confounder during our pricing test."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s276-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to hedge a possible external factor in an A/B test.",
+      "targetSentence": "Weekend email promos might have distorted our baseline conversion numbers.",
+      "wordTiles": [
+        "weekend",
+        "email",
+        "promos",
+        "might",
+        "have",
+        "distorted",
+        "our",
+        "baseline",
+        "conversion",
+        "numbers",
+        "has",
+        "proved"
+      ],
+      "hint": "Use \"might have distorted\" to flag a possible confounder.",
+      "explanation": "Hedging with \"might have\" signals analytical rigor when external traffic overlaps with a test."
+    },
+    {
+      "id": "s276-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that recommends gathering more data before deciding.",
+      "targetSentence": "We might want to double the sample size before shipping Variant B.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "double",
+        "the",
+        "sample",
+        "size",
+        "before",
+        "shipping",
+        "variant",
+        "b",
+        "halve",
+        "after"
+      ],
+      "hint": "Start with \"We might want to\" and end with \"shipping Variant B\".",
+      "explanation": "Diplomatic phrasing encourages teams to wait for statistical confidence."
+    },
+    {
+      "id": "s276-ex03",
+      "type": "word_bank",
+      "prompt": "Put the objective contrast sentence in order.",
+      "targetSentence": "Despite posting an early uplift, the layout showed no lasting correlation with retention.",
+      "wordTiles": [
+        "despite",
+        "posting",
+        "an",
+        "early",
+        "uplift",
+        "the",
+        "layout",
+        "showed",
+        "no",
+        "lasting",
+        "correlation",
+        "with",
+        "retention",
+        "because",
+        "high"
+      ],
+      "hint": "Begin with \"Despite posting an early uplift\".",
+      "explanation": "\"Despite + -ing\" separates short-term excitement from durable user impact."
+    },
+    {
+      "id": "s276-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the experiment debrief: \"An unplanned outage on Tuesday ___ skewed the control group's completion rate.\"",
+      "targetSentence": "An unplanned outage on Tuesday could have skewed the control group's completion rate.",
+      "options": [
+        "must had",
+        "can have",
+        "could has",
+        "could have"
+      ],
+      "correctOption": "could have",
+      "explanation": "Use \"could have + past participle\" to note a plausible past distortion."
+    },
+    {
+      "id": "s276-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the statistical priority line: \"What ___ most is isolating whether the copy change caused the uplift.\"",
+      "targetSentence": "What matters most is isolating whether the copy change caused the uplift.",
+      "options": [
+        "matter",
+        "matters",
+        "is matter",
+        "mattering"
+      ],
+      "correctOption": "matters",
+      "explanation": "The cleft subject \"What\" takes the singular third-person verb \"matters\"."
+    },
+    {
+      "id": "s276-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conditional and grammar error.",
+      "flawedSentence": "Had we ran the test across two full cycles, we would have spotted the confounder.",
+      "targetSentence": "Had we run the test across two full cycles, we would have spotted the confounder.",
+      "options": [
+        "Had we ran the test across two full cycles, we would spotted the confounder.",
+        "If we had ran the test across two full cycles, we will have spotted the confounder.",
+        "Had we run the test across two full cycles, we would have spotted the confounder.",
+        "Had we running the test across two full cycles, we would have spotted the confounder."
+      ],
+      "correctOption": "Had we run the test across two full cycles, we would have spotted the confounder.",
+      "explanation": "The past participle of \"run\" is \"run\" (not \"ran\"), so the inverted third conditional is \"Had we run...\"."
+    },
+    {
+      "id": "s276-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact data-review sentence.",
+      "targetSentence": "In spite of matching our baseline closely, Variant A kept checkout errors lower.",
+      "hint": "Listen for \"In spite of matching\" and \"Variant A\".",
+      "explanation": "Comparing secondary guardrails like error rates prevents misleading wins."
+    },
+    {
+      "id": "s276-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this balanced A/B test conclusion aloud.",
+      "targetSentence": "The new banner must have attracted curious clicks without raising paid subscriptions.",
+      "phoneticTip": "Stress \"must have attracted\" and \"without raising\" to highlight the contrast.",
+      "explanation": "Objective reporting distinguishes vanity clicks from downstream business outcomes."
+    },
+    {
+      "id": "s276-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling penting adalah memverifikasi ukuran sampel sebelum menyimpulkan penyebabnya.",
+      "prompt": "Translate into English: \"Yang paling penting adalah memverifikasi ukuran sampel sebelum menyimpulkan penyebabnya.\"",
+      "targetSentence": "What matters most is verifying the sample size before claiming causation.",
+      "options": [
+        "What matter most is verify the sample size before claiming causation.",
+        "What matters most is hiding the sample size after launching the banner.",
+        "The least important part is verifying the sample size before testing.",
+        "What matters most is verifying the sample size before claiming causation."
+      ],
+      "correctOption": "What matters most is verifying the sample size before claiming causation.",
+      "explanation": "\"Yang paling penting adalah\" translates crisply into \"What matters most is\"."
+    },
+    {
+      "id": "s276-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite seeing higher clicks, we cannot prove the headline caused the lift.\"",
+      "targetSentence": "Meskipun melihat klik lebih tinggi, kita belum bisa membuktikan judul tersebut menyebabkan kenaikannya.",
+      "options": [
+        "Karena klik turun drastis, kita langsung menghapus semua varian pengujian.",
+        "Judul halaman baru terbukti menggandakan pendapatan dalam satu malam.",
+        "Meskipun melihat klik lebih tinggi, kita belum bisa membuktikan judul tersebut menyebabkan kenaikannya.",
+        "Ukuran sampel sudah cukup besar sehingga kita tidak perlu meninjau data lagi."
+      ],
+      "correctOption": "Meskipun melihat klik lebih tinggi, kita belum bisa membuktikan judul tersebut menyebabkan kenaikannya.",
+      "explanation": "Captures both the concessive opener and the distinction between correlation and proof."
+    },
+    {
+      "id": "s276-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each experimentation term with its Indonesian meaning.",
+      "targetSentence": "Matched four A/B testing terms.",
+      "pairs": [
+        {
+          "left": "variant",
+          "right": "varian pengujian"
+        },
+        {
+          "left": "sample size",
+          "right": "ukuran sampel"
+        },
+        {
+          "left": "uplift",
+          "right": "peningkatan performa"
+        },
+        {
+          "left": "baseline",
+          "right": "tolok ukur awal"
+        }
+      ],
+      "explanation": "Core experimentation vocabulary for product analytics meetings."
+    },
+    {
+      "id": "s276-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this experiment readout discussion into logical order.",
+      "targetSentence": "PM: Variant B is up five percent, so should we ship it tonight? Data Lead: Hold on—an external newsletter blast might have driven that spike yesterday. PM: Fair point, so we might want to rerun the test on clean traffic.",
+      "dialogueLines": [
+        {
+          "speaker": "Data Lead",
+          "text": "Hold on—an external newsletter blast might have driven that spike yesterday."
+        },
+        {
+          "speaker": "PM",
+          "text": "Fair point, so we might want to rerun the test on clean traffic."
+        },
+        {
+          "speaker": "PM",
+          "text": "Variant B is up five percent, so should we ship it tonight?"
+        }
+      ],
+      "correctOrder": [
+        "PM: Variant B is up five percent, so should we ship it tonight?",
+        "Data Lead: Hold on—an external newsletter blast might have driven that spike yesterday.",
+        "PM: Fair point, so we might want to rerun the test on clean traffic."
+      ],
+      "explanation": "Initial shipping question -> flag potential confounder -> agree to rerun cleanly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s276-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 246,
+      "prompt": "[Review from Stage 246] Complete the third conditional: \"If the team had segmented mobile users earlier, they ___ caught the skew.\"",
+      "targetSentence": "If the team had segmented mobile users earlier, they would have caught the skew.",
+      "options": [
+        "will have",
+        "would have",
+        "would had",
+        "have"
+      ],
+      "correctOption": "would have",
+      "explanation": "Third conditionals pair \"had + past participle\" with \"would have + past participle\"."
+    },
+    {
+      "id": "s276-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 274,
+      "prompt": "[Review from Stage 274] Choose the right preposition: \"Paid retention plateaued ___ eighty-four percent across both cohorts.\"",
+      "targetSentence": "Paid retention plateaued at eighty-four percent across both cohorts.",
+      "options": [
+        "at",
+        "by",
+        "over",
+        "into"
+      ],
+      "correctOption": "at",
+      "explanation": "Reviews Stage 274 preposition \"plateau at\" for a stable metric level."
+    }
+  ],
+  "contentStatus": "authored"
+}

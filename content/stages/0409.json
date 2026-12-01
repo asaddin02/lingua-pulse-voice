@@ -1,0 +1,321 @@
+{
+  "stageId": 409,
+  "stageNumber": 409,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Defending an Unpopular Long-Term Bet",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Principled conviction + empirical caveats",
+  "vocabTheme": "R&D, patience, competitive moat",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Defending an Unpopular Long-Term Bet",
+    "grammarSummary": "Defending a multi-year R&D bet against short-term earnings pressure requires pairing principled conviction with honest empirical caveats—using negative inversion, inverted conditionals, and explicit stage-gate conditions.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Seldom have durable competitive moats been built by chasing single-quarter margin optics.",
+      "Were we to starve core R&D today, our differentiation would vanish within twenty-four months.",
+      "We will maintain full funding provided that the prototype clears its Q4 latency benchmark."
+    ],
+    "indonesianNote": "Saat mempertahankan investasi R&D jangka panjang di hadapan investor yang skeptis, padukan keyakinan strategis dengan batasan empiris yang terukur (stage-gate) agar tidak terkesan keras kepala.",
+    "vocab": [
+      {
+        "word": "competitive moat",
+        "pos": "noun",
+        "ipa": "/kəmˈpɛtətɪv moʊt/",
+        "meaningEn": "A durable structural advantage that shields a firm from rivals",
+        "glossId": "keunggulan kompetitif tahan lama",
+        "example": "Proprietary verification data widens our competitive moat every quarter."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "Firm, evidence-backed belief in a long-term strategic choice",
+        "glossId": "keyakinan strategis",
+        "example": "Leading an unpopular shift requires quiet conviction backed by telemetry."
+      },
+      {
+        "word": "myopic",
+        "pos": "adjective",
+        "ipa": "/maɪˈɑːpɪk/",
+        "meaningEn": "Overly focused on immediate gains at the expense of future health",
+        "glossId": "berpandangan sempit jangka pendek",
+        "example": "Cutting foundational research to lift one quarter's profit would be myopic."
+      },
+      {
+        "word": "stage-gate",
+        "pos": "noun",
+        "ipa": "/steɪdʒ ɡeɪt/",
+        "meaningEn": "A predefined checkpoint determining whether a project earns more funding",
+        "glossId": "gerbang evaluasi bertahap",
+        "example": "Every multi-year research initiative operates under strict quarterly stage-gates."
+      },
+      {
+        "word": "compounding",
+        "pos": "adjective",
+        "ipa": "/kəmˈpaʊndɪŋ/",
+        "meaningEn": "Growing cumulatively as early gains generate larger future returns",
+        "glossId": "berlipat ganda bertahap",
+        "example": "Infrastructure reliability delivers compounding retention gains across enterprise cohorts."
+      },
+      {
+        "word": "empirical",
+        "pos": "adjective",
+        "ipa": "/ɪmˈpɪrɪkəl/",
+        "meaningEn": "Grounded in measured observation and testing rather than intuition",
+        "glossId": "berdasarkan data empiris",
+        "example": "Our board expects empirical evidence before expanding any experimental budget."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s409-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to defend long-term R&D using negative inversion.",
+      "targetSentence": "Seldom do durable competitive moats emerge from myopic quarterly cuts.",
+      "wordTiles": [
+        "seldom",
+        "do",
+        "durable",
+        "competitive",
+        "moats",
+        "emerge",
+        "from",
+        "myopic",
+        "quarterly",
+        "cuts",
+        "does",
+        "emerged"
+      ],
+      "hint": "Use inverted 'do' with plural subject 'durable competitive moats'.",
+      "explanation": "Plural subject takes 'do' + base verb 'emerge' in negative inversion."
+    },
+    {
+      "id": "s409-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted hypothetical showing the cost of underinvesting in R&D.",
+      "targetSentence": "Were we to halt core research now, rivals would erode our lead.",
+      "wordTiles": [
+        "were",
+        "we",
+        "to",
+        "halt",
+        "core",
+        "research",
+        "now",
+        "rivals",
+        "would",
+        "erode",
+        "our",
+        "lead",
+        "halting",
+        "was"
+      ],
+      "hint": "Start with 'Were we to halt'.",
+      "explanation": "Frames the strategic downside objectively without sounding defensive."
+    },
+    {
+      "id": "s409-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to pair patience with disciplined stage-gate accountability.",
+      "targetSentence": "It is essential that our research bet meet empirical milestones each quarter.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "our",
+        "research",
+        "bet",
+        "meet",
+        "empirical",
+        "milestones",
+        "each",
+        "quarter",
+        "meets",
+        "met"
+      ],
+      "hint": "Use bare infinitive 'meet' after 'essential that'.",
+      "explanation": "Mandative subjunctive assures skeptics that patience is paired with rigor."
+    },
+    {
+      "id": "s409-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the balanced defense: \"Not only ___ this architecture cut inference costs over time, it also locks in high switching barriers.\"",
+      "targetSentence": "Not only will this architecture cut inference costs over time, it also locks in high switching barriers.",
+      "options": [
+        "have",
+        "is",
+        "are",
+        "will"
+      ],
+      "correctOption": "will",
+      "explanation": "Future auxiliary 'will' inverts before 'this architecture' + base verb 'cut'."
+    },
+    {
+      "id": "s409-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the stage-gate commitment: \"We will scale the hardware division ___ that pilot yields exceed ninety-four percent by November.\"",
+      "targetSentence": "We will scale the hardware division provided that pilot yields exceed ninety-four percent by November.",
+      "options": [
+        "provided",
+        "albeit",
+        "seldom",
+        "rarely"
+      ],
+      "correctOption": "provided",
+      "explanation": "'Provided that' ties continued capital deployment to an objective empirical threshold."
+    },
+    {
+      "id": "s409-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the inverted third conditional.",
+      "flawedSentence": "Had we bowed to short-term criticism in 2023, our platform would never reached profitability.",
+      "targetSentence": "Had we bowed to short-term criticism in 2023, our platform would never have reached profitability.",
+      "options": [
+        "Had we bowed to short-term criticism in 2023, our platform will never reach profitability.",
+        "Had we bowed to short-term criticism in 2023, our platform would never have reached profitability.",
+        "If had we bowed to short-term criticism in 2023, our platform would never have reached profitability.",
+        "Had we bowing to short-term criticism in 2023, our platform never reached profitability."
+      ],
+      "correctOption": "Had we bowed to short-term criticism in 2023, our platform would never have reached profitability.",
+      "explanation": "The result clause of a past counterfactual requires 'would (never) have + past participle'."
+    },
+    {
+      "id": "s409-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact R&D defense statement.",
+      "targetSentence": "Little did short-term analysts realize how quickly our compounding data advantage would widen.",
+      "hint": "Listen for negative inversion 'Little did... realize'.",
+      "explanation": "'Little did + subject + base verb' frames an overlooked long-term dynamic."
+    },
+    {
+      "id": "s409-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this boardroom defense aloud with steady conviction.",
+      "targetSentence": "It is imperative that we evaluate a three-year infrastructure bet by its empirical trajectory rather than next month's noise.",
+      "phoneticTip": "Stress 'three-year', 'empirical trajectory', and 'noise' with calm downward authority.",
+      "explanation": "Balances principled patience with measurable accountability."
+    },
+    {
+      "id": "s409-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jarang sekali keunggulan kompetitif yang tahan lama terbangun hanya dari keputusan jangka pendek.",
+      "prompt": "Translate into executive C1 English: \"Jarang sekali keunggulan kompetitif yang tahan lama terbangun hanya dari keputusan jangka pendek.\"",
+      "targetSentence": "Rarely is a durable competitive moat built on short-term decisions alone.",
+      "options": [
+        "Always short-term decisions build a competitive moat faster than R&D.",
+        "Provided that we cut R&D, a durable competitive moat will appear.",
+        "Rarely is a durable competitive moat built on short-term decisions alone.",
+        "Rarely a durable competitive moat is building on short-term decisions."
+      ],
+      "correctOption": "Rarely is a durable competitive moat built on short-term decisions alone.",
+      "explanation": "Passive negative inversion ('Rarely is + subject + past participle') fits formal strategy prose."
+    },
+    {
+      "id": "s409-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Our disciplined stage-gates ensure that strategic conviction never turns into blind stubbornness.\"",
+      "targetSentence": "Gerbang evaluasi bertahap yang disiplin memastikan keyakinan strategis tidak berubah menjadi sikap keras kepala.",
+      "options": [
+        "Evaluasi bertahap sering menghambat tim mengambil keputusan strategis yang berani.",
+        "Sikap keras kepala diperlukan agar proyek riset dapat melewati semua gerbang evaluasi.",
+        "Gerbang evaluasi bertahap yang disiplin memastikan keyakinan strategis tidak berubah menjadi sikap keras kepala.",
+        "Keyakinan strategis hanya berlaku jika seluruh investor langsung menyetujui anggaran."
+      ],
+      "correctOption": "Gerbang evaluasi bertahap yang disiplin memastikan keyakinan strategis tidak berubah menjadi sikap keras kepala.",
+      "explanation": "Menerjemahkan kontras antara 'strategic conviction' dan 'blind stubbornness' secara idiomatis."
+    },
+    {
+      "id": "s409-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each R&D strategy term with its Indonesian gloss.",
+      "targetSentence": "Matched four long-term strategy terms.",
+      "pairs": [
+        {
+          "left": "competitive moat",
+          "right": "keunggulan kompetitif tahan lama"
+        },
+        {
+          "left": "myopic",
+          "right": "berpandangan sempit jangka pendek"
+        },
+        {
+          "left": "stage-gate",
+          "right": "gerbang evaluasi bertahap"
+        },
+        {
+          "left": "empirical",
+          "right": "berdasarkan data empiris"
+        }
+      ],
+      "explanation": "Core vocabulary for defending multi-year investments."
+    },
+    {
+      "id": "s409-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this boardroom R&D defense exchange in logical sequence.",
+      "targetSentence": "Director: Why keep funding the silicon lab when it drags operating margin down three points? CTO: Because the custom pipeline will cut inference costs forty percent once volume scales next year. Director: Fair enough—let's keep it funded, provided that Q3 benchmarks confirm those unit economics.",
+      "dialogueLines": [
+        {
+          "speaker": "Director",
+          "text": "Fair enough—let's keep it funded, provided that Q3 benchmarks confirm those unit economics."
+        },
+        {
+          "speaker": "Director",
+          "text": "Why keep funding the silicon lab when it drags operating margin down three points?"
+        },
+        {
+          "speaker": "CTO",
+          "text": "Because the custom pipeline will cut inference costs forty percent once volume scales next year."
+        }
+      ],
+      "correctOrder": [
+        "Director: Why keep funding the silicon lab when it drags operating margin down three points?",
+        "CTO: Because the custom pipeline will cut inference costs forty percent once volume scales next year.",
+        "Director: Fair enough—let's keep it funded, provided that Q3 benchmarks confirm those unit economics."
+      ],
+      "explanation": "Margin challenge -> quantified long-term payoff -> conditional stage-gate approval."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s409-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 407,
+      "prompt": "[Review from Stage 407] Choose the joint-venture term: \"Both sides agreed that ___ created during the partnership will be co-owned.\"",
+      "targetSentence": "Both sides agreed that foreground IP created during the partnership will be co-owned.",
+      "options": [
+        "foreground IP",
+        "buyout",
+        "cadence",
+        "candor"
+      ],
+      "correctOption": "foreground IP",
+      "explanation": "Reviews 'foreground IP' from Stage 407."
+    },
+    {
+      "id": "s409-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 288,
+      "prompt": "[Review from Stage 288] Complete the workplace preference phrasing: \"I'd ___ we validate the benchmark internally before sharing projections with analysts.\"",
+      "targetSentence": "I'd rather we validated the benchmark internally before sharing projections with analysts.",
+      "options": [
+        "sooner to",
+        "prefer",
+        "better",
+        "rather"
+      ],
+      "correctOption": "rather",
+      "explanation": "Reviews B2 'would rather + subject + past tense' for diplomatic preference."
+    }
+  ],
+  "contentStatus": "authored"
+}

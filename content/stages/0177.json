@@ -1,0 +1,318 @@
+{
+  "stageId": 177,
+  "stageNumber": 177,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Setting the Scene with Past Perfect",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Past perfect (had + past participle)",
+  "vocabTheme": "Missed flights, unexpected twists",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past Perfect for Earlier Background Events",
+    "grammarSummary": "Use \"had + past participle\" to show that one past event happened before another past event—essential for explaining missed flights and plot twists clearly.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "By the time we reached Gate 14, the boarding door had closed.",
+      "She realized she had packed her charger in the checked suitcase.",
+      "The airline had rebooked us automatically before we even joined the queue."
+    ],
+    "indonesianNote": "Past perfect (\"had + V3\") digunakan untuk menunjukkan peristiwa yang sudah terjadi lebih dulu sebelum peristiwa lampau lainnya. Gunakan pola ini bersama penanda waktu seperti \"by the time\", \"before\", atau \"already\".",
+    "vocab": [
+      {
+        "word": "boarding",
+        "pos": "noun",
+        "ipa": "/ˈbɔːrdɪŋ/",
+        "meaningEn": "The process of passengers getting onto a plane or ship",
+        "glossId": "proses naik pesawat",
+        "example": "Boarding had ended five minutes before our shuttle reached the terminal."
+      },
+      {
+        "word": "rebook",
+        "pos": "verb",
+        "ipa": "/ˌriːˈbʊk/",
+        "meaningEn": "To reserve a new ticket after a missed or canceled trip",
+        "glossId": "memesan ulang tiket",
+        "example": "Luckily, the desk agent had rebooked our seats on the evening flight."
+      },
+      {
+        "word": "layover",
+        "pos": "noun",
+        "ipa": "/ˈleɪoʊvər/",
+        "meaningEn": "A short waiting stop between two connecting flights",
+        "glossId": "transit penerbangan",
+        "example": "Our brief layover stretched into six hours after the storm hit."
+      },
+      {
+        "word": "twist",
+        "pos": "noun",
+        "ipa": "/twɪst/",
+        "meaningEn": "An unexpected turn of events in a real story",
+        "glossId": "kejutan tak terduga",
+        "example": "In a funny twist, the airline had upgraded us to window seats."
+      },
+      {
+        "word": "voucher",
+        "pos": "noun",
+        "ipa": "/ˈvaʊtʃər/",
+        "meaningEn": "A printed or digital coupon covering a meal or hotel stay",
+        "glossId": "kupon pengganti",
+        "example": "Staff had printed meal vouchers before the delay announcement finished."
+      },
+      {
+        "word": "stranded",
+        "pos": "adjective",
+        "ipa": "/ˈstrændɪd/",
+        "meaningEn": "Stuck somewhere without an immediate way to travel onward",
+        "glossId": "terjebak di perjalanan",
+        "example": "Dozens of travelers felt stranded after the final ferry had departed."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s177-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain why you missed your flight.",
+      "targetSentence": "When we reached the counter, the flight had closed.",
+      "wordTiles": [
+        "when",
+        "we",
+        "reached",
+        "the",
+        "counter",
+        "the",
+        "flight",
+        "had",
+        "closed",
+        "has",
+        "closing"
+      ],
+      "hint": "Use \"had closed\" for the earlier action.",
+      "explanation": "\"Had closed\" happened before \"we reached the counter\"."
+    },
+    {
+      "id": "s177-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a packing mistake you discovered late.",
+      "targetSentence": "I noticed I had packed my passport inside the checked bag.",
+      "wordTiles": [
+        "i",
+        "noticed",
+        "i",
+        "had",
+        "packed",
+        "my",
+        "passport",
+        "inside",
+        "the",
+        "checked",
+        "bag",
+        "have",
+        "packing"
+      ],
+      "hint": "Put \"had packed\" after \"I noticed I\".",
+      "explanation": "Packing happened earlier than noticing, so it uses past perfect \"had packed\"."
+    },
+    {
+      "id": "s177-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to share a lucky travel twist.",
+      "targetSentence": "The airline had upgraded our tickets before we reached the lounge.",
+      "wordTiles": [
+        "the",
+        "airline",
+        "had",
+        "upgraded",
+        "our",
+        "tickets",
+        "before",
+        "we",
+        "reached",
+        "the",
+        "lounge",
+        "has",
+        "upgrade"
+      ],
+      "hint": "Start with \"The airline had upgraded\".",
+      "explanation": "Past perfect sets up the surprise that occurred before arriving at the lounge."
+    },
+    {
+      "id": "s177-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the timeline: \"By the time the shuttle arrived, the last ferry ___ already departed.\"",
+      "targetSentence": "By the time the shuttle arrived, the last ferry had already departed.",
+      "options": [
+        "was",
+        "had",
+        "did",
+        "has"
+      ],
+      "correctOption": "had",
+      "explanation": "\"By the time + past simple\" pairs naturally with past perfect \"had departed\"."
+    },
+    {
+      "id": "s177-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the explanation: \"He felt calm during the layover because he ___ booked a refundable hotel.\"",
+      "targetSentence": "He felt calm during the layover because he had booked a refundable hotel.",
+      "options": [
+        "have",
+        "is",
+        "would",
+        "had"
+      ],
+      "correctOption": "had",
+      "explanation": "Booking the hotel happened before the layover, requiring \"had booked\"."
+    },
+    {
+      "id": "s177-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past perfect verb form.",
+      "flawedSentence": "She realized she has missed the connecting train by two minutes.",
+      "targetSentence": "She realized she had missed the connecting train by two minutes.",
+      "options": [
+        "She realized she have missed the connecting train by two minutes.",
+        "She realized she was missed the connecting train by two minutes.",
+        "She realized she had missed the connecting train by two minutes.",
+        "She realized she had miss the connecting train by two minutes."
+      ],
+      "correctOption": "She realized she had missed the connecting train by two minutes.",
+      "explanation": "Match past-tense \"realized\" with past perfect \"had missed\" (not present perfect \"has missed\")."
+    },
+    {
+      "id": "s177-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the airport announcement story.",
+      "targetSentence": "Thankfully, the gate agent had printed our hotel vouchers before midnight.",
+      "hint": "Listen for \"had printed our hotel vouchers\".",
+      "explanation": "Shows an earlier helpful action completed before midnight."
+    },
+    {
+      "id": "s177-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this unexpected travel twist aloud with clear phrasing.",
+      "targetSentence": "We rushed to the gate, only to learn the airline had delayed boarding.",
+      "phoneticTip": "Pause lightly before \"only to learn\" to build a natural storytelling twist.",
+      "explanation": "\"Had delayed\" explains the surprise waiting at the gate."
+    },
+    {
+      "id": "s177-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saat kami tiba di gerbang, pesawat sudah berangkat sepuluh menit sebelumnya.",
+      "prompt": "Translate into English: \"Saat kami tiba di gerbang, pesawat sudah berangkat sepuluh menit sebelumnya.\"",
+      "targetSentence": "When we arrived at the gate, the plane had departed ten minutes earlier.",
+      "options": [
+        "When we arrived at the gate, the plane had departed ten minutes earlier.",
+        "When we arrived at the gate, the plane has departing earlier.",
+        "Before the plane had landed, we arrived at the gate early.",
+        "When we arrive at the gate, the plane departs ten minutes ago."
+      ],
+      "correctOption": "When we arrived at the gate, the plane had departed ten minutes earlier.",
+      "explanation": "Use past perfect \"had departed\" for the action that finished before arrival."
+    },
+    {
+      "id": "s177-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I checked my email and saw that the airline had rebooked my seat.\"",
+      "targetSentence": "Saya memeriksa email dan melihat bahwa maskapai sudah memesan ulang kursi saya.",
+      "options": [
+        "Saya memeriksa email dan melihat bahwa maskapai sudah memesan ulang kursi saya.",
+        "Saya mengirim email agar maskapai menutup loket tiket lebih cepat.",
+        "Maskapai meminta saya membeli koper baru sebelum naik pesawat.",
+        "Saya lupa memeriksa email sehingga tiket saya hangus kemarin sore."
+      ],
+      "correctOption": "Saya memeriksa email dan melihat bahwa maskapai sudah memesan ulang kursi saya.",
+      "explanation": "\"Had rebooked\" translates naturally as \"sudah memesan ulang\"."
+    },
+    {
+      "id": "s177-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each travel-twist word with its Indonesian meaning.",
+      "targetSentence": "Matched four airport and travel-twist terms.",
+      "pairs": [
+        {
+          "left": "layover",
+          "right": "transit penerbangan"
+        },
+        {
+          "left": "rebook",
+          "right": "memesan ulang tiket"
+        },
+        {
+          "left": "voucher",
+          "right": "kupon pengganti"
+        },
+        {
+          "left": "stranded",
+          "right": "terjebak di perjalanan"
+        }
+      ],
+      "explanation": "Practical B1 vocabulary for handling unexpected flight changes."
+    },
+    {
+      "id": "s177-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this airport rebooking conversation in logical order.",
+      "targetSentence": "Agent: Why did you miss your morning connection to Osaka? Traveler: Our first flight landed late, so boarding had closed before we arrived. Agent: No worries—our system had already reserved you a seat at four.",
+      "dialogueLines": [
+        {
+          "speaker": "Agent",
+          "text": "No worries—our system had already reserved you a seat at four."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Why did you miss your morning connection to Osaka?"
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Our first flight landed late, so boarding had closed before we arrived."
+        }
+      ],
+      "correctOrder": [
+        "Agent: Why did you miss your morning connection to Osaka?",
+        "Traveler: Our first flight landed late, so boarding had closed before we arrived.",
+        "Agent: No worries—our system had already reserved you a seat at four."
+      ],
+      "explanation": "Question -> past perfect explanation -> helpful resolution."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s177-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 176,
+      "prompt": "[Review from Stage 176] Complete the past state: \"That small terminal ___ have only two gates.\"",
+      "targetSentence": "That small terminal used to have only two gates.",
+      "options": [
+        "would",
+        "was using",
+        "use to",
+        "used to"
+      ],
+      "correctOption": "used to",
+      "explanation": "Reviews Stage 176: use \"used to\" for past states like \"have\"."
+    },
+    {
+      "id": "s177-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 160,
+      "prompt": "[Review from Stage 160] Complete the rebooking request: \"Could I get a full ___ since the train was canceled?\"",
+      "targetSentence": "Could I get a full refund since the train was canceled?",
+      "options": [
+        "receipt",
+        "luggage",
+        "refund",
+        "platform"
+      ],
+      "correctOption": "refund",
+      "explanation": "Reviews Stage 160 emergency travel rebooking vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

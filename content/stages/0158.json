@@ -1,0 +1,266 @@
+{
+  "stageId": 158,
+  "stageNumber": 158,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Natural Pacing in 1-Minute Stories",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Pausing at thought groups",
+  "vocabTheme": "Travel & weekend storytelling",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Pausing at thought groups",
+    "grammarSummary": "Sound calm and clear when telling a one-minute travel story by grouping words into meaningful chunks (thought groups), pausing briefly between phrases, and letting pitch rise slightly mid-story and fall at the end.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Last Saturday morning ↗ / we took the early ferry ↗ / across the calm bay ↘.",
+      "On the coastal road ↗ / we stopped for hot tea ↗ / and watched the morning light ↘.",
+      "By the time we got back ↗ / everyone felt tired ↗ / yet very happy ↘."
+    ],
+    "indonesianNote": "Saat bercerita dalam bahasa Inggris, jangan terburu-buru membaca satu kalimat tanpa jeda. Beri jeda singkat di antara kelompok makna (thought groups) dan turunkan nada di akhir kalimat agar pendengar mudah mengikuti alur ceritamu.",
+    "vocab": [
+      {
+        "word": "pacing",
+        "pos": "noun",
+        "ipa": "/ˈpeɪsɪŋ/",
+        "meaningEn": "The steady speed and rhythm of your speech",
+        "glossId": "tempo bicara",
+        "example": "Calm pacing makes a one-minute travel story enjoyable."
+      },
+      {
+        "word": "pause",
+        "pos": "verb",
+        "ipa": "/pɔːz/",
+        "meaningEn": "To stop speaking briefly between ideas",
+        "glossId": "berjeda",
+        "example": "Pause for a beat after time phrases like \"Last Sunday\"."
+      },
+      {
+        "word": "ferry",
+        "pos": "noun",
+        "ipa": "/ˈfɛri/",
+        "meaningEn": "A boat that carries passengers across water",
+        "glossId": "kapal feri",
+        "example": "We caught the sunrise ferry to the small island."
+      },
+      {
+        "word": "viewpoint",
+        "pos": "noun",
+        "ipa": "/ˈvjuːpɔɪnt/",
+        "meaningEn": "A high spot where you stop to admire scenery",
+        "glossId": "titik pandang",
+        "example": "From the hill viewpoint, we saw three fishing boats."
+      },
+      {
+        "word": "souvenir",
+        "pos": "noun",
+        "ipa": "/ˌsuːvəˈnɪər/",
+        "meaningEn": "A small item kept to remember a trip",
+        "glossId": "oleh-oleh",
+        "example": "I bought a painted postcard as a weekend souvenir."
+      },
+      {
+        "word": "sunset",
+        "pos": "noun",
+        "ipa": "/ˈsʌnsɛt/",
+        "meaningEn": "The evening time when the sun goes down",
+        "glossId": "matahari terbenam",
+        "example": "We stayed on the pier until the orange sunset faded."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s158-ex01",
+      "type": "speak_phrase",
+      "prompt": "Read this story opener aloud, pausing briefly after \"morning\" and \"ferry\".",
+      "targetSentence": "Early Sunday morning, we caught a very small ferry to the island.",
+      "phoneticTip": "Lift your pitch slightly on \"morning\" (↗) and drop cleanly on \"island\" (↘).",
+      "explanation": "Setting time first with a short pause anchors the listener in your story."
+    },
+    {
+      "id": "s158-ex02",
+      "type": "speak_phrase",
+      "prompt": "Shadow this scenic travel line with smooth thought-group pacing.",
+      "targetSentence": "Along the quiet road, the bright morning light lit up three green hills.",
+      "phoneticTip": "Group \"Along the quiet road\" together, then stress \"light\" and \"three green hills\".",
+      "explanation": "Grouping prepositional phrases keeps longer sentences effortless to speak."
+    },
+    {
+      "id": "s158-ex03",
+      "type": "speak_phrase",
+      "prompt": "Speak this midpoint event with clear rhythm and natural contrast.",
+      "targetSentence": "At noon, they found a full cafe, so we chose a bench outside.",
+      "phoneticTip": "Pause lightly at both commas and stress \"full\" and \"outside\".",
+      "explanation": "Pausing before \"so\" highlights the cause-and-effect turn in a story."
+    },
+    {
+      "id": "s158-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice telling a small surprise moment with expressive pacing.",
+      "targetSentence": "We wanted to leave before dusk, yet the golden sky kept us there.",
+      "phoneticTip": "Hold a brief beat before \"yet\" to build a gentle contrast.",
+      "explanation": "Short pauses before \"yet\" or \"but\" make storytelling sound genuinely conversational."
+    },
+    {
+      "id": "s158-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read this relaxing evening line aloud with calm falling intonation.",
+      "targetSentence": "After dinner, we shared a warm cup of tea and talked about the day.",
+      "phoneticTip": "Keep \"After dinner\" smooth, and let your voice fall gently on \"day\".",
+      "explanation": "Falling pitch at the end signals that your thought is complete."
+    },
+    {
+      "id": "s158-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing line for a one-minute weekend story.",
+      "targetSentence": "On the ride back, I thought about how safe and peaceful the trip felt.",
+      "phoneticTip": "Pause after \"back\" and pronounce \"safe\" (/f/) clearly before \"and peaceful\".",
+      "explanation": "A steady closing rhythm wraps up a one-minute story gracefully."
+    },
+    {
+      "id": "s158-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "road",
+      "options": [
+        "load",
+        "road"
+      ],
+      "correctOption": "road",
+      "minimalPair": {
+        "targetWord": "road",
+        "contrastWord": "load",
+        "targetIpa": "/roʊd/",
+        "contrastIpa": "/loʊd/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Curl your tongue back without touching the roof of your mouth for /r/ in \"road\".",
+      "explanation": "\"Road\" begins with /r/, whereas \"load\" starts with tongue-tip /l/."
+    },
+    {
+      "id": "s158-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/v/ vs /f/).",
+      "targetSentence": "ferry",
+      "options": [
+        "ferry",
+        "very"
+      ],
+      "correctOption": "ferry",
+      "minimalPair": {
+        "targetWord": "ferry",
+        "contrastWord": "very",
+        "targetIpa": "/ˈfɛri/",
+        "contrastIpa": "/ˈvɛri/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Listen for the voiceless puff of air on /f/ in \"ferry\".",
+      "explanation": "\"Ferry\" uses voiceless /f/, contrasting with voiced /v/ in \"very\"."
+    },
+    {
+      "id": "s158-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact travel story sentence.",
+      "targetSentence": "By sunset, the coastal road looked very calm and bright.",
+      "hint": "Notice the short pause after \"By sunset\".",
+      "explanation": "Listening to thought groups helps you catch every word accurately."
+    },
+    {
+      "id": "s158-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the weekend story line you hear.",
+      "targetSentence": "We packed our bags early and arrived back before rain started.",
+      "hint": "Listen for the crisp -ed endings on \"packed\" and \"arrived\".",
+      "explanation": "Clear phrasing separates each action in a sequence."
+    },
+    {
+      "id": "s158-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this weekend story exchange into natural order.",
+      "targetSentence": "Lina: How was your quick trip to the coast? Dan: It was great—we took the morning ferry and walked to the viewpoint. Lina: That sounds lovely, did you stay until sunset?",
+      "dialogueLines": [
+        {
+          "speaker": "Lina",
+          "text": "That sounds lovely, did you stay until sunset?"
+        },
+        {
+          "speaker": "Lina",
+          "text": "How was your quick trip to the coast?"
+        },
+        {
+          "speaker": "Dan",
+          "text": "It was great—we took the morning ferry and walked to the viewpoint."
+        }
+      ],
+      "correctOrder": [
+        "Lina: How was your quick trip to the coast?",
+        "Dan: It was great—we took the morning ferry and walked to the viewpoint.",
+        "Lina: That sounds lovely, did you stay until sunset?"
+      ],
+      "explanation": "Open-ended question -> two-part summary -> follow-up question."
+    },
+    {
+      "id": "s158-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this brief souvenir chat into natural flow.",
+      "targetSentence": "Siti: Did you pick up any souvenirs on the island? Noah: Yes, I found a hand-painted cup at a tiny stall. Siti: Nice find—I bet it reminds you of that sunny day!",
+      "dialogueLines": [
+        {
+          "speaker": "Noah",
+          "text": "Yes, I found a hand-painted cup at a tiny stall."
+        },
+        {
+          "speaker": "Siti",
+          "text": "Nice find—I bet it reminds you of that sunny day!"
+        },
+        {
+          "speaker": "Siti",
+          "text": "Did you pick up any souvenirs on the island?"
+        }
+      ],
+      "correctOrder": [
+        "Siti: Did you pick up any souvenirs on the island?",
+        "Noah: Yes, I found a hand-painted cup at a tiny stall.",
+        "Siti: Nice find—I bet it reminds you of that sunny day!"
+      ],
+      "explanation": "Ask about souvenirs -> share the find -> warm comment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s158-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 157,
+      "prompt": "[Review from Stage 157] Complete: \"I have ___ visited that island three times.\"",
+      "targetSentence": "I have already visited that island three times.",
+      "options": [
+        "yet",
+        "yesterday",
+        "ago",
+        "already"
+      ],
+      "correctOption": "already",
+      "explanation": "Use \"already\" between \"have\" and the past participle."
+    },
+    {
+      "id": "s158-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 153,
+      "prompt": "[Review from Stage 153] Choose the right word: \"She ___ the ferry was leaving soon.\"",
+      "targetSentence": "She said the ferry was leaving soon.",
+      "options": [
+        "bed",
+        "bad",
+        "said",
+        "sad"
+      ],
+      "correctOption": "said",
+      "explanation": "\"Said\" (/sɛd/) is the past tense of \"say\", contrasting with \"sad\" (/sæd/)."
+    }
+  ],
+  "contentStatus": "authored"
+}

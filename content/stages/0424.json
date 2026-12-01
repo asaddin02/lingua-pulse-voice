@@ -1,0 +1,323 @@
+{
+  "stageId": 424,
+  "stageNumber": 424,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Precision Collocations & Near-Synonyms",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Mitigate vs. alleviate, staunch vs. ardent",
+  "vocabTheme": "Journalistic, academic & executive nuance",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Mitigate vs. alleviate, staunch vs. ardent",
+    "grammarSummary": "At C2, near-synonyms are rarely interchangeable. You \"mitigate\" risk or damage (reduce severity), whereas you \"alleviate\" pain, poverty, or congestion (relieve suffering); a \"staunch\" ally is steadfastly loyal, while an \"ardent\" supporter radiates passionate enthusiasm.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the new hedge, I am not entirely convinced we have mitigated currency risk.",
+      "Be that as it may, emergency subsidies only alleviate hardship temporarily.",
+      "Try as critics might to paint her as dogmatic, she remained a staunch defender of open data."
+    ],
+    "indonesianNote": "Pada tingkat C2, sinonim dekat tidak bisa ditukar sembarangan: \"mitigate\" selalu berpasangan dengan risiko/dampak negatif, sedangkan \"alleviate\" untuk rasa sakit atau beban penderitaan; \"staunch\" menekankan kesetiaan teguh, sementara \"ardent\" menekankan semangat yang berkobar.",
+    "vocab": [
+      {
+        "word": "mitigate",
+        "pos": "verb",
+        "ipa": "/ˈmɪtɪɡeɪt/",
+        "meaningEn": "To make a risk, loss, or harmful impact less severe",
+        "glossId": "mengurangi dampak risiko",
+        "example": "Diversifying suppliers helped mitigate exposure to port disruptions."
+      },
+      {
+        "word": "alleviate",
+        "pos": "verb",
+        "ipa": "/əˈliːvieɪt/",
+        "meaningEn": "To relieve physical pain, distress, or chronic hardship",
+        "glossId": "meringankan penderitaan atau beban",
+        "example": "Targeted transit vouchers can alleviate commuting strain for hourly workers."
+      },
+      {
+        "word": "staunch",
+        "pos": "adjective",
+        "ipa": "/stɔːntʃ/",
+        "meaningEn": "Unwaveringly loyal, firm, and dependable in support",
+        "glossId": "setia dan teguh pendirian",
+        "example": "He has long been a staunch advocate for independent journalism."
+      },
+      {
+        "word": "ardent",
+        "pos": "adjective",
+        "ipa": "/ˈɑːrdənt/",
+        "meaningEn": "Intensely enthusiastic, passionate, or fervent",
+        "glossId": "sangat bersemangat dan bergairah",
+        "example": "Ardent fans queued overnight for the director's retrospective screening."
+      },
+      {
+        "word": "exacerbate",
+        "pos": "verb",
+        "ipa": "/ɪɡˈzæsərbeɪt/",
+        "meaningEn": "To make an already difficult problem or tension significantly worse",
+        "glossId": "memperburuk keadaan",
+        "example": "Vague communication during layoffs only exacerbates employee anxiety."
+      },
+      {
+        "word": "tacit",
+        "pos": "adjective",
+        "ipa": "/ˈtæsɪt/",
+        "meaningEn": "Understood or implied without being stated openly",
+        "glossId": "tersirat tanpa diucapkan",
+        "example": "Her silence at the briefing signaled tacit approval of the draft."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s424-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to distinguish risk mitigation with a C2 concession.",
+      "targetSentence": "Notwithstanding rapid patches, I am not entirely convinced they mitigated systemic risk.",
+      "wordTiles": [
+        "notwithstanding",
+        "rapid",
+        "patches",
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "they",
+        "mitigated",
+        "systemic",
+        "risk",
+        "alleviated",
+        "although"
+      ],
+      "hint": "Pair \"systemic risk\" with \"mitigated\", not \"alleviated\".",
+      "explanation": "\"Mitigate\" collocates naturally with risk and exposure; \"alleviate\" pairs with suffering or strain."
+    },
+    {
+      "id": "s424-ex02",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a journalistic concession about urban relief.",
+      "targetSentence": "Be that as it may, widening highways hardly alleviates chronic urban congestion.",
+      "wordTiles": [
+        "be",
+        "that",
+        "as",
+        "it",
+        "may",
+        "widening",
+        "highways",
+        "hardly",
+        "alleviates",
+        "chronic",
+        "urban",
+        "congestion",
+        "mitigates",
+        "being"
+      ],
+      "hint": "Open with \"Be that as it may\" and use \"hardly alleviates\".",
+      "explanation": "\"Alleviate congestion\" is an established journalistic collocation paired here with understated \"hardly\"."
+    },
+    {
+      "id": "s424-ex03",
+      "type": "word_bank",
+      "prompt": "Build an inverted concession highlighting steadfast institutional support.",
+      "targetSentence": "Try as lobbyists might, the senator remained a staunch defender of privacy.",
+      "wordTiles": [
+        "try",
+        "as",
+        "lobbyists",
+        "might",
+        "the",
+        "senator",
+        "remained",
+        "a",
+        "staunch",
+        "defender",
+        "of",
+        "privacy",
+        "ardent",
+        "may"
+      ],
+      "hint": "Use \"staunch defender\" for steadfast political loyalty.",
+      "explanation": "\"Staunch defender\" captures unwavering loyalty far more precisely than \"ardent\"."
+    },
+    {
+      "id": "s424-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the exact verb for worsening an existing problem: \"Suffice it to say, sudden tariff hikes will only ___ supply bottlenecks.\"",
+      "targetSentence": "Suffice it to say, sudden tariff hikes will only exacerbate supply bottlenecks.",
+      "options": [
+        "exacerbate",
+        "placate",
+        "mitigate",
+        "alleviate"
+      ],
+      "correctOption": "exacerbate",
+      "explanation": "\"Exacerbate\" means to intensify an existing problem such as bottlenecks or tensions."
+    },
+    {
+      "id": "s424-ex05",
+      "type": "fill_blank",
+      "prompt": "Pick the precise adjective for unspoken consent: \"The board offered ___ approval, albeit without signing off on extra headcount.\"",
+      "targetSentence": "The board offered tacit approval, albeit without signing off on extra headcount.",
+      "options": [
+        "ardent",
+        "tacit",
+        "staunch",
+        "blunt"
+      ],
+      "correctOption": "tacit",
+      "explanation": "\"Tacit approval\" is a fixed executive collocation meaning implied consent."
+    },
+    {
+      "id": "s424-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence with natural C2 collocations throughout.",
+      "flawedSentence": "Notwithstanding generous grants, the clinic could not mitigate patient pain or stop staunch fans from crowding the gate.",
+      "targetSentence": "Notwithstanding generous grants, the clinic could not alleviate patient pain or calm ardent protesters at the gate.",
+      "options": [
+        "Notwithstanding generous grants, the clinic could not exacerbate patient pain or reward tacit protesters at the gate.",
+        "Notwithstanding generous grants, the clinic could not alleviate compliance risk or satisfy staunch enthusiasts at the gate.",
+        "Notwithstanding generous grants, the clinic could not mitigate patient pain or calm staunch protesters at the gate.",
+        "Notwithstanding generous grants, the clinic could not alleviate patient pain or calm ardent protesters at the gate."
+      ],
+      "correctOption": "Notwithstanding generous grants, the clinic could not alleviate patient pain or calm ardent protesters at the gate.",
+      "explanation": "\"Alleviate pain\" and \"ardent protesters\" respect precise semantic collocation."
+    },
+    {
+      "id": "s424-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this editorial sentence.",
+      "targetSentence": "Suffice it to say, tacit tolerance of leaks only exacerbates institutional distrust.",
+      "hint": "Listen for \"tacit tolerance\" and \"exacerbates\".",
+      "explanation": "Combines two high-precision academic/journalistic collocations."
+    },
+    {
+      "id": "s424-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this nuanced policy critique with crisp, deliberate emphasis.",
+      "targetSentence": "She is an ardent reformer, albeit hardly naive about how slowly legislation moves.",
+      "phoneticTip": "Stress \"ardent\" and \"hardly\" cleanly, keeping a slight pause before \"albeit\".",
+      "explanation": "Balances passionate conviction (\"ardent\") against realistic restraint (\"hardly naive\")."
+    },
+    {
+      "id": "s424-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meski demikian, kebijakan baru ini dapat mengurangi dampak risiko tanpa memperburuk beban operasional.",
+      "prompt": "Translate into precise C2 English: \"Meski demikian, kebijakan baru ini dapat mengurangi dampak risiko tanpa memperburuk beban operasional.\"",
+      "targetSentence": "Be that as it may, this new policy can mitigate risk without exacerbating operational strain.",
+      "options": [
+        "Notwithstanding this policy, operational strain will staunchly mitigate every risk.",
+        "Be that as it may, this new policy can alleviate risk without improving operational strain.",
+        "Be that as it may, this new policy can mitigate risk without exacerbating operational strain.",
+        "Suffice it to say, this policy ardently ignores operational strain and risk."
+      ],
+      "correctOption": "Be that as it may, this new policy can mitigate risk without exacerbating operational strain.",
+      "explanation": "\"Mengurangi dampak risiko\" pairs with \"mitigate risk\" and \"memperburuk\" maps to \"exacerbating\"."
+    },
+    {
+      "id": "s424-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Notwithstanding vocal opposition, he remained a staunch ally of the regional climate accord.\"",
+      "targetSentence": "Terlepas dari tentangan keras, ia tetap menjadi sekutu setia kesepakatan iklim regional tersebut.",
+      "options": [
+        "Terlepas dari tentangan keras, ia tetap menjadi sekutu setia kesepakatan iklim regional tersebut.",
+        "Meskipun setuju secara tersirat, ia tidak pernah mengenal isi kesepakatan iklim regional.",
+        "Karena tentangan keras, ia langsung menarik dukungan dari kesepakatan iklim regional tersebut.",
+        "Dengan semangat sesaat, ia menolak semua pasal dalam kesepakatan iklim regional tersebut."
+      ],
+      "correctOption": "Terlepas dari tentangan keras, ia tetap menjadi sekutu setia kesepakatan iklim regional tersebut.",
+      "explanation": "\"Staunch ally\" diterjemahkan paling tepat sebagai \"sekutu setia\"."
+    },
+    {
+      "id": "s424-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each C2 precision word with its exact Indonesian meaning.",
+      "targetSentence": "Matched four C2 precision verbs and adjectives.",
+      "pairs": [
+        {
+          "left": "mitigate",
+          "right": "mengurangi dampak risiko"
+        },
+        {
+          "left": "alleviate",
+          "right": "meringankan penderitaan atau beban"
+        },
+        {
+          "left": "exacerbate",
+          "right": "memperburuk keadaan"
+        },
+        {
+          "left": "tacit",
+          "right": "tersirat tanpa diucapkan"
+        }
+      ],
+      "explanation": "Reinforces crisp distinctions among high-frequency C2 collocations."
+    },
+    {
+      "id": "s424-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this editorial meeting discussion into coherent sequence.",
+      "targetSentence": "Editor: Should our headline say the stimulus will mitigate household poverty? Reporter: Better to use \"alleviate\" for poverty and reserve \"mitigate\" for inflation risk in the subhead. Editor: Good catch—precision collocations keep our reporting authoritative, albeit concise.",
+      "dialogueLines": [
+        {
+          "speaker": "Editor",
+          "text": "Good catch—precision collocations keep our reporting authoritative, albeit concise."
+        },
+        {
+          "speaker": "Editor",
+          "text": "Should our headline say the stimulus will mitigate household poverty?"
+        },
+        {
+          "speaker": "Reporter",
+          "text": "Better to use \"alleviate\" for poverty and reserve \"mitigate\" for inflation risk in the subhead."
+        }
+      ],
+      "correctOrder": [
+        "Editor: Should our headline say the stimulus will mitigate household poverty?",
+        "Reporter: Better to use \"alleviate\" for poverty and reserve \"mitigate\" for inflation risk in the subhead.",
+        "Editor: Good catch—precision collocations keep our reporting authoritative, albeit concise."
+      ],
+      "explanation": "Drafting query -> collocation correction -> editorial sign-off."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s424-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 421,
+      "prompt": "[Review from Stage 421] Complete the idiom: \"Refusing to invest in QA is just ___ corners that will cost us later.\"",
+      "targetSentence": "Refusing to invest in QA is just cutting corners that will cost us later.",
+      "options": [
+        "moving",
+        "cutting",
+        "missing",
+        "biting"
+      ],
+      "correctOption": "cutting",
+      "explanation": "Reviews \"cut corners\" from Stage 421."
+    },
+    {
+      "id": "s424-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 422,
+      "prompt": "[Review from Stage 422] Complete the business metaphor: \"Rising freight rates created a serious ___ for exporters.\"",
+      "targetSentence": "Rising freight rates created a serious headwind for exporters.",
+      "options": [
+        "moat",
+        "runway",
+        "tailwind",
+        "headwind"
+      ],
+      "correctOption": "headwind",
+      "explanation": "Reviews \"headwind\" for external obstacles from Stage 422."
+    }
+  ],
+  "contentStatus": "authored"
+}

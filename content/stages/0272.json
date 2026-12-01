@@ -1,0 +1,320 @@
+{
+  "stageId": 272,
+  "stageNumber": 272,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Narrating a Live Product Walkthrough",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Present simple + participle clauses",
+  "vocabTheme": "Dashboard, click-through, latency, UX",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present simple + participle clauses in live demos",
+    "grammarSummary": "Narrate on-screen actions in the present simple paired with participle clauses, while using B2 workplace framing like \"What matters most is...\" and \"Despite + -ing\" to spotlight user value.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Clicking the filter icon, the dashboard refreshes live metrics without increasing latency.",
+      "What matters most is that new users complete onboarding in under ninety seconds.",
+      "Despite handling heavy traffic, the checkout flow stays responsive across mobile screens."
+    ],
+    "indonesianNote": "Saat memandu demo produk secara langsung, gunakan present simple untuk menggambarkan aksi di layar dan klausa partisip (-ing) agar transisi antar fitur terdengar ringkas dan profesional.",
+    "vocab": [
+      {
+        "word": "dashboard",
+        "pos": "noun",
+        "ipa": "/ˈdæʃbɔːrd/",
+        "meaningEn": "A central screen displaying live metrics and controls",
+        "glossId": "dasbor pemantauan",
+        "example": "Opening the analytics dashboard, managers spot regional spikes immediately."
+      },
+      {
+        "word": "click-through",
+        "pos": "noun",
+        "ipa": "/ˈklɪk θruː/",
+        "meaningEn": "The act of clicking a link or prompt to proceed",
+        "glossId": "rasio klik lanjutan",
+        "example": "Improving button contrast boosted click-through across the welcome banner."
+      },
+      {
+        "word": "latency",
+        "pos": "noun",
+        "ipa": "/ˈleɪtənsi/",
+        "meaningEn": "The delay between a user action and system response",
+        "glossId": "waktu tunda sistem",
+        "example": "Caching queries locally keeps search latency below eighty milliseconds."
+      },
+      {
+        "word": "workflow",
+        "pos": "noun",
+        "ipa": "/ˈwɜːrkfloʊ/",
+        "meaningEn": "A sequence of steps required to complete a task",
+        "glossId": "alur kerja",
+        "example": "Automating invoice approvals trims three manual steps from the workflow."
+      },
+      {
+        "word": "responsive",
+        "pos": "adjective",
+        "ipa": "/rɪˈspɑːnsɪv/",
+        "meaningEn": "Reacting quickly and adapting smoothly to different screens",
+        "glossId": "responsif dan cepat",
+        "example": "The redesigned navigation stays responsive on narrow tablet displays."
+      },
+      {
+        "word": "onboarding",
+        "pos": "noun",
+        "ipa": "/ˈɑːnbɔːrdɪŋ/",
+        "meaningEn": "The guided setup process for brand-new users",
+        "glossId": "proses pengenalan pengguna",
+        "example": "Guided tooltips make first-day onboarding smoother for enterprise clients."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s272-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight the core user benefit during a walkthrough.",
+      "targetSentence": "What matters most is keeping dashboard latency low during peak hours.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "keeping",
+        "dashboard",
+        "latency",
+        "low",
+        "during",
+        "peak",
+        "hours",
+        "high",
+        "before"
+      ],
+      "hint": "Start with the cleft focus phrase \"What matters most is...\".",
+      "explanation": "Cleft emphasis directs the audience's attention to the primary UX outcome."
+    },
+    {
+      "id": "s272-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that shows resilience under heavy usage.",
+      "targetSentence": "Despite loading live charts, the click-through flow remains smooth.",
+      "wordTiles": [
+        "despite",
+        "loading",
+        "live",
+        "charts",
+        "the",
+        "click",
+        "through",
+        "flow",
+        "remains",
+        "smooth",
+        "although",
+        "slow"
+      ],
+      "hint": "Follow \"Despite\" with a gerund (-ing) phrase.",
+      "explanation": "\"Despite + -ing\" concisely contrasts technical load with smooth UX."
+    },
+    {
+      "id": "s272-ex03",
+      "type": "word_bank",
+      "prompt": "Put the demo suggestion in natural order.",
+      "targetSentence": "We might want to zoom in on the onboarding panel next.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "zoom",
+        "in",
+        "on",
+        "the",
+        "onboarding",
+        "panel",
+        "next",
+        "must",
+        "earlier"
+      ],
+      "hint": "Use \"We might want to\" to guide the walkthrough smoothly.",
+      "explanation": "Softened transitions keep live product demos collaborative rather than abrupt."
+    },
+    {
+      "id": "s272-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the walkthrough observation: \"___ noticing the new sidebar, several testers immediately improved their workflow speed.\"",
+      "targetSentence": "Despite noticing the new sidebar, several testers immediately improved their workflow speed.",
+      "options": [
+        "Because",
+        "Despite",
+        "Unless",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite\" is followed directly by a noun or gerund (-ing), whereas \"Although\" requires a full subject-verb clause."
+    },
+    {
+      "id": "s272-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the deduction about a smooth demo: \"The engineering team ___ optimized the query cache before our session.\"",
+      "targetSentence": "The engineering team must have optimized the query cache before our session.",
+      "options": [
+        "must have",
+        "should has",
+        "must has",
+        "might had"
+      ],
+      "correctOption": "must have",
+      "explanation": "Use \"must have + past participle\" to draw a confident deduction about a past improvement."
+    },
+    {
+      "id": "s272-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the participle and hedging error.",
+      "flawedSentence": "In spite of load thousands of rows, the table still scrolls cleanly.",
+      "targetSentence": "In spite of loading thousands of rows, the table still scrolls cleanly.",
+      "options": [
+        "In spite of to load thousands of rows, the table still scrolls cleanly.",
+        "In spite of loaded thousands of rows, the table still scrolls cleanly.",
+        "In spite of it loads thousands of rows, the table still scrolls cleanly.",
+        "In spite of loading thousands of rows, the table still scrolls cleanly."
+      ],
+      "correctOption": "In spite of loading thousands of rows, the table still scrolls cleanly.",
+      "explanation": "\"In spite of\" takes a gerund (-ing) form, not a bare infinitive or full clause."
+    },
+    {
+      "id": "s272-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact walkthrough line.",
+      "targetSentence": "Clicking the export button, you could have generated that summary in seconds.",
+      "hint": "Listen for the participle opener and \"could have\".",
+      "explanation": "Combining a participle clause with \"could have\" emphasizes saved effort."
+    },
+    {
+      "id": "s272-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this live product narration clearly and smoothly.",
+      "targetSentence": "What counts most is how quickly a responsive layout guides every user.",
+      "phoneticTip": "Pause lightly after \"What counts most is\" and stress \"quickly\" and \"responsive\".",
+      "explanation": "Clear phrasing around cleft structures makes feature benefits stand out."
+    },
+    {
+      "id": "s272-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun memproses data waktu nyata, dasbor ini tetap responsif di ponsel.",
+      "prompt": "Translate into English: \"Meskipun memproses data waktu nyata, dasbor ini tetap responsif di ponsel.\"",
+      "targetSentence": "Despite processing real-time data, this dashboard stays responsive on mobile.",
+      "options": [
+        "Although processing real-time data, this dashboard hides reports on mobile.",
+        "Despite processing real-time data, this dashboard stays responsive on mobile.",
+        "Despite it processes real-time data, this dashboard stayed offline on mobile.",
+        "Because processing real-time data, this dashboard stays slow on mobile."
+      ],
+      "correctOption": "Despite processing real-time data, this dashboard stays responsive on mobile.",
+      "explanation": "\"Meskipun memproses\" maps cleanly to \"Despite processing\" followed by the present simple main clause."
+    },
+    {
+      "id": "s272-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to highlight the shortened onboarding flow first.\"",
+      "targetSentence": "Kita mungkin perlu menyoroti alur pengenalan pengguna yang lebih singkat terlebih dahulu.",
+      "options": [
+        "Mereka baru saja menunda peluncuran fitur baru hingga bulan depan.",
+        "Kita harus menghapus seluruh panduan pengguna sebelum rapat dimulai.",
+        "Kita mungkin perlu menyoroti alur pengenalan pengguna yang lebih singkat terlebih dahulu.",
+        "Sistem ini hanya menampilkan laporan keuangan di halaman terakhir."
+      ],
+      "correctOption": "Kita mungkin perlu menyoroti alur pengenalan pengguna yang lebih singkat terlebih dahulu.",
+      "explanation": "\"We might want to highlight\" translates naturally as \"Kita mungkin perlu menyoroti\"."
+    },
+    {
+      "id": "s272-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each product walkthrough term with its Indonesian meaning.",
+      "targetSentence": "Matched four live product walkthrough terms.",
+      "pairs": [
+        {
+          "left": "dashboard",
+          "right": "dasbor pemantauan"
+        },
+        {
+          "left": "latency",
+          "right": "waktu tunda sistem"
+        },
+        {
+          "left": "workflow",
+          "right": "alur kerja"
+        },
+        {
+          "left": "onboarding",
+          "right": "proses pengenalan pengguna"
+        }
+      ],
+      "explanation": "Core B2 vocabulary for narrating live software demonstrations."
+    },
+    {
+      "id": "s272-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this live walkthrough exchange into logical order.",
+      "targetSentence": "Presenter: Clicking the date range, you see live retention updates right away. Client: That refreshed faster than our old reporting tool ever did. Presenter: We might want to inspect the mobile checkout screen next.",
+      "dialogueLines": [
+        {
+          "speaker": "Client",
+          "text": "That refreshed faster than our old reporting tool ever did."
+        },
+        {
+          "speaker": "Presenter",
+          "text": "We might want to inspect the mobile checkout screen next."
+        },
+        {
+          "speaker": "Presenter",
+          "text": "Clicking the date range, you see live retention updates right away."
+        }
+      ],
+      "correctOrder": [
+        "Presenter: Clicking the date range, you see live retention updates right away.",
+        "Client: That refreshed faster than our old reporting tool ever did.",
+        "Presenter: We might want to inspect the mobile checkout screen next."
+      ],
+      "explanation": "Demonstrate the action first, receive client reaction, then transition smoothly to the next view."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s272-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 190,
+      "prompt": "[Review from Stage 190] Choose the right relative pronoun: \"The new search bar, ___ supports instant filters, saves five minutes per query.\"",
+      "targetSentence": "The new search bar, which supports instant filters, saves five minutes per query.",
+      "options": [
+        "which",
+        "that",
+        "where",
+        "who"
+      ],
+      "correctOption": "which",
+      "explanation": "Non-defining relative clauses after a comma use \"which\" for things, never \"that\"."
+    },
+    {
+      "id": "s272-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 226,
+      "prompt": "[Review from Stage 226] Fix the present deduction sentence.",
+      "flawedSentence": "The server lights are blinking red, so there must being a network issue.",
+      "targetSentence": "The server lights are blinking red, so there must be a network issue.",
+      "options": [
+        "The server lights are blinking red, so there must be a network issue.",
+        "The server lights are blinking red, so there must been a network issue.",
+        "The server lights are blinking red, so there must to be a network issue.",
+        "The server lights are blinking red, so there must is a network issue."
+      ],
+      "correctOption": "The server lights are blinking red, so there must be a network issue.",
+      "explanation": "Modal verbs like \"must\" are followed by the bare infinitive \"be\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

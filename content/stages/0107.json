@@ -1,0 +1,312 @@
+{
+  "stageId": 107,
+  "stageNumber": 107,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Asking Locals for Hidden Gems",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Should / shouldn't for recommendations",
+  "vocabTheme": "Street food, viewpoints, neighborhoods",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Should / shouldn't for recommendations",
+    "grammarSummary": "Use \"should\" to recommend great local places and \"shouldn't\" to warn travelers away from crowds or tourist traps, always followed by a base verb.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "You should try the night market street food near the river.",
+      "Travelers shouldn't miss the sunset viewpoint on the hill.",
+      "Which neighborhood should we explore on Sunday morning?"
+    ],
+    "indonesianNote": "Gunakan \"should\" (sebaiknya) untuk memberi rekomendasi tempat menarik, dan \"shouldn't\" (sebaiknya jangan) untuk mengingatkan hal yang perlu dihindari saat wisata.",
+    "vocab": [
+      {
+        "word": "street food",
+        "pos": "noun",
+        "ipa": "/striːt fuːd/",
+        "meaningEn": "Tasty snacks or meals cooked fresh at outdoor stalls",
+        "glossId": "jajanan kaki lima",
+        "example": "You should sample the spicy street food after dusk."
+      },
+      {
+        "word": "viewpoint",
+        "pos": "noun",
+        "ipa": "/ˈvjuːpɔɪnt/",
+        "meaningEn": "A high spot with a wide, scenic view",
+        "glossId": "gardu pandang",
+        "example": "We climbed up to the viewpoint before sunrise."
+      },
+      {
+        "word": "neighborhood",
+        "pos": "noun",
+        "ipa": "/ˈneɪbərhʊd/",
+        "meaningEn": "A distinct local area or district inside a city",
+        "glossId": "lingkungan sekitar",
+        "example": "This old neighborhood has cozy cafes and bookshops."
+      },
+      {
+        "word": "hidden gem",
+        "pos": "noun",
+        "ipa": "/ˈhɪdən dʒɛm/",
+        "meaningEn": "A wonderful place that most tourists do not know",
+        "glossId": "tempat tersembunyi istimewa",
+        "example": "That tiny noodle stall is a real hidden gem."
+      },
+      {
+        "word": "crowds",
+        "pos": "noun",
+        "ipa": "/kraʊdz/",
+        "meaningEn": "Large groups of people packed into one area",
+        "glossId": "keramaian",
+        "example": "Go early so you can avoid the midday crowds."
+      },
+      {
+        "word": "local",
+        "pos": "adjective",
+        "ipa": "/ˈloʊkəl/",
+        "meaningEn": "Belonging to or known by people living in that area",
+        "glossId": "setempat",
+        "example": "Ask a local barista where to find fresh pastries."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s107-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to recommend a local food spot.",
+      "targetSentence": "You should try the street food near the harbor.",
+      "wordTiles": [
+        "you",
+        "should",
+        "try",
+        "the",
+        "street",
+        "food",
+        "near",
+        "the",
+        "harbor",
+        "trying",
+        "must"
+      ],
+      "hint": "Pair \"You should\" with \"try\".",
+      "explanation": "\"You should try...\" is the most natural way to recommend food."
+    },
+    {
+      "id": "s107-ex02",
+      "type": "word_bank",
+      "prompt": "Build a helpful warning about busy tourist hours.",
+      "targetSentence": "Visitors shouldn't go there during peak afternoon crowds.",
+      "wordTiles": [
+        "visitors",
+        "shouldn't",
+        "go",
+        "there",
+        "during",
+        "peak",
+        "afternoon",
+        "crowds",
+        "went",
+        "quiet"
+      ],
+      "hint": "Use \"shouldn't go\" to give a friendly warning.",
+      "explanation": "\"Shouldn't + base verb\" advises someone to avoid a bad timing choice."
+    },
+    {
+      "id": "s107-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask a local for advice.",
+      "targetSentence": "Which quiet neighborhood should we visit this evening?",
+      "wordTiles": [
+        "which",
+        "quiet",
+        "neighborhood",
+        "should",
+        "we",
+        "visit",
+        "this",
+        "evening",
+        "visiting",
+        "what"
+      ],
+      "hint": "Put \"should\" before the subject \"we\".",
+      "explanation": "In advice questions, invert \"should\" and the subject: \"should we visit\"."
+    },
+    {
+      "id": "s107-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the tip: \"You ___ definitely walk up to the hilltop viewpoint.\"",
+      "targetSentence": "You should definitely walk up to the hilltop viewpoint.",
+      "options": [
+        "should",
+        "were",
+        "are",
+        "have"
+      ],
+      "correctOption": "should",
+      "explanation": "Use \"should\" with a base verb (\"walk\") to give strong advice."
+    },
+    {
+      "id": "s107-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the advice: \"You shouldn't ___ the corner bakery—their tarts sell out fast.\"",
+      "targetSentence": "You shouldn't skip the corner bakery—their tarts sell out fast.",
+      "options": [
+        "skipping",
+        "skips",
+        "skipped",
+        "skip"
+      ],
+      "correctOption": "skip",
+      "explanation": "\"Shouldn't\" is always followed by the base verb \"skip\"."
+    },
+    {
+      "id": "s107-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the modal recommendation error.",
+      "flawedSentence": "We should to ask a local guide for tips.",
+      "targetSentence": "We should ask a local guide for tips.",
+      "options": [
+        "We should asked a local guide for tips.",
+        "We should ask a local guide for tips.",
+        "We should asking a local guide for tips.",
+        "We should asks a local guide for tips."
+      ],
+      "correctOption": "We should ask a local guide for tips.",
+      "explanation": "Never insert \"to\" between \"should\" and the main verb."
+    },
+    {
+      "id": "s107-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact travel recommendation.",
+      "targetSentence": "You should arrive at the viewpoint before six for sunset.",
+      "hint": "Listen for \"viewpoint\" and \"sunset\".",
+      "explanation": "Arriving early secures a clear spot at scenic viewpoints."
+    },
+    {
+      "id": "s107-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask a friendly local for a food suggestion aloud.",
+      "targetSentence": "Where should I go for authentic local street food?",
+      "phoneticTip": "Stress \"Where\", \"local\", and \"street food\" clearly.",
+      "explanation": "Locals love sharing their favorite neighborhood food stalls."
+    },
+    {
+      "id": "s107-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sebaiknya kamu mencoba jajanan kaki lima di dekat pasar.",
+      "prompt": "Translate into English: \"Sebaiknya kamu mencoba jajanan kaki lima di dekat pasar.\"",
+      "targetSentence": "You should try the street food near the market.",
+      "options": [
+        "We visited the viewpoint yesterday afternoon.",
+        "You shouldn't walk near the market at noon.",
+        "You should try the street food near the market.",
+        "There is a small hotel inside this neighborhood."
+      ],
+      "correctOption": "You should try the street food near the market.",
+      "explanation": "\"Sebaiknya kamu mencoba\" translates naturally to \"You should try\"."
+    },
+    {
+      "id": "s107-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"That tiny bookshop is a real hidden gem.\"",
+      "targetSentence": "Toko buku kecil itu benar-benar tempat tersembunyi istimewa.",
+      "options": [
+        "Jajanan kaki lima di sini tutup pada malam hari.",
+        "Gardu pandang itu terlalu ramai di akhir pekan.",
+        "Kami sebaiknya pergi ke lingkungan sekitar sungai.",
+        "Toko buku kecil itu benar-benar tempat tersembunyi istimewa."
+      ],
+      "correctOption": "Toko buku kecil itu benar-benar tempat tersembunyi istimewa.",
+      "explanation": "\"Hidden gem\" merujuk pada tempat tersembunyi yang sangat layak dikunjungi."
+    },
+    {
+      "id": "s107-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each local discovery phrase with its Indonesian meaning.",
+      "targetSentence": "Matched four local travel expressions.",
+      "pairs": [
+        {
+          "left": "street food",
+          "right": "jajanan kaki lima"
+        },
+        {
+          "left": "viewpoint",
+          "right": "gardu pandang"
+        },
+        {
+          "left": "neighborhood",
+          "right": "lingkungan sekitar"
+        },
+        {
+          "left": "crowds",
+          "right": "keramaian"
+        }
+      ],
+      "explanation": "Core vocabulary for exploring cities beyond tourist checklists."
+    },
+    {
+      "id": "s107-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this conversation with a cafe owner in natural order.",
+      "targetSentence": "Traveler: Any hidden gems I should see around here? Owner: You should walk down Elm Lane for great street food. Traveler: Awesome, I will head there before the dinner crowds.",
+      "dialogueLines": [
+        {
+          "speaker": "Owner",
+          "text": "You should walk down Elm Lane for great street food."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Awesome, I will head there before the dinner crowds."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Any hidden gems I should see around here?"
+        }
+      ],
+      "correctOrder": [
+        "Traveler: Any hidden gems I should see around here?",
+        "Owner: You should walk down Elm Lane for great street food.",
+        "Traveler: Awesome, I will head there before the dinner crowds."
+      ],
+      "explanation": "Ask for a local tip -> receive a \"should\" recommendation -> respond enthusiastically."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s107-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 106,
+      "prompt": "[Review from Stage 106] Complete the rule: \"You ___ to show your license before driving.\"",
+      "targetSentence": "You have to show your license before driving.",
+      "options": [
+        "can",
+        "have",
+        "must",
+        "should"
+      ],
+      "correctOption": "have",
+      "explanation": "Only \"have\" takes \"to\" before the base verb \"show\"."
+    },
+    {
+      "id": "s107-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 50,
+      "prompt": "[Review from Stage 50] Complete: \"___ are two quiet parks behind the old library.\"",
+      "targetSentence": "There are two quiet parks behind the old library.",
+      "options": [
+        "There",
+        "They",
+        "Their",
+        "That"
+      ],
+      "correctOption": "There",
+      "explanation": "Use \"There are\" to introduce plural places."
+    }
+  ],
+  "contentStatus": "authored"
+}

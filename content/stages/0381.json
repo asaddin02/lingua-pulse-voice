@@ -1,0 +1,321 @@
+{
+  "stageId": 381,
+  "stageNumber": 381,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1+",
+  "title": "Cross-Cultural Executive Nuance",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Register shifting (direct vs. high-context)",
+  "vocabTheme": "Hierarchy, consensus, rapport, diplomacy",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Register shifting (direct vs. high-context)",
+    "grammarSummary": "Global executives shift smoothly between low-context directness and high-context diplomacy. Inverted conditionals, negative inversion, and formal subjunctives let you state firm positions without bruising relationships across cultures.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Were we to bypass the regional committee, we would risk losing consensus in Tokyo.",
+      "It is essential that our delegation acknowledge senior stakeholders before pitching revisions.",
+      "Seldom does blunt confrontation accelerate agreement in high-context boardrooms."
+    ],
+    "indonesianNote": "Dalam negosiasi lintas budaya, ketegasan tidak selalu berarti berbicara secara blak-blakan. Struktur seperti \"Were we to...\" dan \"Provided that...\" membantu Anda menyampaikan batasan tegas sambil tetap menjaga kehormatan (saving face) mitra bisnis.",
+    "vocab": [
+      {
+        "word": "hierarchy",
+        "pos": "noun",
+        "ipa": "/ˈhaɪərɑːrki/",
+        "meaningEn": "An organizational system ranking roles by authority and seniority",
+        "glossId": "struktur hierarki",
+        "example": "Respecting local hierarchy helps new proposals move smoothly through approval."
+      },
+      {
+        "word": "consensus",
+        "pos": "noun",
+        "ipa": "/kənˈsɛnsəs/",
+        "meaningEn": "Broad collective agreement reached through patient consultation",
+        "glossId": "kesepakatan bersama",
+        "example": "Provided that we build quiet consensus beforehand, the formal vote will pass smoothly."
+      },
+      {
+        "word": "rapport",
+        "pos": "noun",
+        "ipa": "/ræˈpɔːr/",
+        "meaningEn": "Warm mutual trust and harmonious understanding between partners",
+        "glossId": "kedekatan dan kepercayaan",
+        "example": "Not only does personal rapport smooth negotiations, it also cushions unexpected setbacks."
+      },
+      {
+        "word": "diplomacy",
+        "pos": "noun",
+        "ipa": "/dɪˈploʊməsi/",
+        "meaningEn": "Skillful tact in handling sensitive disagreements without causing offense",
+        "glossId": "kecakapan berdiplomasi",
+        "example": "Cross-border joint ventures demand patience and quiet diplomacy."
+      },
+      {
+        "word": "high-context",
+        "pos": "adjective",
+        "ipa": "/ˌhaɪ ˈkɑːntɛkst/",
+        "meaningEn": "Relying heavily on implicit cues, tone, and shared relationships",
+        "glossId": "berkonteks tinggi",
+        "example": "In high-context settings, a polite pause often signals unspoken reservations."
+      },
+      {
+        "word": "deference",
+        "pos": "noun",
+        "ipa": "/ˈdɛfərəns/",
+        "meaningEn": "Courteous respect shown toward seniority, protocol, or expertise",
+        "glossId": "sikap hormat",
+        "example": "Showing measured deference to the host chair opens doors for candid dialogue."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s381-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to explain the danger of blunt pushback in high-context settings.",
+      "targetSentence": "Seldom does blunt confrontation accelerate agreement in high-context boardrooms.",
+      "wordTiles": [
+        "seldom",
+        "does",
+        "blunt",
+        "confrontation",
+        "accelerate",
+        "agreement",
+        "in",
+        "high",
+        "context",
+        "boardrooms",
+        "do",
+        "accelerates"
+      ],
+      "hint": "Split \"high-context\" into two tiles and invert \"does\" after \"Seldom\".",
+      "explanation": "\"Seldom does\" + singular noun + base verb gives crisp analytical emphasis."
+    },
+    {
+      "id": "s381-ex02",
+      "type": "word_bank",
+      "prompt": "Build a diplomatic condition for securing multi-region sign-off.",
+      "targetSentence": "Provided that we consult regional chairs early, consensus will hold through launch.",
+      "wordTiles": [
+        "provided",
+        "that",
+        "we",
+        "consult",
+        "regional",
+        "chairs",
+        "early",
+        "consensus",
+        "will",
+        "hold",
+        "through",
+        "launch",
+        "consulted",
+        "unless"
+      ],
+      "hint": "Start with \"Provided that we consult...\".",
+      "explanation": "\"Provided that\" frames early consultation as the key to durable consensus."
+    },
+    {
+      "id": "s381-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a formal protocol guideline using the mandative subjunctive.",
+      "targetSentence": "It is essential that our team honor local hierarchy during initial introductions.",
+      "wordTiles": [
+        "it",
+        "is",
+        "essential",
+        "that",
+        "our",
+        "team",
+        "honor",
+        "local",
+        "hierarchy",
+        "during",
+        "initial",
+        "introductions",
+        "honors",
+        "honoring"
+      ],
+      "hint": "Use the bare infinitive \"honor\" after \"our team\".",
+      "explanation": "Formal protocol statements use \"It is essential that + subject + base verb\"."
+    },
+    {
+      "id": "s381-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the hypothetical diplomatic warning: \"___ we to challenge the director publicly, negotiations would stall immediately.\"",
+      "targetSentence": "Were we to challenge the director publicly, negotiations would stall immediately.",
+      "options": [
+        "Did",
+        "Had",
+        "Should",
+        "Were"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were we to + base verb\" introduces a formal hypothetical consequence."
+    },
+    {
+      "id": "s381-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the inverted praise of relationship-building: \"Not only ___ early rapport smooth negotiations, it also cushions unforeseen disputes.\"",
+      "targetSentence": "Not only does early rapport smooth negotiations, it also cushions unforeseen disputes.",
+      "options": [
+        "does",
+        "has",
+        "did",
+        "is"
+      ],
+      "correctOption": "does",
+      "explanation": "Present-tense negative inversion with singular uncountable \"rapport\" requires \"does\"."
+    },
+    {
+      "id": "s381-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the formal subjunctive error.",
+      "flawedSentence": "It is imperative that the envoy briefs the host committee privately first.",
+      "targetSentence": "It is imperative that the envoy brief the host committee privately first.",
+      "options": [
+        "It is imperative that the envoy briefing the host committee privately first.",
+        "It is imperative that the envoy brief the host committee privately first.",
+        "It is imperative for the envoy briefs the host committee privately first.",
+        "It is imperative that the envoy briefed the host committee privately first."
+      ],
+      "correctOption": "It is imperative that the envoy brief the host committee privately first.",
+      "explanation": "Mandative subjunctive drops the third-person -s: \"brief\", not \"briefs\"."
+    },
+    {
+      "id": "s381-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact cross-cultural debrief statement.",
+      "targetSentence": "Had we read the subtle hesitation in Seoul, we would have adjusted our timeline.",
+      "hint": "Listen for the inverted conditional \"Had we read\".",
+      "explanation": "Inverted third conditionals express nuanced hindsight in international debriefs."
+    },
+    {
+      "id": "s381-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this diplomatic reframing aloud with measured, courteous cadence.",
+      "targetSentence": "Rarely does a quick email replace the trust built over an unhurried dinner.",
+      "phoneticTip": "Give slight emphasis to \"Rarely\" and \"unhurried\" to sound thoughtful rather than rushed.",
+      "explanation": "\"Rarely does\" underscores the value of face-to-face rapport across cultures."
+    },
+    {
+      "id": "s381-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kami mengabaikan konsensus lokal, kemitraan itu tidak akan bertahan lama.",
+      "prompt": "Translate into formal C1 English: \"Seandainya kami mengabaikan konsensus lokal, kemitraan itu tidak akan bertahan lama.\"",
+      "targetSentence": "Had we ignored local consensus, that partnership would not have lasted long.",
+      "options": [
+        "Provided that we ignored local consensus, that partnership lasted very long.",
+        "Were we ignored local consensus, that partnership would not last long.",
+        "Not only did we ignore local consensus, the partnership grew much stronger.",
+        "Had we ignored local consensus, that partnership would not have lasted long."
+      ],
+      "correctOption": "Had we ignored local consensus, that partnership would not have lasted long.",
+      "explanation": "\"Seandainya kami mengabaikan...\" in past counterfactuals maps cleanly to \"Had we ignored...\"."
+    },
+    {
+      "id": "s381-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"In high-context cultures, a polite silence often signals unspoken concern.\"",
+      "targetSentence": "Dalam budaya berkonteks tinggi, keheningan yang sopan sering menandakan kekhawatiran yang tidak terucap.",
+      "options": [
+        "Dalam budaya berkonteks tinggi, keheningan yang sopan sering menandakan kekhawatiran yang tidak terucap.",
+        "Dalam budaya langsung, keheningan yang sopan selalu berarti persetujuan penuh tanpa syarat.",
+        "Dalam budaya berkonteks tinggi, kritik keras di depan umum dianggap tanda keakraban.",
+        "Dalam rapat lintas negara, peserta yang diam biasanya sudah memahami seluruh jadwal proyek."
+      ],
+      "correctOption": "Dalam budaya berkonteks tinggi, keheningan yang sopan sering menandakan kekhawatiran yang tidak terucap.",
+      "explanation": "\"Unspoken concern\" translates naturally as \"kekhawatiran yang tidak terucap\"."
+    },
+    {
+      "id": "s381-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each cross-cultural executive term with its Indonesian meaning.",
+      "targetSentence": "Matched four cross-cultural leadership terms.",
+      "pairs": [
+        {
+          "left": "hierarchy",
+          "right": "struktur hierarki"
+        },
+        {
+          "left": "consensus",
+          "right": "kesepakatan bersama"
+        },
+        {
+          "left": "rapport",
+          "right": "kedekatan dan kepercayaan"
+        },
+        {
+          "left": "deference",
+          "right": "sikap hormat"
+        }
+      ],
+      "explanation": "Essential vocabulary for navigating global executive protocols."
+    },
+    {
+      "id": "s381-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this pre-meeting cultural briefing between two executives.",
+      "targetSentence": "Advisor: In Osaka, our counterparts prefer circulating revisions privately before the formal session. Director: So were we to introduce a surprise clause at the table, it could stall the deal? Advisor: Exactly—provided that we preview our terms tonight, tomorrow's signing will be smooth.",
+      "dialogueLines": [
+        {
+          "speaker": "Director",
+          "text": "So were we to introduce a surprise clause at the table, it could stall the deal?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Exactly—provided that we preview our terms tonight, tomorrow's signing will be smooth."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "In Osaka, our counterparts prefer circulating revisions privately before the formal session."
+        }
+      ],
+      "correctOrder": [
+        "Advisor: In Osaka, our counterparts prefer circulating revisions privately before the formal session.",
+        "Director: So were we to introduce a surprise clause at the table, it could stall the deal?",
+        "Advisor: Exactly—provided that we preview our terms tonight, tomorrow's signing will be smooth."
+      ],
+      "explanation": "State the local norm, test the hypothetical risk, then confirm the diplomatic safeguard."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s381-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 380,
+      "prompt": "[Review from Stage 380] Complete the town-hall commitment: \"___ that we hold operating costs steady, our cash runway extends past next year.\"",
+      "targetSentence": "Provided that we hold operating costs steady, our cash runway extends past next year.",
+      "options": [
+        "Providing",
+        "Despite",
+        "Provided",
+        "Unless"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews conditional assurance with \"Provided that\" from Stage 380."
+    },
+    {
+      "id": "s381-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 281,
+      "prompt": "[Review from Stage 281] Complete the warm client opener: \"How has your regional rollout ___ progressing since we last spoke?\"",
+      "targetSentence": "How has your regional rollout been progressing since we last spoke?",
+      "options": [
+        "being",
+        "were",
+        "been",
+        "was"
+      ],
+      "correctOption": "been",
+      "explanation": "Reviews present perfect continuous rapport questions from Stage 281."
+    }
+  ],
+  "contentStatus": "authored"
+}

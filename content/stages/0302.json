@@ -1,0 +1,329 @@
+{
+  "stageId": 302,
+  "stageNumber": 302,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Delegating & Following Up Without Micromanaging",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Causative structures (have/get something done)",
+  "vocabTheme": "Ownership, check-in, support, deadline",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Causative structures (have/get something done)",
+    "grammarSummary": "Delegate cleanly using causative structures (have/get + object + past participle) paired with empowering hedging and cleft emphasis so teammates own the \"how\" while staying aligned on deadlines.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is getting the security review completed by Wednesday, whichever approach you prefer.",
+      "We might want to have the staging cluster audited before handing the keys to QA.",
+      "Despite checking in lightly on Tuesday, I want you to retain full ownership of the rollout."
+    ],
+    "indonesianNote": "Agar delegasi tidak terasa seperti kontrol berlebihan (micromanaging), jelaskan hasil akhir dan tenggat waktu dengan pola kausatif (\"get the review done\"), lalu beri ruang bagi rekan kerja memilih caranya sendiri.",
+    "vocab": [
+      {
+        "word": "delegate",
+        "pos": "verb",
+        "ipa": "/ˈdɛlɪɡeɪt/",
+        "meaningEn": "Entrust responsibility for a task or outcome to another person",
+        "glossId": "mendelegasikan",
+        "example": "She learned to delegate sprint demos so junior leads could grow."
+      },
+      {
+        "word": "autonomy",
+        "pos": "noun",
+        "ipa": "/ɔːˈtɑːnəmi/",
+        "meaningEn": "Freedom to decide how to execute an assigned responsibility",
+        "glossId": "kemandirian kerja",
+        "example": "Clear success criteria give engineers real autonomy without drifting off track."
+      },
+      {
+        "word": "guardrail",
+        "pos": "noun",
+        "ipa": "/ˈɡɑːrdreɪl/",
+        "meaningEn": "Boundary that keeps independent work safe without dictating steps",
+        "glossId": "batasan pengaman",
+        "example": "Agree on budget guardrails upfront instead of reviewing every minor expense."
+      },
+      {
+        "word": "check-in",
+        "pos": "noun",
+        "ipa": "/ˈtʃɛk ɪn/",
+        "meaningEn": "Brief scheduled touchpoint to remove obstacles and confirm progress",
+        "glossId": "sesi pemantauan singkat",
+        "example": "A ten-minute midweek check-in catches risks early without interrupting flow."
+      },
+      {
+        "word": "empower",
+        "pos": "verb",
+        "ipa": "/ɪmˈpaʊər/",
+        "meaningEn": "Give someone the authority and confidence to make decisions",
+        "glossId": "memberdayakan",
+        "example": "Good leads empower owners to negotiate directly with external vendors."
+      },
+      {
+        "word": "handoff",
+        "pos": "noun",
+        "ipa": "/ˈhændɔːf/",
+        "meaningEn": "Structured transfer of ownership from one person or team to another",
+        "glossId": "serah terima tugas",
+        "example": "Documenting open edge cases guaranteed a clean handoff before vacation."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s302-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to delegate an outcome while protecting autonomy.",
+      "targetSentence": "What matters most is getting the vendor contract reviewed before Friday afternoon.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "getting",
+        "the",
+        "vendor",
+        "contract",
+        "reviewed",
+        "before",
+        "friday",
+        "afternoon",
+        "which",
+        "reviewing"
+      ],
+      "hint": "Pair \"What matters most is\" with causative \"getting + object + past participle\".",
+      "explanation": "Focusing on the deadline and outcome lets the owner choose the best workflow."
+    },
+    {
+      "id": "s302-ex02",
+      "type": "word_bank",
+      "prompt": "Build a supportive check-in suggestion without micromanaging.",
+      "targetSentence": "We might want to schedule one brief check-in once you finish discovery.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "schedule",
+        "one",
+        "brief",
+        "check",
+        "in",
+        "once",
+        "you",
+        "finish",
+        "discovery",
+        "must",
+        "scheduling"
+      ],
+      "hint": "Start with \"We might want to schedule...\".",
+      "explanation": "Tying check-ins to natural milestones avoids hovering over daily progress."
+    },
+    {
+      "id": "s302-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to delegate while offering backup support.",
+      "targetSentence": "Despite handing full ownership over to you, I remain available to unblock.",
+      "wordTiles": [
+        "despite",
+        "handing",
+        "full",
+        "ownership",
+        "over",
+        "to",
+        "you",
+        "i",
+        "remain",
+        "available",
+        "to",
+        "unblock",
+        "although",
+        "handed"
+      ],
+      "hint": "Start with \"Despite handing...\".",
+      "explanation": "Delegation is not abandonment—stating your support role builds psychological safety."
+    },
+    {
+      "id": "s302-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the causative delegation sentence: \"Could you ___ the onboarding guide updated before the new hires arrive?\"",
+      "targetSentence": "Could you have the onboarding guide updated before the new hires arrive?",
+      "options": [
+        "having",
+        "make",
+        "been",
+        "have"
+      ],
+      "correctOption": "have",
+      "explanation": "\"Have + object + past participle\" expresses arranging for a task to be completed smoothly."
+    },
+    {
+      "id": "s302-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the empathetic deduction: \"You ___ felt stretched thin juggling both the migration and support triage.\"",
+      "targetSentence": "You must have felt stretched thin juggling both the migration and support triage.",
+      "options": [
+        "should to",
+        "must have",
+        "could had",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have felt\" acknowledges workload pressure before offering delegation support."
+    },
+    {
+      "id": "s302-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the causative grammar error.",
+      "flawedSentence": "We need to get the security checklist review before the client handoff.",
+      "targetSentence": "We need to get the security checklist reviewed before the client handoff.",
+      "options": [
+        "We need to getting the security checklist reviewed before the client handoff.",
+        "We need to get reviewed the security checklist before the client handoff.",
+        "We need to get the security checklist reviewing before the client handoff.",
+        "We need to get the security checklist reviewed before the client handoff."
+      ],
+      "correctOption": "We need to get the security checklist reviewed before the client handoff.",
+      "explanation": "Causative \"get\" requires the object before the past participle: \"get + [noun] + [past participle]\"."
+    },
+    {
+      "id": "s302-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact empowering preference.",
+      "targetSentence": "I'd rather you chose the testing framework yourself as long as we meet our guardrail.",
+      "hint": "Listen for \"I'd rather you chose\" and \"guardrail\".",
+      "explanation": "Granting technical choice within explicit guardrails develops senior ownership."
+    },
+    {
+      "id": "s302-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this non-micromanaging follow-up aloud in a relaxed tone.",
+      "targetSentence": "Had I delegated the dashboard audit sooner, you would have had twice the runway.",
+      "phoneticTip": "Stress \"delegated\", \"sooner\", and \"twice the runway\" warmly.",
+      "explanation": "Owning late delegation honestly shows respect for your teammate's time."
+    },
+    {
+      "id": "s302-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun tenggatnya ketat, saya ingin Anda menentukan sendiri cara menyelesaikan migrasi data ini.",
+      "prompt": "Translate into English: \"Meskipun tenggatnya ketat, saya ingin Anda menentukan sendiri cara menyelesaikan migrasi data ini.\"",
+      "targetSentence": "In spite of the tight deadline, I want you to decide how to execute this data migration.",
+      "options": [
+        "In spite of the tight deadline, I want you to decide how to execute this data migration.",
+        "In spite of the tight deadline, we will cancel the data migration until next quarter.",
+        "Despite having plenty of time, I will complete the data migration without telling you.",
+        "Because the deadline is tight, I will approve every single line of code before you commit."
+      ],
+      "correctOption": "In spite of the tight deadline, I want you to decide how to execute this data migration.",
+      "explanation": "\"Meskipun tenggatnya ketat\" = \"In spite of the tight deadline\", menekankan kemandirian eksekusi."
+    },
+    {
+      "id": "s302-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"I might have hovered too closely last sprint, so this week let's stick to one Wednesday check-in.\"",
+      "targetSentence": "Saya mungkin terlalu sering memantau pada sprint lalu, jadi minggu ini kita cukup satu sesi pemantauan di hari Rabu.",
+      "options": [
+        "Kita tidak perlu berdiskusi lagi sampai seluruh proyek selesai bulan depan.",
+        "Sprint lalu berjalan terlalu lambat karena tidak ada rapat pemantauan sama sekali.",
+        "Saya mungkin terlalu sering memantau pada sprint lalu, jadi minggu ini kita cukup satu sesi pemantauan di hari Rabu.",
+        "Saya akan menambah rapat harian menjadi tiga kali sehari mulai hari Rabu ini."
+      ],
+      "correctOption": "Saya mungkin terlalu sering memantau pada sprint lalu, jadi minggu ini kita cukup satu sesi pemantauan di hari Rabu.",
+      "explanation": "\"Hovered too closely\" secara alami diterjemahkan menjadi \"terlalu sering memantau\"."
+    },
+    {
+      "id": "s302-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each delegation term with its Indonesian meaning.",
+      "targetSentence": "Matched four delegation vocabulary items.",
+      "pairs": [
+        {
+          "left": "autonomy",
+          "right": "kemandirian kerja"
+        },
+        {
+          "left": "guardrail",
+          "right": "batasan pengaman"
+        },
+        {
+          "left": "empower",
+          "right": "memberdayakan"
+        },
+        {
+          "left": "handoff",
+          "right": "serah terima tugas"
+        }
+      ],
+      "explanation": "Key vocabulary for healthy delegation and leadership follow-ups."
+    },
+    {
+      "id": "s302-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this delegation handoff conversation into natural order.",
+      "targetSentence": "Manager: I'd like you to own the Q3 partner API rollout from start to finish. Engineer: Happy to take it—what are the non-negotiable guardrails and target date? Manager: We need the security review completed by June tenth, and you have full autonomy on sequencing. Engineer: Got it; let's set one quick check-in next Tuesday to flag any vendor blockers.",
+      "dialogueLines": [
+        {
+          "speaker": "Engineer",
+          "text": "Got it; let's set one quick check-in next Tuesday to flag any vendor blockers."
+        },
+        {
+          "speaker": "Manager",
+          "text": "We need the security review completed by June tenth, and you have full autonomy on sequencing."
+        },
+        {
+          "speaker": "Manager",
+          "text": "I'd like you to own the Q3 partner API rollout from start to finish."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Happy to take it—what are the non-negotiable guardrails and target date?"
+        }
+      ],
+      "correctOrder": [
+        "Manager: I'd like you to own the Q3 partner API rollout from start to finish.",
+        "Engineer: Happy to take it—what are the non-negotiable guardrails and target date?",
+        "Manager: We need the security review completed by June tenth, and you have full autonomy on sequencing.",
+        "Engineer: Got it; let's set one quick check-in next Tuesday to flag any vendor blockers."
+      ],
+      "explanation": "Assign ownership -> clarify guardrails -> confirm autonomy -> agree on a lightweight check-in."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s302-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 301,
+      "prompt": "[Review from Stage 301] Choose the right async writing adjective: \"Bold labels make weekly digests instantly ___ on mobile.\"",
+      "targetSentence": "Bold labels make weekly digests instantly skimmable on mobile.",
+      "options": [
+        "redundant",
+        "skimmable",
+        "constructive",
+        "crowded"
+      ],
+      "correctOption": "skimmable",
+      "explanation": "Reviews Stage 301 crisp async writing vocabulary."
+    },
+    {
+      "id": "s302-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 299,
+      "prompt": "[Review from Stage 299] Complete the reflection phrase: \"Peer feedback uncovered a ___ in how I pace design reviews.\"",
+      "targetSentence": "Peer feedback uncovered a blind spot in how I pace design reviews.",
+      "options": [
+        "benchmark",
+        "sign-off",
+        "blind spot",
+        "load balancer"
+      ],
+      "correctOption": "blind spot",
+      "explanation": "Reviews Stage 299 performance review vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

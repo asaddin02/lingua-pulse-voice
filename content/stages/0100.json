@@ -1,0 +1,199 @@
+{
+  "stageId": 100,
+  "stageNumber": 100,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Electronics Store Negotiation",
+  "focusTag": "comparatives_superlatives",
+  "grammarFocus": "Comparing two laptops/phones aloud",
+  "vocabTheme": "Storage, screen, warranty, bundle",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Comparing two laptops/phones aloud",
+    "grammarSummary": "In a real electronics shop, compare specs directly using comparatives (\"more storage than\", \"brighter than\") and superlatives (\"the best bundle\", \"the longest warranty\") before asking politely about discounts or included accessories.",
+    "grammarFormula": "adj-er / more + adj + than | the + adj-est / the most + adj",
+    "grammarExamples": [
+      "The silver laptop has a brighter screen than the grey one, right?",
+      "Which of these bundles gives the best warranty for students?",
+      "If I pick the larger storage model, could you include a protective sleeve?"
+    ],
+    "indonesianNote": "Saat bernegosiasi di toko elektronik, bandingkan fitur nyata (storage, screen, warranty) terlebih dahulu, lalu tanyakan bonus paket (bundle) secara sopan seperti \"Does this come with a sleeve or mouse?\"",
+    "vocab": [
+      {
+        "word": "storage",
+        "pos": "noun",
+        "ipa": "/ˈstɔːrɪdʒ/",
+        "meaningEn": "The amount of space on a device for files and apps",
+        "glossId": "kapasitas penyimpanan",
+        "example": "Five hundred gigabytes gives more storage than I need."
+      },
+      {
+        "word": "screen",
+        "pos": "noun",
+        "ipa": "/skriːn/",
+        "meaningEn": "The flat glass display of a phone or laptop",
+        "glossId": "layar",
+        "example": "This laptop has a sharper screen than my tablet."
+      },
+      {
+        "word": "bundle",
+        "pos": "noun",
+        "ipa": "/ˈbʌndəl/",
+        "meaningEn": "A set of products sold together for one special price",
+        "glossId": "paket penjualan",
+        "example": "The student bundle includes a wireless mouse and sleeve."
+      },
+      {
+        "word": "discount",
+        "pos": "noun",
+        "ipa": "/ˈdɪskaʊnt/",
+        "meaningEn": "A reduction from the usual selling price",
+        "glossId": "potongan harga",
+        "example": "Do you offer a cash discount on the display model?"
+      },
+      {
+        "word": "upgrade",
+        "pos": "noun",
+        "ipa": "/ˈʌpɡreɪd/",
+        "meaningEn": "A newer or stronger version of a feature or device",
+        "glossId": "peningkatan spesifikasi",
+        "example": "The memory upgrade is cheaper than buying a whole new machine."
+      },
+      {
+        "word": "sleeve",
+        "pos": "noun",
+        "ipa": "/sliːv/",
+        "meaningEn": "A soft padded cover that protects a laptop",
+        "glossId": "sarung pelindung",
+        "example": "Could you throw in a padded sleeve with the laptop?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s100-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are standing at the laptop counter of an electronics store comparing a 13-inch silver laptop and a 15-inch black laptop.",
+      "npcLine": "Welcome! Both of these laptops are on promotion today—what matters most for your work?",
+      "prompt": "Compare portability and screen size naturally.",
+      "targetSentence": "The silver one is lighter than the black model, yet its screen looks brighter too.",
+      "options": [
+        "The silver one is lighter than the black model, yet its screen looks brighter too.",
+        "The silver one is lightest than the black model, and its screen looks bright too.",
+        "The silver one is more lighter than the black model, yet its screen looks more bright.",
+        "Just show me the cheapest laptop in the store without comparing the screens."
+      ],
+      "correctOption": "The silver one is lighter than the black model, yet its screen looks brighter too.",
+      "explanation": "Uses two clean short comparatives (lighter than, brighter) to frame your preference."
+    },
+    {
+      "id": "s100-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The salesperson explains that the 15-inch model comes with double the storage.",
+      "npcLine": "The black laptop has 512 gigabytes of storage, while the silver base model has 256.",
+      "prompt": "Ask about upgrading storage on the lighter laptop.",
+      "targetSentence": "Is the 512-gigabyte silver version much more expensive than the base model?",
+      "options": [
+        "Is the 512-gigabyte silver version much expensiver than the base model?",
+        "Is the black laptop available in a smaller 13-inch screen size instead?",
+        "Does the 512-gigabyte silver version more expensive from the base model?",
+        "Is the 512-gigabyte silver version much more expensive than the base model?"
+      ],
+      "correctOption": "Is the 512-gigabyte silver version much more expensive than the base model?",
+      "explanation": "\"Much more expensive than\" politely probes the price gap."
+    },
+    {
+      "id": "s100-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The salesperson quotes a difference of sixty dollars and mentions two warranty plans.",
+      "npcLine": "It's only sixty dollars more, and we also have a one-year or two-year warranty bundle.",
+      "prompt": "Ask which bundle offers the best overall value.",
+      "targetSentence": "Which bundle gives the best protection for the longest warranty period?",
+      "options": [
+        "I'll skip the warranty bundle and just take the base model today.",
+        "Which bundle gives better protection for a longest warranty period?",
+        "Which bundle gives the best protection for the longest warranty period?",
+        "Which bundle gives the most good protection for the most long warranty?"
+      ],
+      "correctOption": "Which bundle gives the best protection for the longest warranty period?",
+      "explanation": "Pairs irregular superlative \"the best\" with regular superlative \"the longest\"."
+    },
+    {
+      "id": "s100-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are ready to choose the upgraded silver laptop, and you want to negotiate a small accessory bonus politely.",
+      "npcLine": "The two-year bundle covers accidental drops too, and it's our most popular choice.",
+      "prompt": "Politely ask if they can include a sleeve or small discount in the bundle.",
+      "targetSentence": "If I take the bigger storage model today, could you include a laptop sleeve in the bundle?",
+      "options": [
+        "If I take the one-year bundle today, do you also sell external hard drives here?",
+        "If I take the bigger storage model today, could you include a laptop sleeve in the bundle?",
+        "If I take the more big storage model today, could you including a laptop sleeve?",
+        "Give me a free laptop sleeve with this bundle or I'm buying it somewhere else."
+      ],
+      "correctOption": "If I take the bigger storage model today, could you include a laptop sleeve in the bundle?",
+      "explanation": "Friendly conditional bargaining (If I take..., could you include...?) works well in shops."
+    },
+    {
+      "id": "s100-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The salesperson agrees to include a padded sleeve and offers a choice of payment.",
+      "npcLine": "Sure, I can include a gray padded sleeve at no extra cost! Would you like to pay by card or bank transfer?",
+      "prompt": "Confirm the deal politely and check the return receipt details.",
+      "targetSentence": "That's the best deal I've seen all week—I'll pay by card, and please include the warranty receipt.",
+      "options": [
+        "That's the better deal I've seen all week—I'll paying by card and need the receipt.",
+        "That's the best deal I've seen all week—I'll pay by card, and please include the warranty receipt.",
+        "Actually, I still want to check another store first before deciding how to pay.",
+        "That's the most best deal I've seen all week—I'll pay by card without needing a receipt."
+      ],
+      "correctOption": "That's the best deal I've seen all week—I'll pay by card, and please include the warranty receipt.",
+      "explanation": "Closes the negotiation warmly while making sure you get warranty documentation."
+    },
+    {
+      "id": "s100-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your friendly closing remark aloud as you pick up your new laptop box.",
+      "targetSentence": "Thanks for walking me through the specs—this lighter model is definitely better than my old one.",
+      "phoneticTip": "Stress \"LIGHT-er\" and \"BET-ter\" with a warm, appreciative tone.",
+      "explanation": "Natural sign-off summarizing why the chosen product fits you."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s100-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 99,
+      "prompt": "[Review from Stage 99] Complete: \"Excuse me, could I ___ this defective cable for a new one?\"",
+      "targetSentence": "Excuse me, could I exchange this defective cable for a new one?",
+      "options": [
+        "exchange",
+        "exchanged",
+        "refund",
+        "exchanging"
+      ],
+      "correctOption": "exchange",
+      "explanation": "Reviews polite return-desk phrase \"exchange ... for\" from Stage 99."
+    },
+    {
+      "id": "s100-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 97,
+      "prompt": "[Review from Stage 97] Pick the sentence with correct superlative grammar.",
+      "flawedSentence": "That store offers the most fastest delivery in Surabaya.",
+      "targetSentence": "That store offers the fastest delivery in Surabaya.",
+      "options": [
+        "That store offers the faster delivery in Surabaya.",
+        "That store offers the most fastest delivery in Surabaya.",
+        "That store offers the fastest delivery in Surabaya.",
+        "That store offers fastest delivery in Surabaya."
+      ],
+      "correctOption": "That store offers the fastest delivery in Surabaya.",
+      "explanation": "Reviews avoiding double superlatives from Stage 97."
+    }
+  ],
+  "contentStatus": "authored"
+}

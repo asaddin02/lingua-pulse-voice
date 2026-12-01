@@ -1,0 +1,198 @@
+{
+  "stageId": 330,
+  "stageNumber": 330,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Cross-Timezone Collaboration Workshop",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Async norms & clear handoffs",
+  "vocabTheme": "Documentation, overlap hours",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Async norms & clear handoffs",
+    "grammarSummary": "Across Jakarta, London, and San Francisco time zones, protect golden overlap hours for high-ambiguity decisions while writing crisp async handoffs using hedged norms, cleft priorities, and polite preferences.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most across three time zones is leaving a self-contained handoff note before logging off.",
+      "We might want to reserve our two daily overlap hours strictly for live architecture debates.",
+      "Despite having only a narrow overlap window, Jakarta and London shipped the release without a single midnight call."
+    ],
+    "indonesianNote": "Dalam kolaborasi lintas zona waktu, bedakan pekerjaan yang butuh rapat langsung (jam tumpang tindih / overlap hours) dan yang cukup ditulis secara asinkron. Gunakan \"We might want to...\" dan \"I'd rather you...\" untuk menyepakati norma tim tanpa kesan kaku.",
+    "vocab": [
+      {
+        "word": "overlap",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərlæp/",
+        "meaningEn": "Shared working hours when two distant regions are online together",
+        "glossId": "jam kerja bersamaan",
+        "example": "Jakarta and London share a productive two-hour afternoon overlap."
+      },
+      {
+        "word": "handoff",
+        "pos": "noun",
+        "ipa": "/ˈhændɔːf/",
+        "meaningEn": "Transferring task context cleanly to the next regional shift",
+        "glossId": "serah terima tugas",
+        "example": "A clear written handoff saves the incoming squad an hour of guesswork."
+      },
+      {
+        "word": "self-contained",
+        "pos": "adjective",
+        "ipa": "/ˌsɛlfkənˈteɪnd/",
+        "meaningEn": "Including every link and decision needed without follow-up pings",
+        "glossId": "lengkap dan mandiri",
+        "example": "Self-contained design docs eliminate overnight clarification loops."
+      },
+      {
+        "word": "norm",
+        "pos": "noun",
+        "ipa": "/nɔːrm/",
+        "meaningEn": "An agreed standard of behavior shared by a team",
+        "glossId": "aturan bersama tim",
+        "example": "Our async norm gives teammates twenty-four hours to review non-urgent RFCs."
+      },
+      {
+        "word": "decision log",
+        "pos": "noun",
+        "ipa": "/dɪˈsɪʒən lɔːɡ/",
+        "meaningEn": "A written record of choices made and their supporting reasons",
+        "glossId": "catatan keputusan",
+        "example": "Checking the decision log kept Sydney aligned with London's pricing call."
+      },
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Physical and mental exhaustion from sustained overwork",
+        "glossId": "kelelahan kerja",
+        "example": "Rotating late calls evenly prevents regional team burnout."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s330-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are facilitating a working-agreements workshop between your Jakarta engineering hub and product leads in London and San Francisco. A US PM proposes a daily 9 a.m. Pacific standup, which is midnight in Jakarta.",
+      "npcLine": "Could we run a quick fifteen-minute sync at 9 a.m. Pacific every day so everyone stays aligned?",
+      "prompt": "Push back diplomatically against midnight calls and propose an async alternative.",
+      "targetSentence": "Despite wanting tight alignment, 9 a.m. Pacific hits midnight in Jakarta—we might want to move daily updates to an async thread.",
+      "options": [
+        "Daily standups rarely improve cross-regional alignment anyway, so we should move all product discussions strictly to email.",
+        "Despite wanting tight alignment, 9 a.m. Pacific hits midnight in Jakarta—we might want to move daily updates to an async thread.",
+        "Because 9 a.m. Pacific falls at midnight in Jakarta, our APAC engineers cannot join any live syncs with San Francisco.",
+        "Despite 9 a.m. Pacific hits midnight in Jakarta, we might want to try the daily standup for two weeks to test alignment."
+      ],
+      "correctOption": "Despite wanting tight alignment, 9 a.m. Pacific hits midnight in Jakarta—we might want to move daily updates to an async thread.",
+      "explanation": "Validating the shared goal with \"Despite + -ing\" before proposing an async thread protects regional fairness."
+    },
+    {
+      "id": "s330-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The London engineering lead notes that yesterday's pull request stalled for twelve hours because a key API question wasn't documented.",
+      "npcLine": "Yesterday our squad lost half a day waiting to clarify which error code the mobile client expects.",
+      "prompt": "Diagnose the handoff gap neutrally and highlight the core documentation habit.",
+      "targetSentence": "Our handoff note must have omitted that payload example—what matters most is making every PR description self-contained.",
+      "options": [
+        "London must have missed the error-code update we posted in the Jakarta channel—we should pin Slack threads more consistently.",
+        "What mattering most is making every pull request description self-contained before handing work across time zones.",
+        "We could have avoided the twelve-hour delay if the London squad had checked the backend repo directly for the error code.",
+        "Our handoff note must have omitted that payload example—what matters most is making every PR description self-contained."
+      ],
+      "correctOption": "Our handoff note must have omitted that payload example—what matters most is making every PR description self-contained.",
+      "explanation": "Combining \"must have omitted\" with \"what matters most is...\" fixes the workflow without blaming either office."
+    },
+    {
+      "id": "s330-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The San Francisco PM asks how to make the best use of the scarce two-hour overlap windows between regions.",
+      "npcLine": "Since we only get two hours of overlap each week, what should we actually put on that calendar slot?",
+      "prompt": "Suggest protecting live overlap hours for high-ambiguity decisions using hedged phrasing.",
+      "targetSentence": "We might want to reserve overlap hours strictly for open trade-offs and push status readouts into the decision log.",
+      "options": [
+        "We might want to reserve overlap hours strictly for open trade-offs and push status readouts into the decision log.",
+        "We might wanting to reserve overlap hours for open trade-offs and move routine status readouts to the decision log.",
+        "Using those two overlap hours for a live status walk-through of every active Jira ticket keeps all three hubs aligned.",
+        "Since two hours is brief, let's keep overlap slots optional and handle both trade-offs and status updates asynchronously."
+      ],
+      "correctOption": "We might want to reserve overlap hours strictly for open trade-offs and push status readouts into the decision log.",
+      "explanation": "Reserving synchronous overlap for ambiguity while keeping status async maximizes distributed velocity."
+    },
+    {
+      "id": "s330-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A senior designer mentions that teammates feel pressured to reply to Slack pings at 10 p.m. local time.",
+      "npcLine": "People in Jakarta are still answering non-urgent Slack pings late at night because they don't want to look unresponsive.",
+      "prompt": "Establish a healthy response-time norm using a clear, polite preference.",
+      "targetSentence": "I'd rather you silenced non-urgent notifications after six and relied on our twenty-four-hour async response norm.",
+      "options": [
+        "I'd rather you silencing non-urgent notifications after six and relying on our twenty-four-hour async response norm.",
+        "If evening pings are creating pressure, teammates can simply turn off Slack notifications entirely until morning standup.",
+        "I'd rather you silenced non-urgent notifications after six and relied on our twenty-four-hour async response norm.",
+        "In spite of the late hour, quick evening replies from Jakarta help unblock US leads before their afternoon planning."
+      ],
+      "correctOption": "I'd rather you silenced non-urgent notifications after six and relied on our twenty-four-hour async response norm.",
+      "explanation": "\"I'd rather you + past simple\" sets an explicit psychological-safety boundary against after-hours burnout."
+    },
+    {
+      "id": "s330-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The London lead asks how the team can rotate the one monthly all-hands call fairly across APAC, EMEA, and US time zones.",
+      "npcLine": "Our monthly all-hands always lands at 7 p.m. in London and 1 a.m. in Jakarta. How should we fix that?",
+      "prompt": "Propose a fair rotation backed by a past-modal reflection.",
+      "targetSentence": "We could have rotated the all-hands slot months ago—let's alternate EMEA-friendly and APAC-friendly times and record every session.",
+      "options": [
+        "Keeping the all-hands anchored to headquarters hours ensures maximum live attendance from executive sponsors and US leads.",
+        "If we keep the current slot and upload the video recording afterward, Jakarta teammates can catch up asynchronously the next day.",
+        "We could rotated the all-hands slot months ago—let's alternate EMEA and APAC times while recording every session.",
+        "We could have rotated the all-hands slot months ago—let's alternate EMEA-friendly and APAC-friendly times and record every session."
+      ],
+      "correctOption": "We could have rotated the all-hands slot months ago—let's alternate EMEA-friendly and APAC-friendly times and record every session.",
+      "explanation": "Owning the past oversight with \"could have rotated\" and offering a concrete alternating schedule builds global trust."
+    },
+    {
+      "id": "s330-turn06",
+      "type": "speak_phrase",
+      "prompt": "Close the workshop aloud by summarizing your three new cross-timezone norms.",
+      "targetSentence": "What matters most for global teamwork is self-contained handoffs, protected overlap hours, and zero expectation of midnight replies.",
+      "phoneticTip": "Use rising pitch on \"handoffs\" and \"overlap hours\", then land firmly downward on \"midnight replies\".",
+      "explanation": "A crisp three-part summary locks in concrete working agreements across regions."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s330-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 329,
+      "prompt": "[Review from Stage 329] Complete the concession-then-pivot: \"___ deferring the Slack bot this month, we are shipping the core webhook API on time.\"",
+      "targetSentence": "Despite deferring the Slack bot this month, we are shipping the core webhook API on time.",
+      "options": [
+        "Although",
+        "Unless",
+        "Despite",
+        "Because"
+      ],
+      "correctOption": "Despite",
+      "explanation": "Use \"Despite\" before a gerund (\"deferring...\") for a crisp concession."
+    },
+    {
+      "id": "s330-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 292,
+      "prompt": "[Review from Stage 292] Complete the participle-clause leadership statement: \"___ aligned both regional leads, we published the shared async charter.\"",
+      "targetSentence": "Having aligned both regional leads, we published the shared async charter.",
+      "options": [
+        "Having",
+        "Being",
+        "Had",
+        "Have"
+      ],
+      "correctOption": "Having",
+      "explanation": "Perfect participle \"Having + past participle\" concisely shows one completed action leading into the next."
+    }
+  ],
+  "contentStatus": "authored"
+}

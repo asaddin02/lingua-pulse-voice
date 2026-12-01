@@ -1,0 +1,319 @@
+{
+  "stageId": 254,
+  "stageNumber": 254,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Explaining Technical Trade-Offs",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Contrast clauses (despite, in spite of, whereas)",
+  "vocabTheme": "Scalability, cost, complexity, speed",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Contrast clauses (despite, in spite of, whereas)",
+    "grammarSummary": "Strong technical proposals weigh benefits against downsides clearly. Use \"despite\" or \"in spite of\" + noun/-ing to acknowledge limitations, \"whereas\" to contrast two options side by side, and \"What matters most is...\" to anchor the final recommendation.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite adding upfront complexity, a message queue dramatically improves long-term scalability.",
+      "Serverless functions lower idle cost, whereas dedicated containers give us predictable speed.",
+      "What matters most is keeping operational overhead manageable for a six-person team."
+    ],
+    "indonesianNote": "Gunakan \"despite\" / \"in spite of\" diikuti kata benda atau verb-ing (bukan kalimat lengkap), sementara \"whereas\" dipakai untuk membandingkan dua opsi secara sejajar dalam satu kalimat.",
+    "vocab": [
+      {
+        "word": "scalability",
+        "pos": "noun",
+        "ipa": "/ˌskeɪləˈbɪləti/",
+        "meaningEn": "A system's ability to handle growing load smoothly",
+        "glossId": "kemampuan skala sistem",
+        "example": "Horizontal partitioning improved database scalability during holiday peaks."
+      },
+      {
+        "word": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪdɔːf/",
+        "meaningEn": "A balance where gaining one benefit requires accepting a downside",
+        "glossId": "kompromi teknis",
+        "example": "Every caching layer introduces a trade-off between speed and freshness."
+      },
+      {
+        "word": "overhead",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərhɛd/",
+        "meaningEn": "Extra compute, cost, or maintenance effort required to run something",
+        "glossId": "beban operasional tambahan",
+        "example": "Managing five separate microservices created too much operational overhead."
+      },
+      {
+        "word": "complexity",
+        "pos": "noun",
+        "ipa": "/kəmˈplɛksəti/",
+        "meaningEn": "The degree to which a design is intricate and harder to maintain",
+        "glossId": "tingkat kerumitan",
+        "example": "We avoided premature sharding to keep deployment complexity low."
+      },
+      {
+        "word": "maintainability",
+        "pos": "noun",
+        "ipa": "/meɪnˌteɪnəˈbɪləti/",
+        "meaningEn": "How easily engineers can understand, fix, and extend code",
+        "glossId": "kemudahan pemeliharaan",
+        "example": "Clear module boundaries boosted long-term maintainability across teams."
+      },
+      {
+        "word": "bottleneck",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəlnɛk/",
+        "meaningEn": "A single constrained component that slows down the whole workflow",
+        "glossId": "titik penyempitan kinerja",
+        "example": "Synchronous PDF rendering became our biggest API bottleneck."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s254-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to weigh initial complexity against future scale.",
+      "targetSentence": "Despite adding early complexity, this queue architecture protects our scalability.",
+      "wordTiles": [
+        "despite",
+        "adding",
+        "early",
+        "complexity",
+        "this",
+        "queue",
+        "architecture",
+        "protects",
+        "our",
+        "scalability",
+        "added",
+        "whereas"
+      ],
+      "hint": "Pair \"Despite\" with the gerund \"adding\".",
+      "explanation": "\"Despite + -ing\" concisely concedes a downside before presenting the payoff."
+    },
+    {
+      "id": "s254-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that anchors your architectural recommendation.",
+      "targetSentence": "What matters most is balancing delivery speed with long term maintainability.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "balancing",
+        "delivery",
+        "speed",
+        "with",
+        "long",
+        "term",
+        "maintainability",
+        "balanced",
+        "which"
+      ],
+      "hint": "Start with \"What matters most is\".",
+      "explanation": "Cleft framing clarifies the decision criterion behind a technical trade-off."
+    },
+    {
+      "id": "s254-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to suggest a lighter alternative.",
+      "targetSentence": "We might want to start with a monolith before splitting services.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "start",
+        "with",
+        "a",
+        "monolith",
+        "before",
+        "splitting",
+        "services",
+        "starting",
+        "must"
+      ],
+      "hint": "Use \"We might want to\" + base verb.",
+      "explanation": "Diplomatic hedging makes architectural pushback easier for peers to consider."
+    },
+    {
+      "id": "s254-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the contrast: \"___ costing more per month, managed Postgres saves ten hours of ops work.\"",
+      "targetSentence": "In spite of costing more per month, managed Postgres saves ten hours of ops work.",
+      "options": [
+        "Although",
+        "Whereas",
+        "In spite of",
+        "Despite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" precedes a gerund (\"costing\"), whereas \"although\" and \"whereas\" require a full clause."
+    },
+    {
+      "id": "s254-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right deduction: \"Skipping load testing ___ hidden that connection bottleneck until launch.\"",
+      "targetSentence": "Skipping load testing could have hidden that connection bottleneck until launch.",
+      "options": [
+        "might been",
+        "could had",
+        "must has",
+        "could have"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" evaluates a plausible risk that was avoided."
+    },
+    {
+      "id": "s254-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the contrast connector error.",
+      "flawedSentence": "In spite of the new cache is fast, it adds operational overhead.",
+      "targetSentence": "Despite being fast, the new cache adds operational overhead.",
+      "options": [
+        "In spite of it is fast, the new cache adds operational overhead.",
+        "Despite of being fast, the new cache adds operational overhead.",
+        "Whereas being fast, the new cache adds operational overhead.",
+        "Despite being fast, the new cache adds operational overhead."
+      ],
+      "correctOption": "Despite being fast, the new cache adds operational overhead.",
+      "explanation": "Use \"Despite + gerund\" (or \"Although + clause\"), never \"In spite of + full clause\"."
+    },
+    {
+      "id": "s254-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this balanced comparison of two storage options.",
+      "targetSentence": "Cold storage lowers monthly cost, whereas SSD tiers deliver much faster query speed.",
+      "hint": "Listen for \"whereas\" contrasting the two clauses.",
+      "explanation": "\"Whereas\" cleanly contrasts two symmetrical technical attributes."
+    },
+    {
+      "id": "s254-ex08",
+      "type": "speak_phrase",
+      "prompt": "Present this trade-off summary clearly as if speaking in a design review.",
+      "targetSentence": "Despite the extra hosting cost, moving to managed queues removes our main bottleneck.",
+      "phoneticTip": "Pause briefly after \"cost\" and stress \"managed queues\" and \"bottleneck\".",
+      "explanation": "A brief pause after the concessive clause highlights the business payoff."
+    },
+    {
+      "id": "s254-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun menambah beban operasional tambahan, layanan terpisah memberi kita kemampuan skala yang jauh lebih baik.",
+      "prompt": "Translate into English: \"Meskipun menambah beban operasional tambahan, layanan terpisah memberi kita kemampuan skala yang jauh lebih baik.\"",
+      "targetSentence": "Despite adding extra operational overhead, separate services give us much better scalability.",
+      "options": [
+        "Whereas separate services reduce overhead, they block our scalability completely.",
+        "Despite adding extra operational overhead, separate services give us much better scalability.",
+        "What matters most is removing separate services to avoid scalability.",
+        "We might have added operational overhead without gaining any scalability."
+      ],
+      "correctOption": "Despite adding extra operational overhead, separate services give us much better scalability.",
+      "explanation": "\"Meskipun menambah...\" diterjemahkan ringkas menjadi \"Despite adding...\"."
+    },
+    {
+      "id": "s254-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Option A ships faster this quarter, whereas Option B minimizes long-term complexity.\"",
+      "targetSentence": "Opsi A bisa dirilis lebih cepat kuartal ini, sedangkan Opsi B meminimalkan kerumitan jangka panjang.",
+      "options": [
+        "Opsi A bisa dirilis lebih cepat kuartal ini, sedangkan Opsi B meminimalkan kerumitan jangka panjang.",
+        "Meskipun Opsi A lebih rumit, Opsi B tidak bisa dijalankan kuartal ini.",
+        "Opsi B harus dirilis kuartal ini karena Opsi A terlalu mahal.",
+        "Opsi A dan Opsi B sama-sama lambat dirilis dan menambah kerumitan sistem."
+      ],
+      "correctOption": "Opsi A bisa dirilis lebih cepat kuartal ini, sedangkan Opsi B meminimalkan kerumitan jangka panjang.",
+      "explanation": "\"Whereas\" paling alami diterjemahkan sebagai \"sedangkan\" untuk perbandingan sejajar."
+    },
+    {
+      "id": "s254-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each architecture trade-off term with its Indonesian meaning.",
+      "targetSentence": "Matched four technical trade-off terms.",
+      "pairs": [
+        {
+          "left": "scalability",
+          "right": "kemampuan skala sistem"
+        },
+        {
+          "left": "overhead",
+          "right": "beban operasional tambahan"
+        },
+        {
+          "left": "bottleneck",
+          "right": "titik penyempitan kinerja"
+        },
+        {
+          "left": "maintainability",
+          "right": "kemudahan pemeliharaan"
+        }
+      ],
+      "explanation": "Core vocabulary for justifying architectural trade-offs."
+    },
+    {
+      "id": "s254-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this design-review trade-off discussion in logical order.",
+      "targetSentence": "Sofia: Should we adopt GraphQL now or stick with REST for the partner API? Daniel: REST ships faster for our current team, whereas GraphQL reduces payload size on mobile. Sofia: Good point—what matters most right now is shipping reliably before Q3, so let's stick with REST.",
+      "dialogueLines": [
+        {
+          "speaker": "Sofia",
+          "text": "Good point—what matters most right now is shipping reliably before Q3, so let's stick with REST."
+        },
+        {
+          "speaker": "Sofia",
+          "text": "Should we adopt GraphQL now or stick with REST for the partner API?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "REST ships faster for our current team, whereas GraphQL reduces payload size on mobile."
+        }
+      ],
+      "correctOrder": [
+        "Sofia: Should we adopt GraphQL now or stick with REST for the partner API?",
+        "Daniel: REST ships faster for our current team, whereas GraphQL reduces payload size on mobile.",
+        "Sofia: Good point—what matters most right now is shipping reliably before Q3, so let's stick with REST."
+      ],
+      "explanation": "Decision question -> balanced contrast -> priority-anchored conclusion."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s254-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the standup priority: \"What ___ most is unblocking QA before three.\"",
+      "targetSentence": "What matters most is unblocking QA before three.",
+      "options": [
+        "matter",
+        "mattering",
+        "matters",
+        "mattered"
+      ],
+      "correctOption": "matters",
+      "explanation": "Reviews Stage 251 cleft emphasis: singular verb \"matters\" follows \"What\"."
+    },
+    {
+      "id": "s254-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 242,
+      "prompt": "[Review from Stage 242] Choose the balanced softener: \"Remote work boosts focus, ___ occasional office days help onboarding.\"",
+      "targetSentence": "Remote work boosts focus, although occasional office days help onboarding.",
+      "options": [
+        "in spite of",
+        "because of",
+        "despite",
+        "although"
+      ],
+      "correctOption": "although",
+      "explanation": "Reviews Stage 242 balanced arguments using \"although\" before a full clause."
+    }
+  ],
+  "contentStatus": "authored"
+}

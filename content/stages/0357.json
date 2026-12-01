@@ -1,0 +1,319 @@
+{
+  "stageId": 357,
+  "stageNumber": 357,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Articulating Market Size & Why Now",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Analytical contrast & macro framing",
+  "vocabTheme": "TAM, tailwinds, regulatory shift, adoption",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Analytical contrast & macro framing",
+    "grammarSummary": "At C1 executive level, frame market urgency using negative inversion (Not only / Seldom + auxiliary + subject), mandative subjunctive (imperative that + bare infinitive), inverted conditionals (Were enterprises to...), and conditional bargaining (Provided that...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only has our addressable market doubled, but enterprise adoption has accelerated across Southeast Asia.",
+      "Seldom do regulatory shifts and infrastructure tailwinds converge within a single fiscal cycle.",
+      "Were legacy banks to delay modernization, they would forfeit thirty percent of regional volume."
+    ],
+    "indonesianNote": "Dalam presentasi eksekutif C1, inversi negatif seperti \"Not only has...\" atau \"Seldom do...\" menempatkan kata bantu sebelum subjek untuk menegaskan urgensi pasar. Gunakan pula subjunktif mandatif (\"imperative that the board act\") tanpa akhiran -s agar terdengar formal dan meyakinkan.",
+    "vocab": [
+      {
+        "word": "addressable market",
+        "pos": "noun phrase",
+        "ipa": "/əˈdrɛsəbəl ˈmɑːrkɪt/",
+        "meaningEn": "Total revenue opportunity available for a product or service",
+        "glossId": "pasar potensial yang dapat dijangkau",
+        "example": "Not only is our addressable market expanding, but margins are improving too."
+      },
+      {
+        "word": "tailwinds",
+        "pos": "noun",
+        "ipa": "/ˈteɪlwɪndz/",
+        "meaningEn": "External macro forces that accelerate business growth",
+        "glossId": "faktor pendorong makro",
+        "example": "Demographic tailwinds are lifting digital payments faster than analysts projected."
+      },
+      {
+        "word": "regulatory shift",
+        "pos": "noun phrase",
+        "ipa": "/ˈrɛɡjələtɔːri ʃɪft/",
+        "meaningEn": "A major change in government rules reshaping an industry",
+        "glossId": "perubahan regulasi",
+        "example": "A sudden regulatory shift forced every insurer to modernize compliance."
+      },
+      {
+        "word": "adoption",
+        "pos": "noun",
+        "ipa": "/əˈdɒpʃən/",
+        "meaningEn": "The rate at which customers begin using new technology",
+        "glossId": "tingkat adopsi",
+        "example": "Enterprise adoption surged once cloud latency dropped below twenty milliseconds."
+      },
+      {
+        "word": "inflection point",
+        "pos": "noun phrase",
+        "ipa": "/ɪnˈflɛkʃən pɔɪnt/",
+        "meaningEn": "A decisive turning moment that alters long-term trajectory",
+        "glossId": "titik balik strategis",
+        "example": "Seldom do founders witness such a clear industry inflection point."
+      },
+      {
+        "word": "incumbent",
+        "pos": "noun",
+        "ipa": "/ɪnˈkʌmbənt/",
+        "meaningEn": "An established market leader currently holding dominant share",
+        "glossId": "pemain lama yang dominan",
+        "example": "Had incumbents upgraded earlier, challengers would face steeper entry barriers."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s357-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame dual market momentum with negative inversion.",
+      "targetSentence": "Not only has enterprise adoption doubled, but regional tailwinds remain strong.",
+      "wordTiles": [
+        "not",
+        "only",
+        "has",
+        "enterprise",
+        "adoption",
+        "doubled",
+        "but",
+        "regional",
+        "tailwinds",
+        "remain",
+        "strong",
+        "have",
+        "remains"
+      ],
+      "hint": "Place the auxiliary \"has\" right after \"Not only\".",
+      "explanation": "Negative inversion moves \"has\" before the singular subject \"enterprise adoption\"."
+    },
+    {
+      "id": "s357-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted C1 statement highlighting rare macro timing.",
+      "targetSentence": "Seldom do regulatory shifts create such an immediate inflection point.",
+      "wordTiles": [
+        "seldom",
+        "do",
+        "regulatory",
+        "shifts",
+        "create",
+        "such",
+        "an",
+        "immediate",
+        "inflection",
+        "point",
+        "does",
+        "creates"
+      ],
+      "hint": "Invert \"do\" before the plural subject \"regulatory shifts\".",
+      "explanation": "Fronting \"Seldom\" triggers auxiliary-subject inversion: \"Seldom do regulatory shifts create...\"."
+    },
+    {
+      "id": "s357-ex03",
+      "type": "word_bank",
+      "prompt": "Construct a formal mandative subjunctive sentence on market timing.",
+      "targetSentence": "It is imperative that leadership capture this addressable market early.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "leadership",
+        "capture",
+        "this",
+        "addressable",
+        "market",
+        "early",
+        "captures",
+        "captured"
+      ],
+      "hint": "Use the bare infinitive \"capture\" after \"imperative that\".",
+      "explanation": "The mandative subjunctive requires the bare infinitive \"capture\", not \"captures\"."
+    },
+    {
+      "id": "s357-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the inverted conditional: \"___ incumbents to ignore this regulatory shift, startups would seize their core accounts.\"",
+      "targetSentence": "Were incumbents to ignore this regulatory shift, startups would seize their core accounts.",
+      "options": [
+        "Have",
+        "Should",
+        "Were",
+        "Was"
+      ],
+      "correctOption": "Were",
+      "explanation": "\"Were + subject + to-infinitive\" forms a formal inverted second conditional."
+    },
+    {
+      "id": "s357-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional bargaining clause: \"___ that licensing clears by June, our regional rollout will double TAM.\"",
+      "targetSentence": "Provided that licensing clears by June, our regional rollout will double TAM.",
+      "options": [
+        "Unless",
+        "Whereas",
+        "Despite",
+        "Provided"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" introduces a strict necessary condition in executive framing."
+    },
+    {
+      "id": "s357-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the C1 inversion error.",
+      "flawedSentence": "Rarely investors see structural tailwinds align with mandatory compliance deadlines.",
+      "targetSentence": "Rarely do investors see structural tailwinds align with mandatory compliance deadlines.",
+      "options": [
+        "Rarely do investors see structural tailwinds align with mandatory compliance deadlines.",
+        "Rarely saw investors structural tailwinds align with mandatory compliance deadlines.",
+        "Rarely investors do see structural tailwinds align with mandatory compliance deadlines.",
+        "Rarely does investors see structural tailwinds align with mandatory compliance deadlines."
+      ],
+      "correctOption": "Rarely do investors see structural tailwinds align with mandatory compliance deadlines.",
+      "explanation": "Fronting \"Rarely\" requires auxiliary \"do\" before the plural subject \"investors\"."
+    },
+    {
+      "id": "s357-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact executive market analysis.",
+      "targetSentence": "Had we launched three years ago, buyers would have lacked cloud readiness.",
+      "hint": "Notice the inverted third conditional opening \"Had we launched\".",
+      "explanation": "\"Had we + past participle\" concisely frames why previous timing was premature."
+    },
+    {
+      "id": "s357-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this pitch statement with crisp pacing and authority.",
+      "targetSentence": "Little did legacy vendors realize how swiftly procurement rules would evolve.",
+      "phoneticTip": "Stress \"Little\", \"legacy\", and \"swiftly\" with a steady downward cadence.",
+      "explanation": "\"Little did + subject + realize\" dramatizes an incumbent blind spot."
+    },
+    {
+      "id": "s357-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi tim produk untuk memanfaatkan perubahan regulasi ini sebelum kompetitor bergerak.",
+      "prompt": "Translate into executive C1 English: \"Sangat penting bagi tim produk untuk memanfaatkan perubahan regulasi ini sebelum kompetitor bergerak.\"",
+      "targetSentence": "It is essential that the product team leverage this regulatory shift before rivals move.",
+      "options": [
+        "It is essential that the product team leverages this regulatory shift after rivals move.",
+        "It is optional whether the product team ignores this regulatory shift before rivals move.",
+        "It is essential that the product team leverage this regulatory shift before rivals move.",
+        "The product team essentially leveraged a regulatory shift while rivals waited."
+      ],
+      "correctOption": "It is essential that the product team leverage this regulatory shift before rivals move.",
+      "explanation": "Uses formal mandative subjunctive \"essential that the product team leverage\"."
+    },
+    {
+      "id": "s357-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Not only is the addressable market expanding, but buyer urgency has reached a peak.\"",
+      "targetSentence": "Bukan hanya pasar potensialnya yang meluas, tetapi urgensi pembeli juga mencapai puncaknya.",
+      "options": [
+        "Bukan hanya pasar potensialnya yang meluas, tetapi urgensi pembeli juga mencapai puncaknya.",
+        "Pasar potensialnya menyusut drastis meskipun pembeli tidak menunjukkan minat baru.",
+        "Hanya sebagian kecil pasar yang tumbuh karena urgensi pembeli menurun tahun ini.",
+        "Urgensi pembeli mulai melambat saat pasar potensial mencapai batas maksimalnya."
+      ],
+      "correctOption": "Bukan hanya pasar potensialnya yang meluas, tetapi urgensi pembeli juga mencapai puncaknya.",
+      "explanation": "Padanan alami untuk struktur \"Not only..., but...\" adalah \"Bukan hanya..., tetapi... juga...\"."
+    },
+    {
+      "id": "s357-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each C1 market-sizing term with its accurate Indonesian equivalent.",
+      "targetSentence": "Matched four C1 market-sizing terms.",
+      "pairs": [
+        {
+          "left": "tailwinds",
+          "right": "faktor pendorong makro"
+        },
+        {
+          "left": "regulatory shift",
+          "right": "perubahan regulasi"
+        },
+        {
+          "left": "inflection point",
+          "right": "titik balik strategis"
+        },
+        {
+          "left": "incumbent",
+          "right": "pemain lama yang dominan"
+        }
+      ],
+      "explanation": "Core C1 terminology for articulating market size and macro timing."
+    },
+    {
+      "id": "s357-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this investor pitch exchange on market timing into logical order.",
+      "targetSentence": "Partner: Why hasn't a well-funded incumbent solved this compliance bottleneck already? Founder: Had the mandate passed earlier, they might have invested, yet legacy contracts slowed them down. Partner: That clarifies why current adoption tailwinds favor an agile newcomer.",
+      "dialogueLines": [
+        {
+          "speaker": "Partner",
+          "text": "That clarifies why current adoption tailwinds favor an agile newcomer."
+        },
+        {
+          "speaker": "Partner",
+          "text": "Why hasn't a well-funded incumbent solved this compliance bottleneck already?"
+        },
+        {
+          "speaker": "Founder",
+          "text": "Had the mandate passed earlier, they might have invested, yet legacy contracts slowed them down."
+        }
+      ],
+      "correctOrder": [
+        "Partner: Why hasn't a well-funded incumbent solved this compliance bottleneck already?",
+        "Founder: Had the mandate passed earlier, they might have invested, yet legacy contracts slowed them down.",
+        "Partner: That clarifies why current adoption tailwinds favor an agile newcomer."
+      ],
+      "explanation": "Investor challenges timing -> founder explains with inverted conditional -> investor acknowledges thesis."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s357-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 269,
+      "prompt": "[Review from Stage 269] Complete the concessive framing: \"___ that enterprise procurement cycles run long, our pilot converts within six weeks.\"",
+      "targetSentence": "Granted that enterprise procurement cycles run long, our pilot converts within six weeks.",
+      "options": [
+        "During",
+        "Because",
+        "Unless",
+        "Granted"
+      ],
+      "correctOption": "Granted",
+      "explanation": "Reviews Stage 269 concessive clauses using \"Granted that\"."
+    },
+    {
+      "id": "s357-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 261,
+      "prompt": "[Review from Stage 261] Choose the sentence with natural future continuous agenda framing.",
+      "flawedSentence": "Today we will covering three market segments before opening the floor.",
+      "targetSentence": "Today we will be covering three market segments before opening the floor.",
+      "options": [
+        "Today we will been covering three market segments before opening the floor.",
+        "Today we will be covering three market segments before opening the floor.",
+        "Today we are will covering three market segments before opening the floor.",
+        "Today we will covered three market segments before opening the floor."
+      ],
+      "correctOption": "Today we will be covering three market segments before opening the floor.",
+      "explanation": "Reviews Stage 261 future continuous (\"will be + verb-ing\") for meeting agendas."
+    }
+  ],
+  "contentStatus": "authored"
+}

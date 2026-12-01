@@ -1,0 +1,308 @@
+{
+  "stageId": 121,
+  "stageNumber": 121,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Have You Ever...? Life Experiences",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect (ever / never)",
+  "vocabTheme": "Skydiving, sushi, concerts, solo travel",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present perfect (ever / never)",
+    "grammarSummary": "Ask about life experiences using \"Have you ever + past participle?\" and share things you have not done yet using \"I have never + past participle\" (without naming a specific past time).",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "Have you ever tried fresh sushi in Osaka?",
+      "I have never been skydiving, though I'd love to try.",
+      "She has attended three outdoor rock concerts this year."
+    ],
+    "indonesianNote": "Gunakan \"Have you ever + V3?\" untuk menanyakan pengalaman hidup (\"Pernahkah kamu...?\"), dan \"I have never + V3\" untuk menyatakan belum pernah—jangan tambahkan \"not\" bersama \"never\".",
+    "vocab": [
+      {
+        "word": "skydiving",
+        "pos": "noun",
+        "ipa": "/ˈskaɪˌdaɪvɪŋ/",
+        "meaningEn": "Jumping from an airplane and floating down with a parachute",
+        "glossId": "terjun payung",
+        "example": "I have never tried skydiving because I fear heights."
+      },
+      {
+        "word": "sushi",
+        "pos": "noun",
+        "ipa": "/ˈsuːʃi/",
+        "meaningEn": "Japanese rice rolls served with fresh fish or vegetables",
+        "glossId": "sushi",
+        "example": "Have you ever made homemade sushi with friends?"
+      },
+      {
+        "word": "concert",
+        "pos": "noun",
+        "ipa": "/ˈkɑːnsərt/",
+        "meaningEn": "A live musical show performed for an audience",
+        "glossId": "konser musik",
+        "example": "We have seen our favorite band in concert twice."
+      },
+      {
+        "word": "solo travel",
+        "pos": "noun",
+        "ipa": "/ˈsoʊloʊ ˈtrævəl/",
+        "meaningEn": "Exploring a new place independently on your own",
+        "glossId": "wisata sendirian",
+        "example": "Have you ever tried solo travel across Southeast Asia?"
+      },
+      {
+        "word": "experience",
+        "pos": "noun",
+        "ipa": "/ɪkˈspɪriəns/",
+        "meaningEn": "Something memorable you have done or lived through",
+        "glossId": "pengalaman",
+        "example": "Camping under desert stars was an unforgettable experience."
+      },
+      {
+        "word": "bucket list",
+        "pos": "noun",
+        "ipa": "/ˈbʌkɪt lɪst/",
+        "meaningEn": "A personal list of goals you hope to achieve someday",
+        "glossId": "daftar impian hidup",
+        "example": "Seeing the northern lights is on my bucket list."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s121-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask a friend about an adventure sport.",
+      "targetSentence": "Have you ever tried skydiving before?",
+      "wordTiles": [
+        "have",
+        "you",
+        "ever",
+        "tried",
+        "skydiving",
+        "before",
+        "has",
+        "try"
+      ],
+      "hint": "Place \"ever\" before the past participle \"tried\".",
+      "explanation": "\"Have you ever + past participle?\" asks about any time up to now."
+    },
+    {
+      "id": "s121-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence sharing something you have not done yet.",
+      "targetSentence": "I have never traveled solo to another country.",
+      "wordTiles": [
+        "i",
+        "have",
+        "never",
+        "traveled",
+        "solo",
+        "to",
+        "another",
+        "country",
+        "ever",
+        "travel"
+      ],
+      "hint": "Use \"have never\" + past participle \"traveled\".",
+      "explanation": "\"Never\" already makes the sentence negative, so do not add \"not\"."
+    },
+    {
+      "id": "s121-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to talk about a friend's live-music memory.",
+      "targetSentence": "She has attended an outdoor jazz concert.",
+      "wordTiles": [
+        "she",
+        "has",
+        "attended",
+        "an",
+        "outdoor",
+        "jazz",
+        "concert",
+        "have",
+        "attend"
+      ],
+      "hint": "Pair \"She\" with \"has attended\".",
+      "explanation": "Third-person singular \"she\" takes \"has\" + past participle."
+    },
+    {
+      "id": "s121-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Has your brother ever ___ homemade sushi?\"",
+      "targetSentence": "Has your brother ever eaten homemade sushi?",
+      "options": [
+        "eat",
+        "eating",
+        "eaten",
+        "ate"
+      ],
+      "correctOption": "eaten",
+      "explanation": "Present perfect requires the past participle \"eaten\" (not past simple \"ate\")."
+    },
+    {
+      "id": "s121-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the negative experience: \"We have ___ missed a live concert by our favorite band.\"",
+      "targetSentence": "We have never missed a live concert by our favorite band.",
+      "options": [
+        "ever",
+        "never",
+        "yet",
+        "ago"
+      ],
+      "correctOption": "never",
+      "explanation": "Use \"never\" in affirmative verb forms (\"have never missed\") to mean zero times."
+    },
+    {
+      "id": "s121-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the double-negative experience error.",
+      "flawedSentence": "I haven't never been on a solo travel trip.",
+      "targetSentence": "I have never been on a solo travel trip.",
+      "options": [
+        "I have never been on a solo travel trip.",
+        "I has never been on a solo travel trip.",
+        "I have never went on a solo travel trip.",
+        "I haven't never gone on a solo travel trip."
+      ],
+      "correctOption": "I have never been on a solo travel trip.",
+      "explanation": "Avoid double negatives (\"haven't never\"); use \"have never been\"."
+    },
+    {
+      "id": "s121-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact experience question.",
+      "targetSentence": "Have you ever camped beside a mountain lake?",
+      "hint": "Listen for \"ever camped\".",
+      "explanation": "Standard \"Have you ever...?\" question for swapping travel stories."
+    },
+    {
+      "id": "s121-ex08",
+      "type": "speak_phrase",
+      "prompt": "Share this personal goal aloud with warm energy.",
+      "targetSentence": "I have never been to Tokyo, so it's top of my bucket list.",
+      "phoneticTip": "Stress \"never\", \"Tokyo\", and \"bucket list\".",
+      "explanation": "Connecting \"never been\" with a future dream keeps conversations engaging."
+    },
+    {
+      "id": "s121-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pernahkah kamu mencoba wisata sendirian ke luar negeri?",
+      "prompt": "Translate into English: \"Pernahkah kamu mencoba wisata sendirian ke luar negeri?\"",
+      "targetSentence": "Have you ever tried solo travel abroad?",
+      "options": [
+        "Did you buy concert tickets yesterday?",
+        "I have never eaten spicy sushi before.",
+        "Have you ever tried solo travel abroad?",
+        "She is going to try skydiving next summer."
+      ],
+      "correctOption": "Have you ever tried solo travel abroad?",
+      "explanation": "\"Pernahkah kamu mencoba...?\" translates directly to \"Have you ever tried...?\"."
+    },
+    {
+      "id": "s121-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I have never watched a live rock concert.\"",
+      "targetSentence": "Saya belum pernah menonton konser musik rock secara langsung.",
+      "options": [
+        "Makan sushi segar ada di daftar impian hidup saya.",
+        "Pengalaman wisata sendirian itu sangat menyenangkan.",
+        "Apakah kamu pernah mencoba terjun payung sebelumnya?",
+        "Saya belum pernah menonton konser musik rock secara langsung."
+      ],
+      "correctOption": "Saya belum pernah menonton konser musik rock secara langsung.",
+      "explanation": "\"Have never watched\" berarti \"belum pernah menonton\"."
+    },
+    {
+      "id": "s121-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each life-experience word with its Indonesian meaning.",
+      "targetSentence": "Matched four life experience words.",
+      "pairs": [
+        {
+          "left": "skydiving",
+          "right": "terjun payung"
+        },
+        {
+          "left": "concert",
+          "right": "konser musik"
+        },
+        {
+          "left": "solo travel",
+          "right": "wisata sendirian"
+        },
+        {
+          "left": "bucket list",
+          "right": "daftar impian hidup"
+        }
+      ],
+      "explanation": "Fun vocabulary for sharing life experiences and travel dreams."
+    },
+    {
+      "id": "s121-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this friendly chat about travel experiences.",
+      "targetSentence": "Leo: Have you ever tried solo travel in another country? Zara: Yes, I have visited Vietnam alone, and it was amazing. Leo: That sounds inspiring—I have never traveled solo yet!",
+      "dialogueLines": [
+        {
+          "speaker": "Leo",
+          "text": "That sounds inspiring—I have never traveled solo yet!"
+        },
+        {
+          "speaker": "Leo",
+          "text": "Have you ever tried solo travel in another country?"
+        },
+        {
+          "speaker": "Zara",
+          "text": "Yes, I have visited Vietnam alone, and it was amazing."
+        }
+      ],
+      "correctOrder": [
+        "Leo: Have you ever tried solo travel in another country?",
+        "Zara: Yes, I have visited Vietnam alone, and it was amazing.",
+        "Leo: That sounds inspiring—I have never traveled solo yet!"
+      ],
+      "explanation": "Ask \"Have you ever...?\" -> share experience -> react with \"never\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s121-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 85,
+      "prompt": "[Review from Stage 85] Complete: \"___ you enjoy the outdoor concert last Saturday?\"",
+      "targetSentence": "Did you enjoy the outdoor concert last Saturday?",
+      "options": [
+        "Have",
+        "Were",
+        "Did",
+        "Are"
+      ],
+      "correctOption": "Did",
+      "explanation": "Use past simple \"Did\" when a finished past time (\"last Saturday\") is named."
+    },
+    {
+      "id": "s121-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 111,
+      "prompt": "[Review from Stage 111] Complete: \"She has lived in Surabaya ___ five years.\"",
+      "targetSentence": "She has lived in Surabaya for five years.",
+      "options": [
+        "at",
+        "for",
+        "since",
+        "ago"
+      ],
+      "correctOption": "for",
+      "explanation": "Reviews present perfect with \"for\" + duration from Stage 111."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,320 @@
+{
+  "stageId": 331,
+  "stageNumber": 331,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Reviewing Past Modals & Mixed Conditionals",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Rapid diagnostic & post-mortem grammar",
+  "vocabTheme": "Incidents & lessons learned",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Rapid diagnostic & post-mortem grammar",
+    "grammarSummary": "Combine past modals of deduction (must/might/could have + V3) with inverted and mixed conditionals (Had we..., we would be...) to analyze past incidents and connect them to present reliability.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "The DNS cache must have expired early, which explains why European requests failed at dawn.",
+      "Had we enabled multi-region failover in June, we would have avoided the entire billing pause.",
+      "Despite catching the regression within ten minutes, we could have alerted enterprise accounts sooner."
+    ],
+    "indonesianNote": "Past modals (must have / might have / could have + V3) dipakai untuk menyimpulkan penyebab insiden masa lalu berdasarkan bukti, sedangkan mixed conditional (Had we + V3..., we would + V1 now) menghubungkan keputusan masa lalu dengan kondisi saat ini.",
+    "vocab": [
+      {
+        "word": "diagnostic",
+        "pos": "noun",
+        "ipa": "/ˌdaɪəɡˈnɑːstɪk/",
+        "meaningEn": "A systematic check to pinpoint the source of a failure",
+        "glossId": "pemeriksaan sumber masalah",
+        "example": "Running a quick network diagnostic isolated the dropped packets."
+      },
+      {
+        "word": "regression",
+        "pos": "noun",
+        "ipa": "/rɪˈɡrɛʃən/",
+        "meaningEn": "A bug that breaks previously working software after an update",
+        "glossId": "kemunduran fungsi",
+        "example": "Automated tests caught the checkout regression before release."
+      },
+      {
+        "word": "failover",
+        "pos": "noun",
+        "ipa": "/ˈfeɪloʊvər/",
+        "meaningEn": "Automatic switching to a standby system during an outage",
+        "glossId": "pengalihan cadangan otomatis",
+        "example": "Seamless regional failover kept customer logins uninterrupted."
+      },
+      {
+        "word": "hindsight",
+        "pos": "noun",
+        "ipa": "/ˈhaɪndsaɪt/",
+        "meaningEn": "Clearer understanding of a past event only after it happens",
+        "glossId": "pemahaman retrospektif",
+        "example": "In hindsight, we could have staged the index change overnight."
+      },
+      {
+        "word": "telemetry",
+        "pos": "noun",
+        "ipa": "/təˈlɛmətri/",
+        "meaningEn": "Automated real-time measurements collected from running services",
+        "glossId": "data pemantauan sistem",
+        "example": "Missing queue telemetry delayed our first incident diagnosis."
+      },
+      {
+        "word": "root cause",
+        "pos": "noun",
+        "ipa": "/ruːt kɔːz/",
+        "meaningEn": "The fundamental underlying flaw that triggered an incident",
+        "glossId": "akar permasalahan",
+        "example": "Tracing the root cause revealed an expired API certificate."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s331-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a strong logical deduction about an outage.",
+      "targetSentence": "An expired certificate must have triggered the sudden gateway timeout.",
+      "wordTiles": [
+        "an",
+        "expired",
+        "certificate",
+        "must",
+        "have",
+        "triggered",
+        "the",
+        "sudden",
+        "gateway",
+        "timeout",
+        "has",
+        "triggering"
+      ],
+      "hint": "Use \"must have triggered\".",
+      "explanation": "\"Must have + past participle\" expresses near-certainty based on clear diagnostic logs."
+    },
+    {
+      "id": "s331-ex02",
+      "type": "word_bank",
+      "prompt": "Build an inverted third-conditional lesson learned.",
+      "targetSentence": "Had we checked queue telemetry earlier, we would have prevented the regression.",
+      "wordTiles": [
+        "had",
+        "we",
+        "checked",
+        "queue",
+        "telemetry",
+        "earlier",
+        "we",
+        "would",
+        "have",
+        "prevented",
+        "the",
+        "regression",
+        "will",
+        "checking"
+      ],
+      "hint": "Start with \"Had we checked...\" and finish with \"would have prevented\".",
+      "explanation": "Inverted conditionals omit \"if\" for crisp, executive post-mortem writing."
+    },
+    {
+      "id": "s331-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a balanced reflection using \"Despite\" and a past modal.",
+      "targetSentence": "Despite restoring traffic quickly, we could have notified enterprise clients sooner.",
+      "wordTiles": [
+        "despite",
+        "restoring",
+        "traffic",
+        "quickly",
+        "we",
+        "could",
+        "have",
+        "notified",
+        "enterprise",
+        "clients",
+        "sooner",
+        "restored",
+        "notifying"
+      ],
+      "hint": "Pair \"Despite restoring\" with \"could have notified\".",
+      "explanation": "This pattern praises fast engineering recovery while identifying a communications improvement."
+    },
+    {
+      "id": "s331-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the cautious hypothesis: \"A third-party webhook surge ___ saturated our worker pool right before noon.\"",
+      "targetSentence": "A third-party webhook surge might have saturated our worker pool right before noon.",
+      "options": [
+        "must saturating",
+        "might have",
+        "might has",
+        "could had"
+      ],
+      "correctOption": "might have",
+      "explanation": "Use \"might have + past participle\" when testing an unconfirmed diagnostic hypothesis."
+    },
+    {
+      "id": "s331-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the post-mortem priority: \"___ after any outage is turning hindsight into permanent automated guardrails.\"",
+      "targetSentence": "What matters most after any outage is turning hindsight into permanent automated guardrails.",
+      "options": [
+        "What matters most",
+        "Which matters most",
+        "What mattering most",
+        "That matters most"
+      ],
+      "correctOption": "What matters most",
+      "explanation": "\"What matters most\" introduces a cleft clause that spotlights the core takeaway."
+    },
+    {
+      "id": "s331-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that forms a past-to-present mixed conditional accurately.",
+      "flawedSentence": "Had we migrated failover last spring, we would not facing pager fatigue today.",
+      "targetSentence": "Had we migrated failover last spring, we would not be facing pager fatigue today.",
+      "options": [
+        "Had we migrated failover last spring, we would not facing pager fatigue today.",
+        "Have we migrated failover last spring, we would not be facing pager fatigue today.",
+        "Had we migrated failover last spring, we would not be facing pager fatigue today.",
+        "Had we migrating failover last spring, we will not be facing pager fatigue today."
+      ],
+      "correctOption": "Had we migrated failover last spring, we would not be facing pager fatigue today.",
+      "explanation": "Mixed conditionals pair a past condition (\"Had we migrated\") with a present continuous result (\"would not be facing... today\")."
+    },
+    {
+      "id": "s331-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact diagnostic statement.",
+      "targetSentence": "We might want to audit every retry timer before closing the root cause ticket.",
+      "hint": "Listen for \"audit every retry timer\" and \"root cause ticket\".",
+      "explanation": "Hedged closing checks prevent teams from sealing post-mortems prematurely."
+    },
+    {
+      "id": "s331-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this post-mortem insight aloud with calm, analytical precision.",
+      "targetSentence": "In spite of thorough staging diagnostics, a hidden config drift must have slipped past CI.",
+      "phoneticTip": "Link \"must have\" smoothly as /mʌstəv/ and stress \"config drift\".",
+      "explanation": "Smooth modal reduction keeps complex diagnostic sentences natural in spoken reviews."
+    },
+    {
+      "id": "s331-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kita menguji pengalihan cadangan otomatis lebih awal, kita pasti sudah menghindari gangguan pagi itu.",
+      "prompt": "Translate into English: \"Seandainya kita menguji pengalihan cadangan otomatis lebih awal, kita pasti sudah menghindari gangguan pagi itu.\"",
+      "targetSentence": "Had we tested automated failover earlier, we would have avoided that morning's outage.",
+      "options": [
+        "Had we skipped automated failover, that morning's outage would have been shorter.",
+        "Had we tested automated failover earlier, we would have avoided that morning's outage.",
+        "If we test automated failover tomorrow, we must have avoided yesterday's outage.",
+        "Despite testing failover early, we still caused that morning's outage."
+      ],
+      "correctOption": "Had we tested automated failover earlier, we would have avoided that morning's outage.",
+      "explanation": "\"Seandainya kita menguji...\" maps cleanly to \"Had we tested...\"."
+    },
+    {
+      "id": "s331-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"In hindsight, we could have isolated the root cause faster with better queue telemetry.\"",
+      "targetSentence": "Jika dilihat kembali, kita seharusnya bisa mengisolasi akar permasalahan lebih cepat dengan data pemantauan antrean yang lebih baik.",
+      "options": [
+        "Pemantauan antrean justru memperlambat upaya kami mencari akar permasalahan.",
+        "Sejak awal, data pemantauan antrean sudah sepenuhnya menghilangkan akar permasalahan.",
+        "Kita tidak mungkin menemukan akar permasalahan meskipun pemantauan antrean diperbaiki.",
+        "Jika dilihat kembali, kita seharusnya bisa mengisolasi akar permasalahan lebih cepat dengan data pemantauan antrean yang lebih baik."
+      ],
+      "correctOption": "Jika dilihat kembali, kita seharusnya bisa mengisolasi akar permasalahan lebih cepat dengan data pemantauan antrean yang lebih baik.",
+      "explanation": "\"In hindsight\" translates naturally as \"Jika dilihat kembali\", and \"root cause\" as \"akar permasalahan\"."
+    },
+    {
+      "id": "s331-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each incident-diagnostic term with its Indonesian gloss.",
+      "targetSentence": "Matched four incident diagnostic terms.",
+      "pairs": [
+        {
+          "left": "regression",
+          "right": "kemunduran fungsi"
+        },
+        {
+          "left": "failover",
+          "right": "pengalihan cadangan otomatis"
+        },
+        {
+          "left": "telemetry",
+          "right": "data pemantauan sistem"
+        },
+        {
+          "left": "root cause",
+          "right": "akar permasalahan"
+        }
+      ],
+      "explanation": "Mastering diagnostic vocabulary sharpens incident reviews and executive briefings."
+    },
+    {
+      "id": "s331-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this rapid post-incident diagnostic huddle.",
+      "targetSentence": "Kevin: What triggered the EU login timeout right after the patch? Nina: A missing environment flag must have broken token validation during failover. Kevin: Had we run a canary diagnostic first, we would have caught that in two minutes.",
+      "dialogueLines": [
+        {
+          "speaker": "Kevin",
+          "text": "Had we run a canary diagnostic first, we would have caught that in two minutes."
+        },
+        {
+          "speaker": "Kevin",
+          "text": "What triggered the EU login timeout right after the patch?"
+        },
+        {
+          "speaker": "Nina",
+          "text": "A missing environment flag must have broken token validation during failover."
+        }
+      ],
+      "correctOrder": [
+        "Kevin: What triggered the EU login timeout right after the patch?",
+        "Nina: A missing environment flag must have broken token validation during failover.",
+        "Kevin: Had we run a canary diagnostic first, we would have caught that in two minutes."
+      ],
+      "explanation": "Ask for the trigger -> state the evidence-based deduction -> draw the preventive conditional lesson."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s331-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 330,
+      "prompt": "[Review from Stage 330] Complete the async collaboration norm: \"I'd rather you ___ a self-contained handoff summary before signing off.\"",
+      "targetSentence": "I'd rather you left a self-contained handoff summary before signing off.",
+      "options": [
+        "to leave",
+        "will leave",
+        "leaving",
+        "left"
+      ],
+      "correctOption": "left",
+      "explanation": "\"I'd rather you + past simple (left)\" expresses a clear workplace preference."
+    },
+    {
+      "id": "s331-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 291,
+      "prompt": "[Review from Stage 291] Complete the STAR behavioral opener using past perfect for background context: \"Before I joined, the checkout service ___ suffered weekly crashes.\"",
+      "targetSentence": "Before I joined, the checkout service had suffered weekly crashes.",
+      "options": [
+        "was",
+        "did",
+        "had",
+        "has"
+      ],
+      "correctOption": "had",
+      "explanation": "Past perfect (\"had suffered\") sets the Situation clearly before the main past-simple Action."
+    }
+  ],
+  "contentStatus": "authored"
+}

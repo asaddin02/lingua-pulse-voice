@@ -1,0 +1,319 @@
+{
+  "stageId": 202,
+  "stageNumber": 202,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Asking Smart Questions to Interviewers",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Polite probing questions",
+  "vocabTheme": "Culture, onboarding, 90-day goals",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Polite probing questions",
+    "grammarSummary": "When an interviewer asks \"Do you have any questions for me?\", use polite probing frames like \"What would success look like...?\", \"Could you tell me how...?\", and \"If I joined, how would...?\" to explore culture, onboarding, and 90-day expectations.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "What would strong performance look like during the first ninety days?",
+      "Could you tell me how new hires usually ramp up during onboarding?",
+      "If I joined this quarter, which project would take top priority?"
+    ],
+    "indonesianNote": "Di akhir wawancara, mengajukan pertanyaan mendalam dengan pembuka sopan seperti \"What would success look like...\" atau \"Could you tell me how...\" menunjukkan kesiapan dan minat tulus terhadap budaya tim, bukan sekadar bertanya tentang gaji.",
+    "vocab": [
+      {
+        "word": "onboarding",
+        "pos": "noun",
+        "ipa": "/ˈɑːnbɔːrdɪŋ/",
+        "meaningEn": "The training process that helps new hires settle into a role",
+        "glossId": "masa orientasi kerja",
+        "example": "Could you tell me how onboarding works during the first month?"
+      },
+      {
+        "word": "culture",
+        "pos": "noun",
+        "ipa": "/ˈkʌltʃər/",
+        "meaningEn": "The shared habits, values, and working style of a team",
+        "glossId": "budaya kerja",
+        "example": "Open feedback is a major part of our engineering culture."
+      },
+      {
+        "word": "priority",
+        "pos": "noun",
+        "ipa": "/praɪˈɔːrəti/",
+        "meaningEn": "The most urgent or important goal to tackle first",
+        "glossId": "prioritas utama",
+        "example": "Improving mobile checkout speed is our top ninety-day priority."
+      },
+      {
+        "word": "autonomy",
+        "pos": "noun",
+        "ipa": "/ɔːˈtɑːnəmi/",
+        "meaningEn": "Freedom to make independent decisions in your daily work",
+        "glossId": "kemandirian kerja",
+        "example": "Product leads here enjoy strong autonomy over testing plans."
+      },
+      {
+        "word": "stakeholder",
+        "pos": "noun",
+        "ipa": "/ˈsteɪkhoʊldər/",
+        "meaningEn": "A person or group affected by a project's decisions",
+        "glossId": "pemangku kepentingan",
+        "example": "You will partner closely with marketing and finance stakeholders."
+      },
+      {
+        "word": "ramp up",
+        "pos": "phrasal verb",
+        "ipa": "/ræmp ʌp/",
+        "meaningEn": "To learn new systems and reach full productivity steadily",
+        "glossId": "beradaptasi penuh",
+        "example": "A structured buddy system helps new engineers ramp up quickly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s202-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask about 90-day success.",
+      "targetSentence": "What would success look like in the first ninety days?",
+      "wordTiles": [
+        "what",
+        "would",
+        "success",
+        "look",
+        "like",
+        "in",
+        "the",
+        "first",
+        "ninety",
+        "days",
+        "looks",
+        "does"
+      ],
+      "hint": "Use \"would + subject + base verb\" (\"look like\").",
+      "explanation": "Asking about 90-day success signals practical, outcome-oriented thinking."
+    },
+    {
+      "id": "s202-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite question about the onboarding process.",
+      "targetSentence": "Could you tell me how onboarding usually works on this team?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "how",
+        "onboarding",
+        "usually",
+        "works",
+        "on",
+        "this",
+        "team",
+        "does",
+        "work"
+      ],
+      "hint": "Keep statement word order after \"how\".",
+      "explanation": "\"Could you tell me how onboarding usually works\" sounds thoughtful and natural."
+    },
+    {
+      "id": "s202-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to probe into team priorities.",
+      "targetSentence": "If I joined soon, which priority would need attention first?",
+      "wordTiles": [
+        "if",
+        "i",
+        "joined",
+        "soon",
+        "which",
+        "priority",
+        "would",
+        "need",
+        "attention",
+        "first",
+        "needs",
+        "join"
+      ],
+      "hint": "Pair past simple \"joined\" with \"would need\".",
+      "explanation": "Hypothetical \"If I joined...\" invites the manager to picture you in the role."
+    },
+    {
+      "id": "s202-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the culture question: \"How ___ you describe the feedback culture across departments?\"",
+      "targetSentence": "How would you describe the feedback culture across departments?",
+      "options": [
+        "would",
+        "did",
+        "are",
+        "have"
+      ],
+      "correctOption": "would",
+      "explanation": "\"How would you describe...\" softens an open-ended culture question politely."
+    },
+    {
+      "id": "s202-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the stakeholder question: \"Could you tell me which stakeholders I ___ collaborate with most closely?\"",
+      "targetSentence": "Could you tell me which stakeholders I would collaborate with most closely?",
+      "options": [
+        "would",
+        "was",
+        "am",
+        "did"
+      ],
+      "correctOption": "would",
+      "explanation": "\"I would collaborate with\" politely frames a hypothetical future role."
+    },
+    {
+      "id": "s202-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the probing question grammar.",
+      "flawedSentence": "Could you tell me how do new teammates ramp up here?",
+      "targetSentence": "Could you tell me how new teammates ramp up here?",
+      "options": [
+        "Could you tell me how ramping up new teammates here?",
+        "Could you tell me how did new teammates ramps up here?",
+        "Could you tell me how are new teammates ramp up here?",
+        "Could you tell me how new teammates ramp up here?"
+      ],
+      "correctOption": "Could you tell me how new teammates ramp up here?",
+      "explanation": "Drop \"do\" after \"Could you tell me how\" to maintain statement word order."
+    },
+    {
+      "id": "s202-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact interviewer question.",
+      "targetSentence": "What would be the biggest challenge for someone stepping into this role?",
+      "hint": "Listen for \"stepping into this role\".",
+      "explanation": "Shows maturity by asking honestly about real job challenges."
+    },
+    {
+      "id": "s202-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask this thoughtful culture question aloud with genuine curiosity.",
+      "targetSentence": "Could you tell me what you enjoy most about working with this team?",
+      "phoneticTip": "Stress \"enjoy most\" and keep a warm, friendly cadence.",
+      "explanation": "Inviting the interviewer's personal perspective builds strong rapport."
+    },
+    {
+      "id": "s202-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bisakah Anda memberi tahu saya seperti apa masa orientasi kerja untuk karyawan baru?",
+      "prompt": "Translate into English: \"Bisakah Anda memberi tahu saya seperti apa masa orientasi kerja untuk karyawan baru?\"",
+      "targetSentence": "Could you tell me what onboarding looks like for new hires?",
+      "options": [
+        "Tell me why is onboarding so slow for new hires.",
+        "Could you tell me what onboarding looks like for new hires?",
+        "Could you tell me what does onboarding look like for new hires?",
+        "Do you know where onboarding sleeps for new hires?"
+      ],
+      "correctOption": "Could you tell me what onboarding looks like for new hires?",
+      "explanation": "Gunakan susunan kalimat berita \"what onboarding looks like\" setelah \"Could you tell me\"."
+    },
+    {
+      "id": "s202-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"How much autonomy would I have when planning quarterly goals?\"",
+      "targetSentence": "Seberapa besar kemandirian kerja yang akan saya miliki saat merencanakan target kuartalan?",
+      "options": [
+        "Berapa lama masa pemberitahuan keluar yang diminta perusahaan Anda?",
+        "Apakah tim Anda menyediakan jadwal kerja hibrida setiap hari Jumat?",
+        "Seberapa besar kemandirian kerja yang akan saya miliki saat merencanakan target kuartalan?",
+        "Siapa pemangku kepentingan yang memimpin rapat budaya kerja minggu lalu?"
+      ],
+      "correctOption": "Seberapa besar kemandirian kerja yang akan saya miliki saat merencanakan target kuartalan?",
+      "explanation": "\"How much autonomy would I have\" diterjemahkan menjadi \"Seberapa besar kemandirian kerja yang akan saya miliki\"."
+    },
+    {
+      "id": "s202-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each interview question term with its Indonesian meaning.",
+      "targetSentence": "Matched four culture and onboarding terms.",
+      "pairs": [
+        {
+          "left": "onboarding",
+          "right": "masa orientasi kerja"
+        },
+        {
+          "left": "culture",
+          "right": "budaya kerja"
+        },
+        {
+          "left": "autonomy",
+          "right": "kemandirian kerja"
+        },
+        {
+          "left": "stakeholder",
+          "right": "pemangku kepentingan"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for interviewing your potential employer."
+    },
+    {
+      "id": "s202-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this end-of-interview Q&A into natural order.",
+      "targetSentence": "Interviewer: We have five minutes left—what questions do you have for me? Candidate: Could you tell me what a strong first ninety days would look like in this role? Interviewer: Great question—we would hope to see you own one client workflow by month three.",
+      "dialogueLines": [
+        {
+          "speaker": "Interviewer",
+          "text": "Great question—we would hope to see you own one client workflow by month three."
+        },
+        {
+          "speaker": "Candidate",
+          "text": "Could you tell me what a strong first ninety days would look like in this role?"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "We have five minutes left—what questions do you have for me?"
+        }
+      ],
+      "correctOrder": [
+        "Interviewer: We have five minutes left—what questions do you have for me?",
+        "Candidate: Could you tell me what a strong first ninety days would look like in this role?",
+        "Interviewer: Great question—we would hope to see you own one client workflow by month three."
+      ],
+      "explanation": "Invitation for questions -> focused 90-day probing question -> concrete manager reply."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s202-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 201,
+      "prompt": "[Review from Stage 201] Complete: \"First, we ___ the error logs and then alerted the lead.\"",
+      "targetSentence": "First, we checked the error logs and then alerted the lead.",
+      "options": [
+        "checking",
+        "check",
+        "have check",
+        "checked"
+      ],
+      "correctOption": "checked",
+      "explanation": "Reviews Stage 201 past simple sequence verbs."
+    },
+    {
+      "id": "s202-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 200,
+      "prompt": "[Review from Stage 200] Pick the polite HR screening question.",
+      "flawedSentence": "Could you tell me what is the budgeted salary range?",
+      "targetSentence": "Could you tell me what the budgeted salary range is?",
+      "options": [
+        "Could you tell me what the budgeted salary range is?",
+        "Could you tell me what are the budgeted salary range?",
+        "Could you tell me what does the budgeted salary range?",
+        "Could you tell me is what the budgeted salary range?"
+      ],
+      "correctOption": "Could you tell me what the budgeted salary range is?",
+      "explanation": "Reviews Stage 200 indirect question word order."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,448 @@
+{
+  "testId": 6,
+  "code": "CEFR-BIZTECH",
+  "title": "Business & Tech English Practice Check",
+  "category": "CEFR Plus Placement",
+  "scoringScale": "Estimated CEFR B1-C2",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t6-list-1",
+      "section": "listening",
+      "partLabel": "Workplace Audio 1",
+      "prompt": "Why is the engineering lead proposing a canary deployment instead of a full rollout?",
+      "scriptOrPassage": "Team, before we push the billing-engine refactor to all customers, I'd rather route five percent of live traffic through a canary cluster for twenty-four hours. Our load tests looked clean in staging, but production invoice webhooks have edge cases we only see at scale.",
+      "options": [
+        "Staging environments are currently offline for maintenance",
+        "The finance team requested a one-month freeze on all releases",
+        "Canary clusters automatically reduce cloud bandwidth bills by half",
+        "Production invoice webhooks may trigger edge cases not caught in staging"
+      ],
+      "correctOption": "Production invoice webhooks may trigger edge cases not caught in staging",
+      "explanation": "The lead explains that production invoice webhooks have edge cases that only appear at real traffic scale."
+    },
+    {
+      "id": "t6-list-2",
+      "section": "listening",
+      "partLabel": "Workplace Audio 2",
+      "prompt": "What action item does Priya assign to the enterprise support team?",
+      "scriptOrPassage": "Following yesterday's ninety-minute SSO outage, our largest European client asked for a formal root-cause analysis by Thursday noon. Engineering will draft the timeline today, and Priya asked enterprise support to reach out proactively to the six affected account admins before the written report lands.",
+      "options": [
+        "Delay the root-cause analysis until next Monday",
+        "Contact the six affected account admins proactively ahead of the report",
+        "Rewrite the SSO authentication library before Thursday",
+        "Issue automatic contract cancellations to European clients"
+      ],
+      "correctOption": "Contact the six affected account admins proactively ahead of the report",
+      "explanation": "Priya asked enterprise support to proactively reach out to the six affected account administrators prior to sending the written report."
+    },
+    {
+      "id": "t6-list-3",
+      "section": "listening",
+      "partLabel": "Workplace Audio 3",
+      "prompt": "What caused the unexpected spike in quarterly cloud spending?",
+      "scriptOrPassage": "I finished auditing our Q3 AWS bill. Compute costs stayed right on forecast, and our database storage actually dropped after we archived old logs. The surprise forty-thousand-dollar jump came from cross-region data egress after the analytics pipeline started mirroring raw video thumbnails every hour.",
+      "options": [
+        "Unplanned hiring of additional DevOps contractors",
+        "Rapid growth in archived database log storage",
+        "Hourly cross-region data transfers triggered by the analytics pipeline",
+        "A sudden price increase on standard compute instances"
+      ],
+      "correctOption": "Hourly cross-region data transfers triggered by the analytics pipeline",
+      "explanation": "The speaker pinpoints cross-region data egress from hourly mirroring of raw video thumbnails as the cause."
+    },
+    {
+      "id": "t6-list-4",
+      "section": "listening",
+      "partLabel": "Workplace Audio 4",
+      "prompt": "What is the product manager's main concern about bundling the AI summary feature into the starter tier?",
+      "scriptOrPassage": "Sales wants to include automated meeting summaries in the nine-dollar starter plan to boost free-trial conversions. I like the growth angle, but if heavy users run ten hours of transcription a day, inference costs will wipe out our gross margin on that tier unless we cap monthly minutes.",
+      "options": [
+        "Heavy usage could erode gross margins unless monthly limits are introduced",
+        "The transcription model only supports two European languages",
+        "Starter-tier users do not attend enough meetings to use summaries",
+        "Enterprise clients will cancel if starter plans gain any new features"
+      ],
+      "correctOption": "Heavy usage could erode gross margins unless monthly limits are introduced",
+      "explanation": "The PM warns that uncapped inference costs from heavy users would wipe out gross margin on the $9 tier."
+    },
+    {
+      "id": "t6-list-5",
+      "section": "listening",
+      "partLabel": "Workplace Audio 5",
+      "prompt": "How does the security officer recommend handling the third-party vendor's audit request?",
+      "scriptOrPassage": "Legal forwarded a forty-page security questionnaire from Apex Logistics. Rather than filling out every row manually, let's send them our latest SOC 2 Type II bridge letter and our architecture diagram first—most procurement teams accept those in place of custom spreadsheets.",
+      "options": [
+        "Decline the deal because the questionnaire is too long",
+        "Share the SOC 2 Type II bridge letter and architecture diagram first",
+        "Grant Apex Logistics temporary admin access to inspect the servers",
+        "Have engineers answer all forty pages manually overnight"
+      ],
+      "correctOption": "Share the SOC 2 Type II bridge letter and architecture diagram first",
+      "explanation": "The security officer suggests sending the SOC 2 Type II bridge letter and architecture diagram to satisfy procurement without manual spreadsheet work."
+    },
+    {
+      "id": "t6-list-6",
+      "section": "listening",
+      "partLabel": "Workplace Audio 6",
+      "prompt": "Why did the UX researcher recommend postponing the dashboard redesign?",
+      "scriptOrPassage": "In our usability sessions with twelve warehouse dispatchers, ten out of twelve completed their daily route checks faster on the legacy table view than on our new card layout. The cards look cleaner in demos, but dispatchers rely on dense keyboard shortcuts we haven't ported over yet.",
+      "options": [
+        "The new card layout failed color-contrast accessibility checks",
+        "The executive team disliked the visual styling of the cards",
+        "Dispatchers work faster on the legacy view until keyboard shortcuts are ported",
+        "Only two warehouse dispatchers agreed to join the usability sessions"
+      ],
+      "correctOption": "Dispatchers work faster on the legacy view until keyboard shortcuts are ported",
+      "explanation": "Ten of twelve dispatchers were faster on the legacy table because the new layout still lacks their dense keyboard shortcuts."
+    },
+    {
+      "id": "t6-list-7",
+      "section": "listening",
+      "partLabel": "Workplace Audio 7",
+      "prompt": "What compromise did finance and marketing agree on for the trade-show budget?",
+      "scriptOrPassage": "Finance initially flagged our Berlin trade-show booth as twenty percent over budget. After reviewing last year's lead attribution, we agreed to skip the custom LED backdrop and reallocate those funds toward hosting a private dinner for twenty-five qualified CTO prospects.",
+      "options": [
+        "Increasing the overall marketing budget by twenty percent",
+        "Canceling the Berlin trip and running a virtual webinar instead",
+        "Sharing a booth space with a competing analytics vendor",
+        "Cutting the custom LED backdrop to fund a targeted dinner for qualified prospects"
+      ],
+      "correctOption": "Cutting the custom LED backdrop to fund a targeted dinner for qualified prospects",
+      "explanation": "They skipped the LED backdrop and redirected the budget to a private dinner for 25 qualified CTO prospects."
+    },
+    {
+      "id": "t6-list-8",
+      "section": "listening",
+      "partLabel": "Workplace Audio 8",
+      "prompt": "What bottleneck did the mobile team uncover during Android beta testing?",
+      "scriptOrPassage": "Crash rates on iOS are below zero-point-one percent, so that build is ready for the App Store. On mid-range Android devices, however, cold-start time jumped to six seconds because the onboarding screen preloads three uncompressed hero videos even on cellular connections.",
+      "options": [
+        "Preloading uncompressed videos slows cold-start times on mid-range Android phones",
+        "iOS builds are failing automated App Store security reviews",
+        "Push notifications are delayed on cellular networks",
+        "Android beta testers cannot log in with corporate email addresses"
+      ],
+      "correctOption": "Preloading uncompressed videos slows cold-start times on mid-range Android phones",
+      "explanation": "The speaker explains that preloading three uncompressed hero videos pushed Android cold-start time to six seconds."
+    },
+    {
+      "id": "t6-list-9",
+      "section": "listening",
+      "partLabel": "Workplace Audio 9",
+      "prompt": "What change is the procurement manager introducing for SaaS renewals?",
+      "scriptOrPassage": "Starting next month, any department renewing a software subscription above ten thousand dollars a year needs to submit an active-seat utilization report thirty days before auto-renewal. Last quarter we discovered we were paying for ninety unused design licenses.",
+      "options": [
+        "Allowing individual employees to approve auto-renewals via chat",
+        "Banning all SaaS subscriptions priced above ten thousand dollars",
+        "Consolidating all design tools onto a single free open-source platform",
+        "Requiring an active-seat utilization report thirty days prior to renewal"
+      ],
+      "correctOption": "Requiring an active-seat utilization report thirty days prior to renewal",
+      "explanation": "Departments renewing tools over $10,000/year must provide a seat utilization report 30 days ahead of auto-renewal."
+    },
+    {
+      "id": "t6-list-10",
+      "section": "listening",
+      "partLabel": "Workplace Audio 10",
+      "prompt": "Why does the data scientist caution against retraining the churn model immediately?",
+      "scriptOrPassage": "Before we kick off a full model retrain, let's check the upstream telemetry. Our retention dashboard shows a sudden drop in churn accuracy since May 12, which happens to be the exact day the web team renamed the 'cancel_subscription' event without updating the warehouse schema.",
+      "options": [
+        "The training GPUs are reserved for the marketing team all week",
+        "The drop in accuracy is likely a telemetry schema mismatch rather than model drift",
+        "The web team plans to remove the cancellation button permanently",
+        "Customer churn rates have fallen to zero since May 12"
+      ],
+      "correctOption": "The drop in accuracy is likely a telemetry schema mismatch rather than model drift",
+      "explanation": "Renaming the event without updating the warehouse schema broke upstream telemetry, so retraining on broken data would be premature."
+    },
+    {
+      "id": "t6-list-11",
+      "section": "listening",
+      "partLabel": "Workplace Audio 11",
+      "prompt": "What is the HR director's main takeaway from the distributed-team pulse survey?",
+      "scriptOrPassage": "Ninety-two percent of engineers said flexible hours improved their deep-work focus, which is encouraging. Where we scored poorly, though, was cross-timezone handoffs: junior hires in Manila and Warsaw felt hesitant to interrupt senior reviewers in San Francisco when specs were ambiguous.",
+      "options": [
+        "Senior reviewers in San Francisco are refusing to attend standups",
+        "Engineers want to return to mandatory five-day in-office schedules",
+        "Flexible hours help focus, but cross-timezone handoffs need clearer norms for junior hires",
+        "Survey participation was too low to draw meaningful conclusions"
+      ],
+      "correctOption": "Flexible hours help focus, but cross-timezone handoffs need clearer norms for junior hires",
+      "explanation": "The director highlights strong scores on flexible deep work alongside friction in cross-timezone handoffs for junior staff."
+    },
+    {
+      "id": "t6-list-12",
+      "section": "listening",
+      "partLabel": "Workplace Audio 12",
+      "prompt": "What does the solutions architect advise regarding the client's legacy ERP integration?",
+      "scriptOrPassage": "The client's twenty-year-old ERP system only exports flat CSV files overnight, so trying to force real-time two-way sync will be brittle and expensive. I recommend building an idempotent nightly batch importer with clear retry alerts first, then revisiting webhooks after they upgrade their ERP next year.",
+      "options": [
+        "Build a reliable nightly batch importer now and defer real-time webhooks until their ERP upgrade",
+        "Force real-time two-way sync immediately regardless of maintenance cost",
+        "Wait until next year before delivering any integration at all",
+        "Ask the client to manually retype CSV records into the web portal"
+      ],
+      "correctOption": "Build a reliable nightly batch importer now and defer real-time webhooks until their ERP upgrade",
+      "explanation": "The architect recommends an idempotent nightly batch importer with retry alerts now, deferring real-time sync until the ERP is upgraded."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t6-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 1",
+      "prompt": "Choose the most diplomatic way to push back on an unrealistic client deadline in an email:",
+      "options": [
+        "Your Friday deadline is completely impossible and makes no sense.",
+        "Maybe we can try Friday, though it will probably break in production.",
+        "We refuse to ship anything on Friday unless you pay double.",
+        "To protect release quality, we could deliver the core integration Friday and follow up with custom reporting on Tuesday."
+      ],
+      "correctOption": "To protect release quality, we could deliver the core integration Friday and follow up with custom reporting on Tuesday.",
+      "explanation": "Framing a phased trade-off around shared goals (release quality) is professional, constructive, and actionable."
+    },
+    {
+      "id": "t6-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 2",
+      "prompt": "Select the accurate business collocation: \"Before committing engineering headcount, we need to ___ the commercial viability of the add-on.\"",
+      "options": [
+        "assert",
+        "assess",
+        "assure",
+        "assist"
+      ],
+      "correctOption": "assess",
+      "explanation": "\"Assess commercial viability\" means to evaluate whether a product or feature is financially sustainable."
+    },
+    {
+      "id": "t6-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 3",
+      "prompt": "Complete the sentence with the correct verb form: \"Had the failover script ___ earlier, the checkout outage would have lasted under two minutes.\"",
+      "options": [
+        "be triggered",
+        "triggering",
+        "been triggered",
+        "triggered"
+      ],
+      "correctOption": "been triggered",
+      "explanation": "This inverted third conditional requires the passive past participle \"been triggered\" after \"Had the failover script.\""
+    },
+    {
+      "id": "t6-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 4",
+      "prompt": "Which phrase best completes this SLA clause? \"Scheduled maintenance windows are excluded ___ monthly uptime calculations.\"",
+      "options": [
+        "from",
+        "off",
+        "with",
+        "of"
+      ],
+      "correctOption": "from",
+      "explanation": "The verb \"exclude\" always collocates with the preposition \"from.\""
+    },
+    {
+      "id": "t6-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 5",
+      "prompt": "Choose the term that accurately matches the definition: \"Gradual expansion of project requirements after work has begun without corresponding adjustments to timeline or budget.\"",
+      "options": [
+        "Feature parity",
+        "Scope creep",
+        "Vendor lock-in",
+        "Technical debt"
+      ],
+      "correctOption": "Scope creep",
+      "explanation": "\"Scope creep\" specifically refers to uncontrolled additions to project deliverables without adjusting schedule or resources."
+    },
+    {
+      "id": "t6-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 6",
+      "prompt": "Select the most natural executive summary phrasing: \"In ___ of the delayed hardware shipment, we have shifted pilot onboarding to October 14.\"",
+      "options": [
+        "height",
+        "sight",
+        "bright",
+        "light"
+      ],
+      "correctOption": "light",
+      "explanation": "\"In light of\" is the standard formal connector meaning \"considering\" or \"because of.\""
+    },
+    {
+      "id": "t6-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 7",
+      "prompt": "Choose the grammatically precise completion: \"The compliance team insisted that all customer PII ___ encrypted at rest prior to launch.\"",
+      "options": [
+        "be",
+        "is",
+        "was",
+        "being"
+      ],
+      "correctOption": "be",
+      "explanation": "Formal policy and compliance statements use the mandative subjunctive (bare infinitive \"be\") after \"insisted that.\""
+    },
+    {
+      "id": "t6-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 8",
+      "prompt": "Which verb best fits this architecture review? \"Caching product metadata at the edge helped ___ database read load by sixty percent.\"",
+      "options": [
+        "cram",
+        "curve",
+        "curb",
+        "carve"
+      ],
+      "correctOption": "curb",
+      "explanation": "\"Curb\" means to restrain or significantly reduce something excessive, such as database read load or costs."
+    },
+    {
+      "id": "t6-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 9",
+      "prompt": "Select the clearest concise replacement for \"at this point in time, we are not in a position to approve\":",
+      "options": [
+        "Right now at this juncture, we must decline the approval of",
+        "At the present moment in time, approval is not possible for us",
+        "As of today's date, we are unable to be approving",
+        "Currently, we cannot approve"
+      ],
+      "correctOption": "Currently, we cannot approve",
+      "explanation": "Executive business writing favors direct, low-word-count phrasing over bureaucratic padding."
+    },
+    {
+      "id": "t6-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 10",
+      "prompt": "Choose the correct phrasal verb: \"Let's ___ the pricing tier discussion until finance confirms our unit economics.\"",
+      "options": [
+        "table",
+        "shelf",
+        "bench",
+        "chair"
+      ],
+      "correctOption": "table",
+      "explanation": "In US business English, \"table a discussion\" means to postpone it for a later meeting (note: \"shelve\" is also used, not \"shelf\")."
+    },
+    {
+      "id": "t6-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 11",
+      "prompt": "Select the accurate connector: \"The prototype passed every unit test; ___, it failed under concurrent load in staging.\"",
+      "options": [
+        "moreover",
+        "nonetheless",
+        "therefore",
+        "likewise"
+      ],
+      "correctOption": "nonetheless",
+      "explanation": "\"Nonetheless\" introduces a contrast between passing unit tests and failing concurrent load tests."
+    },
+    {
+      "id": "t6-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Business & Tech Language 12",
+      "prompt": "Which phrase best describes a software release that maintains compatibility with older client versions?",
+      "options": [
+        "Forward-facing",
+        "Cross-functional",
+        "Backward-compatible",
+        "Downstream-locked"
+      ],
+      "correctOption": "Backward-compatible",
+      "explanation": "\"Backward-compatible\" means newer software or APIs continue to work smoothly with earlier versions."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t6-spk-1",
+      "partLabel": "Executive Standup Update",
+      "prompt": "Give a 60-second sprint update to your engineering director. Mention one milestone shipped, one dependency blocking the payment integration, and the exact decision you need today.",
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t6-spk-2",
+      "partLabel": "Client Escalation Call",
+      "prompt": "An enterprise client is frustrated because a scheduled data export failed overnight. Apologize professionally without assigning blame, explain the immediate workaround, and commit to a concrete follow-up time.",
+      "prepSeconds": 25,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t6-spk-3",
+      "partLabel": "Architecture Trade-Off Pitch",
+      "prompt": "Explain to a non-technical VP of Operations why your team recommends buying an off-the-shelf identity provider rather than building custom authentication in-house.",
+      "prepSeconds": 30,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t6-spk-4",
+      "partLabel": "Scope Creep Pushback",
+      "prompt": "A stakeholder asks to add multilingual PDF exports three days before launch. Diplomatically explain the risk to the launch date and propose a phased delivery option.",
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t6-spk-5",
+      "partLabel": "Incident Postmortem Summary",
+      "prompt": "Summarize a blameless postmortem for a 35-minute API slowdown caused by an unindexed database query. Cover customer impact, root cause, and two preventive guardrails.",
+      "prepSeconds": 30,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t6-spk-6",
+      "partLabel": "Product Demo Opening",
+      "prompt": "Deliver the opening pitch of a live product demo to a procurement committee from a logistics firm. Connect two product capabilities directly to reducing manual order errors.",
+      "prepSeconds": 25,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t6-spk-7",
+      "partLabel": "Cross-Timezone Alignment",
+      "prompt": "Propose a new asynchronous handoff ritual to your distributed teammates across Asia, Europe, and North America so fewer status meetings are required.",
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t6-spk-8",
+      "partLabel": "Budget Defense",
+      "prompt": "Justify a $15,000 annual investment in automated end-to-end testing infrastructure to your finance partner by framing it in terms of engineering hours saved and avoided outages.",
+      "prepSeconds": 30,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t6-spk-9",
+      "partLabel": "Constructive Code Review Feedback",
+      "prompt": "Speak with a newly hired teammate whose pull request works functionally but lacks error handling and unit tests. Give encouraging, specific feedback without sounding dismissive.",
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t6-spk-10",
+      "partLabel": "Vendor Negotiation Counteroffer",
+      "prompt": "Respond to a cloud analytics vendor who just proposed a 25% renewal price hike. Cite your team's actual usage metrics and propose a multi-year flat-rate alternative.",
+      "prepSeconds": 25,
+      "speakSeconds": 75
+    },
+    {
+      "id": "t6-spk-11",
+      "partLabel": "AI Policy Briefing",
+      "prompt": "Brief your department on three practical guidelines for using generative AI coding assistants safely without leaking confidential client data or proprietary source code.",
+      "prepSeconds": 30,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t6-spk-12",
+      "partLabel": "Quarterly Roadmap Q&A",
+      "prompt": "Answer a tough question from a board advisor asking why your team prioritized reliability and latency improvements over launching a flashy new consumer feature this quarter.",
+      "prepSeconds": 25,
+      "speakSeconds": 75
+    }
+  ],
+  "writingPrompts": []
+}

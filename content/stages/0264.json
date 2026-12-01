@@ -1,0 +1,320 @@
+{
+  "stageId": 264,
+  "stageNumber": 264,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Bridging Back When Discussions Drift",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Polite steering (\"Let's park that for now\")",
+  "vocabTheme": "Parking lot, scope, timecheck",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Polite steering (\"Let's park that for now\")",
+    "grammarSummary": "When a meeting drifts into a side tangent, validate the point first so the speaker feels heard, place it in the \"parking lot\", and steer back using B2 priority framing (\"What matters most is...\", \"We might want to...\", \"Despite + -ing\").",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Great topic—we might want to park that for our architecture sync so we finish today's launch scope.",
+      "Quick timecheck: what matters most in the next ten minutes is locking our beta criteria.",
+      "Despite that being a worthwhile pricing question, let's bring it back to Q3 engineering scope."
+    ],
+    "indonesianNote": "Saat diskusi rapat melenceng dari topik, hindari memotong dengan nada kesal. Akui dulu nilai topiknya (\"That's an important point\"), simpan ke \"parking lot\" (daftar bahasan susulan), lalu tarik kembali ke fokus utama dengan \"What matters most...\".",
+    "vocab": [
+      {
+        "word": "parking lot",
+        "pos": "noun",
+        "ipa": "/ˈpɑːrkɪŋ lɑːt/",
+        "meaningEn": "A shared list of off-topic ideas saved for later follow-up",
+        "glossId": "daftar topik tunda",
+        "example": "Let's drop the billing redesign into the parking lot for Friday."
+      },
+      {
+        "word": "tangent",
+        "pos": "noun",
+        "ipa": "/ˈtændʒənt/",
+        "meaningEn": "A side conversation that drifts away from the main agenda",
+        "glossId": "bahasan melenceng",
+        "example": "We went on a quick tangent about office snacks during sprint planning."
+      },
+      {
+        "word": "timecheck",
+        "pos": "noun",
+        "ipa": "/ˈtaɪmtʃɛk/",
+        "meaningEn": "A polite reminder of how many minutes remain in a meeting",
+        "glossId": "pengingat sisa waktu",
+        "example": "Quick timecheck—we have eight minutes left to finalize owners."
+      },
+      {
+        "word": "steer back",
+        "pos": "verb",
+        "ipa": "/stɪər bæk/",
+        "meaningEn": "To guide a drifting conversation gently back to the core goal",
+        "glossId": "mengarahkan kembali diskusi",
+        "example": "Our facilitator steered the group back to the Q2 release checklist."
+      },
+      {
+        "word": "in scope",
+        "pos": "adjective",
+        "ipa": "/ɪn skoʊp/",
+        "meaningEn": "Officially included within the agreed boundaries of a project",
+        "glossId": "masuk ruang lingkup",
+        "example": "Only single-currency invoicing is in scope for our May beta."
+      },
+      {
+        "word": "table",
+        "pos": "verb",
+        "ipa": "/ˈteɪbəl/",
+        "meaningEn": "To postpone discussing a secondary topic until a future session",
+        "glossId": "menangguhkan pembahasan",
+        "example": "Let's table the enterprise SSO debate until next month's roadmap review."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s264-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to politely move an off-topic debate to the parking lot.",
+      "targetSentence": "We might want to park that pricing debate for another session.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "park",
+        "that",
+        "pricing",
+        "debate",
+        "for",
+        "another",
+        "session",
+        "parking",
+        "must"
+      ],
+      "hint": "Start with \"We might want to park\".",
+      "explanation": "\"Park that for another session\" protects meeting time without dismissing the idea."
+    },
+    {
+      "id": "s264-ex02",
+      "type": "word_bank",
+      "prompt": "Build a crisp timecheck that refocuses the room.",
+      "targetSentence": "What matters most now is locking our launch scope before noon.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "now",
+        "is",
+        "locking",
+        "our",
+        "launch",
+        "scope",
+        "before",
+        "noon",
+        "locked",
+        "which"
+      ],
+      "hint": "Use \"What matters most now is\" + gerund.",
+      "explanation": "Anchoring on a concrete decision pulls everyone out of a tangent cleanly."
+    },
+    {
+      "id": "s264-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to validate a side idea while steering back.",
+      "targetSentence": "Despite being a smart idea, analytics belongs in the parking lot.",
+      "wordTiles": [
+        "despite",
+        "being",
+        "a",
+        "smart",
+        "idea",
+        "analytics",
+        "belongs",
+        "in",
+        "the",
+        "parking",
+        "lot",
+        "although",
+        "belonging"
+      ],
+      "hint": "Start with \"Despite being a smart idea\".",
+      "explanation": "Praising the idea before parking it keeps contributors engaged and respected."
+    },
+    {
+      "id": "s264-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the gentle redirect: \"We ___ drifted onto a tangent, so let's do a quick timecheck.\"",
+      "targetSentence": "We might have drifted onto a tangent, so let's do a quick timecheck.",
+      "options": [
+        "might have",
+        "could drifting",
+        "might has",
+        "must had"
+      ],
+      "correctOption": "might have",
+      "explanation": "Using inclusive \"we might have drifted\" avoids singling out whoever started the tangent."
+    },
+    {
+      "id": "s264-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right connector: \"___ enjoying this brainstorm, we only have five minutes left for Q3 scope.\"",
+      "targetSentence": "In spite of enjoying this brainstorm, we only have five minutes left for Q3 scope.",
+      "options": [
+        "Although",
+        "Despite of",
+        "Whereas",
+        "In spite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + gerund\" pairs warmth with firm clock discipline."
+    },
+    {
+      "id": "s264-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the polite steering error.",
+      "flawedSentence": "I would rather we table this tangent and returning to the launch checklist.",
+      "targetSentence": "I would rather we tabled this tangent and returned to the launch checklist.",
+      "options": [
+        "I would rather we tabled this tangent and returning to the launch checklist.",
+        "I would rather we tabled this tangent and returned to the launch checklist.",
+        "I would rather we tabling this tangent and returning to the launch checklist.",
+        "I would rather we to table this tangent and return to the launch checklist."
+      ],
+      "correctOption": "I would rather we tabled this tangent and returned to the launch checklist.",
+      "explanation": "Keep both parallel verbs in past simple after \"would rather we\": \"tabled ... and returned\"."
+    },
+    {
+      "id": "s264-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this tactful facilitator redirect.",
+      "targetSentence": "Quick timecheck—we might want to table the mobile redesign and focus on what is in scope.",
+      "hint": "Listen for \"Quick timecheck\" and \"table the mobile redesign\".",
+      "explanation": "Clean facilitation language that preserves both goodwill and schedule."
+    },
+    {
+      "id": "s264-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this bridging phrase aloud with friendly, firm authority.",
+      "targetSentence": "I have added that to our parking lot—now what helps most is confirming our beta dates.",
+      "phoneticTip": "Smile lightly on \"parking lot\" and land steadily on \"beta dates\".",
+      "explanation": "Proving you captured the side topic in writing lets the speaker relax and move on."
+    },
+    {
+      "id": "s264-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pengingat waktu sebentar—sebaiknya kita simpan topik itu ke daftar tunda agar ruang lingkup peluncuran selesai dibahas.",
+      "prompt": "Translate into English: \"Pengingat waktu sebentar—sebaiknya kita simpan topik itu ke daftar tunda agar ruang lingkup peluncuran selesai dibahas.\"",
+      "targetSentence": "Quick timecheck—we might want to move that topic to the parking lot so we finish launch scope.",
+      "options": [
+        "Despite checking the clock, we already closed the parking lot last week.",
+        "What matters most is skipping launch scope to finish this side debate.",
+        "Quick timecheck—we might want to move that topic to the parking lot so we finish launch scope.",
+        "We have plenty of time left, so let's keep exploring every tangent today."
+      ],
+      "correctOption": "Quick timecheck—we might want to move that topic to the parking lot so we finish launch scope.",
+      "explanation": "\"Daftar tunda\" dalam konteks rapat diterjemahkan tepat sebagai \"parking lot\"."
+    },
+    {
+      "id": "s264-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"That is a great question for finance, so let's park it for now and steer back to engineering priorities.\"",
+      "targetSentence": "Itu pertanyaan bagus untuk tim keuangan, jadi mari kita tangguhkan dulu dan kembali ke prioritas tim teknik.",
+      "options": [
+        "Mari kita bahas topik keuangan selama satu jam penuh terlebih dahulu.",
+        "Pertanyaan itu tidak relevan untuk tim keuangan maupun tim teknik.",
+        "Tim keuangan harus langsung menjawab hari ini sebelum tim teknik berbicara.",
+        "Itu pertanyaan bagus untuk tim keuangan, jadi mari kita tangguhkan dulu dan kembali ke prioritas tim teknik."
+      ],
+      "correctOption": "Itu pertanyaan bagus untuk tim keuangan, jadi mari kita tangguhkan dulu dan kembali ke prioritas tim teknik.",
+      "explanation": "\"Park it for now\" = \"tangguhkan dulu\", dan \"steer back\" = \"kembali ke fokus\"."
+    },
+    {
+      "id": "s264-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each meeting-steering term with its Indonesian meaning.",
+      "targetSentence": "Matched four meeting-steering terms.",
+      "pairs": [
+        {
+          "left": "parking lot",
+          "right": "daftar topik tunda"
+        },
+        {
+          "left": "tangent",
+          "right": "bahasan melenceng"
+        },
+        {
+          "left": "timecheck",
+          "right": "pengingat sisa waktu"
+        },
+        {
+          "left": "table",
+          "right": "menangguhkan pembahasan"
+        }
+      ],
+      "explanation": "Core expressions for keeping group discussions productive."
+    },
+    {
+      "id": "s264-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this polite facilitator redirect in logical order.",
+      "targetSentence": "Kevin: Speaking of Q4, maybe we should rethink our entire annual conference booth design too. Nina: Love the energy, Kevin—quick timecheck, we might want to put booth design in the parking lot. Kevin: Fair enough, let's steer back to locking our May webinar speakers first.",
+      "dialogueLines": [
+        {
+          "speaker": "Kevin",
+          "text": "Fair enough, let's steer back to locking our May webinar speakers first."
+        },
+        {
+          "speaker": "Kevin",
+          "text": "Speaking of Q4, maybe we should rethink our entire annual conference booth design too."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Love the energy, Kevin—quick timecheck, we might want to put booth design in the parking lot."
+        }
+      ],
+      "correctOrder": [
+        "Kevin: Speaking of Q4, maybe we should rethink our entire annual conference booth design too.",
+        "Nina: Love the energy, Kevin—quick timecheck, we might want to put booth design in the parking lot.",
+        "Kevin: Fair enough, let's steer back to locking our May webinar speakers first."
+      ],
+      "explanation": "Off-topic tangent -> warm timecheck + parking lot -> smooth return to core agenda."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s264-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 261,
+      "prompt": "[Review from Stage 261] Complete the meeting rule: \"Let's ___ the status recap to five minutes.\"",
+      "targetSentence": "Let's timebox the status recap to five minutes.",
+      "options": [
+        "rollback",
+        "timebox",
+        "refactor",
+        "escalate"
+      ],
+      "correctOption": "timebox",
+      "explanation": "Reviews Stage 261 meeting time-management vocabulary."
+    },
+    {
+      "id": "s264-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 262,
+      "prompt": "[Review from Stage 262] Choose the natural phrase: \"To ___ on Maya's point, support needs training docs too.\"",
+      "targetSentence": "To build on Maya's point, support needs training docs too.",
+      "options": [
+        "park",
+        "mute",
+        "build",
+        "jump"
+      ],
+      "correctOption": "build",
+      "explanation": "Reviews Stage 262 \"build on\" for expanding a colleague's idea."
+    }
+  ],
+  "contentStatus": "authored"
+}

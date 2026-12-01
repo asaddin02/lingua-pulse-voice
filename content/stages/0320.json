@@ -1,0 +1,198 @@
+{
+  "stageId": 320,
+  "stageNumber": 320,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Quarterly Business Review (QBR) Dry Run",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Metrics, retrospectives & Q+1 roadmap",
+  "vocabTheme": "Wins, misses, priorities",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Metrics, retrospectives & Q+1 roadmap",
+    "grammarSummary": "In a QBR dry run, own misses candidly with past modals and concessives, highlight core wins with cleft focus, and frame Q+1 adjustments with collaborative hedging.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite missing our self-serve sign-up target by four percent, net revenue retention climbed to 114 percent.",
+      "What drove the biggest win was cutting enterprise onboarding from twenty days to nine.",
+      "We might want to reallocate two growth engineers toward activation experiments next quarter."
+    ],
+    "indonesianNote": "Dalam simulasi QBR (Quarterly Business Review), tunjukkan akuntabilitas tanpa bersikap defensif: akui target yang meleset menggunakan \"Despite + -ing\" atau \"could have + V3\", lalu arahkan diskusi ke prioritas kuartal berikutnya.",
+    "vocab": [
+      {
+        "word": "retrospective",
+        "pos": "noun",
+        "ipa": "/ˌrɛtrəˈspɛktɪv/",
+        "meaningEn": "A structured review of past quarter wins and misses",
+        "glossId": "tinjauan balik",
+        "example": "Our quarterly retrospective surfaced two avoidable handoff delays."
+      },
+      {
+        "word": "retention",
+        "pos": "noun",
+        "ipa": "/rɪˈtɛnʃən/",
+        "meaningEn": "The share of existing customers who continue renewing",
+        "glossId": "retensi pelanggan",
+        "example": "Strong enterprise retention cushioned the dip in new self-serve trials."
+      },
+      {
+        "word": "headwind",
+        "pos": "noun",
+        "ipa": "/ˈhɛdwɪnd/",
+        "meaningEn": "An external market factor that slows business growth",
+        "glossId": "hambatan pasar",
+        "example": "Tighter procurement cycles created an unexpected Q3 headwind."
+      },
+      {
+        "word": "reallocate",
+        "pos": "verb",
+        "ipa": "/ˌriːˈæləkeɪt/",
+        "meaningEn": "To shift budget or staff toward higher-impact priorities",
+        "glossId": "mengalihkan sumber daya",
+        "example": "Leadership agreed to reallocate ad spend toward partner webinars."
+      },
+      {
+        "word": "slippage",
+        "pos": "noun",
+        "ipa": "/ˈslɪpɪdʒ/",
+        "meaningEn": "A delay in hitting a scheduled milestone or revenue goal",
+        "glossId": "keterlambatan jadwal",
+        "example": "We flagged the two-week launch slippage early in the deck."
+      },
+      {
+        "word": "pipeline",
+        "pos": "noun",
+        "ipa": "/ˈpaɪplaɪn/",
+        "meaningEn": "Active sales opportunities progressing toward signed contracts",
+        "glossId": "alur prospek penjualan",
+        "example": "Mid-market pipeline expanded twenty percent after the workflow launch."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s320-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are rehearsing your Q3 QBR slide deck with the COO. She pauses on the scorecard showing a six-percent miss on self-serve activations.",
+      "npcLine": "The board will immediately ask about the activation miss. How do you plan to frame that slide?",
+      "prompt": "Own the miss candidly while highlighting the compensating enterprise win.",
+      "targetSentence": "Despite falling six percent short on self-serve activations, enterprise expansion kept total ARR ahead of plan.",
+      "options": [
+        "Since total ARR finished ahead of plan, we might want to move the self-serve activation chart to the appendix.",
+        "Despite falling six percent short on self-serve activations, enterprise expansion kept total ARR ahead of plan.",
+        "Self-serve activations slipped largely because marketing adjusted the August campaign calendar without enough lead time.",
+        "Despite we fell six percent short on self-serve activations, enterprise expansion kept total ARR ahead of plan."
+      ],
+      "correctOption": "Despite falling six percent short on self-serve activations, enterprise expansion kept total ARR ahead of plan.",
+      "explanation": "Leading with \"Despite + -ing\" shows executive candor while keeping the overall revenue picture balanced."
+    },
+    {
+      "id": "s320-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The COO digs into why the August onboarding email sequence underperformed.",
+      "npcLine": "Why did the August nurture flow convert so much lower than Q2?",
+      "prompt": "Offer a grounded deduction about the past cause without guessing recklessly.",
+      "targetSentence": "We might have triggered the upgrade prompt too early, before teams imported their first dataset.",
+      "options": [
+        "We must triggering the upgrade prompt too early in August, before new teams imported their first dataset.",
+        "August cohorts typically convert slower due to summer holidays, so the lower rate likely reflects seasonal engagement.",
+        "We might has sent the upgrade sequence to a narrower segment, though we are still auditing the August funnel data.",
+        "We might have triggered the upgrade prompt too early, before teams imported their first dataset."
+      ],
+      "correctOption": "We might have triggered the upgrade prompt too early, before teams imported their first dataset.",
+      "explanation": "\"Might have + past participle\" presents a clear, testable hypothesis for a metric dip."
+    },
+    {
+      "id": "s320-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CFO joins the dry run and asks which single Q3 initiative deserves the spotlight as your top win.",
+      "npcLine": "You only have ninety seconds for the highlights slide. What is the single biggest win to anchor on?",
+      "prompt": "Use a what-cleft sentence to spotlight the highest-leverage win.",
+      "targetSentence": "What moved the needle most was cutting enterprise implementation time from three weeks to eight days.",
+      "options": [
+        "What moved the needle most was cutting enterprise implementation time from three weeks to eight days.",
+        "Enterprise implementation times improved steadily this quarter, alongside solid progress on our internal tooling roadmap.",
+        "To give the board full visibility, we should highlight all six Q3 milestones evenly across our ninety-second summary.",
+        "What moving the needle most was reducing enterprise implementation time from three weeks down to eight days."
+      ],
+      "correctOption": "What moved the needle most was cutting enterprise implementation time from three weeks to eight days.",
+      "explanation": "\"What moved the needle most was...\" focuses executive attention on a concrete, quantified outcome."
+    },
+    {
+      "id": "s320-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CFO challenges your Q+1 roadmap, noting that hiring two additional engineers will not be approved before Q2.",
+      "npcLine": "We cannot add headcount next quarter. How does your Q+1 plan hold up under flat staffing?",
+      "prompt": "Propose a pragmatic reallocation using hedged B2+ framing.",
+      "targetSentence": "We might want to pause low-usage reporting widgets and reallocate two engineers to core activation.",
+      "options": [
+        "Without the two additional engineers, we will need to defer our core Q+1 activation targets until Q2 hiring opens.",
+        "Under flat staffing, we can keep all Q+1 initiatives on the roadmap by extending each delivery milestone by six weeks.",
+        "We might want to pause low-usage reporting widgets and reallocate two engineers to core activation.",
+        "We might wanting to pause low-usage reporting widgets and shift two engineers onto core activation next quarter."
+      ],
+      "correctOption": "We might want to pause low-usage reporting widgets and reallocate two engineers to core activation.",
+      "explanation": "\"We might want to...\" frames scope trade-offs proactively and constructively under budget constraints."
+    },
+    {
+      "id": "s320-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The COO asks about the two-week slippage on the billing integration and whether earlier checkpoints would have helped.",
+      "npcLine": "Looking at the billing slippage, what should we have caught back in July?",
+      "prompt": "Reflect honestly using a past modal and a concrete process fix.",
+      "targetSentence": "We could have run the vendor sandbox test in July, which would have surfaced the webhook limit weeks earlier.",
+      "options": [
+        "We could have run the vendor sandbox test in July, which would have surfaced the webhook limit weeks earlier.",
+        "Third-party webhook limits often shift without notice, so earlier internal checkpoints rarely prevent integration slippage.",
+        "We could ran the vendor sandbox test in July, which would have surfaced the webhook rate limit weeks earlier.",
+        "We must have skip the sandbox test in July because the vendor documentation did not list strict rate limits."
+      ],
+      "correctOption": "We could have run the vendor sandbox test in July, which would have surfaced the webhook limit weeks earlier.",
+      "explanation": "Pairing \"could have + past participle\" with \"would have + past participle\" turns a miss into a clear operational lesson."
+    },
+    {
+      "id": "s320-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your QBR closing summary aloud with clear, steady executive poise.",
+      "targetSentence": "What matters most heading into Q4 is protecting enterprise retention while tightening our self-serve activation funnel.",
+      "phoneticTip": "Stress \"matters most\", \"enterprise retention\", and \"activation funnel\", finishing with a firm downward pitch.",
+      "explanation": "A crisp one-sentence closing leaves leadership aligned on both defense and growth priorities."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s320-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 319,
+      "prompt": "[Review from Stage 319] Hedge the forecast accurately: \"Mid-market renewals ___ accelerate once the SSO module launches.\"",
+      "targetSentence": "Mid-market renewals are likely to accelerate once the SSO module launches.",
+      "options": [
+        "is likely for",
+        "are likely to",
+        "tending to",
+        "appears to"
+      ],
+      "correctOption": "are likely to",
+      "explanation": "Plural subject \"renewals\" takes \"are likely to + base verb\"."
+    },
+    {
+      "id": "s320-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 255,
+      "prompt": "[Review from Stage 255] Complete the third-conditional retrospective: \"If we ___ scoped the webhook retries earlier, we would have avoided the delay.\"",
+      "targetSentence": "If we had scoped the webhook retries earlier, we would have avoided the delay.",
+      "options": [
+        "have",
+        "would",
+        "had",
+        "were"
+      ],
+      "correctOption": "had",
+      "explanation": "Third conditional uses \"If + past perfect (had + V3)\" in the condition clause."
+    }
+  ],
+  "contentStatus": "authored"
+}

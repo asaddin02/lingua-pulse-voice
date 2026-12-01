@@ -1,0 +1,198 @@
+{
+  "stageId": 305,
+  "stageNumber": 305,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Documenting Architecture & RFC Decisions",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Formal passive & precise connectors",
+  "vocabTheme": "Context, alternatives, decision, risks",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Formal passive & precise connectors",
+    "grammarSummary": "Defend and document RFC architecture decisions clearly by recording rejected alternatives, weighing risks with concessive connectors, and focusing reviewers on reversible vs. irreversible choices.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is documenting why Option B was rejected so future engineers avoid repeating this debate.",
+      "We might want to keep the schema backward-compatible while the migration runs across regions.",
+      "Despite introducing an extra serialization step, protobuf contracts eliminate silent breaking changes."
+    ],
+    "indonesianNote": "Dokumen RFC atau catatan keputusan arsitektur (ADR) yang baik selalu menjelaskan konteks masalah, opsi alternatif yang ditolak, dan risiko mitigasi. Gunakan \"Despite...\" dan \"What matters most is...\" saat mempresentasikan keputusan di hadapan arsitek senior.",
+    "vocab": [
+      {
+        "word": "rationale",
+        "pos": "noun",
+        "ipa": "/ˌræʃəˈnæl/",
+        "meaningEn": "Underlying logical reasoning justifying a technical decision",
+        "glossId": "dasar pertimbangan",
+        "example": "Every RFC must capture the rationale behind each rejected alternative."
+      },
+      {
+        "word": "rollback",
+        "pos": "noun",
+        "ipa": "/ˈroʊlbæk/",
+        "meaningEn": "Procedure for safely reverting a system to its prior working state",
+        "glossId": "pemulihan ke versi sebelumnya",
+        "example": "Reviewers will not approve an RFC without a verified rollback plan."
+      },
+      {
+        "word": "reversibility",
+        "pos": "noun",
+        "ipa": "/rɪˌvɜːrsəˈbɪləti/",
+        "meaningEn": "How easily a decision can be undone if assumptions prove wrong",
+        "glossId": "kemudahan pembatalan keputusan",
+        "example": "High reversibility lets teams ship smaller experiments without lengthy review."
+      },
+      {
+        "word": "constraint",
+        "pos": "noun",
+        "ipa": "/kənˈstreɪnt/",
+        "meaningEn": "Hard technical, legal, or budget limit shaping a design",
+        "glossId": "batasan sistem",
+        "example": "Regional data residency is our primary constraint for EU storage."
+      },
+      {
+        "word": "consensus",
+        "pos": "noun",
+        "ipa": "/kənˈsɛnsəs/",
+        "meaningEn": "Broad agreement reached after weighing stakeholder feedback",
+        "glossId": "kesepakatan bersama",
+        "example": "We reached consensus on the event schema after two async comment rounds."
+      },
+      {
+        "word": "deprecation",
+        "pos": "noun",
+        "ipa": "/ˌdɛprəˈkeɪʃən/",
+        "meaningEn": "Planned phase-out of an older API or legacy component",
+        "glossId": "penghentian bertahap",
+        "example": "Publish a six-month deprecation timeline before retiring v1 endpoints."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s305-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are presenting RFC-042 to the Architecture Review Board to replace a legacy nightly batch job with an event-driven pipeline.",
+      "npcLine": "Before we dive into diagrams, why are we writing an RFC for this migration instead of just shipping it?",
+      "prompt": "Explain the long-term value of documenting architecture decisions clearly.",
+      "targetSentence": "What matters most is preserving the rationale and rejected alternatives before we commit to an irreversible schema.",
+      "options": [
+        "Since most of the migration design is already settled in code, this RFC mainly serves as a formal compliance record.",
+        "What matters most is preserving the rationale and rejected alternatives before we commit to an irreversible schema.",
+        "We drafted the RFC primarily to satisfy the review board's governance checklist before starting implementation.",
+        "What matter most is circulating the schema diagrams quickly so engineering can begin coding without lengthy debate."
+      ],
+      "correctOption": "What matters most is preserving the rationale and rejected alternatives before we commit to an irreversible schema.",
+      "explanation": "Anchoring on reversibility and institutional memory explains why RFC rigor pays off."
+    },
+    {
+      "id": "s305-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "A staff engineer questions why you rejected a simpler polling architecture.",
+      "npcLine": "Why did your RFC rule out five-minute database polling? It looks much simpler to maintain.",
+      "prompt": "Justify the rejection objectively using concessive framing.",
+      "targetSentence": "Despite being simpler to bootstrap, polling would hammer our primary database during peak billing hours.",
+      "options": [
+        "Five-minute polling keeps the database connection pool active, though the extra read load is manageable at current scale.",
+        "We did not run formal benchmarks on polling because our team already had strong consensus around message queues.",
+        "Despite being simpler to bootstrap, polling would hammer our primary database during peak billing hours.",
+        "Despite it is simpler to bootstrap, polling feels too dated for a modern event-driven architecture at our stage."
+      ],
+      "correctOption": "Despite being simpler to bootstrap, polling would hammer our primary database during peak billing hours.",
+      "explanation": "Acknowledging the alternative's advantage before stating its hard constraint builds credibility."
+    },
+    {
+      "id": "s305-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The security architect asks about a past migration that stalled halfway through.",
+      "npcLine": "Last year's v1 deprecation stalled for four months. What broke down in that RFC?",
+      "prompt": "Deduce the missing piece using a past modal of deduction.",
+      "targetSentence": "The authors must have overlooked downstream partner webhooks when drafting the deprecation schedule.",
+      "options": [
+        "The security review probably held up the v1 deprecation while teams waited on final compliance sign-off.",
+        "The authors must have overlooked downstream partner webhooks when drafting the deprecation schedule.",
+        "The authors must has overlooked downstream partner webhooks when drafting last year's deprecation schedule.",
+        "Major API deprecations routinely take an extra quarter because external partners prioritize their own roadmaps first."
+      ],
+      "correctOption": "The authors must have overlooked downstream partner webhooks when drafting the deprecation schedule.",
+      "explanation": "Objective past deduction turns historical missteps into concrete checklist items."
+    },
+    {
+      "id": "s305-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A principal engineer raises concern about zero-downtime cutover risks.",
+      "npcLine": "If the new event consumer drops malformed payloads on launch day, how quickly can you recover?",
+      "prompt": "Propose a dual-write and rollback safeguard using polite hedging.",
+      "targetSentence": "We might want to run dual-write shadow mode for seven days so rollback stays a single feature flag.",
+      "options": [
+        "Once we validate the event schema in staging, we can cut over cleanly and patch any malformed payloads live.",
+        "If malformed payloads occur after cutover, the on-call engineer can replay the dead-letter queue manually overnight.",
+        "We might want to run dual-write shadow mode for seven days so rollback stays a single feature flag.",
+        "We might wanting to run dual-write shadow mode for a week so rollback stays simple if issues appear."
+      ],
+      "correctOption": "We might want to run dual-write shadow mode for seven days so rollback stays a single feature flag.",
+      "explanation": "Shadow mode plus feature-flag reversibility directly satisfies Architecture Review Board risk bars."
+    },
+    {
+      "id": "s305-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The board is ready to wrap up, with one minor comment still open on logging format.",
+      "npcLine": "Everything looks solid except the JSON log fields. Should we hold another full review next week?",
+      "prompt": "Keep momentum moving while honoring consensus.",
+      "targetSentence": "In spite of that minor logging tweak, could we ratify the core RFC today and resolve field names asynchronously?",
+      "options": [
+        "In spite of that minor logging tweak, could we ratify the core RFC today and resolve field names asynchronously?",
+        "In spite of the minor logging comment, we should postpone ratifying the RFC until next week's full review board.",
+        "Since the JSON field names are low impact, I will merge the logging schema as drafted and note the feedback for v2.",
+        "Let's schedule a brief follow-up review with the entire board Thursday so every logging field gets live sign-off."
+      ],
+      "correctOption": "In spite of that minor logging tweak, could we ratify the core RFC today and resolve field names asynchronously?",
+      "explanation": "Separating core architectural approval from minor async edits keeps engineering velocity high."
+    },
+    {
+      "id": "s305-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing RFC wrap-up aloud to the review board.",
+      "targetSentence": "Had we skipped this peer review, we would have missed two critical rollback edge cases.",
+      "phoneticTip": "Stress \"skipped\", \"missed\", and \"rollback edge cases\" with appreciative downward pitch.",
+      "explanation": "Thanking reviewers for concrete catches reinforces a healthy RFC culture."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s305-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 304,
+      "prompt": "[Review from Stage 304] Choose the right escalation term: \"Option B uses a manual CSV ___ so customers launch on Monday.\"",
+      "targetSentence": "Option B uses a manual CSV workaround so customers launch on Monday.",
+      "options": [
+        "sign-on bonus",
+        "punchline",
+        "career ladder",
+        "workaround"
+      ],
+      "correctOption": "workaround",
+      "explanation": "Reviews Stage 304 escalation option terminology."
+    },
+    {
+      "id": "s305-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 295,
+      "prompt": "[Review from Stage 295] Complete the reliability phrase: \"Multi-zone ___ guarantees our 99.95% uptime SLA.\"",
+      "targetSentence": "Multi-zone redundancy guarantees our 99.95% uptime SLA.",
+      "options": [
+        "autonomy",
+        "vesting",
+        "concision",
+        "redundancy"
+      ],
+      "correctOption": "redundancy",
+      "explanation": "Reviews Stage 295 system design vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

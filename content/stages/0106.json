@@ -1,0 +1,313 @@
+{
+  "stageId": 106,
+  "stageNumber": 106,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Renting a Car or Scooter",
+  "focusTag": "modals_obligation_advice",
+  "grammarFocus": "Have to / need to for rules & deposits",
+  "vocabTheme": "Insurance, fuel, license, navigation",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Have to / need to for rules & deposits",
+    "grammarSummary": "Use \"have to\" or \"need to\" followed by a base verb to explain rental requirements like showing a driver's license, paying a deposit, or returning a full fuel tank.",
+    "grammarFormula": "Subject + have to / must / should (not) + base verb",
+    "grammarExamples": [
+      "You have to show a valid license before picking up the scooter.",
+      "Drivers need to return the car with a full fuel tank.",
+      "We don't have to pay extra for basic insurance."
+    ],
+    "indonesianNote": "Gunakan \"have to\" atau \"need to\" untuk menjelaskan syarat sewa kendaraan, dan \"don't have to\" untuk menyatakan sesuatu yang tidak wajib dilakukan.",
+    "vocab": [
+      {
+        "word": "insurance",
+        "pos": "noun",
+        "ipa": "/ɪnˈʃʊrəns/",
+        "meaningEn": "Coverage that pays if a rented vehicle is damaged",
+        "glossId": "asuransi",
+        "example": "Full insurance gives peace of mind on unfamiliar roads."
+      },
+      {
+        "word": "fuel",
+        "pos": "noun",
+        "ipa": "/fjuːəl/",
+        "meaningEn": "Gasoline or petrol that makes an engine run",
+        "glossId": "bahan bakar",
+        "example": "We have to refill the fuel tank before six."
+      },
+      {
+        "word": "license",
+        "pos": "noun",
+        "ipa": "/ˈlaɪsəns/",
+        "meaningEn": "An official card allowing you to drive legally",
+        "glossId": "surat izin mengemudi",
+        "example": "Every renter has to bring an international driving license."
+      },
+      {
+        "word": "navigation",
+        "pos": "noun",
+        "ipa": "/ˌnævɪˈɡeɪʃən/",
+        "meaningEn": "Map guidance that shows the route to your destination",
+        "glossId": "navigasi arah",
+        "example": "This rental car comes with built-in screen navigation."
+      },
+      {
+        "word": "deposit",
+        "pos": "noun",
+        "ipa": "/dɪˈpɑːzɪt/",
+        "meaningEn": "Refundable money held while you use a rented item",
+        "glossId": "uang jaminan",
+        "example": "You have to leave a small deposit by card."
+      },
+      {
+        "word": "helmet",
+        "pos": "noun",
+        "ipa": "/ˈhɛlmɪt/",
+        "meaningEn": "A hard protective hat worn while riding a scooter",
+        "glossId": "helm",
+        "example": "Both riders must wear a helmet on main roads."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s106-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a rental counter rule.",
+      "targetSentence": "You have to show your driving license first.",
+      "wordTiles": [
+        "you",
+        "have",
+        "to",
+        "show",
+        "your",
+        "driving",
+        "license",
+        "first",
+        "has",
+        "showing"
+      ],
+      "hint": "Use \"have to\" followed by \"show\".",
+      "explanation": "\"You have to + base verb\" expresses a clear rental requirement."
+    },
+    {
+      "id": "s106-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about returning the vehicle with petrol.",
+      "targetSentence": "We need to refill the fuel before returning.",
+      "wordTiles": [
+        "we",
+        "need",
+        "to",
+        "refill",
+        "the",
+        "fuel",
+        "before",
+        "returning",
+        "needs",
+        "after"
+      ],
+      "hint": "Start with \"We need to refill\".",
+      "explanation": "\"Need to\" works like \"have to\" for practical obligations."
+    },
+    {
+      "id": "s106-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to explain an optional fee.",
+      "targetSentence": "Renters don't have to pay cash for navigation.",
+      "wordTiles": [
+        "renters",
+        "don't",
+        "have",
+        "to",
+        "pay",
+        "cash",
+        "for",
+        "navigation",
+        "doesn't",
+        "paid"
+      ],
+      "hint": "Use \"don't have to\" for something not required.",
+      "explanation": "\"Don't have to\" means an action is optional, not forbidden."
+    },
+    {
+      "id": "s106-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the rental rule: \"He ___ to leave a refundable deposit today.\"",
+      "targetSentence": "He has to leave a refundable deposit today.",
+      "options": [
+        "must",
+        "has",
+        "have",
+        "should"
+      ],
+      "correctOption": "has",
+      "explanation": "Third-person singular \"he\" takes \"has to\" (never \"must to\")."
+    },
+    {
+      "id": "s106-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the safety rule: \"Scooter riders must ___ helmets at all times.\"",
+      "targetSentence": "Scooter riders must wear helmets at all times.",
+      "options": [
+        "wears",
+        "wearing",
+        "to wear",
+        "wear"
+      ],
+      "correctOption": "wear",
+      "explanation": "\"Must\" is followed directly by the base verb without \"to\"."
+    },
+    {
+      "id": "s106-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the obligation verb error.",
+      "flawedSentence": "You must to check the tires before leaving.",
+      "targetSentence": "You must check the tires before leaving.",
+      "options": [
+        "You must check the tires before leaving.",
+        "You must checked the tires before leaving.",
+        "You must checking the tires before leaving.",
+        "You musts check the tires before leaving."
+      ],
+      "correctOption": "You must check the tires before leaving.",
+      "explanation": "Never put \"to\" after \"must\"; use \"must check\"."
+    },
+    {
+      "id": "s106-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact deposit instruction.",
+      "targetSentence": "You have to sign the insurance form before taking the keys.",
+      "hint": "Listen for \"insurance form\".",
+      "explanation": "Signing the insurance form confirms what damage is covered."
+    },
+    {
+      "id": "s106-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask this fuel policy question aloud clearly.",
+      "targetSentence": "Do we have to return the scooter with a full tank?",
+      "phoneticTip": "Link \"have to\" smoothly as /ˈhæftə/ and raise your pitch at \"tank\".",
+      "explanation": "Clarifying the fuel policy prevents extra refueling charges."
+    },
+    {
+      "id": "s106-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Anda harus memakai helm saat mengendarai skuter.",
+      "prompt": "Translate into English: \"Anda harus memakai helm saat mengendarai skuter.\"",
+      "targetSentence": "You must wear a helmet while riding a scooter.",
+      "options": [
+        "We need to park near the train station.",
+        "You don't have to buy a car tomorrow.",
+        "She should check the navigation map later.",
+        "You must wear a helmet while riding a scooter."
+      ],
+      "correctOption": "You must wear a helmet while riding a scooter.",
+      "explanation": "\"Anda harus memakai helm\" translates directly to \"You must wear a helmet\"."
+    },
+    {
+      "id": "s106-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"You don't have to pay a deposit in cash.\"",
+      "targetSentence": "Anda tidak perlu membayar uang jaminan secara tunai.",
+      "options": [
+        "Surat izin mengemudi Anda sudah habis masa berlakunya.",
+        "Anda tidak perlu membayar uang jaminan secara tunai.",
+        "Asuransi perjalanan sudah termasuk dalam harga sewa.",
+        "Anda wajib mengisi bahan bakar sampai penuh."
+      ],
+      "correctOption": "Anda tidak perlu membayar uang jaminan secara tunai.",
+      "explanation": "\"Don't have to\" berarti \"tidak perlu\" atau \"tidak wajib\"."
+    },
+    {
+      "id": "s106-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each vehicle rental term with its Indonesian meaning.",
+      "targetSentence": "Matched four rental vocabulary terms.",
+      "pairs": [
+        {
+          "left": "insurance",
+          "right": "asuransi"
+        },
+        {
+          "left": "fuel",
+          "right": "bahan bakar"
+        },
+        {
+          "left": "deposit",
+          "right": "uang jaminan"
+        },
+        {
+          "left": "helmet",
+          "right": "helm"
+        }
+      ],
+      "explanation": "Key terms when renting cars or scooters abroad."
+    },
+    {
+      "id": "s106-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this scooter rental counter conversation.",
+      "targetSentence": "Renter: Do I need to leave my passport as a deposit? Agent: No, you don't have to—a card deposit is enough. Renter: Great, here is my card and my driving license.",
+      "dialogueLines": [
+        {
+          "speaker": "Renter",
+          "text": "Great, here is my card and my driving license."
+        },
+        {
+          "speaker": "Renter",
+          "text": "Do I need to leave my passport as a deposit?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "No, you don't have to—a card deposit is enough."
+        }
+      ],
+      "correctOrder": [
+        "Renter: Do I need to leave my passport as a deposit?",
+        "Agent: No, you don't have to—a card deposit is enough.",
+        "Renter: Great, here is my card and my driving license."
+      ],
+      "explanation": "Ask about the rule -> learn it's not required -> provide card and license."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s106-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 45,
+      "prompt": "[Review from Stage 45] Complete the direction: \"Walk straight ___ two blocks to the rental shop.\"",
+      "targetSentence": "Walk straight for two blocks to the rental shop.",
+      "options": [
+        "for",
+        "in",
+        "on",
+        "at"
+      ],
+      "correctOption": "for",
+      "explanation": "Use \"for\" before a walking distance like \"two blocks\"."
+    },
+    {
+      "id": "s106-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 104,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, apakah sarapan sudah termasuk dalam harga kamar?",
+      "prompt": "[Review from Stage 104] Translate: \"Permisi, apakah sarapan sudah termasuk dalam harga kamar?\"",
+      "targetSentence": "Excuse me, is breakfast included in the room rate?",
+      "options": [
+        "Sorry, we need two more towels tonight.",
+        "Excuse me, is the keycard broken today?",
+        "Excuse me, is breakfast included in the room rate?",
+        "Could I check out early tomorrow morning?"
+      ],
+      "correctOption": "Excuse me, is breakfast included in the room rate?",
+      "explanation": "Reviews Stage 104 hotel amenity inquiries."
+    }
+  ],
+  "contentStatus": "authored"
+}

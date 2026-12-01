@@ -1,0 +1,267 @@
+{
+  "stageId": 8,
+  "stageNumber": 8,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Saying Phone Numbers & Addresses",
+  "focusTag": "phone_addresses",
+  "grammarFocus": "Digit grouping & clear consonant endings",
+  "vocabTheme": "Street numbers, area codes, zip codes",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Digit grouping & clear consonant endings",
+    "grammarSummary": "Read phone numbers in short groups of 3 or 4 digits, say \"oh\" or \"zero\" for 0, and pronounce street numbers clearly before the street name.",
+    "grammarFormula": "My phone number is [digits] / I live at [number] [Street Name]",
+    "grammarExamples": [
+      "My phone number is zero-eight-one, two-three-five, nine-oh-four.",
+      "I live at forty-two Pine Street, apartment 3B.",
+      "The zip code for our office is nine-four-one-zero-seven."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, angka 0 pada nomor telepon sering dibaca \"oh\" atau \"zero\", dan nomor rumah selalu disebut SEBELUM nama jalan (42 Oak Street, bukan Oak Street 42).",
+    "vocab": [
+      {
+        "word": "area code",
+        "pos": "noun",
+        "ipa": "/ˈɛriə koʊd/",
+        "meaningEn": "The first digits of a phone number for a region",
+        "glossId": "kode area",
+        "example": "Dial the area code zero-two-one before the local number."
+      },
+      {
+        "word": "zip code",
+        "pos": "noun",
+        "ipa": "/zɪp koʊd/",
+        "meaningEn": "A postal number used to sort mail by neighborhood",
+        "glossId": "kode pos",
+        "example": "Every delivery form asks for your five-digit zip code."
+      },
+      {
+        "word": "avenue",
+        "pos": "noun",
+        "ipa": "/ˈævənuː/",
+        "meaningEn": "A wide city street often lined with trees",
+        "glossId": "jalan raya",
+        "example": "The clinic sits at eighty-eight Maple Avenue."
+      },
+      {
+        "word": "apartment",
+        "pos": "noun",
+        "ipa": "/əˈpɑːrtmənt/",
+        "meaningEn": "A set of rooms to live in inside a larger building",
+        "glossId": "apartemen",
+        "example": "Her apartment is on the fourth floor."
+      },
+      {
+        "word": "house number",
+        "pos": "noun",
+        "ipa": "/haʊs ˈnʌmbər/",
+        "meaningEn": "The number on the front of a home",
+        "glossId": "nomor rumah",
+        "example": "Our house number is forty-two on Pine Street."
+      },
+      {
+        "word": "delivery",
+        "pos": "noun",
+        "ipa": "/dɪˈlɪvəri/",
+        "meaningEn": "Bringing a package or order to an address",
+        "glossId": "pengiriman",
+        "example": "Check the street address before confirming delivery."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s8-ex01",
+      "type": "speak_phrase",
+      "prompt": "Read this phone number aloud in three clear groups.",
+      "targetSentence": "My phone number is five-five-five, zero-one-nine, two-four.",
+      "phoneticTip": "Pause briefly at each comma and keep final /v/ in \"five\" audible.",
+      "explanation": "Grouping digits in threes and fours makes them easy to write down."
+    },
+    {
+      "id": "s8-ex02",
+      "type": "speak_phrase",
+      "prompt": "Say this street address with clear final consonants.",
+      "targetSentence": "I live at seventy-four Oak Street, apartment five.",
+      "phoneticTip": "Pronounce the final /t/ in \"street\" and \"apartment\".",
+      "explanation": "Street numbers always come before the street name in English."
+    },
+    {
+      "id": "s8-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this office postal code steadily.",
+      "targetSentence": "Our zip code is one-zero-two-four-zero.",
+      "phoneticTip": "Say each digit evenly without rushing the last two numbers.",
+      "explanation": "Postal codes are read digit by digit."
+    },
+    {
+      "id": "s8-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice giving a business phone extension.",
+      "targetSentence": "Please dial area code two-one-two, extension eight-oh-six.",
+      "phoneticTip": "Say \"oh\" cleanly for 0 in casual phone dictation.",
+      "explanation": "Both \"oh\" and \"zero\" are widely understood in phone numbers."
+    },
+    {
+      "id": "s8-ex05",
+      "type": "speak_phrase",
+      "prompt": "Confirm a courier drop-off address aloud.",
+      "targetSentence": "The delivery address is nineteen Cedar Avenue.",
+      "phoneticTip": "Stress \"nine-TEEN\" and \"AV-e-nue\".",
+      "explanation": "Clear stress avoids confusing 19 with 90."
+    },
+    {
+      "id": "s8-ex06",
+      "type": "speak_phrase",
+      "prompt": "Ask someone to repeat a phone number politely.",
+      "targetSentence": "Sorry, could you repeat the last four digits?",
+      "phoneticTip": "Use gentle rising intonation at the end of this Yes/No request.",
+      "explanation": "A practical phrase whenever someone reads digits too quickly."
+    },
+    {
+      "id": "s8-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "three",
+        "tree"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your front teeth for /θ/ in \"three\".",
+      "explanation": "\"Three\" starts with voiceless /θ/, contrasting with /t/ in \"tree\"."
+    },
+    {
+      "id": "s8-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "road",
+      "options": [
+        "load",
+        "road"
+      ],
+      "correctOption": "road",
+      "minimalPair": {
+        "targetWord": "road",
+        "contrastWord": "load",
+        "targetIpa": "/roʊd/",
+        "contrastIpa": "/loʊd/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Keep your tongue curled back without touching the roof for /r/ in \"road\".",
+      "explanation": "\"Road\" begins with /r/, whereas \"load\" begins with tongue-tip /l/."
+    },
+    {
+      "id": "s8-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the street address you hear.",
+      "targetSentence": "Deliver the box to sixty-two River Road.",
+      "hint": "Listen for the house number and street name.",
+      "explanation": "House number precedes the street name."
+    },
+    {
+      "id": "s8-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the phone request you hear.",
+      "targetSentence": "Write your area code and zip code at the top.",
+      "hint": "Listen for \"area code\" and \"zip code\".",
+      "explanation": "Standard form instructions."
+    },
+    {
+      "id": "s8-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this phone-number confirmation call.",
+      "targetSentence": "Agent: What is the best phone number for you? Caller: It is zero-eight-two, four-one-nine, seven-three. Agent: Let me read that back to be sure.",
+      "dialogueLines": [
+        {
+          "speaker": "Agent",
+          "text": "Let me read that back to be sure."
+        },
+        {
+          "speaker": "Agent",
+          "text": "What is the best phone number for you?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "It is zero-eight-two, four-one-nine, seven-three."
+        }
+      ],
+      "correctOrder": [
+        "Agent: What is the best phone number for you?",
+        "Caller: It is zero-eight-two, four-one-nine, seven-three.",
+        "Agent: Let me read that back to be sure."
+      ],
+      "explanation": "Ask for number -> provide grouped digits -> read back to verify."
+    },
+    {
+      "id": "s8-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this delivery address check.",
+      "targetSentence": "Driver: Is this forty-five Maple Avenue? Resident: Yes, apartment two on the left. Driver: Thanks, I am coming up now.",
+      "dialogueLines": [
+        {
+          "speaker": "Resident",
+          "text": "Yes, apartment two on the left."
+        },
+        {
+          "speaker": "Driver",
+          "text": "Thanks, I am coming up now."
+        },
+        {
+          "speaker": "Driver",
+          "text": "Is this forty-five Maple Avenue?"
+        }
+      ],
+      "correctOrder": [
+        "Driver: Is this forty-five Maple Avenue?",
+        "Resident: Yes, apartment two on the left.",
+        "Driver: Thanks, I am coming up now."
+      ],
+      "explanation": "Verify street address -> give apartment detail -> confirm arrival."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s8-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete: \"How much ___ this ceramic mug?\"",
+      "targetSentence": "How much is this ceramic mug?",
+      "options": [
+        "are",
+        "am",
+        "is",
+        "cost"
+      ],
+      "correctOption": "is",
+      "explanation": "Reviews singular price questions from Stage 7."
+    },
+    {
+      "id": "s8-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 6,
+      "prompt": "[Review from Stage 6] Fix the age mistake.",
+      "flawedSentence": "My cousin have fourteen years old.",
+      "targetSentence": "My cousin is fourteen years old.",
+      "options": [
+        "My cousin is fourteen year old.",
+        "My cousin is fourteen years old.",
+        "My cousin are fourteen years old.",
+        "My cousin has fourteen years old."
+      ],
+      "correctOption": "My cousin is fourteen years old.",
+      "explanation": "Reviews \"to be\" for age from Stage 6."
+    }
+  ],
+  "contentStatus": "authored"
+}

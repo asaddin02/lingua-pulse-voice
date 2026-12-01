@@ -1,0 +1,214 @@
+{
+  "stageId": 335,
+  "stageNumber": 335,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Unit 4 Final Boss: Live Product Launch War-Room",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Full B2 synthesis: triage, hedging, comms",
+  "vocabTheme": "Rollback, comms, executive alignment",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Full B2 synthesis: triage, hedging, comms",
+    "grammarSummary": "This Unit 4 capstone brings every B2+ workplace tool together under pressure: diagnose anomalies with past modals, weigh rollback trade-offs with concessives and hedging, spotlight priorities with cleft sentences, and close with decisive leadership.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most in this war-room is protecting live checkout transactions before debugging edge-case widgets.",
+      "Despite passing ninety-nine percent of canary checks, the payment webhook must have hit a regional rate limit.",
+      "We might want to trigger a clean rollback for APAC now and post a transparent status update within five minutes."
+    ],
+    "indonesianNote": "Di tantangan puncak Unit 4 ini, Anda memimpin war-room peluncuran produk secara langsung. Gabungkan seluruh keterampilan B2+: diagnosis tenang (must/might have + V3), kompromi terukur (Despite + -ing / We might want to...), fokus prioritas (What matters most is...), serta komunikasi eksekutif yang tegas.",
+    "vocab": [
+      {
+        "word": "war-room",
+        "pos": "noun",
+        "ipa": "/ˈwɔːr ruːm/",
+        "meaningEn": "A dedicated live channel coordinating urgent launch or incident response",
+        "glossId": "ruang kendali krisis",
+        "example": "Engineering, support, and comms joined the launch war-room at eight."
+      },
+      {
+        "word": "triage",
+        "pos": "verb",
+        "ipa": "/triˈɑːʒ/",
+        "meaningEn": "To rapidly rank incoming issues by severity and customer impact",
+        "glossId": "memilah prioritas darurat",
+        "example": "Let's triage payment errors first and defer cosmetic styling bugs."
+      },
+      {
+        "word": "rollback",
+        "pos": "noun",
+        "ipa": "/ˈroʊlbæk/",
+        "meaningEn": "Reverting a deployment swiftly to the last known healthy version",
+        "glossId": "pengembalian versi sebelumnya",
+        "example": "Initiating a five-minute rollback restored checkout success to 100 percent."
+      },
+      {
+        "word": "blast radius",
+        "pos": "noun",
+        "ipa": "/blæst ˈreɪdiəs/",
+        "meaningEn": "The exact scope of users or regions impacted by a fault",
+        "glossId": "cakupan dampak gangguan",
+        "example": "Feature flags kept the blast radius limited to one test region."
+      },
+      {
+        "word": "comms",
+        "pos": "noun",
+        "ipa": "/kɑːmz/",
+        "meaningEn": "Coordinated internal and customer-facing status communications",
+        "glossId": "komunikasi resmi",
+        "example": "Clear customer comms every fifteen minutes prevented ticket escalations."
+      },
+      {
+        "word": "go-live",
+        "pos": "noun",
+        "ipa": "/ˈɡoʊ laɪv/",
+        "meaningEn": "The official switch activating a new release for production users",
+        "glossId": "peluncuran langsung",
+        "example": "We held global go-live until European latency returned to baseline."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s335-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are the incident commander in the Pulse 4.0 global launch war-room. Ten minutes after go-live, APAC checkout error rates jump from 0.1% to 4.2%, while US and EU remain green.",
+      "npcLine": "APAC checkout errors just spiked to 4.2 percent, though US and EU look completely clean. Should we halt global traffic or keep watching?",
+      "prompt": "Triage decisively by spotlighting the blast radius and proposing a targeted rollback.",
+      "targetSentence": "What matters most right now is containing the blast radius—we might want to trigger an APAC rollback while keeping US and EU live.",
+      "options": [
+        "With the launch keynote starting in ten minutes, let's keep APAC live while engineering debugs the 4.2 percent error spike.",
+        "What mattering most right now is halting global traffic across US, EU, and APAC so all regions stay on the same build.",
+        "What matters most right now is containing the blast radius—we might want to trigger an APAC rollback while keeping US and EU live.",
+        "Since US and EU are completely green, let's monitor APAC for another thirty minutes to see if checkout retries normalize."
+      ],
+      "correctOption": "What matters most right now is containing the blast radius—we might want to trigger an APAC rollback while keeping US and EU live.",
+      "explanation": "Leading with \"What matters most\" focuses the war-room on immediate blast-radius containment."
+    },
+    {
+      "id": "s335-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The APAC rollback restores checkout health in four minutes. The backend lead shares logs showing elevated timeouts exclusively on Singapore payment retries.",
+      "npcLine": "APAC is back to 99.9 percent success! Still, staging passed every payment check—why did Singapore time out?",
+      "prompt": "Offer a calm, evidence-based deduction without jumping to blame.",
+      "targetSentence": "The regional gateway config must have missed the updated timeout cap, or a firewall rule might have throttled retries.",
+      "options": [
+        "The regional gateway config must missing the updated timeout cap, or a firewall rule might have throttled payment retries.",
+        "Since staging passed every payment check, the timeout spike must be coming from an external Singapore bank rather than our config.",
+        "Whoever pushed the Singapore config must have bypassed the pre-launch checklist—we should audit deployment permissions now.",
+        "The regional gateway config must have missed the updated timeout cap, or a firewall rule might have throttled retries."
+      ],
+      "correctOption": "The regional gateway config must have missed the updated timeout cap, or a firewall rule might have throttled retries.",
+      "explanation": "Pairing \"must have missed\" and \"might have throttled\" keeps war-room diagnostics fast, rigorous, and blameless."
+    },
+    {
+      "id": "s335-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Head of Marketing pings the war-room asking whether to hold the public launch blog post and social reveal until APAC is re-deployed.",
+      "npcLine": "Our launch blog and press emails go out in fifteen minutes. Should we pause external comms until Singapore is patched?",
+      "prompt": "Balance momentum with transparency using a concessive trade-off and clear comms guidance.",
+      "targetSentence": "Despite wanting to hit our press window, we might want to hold APAC promo emails and post a brief status note until the patch verifies.",
+      "options": [
+        "Marketing should make the final call on APAC press timing, while engineering stays focused strictly on verifying the patch.",
+        "Because our global launch window is already booked with press, let's send the APAC emails now and patch Singapore quietly.",
+        "Despite hit our press window, we should pause the global blog post and reschedule the entire Pulse 4.0 launch for next week.",
+        "Despite wanting to hit our press window, we might want to hold APAC promo emails and post a brief status note until the patch verifies."
+      ],
+      "correctOption": "Despite wanting to hit our press window, we might want to hold APAC promo emails and post a brief status note until the patch verifies.",
+      "explanation": "Targeted comms restraint protects brand trust while allowing unaffected regions to proceed."
+    },
+    {
+      "id": "s335-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CEO drops into the war-room channel and asks why the Singapore gateway timeout wasn't caught during pre-launch load testing.",
+      "npcLine": "Quick question for the board update: how did this regional config mismatch slip past our pre-launch load tests?",
+      "prompt": "Answer the CEO candidly using a past conditional and a concrete preventive guardrail.",
+      "targetSentence": "Had our synthetic load tests mirrored APAC gateway quotas, we would have caught the mismatch yesterday—we are adding that check to CI today.",
+      "options": [
+        "Replicating regional payment quotas in staging is notoriously hard across time zones, so these mismatches are difficult to catch early.",
+        "Since APAC rolled back within four minutes, we can tell the board the launch went smoothly and cover the config gap internally.",
+        "Had our synthetic load tests mirrored APAC gateway quotas, we would have caught the mismatch yesterday—we are adding that check to CI today.",
+        "Had our synthetic load tests mirrored APAC gateway quotas, we will have caught the mismatch yesterday before launch."
+      ],
+      "correctOption": "Had our synthetic load tests mirrored APAC gateway quotas, we would have caught the mismatch yesterday—we are adding that check to CI today.",
+      "explanation": "Executives respect crisp candor: explain the exact test gap with \"Had we..., we would have...\" and immediately state the permanent fix."
+    },
+    {
+      "id": "s335-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Engineering ships the Singapore config fix to a five-percent canary, and error rates stay at 0.0% for twenty minutes. The release manager asks whether to jump straight to 100% traffic.",
+      "npcLine": "Canary metrics have been completely flat at zero errors for twenty minutes. Ready to flip APAC straight to 100 percent?",
+      "prompt": "State a firm, risk-aware preference for a stepped ramp-up rather than an instant full flip.",
+      "targetSentence": "In spite of clean canary metrics, I'd rather we ramped APAC to twenty-five percent first and verified latency before full go-live.",
+      "options": [
+        "In spite of clean canary metrics, I'd rather we ramped APAC to twenty-five percent first and verified latency before full go-live.",
+        "In spite of the earlier rollback, twenty clean minutes at five percent is enough evidence to flip APAC straight to 100 percent.",
+        "I'd rather we ramping APAC to twenty-five percent first and verifying latency before moving to full regional go-live.",
+        "Given the earlier timeout spike, let's hold APAC at five percent for the rest of the week until we rerun full load tests."
+      ],
+      "correctOption": "In spite of clean canary metrics, I'd rather we ramped APAC to twenty-five percent first and verified latency before full go-live.",
+      "explanation": "Pairing \"In spite of\" with \"I'd rather we + past simple\" demonstrates calm, disciplined release leadership."
+    },
+    {
+      "id": "s335-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final war-room executive sign-off aloud with clear, decisive downward pitch.",
+      "targetSentence": "What matters most is that every region is now live and healthy, customer comms are updated, and our blameless post-mortem is scheduled for tomorrow at ten.",
+      "phoneticTip": "Rise lightly on \"healthy\" and \"updated\", then drop firmly downward on \"tomorrow at ten\".",
+      "explanation": "A poised three-part sign-off closes the war-room with complete executive alignment and Unit 4 mastery."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s335-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 334,
+      "prompt": "[Review from Stage 334] Complete the accountable client update: \"Despite restoring access swiftly, we take full ___ for the brief SLA breach.\"",
+      "targetSentence": "Despite restoring access swiftly, we take full accountability for the brief SLA breach.",
+      "options": [
+        "excuses",
+        "accountability",
+        "hesitation",
+        "silence"
+      ],
+      "correctOption": "accountability",
+      "explanation": "Taking full accountability upfront builds lasting enterprise trust."
+    },
+    {
+      "id": "s335-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 315,
+      "prompt": "[Review from Stage 315] Add emphatic persuasion: \"Despite tight timelines, we ___ need to verify failover before global go-live.\"",
+      "targetSentence": "Despite tight timelines, we do need to verify failover before global go-live.",
+      "options": [
+        "does",
+        "done",
+        "do",
+        "did"
+      ],
+      "correctOption": "do",
+      "explanation": "Stressed \"do\" reinforces calm conviction on non-negotiable launch criteria."
+    },
+    {
+      "id": "s335-rev3",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 331,
+      "prompt": "[Review from Stage 331] Complete the mixed conditional: \"Had we automated that guardrail last quarter, we ___ facing this rollback today.\"",
+      "targetSentence": "Had we automated that guardrail last quarter, we would not be facing this rollback today.",
+      "options": [
+        "would not be",
+        "are not be",
+        "would not have",
+        "will not be"
+      ],
+      "correctOption": "would not be",
+      "explanation": "Mixed conditional connects a past condition to a present ongoing result using \"would (not) be + -ing\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

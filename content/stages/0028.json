@@ -1,0 +1,266 @@
+{
+  "stageId": 28,
+  "stageNumber": 28,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Rhythm in Do/Does Questions",
+  "focusTag": "do_does_questions",
+  "grammarFocus": "Present simple Do/Does + base verb",
+  "vocabTheme": "Daily habits, schedules, commutes",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Present simple Do/Does + base verb",
+    "grammarSummary": "In present simple questions, keep \"do\" and \"does\" light and quick, use the base verb after the subject, and lift your pitch at the end of Yes/No questions.",
+    "grammarFormula": "(WH-word) + Do / Does + subject + base verb?",
+    "grammarExamples": [
+      "Do you commute by train every morning?",
+      "Does she work near the city center?",
+      "What time do they start their shift?"
+    ],
+    "indonesianNote": "Dalam pertanyaan bahasa Inggris, \"Do you\" sering diucapkan cepat dan ringan (/dəjuː/), dan kata kerja utama selalu kembali ke bentuk dasar meskipun memakai \"Does\" (\"Does he walk?\", bukan \"Does he walks?\").",
+    "vocab": [
+      {
+        "word": "commute",
+        "pos": "verb",
+        "ipa": "/kəˈmjuːt/",
+        "meaningEn": "To travel regularly between home and work",
+        "glossId": "pulang-pergi kerja",
+        "example": "How do you commute to your office?"
+      },
+      {
+        "word": "habit",
+        "pos": "noun",
+        "ipa": "/ˈhæbɪt/",
+        "meaningEn": "Something you do often as part of daily life",
+        "glossId": "kebiasaan",
+        "example": "Do you have a healthy morning habit?"
+      },
+      {
+        "word": "shift",
+        "pos": "noun",
+        "ipa": "/ʃɪft/",
+        "meaningEn": "A scheduled block of working hours",
+        "glossId": "giliran kerja",
+        "example": "When does her evening shift begin?"
+      },
+      {
+        "word": "routine",
+        "pos": "noun",
+        "ipa": "/ruːˈtiːn/",
+        "meaningEn": "The usual order of things you do each day",
+        "glossId": "rutinitas",
+        "example": "Does your daily routine change on Fridays?"
+      },
+      {
+        "word": "early",
+        "pos": "adverb",
+        "ipa": "/ˈɜːrli/",
+        "meaningEn": "Before the usual or expected time",
+        "glossId": "lebih awal",
+        "example": "Do they leave home early to beat traffic?"
+      },
+      {
+        "word": "traffic",
+        "pos": "noun",
+        "ipa": "/ˈtræfɪk/",
+        "meaningEn": "Cars and buses moving along public roads",
+        "glossId": "lalu lintas",
+        "example": "Does the morning traffic slow down your bus?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s28-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this Yes/No question with light \"Do you\" and rising pitch at the end.",
+      "targetSentence": "Do you take the bus to work?",
+      "phoneticTip": "Blend \"Do you\" lightly (/dəjuː/) and raise your voice on \"work\".",
+      "explanation": "Yes/No questions naturally end with rising intonation."
+    },
+    {
+      "id": "s28-ex02",
+      "type": "speak_phrase",
+      "prompt": "Speak this third-person question aloud with a clean base verb.",
+      "targetSentence": "Does she live near the train station?",
+      "phoneticTip": "Keep \"Does she\" smooth and stress \"live\" and \"STA-tion\".",
+      "explanation": "After \"Does she\", always use the base verb \"live\" (never \"lives\")."
+    },
+    {
+      "id": "s28-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice this WH-question with falling intonation at the end.",
+      "targetSentence": "What time do you leave home?",
+      "phoneticTip": "Stress \"What\" and \"leave\", then let your pitch fall on \"home\".",
+      "explanation": "WH-questions typically finish with a natural downward pitch."
+    },
+    {
+      "id": "s28-ex04",
+      "type": "speak_phrase",
+      "prompt": "Say this commute question smoothly in one breath.",
+      "targetSentence": "How does he commute during heavy rain?",
+      "phoneticTip": "Link \"How does\" lightly and stress \"com-MUTE\" and \"rain\".",
+      "explanation": "Use \"How does he\" + base verb \"commute\" for singular subjects."
+    },
+    {
+      "id": "s28-ex05",
+      "type": "speak_phrase",
+      "prompt": "Ask this schedule question aloud with steady rhythm.",
+      "targetSentence": "Where do they eat lunch on weekdays?",
+      "phoneticTip": "Keep \"do they\" unstressed and highlight \"Where\" and \"lunch\".",
+      "explanation": "Content words carry the beat while \"do\" stays short."
+    },
+    {
+      "id": "s28-ex06",
+      "type": "speak_phrase",
+      "prompt": "Shadow this question about weekend habits clearly.",
+      "targetSentence": "When does your morning shift usually end?",
+      "phoneticTip": "Stress \"When\", \"MOR-ning\", and \"end\" cleanly.",
+      "explanation": "Put \"does\" right after \"When\" and keep \"end\" in base form."
+    },
+    {
+      "id": "s28-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "live",
+      "options": [
+        "live",
+        "leave"
+      ],
+      "correctOption": "live",
+      "minimalPair": {
+        "targetWord": "live",
+        "contrastWord": "leave",
+        "targetIpa": "/lɪv/",
+        "contrastIpa": "/liːv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Relax your lips for short /ɪ/ in \"live\", unlike long /iː/ in \"leave\".",
+      "explanation": "\"Live\" has a short relaxed vowel /ɪ/, whereas \"leave\" stretches the vowel /iː/."
+    },
+    {
+      "id": "s28-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "road",
+      "options": [
+        "load",
+        "road"
+      ],
+      "correctOption": "road",
+      "minimalPair": {
+        "targetWord": "road",
+        "contrastWord": "load",
+        "targetIpa": "/roʊd/",
+        "contrastIpa": "/loʊd/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Curl your tongue back without touching the roof for /r/ in \"road\".",
+      "explanation": "\"Road\" starts with /r/, contrasting with tongue-tip /l/ in \"load\"."
+    },
+    {
+      "id": "s28-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact question about daily habits.",
+      "targetSentence": "Do you drink tea or coffee at work?",
+      "hint": "Listen for \"Do you drink\".",
+      "explanation": "Standard present simple choice question with \"Do you\"."
+    },
+    {
+      "id": "s28-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact question you hear.",
+      "targetSentence": "Does it take long to reach downtown?",
+      "hint": "Listen for \"Does it take\".",
+      "explanation": "Use \"Does it take\" to ask about commute duration."
+    },
+    {
+      "id": "s28-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this coworker commute chat into natural order.",
+      "targetSentence": "Elena: How do you get to the office? Sam: I ride the subway every morning. Elena: Does it get crowded at eight?",
+      "dialogueLines": [
+        {
+          "speaker": "Sam",
+          "text": "I ride the subway every morning."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Does it get crowded at eight?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "How do you get to the office?"
+        }
+      ],
+      "correctOrder": [
+        "Elena: How do you get to the office?",
+        "Sam: I ride the subway every morning.",
+        "Elena: Does it get crowded at eight?"
+      ],
+      "explanation": "Ask the WH-question -> answer -> follow up with a Yes/No \"Does it\" question."
+    },
+    {
+      "id": "s28-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick routine check between classmates.",
+      "targetSentence": "Yuki: Do you study at the library after class? Arif: Yes, I stay there until five. Yuki: Great, do they have quiet desks upstairs?",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "Yes, I stay there until five."
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Great, do they have quiet desks upstairs?"
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Do you study at the library after class?"
+        }
+      ],
+      "correctOrder": [
+        "Yuki: Do you study at the library after class?",
+        "Arif: Yes, I stay there until five.",
+        "Yuki: Great, do they have quiet desks upstairs?"
+      ],
+      "explanation": "Ask about study location -> confirm -> ask a follow-up with \"do they\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s28-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 27,
+      "prompt": "[Review from Stage 27] Complete: \"I ___ cook dinner before seven.\"",
+      "targetSentence": "I usually cook dinner before seven.",
+      "options": [
+        "am usually",
+        "usually",
+        "usual",
+        "ever"
+      ],
+      "correctOption": "usually",
+      "explanation": "Reviews Stage 27: place frequency adverbs before the main verb."
+    },
+    {
+      "id": "s28-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 26,
+      "prompt": "[Review from Stage 26] Complete: \"He ___ his emails first thing at work.\"",
+      "targetSentence": "He checks his emails first thing at work.",
+      "options": [
+        "checks",
+        "checking",
+        "checked",
+        "check"
+      ],
+      "correctOption": "checks",
+      "explanation": "Reviews Stage 26 third-person -s ending for \"He\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

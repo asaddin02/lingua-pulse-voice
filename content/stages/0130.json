@@ -1,0 +1,199 @@
+{
+  "stageId": 130,
+  "stageNumber": 130,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Catching Up with an Old Friend",
+  "focusTag": "past_simple",
+  "grammarFocus": "Switching between present perfect & past simple",
+  "vocabTheme": "New job, moving, travel, updates",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Switching between present perfect & past simple",
+    "grammarSummary": "Open an update with present perfect (\"I've started a new job\"), then switch to past simple when adding specific times or details (\"I started in March\").",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "I've moved to a quieter neighborhood—I moved there last autumn.",
+      "Have you traveled anywhere recently? Yes, I visited Penang in June.",
+      "She has changed jobs twice, and she really enjoyed her first team."
+    ],
+    "indonesianNote": "Gunakan present perfect (have/has + V3) untuk memperkenalkan kabar terbaru tanpa menyebut waktu pasti, lalu langsung beralih ke past simple (V2) begitu Anda menyebut waktu spesifik seperti \"last month\" atau \"in April\".",
+    "vocab": [
+      {
+        "word": "catch up",
+        "pos": "phrasal verb",
+        "ipa": "/kætʃ ʌp/",
+        "meaningEn": "To talk with someone you have not seen for a while",
+        "glossId": "berbagi kabar lama",
+        "example": "It was wonderful to catch up with my university roommate."
+      },
+      {
+        "word": "updates",
+        "pos": "noun",
+        "ipa": "/ˈʌpdeɪts/",
+        "meaningEn": "Recent news or changes in someone's life or work",
+        "glossId": "kabar terbaru",
+        "example": "Tell me all your life updates since our last reunion!"
+      },
+      {
+        "word": "relocate",
+        "pos": "verb",
+        "ipa": "/ˌriːloʊˈkeɪt/",
+        "meaningEn": "To move to a new city or home for work or life",
+        "glossId": "pindah tempat tinggal",
+        "example": "My cousin decided to relocate to Bandung for his new job."
+      },
+      {
+        "word": "promotion",
+        "pos": "noun",
+        "ipa": "/prəˈmoʊʃən/",
+        "meaningEn": "A move to a higher role with more responsibility at work",
+        "glossId": "kenaikan jabatan",
+        "example": "She received a well-earned promotion after leading the summer project."
+      },
+      {
+        "word": "reunion",
+        "pos": "noun",
+        "ipa": "/riːˈjuːnjən/",
+        "meaningEn": "A gathering of old friends or classmates after years apart",
+        "glossId": "reuni",
+        "example": "We took twenty group photos at our high school reunion."
+      },
+      {
+        "word": "recently",
+        "pos": "adverb",
+        "ipa": "/ˈriːsəntli/",
+        "meaningEn": "Not long ago, within the past few weeks or months",
+        "glossId": "baru-baru ini",
+        "example": "Have you tried any good street food spots recently?"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s130-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You bump into your old university friend Kevin at a bookshop cafe after two years. He greets you warmly and asks what is new.",
+      "npcLine": "Long time no see! What have you been up to since graduation?",
+      "prompt": "Share your career update using present perfect, then add a specific past detail.",
+      "targetSentence": "I've started a new job at a studio—I joined the team last October.",
+      "options": [
+        "I've started a new job at a studio—I have joined the team last October.",
+        "I started a new job at a studio—I join the team last October.",
+        "I've started a new job at a studio—I joined the team last October.",
+        "I'm still looking for a studio job, so I haven't started working yet."
+      ],
+      "correctOption": "I've started a new job at a studio—I joined the team last October.",
+      "explanation": "Use present perfect for the general news, then switch to past simple (\"joined\") with \"last October\"."
+    },
+    {
+      "id": "s130-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Kevin congratulates you and asks whether you still live in the same apartment near campus.",
+      "npcLine": "Congrats! Are you still staying in that tiny apartment near the campus?",
+      "prompt": "Tell him you moved and give the exact time in the past simple.",
+      "targetSentence": "No, I moved to a brighter flat near the train station six months ago.",
+      "options": [
+        "No, I moving to a brighter flat near the train station six months ago.",
+        "No, I moved to a brighter flat near the train station six months ago.",
+        "No, I have moved to a brighter flat near the train station six months ago.",
+        "Yes, I'm still staying in the same apartment near campus for now."
+      ],
+      "correctOption": "No, I moved to a brighter flat near the train station six months ago.",
+      "explanation": "Time expressions with \"ago\" require past simple (\"moved\"), never present perfect."
+    },
+    {
+      "id": "s130-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Kevin mentions he has been traveling for work and asks if you took any trips this year.",
+      "npcLine": "Have you taken any fun trips this year?",
+      "prompt": "Answer with a trip you took and share what you enjoyed.",
+      "targetSentence": "Yes, I went to Yogyakarta in April and visited three peaceful temples.",
+      "options": [
+        "Yes, I have gone to Yogyakarta in April and visited three peaceful temples.",
+        "Not really—I've been too busy with work to take any trips this year.",
+        "Yes, I went to Yogyakarta in April and visit three peaceful temples.",
+        "Yes, I went to Yogyakarta in April and visited three peaceful temples."
+      ],
+      "correctOption": "Yes, I went to Yogyakarta in April and visited three peaceful temples.",
+      "explanation": "Specific month (\"in April\") calls for past simple verbs (\"went\", \"visited\")."
+    },
+    {
+      "id": "s130-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You want to hear Kevin's updates too, especially about his younger sister who studied abroad.",
+      "npcLine": "Yogyakarta sounds lovely! My sister finally finished her degree in Melbourne.",
+      "prompt": "React warmly and ask a follow-up question in the past simple.",
+      "targetSentence": "That's awesome! Did she come back home after her ceremony?",
+      "options": [
+        "That's awesome! Did she come back home after her ceremony?",
+        "Nice to hear—how is your work going at the office these days?",
+        "That's awesome! Did she came back home after her ceremony?",
+        "That's awesome! Has she come back home after her ceremony last month?"
+      ],
+      "correctOption": "That's awesome! Did she come back home after her ceremony?",
+      "explanation": "In past simple questions, use \"Did + subject + base verb\" (\"Did she come\")."
+    },
+    {
+      "id": "s130-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Kevin says she moved back last month and asks if you stayed in touch with your old study group.",
+      "npcLine": "She did! By the way, have you heard from Hana or Arif lately?",
+      "prompt": "Mention that you met them recently and share a quick detail.",
+      "targetSentence": "Yes, I met Arif for lunch last week and we talked about a reunion.",
+      "options": [
+        "Yes, I met Arif for lunch last week and we talked about a reunion.",
+        "No, I haven't heard from either of them since our graduation day.",
+        "Yes, I have met Arif for lunch last week and we talked about a reunion.",
+        "Yes, I meet Arif for lunch last week and we talked about a reunion."
+      ],
+      "correctOption": "Yes, I met Arif for lunch last week and we talked about a reunion.",
+      "explanation": "\"Last week\" pairs with past simple \"met\" and \"talked\"."
+    },
+    {
+      "id": "s130-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this warm closing line aloud before swapping phone numbers.",
+      "targetSentence": "I was so happy to bump into you today—let's stay in touch!",
+      "phoneticTip": "Stress \"so happy\" and link \"bump into\" smoothly.",
+      "explanation": "Warm, natural way to wrap up an unexpected catch-up with an old friend."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s130-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 129,
+      "prompt": "[Review from Stage 129] Complete the purpose phrase: \"I saved Kevin's number ___ text him about the reunion.\"",
+      "targetSentence": "I saved Kevin's number to text him about the reunion.",
+      "options": [
+        "at",
+        "to",
+        "for",
+        "by"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews infinitive of purpose (\"to text\")."
+    },
+    {
+      "id": "s130-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 60,
+      "prompt": "[Review from Stage 60] Choose the sentence with the correct irregular past verb.",
+      "flawedSentence": "We goed to a small coffee shop near the river yesterday.",
+      "targetSentence": "We went to a small coffee shop near the river yesterday.",
+      "options": [
+        "We gone to a small coffee shop near the river yesterday.",
+        "We going to a small coffee shop near the river yesterday.",
+        "We goes to a small coffee shop near the river yesterday.",
+        "We went to a small coffee shop near the river yesterday."
+      ],
+      "correctOption": "We went to a small coffee shop near the river yesterday.",
+      "explanation": "The irregular past simple of \"go\" is \"went\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

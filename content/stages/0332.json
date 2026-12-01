@@ -1,0 +1,319 @@
+{
+  "stageId": 332,
+  "stageNumber": 332,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Reviewing Cleft Sentences & Participles",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Polishing presentation rhetoric",
+  "vocabTheme": "Executive summaries & demos",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Polishing presentation rhetoric",
+    "grammarSummary": "Elevate executive summaries and live product demos by pairing what-clefts (What sets this apart most is...) with crisp participle clauses (Having benchmarked..., Built for...) to pack maximum clarity into fewer words.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Having consolidated three billing tools, what excites finance most is closing monthly books two days faster.",
+      "Built for distributed enterprise squads, the workspace stays responsive despite syncing massive files.",
+      "We might want to open the executive summary with a sharp cleft sentence before showing the live demo."
+    ],
+    "indonesianNote": "Dalam ringkasan eksekutif dan demo produk, gabungan kalimat cleft (\"What sets this apart most is...\") dan klausa partisipial (\"Having tested...\", \"Designed for...\") membuat presentasi terdengar padat, elegan, dan berwibawa.",
+    "vocab": [
+      {
+        "word": "rhetoric",
+        "pos": "noun",
+        "ipa": "/ˈrɛtərɪk/",
+        "meaningEn": "The craft of structuring persuasive, clear spoken or written arguments",
+        "glossId": "gaya retorika",
+        "example": "Crisp rhetoric turns dry quarterly data into a compelling board story."
+      },
+      {
+        "word": "concise",
+        "pos": "adjective",
+        "ipa": "/kənˈsaɪs/",
+        "meaningEn": "Expressing complete ideas clearly using minimal words",
+        "glossId": "ringkas dan padat",
+        "example": "Keep every executive summary slide concise enough to scan in ten seconds."
+      },
+      {
+        "word": "distill",
+        "pos": "verb",
+        "ipa": "/dɪˈstɪl/",
+        "meaningEn": "To extract only the most essential insight from complex material",
+        "glossId": "menyaring inti sari",
+        "example": "Participle clauses help distill two long sentences into one sharp headline."
+      },
+      {
+        "word": "differentiator",
+        "pos": "noun",
+        "ipa": "/ˌdɪfəˈrɛnʃieɪtər/",
+        "meaningEn": "A distinct advantage that separates a product from competitors",
+        "glossId": "keunggulan pembeda",
+        "example": "Zero-downtime migration is our strongest enterprise differentiator."
+      },
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaningEn": "The main practical conclusion an audience should remember",
+        "glossId": "poin utama",
+        "example": "State the single takeaway before walking through supporting charts."
+      },
+      {
+        "word": "streamline",
+        "pos": "verb",
+        "ipa": "/ˈstriːmlaɪn/",
+        "meaningEn": "To make a workflow or message simpler and more efficient",
+        "glossId": "menyederhanakan alur",
+        "example": "Automated approvals streamline vendor onboarding across five departments."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s332-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open an executive demo with a sharp what-cleft.",
+      "targetSentence": "What sets our workflow apart most is zero setup friction.",
+      "wordTiles": [
+        "what",
+        "sets",
+        "our",
+        "workflow",
+        "apart",
+        "most",
+        "is",
+        "zero",
+        "setup",
+        "friction",
+        "setting",
+        "are"
+      ],
+      "hint": "Start with \"What sets our workflow apart most is...\".",
+      "explanation": "A what-cleft spotlights your product differentiator at the exact moment attention peaks."
+    },
+    {
+      "id": "s332-ex02",
+      "type": "word_bank",
+      "prompt": "Build a concise participle + concessive demo headline.",
+      "targetSentence": "Built for scale, the engine stays fast despite indexing millions daily.",
+      "wordTiles": [
+        "built",
+        "for",
+        "scale",
+        "the",
+        "engine",
+        "stays",
+        "fast",
+        "despite",
+        "indexing",
+        "millions",
+        "daily",
+        "building",
+        "indexed"
+      ],
+      "hint": "Begin with past participle \"Built for scale\".",
+      "explanation": "Leading with \"Built for scale\" compresses background context so the main performance claim shines."
+    },
+    {
+      "id": "s332-ex03",
+      "type": "word_bank",
+      "prompt": "Assemble a hedged suggestion for sharpening an executive summary.",
+      "targetSentence": "We might want to distill three slides into one concise takeaway.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "distill",
+        "three",
+        "slides",
+        "into",
+        "one",
+        "concise",
+        "takeaway",
+        "distilling",
+        "must"
+      ],
+      "hint": "Start with \"We might want to distill\".",
+      "explanation": "Hedged editorial advice keeps deck reviews collaborative before big board presentations."
+    },
+    {
+      "id": "s332-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the executive summary highlight: \"Having cut onboarding time in half, ___ to the board is our faster payback period.\"",
+      "targetSentence": "Having cut onboarding time in half, what appeals most to the board is our faster payback period.",
+      "options": [
+        "what appeals most",
+        "which appeals most",
+        "that appealing most",
+        "what appealing most"
+      ],
+      "correctOption": "what appeals most",
+      "explanation": "\"What appeals most... is...\" creates crisp rhetorical focus after a participle opener."
+    },
+    {
+      "id": "s332-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the demo transition: \"___ tight enterprise budgets this year, our automation suite delivered full ROI in ninety days.\"",
+      "targetSentence": "In spite of tight enterprise budgets this year, our automation suite delivered full ROI in ninety days.",
+      "options": [
+        "Although",
+        "In spite of",
+        "Whereas",
+        "Despite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" pairs cleanly with the noun phrase \"tight enterprise budgets this year\"."
+    },
+    {
+      "id": "s332-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence with a properly attached participle clause (no dangling modifier).",
+      "flawedSentence": "Having reviewed the Q3 numbers, the slide deck was streamlined by our team.",
+      "targetSentence": "Having reviewed the Q3 numbers, our team streamlined the slide deck.",
+      "options": [
+        "Having reviewed the Q3 numbers, the slide deck was streamlined by our team.",
+        "Reviewed the Q3 numbers, the slide deck streamlined itself quickly.",
+        "Having reviewing the Q3 numbers, our team streamlined the slide deck.",
+        "Having reviewed the Q3 numbers, our team streamlined the slide deck."
+      ],
+      "correctOption": "Having reviewed the Q3 numbers, our team streamlined the slide deck.",
+      "explanation": "The subject right after a participle clause (\"our team\") must be the one who performed the action (\"reviewed\")."
+    },
+    {
+      "id": "s332-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact presentation critique.",
+      "targetSentence": "That opening demo must have impressed investors because every follow-up question focused on expansion.",
+      "hint": "Listen for \"must have impressed\" and \"focused on expansion\".",
+      "explanation": "Past modal \"must have impressed\" connects audience behavior directly to demo effectiveness."
+    },
+    {
+      "id": "s332-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this polished executive summary line aloud with crisp rhetorical rhythm.",
+      "targetSentence": "What matters most in this demo is seeing how one unified dashboard streamlines global approvals.",
+      "phoneticTip": "Pause lightly after \"this demo\" and stress \"unified dashboard\" and \"global approvals\".",
+      "explanation": "Clear phrasing on cleft sentences gives executive summaries natural authority."
+    },
+    {
+      "id": "s332-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Setelah menyederhanakan alur persetujuan, hal yang paling menonjol adalah berkurangnya waktu tunggu sebesar lima puluh persen.",
+      "prompt": "Translate into English: \"Setelah menyederhanakan alur persetujuan, hal yang paling menonjol adalah berkurangnya waktu tunggu sebesar lima puluh persen.\"",
+      "targetSentence": "Having streamlined the approval flow, what stands out most is a fifty percent drop in wait time.",
+      "options": [
+        "Before streamlining approvals, wait time must have doubled by fifty percent.",
+        "Having streamlined the approval flow, what stands out most is a fifty percent drop in wait time.",
+        "Despite streamlining approvals, nothing stood out about the wait time.",
+        "Having delayed the approval flow, wait times increased by fifty percent."
+      ],
+      "correctOption": "Having streamlined the approval flow, what stands out most is a fifty percent drop in wait time.",
+      "explanation": "\"Setelah menyederhanakan\" maps smoothly to perfect participle \"Having streamlined\"."
+    },
+    {
+      "id": "s332-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Despite covering complex compliance rules, the executive summary remained remarkably concise.\"",
+      "targetSentence": "Meskipun mencakup aturan kepatuhan yang kompleks, ringkasan eksekutif tersebut tetap sangat ringkas dan padat.",
+      "options": [
+        "Karena aturan kepatuhan terlalu sederhana, ringkasan eksekutif dibuat bertele-tele.",
+        "Ringkasan eksekutif tersebut menghapus seluruh aturan kepatuhan agar lebih singkat.",
+        "Meskipun mencakup aturan kepatuhan yang kompleks, ringkasan eksekutif tersebut tetap sangat ringkas dan padat.",
+        "Meskipun ringkas, aturan kepatuhan dalam laporan tersebut tidak pernah dibahas."
+      ],
+      "correctOption": "Meskipun mencakup aturan kepatuhan yang kompleks, ringkasan eksekutif tersebut tetap sangat ringkas dan padat.",
+      "explanation": "\"Remarkably concise\" translates naturally as \"sangat ringkas dan padat\"."
+    },
+    {
+      "id": "s332-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each presentation-rhetoric term with its Indonesian meaning.",
+      "targetSentence": "Matched four presentation rhetoric terms.",
+      "pairs": [
+        {
+          "left": "concise",
+          "right": "ringkas dan padat"
+        },
+        {
+          "left": "distill",
+          "right": "menyaring inti sari"
+        },
+        {
+          "left": "differentiator",
+          "right": "keunggulan pembeda"
+        },
+        {
+          "left": "streamline",
+          "right": "menyederhanakan alur"
+        }
+      ],
+      "explanation": "Sharp rhetorical vocabulary elevates board decks and live product walkthroughs."
+    },
+    {
+      "id": "s332-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this board-deck editing conversation.",
+      "targetSentence": "Emma: Our executive summary still feels dense on slide two—how can we tighten it? Leo: We might want to replace two background paragraphs with a participle opener and one what-cleft. Emma: Great idea—having distilled the context, our main differentiator jumps right off the page.",
+      "dialogueLines": [
+        {
+          "speaker": "Leo",
+          "text": "We might want to replace two background paragraphs with a participle opener and one what-cleft."
+        },
+        {
+          "speaker": "Emma",
+          "text": "Great idea—having distilled the context, our main differentiator jumps right off the page."
+        },
+        {
+          "speaker": "Emma",
+          "text": "Our executive summary still feels dense on slide two—how can we tighten it?"
+        }
+      ],
+      "correctOrder": [
+        "Emma: Our executive summary still feels dense on slide two—how can we tighten it?",
+        "Leo: We might want to replace two background paragraphs with a participle opener and one what-cleft.",
+        "Emma: Great idea—having distilled the context, our main differentiator jumps right off the page."
+      ],
+      "explanation": "Identify slide density -> suggest structural compression -> verify sharper visual punch."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s332-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 331,
+      "prompt": "[Review from Stage 331] Complete the diagnostic deduction: \"The silent retry loop ___ exhausted our API quota overnight.\"",
+      "targetSentence": "The silent retry loop must have exhausted our API quota overnight.",
+      "options": [
+        "must have",
+        "must had",
+        "could exhausting",
+        "might has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" states a strong evidence-based conclusion."
+    },
+    {
+      "id": "s332-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 292,
+      "prompt": "[Review from Stage 292] Pick the participle clause with no dangling modifier.",
+      "targetSentence": "Having aligned design and legal, Maya circulated the final launch brief.",
+      "options": [
+        "Having been aligned by legal, the brief spoke to Maya.",
+        "Having aligned design and legal, the final launch brief was emailed.",
+        "Having aligned design and legal, Maya circulated the final launch brief.",
+        "Aligning design and legal yesterday, the calendar invite went out."
+      ],
+      "correctOption": "Having aligned design and legal, Maya circulated the final launch brief.",
+      "explanation": "The grammatical subject immediately following the comma (\"Maya\") matches the doer of \"Having aligned\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

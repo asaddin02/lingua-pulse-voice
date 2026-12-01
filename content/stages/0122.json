@@ -1,0 +1,307 @@
+{
+  "stageId": 122,
+  "stageNumber": 122,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Checking Off Your To-Do List",
+  "focusTag": "present_perfect",
+  "grammarFocus": "Present perfect with already, just & yet",
+  "vocabTheme": "Errands, emails, laundry, groceries",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present perfect with already, just & yet",
+    "grammarSummary": "Track daily tasks with \"already\" (done sooner than expected), \"just\" (finished moments ago), and \"yet\" (at the end of questions and negatives for tasks still pending).",
+    "grammarFormula": "Subject + have/has + (ever/never/already/just) + past participle (+ for/since/yet)",
+    "grammarExamples": [
+      "I have already answered all my morning work emails.",
+      "She has just folded the clean laundry.",
+      "Have you bought the weekly groceries yet?"
+    ],
+    "indonesianNote": "Letakkan \"already\" dan \"just\" di antara \"have/has\" dan V3 (\"I have just finished...\"), sedangkan \"yet\" selalu diletakkan di akhir kalimat tanya atau kalimat negatif (\"I haven't paid the bill yet\").",
+    "vocab": [
+      {
+        "word": "errands",
+        "pos": "noun",
+        "ipa": "/ˈɛrəndz/",
+        "meaningEn": "Short everyday trips to pick up items or pay bills",
+        "glossId": "urusan harian",
+        "example": "I have already finished all my Saturday errands."
+      },
+      {
+        "word": "laundry",
+        "pos": "noun",
+        "ipa": "/ˈlɔːndri/",
+        "meaningEn": "Clothes and linens waiting to be washed or folded",
+        "glossId": "cucian pakaian",
+        "example": "Has he hung the wet laundry outside yet?"
+      },
+      {
+        "word": "groceries",
+        "pos": "noun",
+        "ipa": "/ˈɡroʊsəriz/",
+        "meaningEn": "Food and household supplies bought at a supermarket",
+        "glossId": "belanjaan dapur",
+        "example": "We have just unpacked the fresh groceries."
+      },
+      {
+        "word": "inbox",
+        "pos": "noun",
+        "ipa": "/ˈɪnbɑːks/",
+        "meaningEn": "The folder where newly received emails arrive",
+        "glossId": "kotak masuk email",
+        "example": "She has already cleared her entire work inbox."
+      },
+      {
+        "word": "chore list",
+        "pos": "noun",
+        "ipa": "/tʃɔːr lɪst/",
+        "meaningEn": "A written checklist of household tasks to complete",
+        "glossId": "daftar tugas rumah",
+        "example": "Only two items remain on our weekend chore list."
+      },
+      {
+        "word": "deliver",
+        "pos": "verb",
+        "ipa": "/dɪˈlɪvər/",
+        "meaningEn": "To bring a package or order to someone's address",
+        "glossId": "mengantarkan",
+        "example": "The courier has just delivered our online groceries."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s122-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say you finished answering messages early.",
+      "targetSentence": "I have already replied to every email.",
+      "wordTiles": [
+        "i",
+        "have",
+        "already",
+        "replied",
+        "to",
+        "every",
+        "email",
+        "yet",
+        "reply"
+      ],
+      "hint": "Put \"already\" between \"have\" and \"replied\".",
+      "explanation": "\"Have already + past participle\" highlights a task finished ahead of schedule."
+    },
+    {
+      "id": "s122-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a chore completed moments ago.",
+      "targetSentence": "She has just folded the clean laundry.",
+      "wordTiles": [
+        "she",
+        "has",
+        "just",
+        "folded",
+        "the",
+        "clean",
+        "laundry",
+        "have",
+        "yet"
+      ],
+      "hint": "Place \"just\" right before \"folded\".",
+      "explanation": "\"Has just + past participle\" means something happened a very short time ago."
+    },
+    {
+      "id": "s122-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to ask about supermarket shopping.",
+      "targetSentence": "Have you unpacked the groceries yet?",
+      "wordTiles": [
+        "have",
+        "you",
+        "unpacked",
+        "the",
+        "groceries",
+        "yet",
+        "already",
+        "unpack"
+      ],
+      "hint": "Place \"yet\" at the very end of the question.",
+      "explanation": "Use \"yet\" at the end of present perfect questions to check progress."
+    },
+    {
+      "id": "s122-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the status update: \"He hasn't run his bank errands ___.\"",
+      "targetSentence": "He hasn't run his bank errands yet.",
+      "options": [
+        "yet",
+        "ever",
+        "already",
+        "just"
+      ],
+      "correctOption": "yet",
+      "explanation": "Negative sentences ending with an incomplete task take \"yet\"."
+    },
+    {
+      "id": "s122-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the message: \"We have ___ paid the electricity bill.\"",
+      "targetSentence": "We have just paid the electricity bill.",
+      "options": [
+        "ever",
+        "yet",
+        "never",
+        "just"
+      ],
+      "correctOption": "just",
+      "explanation": "\"Have just paid\" expresses a very recent completed action."
+    },
+    {
+      "id": "s122-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the word order of \"already\".",
+      "flawedSentence": "I haven't paid for the groceries already.",
+      "targetSentence": "I haven't paid for the groceries yet.",
+      "options": [
+        "I haven't yet paid for the groceries already.",
+        "I didn't paid for the groceries yet.",
+        "I haven't paid for the groceries yet.",
+        "I have yet paid for the groceries."
+      ],
+      "correctOption": "I haven't paid for the groceries yet.",
+      "explanation": "Use \"yet\" (not \"already\") at the end of negative present perfect sentences."
+    },
+    {
+      "id": "s122-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact errand update.",
+      "targetSentence": "I have already dropped off the laundry and cleared my inbox.",
+      "hint": "Listen for \"already dropped off\".",
+      "explanation": "Combining two completed items with \"already\" gives a crisp status update."
+    },
+    {
+      "id": "s122-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask your roommate about weekend chores aloud.",
+      "targetSentence": "Have you finished your errands yet, or should I grab groceries?",
+      "phoneticTip": "Raise your pitch slightly on \"yet\" before the second clause.",
+      "explanation": "Natural rising intonation on \"yet\" makes progress check-ins sound friendly."
+    },
+    {
+      "id": "s122-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya baru saja membereskan belanjaan dapur.",
+      "prompt": "Translate into English: \"Saya baru saja membereskan belanjaan dapur.\"",
+      "targetSentence": "I have just put away the groceries.",
+      "options": [
+        "I have just put away the groceries.",
+        "She has already folded the laundry yesterday.",
+        "Have you checked your work inbox this morning?",
+        "I haven't bought any groceries yet."
+      ],
+      "correctOption": "I have just put away the groceries.",
+      "explanation": "\"Baru saja\" translates cleanly to \"have just + past participle\"."
+    },
+    {
+      "id": "s122-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I haven't folded the clean laundry yet.\"",
+      "targetSentence": "Saya belum melipat cucian pakaian yang bersih.",
+      "options": [
+        "Semua urusan harian sudah selesai sebelum siang.",
+        "Kurir baru saja mengantarkan belanjaan dapur kita.",
+        "Saya sudah membalas semua email pagi ini.",
+        "Saya belum melipat cucian pakaian yang bersih."
+      ],
+      "correctOption": "Saya belum melipat cucian pakaian yang bersih.",
+      "explanation": "\"Haven't ... yet\" secara alami diterjemahkan menjadi \"belum ...\"."
+    },
+    {
+      "id": "s122-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each to-do list word with its Indonesian meaning.",
+      "targetSentence": "Matched four daily task words.",
+      "pairs": [
+        {
+          "left": "errands",
+          "right": "urusan harian"
+        },
+        {
+          "left": "laundry",
+          "right": "cucian pakaian"
+        },
+        {
+          "left": "groceries",
+          "right": "belanjaan dapur"
+        },
+        {
+          "left": "deliver",
+          "right": "mengantarkan"
+        }
+      ],
+      "explanation": "Everyday vocabulary for managing chores and errands."
+    },
+    {
+      "id": "s122-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this Saturday morning chore check-in.",
+      "targetSentence": "Omar: Have you sent those client emails yet? Grace: Yes, I have already sent them, and I have just started the laundry. Omar: Awesome—I haven't bought groceries yet, so I'll go now.",
+      "dialogueLines": [
+        {
+          "speaker": "Grace",
+          "text": "Yes, I have already sent them, and I have just started the laundry."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Awesome—I haven't bought groceries yet, so I'll go now."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Have you sent those client emails yet?"
+        }
+      ],
+      "correctOrder": [
+        "Omar: Have you sent those client emails yet?",
+        "Grace: Yes, I have already sent them, and I have just started the laundry.",
+        "Omar: Awesome—I haven't bought groceries yet, so I'll go now."
+      ],
+      "explanation": "Check with \"yet\" -> reply with \"already\" and \"just\" -> take next pending task."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s122-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 121,
+      "prompt": "[Review from Stage 121] Complete: \"Have you ___ cooked a full three-course dinner?\"",
+      "targetSentence": "Have you ever cooked a full three-course dinner?",
+      "options": [
+        "just",
+        "ever",
+        "ago",
+        "yet"
+      ],
+      "correctOption": "ever",
+      "explanation": "Reviews \"Have you ever...?\" for life experiences from Stage 121."
+    },
+    {
+      "id": "s122-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 116,
+      "prompt": "[Review from Stage 116] Complete: \"You ___ have to wash my lunchbox—I'll do it later.\"",
+      "targetSentence": "You don't have to wash my lunchbox—I'll do it later.",
+      "options": [
+        "haven't",
+        "don't",
+        "aren't",
+        "mustn't"
+      ],
+      "correctOption": "don't",
+      "explanation": "Reviews \"don't have to\" for optional chores from Stage 116."
+    }
+  ],
+  "contentStatus": "authored"
+}

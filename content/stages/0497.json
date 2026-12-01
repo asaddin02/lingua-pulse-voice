@@ -1,0 +1,313 @@
+{
+  "stageId": 497,
+  "stageNumber": 497,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "C2 Grammar & Style Stress Test",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Inversion, subjunctive, ellipsis, idioms",
+  "vocabTheme": "Zero-error native polish",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Inversion, subjunctive, ellipsis, idioms",
+    "grammarSummary": "At C2+ mastery, grammatical accuracy is only the baseline—true polish shows in how seamlessly you weave formal concessions (\"Notwithstanding...\", \"Try as they might...\"), dry understatement (\"hardly\", \"not entirely convinced\"), subjunctive economy, and tight ellipsis without ever sounding stiff or mechanical.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Notwithstanding the tight deadline, the editorial board insisted that every citation be verified twice.",
+      "Try as the rival agency might to downplay the audit, the discrepancy was hardly minor.",
+      "Be that as it may, I'm not entirely convinced ornamental prose outperforms surgical clarity."
+    ],
+    "indonesianNote": "Pada tahap uji ketahanan tata bahasa dan gaya C2+, ketepatan gramatika berpadu dengan kepadatan gaya: memadukan konsesi formal, elipsis yang rapi, subjunctive yang presisi, serta litotes elegan sehingga tulisan maupun ucapan terdengar setara penutur ahli.",
+    "vocab": [
+      {
+        "word": "fastidious",
+        "pos": "adjective",
+        "ipa": "/fæˈstɪdiəs/",
+        "meaningEn": "Painstakingly attentive to accuracy, nuance, and fine detail",
+        "glossId": "sangat teliti terhadap detail",
+        "example": "A fastidious editor spots a dangling modifier before finishing the paragraph."
+      },
+      {
+        "word": "syntax",
+        "pos": "noun",
+        "ipa": "/ˈsɪntæks/",
+        "meaningEn": "The structural arrangement of words and clauses that shapes rhythm and meaning",
+        "glossId": "susunan kalimat",
+        "example": "Tightening the syntax turned a murky clause into an unforgettable opening line."
+      },
+      {
+        "word": "parsimony",
+        "pos": "noun",
+        "ipa": "/ˈpɑːrsɪmoʊni/",
+        "meaningEn": "Disciplined economy of expression without wasted words",
+        "glossId": "kehematan kata yang tajam",
+        "example": "Verbal parsimony gives executive memos far greater authority than ornate flourishes."
+      },
+      {
+        "word": "solecism",
+        "pos": "noun",
+        "ipa": "/ˈsɒlɪsɪzəm/",
+        "meaningEn": "A subtle grammatical lapse or breach of formal usage",
+        "glossId": "kesalahan tata bahasa halus",
+        "example": "Even one glaring solecism can distract a discerning examiner during an oral defense."
+      },
+      {
+        "word": "felicitous",
+        "pos": "adjective",
+        "ipa": "/fəˈlɪsɪtəs/",
+        "meaningEn": "Well chosen and admirably suited to the exact tone and occasion",
+        "glossId": "tepat dan indah pemilihannya",
+        "example": "Her felicitous turn of phrase eased the tension across the entire treaty room."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s497-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to form a polished C2 concessive critique of bloated prose.",
+      "targetSentence": "Notwithstanding its ambitious scope, the manuscript hardly displays verbal parsimony.",
+      "wordTiles": [
+        "notwithstanding",
+        "its",
+        "ambitious",
+        "scope",
+        "the",
+        "manuscript",
+        "hardly",
+        "displays",
+        "verbal",
+        "parsimony",
+        "despite",
+        "display"
+      ],
+      "hint": "Start with \"Notwithstanding\" and use \"hardly displays\".",
+      "explanation": "Pairs formal noun-phrase concession with understated critique."
+    },
+    {
+      "id": "s497-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sharp inverted concession about spotting grammatical slips.",
+      "targetSentence": "Try as rushed proofreaders might, a glaring solecism rarely escapes scrutiny.",
+      "wordTiles": [
+        "try",
+        "as",
+        "rushed",
+        "proofreaders",
+        "might",
+        "a",
+        "glaring",
+        "solecism",
+        "rarely",
+        "escapes",
+        "scrutiny",
+        "trying",
+        "escape"
+      ],
+      "hint": "Use the inverted frame \"Try as [subject] might\".",
+      "explanation": "Demonstrates C2 fronted verb inversion paired with precise lexical choice."
+    },
+    {
+      "id": "s497-ex03",
+      "type": "word_bank",
+      "prompt": "Form a concise understatement summarizing a rigorous style review.",
+      "targetSentence": "Suffice it to say, cutting corners on syntax never pans out in print.",
+      "wordTiles": [
+        "suffice",
+        "it",
+        "to",
+        "say",
+        "cutting",
+        "corners",
+        "on",
+        "syntax",
+        "never",
+        "pans",
+        "out",
+        "in",
+        "print",
+        "cut",
+        "pan"
+      ],
+      "hint": "Combine \"Suffice it to say\" with \"cutting corners\" and \"pans out\".",
+      "explanation": "Blends formal discourse framing with idiomatic C2 fluency."
+    },
+    {
+      "id": "s497-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the balanced stylistic judgment: \"___, I'm not entirely convinced ornate Latinate verbs improve readability.\"",
+      "targetSentence": "Be that as it may, I'm not entirely convinced ornate Latinate verbs improve readability.",
+      "options": [
+        "Be it as that may",
+        "May that be as it",
+        "Being that it may",
+        "Be that as it may"
+      ],
+      "correctOption": "Be that as it may",
+      "explanation": "\"Be that as it may\" is a fixed subjunctive concessive transition."
+    },
+    {
+      "id": "s497-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the tight C2 editorial sentence: \"The revised brief reads with remarkable grace, ___ at half the original length.\"",
+      "targetSentence": "The revised brief reads with remarkable grace, albeit at half the original length.",
+      "options": [
+        "lest",
+        "although",
+        "albeit",
+        "whereas"
+      ],
+      "correctOption": "albeit",
+      "explanation": "\"Albeit\" introduces a compact verbless prepositional phrase cleanly."
+    },
+    {
+      "id": "s497-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that eliminates the subtle grammatical flaw.",
+      "flawedSentence": "Notwithstanding that the translation was rushed, the editor demanded it is revised.",
+      "targetSentence": "Notwithstanding the rushed translation, the editor demanded it be revised.",
+      "options": [
+        "Notwithstanding the rushed translation, the editor demanded it be revised.",
+        "Notwithstanding of the rushed translation, the editor demanded it be revised.",
+        "Notwithstanding that the translation was rushed, the editor demanded it is revised.",
+        "Notwithstanding the translation rushed, the editor demanded it was revised."
+      ],
+      "correctOption": "Notwithstanding the rushed translation, the editor demanded it be revised.",
+      "explanation": "Uses \"Notwithstanding + noun phrase\" and the mandative subjunctive \"demanded it be revised\"."
+    },
+    {
+      "id": "s497-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this C2 editorial remark verbatim.",
+      "targetSentence": "I'm not entirely convinced that adding adjectives rescues a weak verb.",
+      "hint": "Notice \"not entirely convinced\" and \"rescues a weak verb\".",
+      "explanation": "Captures crisp editorial understatement in natural spoken cadence."
+    },
+    {
+      "id": "s497-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this poised stylistic principle aloud with clean downward cadence.",
+      "targetSentence": "A felicitous choice of syntax carries far more weight than three paragraphs of filler.",
+      "phoneticTip": "Stress \"fe-LI-ci-tous\" on the second syllable and keep \"syntax\" crisp.",
+      "explanation": "Builds effortless spoken command over elevated editorial vocabulary."
+    },
+    {
+      "id": "s497-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun jadwalnya ketat, penyunting yang sangat teliti itu menolak berkompromi soal ketepatan susunan kalimat.",
+      "prompt": "Translate into crisp C2 English: \"Meskipun jadwalnya ketat, penyunting yang sangat teliti itu menolak berkompromi soal ketepatan susunan kalimat.\"",
+      "targetSentence": "Notwithstanding the tight schedule, the fastidious editor refused to cut corners on syntax.",
+      "options": [
+        "The fastidious editor delayed publication by six months without reading the draft.",
+        "Notwithstanding the tight schedule, the fastidious editor refused to cut corners on syntax.",
+        "Tight schedules always force editors to abandon proper sentence structure.",
+        "Because the schedule was relaxed, the careless editor ignored every sentence rule."
+      ],
+      "correctOption": "Notwithstanding the tight schedule, the fastidious editor refused to cut corners on syntax.",
+      "explanation": "Accurately renders \"sangat teliti\", \"berkompromi\", and \"susunan kalimat\" at C2 register."
+    },
+    {
+      "id": "s497-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Suffice it to say, verbal parsimony makes every executive argument sharper.\"",
+      "targetSentence": "Cukup dikatakan bahwa kehematan kata membuat setiap argumen eksekutif jauh lebih tajam.",
+      "options": [
+        "Tidak ada gunanya menyunting ulang kalimat yang sudah cukup panjang.",
+        "Argumen eksekutif sebaiknya selalu ditulis sepanjang mungkin agar meyakinkan.",
+        "Kehematan kata hanya cocok untuk puisi sastra, bukan rapat bisnis.",
+        "Cukup dikatakan bahwa kehematan kata membuat setiap argumen eksekutif jauh lebih tajam."
+      ],
+      "correctOption": "Cukup dikatakan bahwa kehematan kata membuat setiap argumen eksekutif jauh lebih tajam.",
+      "explanation": "Renders \"Suffice it to say\" and \"verbal parsimony\" idiomatically in Indonesian."
+    },
+    {
+      "id": "s497-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each C2 editorial term with its Indonesian equivalent.",
+      "targetSentence": "Matched four C2 style and grammar terms.",
+      "pairs": [
+        {
+          "left": "fastidious",
+          "right": "sangat teliti terhadap detail"
+        },
+        {
+          "left": "parsimony",
+          "right": "kehematan kata yang tajam"
+        },
+        {
+          "left": "solecism",
+          "right": "kesalahan tata bahasa halus"
+        },
+        {
+          "left": "felicitous",
+          "right": "tepat dan indah pemilihannya"
+        }
+      ],
+      "explanation": "Solidifies precision vocabulary for style and syntax critique."
+    },
+    {
+      "id": "s497-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this peer-review exchange between two senior editors.",
+      "targetSentence": "Maya: Did the final policy essay pass your grammar stress test? Daniel: Almost—notwithstanding its strong logic, two clauses slipped into awkward passive voice. Maya: Good catch; let's tighten the syntax now so it reads with effortless parsimony.",
+      "dialogueLines": [
+        {
+          "speaker": "Maya",
+          "text": "Good catch; let's tighten the syntax now so it reads with effortless parsimony."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Did the final policy essay pass your grammar stress test?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Almost—notwithstanding its strong logic, two clauses slipped into awkward passive voice."
+        }
+      ],
+      "correctOrder": [
+        "Maya: Did the final policy essay pass your grammar stress test?",
+        "Daniel: Almost—notwithstanding its strong logic, two clauses slipped into awkward passive voice.",
+        "Maya: Good catch; let's tighten the syntax now so it reads with effortless parsimony."
+      ],
+      "explanation": "Status question -> nuanced concessive critique -> immediate editorial action."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s497-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 496,
+      "prompt": "[Review from Stage 496] Complete the media critique: \"Refuse to compress a complex reform into a hollow ___.\"",
+      "targetSentence": "Refuse to compress a complex reform into a hollow soundbite.",
+      "options": [
+        "solecism",
+        "soundbite",
+        "rebuttal",
+        "aphorism"
+      ],
+      "correctOption": "soundbite",
+      "explanation": "\"Soundbite\" refers to a brief broadcast clip that often oversimplifies an issue."
+    },
+    {
+      "id": "s497-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 495,
+      "prompt": "[Review from Stage 495] Complete the boardroom praise: \"Her ___ three-word reply ended an hour of circular debate.\"",
+      "targetSentence": "Her laconic three-word reply ended an hour of circular debate.",
+      "options": [
+        "laconic",
+        "rambling",
+        "verbose",
+        "hesitant"
+      ],
+      "correctOption": "laconic",
+      "explanation": "\"Laconic\" describes cool, pointed brevity."
+    }
+  ],
+  "contentStatus": "authored"
+}

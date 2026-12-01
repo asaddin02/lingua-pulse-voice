@@ -1,0 +1,260 @@
+{
+  "stageId": 238,
+  "stageNumber": 238,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Rhythm & Fluency: Avoiding Choppy Speech",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Function word reduction & phrasing",
+  "vocabTheme": "Natural spoken transitions",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Function word reduction & phrasing",
+    "grammarSummary": "English is stress-timed: stress key content words (nouns, main verbs, adjectives) while reducing short function words like to, for, of, and, and can into quick schwa (/ə/) syllables.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "We wanted to (/tə/) share a cup of (/əv/) tea and (/ən/) review the rhythm.",
+      "Group words into smooth thought chunks instead of pausing after every word.",
+      "Keep the stress steady on content words while letting function words glide lightly."
+    ],
+    "indonesianNote": "Bahasa Indonesia memberi tekanan yang cukup merata pada tiap suku kata, sedangkan bahasa Inggris mempercepat dan melemahkan kata tugas (to, for, of, and) menjadi bunyi schwa (/ə/) agar ucapan mengalir mulus dan tidak patah-patah.",
+    "vocab": [
+      {
+        "word": "chunking",
+        "pos": "noun",
+        "ipa": "/ˈtʃʌŋkɪŋ/",
+        "meaningEn": "Grouping spoken words into natural meaningful phrases",
+        "glossId": "pengelompokan frasa",
+        "example": "Clear chunking turns a long sentence into easy-to-follow speech."
+      },
+      {
+        "word": "schwa",
+        "pos": "noun",
+        "ipa": "/ʃwɑː/",
+        "meaningEn": "The relaxed unstressed /ə/ vowel in English rhythm",
+        "glossId": "vokal lemah schwa",
+        "example": "Using the schwa in \"for\" and \"to\" keeps your rhythm natural."
+      },
+      {
+        "word": "choppy",
+        "pos": "adjective",
+        "ipa": "/ˈtʃɑːpi/",
+        "meaningEn": "Broken into short, uneven stops instead of flowing smoothly",
+        "glossId": "terputus-putus",
+        "example": "Stressing every single word makes English sound choppy."
+      },
+      {
+        "word": "glide",
+        "pos": "verb",
+        "ipa": "/ɡlaɪd/",
+        "meaningEn": "To move smoothly from one word into the next",
+        "glossId": "mengalir mulus",
+        "example": "Let short prepositions glide quickly into the stressed noun."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The natural rise and fall of a speaker's voice",
+        "glossId": "irama bicara",
+        "example": "Her calm cadence kept the listeners focused through the entire story."
+      },
+      {
+        "word": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "meaningEn": "A spoken link connecting one thought smoothly to the next",
+        "glossId": "transisi ucapan",
+        "example": "Practice each spoken transition as one continuous breath group."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s238-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, reducing \"to\" and \"of\" into quick schwa sounds.",
+      "targetSentence": "They wanted to grab a cup of coffee and talk about the right rhythm.",
+      "phoneticTip": "Say \"to\" as /tə/, \"of\" as /əv/, and \"and\" as /ən/; stress \"wanted\", \"cup\", \"coffee\", \"rhythm\".",
+      "explanation": "Weakening function words creates the signature bounce of natural English."
+    },
+    {
+      "id": "s238-ex02",
+      "type": "speak_phrase",
+      "prompt": "Speak this transition in two smooth chunks with a brief pause at the comma.",
+      "targetSentence": "On the other hand, I think we can save time by sharing a shorter summary.",
+      "phoneticTip": "Blend \"On the other hand\" as one unit, then stress \"think\", \"save\", and \"summary\".",
+      "explanation": "Delivering transition phrases as single breath chunks prevents choppy pauses."
+    },
+    {
+      "id": "s238-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice reducing \"for\" and \"can\" while keeping content words crisp.",
+      "targetSentence": "You can wait for a very clear signal before you pronounce the final syllable.",
+      "phoneticTip": "Reduce \"can\" to /kən/ and \"for a\" to /fərə/; punch \"wait\", \"clear\", \"final\".",
+      "explanation": "Modal \"can\" in affirmative statements is usually unstressed /kən/."
+    },
+    {
+      "id": "s238-ex04",
+      "type": "speak_phrase",
+      "prompt": "Link the vowel-to-vowel glides smoothly across this full sentence.",
+      "targetSentence": "By the end of the day, they worked out a better way to share feedback.",
+      "phoneticTip": "Connect \"the end\" with a light /j/ glide and reduce \"of the\" to /əvðə/.",
+      "explanation": "Linking across word boundaries eliminates robotic stops between words."
+    },
+    {
+      "id": "s238-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read aloud with rising pitch on the list items and falling pitch at the end.",
+      "targetSentence": "Watch your pitch, soften the stress, and let the whole phrase sound relaxed.",
+      "phoneticTip": "Rise slightly on \"pitch\" and \"stress\", then drop cleanly on \"relaxed\".",
+      "explanation": "Clear pitch contours help listeners recognize when a thought is finished."
+    },
+    {
+      "id": "s238-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this conversational bridge as one fluid, natural sentence.",
+      "targetSentence": "As a matter of fact, we have three full weeks before we leave for Rome.",
+      "phoneticTip": "Compress \"As a matter of fact\" smoothly, then stress \"three\", \"full\", \"weeks\", \"Rome\".",
+      "explanation": "Fixed expressions flow fastest when spoken as one rhythmic block."
+    },
+    {
+      "id": "s238-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "fool",
+        "full"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Keep your lips relaxed and shorter for /ʊ/ in \"full\", unlike tense /uː/ in \"fool\".",
+      "explanation": "\"Full\" (/fʊl/) uses the short relaxed vowel, contrasting with long /uː/ in \"fool\"."
+    },
+    {
+      "id": "s238-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʌ/ vs /ɑː/).",
+      "targetSentence": "cup",
+      "options": [
+        "cop",
+        "cup"
+      ],
+      "correctOption": "cup",
+      "minimalPair": {
+        "targetWord": "cup",
+        "contrastWord": "cop",
+        "targetIpa": "/kʌp/",
+        "contrastIpa": "/kɑːp/",
+        "phonemeContrast": "/ʌ/ vs /ɑː/"
+      },
+      "phoneticTip": "Relax your tongue in the center for /ʌ/ in \"cup\"; open wider for /ɑː/ in \"cop\".",
+      "explanation": "\"Cup\" (/kʌp/) has the central /ʌ/ vowel, closely related in tongue posture to schwa."
+    },
+    {
+      "id": "s238-ex09",
+      "type": "listen_type",
+      "prompt": "Listen to the connected speech and type every word accurately.",
+      "targetSentence": "As a matter of fact, we wanted to leave before traffic built up.",
+      "hint": "Catch the reduced words \"of\" and \"to\" inside the fast rhythm.",
+      "explanation": "Training your ear for reduced function words improves real-world listening comprehension."
+    },
+    {
+      "id": "s238-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact spoken transition sentence.",
+      "targetSentence": "In the long run, steady rhythm sounds clearer than speaking too fast.",
+      "hint": "Opens with \"In the long run,\".",
+      "explanation": "Clarity comes from rhythmic contrast, not raw speed."
+    },
+    {
+      "id": "s238-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this fluency coaching dialogue into natural order.",
+      "targetSentence": "Student: Why does my English still sound choppy when I read aloud? Tutor: Try stressing only the key nouns and letting small words glide quickly. Student: Let me try that chunking trick on the next paragraph.",
+      "dialogueLines": [
+        {
+          "speaker": "Student",
+          "text": "Let me try that chunking trick on the next paragraph."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Try stressing only the key nouns and letting small words glide quickly."
+        },
+        {
+          "speaker": "Student",
+          "text": "Why does my English still sound choppy when I read aloud?"
+        }
+      ],
+      "correctOrder": [
+        "Student: Why does my English still sound choppy when I read aloud?",
+        "Tutor: Try stressing only the key nouns and letting small words glide quickly.",
+        "Student: Let me try that chunking trick on the next paragraph."
+      ],
+      "explanation": "Diagnose choppy rhythm -> give stress-timing tip -> apply immediately."
+    },
+    {
+      "id": "s238-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this podcast recording check-in.",
+      "targetSentence": "Producer: That intro had great cadence—just soften the word \"for\" in line two. Host: Sure, I will link \"wait for a minute\" into one smooth beat. Producer: Perfect, let's roll the final take right now.",
+      "dialogueLines": [
+        {
+          "speaker": "Producer",
+          "text": "Perfect, let's roll the final take right now."
+        },
+        {
+          "speaker": "Producer",
+          "text": "That intro had great cadence—just soften the word \"for\" in line two."
+        },
+        {
+          "speaker": "Host",
+          "text": "Sure, I will link \"wait for a minute\" into one smooth beat."
+        }
+      ],
+      "correctOrder": [
+        "Producer: That intro had great cadence—just soften the word \"for\" in line two.",
+        "Host: Sure, I will link \"wait for a minute\" into one smooth beat.",
+        "Producer: Perfect, let's roll the final take right now."
+      ],
+      "explanation": "Give targeted rhythm note -> confirm reduction -> record final take."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s238-rev1",
+      "type": "speak_phrase",
+      "isReview": true,
+      "reviewFromStage": 233,
+      "prompt": "[Review from Stage 233] Pronounce the silent letters cleanly in this sentence.",
+      "targetSentence": "Listen carefully to the subtle difference before you file the receipt.",
+      "phoneticTip": "Keep T silent in \"listen\", B silent in \"subtle\", and P silent in \"receipt\".",
+      "explanation": "Reviews Stage 233 silent-letter pronunciation."
+    },
+    {
+      "id": "s238-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 237,
+      "prompt": "[Review from Stage 237] Complete the Q&A bridge: \"Let me ___ that with a quicker example.\"",
+      "targetSentence": "Let me rephrase that with a quicker example.",
+      "options": [
+        "deduce",
+        "rephrase",
+        "roast",
+        "relocate"
+      ],
+      "correctOption": "rephrase",
+      "explanation": "Reviews Stage 237 Q&A clarification vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

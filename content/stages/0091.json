@@ -1,0 +1,320 @@
+{
+  "stageId": 91,
+  "stageNumber": 91,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Supermarket Aisles & Quantities",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Countable vs. uncountable (much/many)",
+  "vocabTheme": "Bottles, loaves, cartons, produce",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Countable vs. uncountable (much/many)",
+    "grammarSummary": "Use \"many\" with plural countable items (many apples, many bottles) and \"much\" with uncountable nouns (much milk, much rice). Pair quantities with containers like a loaf of bread or a carton of juice.",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "How many bottles of water do we need, and where are they?",
+      "We don't have much milk left, so let's grab a carton of it.",
+      "She bought two loaves of bread because the bakery had a sale."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, benda yang bisa dihitung satu per satu (apples, cartons, bottles) memakai \"many\", sedangkan benda cair atau curah (milk, rice, sugar) memakai \"much\" dan dihitung lewat wadahnya seperti \"a carton of milk\".",
+    "vocab": [
+      {
+        "word": "aisle",
+        "pos": "noun",
+        "ipa": "/aɪl/",
+        "meaningEn": "A narrow walkway between supermarket shelves",
+        "glossId": "lorong belanja",
+        "example": "You can find pasta sauce in aisle four."
+      },
+      {
+        "word": "loaf",
+        "pos": "noun",
+        "ipa": "/loʊf/",
+        "meaningEn": "A shaped block of baked bread (plural: loaves)",
+        "glossId": "roti tawar utuh",
+        "example": "Please grab one loaf of whole-wheat bread."
+      },
+      {
+        "word": "carton",
+        "pos": "noun",
+        "ipa": "/ˈkɑːrtən/",
+        "meaningEn": "A light cardboard box holding milk or juice",
+        "glossId": "kotak kemasan",
+        "example": "We need a carton of oat milk for breakfast."
+      },
+      {
+        "word": "produce",
+        "pos": "noun",
+        "ipa": "/ˈproʊduːs/",
+        "meaningEn": "Fresh fruits and vegetables sold in a store",
+        "glossId": "hasil bumi segar",
+        "example": "The produce section is right beside the entrance."
+      },
+      {
+        "word": "bottle",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəl/",
+        "meaningEn": "A glass or plastic container for liquids",
+        "glossId": "botol",
+        "example": "Put two bottles of sparkling water in the basket."
+      },
+      {
+        "word": "checkout",
+        "pos": "noun",
+        "ipa": "/ˈtʃɛkaʊt/",
+        "meaningEn": "The counter where you pay for groceries",
+        "glossId": "kasir",
+        "example": "The express checkout line moved very quickly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s91-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask about countable bottles.",
+      "targetSentence": "How many bottles of juice do we need and where are they?",
+      "wordTiles": [
+        "how",
+        "many",
+        "bottles",
+        "of",
+        "juice",
+        "do",
+        "we",
+        "need",
+        "and",
+        "where",
+        "are",
+        "they",
+        "much",
+        "bottle"
+      ],
+      "hint": "Use \"many\" with plural \"bottles\".",
+      "explanation": "\"Bottles\" is countable plural, so use \"How many\"."
+    },
+    {
+      "id": "s91-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about uncountable rice.",
+      "targetSentence": "We don't have much rice so let's buy it today.",
+      "wordTiles": [
+        "we",
+        "don't",
+        "have",
+        "much",
+        "rice",
+        "so",
+        "let's",
+        "buy",
+        "it",
+        "today",
+        "many",
+        "rices"
+      ],
+      "hint": "Use \"much\" with uncountable \"rice\".",
+      "explanation": "\"Rice\" is uncountable, so use \"much\" and singular pronoun \"it\"."
+    },
+    {
+      "id": "s91-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to talk about bread loaves.",
+      "targetSentence": "She grabbed two loaves of bread because we love them.",
+      "wordTiles": [
+        "she",
+        "grabbed",
+        "two",
+        "loaves",
+        "of",
+        "bread",
+        "because",
+        "we",
+        "love",
+        "them",
+        "loaf",
+        "much"
+      ],
+      "hint": "The plural of \"loaf\" is \"loaves\".",
+      "explanation": "Count bread by \"loaves\" and refer back to them with \"them\"."
+    },
+    {
+      "id": "s91-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"We bought three cartons of milk, ___ we forgot the eggs.\"",
+      "targetSentence": "We bought three cartons of milk, but we forgot the eggs.",
+      "options": [
+        "much",
+        "many",
+        "but",
+        "because"
+      ],
+      "correctOption": "but",
+      "explanation": "\"But\" contrasts what you bought with what you forgot."
+    },
+    {
+      "id": "s91-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"How ___ sugar should I put in the shopping basket?\"",
+      "targetSentence": "How much sugar should I put in the shopping basket?",
+      "options": [
+        "loaves",
+        "few",
+        "much",
+        "many"
+      ],
+      "correctOption": "much",
+      "explanation": "\"Sugar\" is uncountable, so always ask \"How much sugar\"."
+    },
+    {
+      "id": "s91-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the quantity error.",
+      "flawedSentence": "How many milk is in the fridge, and should I buy it?",
+      "targetSentence": "How much milk is in the fridge, and should I buy it?",
+      "options": [
+        "How many milks is in the fridge, and should I buy them?",
+        "How much milk is in the fridge, and should I buy it?",
+        "How much milks are in the fridge, and should I buy it?",
+        "How many milk is in the fridge, and should I buy it?"
+      ],
+      "correctOption": "How much milk is in the fridge, and should I buy it?",
+      "explanation": "\"Milk\" is uncountable; use \"How much milk is\" instead of \"How many milk\"."
+    },
+    {
+      "id": "s91-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact supermarket sentence.",
+      "targetSentence": "The produce aisle is fresh, so let's pick up apples there.",
+      "hint": "Notice the silent \"s\" in \"aisle\".",
+      "explanation": "\"Aisle\" is pronounced /aɪl/."
+    },
+    {
+      "id": "s91-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this shopping list check aloud clearly.",
+      "targetSentence": "We have many oranges, but we don't have much coffee left.",
+      "phoneticTip": "Contrast \"many\" and \"much\" clearly so the listener hears the difference.",
+      "explanation": "Countable \"oranges\" takes \"many\"; uncountable \"coffee\" takes \"much\"."
+    },
+    {
+      "id": "s91-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Berapa banyak kotak susu yang kita butuhkan untuk minggu ini?",
+      "prompt": "Translate into English: \"Berapa banyak kotak susu yang kita butuhkan untuk minggu ini?\"",
+      "targetSentence": "How many cartons of milk do we need for this week?",
+      "options": [
+        "How many milk do we need for this week?",
+        "How much loaves of milk do we buy last week?",
+        "How much cartons of milk do we need for this week?",
+        "How many cartons of milk do we need for this week?"
+      ],
+      "correctOption": "How many cartons of milk do we need for this week?",
+      "explanation": "\"Cartons\" is countable plural, so use \"How many cartons of milk\"."
+    },
+    {
+      "id": "s91-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"There isn't much bread left in aisle three.\"",
+      "targetSentence": "Tidak banyak roti tersisa di lorong tiga.",
+      "options": [
+        "Tidak banyak roti tersisa di lorong tiga.",
+        "Tidak ada kasir yang buka di lorong tiga.",
+        "Ada banyak buah segar di lorong tiga.",
+        "Kami membeli tiga botol air di lorong ini."
+      ],
+      "correctOption": "Tidak banyak roti tersisa di lorong tiga.",
+      "explanation": "\"There isn't much bread left\" = Tidak banyak roti tersisa."
+    },
+    {
+      "id": "s91-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each supermarket word with its Indonesian meaning.",
+      "targetSentence": "Matched four supermarket vocabulary words.",
+      "pairs": [
+        {
+          "left": "aisle",
+          "right": "lorong belanja"
+        },
+        {
+          "left": "loaf",
+          "right": "roti tawar utuh"
+        },
+        {
+          "left": "carton",
+          "right": "kotak kemasan"
+        },
+        {
+          "left": "checkout",
+          "right": "kasir"
+        }
+      ],
+      "explanation": "Handy words for grocery runs."
+    },
+    {
+      "id": "s91-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this quick supermarket aisle exchange in order.",
+      "targetSentence": "Budi: How many cartons of juice should we grab? Lisa: Just two, because we don't have much space in the fridge. Budi: Good point—let's head to checkout and pay for them.",
+      "dialogueLines": [
+        {
+          "speaker": "Lisa",
+          "text": "Just two, because we don't have much space in the fridge."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Good point—let's head to checkout and pay for them."
+        },
+        {
+          "speaker": "Budi",
+          "text": "How many cartons of juice should we grab?"
+        }
+      ],
+      "correctOrder": [
+        "Budi: How many cartons of juice should we grab?",
+        "Lisa: Just two, because we don't have much space in the fridge.",
+        "Budi: Good point—let's head to checkout and pay for them."
+      ],
+      "explanation": "Ask quantity -> answer with uncountable \"much space\" -> agree and move to checkout."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s91-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 90,
+      "prompt": "[Review from Stage 90] Complete: \"I ___ onto the platform when the train doors closed.\"",
+      "targetSentence": "I was running onto the platform when the train doors closed.",
+      "options": [
+        "ran",
+        "am running",
+        "was running",
+        "were running"
+      ],
+      "correctOption": "was running",
+      "explanation": "Reviews past continuous + when + past simple from Stage 90."
+    },
+    {
+      "id": "s91-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 84,
+      "translationDirection": "en_to_id",
+      "prompt": "[Review from Stage 84] Translate: \"She bought fresh mangoes at the corner stall.\"",
+      "targetSentence": "Dia membeli mangga segar di kios pojok.",
+      "options": [
+        "Dia menjual mangga segar di pasar malam.",
+        "Dia membawa mangga muda ke kantor.",
+        "Kami makan mangga manis di taman kota.",
+        "Dia membeli mangga segar di kios pojok."
+      ],
+      "correctOption": "Dia membeli mangga segar di kios pojok.",
+      "explanation": "Reviews irregular past \"bought\" from Stage 84."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,198 @@
+{
+  "stageId": 45,
+  "stageNumber": 45,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Finding the Train Station on Foot",
+  "focusTag": "prepositions_place",
+  "grammarFocus": "Confirming distance & walking time",
+  "vocabTheme": "Minutes away, landmark, straight ahead",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Confirming distance & walking time",
+    "grammarSummary": "When walking to a station, ask how far it is (\"How many minutes on foot?\"), repeat key turns to confirm, and check the final landmark.",
+    "grammarFormula": "next to / between / across from / behind / in front of / turn left / go straight",
+    "grammarExamples": [
+      "Excuse me, how do I get to Central Station on foot?",
+      "So I go straight ahead for three blocks and turn right?",
+      "Is it about ten minutes away from this square?"
+    ],
+    "indonesianNote": "Untuk memastikan jarak jalan kaki, tanyakan \"How far is it on foot?\" atau \"Is it about five minutes away?\". Mengulangi belokan terakhir (\"So I turn right at the bridge?\") membantu menghindari salah jalan.",
+    "vocab": [
+      {
+        "word": "minutes away",
+        "pos": "phrase",
+        "ipa": "/ˈmɪnɪts əˈweɪ/",
+        "meaningEn": "How many minutes it takes to reach a place",
+        "glossId": "beberapa menit dari sini",
+        "example": "The train station is only six minutes away."
+      },
+      {
+        "word": "straight ahead",
+        "pos": "adverb",
+        "ipa": "/streɪt əˈhɛd/",
+        "meaningEn": "Directly in front of you along the same path",
+        "glossId": "lurus ke depan",
+        "example": "Keep walking straight ahead until you see the bridge."
+      },
+      {
+        "word": "distance",
+        "pos": "noun",
+        "ipa": "/ˈdɪstəns/",
+        "meaningEn": "The amount of space between two places",
+        "glossId": "jarak",
+        "example": "That short distance is easy to walk with a backpack."
+      },
+      {
+        "word": "square",
+        "pos": "noun",
+        "ipa": "/skwɛər/",
+        "meaningEn": "An open public plaza in the center of a town",
+        "glossId": "alun-alun",
+        "example": "Turn left right after you cross the old square."
+      },
+      {
+        "word": "bridge",
+        "pos": "noun",
+        "ipa": "/brɪdʒ/",
+        "meaningEn": "A structure built across a river or road",
+        "glossId": "jembatan",
+        "example": "The station entrance sits right past the stone bridge."
+      },
+      {
+        "word": "sign",
+        "pos": "noun",
+        "ipa": "/saɪn/",
+        "meaningEn": "A street board showing directions or building names",
+        "glossId": "papan penunjuk",
+        "example": "Follow the blue sign pointing toward the train tracks."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s45-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are carrying a small backpack near the town square and need to walk to the main train station before your afternoon departure.",
+      "npcLine": "Hi! You look a bit lost—can I help you find somewhere?",
+      "prompt": "Politely ask how to walk to the main train station.",
+      "targetSentence": "Yes, please! How do I get to the train station?",
+      "options": [
+        "Yes, please! How does I get to the train station?",
+        "Tell me where the main train station is right now.",
+        "Yes, please! How do I get to the train station?",
+        "No thanks, I am waiting for the bus at this square."
+      ],
+      "correctOption": "Yes, please! How do I get to the train station?",
+      "explanation": "Accepting help warmly and using \"How do I get to...?\" opens the conversation well."
+    },
+    {
+      "id": "s45-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The local points down a wide tree-lined street ahead of you.",
+      "npcLine": "It's pretty close! Just go straight ahead for three blocks until the stone bridge.",
+      "prompt": "Check how long the walk takes.",
+      "targetSentence": "Great—about how many minutes away is it if I walk?",
+      "options": [
+        "Okay, is there a taxi stand near the stone bridge?",
+        "Great—about how many minutes away is it if I walk?",
+        "Great—what time does the next train leave the station?",
+        "Great—about how much minutes away is it if I walk?"
+      ],
+      "correctOption": "Great—about how many minutes away is it if I walk?",
+      "explanation": "Asking \"about how many minutes away is it\" confirms your walking time."
+    },
+    {
+      "id": "s45-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "They tell you it is about an eight-minute walk and mention a turn after the bridge.",
+      "npcLine": "Around eight minutes on foot. Right after the bridge, turn right at the traffic light.",
+      "prompt": "Repeat the key steps to make sure you understood correctly.",
+      "targetSentence": "So I go straight ahead, cross the bridge, then turn right?",
+      "options": [
+        "So I go straight ahead, cross the bridge, then turn right?",
+        "So I walking straight ahead, cross the bridge, then turn right?",
+        "So I go straight ahead, cross the bridge, then turn left?",
+        "So I turn right before the stone bridge at the light?"
+      ],
+      "correctOption": "So I go straight ahead, cross the bridge, then turn right?",
+      "explanation": "Repeating the sequence back confirms you heard every direction accurately."
+    },
+    {
+      "id": "s45-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The local nods and mentions a visible landmark next to the station entrance.",
+      "npcLine": "Exactly! You'll see a big blue sign right next to a corner bakery.",
+      "prompt": "Confirm which side of the street the entrance is on.",
+      "targetSentence": "Got it—and is the entrance next to the bakery on my right?",
+      "options": [
+        "Got it—and are the entrance next to the bakery on my right?",
+        "Got it—and is the entrance next to the bakery on my right?",
+        "Got it—so the entrance is behind the stone bridge, right?",
+        "Got it—and what time does the corner bakery close today?"
+      ],
+      "correctOption": "Got it—and is the entrance next to the bakery on my right?",
+      "explanation": "Checking left vs. right side helps you spot the entrance immediately."
+    },
+    {
+      "id": "s45-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "They confirm it is on your right and wish you a smooth trip.",
+      "npcLine": "Yes, right on your right-hand side! You can't miss it. Safe travels!",
+      "prompt": "Thank them warmly before heading off.",
+      "targetSentence": "Thank you so much—your directions are super clear!",
+      "options": [
+        "Thank you so much—your directions is super clear!",
+        "Sorry, could you explain the whole route from the start?",
+        "Okay, walk with me to the station so I don't get lost.",
+        "Thank you so much—your directions are super clear!"
+      ],
+      "correctOption": "Thank you so much—your directions are super clear!",
+      "explanation": "A warm thank-you appreciates the local's help."
+    },
+    {
+      "id": "s45-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this quick self-check aloud as you start walking down the street.",
+      "targetSentence": "Three blocks straight ahead, over the bridge, then turn right.",
+      "phoneticTip": "Keep each chunk crisp with a brief beat at each comma.",
+      "explanation": "Rehearsing the route aloud helps lock in the turns."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s45-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 44,
+      "prompt": "[Review from Stage 44] Complete: \"Excuse me, how ___ I get to exit B?\"",
+      "targetSentence": "Excuse me, how do I get to exit B?",
+      "options": [
+        "do",
+        "does",
+        "am",
+        "is"
+      ],
+      "correctOption": "do",
+      "explanation": "Reviews Stage 44 auxiliary \"do\" in \"how do I get to...\"."
+    },
+    {
+      "id": "s45-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 14,
+      "prompt": "[Review from Stage 14] Complete: \"The local guide was very ___ and helpful.\"",
+      "targetSentence": "The local guide was very friendly and helpful.",
+      "options": [
+        "building",
+        "map",
+        "friendly",
+        "corner"
+      ],
+      "correctOption": "friendly",
+      "explanation": "Reviews Stage 14 descriptive personality adjectives."
+    }
+  ],
+  "contentStatus": "authored"
+}

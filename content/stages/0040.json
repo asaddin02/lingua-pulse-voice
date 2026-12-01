@@ -1,0 +1,198 @@
+{
+  "stageId": 40,
+  "stageNumber": 40,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Ordering Lunch with a Coworker",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "Asking about menu items & splitting bills",
+  "vocabTheme": "Combo, side dish, drink, total",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Asking about menu items & splitting bills",
+    "grammarSummary": "When dining with a colleague, ask what comes with a combo, order politely with \"I'd like...\" or \"Can I have...\", and request separate checks with \"Could we split the bill, please?\".",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "Does the lunch combo come with a side dish and a drink?",
+      "I'd like the grilled fish combo with iced tea, please.",
+      "Could we split the bill by card, please?"
+    ],
+    "indonesianNote": "Saat makan siang bersama rekan kerja, gunakan \"Does the combo come with...?\" untuk menanyakan isi paket dan \"Could we split the bill, please?\" saat ingin membayar tagihan secara terpisah.",
+    "vocab": [
+      {
+        "word": "combo",
+        "pos": "noun",
+        "ipa": "/ˈkɑːmboʊ/",
+        "meaningEn": "A set meal combining a main dish, side, and drink",
+        "glossId": "paket makanan",
+        "example": "The weekday lunch combo saves us three dollars."
+      },
+      {
+        "word": "side dish",
+        "pos": "noun",
+        "ipa": "/saɪd dɪʃ/",
+        "meaningEn": "A smaller food portion served alongside the main meal",
+        "glossId": "hidangan pendamping",
+        "example": "I chose steamed vegetables as my side dish."
+      },
+      {
+        "word": "drink",
+        "pos": "noun",
+        "ipa": "/drɪŋk/",
+        "meaningEn": "A beverage such as water, tea, or juice",
+        "glossId": "minuman",
+        "example": "What drink comes with the chicken sandwich?"
+      },
+      {
+        "word": "total",
+        "pos": "noun",
+        "ipa": "/ˈtoʊtəl/",
+        "meaningEn": "The final combined amount you need to pay",
+        "glossId": "jumlah tagihan",
+        "example": "Let's check the total before we pay at the desk."
+      },
+      {
+        "word": "bill",
+        "pos": "noun",
+        "ipa": "/bɪl/",
+        "meaningEn": "The printed statement showing what your meal costs",
+        "glossId": "tagihan makan",
+        "example": "Excuse me, could we get the bill when you have a moment?"
+      },
+      {
+        "word": "coworker",
+        "pos": "noun",
+        "ipa": "/ˈkoʊwɜːrkər/",
+        "meaningEn": "A person who works at the same company as you",
+        "glossId": "rekan kerja",
+        "example": "I walk to the lunch bistro with my coworker every noon."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s40-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You and your coworker sit down at a busy lunch bistro near the office. The server hands you two menus.",
+      "npcLine": "Welcome in! Are you ready to order, or do you have questions about the menu?",
+      "prompt": "Ask politely what is included in the weekday lunch combo.",
+      "targetSentence": "Excuse me, does the lunch combo come with a drink?",
+      "options": [
+        "Excuse me, does the lunch combo come with a drink?",
+        "Tell me right now what comes with the lunch combo.",
+        "Excuse me, do the lunch combo comes with a drink?",
+        "Excuse me, how much does a cold drink cost here?"
+      ],
+      "correctOption": "Excuse me, does the lunch combo come with a drink?",
+      "explanation": "\"Does [item] come with...?\" is the natural way to ask what a combo includes."
+    },
+    {
+      "id": "s40-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The server explains that every combo includes a side dish and a cold drink.",
+      "npcLine": "Yes, it includes your choice of soup or salad plus iced tea. What would you like?",
+      "prompt": "Place your full combo order politely.",
+      "targetSentence": "I'd like the chicken wrap combo with a side salad, please.",
+      "options": [
+        "I am liking the chicken wrap combo with a side salad.",
+        "I'd like the chicken wrap combo with a side salad, please.",
+        "I'd like just the iced tea for now, thank you.",
+        "Bring me the chicken wrap combo and a salad fast."
+      ],
+      "correctOption": "I'd like the chicken wrap combo with a side salad, please.",
+      "explanation": "\"I'd like... with..., please\" gives a complete and courteous lunch order."
+    },
+    {
+      "id": "s40-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your coworker asks if you want to share an extra side dish for the table.",
+      "npcLine": "Should we order a plate of sweet potato fries to share?",
+      "prompt": "Agree warmly and ask the server to add it.",
+      "targetSentence": "Sure! Can we also add a side dish of fries, please?",
+      "options": [
+        "Sure! Can we also add a side dish of fries, please?",
+        "Sure! Can we also adding a side dish of fries, please?",
+        "No thanks, I think my side salad is already enough.",
+        "Yes, bring a plate of sweet potato fries here now."
+      ],
+      "correctOption": "Sure! Can we also add a side dish of fries, please?",
+      "explanation": "\"Can we also add..., please?\" smoothly adds a shared item."
+    },
+    {
+      "id": "s40-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You both finish eating and need to return to the office for a two o'clock meeting.",
+      "npcLine": "Can I get you any dessert, or are you ready for the check?",
+      "prompt": "Politely decline dessert and ask to split the bill.",
+      "targetSentence": "Just the bill, please—could we split the total evenly?",
+      "options": [
+        "Just the bill, please—could we splitting the total evenly?",
+        "No dessert—bring us two separate checks right now.",
+        "Yes, we'd like two desserts and one check, please.",
+        "Just the bill, please—could we split the total evenly?"
+      ],
+      "correctOption": "Just the bill, please—could we split the total evenly?",
+      "explanation": "\"Could we split the total evenly?\" clearly asks to divide the bill in half."
+    },
+    {
+      "id": "s40-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The server brings two separate card receipts to your table.",
+      "npcLine": "Here are both checks—ten dollars each. Thanks for coming in!",
+      "prompt": "Thank the server politely and confirm your payment.",
+      "targetSentence": "Thank you! Here is my card for my half of the bill.",
+      "options": [
+        "Here is my card—charge it quickly because we are late.",
+        "Thank you! Here are my card for my half of the bill.",
+        "Thank you! Here is my card for my half of the bill.",
+        "Thanks! Could we put both checks on one receipt instead?"
+      ],
+      "correctOption": "Thank you! Here is my card for my half of the bill.",
+      "explanation": "Confirming \"my half of the bill\" keeps group payment clear and friendly."
+    },
+    {
+      "id": "s40-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this friendly closing remark aloud to your coworker as you leave.",
+      "targetSentence": "That lunch combo was delicious—let's order here again soon!",
+      "phoneticTip": "Stress \"delicious\" and \"again\" with upbeat energy.",
+      "explanation": "A warm closing comment wraps up a coworker lunch naturally."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s40-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 39,
+      "prompt": "[Review from Stage 39] Complete: \"I'm allergic ___ peanuts, so no sauce please.\"",
+      "targetSentence": "I'm allergic to peanuts, so no sauce please.",
+      "options": [
+        "for",
+        "with",
+        "to",
+        "of"
+      ],
+      "correctOption": "to",
+      "explanation": "Reviews Stage 39 allergy phrase \"allergic to\"."
+    },
+    {
+      "id": "s40-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 8,
+      "prompt": "[Review from Stage 8] Complete: \"My office ___ is 45 Oak Street.\"",
+      "targetSentence": "My office address is 45 Oak Street.",
+      "options": [
+        "receipt",
+        "number",
+        "surname",
+        "address"
+      ],
+      "correctOption": "address",
+      "explanation": "Reviews Stage 8 street address vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

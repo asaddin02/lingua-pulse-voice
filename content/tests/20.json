@@ -1,0 +1,479 @@
+{
+  "testId": 20,
+  "code": "TOEFL-DELIV",
+  "title": "TOEFL-Style Delivery & Academic Clarity Practice",
+  "category": "TOEFL-Style Practice",
+  "scoringScale": "Estimated 0-30 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t20-list-1",
+      "section": "listening",
+      "partLabel": "Signposting & Lecture Flow 1",
+      "prompt": "Why does the professor say, 'Now, hold that thought—we'll come back to glacial melt in a moment'?",
+      "scriptOrPassage": "Professor: As atmospheric carbon climbs, ocean temperatures rise in two distinct ways. First, warm surface water expands physically—thermal expansion. Now, hold that thought—we'll come back to glacial melt in a moment—because before we compare the two contributors, you need to see how thermal expansion alone accounts for roughly a third of recent sea-level rise.",
+      "options": [
+        "To signal that glacial melt is no longer relevant to sea-level rise",
+        "To defer a related subtopic temporarily while keeping focus on thermal expansion",
+        "To correct an earlier statistical error about ocean temperatures",
+        "To ask a student to stop interrupting the lecture"
+      ],
+      "correctOption": "To defer a related subtopic temporarily while keeping focus on thermal expansion",
+      "explanation": "The signpost 'hold that thought—we'll come back to...' temporarily parks glacial melt so the class understands thermal expansion first."
+    },
+    {
+      "id": "t20-list-2",
+      "section": "listening",
+      "partLabel": "Attitude & Tone Inference 2",
+      "prompt": "What is the professor's attitude toward the early twentieth-century 'single-origin' theory of Polynesian navigation?",
+      "scriptOrPassage": "Professor: For decades, armchair historians insisted that ancient Polynesian voyagers must have drifted eastward purely by accident on storm currents—as if double-hulled canoes carrying breadfruit saplings, pigs, and entire families somehow stumbled across tiny Pacific atolls by sheer luck! Once experimental voyages like the Hōkūleʻa sailed from Hawaii to Tahiti using only stars and ocean swells, that accidental-drift claim fell apart completely.",
+      "options": [
+        "Dismissive of the theory as implausible in light of intentional voyaging evidence",
+        "Surprised that the Hōkūleʻa needed modern compasses to reach Tahiti",
+        "Cautiously supportive until more wind-current simulations are completed",
+        "Neutral, treating accidental drift and celestial navigation as equally likely"
+      ],
+      "correctOption": "Dismissive of the theory as implausible in light of intentional voyaging evidence",
+      "explanation": "Sarcastic phrasing ('armchair historians', 'as if... by sheer luck!') and 'fell apart completely' signal clear dismissal."
+    },
+    {
+      "id": "t20-list-3",
+      "section": "listening",
+      "partLabel": "Pragmatic Function 3",
+      "prompt": "What does the student imply when she says, 'Well, I did finish the regression model... mostly'?",
+      "scriptOrPassage": "Advisor: Are you ready to present your econometrics findings at Friday's colloquium? Student: Well, I did finish the regression model... mostly. The national dataset ran cleanly, though two regional columns still throw missing-value errors whenever I add the inflation control.",
+      "options": [
+        "She wants to cancel her colloquium presentation altogether",
+        "She has not started running the econometrics software yet",
+        "She is confident the regional errors will not affect her conclusions",
+        "Her analysis is nearly complete, but unresolved data errors still need fixing before Friday"
+      ],
+      "correctOption": "Her analysis is nearly complete, but unresolved data errors still need fixing before Friday",
+      "explanation": "The hesitant hedge ('Well... mostly') signals partial completion with remaining technical bugs."
+    },
+    {
+      "id": "t20-list-4",
+      "section": "listening",
+      "partLabel": "Prosodic Contrast 4",
+      "prompt": "Why does the lecturer place heavy vocal stress on the word 'BEFORE' in the excerpt?",
+      "scriptOrPassage": "Professor: Students routinely mix up this sequence on the midterm. The catalyst does NOT raise the final energy of the products; it lowers the activation barrier BEFORE the reaction even peaks. Miss that timing, and your entire kinetics graph will be upside down.",
+      "options": [
+        "To suggest that catalysts work only if added the day prior to an experiment",
+        "To emphasize the exact stage where a catalyst acts and prevent a common exam mistake",
+        "To contrast organic enzymes with inorganic industrial metals",
+        "To indicate that the kinetics graph will be removed from the midterm"
+      ],
+      "correctOption": "To emphasize the exact stage where a catalyst acts and prevent a common exam mistake",
+      "explanation": "Stressing 'BEFORE' highlights the timing of activation-energy reduction to guard against a frequent midterm error."
+    },
+    {
+      "id": "t20-list-5",
+      "section": "listening",
+      "partLabel": "Signposting & Lecture Flow 5",
+      "prompt": "What rhetorical transition does the phrase 'Which brings us to the real puzzle' signal?",
+      "scriptOrPassage": "Professor: So we know medieval stained-glass artisans added trace gold chloride to achieve deep ruby reds and cobalt oxide for royal blues. Those chemical recipes were well documented by 1150. Which brings us to the real puzzle: why do twelfth-century windows in Chartres still purify surrounding air slightly when sunlight hits them?",
+      "options": [
+        "A closing summary recapping the chemical formulas of cobalt and gold",
+        "A warning that the upcoming exam will omit glass chemistry",
+        "A pivot from established background knowledge to the central unanswered question of the lecture",
+        "A digression into medieval French cathedral architecture"
+      ],
+      "correctOption": "A pivot from established background knowledge to the central unanswered question of the lecture",
+      "explanation": "The signpost bridges settled background facts to the main analytical puzzle the professor will explore next."
+    },
+    {
+      "id": "t20-list-6",
+      "section": "listening",
+      "partLabel": "Attitude & Tone Inference 6",
+      "prompt": "How does the musicology professor feel about the acoustic renovation of the concert hall?",
+      "scriptOrPassage": "Professor: When the city replaced the hall's plush velvet seats with sleek minimalist wooden benches, the architects won three design awards. Visually, it's stunning. Acoustically? Well, let's just say string quartets now sound like they're rehearsing inside a tiled subway station—every note bounces around for four seconds.",
+      "options": [
+        "Critical of the renovation's acoustics despite acknowledging its visual appeal",
+        "Delighted that the hall won three prestigious architectural awards",
+        "Unsure whether wooden benches affect reverberation time",
+        "Pleased that string quartets now project louder sound to the balcony"
+      ],
+      "correctOption": "Critical of the renovation's acoustics despite acknowledging its visual appeal",
+      "explanation": "Comparing the acoustics to a 'tiled subway station' conveys sharp criticism even after conceding visual beauty."
+    },
+    {
+      "id": "t20-list-7",
+      "section": "listening",
+      "partLabel": "Pragmatic Function 7",
+      "prompt": "Why does the professor pause and ask, 'Wait—does that number sound strangely low to anyone?'",
+      "scriptOrPassage": "Professor: According to the 1998 survey, only twelve percent of municipal bridges in the region were rated structurally deficient. Wait—does that number sound strangely low to anyone? Keep in mind that the 1998 audit excluded every rural county span under twenty meters long.",
+      "options": [
+        "To argue that municipal bridges were safer in 1998 than today",
+        "To invite students who live in rural counties to share personal stories",
+        "To verify whether she misread the number twelve from her lecture slides",
+        "To prompt students to question a misleading statistic before revealing its sampling omission"
+      ],
+      "correctOption": "To prompt students to question a misleading statistic before revealing its sampling omission",
+      "explanation": "The rhetorical check primes critical thinking before she exposes the key exclusion of rural spans under 20 meters."
+    },
+    {
+      "id": "t20-list-8",
+      "section": "listening",
+      "partLabel": "Signposting & Lecture Flow 8",
+      "prompt": "What is the purpose of the professor's phrase 'To put that in perspective'?",
+      "scriptOrPassage": "Professor: A single mature kelp forest off Monterey can grow up to half a meter per day during peak upwelling. To put that in perspective, that's faster than bamboo—an underwater skyscraper assembling itself in a single summer season.",
+      "options": [
+        "To shift the lecture topic from marine kelp to terrestrial bamboo farming",
+        "To make an abstract growth measurement vivid by comparing it to a familiar reference",
+        "To challenge the accuracy of Monterey marine growth measurements",
+        "To summarize the economic cost of harvesting Pacific kelp"
+      ],
+      "correctOption": "To make an abstract growth measurement vivid by comparing it to a familiar reference",
+      "explanation": "'To put that in perspective' introduces a concrete analogy (faster than bamboo) to clarify scale."
+    },
+    {
+      "id": "t20-list-9",
+      "section": "listening",
+      "partLabel": "Attitude & Tone Inference 9",
+      "prompt": "What does the linguistics tutor mean when he says, 'Don't beat yourself up over the /θ/ sound yet'?",
+      "scriptOrPassage": "Student: I keep pronouncing 'thought' like 'taught' whenever I speak fast under time pressure. Tutor: Don't beat yourself up over the /θ/ sound yet. Your thought-group pausing and word stress already make you completely intelligible; we'll clean up that interdental fricative in five minutes once your pacing feels automatic.",
+      "options": [
+        "The student should stop practicing the /θ/ sound permanently because it never matters",
+        "The tutor believes the student's word stress needs urgent correction first",
+        "The student should not feel discouraged because overall intelligibility is strong and the sound is easy to refine later",
+        "The student's pacing is too slow to pass the speaking section"
+      ],
+      "correctOption": "The student should not feel discouraged because overall intelligibility is strong and the sound is easy to refine later",
+      "explanation": "'Don't beat yourself up' reassures the learner while prioritizing pacing and highlighting strong existing intelligibility."
+    },
+    {
+      "id": "t20-list-10",
+      "section": "listening",
+      "partLabel": "Pragmatic Function 10",
+      "prompt": "Why does the lecturer say, 'That's the textbook version—now here's what actually happens in the field'?",
+      "scriptOrPassage": "Professor: In introductory geology, we draw neat parallel rock strata stacked like a layer cake, oldest at the bottom, youngest on top. That's the textbook version—now here's what actually happens in the field: tectonic thrust faults can shove billion-year-old granite right on top of younger sedimentary shale, inverting the entire sequence.",
+      "options": [
+        "To complain that the assigned geology textbook contains printing mistakes",
+        "To inform students that thrust faults will not appear on the lab quiz",
+        "To argue that sedimentary shale is older than granite",
+        "To contrast an idealized rule with a real-world geological exception"
+      ],
+      "correctOption": "To contrast an idealized rule with a real-world geological exception",
+      "explanation": "The transition sets up a contrast between the simplified 'layer cake' rule and real tectonic inversions."
+    },
+    {
+      "id": "t20-list-11",
+      "section": "listening",
+      "partLabel": "Signposting & Lecture Flow 11",
+      "prompt": "What does the phrase 'Crucially, though' prepare the listener to hear?",
+      "scriptOrPassage": "Professor: Early electric telegraphs cut transatlantic message times from ten days by steamship down to mere minutes. Crucially, though, early cables could carry only a few words per minute, so newspapers invented terse 'telegraphese' prose—a stripped-down style that permanently reshaped modern journalism.",
+      "options": [
+        "An important qualifying constraint that led to an unexpected historical consequence",
+        "A refutation claiming telegraphs were slower than steamships",
+        "A humorous anecdote unrelated to journalism",
+        "A chronological list of nineteenth-century steamship companies"
+      ],
+      "correctOption": "An important qualifying constraint that led to an unexpected historical consequence",
+      "explanation": "'Crucially, though' flags a pivotal limitation (low bandwidth) that caused the stylistic shift to terse journalism."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t20-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 1",
+      "prompt": "Which spoken transition most clearly introduces the second reason in a 45-second TOEFL Independent response?",
+      "options": [
+        "To conclude my second point before starting, small groups help.",
+        "Beyond saving time, studying in small groups also sharpens how clearly you explain concepts.",
+        "And another thing is also moreover that small groups are good too.",
+        "Secondarily in the aforementioned paragraph, small groups do explanation."
+      ],
+      "correctOption": "Beyond saving time, studying in small groups also sharpens how clearly you explain concepts.",
+      "explanation": "'Beyond [Point 1], ... also [Point 2]' links ideas smoothly and sounds natural in spoken English."
+    },
+    {
+      "id": "t20-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 2",
+      "prompt": "Which sentence uses clean spoken thought-group phrasing without awkward filler?",
+      "options": [
+        "In accordance with the spoken audio transcript, bees are very much thriving.",
+        "The professor of the lecture stated a statement regarding urban bees thriving in corridors.",
+        "According to the professor, urban bees thrive when cities plant native wildflowers along transit corridors.",
+        "Like, basically the professor was kind of saying that, uh, bees do good if flowers are there."
+      ],
+      "correctOption": "According to the professor, urban bees thrive when cities plant native wildflowers along transit corridors.",
+      "explanation": "It attributes the source crisply, uses active verbs, and avoids verbal fillers or stiff writtenese."
+    },
+    {
+      "id": "t20-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 3",
+      "prompt": "In a Task 2 Campus response, which reporting verb best captures a student who disagrees strongly with a proposed policy?",
+      "options": [
+        "agrees upon",
+        "congratulates",
+        "objects to",
+        "memorizes"
+      ],
+      "correctOption": "objects to",
+      "explanation": "'Objects to' accurately and concisely signals opposition to a campus proposal."
+    },
+    {
+      "id": "t20-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 4",
+      "prompt": "Where should the primary contrastive stress fall to clarify the meaning? \"The lab isn't due on Tuesday—it's due on ___.\"",
+      "options": [
+        "THURSDAY (stressing the corrected day)",
+        "DUE (repeating stress on the unchanged adjective)",
+        "ON (stressing the preposition)",
+        "IT'S (stressing the contraction)"
+      ],
+      "correctOption": "THURSDAY (stressing the corrected day)",
+      "explanation": "English contrastive stress highlights the new/corrected information ('THURSDAY') to signal the contrast with 'Tuesday'."
+    },
+    {
+      "id": "t20-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 5",
+      "prompt": "Choose the most concise oral paraphrase of: \"The lecturer gives an illustration involving two species of arctic foxes to clarify the concept.\"",
+      "options": [
+        "There is an illustration given by the lecturer regarding foxes of the arctic.",
+        "Two species of arctic foxes are being illustrated by the professor for clarification.",
+        "The lecturer is doing an example about the concept of arctic foxes.",
+        "The professor illustrates this with two arctic fox species."
+      ],
+      "correctOption": "The professor illustrates this with two arctic fox species.",
+      "explanation": "Active voice and tight phrasing save crucial seconds in a 60-second integrated speaking task."
+    },
+    {
+      "id": "t20-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 6",
+      "prompt": "Which spoken discourse marker best signals a self-correction without breaking fluency?",
+      "options": [
+        "The study tracked fifty, which I am deleting from my answer, fifteen clinics.",
+        "The study tracked fifty—sorry, fifteen—rural clinics over three years.",
+        "The study tracked fifty. Error! Stop! Now I restart: fifteen rural clinics.",
+        "The study tracked fifty or whatever number it was in rural clinics."
+      ],
+      "correctOption": "The study tracked fifty—sorry, fifteen—rural clinics over three years.",
+      "explanation": "A brief, natural repair ('—sorry, fifteen—') preserves rhythmic flow and intelligibility."
+    },
+    {
+      "id": "t20-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 7",
+      "prompt": "Select the sentence that clearly separates a reading definition from a lecture example in Task 3:",
+      "options": [
+        "While the reading defines priming as subconscious cueing, the professor illustrates it through a café music experiment.",
+        "Priming is a café music experiment that the reading talked about.",
+        "First the reading said priming, then music happened in a café.",
+        "The reading is priming and the professor also has a café music experiment."
+      ],
+      "correctOption": "While the reading defines priming as subconscious cueing, the professor illustrates it through a café music experiment.",
+      "explanation": "This sentence cleanly contrasts the general concept (reading) with the specific example (listening)."
+    },
+    {
+      "id": "t20-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 8",
+      "prompt": "Which word pair demonstrates a noun-to-verb stress shift that speakers must articulate clearly in academic English?",
+      "options": [
+        "TA-ble (noun) vs. TA-ble (verb)",
+        "WA-ter (noun) vs. WA-ter (verb)",
+        "CON-tract (noun) vs. con-TRACT (verb)",
+        "PA-per (noun) vs. PA-per (verb)"
+      ],
+      "correctOption": "CON-tract (noun) vs. con-TRACT (verb)",
+      "explanation": "Many two-syllable Latinate pairs stress the first syllable as a noun (CON-tract) and the second as a verb (con-TRACT)."
+    },
+    {
+      "id": "t20-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 9",
+      "prompt": "Choose the strongest closing sentence for a 60-second Task 4 lecture summary:",
+      "options": [
+        "Thank you very much for listening to my TOEFL speaking response now.",
+        "And there are probably many other beetle facts that the professor didn't mention.",
+        "So yeah, that's basically all I wrote down on my scratch paper today.",
+        "Together, these two thermal adaptations let desert beetles harvest moisture and avoid overheating."
+      ],
+      "correctOption": "Together, these two thermal adaptations let desert beetles harvest moisture and avoid overheating.",
+      "explanation": "A crisp one-sentence synthesis reinforces coherence without wasting time on meta-commentary."
+    },
+    {
+      "id": "t20-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 10",
+      "prompt": "Which intonation pattern makes a three-item academic list easiest for a listener to parse?",
+      "options": [
+        "Identical flat monotone pitch across all three items with no pause",
+        "Slight rising pitch on items one and two, followed by a clear falling pitch on the final item",
+        "Whispering the first two items and shouting the final item",
+        "Sharp falling pitch on item one and rising question pitch on the final item"
+      ],
+      "correctOption": "Slight rising pitch on items one and two, followed by a clear falling pitch on the final item",
+      "explanation": "Standard English list intonation uses non-final rises to signal continuation and a final fall to signal completion."
+    },
+    {
+      "id": "t20-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Spoken Clarity & Delivery 11",
+      "prompt": "Select the clearest way to attribute a cause-and-effect link during a lecture recap:",
+      "options": [
+        "Coastal marshes trap sediment, unless they buffer nearby towns from storm surges.",
+        "Despite coastal marshes trapping sediment, they buffer nearby towns from storm surges.",
+        "Because coastal marshes trap sediment, they buffer nearby towns from storm surges.",
+        "Coastal marshes trap sediment; however, they buffer nearby towns from storm surges."
+      ],
+      "correctOption": "Because coastal marshes trap sediment, they buffer nearby towns from storm surges.",
+      "explanation": "'Because' accurately signals the causal relationship rather than contrast ('however', 'despite') or condition ('unless')."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t20-spk-1",
+      "partLabel": "Delivery Drill #1: Thought-Group Chunking (Opinion)",
+      "prompt": "Should university lectures be recorded and posted online automatically, or does posting recordings reduce live classroom attendance? Give a 45-second opinion focusing on clean pauses between thought groups.",
+      "bulletPoints": [
+        "Pause briefly (0.3–0.5s) after introductory phrases",
+        "Avoid filler words ('um', 'like', 'you know')",
+        "Use a clear falling pitch at the end of each complete sentence"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t20-spk-2",
+      "partLabel": "Delivery Drill #2: Contrastive Stress (Campus Policy)",
+      "prompt": "A campus dining hall is switching from unlimited buffet trays to single-plate servings to cut food waste, though students worry lines will move slower. Summarize both sides in 45 seconds using clear contrastive stress on key words.",
+      "bulletPoints": [
+        "Stress contrasting pairs (e.g., UNLIMITED vs. SINGLE-plate; LESS waste vs. SLOWER lines)",
+        "Keep a steady 135–150 wpm speaking rate",
+        "End with a balanced one-sentence takeaway"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t20-spk-3",
+      "partLabel": "Delivery Drill #3: Lecture Signposting (Two-Point Summary)",
+      "prompt": "Summarize two ways public libraries support university students beyond lending books—for example, quiet acoustic zones and research librarian consultations. Deliver a structured 60-second summary with explicit signposts.",
+      "bulletPoints": [
+        "Open with a clear overview sentence ('Libraries support students in two key ways...')",
+        "Use crisp transitions ('First...', 'Equally important...')",
+        "Maintain steady volume through the final words of each clause"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t20-spk-4",
+      "partLabel": "Delivery Drill #4: Academic Definition + Example Pacing",
+      "prompt": "Explain the concept of 'urban heat islands'—why dense concrete cities stay warmer at night than nearby forests—and give one practical cooling solution. Pace your explanation evenly across 60 seconds.",
+      "bulletPoints": [
+        "Spend 15 seconds defining the phenomenon clearly",
+        "Spend 30 seconds explaining the cause and one cooling example",
+        "Spend 15 seconds summarizing the impact without trailing off"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t20-spk-5",
+      "partLabel": "Delivery Drill #5: Reporting Attitude & Nuance",
+      "prompt": "Imagine a classmate argues that printed textbooks are obsolete, while your professor notes that students retain dense arguments better on paper. Report both perspectives in 45 seconds using varied reporting verbs and vocal tone.",
+      "bulletPoints": [
+        "Use accurate reporting verbs ('contends', 'points out', 'cautions')",
+        "Shift pitch slightly when pivoting from the classmate to the professor",
+        "Avoid rushing through multi-syllable academic words"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t20-spk-6",
+      "partLabel": "Delivery Drill #6: Word-Stress Precision (STEM Terms)",
+      "prompt": "Explain why renewable grids need utility-scale battery storage alongside solar and wind farms. Deliver a 60-second academic explanation with clear primary stress on multi-syllable terms (e.g., in-ter-MIT-tent, in-fra-STRUC-ture, e-LEC-tri-cal).",
+      "bulletPoints": [
+        "Articulate syllable stress cleanly on technical vocabulary",
+        "Connect cause and effect with explicit markers ('Because solar output drops at dusk...')",
+        "Keep breathing calm and audible pauses natural"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t20-spk-7",
+      "partLabel": "Delivery Drill #7: Concession & Rebuttal Intonation",
+      "prompt": "Do you think smartphones should be banned during high school classes? Answer in 45 seconds by first conceding one counterargument and then pivoting cleanly to your main position.",
+      "bulletPoints": [
+        "Use a slight rising/continuing tone on the concession ('While smartphones can help in emergencies...')",
+        "Drop into a firm, confident tone on the rebuttal ('...constant notifications fracture attention.')",
+        "Support your claim with one concrete classroom example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t20-spk-8",
+      "partLabel": "Delivery Drill #8: Crisp Sequence Markers (Process Summary)",
+      "prompt": "Describe the three main stages of peer review in academic publishing—submission and desk check, blind referee evaluation, and author revision—in a smooth 60-second oral summary.",
+      "bulletPoints": [
+        "Signal all three stages clearly ('Initially...', 'Next...', 'Finally...')",
+        "Use standard list intonation without flattening into a monotone",
+        "Finish cleanly before the 60-second timer expires"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t20-spk-9",
+      "partLabel": "Delivery Drill #9: Consonant Cluster & Final-Sound Clarity",
+      "prompt": "Explain why learning a second language benefits cognitive flexibility and cross-cultural teamwork. Speak for 45 seconds while articulating final consonants and plurals clearly (e.g., 'skills', 'contexts', 'shifts', 'projects').",
+      "bulletPoints": [
+        "Release final -s, -ed, and -ts endings clearly",
+        "Link words smoothly across phrases without dropping endings",
+        "Give one specific workplace or university example"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    },
+    {
+      "id": "t20-spk-10",
+      "partLabel": "Delivery Drill #10: Rapid Synthesis Under Time Pressure",
+      "prompt": "Summarize two reasons remote internships can expand career access for rural university students, plus one challenge interns must manage (such as building mentorship online). Deliver a tightly paced 60-second overview.",
+      "bulletPoints": [
+        "Cover both benefits in the first 35 seconds",
+        "Pivot cleanly with 'However, remote interns still face...'",
+        "Close with a practical mitigation strategy in the final 10 seconds"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t20-spk-11",
+      "partLabel": "Delivery Drill #11: Comparative Framing (Two Policies)",
+      "prompt": "Compare two ways universities can reduce campus energy use: upgrading older dormitory insulation versus installing rooftop solar panels. Present a clear 60-second comparison highlighting cost and speed of impact.",
+      "bulletPoints": [
+        "Use explicit comparative markers ('Whereas insulation...', 'By contrast, rooftop solar...')",
+        "Keep sentence length moderate (12–18 words) to avoid losing breath",
+        "Conclude with which measure should come first and why"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t20-spk-12",
+      "partLabel": "Delivery Drill #12: Confident Opening & Clean Landing",
+      "prompt": "Some people prefer taking one long vacation each year, while others prefer several shorter long-weekend breaks. State your preference and justify it in 45 seconds, focusing on an energetic opening sentence and a decisive final sentence.",
+      "bulletPoints": [
+        "Start immediately with your stance (no throat-clearing)",
+        "Develop two clear reasons with vivid everyday details",
+        "Land on a strong falling-pitch closing sentence right around 42–45 seconds"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 45
+    }
+  ],
+  "writingPrompts": []
+}

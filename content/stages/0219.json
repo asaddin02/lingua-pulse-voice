@@ -1,0 +1,318 @@
+{
+  "stageId": 219,
+  "stageNumber": 219,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Sustainability & Green Habits",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Passive voice in present continuous",
+  "vocabTheme": "Renewable, waste, carbon, transit",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Passive voice in present continuous",
+    "grammarSummary": "Use \"am/is/are being + past participle\" to highlight environmental upgrades and green initiatives currently underway when the action matters more than who performs it.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Solar panels are being installed on neighborhood rooftops to expand renewable power.",
+      "If more commuters chose electric transit, urban carbon emissions would drop steadily.",
+      "Could you tell me where plastic waste is being sorted in this district?"
+    ],
+    "indonesianNote": "Bentuk pasif present continuous (\"is/are being + Verb 3\") berarti \"sedang di-...\", misalnya \"are being installed\" (sedang dipasang) atau \"is being reduced\" (sedang dikurangi). Bentuk ini lazim dipakai saat membahas proyek lingkungan yang sedang berjalan.",
+    "vocab": [
+      {
+        "word": "renewable",
+        "pos": "adjective",
+        "ipa": "/rɪˈnjuːəbəl/",
+        "meaningEn": "Coming from natural sources that replenish quickly like sun or wind",
+        "glossId": "terbarukan",
+        "example": "Several local schools now run partly on renewable solar energy."
+      },
+      {
+        "word": "waste",
+        "pos": "noun",
+        "ipa": "/weɪst/",
+        "meaningEn": "Unwanted materials or trash thrown away after use",
+        "glossId": "limbah",
+        "example": "Refillable bottles cut single-use plastic waste dramatically."
+      },
+      {
+        "word": "carbon",
+        "pos": "noun",
+        "ipa": "/ˈkɑːrbən/",
+        "meaningEn": "Short for carbon dioxide emissions linked to climate warming",
+        "glossId": "emisi karbon",
+        "example": "Taking the commuter rail lowers your weekly carbon footprint."
+      },
+      {
+        "word": "transit",
+        "pos": "noun",
+        "ipa": "/ˈtrænzɪt/",
+        "meaningEn": "Public buses, trains, and trams serving a city",
+        "glossId": "transportasi umum",
+        "example": "Reliable public transit encourages residents to leave cars at home."
+      },
+      {
+        "word": "compost",
+        "pos": "verb",
+        "ipa": "/ˈkɑːmpoʊst/",
+        "meaningEn": "To turn kitchen scraps into nutrient-rich soil naturally",
+        "glossId": "mengomposkan",
+        "example": "Many apartment gardens now compost coffee grounds and vegetable peels."
+      },
+      {
+        "word": "retrofit",
+        "pos": "verb",
+        "ipa": "/ˈrɛtroʊfɪt/",
+        "meaningEn": "To upgrade older buildings or vehicles with cleaner technology",
+        "glossId": "memodifikasi ramah lingkungan",
+        "example": "City crews are retrofitting older streetlamps with low-energy bulbs."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s219-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to form a present continuous passive sentence with a conditional.",
+      "targetSentence": "Old buses are being replaced so carbon levels would fall.",
+      "wordTiles": [
+        "old",
+        "buses",
+        "are",
+        "being",
+        "replaced",
+        "so",
+        "carbon",
+        "levels",
+        "would",
+        "fall",
+        "is",
+        "replacing"
+      ],
+      "hint": "Use \"are being + past participle\" for plural \"old buses\".",
+      "explanation": "\"Are being replaced\" shows an ongoing fleet upgrade in passive voice."
+    },
+    {
+      "id": "s219-ex02",
+      "type": "word_bank",
+      "prompt": "Build an indirect question about an ongoing recycling program.",
+      "targetSentence": "Could you tell me if food waste is being composted here?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "if",
+        "food",
+        "waste",
+        "is",
+        "being",
+        "composted",
+        "here",
+        "are",
+        "composting"
+      ],
+      "hint": "Uncountable \"food waste\" takes singular \"is being composted\".",
+      "explanation": "Combines an indirect question with singular present continuous passive."
+    },
+    {
+      "id": "s219-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to connect transit habits with cleaner air.",
+      "targetSentence": "If residents used public transit more, street traffic would shrink.",
+      "wordTiles": [
+        "if",
+        "residents",
+        "used",
+        "public",
+        "transit",
+        "more",
+        "street",
+        "traffic",
+        "would",
+        "shrink",
+        "use",
+        "shrunk"
+      ],
+      "hint": "Use second conditional \"if + past simple, would + base verb\".",
+      "explanation": "Second conditionals express realistic environmental benefits of habit shifts."
+    },
+    {
+      "id": "s219-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sustainability update: \"New bike lanes ___ built along the river so commuters would ride safely.\"",
+      "targetSentence": "New bike lanes are being built along the river so commuters would ride safely.",
+      "options": [
+        "are been",
+        "were being to",
+        "are being",
+        "is being"
+      ],
+      "correctOption": "are being",
+      "explanation": "Plural \"new bike lanes\" takes \"are being + past participle\"."
+    },
+    {
+      "id": "s219-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right passive verb: \"Renewable solar power is being ___ across five municipal libraries this month.\"",
+      "targetSentence": "Renewable solar power is being expanded across five municipal libraries this month.",
+      "options": [
+        "expanding",
+        "expand",
+        "expands",
+        "expanded"
+      ],
+      "correctOption": "expanded",
+      "explanation": "Passive voice always ends with the past participle (\"expanded\")."
+    },
+    {
+      "id": "s219-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the present continuous passive error.",
+      "flawedSentence": "If you look downtown, older offices are been retrofitted with smart meters.",
+      "targetSentence": "If you look downtown, older offices are being retrofitted with smart meters.",
+      "options": [
+        "If you look downtown, older offices are being retrofitted with smart meters.",
+        "If you look downtown, older offices are been retrofitted with smart meters.",
+        "If you look downtown, older offices is being retrofitted with smart meters.",
+        "If you look downtown, older offices are being retrofit with smart meters."
+      ],
+      "correctOption": "If you look downtown, older offices are being retrofitted with smart meters.",
+      "explanation": "Present continuous passive uses \"being\", never \"been\"."
+    },
+    {
+      "id": "s219-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the city council announcement.",
+      "targetSentence": "Plastic packaging is being phased out if reusable bins are available.",
+      "hint": "Listen for \"phased out\" and \"reusable bins\".",
+      "explanation": "Uses present continuous passive \"is being phased out\" for an active policy shift."
+    },
+    {
+      "id": "s219-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this green-habit reflection aloud clearly.",
+      "targetSentence": "I used to buy bottled water daily, yet refill stations are being added everywhere.",
+      "phoneticTip": "Stress \"used to\", \"refill stations\", and \"everywhere\".",
+      "explanation": "Contrasts an old habit with ongoing infrastructure improvements."
+    },
+    {
+      "id": "s219-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Energi terbarukan sedang dipasang agar emisi karbon kota menurun.",
+      "prompt": "Translate into English: \"Energi terbarukan sedang dipasang agar emisi karbon kota menurun.\"",
+      "targetSentence": "Renewable energy is being installed so city carbon emissions would decline.",
+      "options": [
+        "Public transit is being closed to save electricity downtown.",
+        "Renewable energy is being installed so city carbon emissions would decline.",
+        "Renewable energy was removed while city waste increased.",
+        "Plastic waste is being burned inside every neighborhood park."
+      ],
+      "correctOption": "Renewable energy is being installed so city carbon emissions would decline.",
+      "explanation": "\"Sedang dipasang\" translates accurately to \"is being installed\"."
+    },
+    {
+      "id": "s219-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"More electric buses are being added to the evening transit routes.\"",
+      "targetSentence": "Lebih banyak bus listrik sedang ditambahkan ke rute transportasi umum malam hari.",
+      "options": [
+        "Warga diminta membayar biaya tambahan untuk mengomposkan limbah.",
+        "Panel surya tidak lagi digunakan pada gedung pemerintahan kota.",
+        "Semua bus listrik dihentikan operasinya pada rute malam hari.",
+        "Lebih banyak bus listrik sedang ditambahkan ke rute transportasi umum malam hari."
+      ],
+      "correctOption": "Lebih banyak bus listrik sedang ditambahkan ke rute transportasi umum malam hari.",
+      "explanation": "\"Are being added\" secara alami diterjemahkan menjadi \"sedang ditambahkan\"."
+    },
+    {
+      "id": "s219-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each sustainability term with its Indonesian meaning.",
+      "targetSentence": "Matched four sustainability vocabulary terms.",
+      "pairs": [
+        {
+          "left": "renewable",
+          "right": "terbarukan"
+        },
+        {
+          "left": "waste",
+          "right": "limbah"
+        },
+        {
+          "left": "transit",
+          "right": "transportasi umum"
+        },
+        {
+          "left": "compost",
+          "right": "mengomposkan"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing green initiatives and eco-friendly habits."
+    },
+    {
+      "id": "s219-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this neighborhood discussion about local green upgrades.",
+      "targetSentence": "Budi: Why is the community center roof closed off this week? Clara: Solar panels are being installed to cut the building's carbon footprint. Budi: That is great—if more centers did that, energy bills would drop.",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "That is great—if more centers did that, energy bills would drop."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Why is the community center roof closed off this week?"
+        },
+        {
+          "speaker": "Clara",
+          "text": "Solar panels are being installed to cut the building's carbon footprint."
+        }
+      ],
+      "correctOrder": [
+        "Budi: Why is the community center roof closed off this week?",
+        "Clara: Solar panels are being installed to cut the building's carbon footprint.",
+        "Budi: That is great—if more centers did that, energy bills would drop."
+      ],
+      "explanation": "Question -> present continuous passive update -> supportive conditional reply."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s219-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 211,
+      "prompt": "[Review from Stage 211] Complete the green discount rule: \"You get ten percent off ___ you bring a reusable mug.\"",
+      "targetSentence": "You get ten percent off as long as you bring a reusable mug.",
+      "options": [
+        "however",
+        "despite",
+        "as long as",
+        "unless"
+      ],
+      "correctOption": "as long as",
+      "explanation": "Reviews Stage 211 conditional requirement with \"as long as\"."
+    },
+    {
+      "id": "s219-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 140,
+      "prompt": "[Review from Stage 140] Complete the errand update: \"I ___ dropped off the old batteries at the recycling counter.\"",
+      "targetSentence": "I already dropped off the old batteries at the recycling counter.",
+      "options": [
+        "unless",
+        "already",
+        "since",
+        "yet"
+      ],
+      "correctOption": "already",
+      "explanation": "Reviews Stage 140 completed errands phrasing with \"already\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,305 @@
+{
+  "stageId": 57,
+  "stageNumber": 57,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Everyday Clothing & Footwear",
+  "focusTag": "present_continuous",
+  "grammarFocus": "Present continuous (I am wearing...)",
+  "vocabTheme": "Jeans, sneakers, hoodie, jacket",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Present continuous (I am wearing...)",
+    "grammarSummary": "To describe what someone has on right now, use \"am / is / are + wearing\" (never simple \"I wear\" for right now).",
+    "grammarFormula": "Subject + am / is / are + (not) + verb-ing (right now)",
+    "grammarExamples": [
+      "I am wearing dark jeans and white sneakers today.",
+      "She is wearing a warm gray hoodie at the cafe.",
+      "They are wearing rain jackets for the walk."
+    ],
+    "indonesianNote": "Untuk menjelaskan pakaian yang sedang dipakai saat ini, bahasa Inggris memakai bentuk sedang berlangsung (\"I am wearing...\" / \"She is wearing...\"), bukan \"I wear\".",
+    "vocab": [
+      {
+        "word": "jeans",
+        "pos": "noun",
+        "ipa": "/dʒiːnz/",
+        "meaningEn": "Strong casual pants made from blue denim",
+        "glossId": "celana jins",
+        "example": "He is wearing blue jeans and a cotton shirt."
+      },
+      {
+        "word": "sneakers",
+        "pos": "noun",
+        "ipa": "/ˈsniːkərz/",
+        "meaningEn": "Soft rubber-soled shoes for walking or sports",
+        "glossId": "sepatu kets",
+        "example": "I am wearing clean sneakers for the city tour."
+      },
+      {
+        "word": "hoodie",
+        "pos": "noun",
+        "ipa": "/ˈhʊdi/",
+        "meaningEn": "A warm sweatshirt with a head covering",
+        "glossId": "jaket bertudung",
+        "example": "She is wearing a cozy green hoodie today."
+      },
+      {
+        "word": "jacket",
+        "pos": "noun",
+        "ipa": "/ˈdʒækɪt/",
+        "meaningEn": "A short outer coat worn over a shirt",
+        "glossId": "jaket",
+        "example": "Put on a light jacket before going outside."
+      },
+      {
+        "word": "shirt",
+        "pos": "noun",
+        "ipa": "/ʃɜːrt/",
+        "meaningEn": "A light top with sleeves and buttons",
+        "glossId": "kemeja",
+        "example": "David is wearing a neat white shirt at work."
+      },
+      {
+        "word": "boots",
+        "pos": "noun",
+        "ipa": "/buːts/",
+        "meaningEn": "Sturdy shoes that cover the ankles",
+        "glossId": "sepatu bot",
+        "example": "We are wearing waterproof boots on the muddy trail."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s57-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe what you have on today.",
+      "targetSentence": "I am wearing blue jeans today.",
+      "wordTiles": [
+        "i",
+        "am",
+        "wearing",
+        "blue",
+        "jeans",
+        "today",
+        "is",
+        "wear"
+      ],
+      "hint": "Pair \"I am\" with \"wearing\".",
+      "explanation": "Use \"am wearing\" to describe your outfit right now."
+    },
+    {
+      "id": "s57-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing a friend's hoodie.",
+      "targetSentence": "She is wearing a gray hoodie.",
+      "wordTiles": [
+        "she",
+        "is",
+        "wearing",
+        "a",
+        "gray",
+        "hoodie",
+        "are",
+        "wears"
+      ],
+      "hint": "Use \"is wearing\" with \"She\".",
+      "explanation": "Singular \"She\" takes \"is wearing\"."
+    },
+    {
+      "id": "s57-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to describe comfortable shoes.",
+      "targetSentence": "They are wearing white sneakers now.",
+      "wordTiles": [
+        "they",
+        "are",
+        "wearing",
+        "white",
+        "sneakers",
+        "now",
+        "is",
+        "am"
+      ],
+      "hint": "Plural \"They\" pairs with \"are wearing\".",
+      "explanation": "Use \"are wearing\" for plural subjects."
+    },
+    {
+      "id": "s57-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"He ___ wearing a warm black jacket.\"",
+      "targetSentence": "He is wearing a warm black jacket.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctOption": "is",
+      "explanation": "Use \"is\" before \"wearing\" for \"He\"."
+    },
+    {
+      "id": "s57-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I am ___ brown boots because it is wet.\"",
+      "targetSentence": "I am wearing brown boots because it is wet.",
+      "options": [
+        "wear",
+        "wore",
+        "wearing",
+        "wears"
+      ],
+      "correctOption": "wearing",
+      "explanation": "After \"am\", use the -ing form \"wearing\"."
+    },
+    {
+      "id": "s57-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the present continuous verb.",
+      "flawedSentence": "We is wearing clean shirts for the photo.",
+      "targetSentence": "We are wearing clean shirts for the photo.",
+      "options": [
+        "We am wearing clean shirts for the photo.",
+        "We wearing clean shirts for the photo.",
+        "We are wear clean shirts for the photo.",
+        "We are wearing clean shirts for the photo."
+      ],
+      "correctOption": "We are wearing clean shirts for the photo.",
+      "explanation": "Plural \"We\" requires \"are wearing\"."
+    },
+    {
+      "id": "s57-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact outfit description.",
+      "targetSentence": "My cousin is wearing a green jacket and dark jeans.",
+      "hint": "Listen for \"green jacket\" and \"dark jeans\".",
+      "explanation": "Helps identify friends easily in a crowded place."
+    },
+    {
+      "id": "s57-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud to help a friend spot you.",
+      "targetSentence": "I'm wearing a red hoodie and white sneakers by the gate.",
+      "phoneticTip": "Contract \"I'm\" smoothly and stress \"red hoodie\" and \"white sneakers\".",
+      "explanation": "Natural way to describe your clothes when meeting someone."
+    },
+    {
+      "id": "s57-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dia sedang memakai kemeja biru hari ini.",
+      "prompt": "Translate into English: \"Dia sedang memakai kemeja biru hari ini.\"",
+      "targetSentence": "He is wearing a blue shirt today.",
+      "options": [
+        "He is wearing a blue shirt today.",
+        "They are wearing warm hoodies now.",
+        "He is buying brown boots tomorrow.",
+        "She is wearing black jeans tonight."
+      ],
+      "correctOption": "He is wearing a blue shirt today.",
+      "explanation": "\"Sedang memakai kemeja biru\" = \"is wearing a blue shirt\"."
+    },
+    {
+      "id": "s57-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I am wearing comfortable sneakers for our walk.\"",
+      "targetSentence": "Saya sedang memakai sepatu kets yang nyaman untuk jalan-jalan.",
+      "options": [
+        "Kami membeli celana jins baru di toko.",
+        "Saya sedang memakai sepatu kets yang nyaman untuk jalan-jalan.",
+        "Dia memakai sepatu bot cokelat saat hujan.",
+        "Saya sedang mencuci jaket tebal di rumah."
+      ],
+      "correctOption": "Saya sedang memakai sepatu kets yang nyaman untuk jalan-jalan.",
+      "explanation": "\"Comfortable sneakers\" = \"sepatu kets yang nyaman\"."
+    },
+    {
+      "id": "s57-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each clothing item with its Indonesian meaning.",
+      "targetSentence": "Matched four everyday clothing and footwear words.",
+      "pairs": [
+        {
+          "left": "jeans",
+          "right": "celana jins"
+        },
+        {
+          "left": "sneakers",
+          "right": "sepatu kets"
+        },
+        {
+          "left": "hoodie",
+          "right": "jaket bertudung"
+        },
+        {
+          "left": "boots",
+          "right": "sepatu bot"
+        }
+      ],
+      "explanation": "Essential A1+ clothing and shoe vocabulary."
+    },
+    {
+      "id": "s57-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this meetup phone call in natural order.",
+      "targetSentence": "Rina: I am at the station exit, what are you wearing? Eko: I'm wearing a yellow jacket and dark jeans. Rina: Oh, I see you right beside the coffee stand!",
+      "dialogueLines": [
+        {
+          "speaker": "Eko",
+          "text": "I'm wearing a yellow jacket and dark jeans."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Oh, I see you right beside the coffee stand!"
+        },
+        {
+          "speaker": "Rina",
+          "text": "I am at the station exit, what are you wearing?"
+        }
+      ],
+      "correctOrder": [
+        "Rina: I am at the station exit, what are you wearing?",
+        "Eko: I'm wearing a yellow jacket and dark jeans.",
+        "Rina: Oh, I see you right beside the coffee stand!"
+      ],
+      "explanation": "Ask what they are wearing -> describe outfit -> spot them."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s57-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 56,
+      "prompt": "[Review from Stage 56] Complete: \"We wear thick coats ___ winter.\"",
+      "targetSentence": "We wear thick coats in winter.",
+      "options": [
+        "to",
+        "at",
+        "on",
+        "in"
+      ],
+      "correctOption": "in",
+      "explanation": "Reviews Stage 56 preposition \"in\" before seasons."
+    },
+    {
+      "id": "s57-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 13,
+      "prompt": "[Review from Stage 13] Complete: \"She is ___ umbrella seller at the market.\"",
+      "targetSentence": "She is an umbrella seller at the market.",
+      "options": [
+        "an",
+        "any",
+        "the",
+        "a"
+      ],
+      "correctOption": "an",
+      "explanation": "Reviews indefinite article \"an\" before a vowel sound."
+    }
+  ],
+  "contentStatus": "authored"
+}

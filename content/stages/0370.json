@@ -1,0 +1,192 @@
+{
+  "stageId": 370,
+  "stageNumber": 370,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Communicating Layoffs or Restructuring",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Dignified, unambiguous, compassionate framing",
+  "vocabTheme": "Transition, support, clarity, respect",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Dignified, unambiguous, compassionate framing",
+    "grammarSummary": "Deliver restructuring news with dignity, clarity, and zero euphemism using C1 structures: mandative subjunctive (imperative that...), negative inversion (Not only / Seldom), and honest counterfactuals (Had alternative cost cuts sufficed...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Had non-headcount reductions been sufficient to protect the company, we would not be making this painful change today.",
+      "It is imperative that every departing colleague receive transparent severance details and dedicated placement support.",
+      "Not only are we extending healthcare coverage for six months, but leadership is opening its network for warm introductions."
+    ],
+    "indonesianNote": "Saat menyampaikan restrukturisasi atau pengurangan karyawan, hindari bahasa korporat yang berbelit. Sampaikan keputusan secara jelas sejak awal, tunjukkan penghormatan yang tulus, dan gunakan struktur C1 seperti \"It is imperative that every impacted employee receive...\" untuk menegaskan dukungan konkret.",
+    "vocab": [
+      {
+        "word": "restructuring",
+        "pos": "noun",
+        "ipa": "/riːˈstrʌktʃərɪŋ/",
+        "meaningEn": "Reorganization of teams and roles to restore long-term financial viability",
+        "glossId": "penataan ulang organisasi",
+        "example": "Today's restructuring consolidates overlapping regional operations into one team."
+      },
+      {
+        "word": "severance",
+        "pos": "noun",
+        "ipa": "/ˈsɛvərəns/",
+        "meaningEn": "Financial compensation package paid to employees whose roles are eliminated",
+        "glossId": "paket pesangon resmi",
+        "example": "Every affected team member receives four months of base severance."
+      },
+      {
+        "word": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "meaningEn": "Guided period helping departing staff move smoothly into new roles",
+        "glossId": "masa peralihan karier",
+        "example": "Our HR partners will dedicate full support to every colleague's transition."
+      },
+      {
+        "word": "outplacement",
+        "pos": "noun",
+        "ipa": "/ˈaʊtpleɪsmənt/",
+        "meaningEn": "Career coaching and job-search assistance funded for departing staff",
+        "glossId": "layanan pendampingan karier",
+        "example": "Comprehensive outplacement coaching begins immediately at no cost to staff."
+      },
+      {
+        "word": "dignity",
+        "pos": "noun",
+        "ipa": "/ˈdɪɡnəti/",
+        "meaningEn": "Respectful, humane treatment honoring each individual's contributions",
+        "glossId": "martabat dan penghormatan",
+        "example": "Leadership must conduct every one-on-one conversation with complete dignity."
+      },
+      {
+        "word": "unambiguous",
+        "pos": "adjective",
+        "ipa": "/ˌʌnæmˈbɪɡjuəs/",
+        "meaningEn": "Completely clear and leaving zero room for painful confusion",
+        "glossId": "tegas dan tidak multitafsir",
+        "example": "Employees deserve unambiguous timelines rather than vague reassurance."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s370-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are opening an all-hands town hall to announce a 15% workforce reduction following a sharp sector slowdown. Employees are anxious and waiting for directness.",
+      "npcLine": "Before we start, people are worried about rumors—are roles being eliminated today?",
+      "prompt": "Answer unambiguously, taking full leadership ownership with dignity.",
+      "targetSentence": "Yes, I want to be completely clear: had operational cost cuts alone sufficed, we would not be reducing our team by fifteen percent today.",
+      "options": [
+        "Had operational cost cuts alone sufficed, we will not be reducing our team by fifteen percent during today's town hall.",
+        "We are realigning our organizational footprint and resource elasticity today to position core teams for sustainable long-term growth.",
+        "Yes, I want to be completely clear: had operational cost cuts alone sufficed, we would not be reducing our team by fifteen percent today.",
+        "Finance is still finalizing departmental adjustments this week, so we will share concrete role-level impacts once the review closes."
+      ],
+      "correctOption": "Yes, I want to be completely clear: had operational cost cuts alone sufficed, we would not be reducing our team by fifteen percent today.",
+      "explanation": "Direct answer paired with inverted third conditional (\"had... sufficed\") avoids corporate euphemism."
+    },
+    {
+      "id": "s370-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "An engineering manager asks how departing colleagues will be supported practically and financially during their transition.",
+      "npcLine": "What concrete support are we actually offering the colleagues leaving this week?",
+      "prompt": "Outline tangible severance and transition support with C1 negative inversion.",
+      "targetSentence": "Not only is every departing colleague receiving sixteen weeks of severance and extended healthcare, but we are funding full outplacement coaching.",
+      "options": [
+        "Not only is every departing colleague receiving sixteen weeks of severance and extended healthcare, but we are funding full outplacement coaching.",
+        "Not only every departing colleague is receiving sixteen weeks of severance and healthcare, we are also funding outplacement coaching.",
+        "HR will circulate a standard offboarding guide later today with severance documentation and links to external career resources.",
+        "To preserve runway for remaining teams, we are providing statutory minimum notice and severance packages across affected roles."
+      ],
+      "correctOption": "Not only is every departing colleague receiving sixteen weeks of severance and extended healthcare, but we are funding full outplacement coaching.",
+      "explanation": "Negative inversion highlights concrete financial and career-transition commitments."
+    },
+    {
+      "id": "s370-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A senior analyst asks whether people will learn their individual status through an impersonal automated email.",
+      "npcLine": "Are affected team members going to find out by getting locked out of Slack?",
+      "prompt": "Commit to dignified human communication using the mandative subjunctive.",
+      "targetSentence": "It is imperative that every impacted employee hear directly from their manager in a private one-on-one conversation with complete respect.",
+      "options": [
+        "It is imperative that every impacted employee hears directly from their manager in a private one-on-one conversation today.",
+        "Department leads will share updated org charts in Slack this afternoon so every squad knows immediately how reporting lines shift.",
+        "To protect customer data during transitions, IT will revoke system access simultaneously right before HR sends status emails.",
+        "It is imperative that every impacted employee hear directly from their manager in a private one-on-one conversation with complete respect."
+      ],
+      "correctOption": "It is imperative that every impacted employee hear directly from their manager in a private one-on-one conversation with complete respect.",
+      "explanation": "Mandative subjunctive (\"imperative that every impacted employee hear\") sets an unmistakable standard of dignity."
+    },
+    {
+      "id": "s370-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "A product designer asks whether remaining staff should expect another round of layoffs in two months.",
+      "npcLine": "How do remaining teams know we won't go through this exact same trauma again next quarter?",
+      "prompt": "Provide honest, bounded reassurance with a C1 conditional.",
+      "targetSentence": "Provided that we execute this focused roadmap, today's restructuring gives us twenty-four months of runway without further reductions.",
+      "options": [
+        "Macro conditions remain too fluid to project runway accurately, so leadership will revisit staffing again at the end of next quarter.",
+        "Provided that we execute this focused roadmap, today's restructuring gives us twenty-four months of runway without further reductions.",
+        "I can give you my personal guarantee today that this is a one-time adjustment and no further changes will ever occur.",
+        "Provided that remaining teams absorb the additional workload seamlessly, we should be able to avoid revisiting headcount in Q4."
+      ],
+      "correctOption": "Provided that we execute this focused roadmap, today's restructuring gives us twenty-four months of runway without further reductions.",
+      "explanation": "\"Provided that...\" offers honest, credible stability without making reckless absolute promises."
+    },
+    {
+      "id": "s370-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "A long-tenured team lead asks if departing colleagues' work was to blame for the company's revenue shortfall.",
+      "npcLine": "Should we tell clients that performance issues caused these team changes?",
+      "prompt": "Protect departing colleagues' reputations with clear C1 inversion.",
+      "targetSentence": "Seldom have I worked with a more dedicated group—this decision reflects our over-expansion forecast, never a failure of their talent.",
+      "options": [
+        "Seldom have I worked with a more dedicated group—this decision reflects our over-expansion forecast, never a failure of their talent.",
+        "Seldom I have worked with a more dedicated group—this decision reflects our over-expansion forecast, not their individual talent.",
+        "We should keep external client messaging high-level so accounts view this simply as a routine performance optimization.",
+        "While macro demand drove the timing, certain product lines missed revenue targets and factored into where reductions landed."
+      ],
+      "correctOption": "Seldom have I worked with a more dedicated group—this decision reflects our over-expansion forecast, never a failure of their talent.",
+      "explanation": "Fronted \"Seldom have I\" takes executive responsibility while honoring departing employees."
+    },
+    {
+      "id": "s370-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing town-hall commitment aloud with calm, compassionate resolve.",
+      "targetSentence": "Every colleague leaving today helped build this company, and we will honor their contributions with full transparency and support.",
+      "phoneticTip": "Speak slowly, pause softly after \"company\", and finish \"support\" with warm sincerity.",
+      "explanation": "Closes a difficult announcement with clarity, gratitude, and tangible respect."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s370-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 369,
+      "prompt": "[Review from Stage 369] Complete the formal governance sentence: \"It is essential that our HR charter ___ every severance obligation transparently.\"",
+      "targetSentence": "It is essential that our HR charter define every severance obligation transparently.",
+      "options": [
+        "defined",
+        "defining",
+        "define",
+        "defines"
+      ],
+      "correctOption": "define",
+      "explanation": "Reviews Stage 369 mandative subjunctive with bare infinitive \"define\"."
+    },
+    {
+      "id": "s370-rev2",
+      "type": "speak_phrase",
+      "isReview": true,
+      "reviewFromStage": 368,
+      "prompt": "[Review from Stage 368] Practice slower tempo and warm low pitch on this empathetic line.",
+      "targetSentence": "We are deeply grateful for your work and committed to supporting your transition ↘.",
+      "phoneticTip": "Keep your cadence unhurried and settle gently on \"transition\".",
+      "explanation": "Reviews Stage 368 measured empathy and pitch modulation."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,266 @@
+{
+  "stageId": 283,
+  "stageNumber": 283,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Active Listening & Paraphrasing Back",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "\"So if I'm hearing you right...\"",
+  "vocabTheme": "Confirmation, requirements, nuances",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Active listening & paraphrasing back with checking intonation",
+    "grammarSummary": "Reflect a client's requirements in your own words using openers like \"So if I'm hearing you right...\", ending with a light rising pitch to invite confirmation or correction.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "So if I'm hearing you right, they need live audit logs by day one ↗?",
+      "Let me play that back to make sure we captured every nuance ↘.",
+      "Just to confirm, you wanted full admin rights for three regional leads ↗?"
+    ],
+    "indonesianNote": "Saat mengonfirmasi kebutuhan klien dengan teknik parafrase, gunakan intonasi naik tipis di akhir kalimat (rising pitch) agar klien merasa didengar dan nyaman meluruskan detail halus (nuance) jika perlu.",
+    "vocab": [
+      {
+        "word": "paraphrase",
+        "pos": "verb",
+        "ipa": "/ˈpærəfreɪz/",
+        "meaningEn": "To restate someone's point clearly in your own words",
+        "glossId": "memparafrasekan kembali",
+        "example": "Take thirty seconds to paraphrase each requirement before closing the call."
+      },
+      {
+        "word": "nuance",
+        "pos": "noun",
+        "ipa": "/ˈnuːɑːns/",
+        "meaningEn": "A subtle distinction that changes how a requirement works",
+        "glossId": "nuansa detail penting",
+        "example": "Catching that regional tax nuance saved weeks of rework."
+      },
+      {
+        "word": "confirmation",
+        "pos": "noun",
+        "ipa": "/ˌkɑːnfərˈmeɪʃən/",
+        "meaningEn": "Explicit agreement that a shared understanding is accurate",
+        "glossId": "konfirmasi pemahaman",
+        "example": "Written confirmation keeps both teams aligned after discovery."
+      },
+      {
+        "word": "requirement",
+        "pos": "noun",
+        "ipa": "/rɪˈkwaɪərmənt/",
+        "meaningEn": "A specific capability or condition a solution must satisfy",
+        "glossId": "kebutuhan spesifikasi",
+        "example": "Single sign-on was their top security requirement."
+      },
+      {
+        "word": "clarify",
+        "pos": "verb",
+        "ipa": "/ˈklærəfaɪ/",
+        "meaningEn": "To remove ambiguity by checking exact intent or scope",
+        "glossId": "memperjelas maksud",
+        "example": "Let me clarify whether billing runs monthly or quarterly."
+      },
+      {
+        "word": "recap",
+        "pos": "noun",
+        "ipa": "/ˈriːkæp/",
+        "meaningEn": "A brief summary of key decisions at the end of a talk",
+        "glossId": "ringkasan ulang",
+        "example": "Her crisp recap confirmed every action owner before everyone logged off."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s283-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this paraphrase check with a gentle rising pitch at the end.",
+      "targetSentence": "So if I'm hearing you right, they need live sync ready by Friday ↗?",
+      "phoneticTip": "Keep /r/ smooth in \"right\" and lift pitch gently on \"Friday\".",
+      "explanation": "Rising intonation turns a declarative summary into an inviting confirmation check."
+    },
+    {
+      "id": "s283-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice clear /ð/ and /b/ sounds while playing back client requirements.",
+      "targetSentence": "Let me play that back so we don't miss a single nuance ↘.",
+      "phoneticTip": "Touch tongue tip gently between teeth for /ð/ in \"that\" and voice /b/ in \"back\".",
+      "explanation": "Playing requirements back builds confidence that you truly listened."
+    },
+    {
+      "id": "s283-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this clarification check aloud with crisp /θ/ and /ʃ/ sounds.",
+      "targetSentence": "Just to be sure, you think all three branches will share one billing queue ↗?",
+      "phoneticTip": "Articulate voiceless /θ/ in \"think\" and \"three\", and smooth /ʃ/ in \"share\".",
+      "explanation": "Checking shared vs. separate queues catches hidden architectural nuances."
+    },
+    {
+      "id": "s283-ex04",
+      "type": "speak_phrase",
+      "prompt": "Deliver this confirmation prompt with steady, unhurried rhythm.",
+      "targetSentence": "It sounds like your compliance lead wanted full audit logs from day one ↗?",
+      "phoneticTip": "Pronounce \"wanted\" with two syllables /ˈwɑːntɪd/ and keep /ʊ/ relaxed in \"full\".",
+      "explanation": "Soft openers like \"It sounds like...\" invite clients to refine details comfortably."
+    },
+    {
+      "id": "s283-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice contrasting /r/ and /l/ clearly in this recap line.",
+      "targetSentence": "To confirm we're on the right road, we should leave legacy reports intact ↘.",
+      "phoneticTip": "Curl tongue back for /r/ in \"right\" and \"road\"; hold long /iː/ in \"leave\".",
+      "explanation": "Confirming what stays untouched is just as vital as confirming new features."
+    },
+    {
+      "id": "s283-ex06",
+      "type": "speak_phrase",
+      "prompt": "Read this respectful closing recap with confident falling pitch.",
+      "targetSentence": "Thanks for clarifying that detail—it gives us a very clear picture of your requirements ↘.",
+      "phoneticTip": "Voice /v/ in \"very\" and drop pitch cleanly on \"requirements\".",
+      "explanation": "Appreciating corrections reinforces psychological safety on client calls."
+    },
+    {
+      "id": "s283-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "light",
+        "right"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Keep your tongue tip off the ridge for /r/ in \"right\"; press it forward for /l/ in \"light\".",
+      "explanation": "Clear /r/ keeps confirmation phrases like \"hearing you right\" crisp."
+    },
+    {
+      "id": "s283-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "share",
+      "options": [
+        "chair",
+        "share"
+      ],
+      "correctOption": "share",
+      "minimalPair": {
+        "targetWord": "share",
+        "contrastWord": "chair",
+        "targetIpa": "/ʃɛər/",
+        "contrastIpa": "/tʃɛər/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Let air flow smoothly without a stop for /ʃ/ in \"share\".",
+      "explanation": "Clean /ʃ/ vs /tʃ/ distinction keeps collaborative phrasing unmistakable."
+    },
+    {
+      "id": "s283-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact paraphrasing check.",
+      "targetSentence": "So if I'm hearing you right, they want daily exports before nine.",
+      "hint": "Listen for \"hearing you right\" and \"daily exports\".",
+      "explanation": "Restating timing constraints prevents missed SLA expectations."
+    },
+    {
+      "id": "s283-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact confirmation sentence.",
+      "targetSentence": "Let me play back the three core requirements we just agreed on.",
+      "hint": "Listen for \"play back\" and \"three core requirements\".",
+      "explanation": "Numbering requirements during a recap makes verification effortless."
+    },
+    {
+      "id": "s283-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this active-listening confirmation exchange into natural order.",
+      "targetSentence": "Client: Our regional managers can approve discounts, except enterprise deals still go to finance. Consultant: So if I'm hearing you right, standard quotes stay local while enterprise tiers route to finance? Client: Spot on—that nuance is what tripped up our previous vendor.",
+      "dialogueLines": [
+        {
+          "speaker": "Consultant",
+          "text": "So if I'm hearing you right, standard quotes stay local while enterprise tiers route to finance?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Spot on—that nuance is what tripped up our previous vendor."
+        },
+        {
+          "speaker": "Client",
+          "text": "Our regional managers can approve discounts, except enterprise deals still go to finance."
+        }
+      ],
+      "correctOrder": [
+        "Client: Our regional managers can approve discounts, except enterprise deals still go to finance.",
+        "Consultant: So if I'm hearing you right, standard quotes stay local while enterprise tiers route to finance?",
+        "Client: Spot on—that nuance is what tripped up our previous vendor."
+      ],
+      "explanation": "Client shares rule -> consultant paraphrases nuance -> client confirms accuracy."
+    },
+    {
+      "id": "s283-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this scope-nuance recap before wrapping up a call.",
+      "targetSentence": "PM: Before we close, let me play back the two security requirements you flagged. Security Lead: Please do—especially the part about keeping raw backups inside Singapore. PM: Noted, so both primary storage and full backups stay regional from day one.",
+      "dialogueLines": [
+        {
+          "speaker": "Security Lead",
+          "text": "Please do—especially the part about keeping raw backups inside Singapore."
+        },
+        {
+          "speaker": "PM",
+          "text": "Noted, so both primary storage and full backups stay regional from day one."
+        },
+        {
+          "speaker": "PM",
+          "text": "Before we close, let me play back the two security requirements you flagged."
+        }
+      ],
+      "correctOrder": [
+        "PM: Before we close, let me play back the two security requirements you flagged.",
+        "Security Lead: Please do—especially the part about keeping raw backups inside Singapore.",
+        "PM: Noted, so both primary storage and full backups stay regional from day one."
+      ],
+      "explanation": "Offer recap -> client highlights critical nuance -> confirm exact compliance detail."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s283-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 282,
+      "prompt": "[Review from Stage 282] Complete the probing opener: \"Walk me ___ what slows your invoicing team down most at month-end.\"",
+      "targetSentence": "Walk me through what slows your invoicing team down most at month-end.",
+      "options": [
+        "across",
+        "beyond",
+        "through",
+        "under"
+      ],
+      "correctOption": "through",
+      "explanation": "Reviews Stage 282 discovery phrase \"Walk me through...\"."
+    },
+    {
+      "id": "s283-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 238,
+      "prompt": "[Review from Stage 238] Choose the smooth spoken transition: \"___ that note, let's review your security checklist next.\"",
+      "targetSentence": "On that note, let's review your security checklist next.",
+      "options": [
+        "At",
+        "On",
+        "In",
+        "For"
+      ],
+      "correctOption": "On",
+      "explanation": "\"On that note\" creates a natural spoken bridge between related topics."
+    }
+  ],
+  "contentStatus": "authored"
+}

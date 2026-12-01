@@ -1,0 +1,266 @@
+{
+  "stageId": 48,
+  "stageNumber": 48,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Vowel Clarity in Transport Words",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Short vs. long vowels (ship/sheep, bus/pass)",
+  "vocabTheme": "Seat, ticket, street, bridge",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Short vs. long vowels (ship/sheep, bus/pass)",
+    "grammarSummary": "In transport English, vowel length changes meaning. Stretch long /iː/ in \"seat\" and \"leave\", and keep short /ɪ/ crisp in \"sit\" and \"ship\".",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Please sit in this window seat before the bus leaves.",
+      "The fast ferry carries people from the port to the bridge.",
+      "Do not leave your ticket on the empty seat."
+    ],
+    "indonesianNote": "Bahasa Indonesia tidak membedakan panjang-pendek vokal untuk mengubah arti kata, sedangkan dalam bahasa Inggris \"sit\" (/sɪt/, duduk) dan \"seat\" (/siːt/, kursi) atau \"ship\" (kapal) dan \"sheep\" (domba) berbeda arti hanya karena panjang vokalnya.",
+    "vocab": [
+      {
+        "word": "seat",
+        "pos": "noun",
+        "ipa": "/siːt/",
+        "meaningEn": "A chair or place where a passenger sits",
+        "glossId": "kursi",
+        "example": "Is this window seat free for the ride?"
+      },
+      {
+        "word": "ticket",
+        "pos": "noun",
+        "ipa": "/ˈtɪkɪt/",
+        "meaningEn": "A printed or digital pass for travel",
+        "glossId": "tiket",
+        "example": "Keep your train ticket ready at the gate."
+      },
+      {
+        "word": "street",
+        "pos": "noun",
+        "ipa": "/striːt/",
+        "meaningEn": "A public road in a town or city",
+        "glossId": "jalan raya",
+        "example": "Our bus stops right across this busy street."
+      },
+      {
+        "word": "bridge",
+        "pos": "noun",
+        "ipa": "/brɪdʒ/",
+        "meaningEn": "A structure carrying a road over water",
+        "glossId": "jembatan",
+        "example": "The train crosses a long iron bridge."
+      },
+      {
+        "word": "ship",
+        "pos": "noun",
+        "ipa": "/ʃɪp/",
+        "meaningEn": "A large boat that travels across the sea",
+        "glossId": "kapal",
+        "example": "The cargo ship arrives at the harbor early."
+      },
+      {
+        "word": "ferry",
+        "pos": "noun",
+        "ipa": "/ˈfɛri/",
+        "meaningEn": "A boat that carries passengers across water",
+        "glossId": "kapal feri",
+        "example": "We take the morning ferry to the island."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s48-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, contrasting short /ɪ/ in \"sit\" and long /iː/ in \"seat\".",
+      "targetSentence": "Please sit in the front seat near the door.",
+      "phoneticTip": "Keep \"sit\" (/sɪt/) quick and relaxed; stretch \"seat\" (/siːt/) with a wide smile.",
+      "explanation": "Clear /ɪ/ vs /iː/ contrast makes transport requests easy to understand."
+    },
+    {
+      "id": "s48-ex02",
+      "type": "speak_phrase",
+      "prompt": "Say this harbor line aloud with a crisp short /ɪ/ in \"ship\".",
+      "targetSentence": "Our large ship will leave the port at nine.",
+      "phoneticTip": "Do not lengthen \"ship\" (/ʃɪp/) into \"sheep\", and stretch \"leave\" (/liːv/).",
+      "explanation": "Contrasting short \"ship\" with long \"leave\" trains vowel control."
+    },
+    {
+      "id": "s48-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice clear /f/ and /v/ sounds in this commuter sentence.",
+      "targetSentence": "The early ferry is very fast across the bay.",
+      "phoneticTip": "Use air only for /f/ in \"ferry\" and vibrate your throat for /v/ in \"very\".",
+      "explanation": "Distinguishing \"ferry\" and \"very\" prevents confusion in travel plans."
+    },
+    {
+      "id": "s48-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this bus reminder aloud with clear vowel length on \"full\".",
+      "targetSentence": "The morning bus is full, so please move back.",
+      "phoneticTip": "Keep \"full\" (/fʊl/) relaxed and short, and voice the /b/ in \"back\".",
+      "explanation": "Relaxed /ʊ/ in \"full\" avoids sounding like \"fool\"."
+    },
+    {
+      "id": "s48-ex05",
+      "type": "speak_phrase",
+      "prompt": "Speak this street direction clearly with a crisp /r/ in \"road\".",
+      "targetSentence": "Walk along this quiet road to reach the bridge.",
+      "phoneticTip": "Curl your tongue back slightly for \"road\" (/roʊd/) and keep \"bridge\" (/brɪdʒ/) short.",
+      "explanation": "Clear consonants and short vowels improve street directions."
+    },
+    {
+      "id": "s48-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice saying \"live\" and \"leave\" clearly in one sentence.",
+      "targetSentence": "I live near the station and leave at seven.",
+      "phoneticTip": "Keep \"live\" (/lɪv/) brief and stretch \"leave\" (/liːv/) smoothly.",
+      "explanation": "Many commuters mix up \"live\" and \"leave\" without vowel length control."
+    },
+    {
+      "id": "s48-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "ship",
+      "options": [
+        "ship",
+        "sheep"
+      ],
+      "correctOption": "ship",
+      "minimalPair": {
+        "targetWord": "ship",
+        "contrastWord": "sheep",
+        "targetIpa": "/ʃɪp/",
+        "contrastIpa": "/ʃiːp/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Listen for the shorter, relaxed vowel /ɪ/ in \"ship\".",
+      "explanation": "\"Ship\" uses short /ɪ/, while \"sheep\" uses tense, long /iː/."
+    },
+    {
+      "id": "s48-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "seat",
+      "options": [
+        "sit",
+        "seat"
+      ],
+      "correctOption": "seat",
+      "minimalPair": {
+        "targetWord": "seat",
+        "contrastWord": "sit",
+        "targetIpa": "/siːt/",
+        "contrastIpa": "/sɪt/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Listen for the stretched /iː/ vowel in \"seat\".",
+      "explanation": "\"Seat\" has a long /iː/ vowel, unlike the short /ɪ/ in \"sit\"."
+    },
+    {
+      "id": "s48-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact transit announcement.",
+      "targetSentence": "Hold your ticket and take a seat before we leave.",
+      "hint": "Listen for \"ticket\", \"seat\", and \"leave\".",
+      "explanation": "Combines short /ɪ/ in \"ticket\" with long /iː/ in \"seat\" and \"leave\"."
+    },
+    {
+      "id": "s48-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the street instruction.",
+      "targetSentence": "Cross the old bridge and turn right on Main Street.",
+      "hint": "Listen for \"bridge\", \"right\", and \"Main Street\".",
+      "explanation": "Practices clear vowel length in \"bridge\" and \"street\"."
+    },
+    {
+      "id": "s48-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this bus boarding conversation in natural order.",
+      "targetSentence": "Driver: Good morning, please show your bus ticket. Rider: Here it is, may I sit in that back seat? Driver: Sure, have a safe ride!",
+      "dialogueLines": [
+        {
+          "speaker": "Rider",
+          "text": "Here it is, may I sit in that back seat?"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Sure, have a safe ride!"
+        },
+        {
+          "speaker": "Driver",
+          "text": "Good morning, please show your bus ticket."
+        }
+      ],
+      "correctOrder": [
+        "Driver: Good morning, please show your bus ticket.",
+        "Rider: Here it is, may I sit in that back seat?",
+        "Driver: Sure, have a safe ride!"
+      ],
+      "explanation": "Ticket check comes first, followed by the seat request and confirmation."
+    },
+    {
+      "id": "s48-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick ferry pier exchange.",
+      "targetSentence": "Traveler: Excuse me, when does the island ferry leave? Clerk: It leaves in ten minutes from Pier Two. Traveler: Great, thank you very much!",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "It leaves in ten minutes from Pier Two."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Great, thank you very much!"
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Excuse me, when does the island ferry leave?"
+        }
+      ],
+      "correctOrder": [
+        "Traveler: Excuse me, when does the island ferry leave?",
+        "Clerk: It leaves in ten minutes from Pier Two.",
+        "Traveler: Great, thank you very much!"
+      ],
+      "explanation": "Ask the departure time, listen to the pier details, then thank the clerk."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s48-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete the price question: \"How much ___ this bus ticket?\"",
+      "targetSentence": "How much is this bus ticket?",
+      "options": [
+        "do",
+        "am",
+        "is",
+        "are"
+      ],
+      "correctOption": "is",
+      "explanation": "Use singular \"is\" with \"this bus ticket\"."
+    },
+    {
+      "id": "s48-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Complete the polite request: \"___ me, is this seat taken?\"",
+      "targetSentence": "Excuse me, is this seat taken?",
+      "options": [
+        "Hello",
+        "Please",
+        "Sorry",
+        "Excuse"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "\"Excuse me\" politely gets a stranger's attention."
+    }
+  ],
+  "contentStatus": "authored"
+}

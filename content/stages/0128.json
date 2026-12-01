@@ -1,0 +1,266 @@
+{
+  "stageId": 128,
+  "stageNumber": 128,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Natural Intonation in Invitations",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Warm friendly pitch contours",
+  "vocabTheme": "Party, weekend, coffee, movie night",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Warm friendly pitch contours",
+    "grammarSummary": "Start invitations with an upbeat pitch on key words and rise gently at the end of yes/no questions so you sound genuinely welcoming.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Would you like to join our movie night on Friday? ↗",
+      "Come grab coffee with us after work! ↘",
+      "They are hosting a small rooftop party this weekend. ↘"
+    ],
+    "indonesianNote": "Intonasi datar dapat terdengar kurang antusias saat mengundang orang dalam bahasa Inggris. Naikkan nada sedikit di akhir pertanyaan ya/tidak (↗) dan beri penekanan hangat pada kata kunci seperti coffee atau weekend.",
+    "vocab": [
+      {
+        "word": "party",
+        "pos": "noun",
+        "ipa": "/ˈpɑːrti/",
+        "meaningEn": "A social celebration with music, food, and guests",
+        "glossId": "pesta",
+        "example": "We are throwing a small farewell party for Hana on Saturday."
+      },
+      {
+        "word": "weekend",
+        "pos": "noun",
+        "ipa": "/ˈwiːkɛnd/",
+        "meaningEn": "Saturday and Sunday when most people rest from work",
+        "glossId": "akhir pekan",
+        "example": "Let's plan a relaxed brunch sometime this weekend."
+      },
+      {
+        "word": "coffee",
+        "pos": "noun",
+        "ipa": "/ˈkɔːfi/",
+        "meaningEn": "A warm roasted drink often shared during casual chats",
+        "glossId": "kopi",
+        "example": "Do you want to grab coffee before the afternoon shift?"
+      },
+      {
+        "word": "movie night",
+        "pos": "noun",
+        "ipa": "/ˈmuːvi naɪt/",
+        "meaningEn": "An evening gathering to watch a film together",
+        "glossId": "malam nonton film",
+        "example": "Our neighbors invited us over for a cozy movie night."
+      },
+      {
+        "word": "pitch",
+        "pos": "noun",
+        "ipa": "/pɪtʃ/",
+        "meaningEn": "How high or low your voice sounds when speaking",
+        "glossId": "tinggi nada",
+        "example": "A warm rising pitch makes casual invitations sound sincere."
+      },
+      {
+        "word": "host",
+        "pos": "verb",
+        "ipa": "/hoʊst/",
+        "meaningEn": "To organize a gathering and welcome guests",
+        "glossId": "menjadi tuan rumah",
+        "example": "They love to host board game nights at their apartment."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s128-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this warm weekend invitation with a rising pitch at the end.",
+      "targetSentence": "Do you think you can join our movie night this weekend? ↗",
+      "phoneticTip": "Lift your voice gently on \"weekend\" and pronounce /θ/ softly in \"think\".",
+      "explanation": "Yes/no invitations sound warm and open with a gentle final rise."
+    },
+    {
+      "id": "s128-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice this friendly coffee invite with upbeat rhythm.",
+      "targetSentence": "Come share a cup of coffee with us right after lunch! ↘",
+      "phoneticTip": "Keep /ʃ/ smooth in \"share\" and stress \"coffee\" warmly.",
+      "explanation": "Friendly imperatives fall gently at the end after a bright peak on the key noun."
+    },
+    {
+      "id": "s128-ex03",
+      "type": "speak_phrase",
+      "prompt": "Speak this party invitation aloud with clear vowel contrast.",
+      "targetSentence": "They are hosting a very fun birthday party on Saturday! ↘",
+      "phoneticTip": "Vibrate /ð/ in \"They\" and /v/ in \"very\" without clipping the rhythm.",
+      "explanation": "Emphasizing \"very fun\" conveys genuine excitement."
+    },
+    {
+      "id": "s128-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice offering a seat warmly when guests arrive.",
+      "targetSentence": "Please sit down and save a seat near the patio! ↘",
+      "phoneticTip": "Contrast short /ɪ/ in \"sit\" with long /iː/ in \"seat\".",
+      "explanation": "Clear vowel length keeps \"sit\" and \"seat\" easy to distinguish."
+    },
+    {
+      "id": "s128-ex05",
+      "type": "speak_phrase",
+      "prompt": "Ask about a friend's schedule with a bright rising contour.",
+      "targetSentence": "Are you free around three on Sunday afternoon? ↗",
+      "phoneticTip": "Place your tongue lightly between your teeth for /θ/ in \"three\".",
+      "explanation": "A gentle rising pitch on \"afternoon\" makes the invitation sound open and warm."
+    },
+    {
+      "id": "s128-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice accepting an invitation with enthusiastic intonation.",
+      "targetSentence": "That sounds wonderful, and I'd love to bring three snacks! ↘",
+      "phoneticTip": "Give \"wonderful\" a wide pitch range to sound genuinely pleased.",
+      "explanation": "A wider pitch drop on \"wonderful\" signals enthusiasm."
+    },
+    {
+      "id": "s128-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "three",
+        "tree"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Listen for soft air through the teeth in \"three\" instead of a crisp /t/.",
+      "explanation": "\"Three\" starts with voiceless /θ/, whereas \"tree\" starts with /t/."
+    },
+    {
+      "id": "s128-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "share",
+      "options": [
+        "chair",
+        "share"
+      ],
+      "correctOption": "share",
+      "minimalPair": {
+        "targetWord": "share",
+        "contrastWord": "chair",
+        "targetIpa": "/ʃɛər/",
+        "contrastIpa": "/tʃɛər/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Notice the smooth airflow in /ʃ/ without a sharp stop.",
+      "explanation": "\"Share\" begins with smooth /ʃ/, contrasting with crisp /tʃ/ in \"chair\"."
+    },
+    {
+      "id": "s128-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the weekend invitation you hear.",
+      "targetSentence": "Let's leave work early and grab coffee by the park.",
+      "hint": "Listen for \"leave\" and \"coffee\".",
+      "explanation": "Casual suggestion using \"Let's\" + base verb."
+    },
+    {
+      "id": "s128-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the movie night question.",
+      "targetSentence": "Would you like to come back for movie night tomorrow?",
+      "hint": "Listen for \"come back\" and \"movie night\".",
+      "explanation": "Polite invitation with rising question intonation."
+    },
+    {
+      "id": "s128-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this friendly Friday invitation into natural order.",
+      "targetSentence": "Siti: Are you free for a movie night this Friday? Leo: That sounds great! What time should I come over? Siti: Around seven, and I will save you a comfy seat.",
+      "dialogueLines": [
+        {
+          "speaker": "Leo",
+          "text": "That sounds great! What time should I come over?"
+        },
+        {
+          "speaker": "Siti",
+          "text": "Around seven, and I will save you a comfy seat."
+        },
+        {
+          "speaker": "Siti",
+          "text": "Are you free for a movie night this Friday?"
+        }
+      ],
+      "correctOrder": [
+        "Siti: Are you free for a movie night this Friday?",
+        "Leo: That sounds great! What time should I come over?",
+        "Siti: Around seven, and I will save you a comfy seat."
+      ],
+      "explanation": "Invite -> accept warmly and ask the time -> confirm time and detail."
+    },
+    {
+      "id": "s128-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this casual coffee invitation at the office.",
+      "targetSentence": "Budi: Hey, want to share a quick coffee break? Clara: Sure, let me finish this email right now. Budi: No rush, I will meet you by the lobby.",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "No rush, I will meet you by the lobby."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Hey, want to share a quick coffee break?"
+        },
+        {
+          "speaker": "Clara",
+          "text": "Sure, let me finish this email right now."
+        }
+      ],
+      "correctOrder": [
+        "Budi: Hey, want to share a quick coffee break?",
+        "Clara: Sure, let me finish this email right now.",
+        "Budi: No rush, I will meet you by the lobby."
+      ],
+      "explanation": "Casual invite -> agree with brief pause -> confirm meeting spot."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s128-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 127,
+      "prompt": "[Review from Stage 127] Pick the right adjective: \"We are really ___ about Saturday's party!\"",
+      "targetSentence": "We are really excited about Saturday's party!",
+      "options": [
+        "excite",
+        "excites",
+        "excited",
+        "exciting"
+      ],
+      "correctOption": "excited",
+      "explanation": "Reviews -ed adjective \"excited\" for how people feel."
+    },
+    {
+      "id": "s128-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 125,
+      "prompt": "[Review from Stage 125] Complete the polite refusal: \"I'd love to come, ___ I have to work late.\"",
+      "targetSentence": "I'd love to come, but I have to work late.",
+      "options": [
+        "because",
+        "but",
+        "so",
+        "and"
+      ],
+      "correctOption": "but",
+      "explanation": "Reviews \"I'd love to..., but...\" for politely declining."
+    }
+  ],
+  "contentStatus": "authored"
+}

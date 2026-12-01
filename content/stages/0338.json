@@ -1,0 +1,266 @@
+{
+  "stageId": 338,
+  "stageNumber": 338,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Vocal Authority & Measured Cadence",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Strategic pausing, breath control & low pitch",
+  "vocabTheme": "Gravitas, conviction, boardroom pace",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Strategic pausing, breath control & low pitch",
+    "grammarSummary": "Project executive gravitas by slowing your cadence before key figures, breathing from the diaphragm, and ending declarative claims with a grounded falling pitch (↘) rather than upward hesitation.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Our core strategy is clear ↘ — we prioritize durable margins over short-term volume ↘.",
+      "Before we vote ↗, let us verify three core assumptions ↘.",
+      "Pause for one full beat before delivering the headline recommendation ↘."
+    ],
+    "indonesianNote": "Di ruang rapat internasional, intonasi naik di akhir kalimat pernyataan (uptalk) dapat terdengar ragu. Latih penurunan nada mantap (↘) di akhir pernyataan dan artikulasi konsonan akhir agar wibawa eksekutif terdengar jelas.",
+    "vocab": [
+      {
+        "word": "gravitas",
+        "pos": "noun",
+        "ipa": "/ˈɡrævɪtɑːs/",
+        "meaningEn": "Dignity, seriousness, and calm authority in speech",
+        "glossId": "wibawa dan ketenangan berbicara",
+        "example": "Her calm pacing lent unmistakable gravitas to the turnaround plan."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The rhythmic rise, fall, and tempo of spoken delivery",
+        "glossId": "irama dan tempo bicara",
+        "example": "A measured cadence helps directors absorb complex financial figures."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "A firmly held belief expressed without hesitation",
+        "glossId": "keyakinan yang teguh",
+        "example": "Speak with quiet conviction when defending capital priorities."
+      },
+      {
+        "word": "inflection",
+        "pos": "noun",
+        "ipa": "/ɪnˈflɛkʃən/",
+        "meaningEn": "A deliberate shift in pitch to signal meaning",
+        "glossId": "perubahan nada suara",
+        "example": "A downward inflection at the end of a sentence signals finality."
+      },
+      {
+        "word": "enunciation",
+        "pos": "noun",
+        "ipa": "/ɪˌnʌnsiˈeɪʃən/",
+        "meaningEn": "Clear and precise pronunciation of every syllable",
+        "glossId": "pelafalan yang jelas",
+        "example": "Crisp enunciation keeps acronyms intelligible on global conference calls."
+      },
+      {
+        "word": "composure",
+        "pos": "noun",
+        "ipa": "/kəmˈpoʊʒər/",
+        "meaningEn": "Calm self-control under scrutiny or pressure",
+        "glossId": "ketenangan diri",
+        "example": "Maintaining composure during tough questions builds immediate trust."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s338-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this boardroom opening with a grounded falling pitch at the end.",
+      "targetSentence": "Our three-year strategy stands on solid ground ↘.",
+      "phoneticTip": "Articulate /θ/ cleanly in \"three\" and drop your pitch smoothly on \"ground\".",
+      "explanation": "A decisive falling contour signals executive certainty."
+    },
+    {
+      "id": "s338-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice a rising-to-falling pitch contrast across a complex clause.",
+      "targetSentence": "Although market conditions shifted ↗, our rhythm of execution never faltered ↘.",
+      "phoneticTip": "Lift slightly on \"shifted\", pause half a beat, then land low on \"faltered\".",
+      "explanation": "Rising pitch holds attention on the subordinate clause before resolving firmly."
+    },
+    {
+      "id": "s338-ex03",
+      "type": "speak_phrase",
+      "prompt": "Deliver this sentence aloud with crisp stress on the key nouns.",
+      "targetSentence": "Lower your pitch slightly before announcing the final budget decision ↘.",
+      "phoneticTip": "Stress \"LOW-er\", \"PITCH\", and \"FI-nal\" without rushing the ending.",
+      "explanation": "Deliberate syllable stress prevents flat monotone delivery."
+    },
+    {
+      "id": "s338-ex04",
+      "type": "speak_phrase",
+      "prompt": "Speak with calm composure and articulate every final consonant.",
+      "targetSentence": "We worked through three quarters of volatility and protected every core margin ↘.",
+      "phoneticTip": "Keep \"worked\" as one syllable /wɜːrkt/ and pronounce /θ/ in \"three\".",
+      "explanation": "Clean -ed endings and dental fricatives sharpen executive clarity."
+    },
+    {
+      "id": "s338-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice strategic pausing before the core verdict.",
+      "targetSentence": "Let me be very clear — they need reliable governance before we expand ↘.",
+      "phoneticTip": "Vibrate /v/ in \"very\" and /ð/ in \"they\"; pause cleanly at the dash.",
+      "explanation": "A brief silence before a verdict draws every listener's focus."
+    },
+    {
+      "id": "s338-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing line with steady breath control.",
+      "targetSentence": "When we share the right metrics at a measured pace, conviction carries the room ↘.",
+      "phoneticTip": "Contrast /ʃ/ in \"share\" with /r/ in \"right\" and finish with steady airflow.",
+      "explanation": "Breath support prevents vocal fade on the final words of a sentence."
+    },
+    {
+      "id": "s338-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "three",
+        "tree"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your teeth for /θ/ in \"three\".",
+      "explanation": "Distinguishing /θ/ from /t/ keeps numbers like \"three\" crystal clear in briefings."
+    },
+    {
+      "id": "s338-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/v/ vs /f/).",
+      "targetSentence": "save",
+      "options": [
+        "safe",
+        "save"
+      ],
+      "correctOption": "save",
+      "minimalPair": {
+        "targetWord": "save",
+        "contrastWord": "safe",
+        "targetIpa": "/seɪv/",
+        "contrastIpa": "/seɪf/",
+        "phonemeContrast": "/v/ vs /f/"
+      },
+      "phoneticTip": "Hold vocal vibration through the final /v/ in \"save\".",
+      "explanation": "Voicing final /v/ avoids confusing \"save\" (verb) with \"safe\" (adjective)."
+    },
+    {
+      "id": "s338-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and transcribe this vocal coaching cue exactly.",
+      "targetSentence": "Control your rhythm and let a brief pause highlight the headline figure.",
+      "hint": "Watch the spelling of \"rhythm\" and \"headline\".",
+      "explanation": "Pausing right before key numbers gives stakeholders time to register impact."
+    },
+    {
+      "id": "s338-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type this executive delivery reminder.",
+      "targetSentence": "Clear syllable stress makes complex financial terms sound effortless.",
+      "hint": "Listen for \"syllable stress\" and \"effortless\".",
+      "explanation": "Consistent stress patterns reduce cognitive load for international listeners."
+    },
+    {
+      "id": "s338-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this pre-board vocal rehearsal dialogue in natural order.",
+      "targetSentence": "Coach: Try reading that revenue slide again with a slower cadence. CFO: Our gross margin rose four points, while operating costs stayed flat. Coach: Much better—that falling pitch at the end sounded genuinely authoritative.",
+      "dialogueLines": [
+        {
+          "speaker": "Coach",
+          "text": "Much better—that falling pitch at the end sounded genuinely authoritative."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try reading that revenue slide again with a slower cadence."
+        },
+        {
+          "speaker": "CFO",
+          "text": "Our gross margin rose four points, while operating costs stayed flat."
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try reading that revenue slide again with a slower cadence.",
+        "CFO: Our gross margin rose four points, while operating costs stayed flat.",
+        "Coach: Much better—that falling pitch at the end sounded genuinely authoritative."
+      ],
+      "explanation": "Coaching feedback follows prompt -> spoken rehearsal -> specific pitch praise."
+    },
+    {
+      "id": "s338-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this executive debrief on boardroom presence.",
+      "targetSentence": "CEO: Did my pacing feel rushed during the risk committee section? Advisor: Only on the third slide—taking a full breath there will project more composure. CEO: Good catch, I will pause right before stating our contingency plan.",
+      "dialogueLines": [
+        {
+          "speaker": "CEO",
+          "text": "Good catch, I will pause right before stating our contingency plan."
+        },
+        {
+          "speaker": "CEO",
+          "text": "Did my pacing feel rushed during the risk committee section?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Only on the third slide—taking a full breath there will project more composure."
+        }
+      ],
+      "correctOrder": [
+        "CEO: Did my pacing feel rushed during the risk committee section?",
+        "Advisor: Only on the third slide—taking a full breath there will project more composure.",
+        "CEO: Good catch, I will pause right before stating our contingency plan."
+      ],
+      "explanation": "Self-check -> targeted breath cue -> concrete adjustment for the next briefing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s338-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 337,
+      "prompt": "[Review from Stage 337] Complete the governance directive: \"It is essential that the board ___ the charter before adjournment.\"",
+      "targetSentence": "It is essential that the board ratify the charter before adjournment.",
+      "options": [
+        "ratify",
+        "ratifies",
+        "ratifying",
+        "ratified"
+      ],
+      "correctOption": "ratify",
+      "explanation": "Reviews Stage 337 mandative subjunctive with bare infinitive \"ratify\"."
+    },
+    {
+      "id": "s338-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 336,
+      "prompt": "[Review from Stage 336] Complete the inverted vision line: \"Not only ___ we sharpen positioning, we also widened our moat.\"",
+      "targetSentence": "Not only did we sharpen positioning, we also widened our moat.",
+      "options": [
+        "were",
+        "do",
+        "did",
+        "have"
+      ],
+      "correctOption": "did",
+      "explanation": "Reviews Stage 336 negative inversion \"Not only did we...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

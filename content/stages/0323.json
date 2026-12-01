@@ -1,0 +1,266 @@
+{
+  "stageId": 323,
+  "stageNumber": 323,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Pronunciation Check: Rhythm & Stress in Tech",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Full B2 spoken fluency calibration",
+  "vocabTheme": "Architecture & product narratives",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Full B2 spoken fluency calibration",
+    "grammarSummary": "English is stress-timed: punch the primary stressed syllables of key technical nouns and verbs while smoothly reducing unstressed function words (to, for, of, the) so architecture narratives flow naturally.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Our architecture routes live traffic through three regional nodes↗, keeping latency low↘.",
+      "I think the right rhythm makes complex product narratives sound effortless↘.",
+      "We worked on clear syllable stress↗, smooth linking↗, and crisp consonant endings↘."
+    ],
+    "indonesianNote": "Bahasa Indonesia cenderung memberi durasi suku kata yang merata, sedangkan bahasa Inggris berbasis tekanan (stress-timed). Tekan suku kata inti pada istilah teknis (AR-chi-tec-ture, re-LI-a-bil-i-ty) dan ringankan kata tugas agar narasi produk terdengar alami.",
+    "vocab": [
+      {
+        "word": "architecture",
+        "pos": "noun",
+        "ipa": "/ˈɑːrkɪtɛktʃər/",
+        "meaningEn": "The high-level structural design of a software system",
+        "glossId": "arsitektur sistem",
+        "example": "Our event-driven architecture handles ten thousand orders per minute."
+      },
+      {
+        "word": "narrative",
+        "pos": "noun",
+        "ipa": "/ˈnærətɪv/",
+        "meaningEn": "A clear storyline connecting technical work to user value",
+        "glossId": "narasi utama",
+        "example": "Anchor your demo around one customer narrative rather than feature lists."
+      },
+      {
+        "word": "throughput",
+        "pos": "noun",
+        "ipa": "/ˈθruːpʊt/",
+        "meaningEn": "The volume of tasks a system processes per second",
+        "glossId": "kapasitas pemrosesan",
+        "example": "Batching writes doubled our pipeline throughput overnight."
+      },
+      {
+        "word": "stress-timed",
+        "pos": "adjective",
+        "ipa": "/ˈstrɛs taɪmd/",
+        "meaningEn": "Spoken rhythm where stressed syllables occur at regular beats",
+        "glossId": "berirama tekanan",
+        "example": "Mastering stress-timed rhythm makes long technical sentences sound fluid."
+      },
+      {
+        "word": "articulate",
+        "pos": "verb",
+        "ipa": "/ɑːrˈtɪkjəleɪt/",
+        "meaningEn": "To pronounce sounds and ideas clearly and distinctly",
+        "glossId": "mengucapkan dengan jelas",
+        "example": "Articulate final consonants cleanly when speaking on remote video calls."
+      },
+      {
+        "word": "resilience",
+        "pos": "noun",
+        "ipa": "/rɪˈzɪljəns/",
+        "meaningEn": "A system's ability to recover smoothly from faults",
+        "glossId": "ketangguhan sistem",
+        "example": "Automated failover gives our checkout service regional resilience."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s323-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this architecture overview, punching the stressed syllables and gliding over function words.",
+      "targetSentence": "Our architecture splits read traffic across three zones↗ so every query stays right on target↘.",
+      "phoneticTip": "Stress AR-chi-tec-ture, THREE zones, and RIGHT on TAR-get; keep /θ/ crisp in \"three\".",
+      "explanation": "Strong content-word stress paired with reduced function words creates natural B2+ rhythm."
+    },
+    {
+      "id": "s323-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice clear /r/ vs /l/ contrast while keeping your narrative cadence smooth.",
+      "targetSentence": "Right after the load spike↗, our failover router shifted traffic to a lighter cluster↘.",
+      "phoneticTip": "Curl your tongue back without touching the roof for \"right\" and \"router\"; tap the ridge clearly for \"load\" and \"lighter\".",
+      "explanation": "Distinguishing /r/ and /l/ prevents confusion between key ops terms like \"road/load\" and \"right/light\"."
+    },
+    {
+      "id": "s323-ex03",
+      "type": "speak_phrase",
+      "prompt": "Speak this product narrative aloud with crisp /ɪ/ vs /iː/ vowel length.",
+      "targetSentence": "Teams that live inside our dashboard rarely leave the workspace during peak hours↘.",
+      "phoneticTip": "Keep \"live\" (/lɪv/) short and relaxed, then stretch \"leave\" (/liːv/) with wide lips.",
+      "explanation": "Accurate vowel length keeps fast product storytelling unambiguous on remote calls."
+    },
+    {
+      "id": "s323-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice crisp past-tense -ed endings in a deployment recap.",
+      "targetSentence": "We worked through the schema patch↗, fixed the memory leak↗, and waited for green metrics↘.",
+      "phoneticTip": "Say one syllable for \"worked\" (/wɜːrkt/) and \"fixed\" (/fɪkst/), and two clear syllables for \"waited\" (/ˈweɪtɪd/).",
+      "explanation": "Controlling -ed syllable count prevents rhythm stumbles during technical standups."
+    },
+    {
+      "id": "s323-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read this vocal-calibration reminder aloud with confident syllable stress.",
+      "targetSentence": "Clear syllable stress and steady rhythm make complex architecture sound effortless to executives↘.",
+      "phoneticTip": "Place primary stress on SYL-la-ble, RHY-thm, AR-chi-tec-ture, and EF-fort-less.",
+      "explanation": "Executives follow technical explanations much more easily when key nouns carry clear acoustic weight."
+    },
+    {
+      "id": "s323-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this closing resilience claim with crisp /ʃ/ vs /tʃ/ distinction.",
+      "targetSentence": "We share live telemetry across every region↗ so on-call engineers catch anomalies early↘.",
+      "phoneticTip": "Let air flow smoothly on \"share\" (/ʃ/), then release a crisp burst on \"catch\" (/tʃ/).",
+      "explanation": "Clean fricative-versus-affricate contrast sharpens technical clarity on compressed audio."
+    },
+    {
+      "id": "s323-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "road",
+      "options": [
+        "load",
+        "road"
+      ],
+      "correctOption": "road",
+      "minimalPair": {
+        "targetWord": "road",
+        "contrastWord": "load",
+        "targetIpa": "/roʊd/",
+        "contrastIpa": "/loʊd/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Listen for the bunched tongue glide of /r/ in \"road\", not the alveolar contact of /l/ in \"load\".",
+      "explanation": "\"Road\" begins with /r/, whereas \"load\" (common in server load) begins with clear /l/."
+    },
+    {
+      "id": "s323-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "live",
+      "options": [
+        "live",
+        "leave"
+      ],
+      "correctOption": "live",
+      "minimalPair": {
+        "targetWord": "live",
+        "contrastWord": "leave",
+        "targetIpa": "/lɪv/",
+        "contrastIpa": "/liːv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Notice the short, relaxed /ɪ/ vowel in \"live\" compared with the tense, longer /iː/ in \"leave\".",
+      "explanation": "Vowel length distinguishes \"live\" (/lɪv/) from \"leave\" (/liːv/)."
+    },
+    {
+      "id": "s323-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact technical storytelling sentence.",
+      "targetSentence": "I think our product narrative lands best when we share three concrete metrics.",
+      "hint": "Listen for \"product narrative\" and \"three concrete metrics\".",
+      "explanation": "Short, rhythmic phrasing keeps technical stories easy to follow."
+    },
+    {
+      "id": "s323-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact pronunciation coaching note.",
+      "targetSentence": "Keep your pitch steady on multi-syllable words so the final sound stays clear.",
+      "hint": "Listen for \"pitch steady\" and \"final sound\".",
+      "explanation": "Holding airflow through final consonants improves intelligibility on calls."
+    },
+    {
+      "id": "s323-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this architecture demo rehearsal exchange into logical order.",
+      "targetSentence": "Arif: Did my explanation of the caching architecture sound too fast? Grace: Your words were right, though equal stress on every syllable flattened the rhythm. Arif: Thanks, I will punch the core nouns and slow down before each metric.",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "Thanks, I will punch the core nouns and slow down before each metric."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Did my explanation of the caching architecture sound too fast?"
+        },
+        {
+          "speaker": "Grace",
+          "text": "Your words were right, though equal stress on every syllable flattened the rhythm."
+        }
+      ],
+      "correctOrder": [
+        "Arif: Did my explanation of the caching architecture sound too fast?",
+        "Grace: Your words were right, though equal stress on every syllable flattened the rhythm.",
+        "Arif: Thanks, I will punch the core nouns and slow down before each metric."
+      ],
+      "explanation": "Request feedback -> diagnose syllable-timed flatness -> plan concrete stress adjustment."
+    },
+    {
+      "id": "s323-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this tech-talk pronunciation warm-up.",
+      "targetSentence": "Elena: Which word in the throughput slide trips people up most often? Farhan: People often rush \"worked\" and \"asked\" or blur \"load\" with \"road\". Elena: Let's drill those pairs twice before we share the screen with clients.",
+      "dialogueLines": [
+        {
+          "speaker": "Farhan",
+          "text": "People often rush \"worked\" and \"asked\" or blur \"load\" with \"road\"."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Let's drill those pairs twice before we share the screen with clients."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Which word in the throughput slide trips people up most often?"
+        }
+      ],
+      "correctOrder": [
+        "Elena: Which word in the throughput slide trips people up most often?",
+        "Farhan: People often rush \"worked\" and \"asked\" or blur \"load\" with \"road\".",
+        "Elena: Let's drill those pairs twice before we share the screen with clients."
+      ],
+      "explanation": "Spot high-risk pronunciation pairs -> rehearse briefly -> present cleanly."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s323-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 318,
+      "prompt": "[Review from Stage 318] In a three-item executive list, how should your pitch move on the final item?",
+      "targetSentence": "Drop your pitch firmly on the final item to signal completion.",
+      "options": [
+        "Whisper the final item so listeners lean closer.",
+        "Keep a flat monotone across all three items without pausing.",
+        "Rise sharply on the final item so it sounds like an open question.",
+        "Drop your pitch firmly on the final item to signal completion."
+      ],
+      "correctOption": "Drop your pitch firmly on the final item to signal completion.",
+      "explanation": "Falling pitch on the third item closes a list with authority."
+    },
+    {
+      "id": "s323-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 258,
+      "prompt": "[Review from Stage 258] Where does the primary stress fall in the technical noun \"infrastructure\"?",
+      "targetSentence": "The primary stress falls on the first syllable: IN-fra-struc-ture.",
+      "options": [
+        "The primary stress falls on the first syllable: IN-fra-struc-ture.",
+        "The primary stress falls on the final syllable: in-fra-struc-TURE.",
+        "All four syllables carry identical heavy stress.",
+        "The primary stress falls on the second syllable: in-FRA-struc-ture."
+      ],
+      "correctOption": "The primary stress falls on the first syllable: IN-fra-struc-ture.",
+      "explanation": "\"IN-fra-struc-ture\" carries main stress on the first syllable."
+    }
+  ],
+  "contentStatus": "authored"
+}

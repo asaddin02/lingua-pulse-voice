@@ -1,0 +1,311 @@
+{
+  "stageId": 71,
+  "stageNumber": 71,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Talking About Your Hometown",
+  "focusTag": "there_is_are",
+  "grammarFocus": "There is/are + adjectives",
+  "vocabTheme": "Population, food, weather, sights",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "There is/are + adjectives",
+    "grammarSummary": "Describe your hometown by pairing \"There is a + adjective + singular noun\" and \"There are + adjective + plural nouns\".",
+    "grammarFormula": "There is (isn't) + a/an + singular noun | There are (aren't) + plural noun",
+    "grammarExamples": [
+      "There is a lively night market near the old square.",
+      "There are many tasty street food stalls in my hometown.",
+      "There isn't any snow, because the weather stays warm all year."
+    ],
+    "indonesianNote": "Gunakan \"There is\" untuk satu benda/tempat (\"There is a big harbor\") dan \"There are\" untuk lebih dari satu (\"There are many historic sights\"). Kata sifat selalu diletakkan sebelum kata benda.",
+    "vocab": [
+      {
+        "word": "hometown",
+        "pos": "noun",
+        "ipa": "/ˈhoʊmtaʊn/",
+        "meaningEn": "The city or town where you grew up",
+        "glossId": "kampung halaman",
+        "example": "My hometown is famous for its spicy noodle soup."
+      },
+      {
+        "word": "population",
+        "pos": "noun",
+        "ipa": "/ˌpɑːpjəˈleɪʃən/",
+        "meaningEn": "The total number of people living in a place",
+        "glossId": "jumlah penduduk",
+        "example": "Surabaya has a large and busy population."
+      },
+      {
+        "word": "sights",
+        "pos": "noun",
+        "ipa": "/saɪts/",
+        "meaningEn": "Interesting landmarks and places for visitors to see",
+        "glossId": "tempat wisata",
+        "example": "There are many colorful sights along the river."
+      },
+      {
+        "word": "local food",
+        "pos": "noun",
+        "ipa": "/ˈloʊkəl fuːd/",
+        "meaningEn": "Traditional dishes cooked in a specific city or region",
+        "glossId": "makanan lokal",
+        "example": "Visitors always love trying our warm local food."
+      },
+      {
+        "word": "lively",
+        "pos": "adjective",
+        "ipa": "/ˈlaɪvli/",
+        "meaningEn": "Full of energy, activity, and friendly people",
+        "glossId": "ramai dan hidup",
+        "example": "There is a lively street festival every August."
+      },
+      {
+        "word": "quiet",
+        "pos": "adjective",
+        "ipa": "/ˈkwaɪət/",
+        "meaningEn": "Peaceful and calm with very little noise",
+        "glossId": "tenang",
+        "example": "There are quiet beaches just outside the town."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s71-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a hometown park.",
+      "targetSentence": "There is a quiet park near the river.",
+      "wordTiles": [
+        "there",
+        "is",
+        "a",
+        "quiet",
+        "park",
+        "near",
+        "the",
+        "river",
+        "are",
+        "parks"
+      ],
+      "hint": "Start with \"There is a\".",
+      "explanation": "Use \"There is a\" + adjective + singular noun (\"quiet park\")."
+    },
+    {
+      "id": "s71-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about local food stalls.",
+      "targetSentence": "There are many tasty food stalls downtown.",
+      "wordTiles": [
+        "there",
+        "are",
+        "many",
+        "tasty",
+        "food",
+        "stalls",
+        "downtown",
+        "is",
+        "a"
+      ],
+      "hint": "Pair \"There are\" with the plural noun \"stalls\".",
+      "explanation": "Plural nouns require \"There are\", never \"There is\"."
+    },
+    {
+      "id": "s71-ex03",
+      "type": "word_bank",
+      "prompt": "Put this negative hometown fact into order.",
+      "targetSentence": "There is no subway in my small hometown.",
+      "wordTiles": [
+        "there",
+        "is",
+        "no",
+        "subway",
+        "in",
+        "my",
+        "small",
+        "hometown",
+        "are",
+        "subways"
+      ],
+      "hint": "Start with \"There is no\".",
+      "explanation": "\"There is no + singular noun\" states something a place does not have."
+    },
+    {
+      "id": "s71-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the description: \"There ___ two famous sights near the harbor.\"",
+      "targetSentence": "There are two famous sights near the harbor.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctOption": "are",
+      "explanation": "Use \"are\" because \"two famous sights\" is plural."
+    },
+    {
+      "id": "s71-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"___ there a good museum in your city?\"",
+      "targetSentence": "Is there a good museum in your city?",
+      "options": [
+        "Are",
+        "Has",
+        "Is",
+        "Do"
+      ],
+      "correctOption": "Is",
+      "explanation": "Invert to \"Is there a...\" when asking about one singular place."
+    },
+    {
+      "id": "s71-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence with correct plural agreement.",
+      "flawedSentence": "There is many lively markets in my hometown.",
+      "targetSentence": "There are many lively markets in my hometown.",
+      "options": [
+        "There is many lively markets in my hometown.",
+        "There am many lively markets in my hometown.",
+        "There are many lively markets in my hometown.",
+        "There have many lively markets in my hometown."
+      ],
+      "correctOption": "There are many lively markets in my hometown.",
+      "explanation": "Use \"There are\" (not \"There is\" or \"There have\") with plural \"markets\"."
+    },
+    {
+      "id": "s71-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact hometown description.",
+      "targetSentence": "There is warm weather and friendly local food here.",
+      "hint": "Listen for \"warm weather\" and \"local food\".",
+      "explanation": "\"There is\" works with uncountable nouns like \"weather\" and \"food\"."
+    },
+    {
+      "id": "s71-ex08",
+      "type": "speak_phrase",
+      "prompt": "Describe your hometown aloud with clear stress on adjectives.",
+      "targetSentence": "There are bright beaches and a lively night market nearby.",
+      "phoneticTip": "Stress \"bright\", \"lively\", and \"market\" to paint a vivid picture.",
+      "explanation": "Combining \"There are\" with descriptive adjectives makes hometown talks engaging."
+    },
+    {
+      "id": "s71-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ada banyak tempat wisata indah di kampung halaman saya.",
+      "prompt": "Translate into English: \"Ada banyak tempat wisata indah di kampung halaman saya.\"",
+      "targetSentence": "There are many beautiful sights in my hometown.",
+      "options": [
+        "There are many beautiful sights in my hometown.",
+        "My hometown has cold snow every summer.",
+        "There is one quiet hotel in my hometown.",
+        "We visited a small market yesterday afternoon."
+      ],
+      "correctOption": "There are many beautiful sights in my hometown.",
+      "explanation": "\"Ada banyak tempat wisata indah\" = There are many beautiful sights."
+    },
+    {
+      "id": "s71-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"There isn't much traffic on Sunday mornings.\"",
+      "targetSentence": "Tidak ada banyak kemacetan pada Minggu pagi.",
+      "options": [
+        "Jumlah penduduk kota ini sangat besar.",
+        "Cuaca di pantai sangat panas hari ini.",
+        "Ada banyak pasar malam pada Jumat sore.",
+        "Tidak ada banyak kemacetan pada Minggu pagi."
+      ],
+      "correctOption": "Tidak ada banyak kemacetan pada Minggu pagi.",
+      "explanation": "\"There isn't much traffic\" = Tidak ada banyak kemacetan."
+    },
+    {
+      "id": "s71-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each hometown word with its Indonesian meaning.",
+      "targetSentence": "Matched four hometown vocabulary words.",
+      "pairs": [
+        {
+          "left": "hometown",
+          "right": "kampung halaman"
+        },
+        {
+          "left": "population",
+          "right": "jumlah penduduk"
+        },
+        {
+          "left": "sights",
+          "right": "tempat wisata"
+        },
+        {
+          "left": "quiet",
+          "right": "tenang"
+        }
+      ],
+      "explanation": "Essential words for introducing where you grew up."
+    },
+    {
+      "id": "s71-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hometown chat into natural order.",
+      "targetSentence": "Kenji: What is your hometown like? Dewi: It is warm, and there are great food stalls. Kenji: That sounds delicious! Are there beaches nearby?",
+      "dialogueLines": [
+        {
+          "speaker": "Kenji",
+          "text": "That sounds delicious! Are there beaches nearby?"
+        },
+        {
+          "speaker": "Kenji",
+          "text": "What is your hometown like?"
+        },
+        {
+          "speaker": "Dewi",
+          "text": "It is warm, and there are great food stalls."
+        }
+      ],
+      "correctOrder": [
+        "Kenji: What is your hometown like?",
+        "Dewi: It is warm, and there are great food stalls.",
+        "Kenji: That sounds delicious! Are there beaches nearby?"
+      ],
+      "explanation": "Ask about the hometown -> describe weather and food -> ask a follow-up question."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s71-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 15,
+      "prompt": "[Review from Stage 15] Complete: \"___ are my favorite photos from Bali.\"",
+      "targetSentence": "These are my favorite photos from Bali.",
+      "options": [
+        "It",
+        "These",
+        "That",
+        "This"
+      ],
+      "correctOption": "These",
+      "explanation": "Reviews Stage 15 plural demonstrative \"These are\"."
+    },
+    {
+      "id": "s71-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 70,
+      "prompt": "[Review from Stage 70] Choose the sentence with correct present simple routine.",
+      "flawedSentence": "She usually take the bus to the city center.",
+      "targetSentence": "She usually takes the bus to the city center.",
+      "options": [
+        "She usually takes the bus to the city center.",
+        "She is usually take the bus to the city center.",
+        "She usually take the bus to the city center.",
+        "She usually taking the bus to the city center."
+      ],
+      "correctOption": "She usually takes the bus to the city center.",
+      "explanation": "Reviews Stage 70 third-person singular -s in present simple."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,200 @@
+{
+  "stageId": 70,
+  "stageNumber": 70,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "First Weekend in a New City",
+  "focusTag": "present_simple",
+  "grammarFocus": "A1 review: present simple & continuous",
+  "vocabTheme": "Cafe, transit, weather, new friends",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "A1 review: present simple & continuous",
+    "grammarSummary": "Use present simple for regular habits and city facts (\"I usually take the tram\") and present continuous for what is happening right now (\"I am drinking coffee\").",
+    "grammarFormula": "Subject (I/you/we/they) + base verb | (he/she/it) + verb-s/-es",
+    "grammarExamples": [
+      "I usually walk to the park every Saturday morning.",
+      "The corner cafe opens at seven every day.",
+      "Right now I am exploring my new neighborhood."
+    ],
+    "indonesianNote": "Bedakan kebiasaan rutin dengan kejadian saat ini: gunakan present simple (\"I take the train every morning\") untuk rutinitas, dan present continuous (\"I am waiting for the train now\") untuk aksi yang sedang berlangsung.",
+    "vocab": [
+      {
+        "word": "cafe",
+        "pos": "noun",
+        "ipa": "/kæˈfeɪ/",
+        "meaningEn": "A small shop serving coffee, tea, and light snacks",
+        "glossId": "kafe",
+        "example": "That sunny cafe makes great iced coffee."
+      },
+      {
+        "word": "transit",
+        "pos": "noun",
+        "ipa": "/ˈtrænzɪt/",
+        "meaningEn": "Public buses, trains, and trams in a city",
+        "glossId": "transportasi umum",
+        "example": "City transit runs smoothly even on weekends."
+      },
+      {
+        "word": "weather",
+        "pos": "noun",
+        "ipa": "/ˈwɛðər/",
+        "meaningEn": "The outside conditions like sun, rain, or wind",
+        "glossId": "cuaca",
+        "example": "The weather feels cool and breezy today."
+      },
+      {
+        "word": "neighbor",
+        "pos": "noun",
+        "ipa": "/ˈneɪbər/",
+        "meaningEn": "Someone who lives in the same building or street",
+        "glossId": "tetangga",
+        "example": "My neighbor always greets everyone with a smile."
+      },
+      {
+        "word": "explore",
+        "pos": "verb",
+        "ipa": "/ɪkˈsplɔːr/",
+        "meaningEn": "To walk around a new place to learn about it",
+        "glossId": "menjelajahi",
+        "example": "I love to explore quiet side streets on Sundays."
+      },
+      {
+        "word": "usually",
+        "pos": "adverb",
+        "ipa": "/ˈjuːʒuəli/",
+        "meaningEn": "Most of the time as a normal habit",
+        "glossId": "biasanya",
+        "example": "I usually drink tea before reading the news."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s70-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "It is your first Saturday morning in a new city. You meet a friendly local named Clara at a neighborhood coffee shop.",
+      "npcLine": "Hi! Are you new around here? I don't think I've seen you before.",
+      "prompt": "Introduce yourself and mention you usually visit cafes on weekends.",
+      "targetSentence": "Yes, I just moved here, and I usually drink coffee on Saturdays.",
+      "options": [
+        "Yes, I just moved here, and I am usually drinking coffee on Saturdays.",
+        "Yes, I just moved here, and I usually drink coffee on Saturdays.",
+        "Yes, I just moved here, and I usually drinks coffee on Saturdays.",
+        "No, I have lived on this street for years and never visit cafes."
+      ],
+      "correctOption": "Yes, I just moved here, and I usually drink coffee on Saturdays.",
+      "explanation": "Use present simple \"usually drink\" for regular weekend habits."
+    },
+    {
+      "id": "s70-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Clara smiles and asks how you get around the neighborhood.",
+      "npcLine": "Welcome to the area! How do you get to work during the week?",
+      "prompt": "Tell her you take the morning train and walk to the office.",
+      "targetSentence": "I take the early train and walk ten minutes to work.",
+      "options": [
+        "I take the early train and walk ten minutes to work.",
+        "I took the early train last Saturday to visit the park.",
+        "I takes the early train and walks ten minutes to work.",
+        "I am taking the early train every weekday morning to work."
+      ],
+      "correctOption": "I take the early train and walk ten minutes to work.",
+      "explanation": "Use base verbs \"take\" and \"walk\" with \"I\" for daily routines."
+    },
+    {
+      "id": "s70-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You both look out the window at the bright blue sky.",
+      "npcLine": "Does it always stay this sunny here in the morning?",
+      "prompt": "Share what you noticed about the local weather and ask about her habit.",
+      "targetSentence": "It often starts sunny, so do you walk in the park?",
+      "options": [
+        "It is often starting sunny, so are you walk in the park?",
+        "It often starts sunny, so I stay inside all morning.",
+        "It often starts sunny, so do you walk in the park?",
+        "It often start sunny, so does you walk in the park?"
+      ],
+      "correctOption": "It often starts sunny, so do you walk in the park?",
+      "explanation": "\"It\" takes \"starts\", and present simple questions with \"you\" use \"do you + base verb\"."
+    },
+    {
+      "id": "s70-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Clara points to a street map on your table.",
+      "npcLine": "What are you doing right now? Are you looking for a good lunch spot?",
+      "prompt": "Tell her you are checking the transit map to find the river market.",
+      "targetSentence": "Right now I am checking the transit map for the river market.",
+      "options": [
+        "Right now I am check the transit map for the river market.",
+        "Right now I am checking the transit map for the river market.",
+        "Right now I check the transit map for the river market.",
+        "I usually check the transit map on Sunday evenings at home."
+      ],
+      "correctOption": "Right now I am checking the transit map for the river market.",
+      "explanation": "Use present continuous \"am checking\" for an action happening right now."
+    },
+    {
+      "id": "s70-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Clara offers to show you the best bakery near the river market.",
+      "npcLine": "That market has amazing bread! It opens at ten. Want to walk there together?",
+      "prompt": "Accept warmly and say you always enjoy meeting new friends.",
+      "targetSentence": "Sure! I always enjoy exploring new places and meeting local friends.",
+      "options": [
+        "Sure! I am always enjoys exploring new places and meeting friends.",
+        "Sure! I always enjoying exploring new places and meeting friends.",
+        "No thanks, I prefer walking to the river market by myself.",
+        "Sure! I always enjoy exploring new places and meeting local friends."
+      ],
+      "correctOption": "Sure! I always enjoy exploring new places and meeting local friends.",
+      "explanation": "\"I always enjoy\" uses present simple naturally to express a general preference."
+    },
+    {
+      "id": "s70-turn06",
+      "type": "speak_phrase",
+      "prompt": "Now say your friendly closing line aloud as you head outside.",
+      "targetSentence": "Thanks, Clara! I usually take the bus, so walking today feels great.",
+      "phoneticTip": "Stress \"usually\", \"bus\", and \"great\" with warm energy.",
+      "explanation": "Combines a routine statement (\"usually take\") with an immediate reaction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s70-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 69,
+      "prompt": "[Review from Stage 69] Complete: \"We ___ going to visit the art museum tomorrow.\"",
+      "targetSentence": "We are going to visit the art museum tomorrow.",
+      "options": [
+        "is",
+        "am",
+        "do",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews Stage 69 \"We are going to + base verb\"."
+    },
+    {
+      "id": "s70-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 4,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dari mana asal kamu?",
+      "prompt": "[Review from Stage 4] Translate: \"Dari mana asal kamu?\"",
+      "targetSentence": "Where are you from?",
+      "options": [
+        "Where are you from?",
+        "Who are you from?",
+        "Where is you from?",
+        "What are you from?"
+      ],
+      "correctOption": "Where are you from?",
+      "explanation": "Reviews Stage 4 \"Where are you from?\" question."
+    }
+  ],
+  "contentStatus": "authored"
+}

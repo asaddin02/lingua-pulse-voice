@@ -1,0 +1,514 @@
+{
+  "testId": 28,
+  "code": "CAM-C2-CPE",
+  "title": "Cambridge-Style C2 Proficiency Practice",
+  "category": "Cambridge-Style Practice",
+  "scoringScale": "Estimated Scale 180-230 (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [
+    {
+      "id": "t28-read-1",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 5: Dense Critical Prose",
+      "prompt": "What central paradox does the author identify in modern digital cartography?",
+      "scriptOrPassage": "Every map is an exercise in disciplined omission, yet the polished ubiquity of satellite navigation has lulled users into mistaking a curated interface for an objective mirror of territory. By foregrounding commercial landmarks and algorithmic detours while stripping away topography, vernacular street names, and pedestrian textures, contemporary wayfinding apps deliver frictionless arrival at the cost of spatial literacy. We traverse cities with unprecedented precision while knowing ever less of the ground beneath our feet, outsourcing our cognitive map to a proprietary lens whose priorities seldom align with civic curiosity.",
+      "options": [
+        "Greater navigational precision has coincided with an erosion of users' internal sense of place.",
+        "Satellite imagery is too low-resolution to display topographical details accurately.",
+        "Navigation apps frequently direct drivers onto slower routes to promote local businesses.",
+        "Historical paper maps contained more commercial advertising than digital platforms."
+      ],
+      "correctOption": "Greater navigational precision has coincided with an erosion of users' internal sense of place.",
+      "explanation": "The author highlights the paradox that we 'traverse cities with unprecedented precision while knowing ever less of the ground beneath our feet'."
+    },
+    {
+      "id": "t28-read-2",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 5: Dense Critical Prose",
+      "prompt": "What does the writer imply about literary translations that read with effortless fluency in the target language?",
+      "scriptOrPassage": "Reviewers routinely lavish praise on a translated novel by remarking that it 'reads as though it had been written directly in English.' Yet seasoned translators regard that compliment with wry unease. Smoothing away every syntactic cadence, idiomatic register, and cultural friction of the original can quietly domesticate a foreign sensibility, reassuring readers that distant worlds think exactly as they do. A braver rendering retains just enough productive strangeness to remind the reader that crossing a linguistic border ought to unsettle, not merely flatter, one's habitual ear.",
+      "options": [
+        "They are invariably produced by automated software rather than human linguists.",
+        "They deliberately distort the plot to suit local publishing conventions.",
+        "They can erase the distinctive cultural and stylistic texture of the source work.",
+        "They are the only translations capable of achieving commercial success abroad."
+      ],
+      "correctOption": "They can erase the distinctive cultural and stylistic texture of the source work.",
+      "explanation": "The writer suggests that smoothing away syntactic cadence and cultural friction 'quietly domesticate[s] a foreign sensibility'."
+    },
+    {
+      "id": "t28-read-3",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 5: Dense Critical Prose",
+      "prompt": "Why does the author express skepticism toward algorithmic scoring of creative works?",
+      "scriptOrPassage": "Streaming platforms and literary agencies increasingly deploy predictive analytics to gauge a script's 'emotional arc' or a song's 'skip-resistance' before a single viewer encounters it. Such models excel at distilling what has already gratified past audiences into tidy statistical templates. Their blind spot, however, is structural: a genuinely original work alters the criteria by which it must be judged, often jarring listeners on first exposure before slowly reshaping taste. Measuring novelty strictly against historical averages does not merely predict consensus; it actively manufactures mediocrity.",
+      "options": [
+        "Streaming platforms refuse to disclose their scoring formulas to musicians.",
+        "Evaluating originality against past averages penalizes works that redefine artistic taste.",
+        "Audiences prefer to discover unfamiliar art strictly through newspaper critics.",
+        "Predictive models lack sufficient computing power to analyze long-form scripts."
+      ],
+      "correctOption": "Evaluating originality against past averages penalizes works that redefine artistic taste.",
+      "explanation": "The author argues that truly original works alter the criteria by which they are judged, so measuring them against historical averages manufactures mediocrity."
+    },
+    {
+      "id": "t28-read-4",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 5: Dense Critical Prose",
+      "prompt": "What methodological caution does the paleoclimatologist's metaphor of 'archival silence' convey?",
+      "scriptOrPassage": "Reconstructing pre-industrial droughts from monastic chronicles and harbor ledgers demands a vigilance akin to reading between the lines of a reticent witness. Scribes diligently recorded famine when grain tithes collapsed or royal processions were summoned to pray for rain, yet remained mute during equally severe dry spells that struck subsistence pastoralists beyond the tax collector's ledger. Treating this archival silence as evidence of climatic calm mistakes administrative indifference for meteorological reality—a distortion that only physical proxies such as tree rings and lake sediments can rectify.",
+      "options": [
+        "Tree-ring analysis consistently contradicts harbor ledgers from the same centuries.",
+        "Monastic chronicles are entirely unreliable and should be excluded from climate studies.",
+        "Medieval tax collectors deliberately falsified grain harvest figures during famines.",
+        "The absence of written records for a drought may reflect institutional blind spots rather than normal weather."
+      ],
+      "correctOption": "The absence of written records for a drought may reflect institutional blind spots rather than normal weather.",
+      "explanation": "The passage warns that treating archival silence as climatic calm 'mistakes administrative indifference for meteorological reality'."
+    },
+    {
+      "id": "t28-read-5",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 5: Dense Critical Prose",
+      "prompt": "What is the writer's underlying critique of 'frictionless' consumer hardware design?",
+      "scriptOrPassage": "Sealed aluminum chassis and proprietary fasteners are marketed as triumphs of minimalist elegance, sparing owners from ever confronting a loose screw or visible seam. Beneath that sleek veneer, however, lies a subtle redistribution of agency: when a device cannot be opened without specialist heat guns and voided warranties, ownership quietly degrades into a temporary lease. The consumer retains the title deed to the hardware, yet forfeits the practical sovereignty to inspect, mend, or repurpose what they nominally possess.",
+      "options": [
+        "Unrepairable design strips buyers of meaningful autonomy over the objects they own.",
+        "Aluminum casings are less aesthetically appealing than traditional plastic housings.",
+        "Specialist repair tools are unnecessarily hazardous for amateur hobbyists.",
+        "Minimalist hardware typically fails sooner than older mechanical appliances."
+      ],
+      "correctOption": "Unrepairable design strips buyers of meaningful autonomy over the objects they own.",
+      "explanation": "The writer argues that sealed, unrepairable hardware degrades ownership into a temporary lease and forfeits 'practical sovereignty' over one's possessions."
+    },
+    {
+      "id": "t28-read-6",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 6: Gapped Text",
+      "prompt": "Choose the sentence that best restores thematic and cohesive flow to the gap [___].",
+      "scriptOrPassage": "For much of the twentieth century, economists treated unpaid domestic care—raising children, tending elderly relatives, maintaining households—as an invisible backdrop rather than an engine of national wealth. Gross Domestic Product dutifully registered the wages of a hired cleaner yet assigned zero value to identical labor performed within a family. [___] Once those omitted hours are priced conservatively, it becomes untenable to design fiscal policy as though market productivity floated free of social reproduction.",
+      "options": [
+        "Even so, most households preferred to keep their private financial records confidential.",
+        "Consequently, commercial cleaning franchises expanded rapidly throughout suburban districts.",
+        "By contrast, industrial manufacturing output declined steadily after the 1970s.",
+        "Feminist economists challenged this accounting blind spot by developing time-use satellites that quantify care work alongside market output."
+      ],
+      "correctOption": "Feminist economists challenged this accounting blind spot by developing time-use satellites that quantify care work alongside market output.",
+      "explanation": "This sentence introduces the measurement of 'those omitted hours' referenced in the final sentence ('Once those omitted hours are priced conservatively...')."
+    },
+    {
+      "id": "t28-read-7",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 6: Gapped Text",
+      "prompt": "Choose the sentence that best restores thematic and cohesive flow to the gap [___].",
+      "scriptOrPassage": "Legal philosophers often remark that statutes drafted in crystalline, hyper-specific prose paradoxically invite more litigation than broadly framed principles. Where a rule enumerates twenty prohibited behaviors in exhaustive detail, resourceful actors treat the twenty-first unlisted variant as implicitly sanctioned. [___] Far from guaranteeing predictability, excessive codification can degenerate into an endless cat-and-mouse game between drafters and loophole hunters.",
+      "options": [
+        "In addition, legal dictionaries have grown significantly thicker over the past century.",
+        "Conversely, a principled standard compels courts and citizens alike to weigh the underlying spirit of the law against novel conduct.",
+        "As a result, most international treaties avoid defining technical terms altogether.",
+        "By the same token, judges rarely consult parliamentary debates when interpreting tax codes."
+      ],
+      "correctOption": "Conversely, a principled standard compels courts and citizens alike to weigh the underlying spirit of the law against novel conduct.",
+      "explanation": "'Conversely' provides the exact contrast between hyper-specific enumeration and broadly framed principles before the closing synthesis on excessive codification."
+    },
+    {
+      "id": "t28-read-8",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 6: Gapped Text",
+      "prompt": "Choose the sentence that best restores thematic and cohesive flow to the gap [___].",
+      "scriptOrPassage": "Botanical gardens originated in Renaissance Europe not as serene leisure parks, but as geopolitical instruments of empire. Imperial expeditions shipped rubber seedlings, cinchona bark, and spice cuttings across oceans to acclimatize lucrative crops in rival colonies. [___] Acknowledging that tangled provenance does not diminish their contemporary conservation mission; rather, it clarifies why equitable benefit-sharing with source nations remains an ethical imperative today.",
+      "options": [
+        "Modern visitors admiring a Victorian glasshouse seldom realize how deeply its collections were entangled with colonial extraction.",
+        "Nevertheless, Renaissance botanists had already mastered automated greenhouse irrigation.",
+        "For this reason, many municipal gardens have replaced exotic orchids with native grasses.",
+        "Similarly, maritime insurers refused to underwrite voyages carrying perishable plant specimens."
+      ],
+      "correctOption": "Modern visitors admiring a Victorian glasshouse seldom realize how deeply its collections were entangled with colonial extraction.",
+      "explanation": "It bridges the imperial history with 'Acknowledging that tangled provenance' in the concluding sentence."
+    },
+    {
+      "id": "t28-read-9",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 7: Multiple Matching",
+      "prompt": "Which scholar warns that chasing short-term measurable outputs can distort the fundamental nature of scientific inquiry?",
+      "scriptOrPassage": "A) Prof. Halvorsen: Funding agencies obsessed with quarterly deliverables inadvertently penalize slow, speculative inquiries whose breakthroughs defy neat timetables; had penicillin or CRISPR been judged on three-year milestones, neither might have survived review.\nB) Dr. Okafor: Interdisciplinarity is celebrated in university brochures yet starved in practice, because departmental hiring committees still struggle to evaluate scholars whose publications straddle two methodological traditions.\nC) Prof. Castellanos: Replicability crises are less a symptom of individual misconduct than of a publishing ecosystem that rewards startling novelty while relegating null results to the file drawer.\nD) Dr. Lindqvist: Involving citizen-science volunteers in biodiversity surveys does more than expand sample sizes; it demystifies empirical uncertainty for communities that might otherwise view expert consensus with suspicion.",
+      "options": [
+        "Dr. Okafor",
+        "Prof. Castellanos",
+        "Prof. Halvorsen",
+        "Dr. Lindqvist"
+      ],
+      "correctOption": "Prof. Halvorsen",
+      "explanation": "Prof. Halvorsen criticizes funding agencies' obsession with quarterly deliverables and three-year milestones for penalizing slow, speculative inquiry."
+    },
+    {
+      "id": "t28-read-10",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 7: Multiple Matching",
+      "prompt": "Which scholar attributes a systemic flaw in research reliability to editorial incentives rather than personal dishonesty?",
+      "scriptOrPassage": "A) Prof. Halvorsen: Funding agencies obsessed with quarterly deliverables inadvertently penalize slow, speculative inquiries whose breakthroughs defy neat timetables; had penicillin or CRISPR been judged on three-year milestones, neither might have survived review.\nB) Dr. Okafor: Interdisciplinarity is celebrated in university brochures yet starved in practice, because departmental hiring committees still struggle to evaluate scholars whose publications straddle two methodological traditions.\nC) Prof. Castellanos: Replicability crises are less a symptom of individual misconduct than of a publishing ecosystem that rewards startling novelty while relegating null results to the file drawer.\nD) Dr. Lindqvist: Involving citizen-science volunteers in biodiversity surveys does more than expand sample sizes; it demystifies empirical uncertainty for communities that might otherwise view expert consensus with suspicion.",
+      "options": [
+        "Dr. Okafor",
+        "Dr. Lindqvist",
+        "Prof. Halvorsen",
+        "Prof. Castellanos"
+      ],
+      "correctOption": "Prof. Castellanos",
+      "explanation": "Prof. Castellanos explicitly states that replicability crises stem less from individual misconduct than from a publishing ecosystem favoring novelty over null results."
+    },
+    {
+      "id": "t28-read-11",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 7: Multiple Matching",
+      "prompt": "Which scholar points out a contradiction between institutional rhetoric and career-evaluation practices?",
+      "scriptOrPassage": "A) Prof. Halvorsen: Funding agencies obsessed with quarterly deliverables inadvertently penalize slow, speculative inquiries whose breakthroughs defy neat timetables; had penicillin or CRISPR been judged on three-year milestones, neither might have survived review.\nB) Dr. Okafor: Interdisciplinarity is celebrated in university brochures yet starved in practice, because departmental hiring committees still struggle to evaluate scholars whose publications straddle two methodological traditions.\nC) Prof. Castellanos: Replicability crises are less a symptom of individual misconduct than of a publishing ecosystem that rewards startling novelty while relegating null results to the file drawer.\nD) Dr. Lindqvist: Involving citizen-science volunteers in biodiversity surveys does more than expand sample sizes; it demystifies empirical uncertainty for communities that might otherwise view expert consensus with suspicion.",
+      "options": [
+        "Dr. Okafor",
+        "Prof. Halvorsen",
+        "Dr. Lindqvist",
+        "Prof. Castellanos"
+      ],
+      "correctOption": "Dr. Okafor",
+      "explanation": "Dr. Okafor contrasts university brochures celebrating interdisciplinarity with hiring committees that struggle to assess cross-disciplinary scholars."
+    },
+    {
+      "id": "t28-read-12",
+      "section": "reading",
+      "partLabel": "C2 Reading Part 7: Multiple Matching",
+      "prompt": "Which scholar emphasizes an epistemic benefit to public trust beyond mere data collection?",
+      "scriptOrPassage": "A) Prof. Halvorsen: Funding agencies obsessed with quarterly deliverables inadvertently penalize slow, speculative inquiries whose breakthroughs defy neat timetables; had penicillin or CRISPR been judged on three-year milestones, neither might have survived review.\nB) Dr. Okafor: Interdisciplinarity is celebrated in university brochures yet starved in practice, because departmental hiring committees still struggle to evaluate scholars whose publications straddle two methodological traditions.\nC) Prof. Castellanos: Replicability crises are less a symptom of individual misconduct than of a publishing ecosystem that rewards startling novelty while relegating null results to the file drawer.\nD) Dr. Lindqvist: Involving citizen-science volunteers in biodiversity surveys does more than expand sample sizes; it demystifies empirical uncertainty for communities that might otherwise view expert consensus with suspicion.",
+      "options": [
+        "Prof. Castellanos",
+        "Prof. Halvorsen",
+        "Dr. Lindqvist",
+        "Dr. Okafor"
+      ],
+      "correctOption": "Dr. Lindqvist",
+      "explanation": "Dr. Lindqvist notes that citizen science does more than expand sample sizes—it demystifies empirical uncertainty and eases suspicion of expert consensus."
+    }
+  ],
+  "grammarVocabItems": [
+    {
+      "id": "t28-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the word that completes the C2 collocation: \"Withholding safety test anomalies from regulators was widely condemned as ___ to reckless endangerment.\"",
+      "options": [
+        "commensurate",
+        "tantamount",
+        "analogous",
+        "synonymous"
+      ],
+      "correctOption": "tantamount",
+      "explanation": "'Tantamount to' means virtually equivalent in effect or seriousness, especially regarding wrongdoing."
+    },
+    {
+      "id": "t28-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the word that completes the idiomatic expression: \"The tribunal's findings ___ in the face of every assurance the minister had offered parliament.\"",
+      "options": [
+        "stand",
+        "run",
+        "fly",
+        "turn"
+      ],
+      "correctOption": "fly",
+      "explanation": "'Fly in the face of' is a C2 idiom meaning to directly contradict or defy established facts or claims."
+    },
+    {
+      "id": "t28-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 1: Multiple-Choice Cloze",
+      "prompt": "Choose the word that completes the C2 idiom: \"After months of fruitless mediation, the two municipal committees remain at ___ over how to redevelop the historic waterfront.\"",
+      "options": [
+        "impasse",
+        "loggerheads",
+        "stalemate",
+        "deadlock"
+      ],
+      "correctOption": "loggerheads",
+      "explanation": "'At loggerheads (over something)' is a fixed C2 idiom meaning in fierce disagreement; 'impasse', 'stalemate', and 'deadlock' require an article or different preposition."
+    },
+    {
+      "id": "t28-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that best completes the formal conditional: \"___ it not for the archivist's meticulous cross-indexing, the correspondence would have remained lost.\"",
+      "options": [
+        "Was",
+        "Had",
+        "Should",
+        "Were"
+      ],
+      "correctOption": "Were",
+      "explanation": "'Were it not for + noun phrase' is the formal inverted second conditional structure ('If it were not for...')."
+    },
+    {
+      "id": "t28-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that completes the concessive idiom: \"The economic outlook is undeniably brighter; ___ that as it may, fiscal discipline remains essential.\"",
+      "options": [
+        "be",
+        "let",
+        "were",
+        "have"
+      ],
+      "correctOption": "be",
+      "explanation": "'Be that as it may' is a fixed formal concessive expression using the present subjunctive 'be'."
+    },
+    {
+      "id": "t28-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 2: Open Cloze (MCQ)",
+      "prompt": "Choose the single word that completes the fronted concession: \"___ as I admire the playwright's lyrical dialogue, the third act collapses under its own didacticism.\"",
+      "options": [
+        "Far",
+        "So",
+        "Much",
+        "Well"
+      ],
+      "correctOption": "Much",
+      "explanation": "'Much as + subject + verb' is a formal concessive clause meaning 'Although I very much...'."
+    },
+    {
+      "id": "t28-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Coastal resilience is ___ (EXTRICATE) linked to the health of upstream mangrove ecosystems.\"",
+      "options": [
+        "unextricably",
+        "inextricably",
+        "extricably",
+        "inextrication"
+      ],
+      "correctOption": "inextricably",
+      "explanation": "'Inextricably linked' is a high-register C2 collocation meaning impossible to separate."
+    },
+    {
+      "id": "t28-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Once the auditors uncovered the off-book liabilities, the chief executive's position became utterly ___ (TENANT).\"",
+      "options": [
+        "untenable",
+        "intenably",
+        "distenable",
+        "tenability"
+      ],
+      "correctOption": "untenable",
+      "explanation": "'Untenable' (from the same root as 'tenant' / Latin tenere, to hold) means impossible to defend or maintain."
+    },
+    {
+      "id": "t28-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 3: Word Formation",
+      "prompt": "Choose the correct form of the word in brackets: \"Voters grew weary of the spokesperson's constant ___ (EQUIVOCAL) whenever pressed for concrete budget figures.\"",
+      "options": [
+        "unequivocal",
+        "equivocatingly",
+        "equivocated",
+        "equivocation"
+      ],
+      "correctOption": "equivocation",
+      "explanation": "The abstract noun 'equivocation' means the use of evasive or ambiguous language to conceal the truth."
+    },
+    {
+      "id": "t28-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word SHORT: \"Restoring the flood-damaged cathedral in under eighteen months was genuinely miraculous.\" -> \"Restoring the flood-damaged cathedral in under eighteen months was ___ miraculous.\"",
+      "options": [
+        "no short of",
+        "nothing short of",
+        "not short from",
+        "anything short of"
+      ],
+      "correctOption": "nothing short of",
+      "explanation": "'Nothing short of' is a C2 emphatic phrase meaning 'no less than / genuinely'."
+    },
+    {
+      "id": "t28-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word IN: \"The urban renewal plan attracted harsh criticism from heritage conservationists.\" -> \"The urban renewal plan ___ harsh criticism from heritage conservationists.\"",
+      "options": [
+        "fell in for",
+        "came in to",
+        "went in with",
+        "came in for"
+      ],
+      "correctOption": "came in for",
+      "explanation": "'Come in for [criticism/praise]' is an idiomatic C2 phrasal verb meaning to receive or be subjected to."
+    },
+    {
+      "id": "t28-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "C2 Use of English Part 4: Key Word Transformation",
+      "prompt": "Complete the second sentence using the key word REASON: \"It is completely logical that smaller publishers struggle when distribution monopolies raise fees.\" -> \"It ___ that smaller publishers struggle when distribution monopolies raise fees.\"",
+      "options": [
+        "falls to reason",
+        "sits with reason",
+        "stands to reason",
+        "holds to reason"
+      ],
+      "correctOption": "stands to reason",
+      "explanation": "'It stands to reason that...' is a fixed C2 idiom meaning 'it is obvious or logically inescapable that...'."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t28-spk-1",
+      "partLabel": "C2 Speaking Part 1: Interview",
+      "prompt": "In what ways has your sense of what constitutes a 'well-spent' day evolved over the past decade, and what forces—cultural or personal—drove that shift?",
+      "bulletPoints": [
+        "Productivity metrics vs. unhurried reflection",
+        "External social expectations you have outgrown",
+        "How your current habits reflect that redefinition"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t28-spk-2",
+      "partLabel": "C2 Speaking Part 1: Interview",
+      "prompt": "Do you think fluency in an additional language subtly alters how a speaker frames arguments or inhabits social roles? Reflect on your own experience.",
+      "bulletPoints": [
+        "Register, directness, and humor across languages",
+        "Nuances that resist tidy translation",
+        "Whether language shapes temperament or merely reveals it"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t28-spk-3",
+      "partLabel": "C2 Speaking Part 1: Interview",
+      "prompt": "When you encounter a widely accepted consensus in your profession or community, what makes you decide whether to defer to it or interrogate its premises?",
+      "bulletPoints": [
+        "Distinguishing healthy skepticism from contrarianism",
+        "The social cost of questioning institutional orthodoxy",
+        "A concrete instance where challenging an assumption paid off"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 60
+    },
+    {
+      "id": "t28-spk-4",
+      "partLabel": "C2 Speaking Part 2: Long Turn (Analytical Comparison)",
+      "prompt": "Sustained Long Turn: Examine the tension between memory and reinvention in public spaces by comparing two scenarios—(A) a meticulously reconstructed historic square where modern signage is banned, and (B) a former industrial shipyard converted into a vibrant mixed-use cultural district. How should cities decide what to freeze in time and what to transform?",
+      "bulletPoints": [
+        "Authenticity vs. theatrical 'museumification' of heritage",
+        "Whose histories are preserved or erased during adaptive reuse",
+        "Balancing aesthetic continuity with living civic utility"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t28-spk-5",
+      "partLabel": "C2 Speaking Part 2: Long Turn (Analytical Comparison)",
+      "prompt": "Sustained Long Turn: Compare two models of public discourse—(A) a televised formal debate governed by strict time limits and adversarial rebuttals, and (B) a deliberative citizens' assembly where randomly selected residents spend weekends questioning experts before drafting consensus recommendations. Evaluate which format better serves democratic legitimacy in polarized societies.",
+      "bulletPoints": [
+        "Performative rhetoric vs. collaborative fact-finding",
+        "Visibility and public accountability in each format",
+        "Structural limitations of scaling deliberative democracy"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t28-spk-6",
+      "partLabel": "C2 Speaking Part 2: Long Turn (Analytical Comparison)",
+      "prompt": "Sustained Long Turn: Compare two conceptions of technological progress—(A) designing autonomous systems that eliminate human intervention altogether, and (B) building 'centaur' tools that amplify human judgment while keeping operators accountable. Discuss the ethical and cognitive stakes of choosing one paradigm over the other.",
+      "bulletPoints": [
+        "Skill atrophy when operators become passive monitors",
+        "Moral responsibility when automated systems fail",
+        "Domains where full automation is warranted vs. hazardous"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t28-spk-7",
+      "partLabel": "C2 Speaking Part 3: Collaborative Decision-Making",
+      "prompt": "An international bioethics commission must draft governing principles for human-enhancement technologies (cognitive, genetic, and sensory). Weigh the competing criteria below and negotiate which TWO principles should serve as non-negotiable guardrails.",
+      "bulletPoints": [
+        "Strict prohibition of heritable edits until multi-generational safety is proven",
+        "Equitable public access so enhancements do not entrench biological class divides",
+        "Individual bodily autonomy for informed consenting adults",
+        "Mandatory international transparency registries for all private trials",
+        "Preserving human neurodiversity against coercive workplace norms"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t28-spk-8",
+      "partLabel": "C2 Speaking Part 3: Collaborative Decision-Making",
+      "prompt": "A consortium of national archives faces a severe budget squeeze while trying to preserve both physical manuscripts and ephemeral born-digital culture (websites, social media, software). Evaluate the five triage strategies below and agree on the most defensible long-term framework.",
+      "bulletPoints": [
+        "Prioritizing fragile pre-1900 physical holdings at imminent risk of decay",
+        "Partnering with private tech platforms to archive digital culture in exchange for data access",
+        "Using automated sampling to capture representative snapshots of everyday online life",
+        "Delegating regional curation to community-led oral history collectives",
+        "Investing primarily in open-source format-migration standards rather than raw storage"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t28-spk-9",
+      "partLabel": "C2 Speaking Part 3: Collaborative Decision-Making",
+      "prompt": "A sovereign climate-adaptation fund must allocate scarce capital across vulnerable regions over the next thirty years. Debate the ethical and practical trade-offs of the five allocation rules below and reach a defensible recommendation.",
+      "bulletPoints": [
+        "Funding high-density coastal mega-cities where seawalls protect the most economic output",
+        "Prioritizing low-income island communities facing existential displacement",
+        "Supporting managed retreat and inland relocation over defensive infrastructure",
+        "Requiring strict governance audits that may delay aid to fragile states",
+        "Investing in open-licensed drought-resistant agriculture benefiting entire continents"
+      ],
+      "prepSeconds": 20,
+      "speakSeconds": 120
+    },
+    {
+      "id": "t28-spk-10",
+      "partLabel": "C2 Speaking Part 4: Follow-up Discussion",
+      "prompt": "Does the pursuit of radical human enhancement threaten the shared vulnerability that underpins empathy and moral solidarity, or is that fear merely an echo of past anxieties over medicine?",
+      "bulletPoints": [
+        "Historical shifts in the boundary between therapy and enhancement",
+        "How competitive pressures turn 'optional' upgrades into de facto mandates",
+        "Whether moral solidarity depends on biological sameness"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t28-spk-11",
+      "partLabel": "C2 Speaking Part 4: Follow-up Discussion",
+      "prompt": "In an era of near-infinite digital storage, is humanity in danger of losing the healthy capacity to forget—or are we paradoxically entering a 'digital dark age' of obsolete formats?",
+      "bulletPoints": [
+        "Psychological and civic value of allowing past mistakes to fade",
+        "Fragility of proprietary cloud ecosystems compared to acid-free paper",
+        "Who holds the power to curate collective memory"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 90
+    },
+    {
+      "id": "t28-spk-12",
+      "partLabel": "C2 Speaking Part 4: Follow-up Discussion",
+      "prompt": "When global crises force trade-offs between utilitarian efficiency and distributive justice, what institutional mechanisms can prevent the most vulnerable populations from being treated as acceptable losses?",
+      "bulletPoints": [
+        "Limits of cost-benefit analysis when valuing non-market cultural loss",
+        "Representation of affected communities in capital allocation",
+        "The gap between international moral commitments and domestic politics"
+      ],
+      "prepSeconds": 15,
+      "speakSeconds": 90
+    }
+  ],
+  "writingPrompts": []
+}

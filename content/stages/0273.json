@@ -1,0 +1,267 @@
+{
+  "stageId": 273,
+  "stageNumber": 273,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Pacing, Pauses & Emphasis in Demos",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Strategic 1-second pauses before key metrics",
+  "vocabTheme": "Highlights, aha-moment, transitions",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Strategic 1-second pauses before key metrics",
+    "grammarSummary": "Slow down before revealing a headline number, hold a crisp one-second pause, and land on the key figure with clear syllable stress and a steady falling pitch.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "After switching to automated alerts, response time dropped... by three full minutes ↘.",
+      "Notice the highlight right here... they cut manual handoffs in half ↘.",
+      "Let's pause on that transition before we share the live forecast ↗."
+    ],
+    "indonesianNote": "Banyak presenter berbicara terlalu cepat saat gugup. Jeda satu detik tepat sebelum angka utama memberi waktu bagi audiens untuk menangkap pesan dan membuat intonasi bahasa Inggris terdengar lebih berwibawa.",
+    "vocab": [
+      {
+        "word": "pacing",
+        "pos": "noun",
+        "ipa": "/ˈpeɪsɪŋ/",
+        "meaningEn": "The speed and rhythm used while speaking to an audience",
+        "glossId": "pengaturan tempo bicara",
+        "example": "Calm pacing helps listeners absorb complex product metrics."
+      },
+      {
+        "word": "highlight",
+        "pos": "noun",
+        "ipa": "/ˈhaɪlaɪt/",
+        "meaningEn": "The most important or memorable point in a presentation",
+        "glossId": "sorotan utama",
+        "example": "The checkout speed gain was the biggest highlight of the demo."
+      },
+      {
+        "word": "transition",
+        "pos": "noun",
+        "ipa": "/trænˈzɪʃən/",
+        "meaningEn": "A smooth bridge from one topic or screen to another",
+        "glossId": "transisi antarbagian",
+        "example": "A brief transition signals when you move from problem to solution."
+      },
+      {
+        "word": "emphasis",
+        "pos": "noun",
+        "ipa": "/ˈɛmfəsɪs/",
+        "meaningEn": "Extra vocal stress placed on a word for importance",
+        "glossId": "penekanan vokal",
+        "example": "Put clear emphasis on the percentage change so stakeholders notice it."
+      },
+      {
+        "word": "aha-moment",
+        "pos": "noun",
+        "ipa": "/ɑːˈhɑː ˈmoʊmənt/",
+        "meaningEn": "The instant a listener suddenly grasps a product's value",
+        "glossId": "momen pencerahan",
+        "example": "Let the screen breathe right after the aha-moment lands."
+      },
+      {
+        "word": "cadence",
+        "pos": "noun",
+        "ipa": "/ˈkeɪdəns/",
+        "meaningEn": "The natural rise and fall of voice rhythm in speech",
+        "glossId": "irama tutur",
+        "example": "A steady cadence keeps remote audiences engaged during long walkthroughs."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s273-ex01",
+      "type": "speak_phrase",
+      "prompt": "Hold a one-second pause before saying the key figure with falling pitch.",
+      "targetSentence": "Within three weeks, they cut ticket triage time by forty percent ↘.",
+      "phoneticTip": "Keep /θ/ crisp in \"three\", pause after \"by\", and drop pitch on \"forty percent\".",
+      "explanation": "A brief pause before a headline number builds anticipation and clarity."
+    },
+    {
+      "id": "s273-ex02",
+      "type": "speak_phrase",
+      "prompt": "Shadow this smooth transition between demo screens.",
+      "targetSentence": "Now let's leave the setup tab and share the live forecast view ↘.",
+      "phoneticTip": "Hold the long /iː/ in \"leave\" and keep /ʃ/ smooth in \"share\".",
+      "explanation": "Clear vocal signposts prevent remote viewers from losing context."
+    },
+    {
+      "id": "s273-ex03",
+      "type": "speak_phrase",
+      "prompt": "Practice stressing the contrast word to create an aha-moment.",
+      "targetSentence": "Instead of waiting a full day, analysts get the right answer in seconds ↘.",
+      "phoneticTip": "Stress \"full day\" on a slight rise, then drop cleanly on \"in seconds\".",
+      "explanation": "Contrasting pitch contours make time savings immediately memorable."
+    },
+    {
+      "id": "s273-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read this pacing reminder with balanced syllable stress.",
+      "targetSentence": "Notice how the rhythm slows right before we reveal the final highlight ↘.",
+      "phoneticTip": "Stress the first syllable of \"RHY-thm\" and \"HIGH-light\".",
+      "explanation": "Controlled pacing projects executive poise during high-stakes demos."
+    },
+    {
+      "id": "s273-ex05",
+      "type": "speak_phrase",
+      "prompt": "Deliver this check-in question with a gentle rising pitch at the end.",
+      "targetSentence": "Before we move back to pricing, does that workflow sound clear ↗?",
+      "phoneticTip": "Keep /b/ voiced in \"back\" and lift pitch smoothly on \"clear\".",
+      "explanation": "Rising intonation invites questions without breaking demo momentum."
+    },
+    {
+      "id": "s273-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice crisp consonant endings on this demo closing highlight.",
+      "targetSentence": "Every team that worked with the pilot saved five hours each week ↘.",
+      "phoneticTip": "Pronounce \"worked\" as one syllable /wɜːrkt/ and voice /v/ in \"saved\" and \"five\".",
+      "explanation": "Clean final consonants keep spoken metrics authoritative and easy to follow."
+    },
+    {
+      "id": "s273-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and choose the word you hear (/ɪ/ vs /iː/).",
+      "targetSentence": "leave",
+      "options": [
+        "live",
+        "leave"
+      ],
+      "correctOption": "leave",
+      "minimalPair": {
+        "targetWord": "leave",
+        "contrastWord": "live",
+        "targetIpa": "/liːv/",
+        "contrastIpa": "/lɪv/",
+        "phonemeContrast": "/ɪ/ vs /iː/"
+      },
+      "phoneticTip": "Stretch your lips wide for long /iː/ in \"leave\" versus relaxed /ɪ/ in \"live\".",
+      "explanation": "Confusing \"live\" and \"leave\" can obscure meaning during live demo narration."
+    },
+    {
+      "id": "s273-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/θ/ vs /s, t/).",
+      "targetSentence": "three",
+      "options": [
+        "tree",
+        "three"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /s, t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your teeth for /θ/ in \"three\".",
+      "explanation": "Clean /θ/ articulation keeps spoken numbers like \"three\" unmistakable."
+    },
+    {
+      "id": "s273-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact demo transition sentence.",
+      "targetSentence": "Let's pause right here so they can see the full impact clearly.",
+      "hint": "Listen for \"pause right here\" and \"full impact\".",
+      "explanation": "Explicit pause cues help remote audiences focus on key visual moments."
+    },
+    {
+      "id": "s273-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact emphasis coaching line.",
+      "targetSentence": "Lower your pitch slightly when you announce the final savings figure.",
+      "hint": "Listen for \"pitch\" and \"savings figure\".",
+      "explanation": "Falling pitch on the final figure signals certainty and authority."
+    },
+    {
+      "id": "s273-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this demo rehearsal coaching exchange into natural order.",
+      "targetSentence": "Coach: Try holding a one-second pause right before you share the ROI metric. Presenter: Got it—so I slow down on the setup and stress the number clearly. Coach: Exactly, that gives listeners room for the aha-moment to sink in.",
+      "dialogueLines": [
+        {
+          "speaker": "Presenter",
+          "text": "Got it—so I slow down on the setup and stress the number clearly."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Exactly, that gives listeners room for the aha-moment to sink in."
+        },
+        {
+          "speaker": "Coach",
+          "text": "Try holding a one-second pause right before you share the ROI metric."
+        }
+      ],
+      "correctOrder": [
+        "Coach: Try holding a one-second pause right before you share the ROI metric.",
+        "Presenter: Got it—so I slow down on the setup and stress the number clearly.",
+        "Coach: Exactly, that gives listeners room for the aha-moment to sink in."
+      ],
+      "explanation": "Coaching tip -> presenter confirms technique -> coach reinforces the audience benefit."
+    },
+    {
+      "id": "s273-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this live Q&A pacing check during a team dry run.",
+      "targetSentence": "Lead: Did my cadence sound too rushed during the security transition? Colleague: Only on the last slide where you read three metrics back to back. Lead: Good catch, I will add a short pause before each highlight.",
+      "dialogueLines": [
+        {
+          "speaker": "Colleague",
+          "text": "Only on the last slide where you read three metrics back to back."
+        },
+        {
+          "speaker": "Lead",
+          "text": "Good catch, I will add a short pause before each highlight."
+        },
+        {
+          "speaker": "Lead",
+          "text": "Did my cadence sound too rushed during the security transition?"
+        }
+      ],
+      "correctOrder": [
+        "Lead: Did my cadence sound too rushed during the security transition?",
+        "Colleague: Only on the last slide where you read three metrics back to back.",
+        "Lead: Good catch, I will add a short pause before each highlight."
+      ],
+      "explanation": "Ask for pacing feedback -> pinpoint rushed section -> commit to adding pauses."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s273-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 272,
+      "prompt": "[Review from Stage 272] Complete the walkthrough line: \"___ processing live logs, the dashboard loads in under one second.\"",
+      "targetSentence": "Despite processing live logs, the dashboard loads in under one second.",
+      "options": [
+        "Although",
+        "However",
+        "Whereas",
+        "Despite"
+      ],
+      "correctOption": "Despite",
+      "explanation": "Reviews Stage 272 \"Despite + -ing\" for contrasting heavy workload with fast UX."
+    },
+    {
+      "id": "s273-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 218,
+      "prompt": "[Review from Stage 218] Pick the sentence with correct word-form usage.",
+      "flawedSentence": "Clear vocal transition improve audience attention during long demos.",
+      "targetSentence": "Clear vocal transitions improve audience attention during long demos.",
+      "options": [
+        "Clear vocal transitioning improve audience attention during long demos.",
+        "Clear vocal transitions improve audience attention during long demos.",
+        "Clear vocal transition improves audiences attention during long demos.",
+        "Clear vocal transitions improving audience attention during long demos."
+      ],
+      "correctOption": "Clear vocal transitions improve audience attention during long demos.",
+      "explanation": "Plural subject \"transitions\" agrees with base verb \"improve\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

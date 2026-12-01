@@ -1,0 +1,305 @@
+{
+  "stageId": 62,
+  "stageNumber": 62,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Expressing Basic Feelings",
+  "focusTag": "health_feelings",
+  "grammarFocus": "Feel + adjective (tired, excited, nervous)",
+  "vocabTheme": "Happy, stressed, bored, relieved",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Feel + adjective (tired, excited, nervous)",
+    "grammarSummary": "Share your emotions naturally using \"I feel + adjective\" or \"She feels + adjective\" (for example, \"I feel relieved\", \"He feels nervous\").",
+    "grammarFormula": "My [body part] hurts / I have a [fever/headache] / I feel [adj] / Could you help me...?",
+    "grammarExamples": [
+      "I feel tired after a long day at the office.",
+      "She feels excited about her first trip abroad.",
+      "We feel relieved now that the test is finished."
+    ],
+    "indonesianNote": "Kata \"feel\" langsung diikuti kata sifat perasaan tanpa kata penghubung (\"I feel happy\", bukan \"I feel am happy\"). Jangan lupa akhiran -s untuk subjek tunggal orang ketiga: \"He feels stressed\".",
+    "vocab": [
+      {
+        "word": "tired",
+        "pos": "adjective",
+        "ipa": "/ˈtaɪərd/",
+        "meaningEn": "Needing rest or sleep after working hard",
+        "glossId": "lelah",
+        "example": "I feel tired, so I am going to bed early."
+      },
+      {
+        "word": "excited",
+        "pos": "adjective",
+        "ipa": "/ɪkˈsaɪtɪd/",
+        "meaningEn": "Very happy and eager about something coming",
+        "glossId": "bersemangat",
+        "example": "They feel excited about the weekend concert."
+      },
+      {
+        "word": "nervous",
+        "pos": "adjective",
+        "ipa": "/ˈnɜːrvəs/",
+        "meaningEn": "Worried or uneasy before an important event",
+        "glossId": "gugup",
+        "example": "He feels nervous before his first job interview."
+      },
+      {
+        "word": "stressed",
+        "pos": "adjective",
+        "ipa": "/strɛst/",
+        "meaningEn": "Feeling heavy pressure from too many tasks",
+        "glossId": "tertekan",
+        "example": "She feels stressed when deadlines pile up."
+      },
+      {
+        "word": "bored",
+        "pos": "adjective",
+        "ipa": "/bɔːrd/",
+        "meaningEn": "Tired of waiting with nothing interesting to do",
+        "glossId": "bosan",
+        "example": "We feel bored during long airport delays."
+      },
+      {
+        "word": "relieved",
+        "pos": "adjective",
+        "ipa": "/rɪˈliːvd/",
+        "meaningEn": "Calm and thankful after a worry ends",
+        "glossId": "lega",
+        "example": "I feel relieved after finding my lost wallet."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s62-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say you are happy about a trip.",
+      "targetSentence": "I feel excited about our trip.",
+      "wordTiles": [
+        "i",
+        "feel",
+        "excited",
+        "about",
+        "our",
+        "trip",
+        "feels",
+        "am"
+      ],
+      "hint": "Pair \"I\" with \"feel\" + adjective.",
+      "explanation": "Use \"feel excited about\" to express eagerness."
+    },
+    {
+      "id": "s62-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence describing pre-exam nerves.",
+      "targetSentence": "He feels nervous before the exam.",
+      "wordTiles": [
+        "he",
+        "feels",
+        "nervous",
+        "before",
+        "the",
+        "exam",
+        "feel",
+        "is"
+      ],
+      "hint": "Remember -s on \"feels\" for \"He\".",
+      "explanation": "Third-person \"He\" takes \"feels\" + adjective."
+    },
+    {
+      "id": "s62-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to express relief.",
+      "targetSentence": "We feel relieved after the meeting.",
+      "wordTiles": [
+        "we",
+        "feel",
+        "relieved",
+        "after",
+        "the",
+        "meeting",
+        "feels",
+        "bored"
+      ],
+      "hint": "Start with \"We feel relieved\".",
+      "explanation": "\"Feel relieved\" expresses calm after stress ends."
+    },
+    {
+      "id": "s62-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My coworker ___ stressed before big presentations.\"",
+      "targetSentence": "My coworker feels stressed before big presentations.",
+      "options": [
+        "feels",
+        "feel",
+        "feeling",
+        "are feel"
+      ],
+      "correctOption": "feels",
+      "explanation": "Singular \"My coworker\" requires \"feels\"."
+    },
+    {
+      "id": "s62-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I feel ___ because I slept only four hours.\"",
+      "targetSentence": "I feel tired because I slept only four hours.",
+      "options": [
+        "excited",
+        "tired",
+        "relieved",
+        "happy"
+      ],
+      "correctOption": "tired",
+      "explanation": "Lack of sleep naturally causes someone to feel \"tired\"."
+    },
+    {
+      "id": "s62-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that uses \"feel\" correctly.",
+      "flawedSentence": "She feel very happy with her new job.",
+      "targetSentence": "She feels very happy with her new job.",
+      "options": [
+        "She is feel very happy with her new job.",
+        "She feeling very happy with her new job.",
+        "She feels very happy with her new job.",
+        "She feels very happily with her new job."
+      ],
+      "correctOption": "She feels very happy with her new job.",
+      "explanation": "Use \"feels\" with \"She\", followed by the adjective \"happy\"."
+    },
+    {
+      "id": "s62-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about feelings.",
+      "targetSentence": "They feel bored while waiting for the delayed train.",
+      "hint": "Listen for \"feel bored\" and \"delayed train\".",
+      "explanation": "\"Bored\" describes a person's feeling during a dull wait."
+    },
+    {
+      "id": "s62-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this encouraging sentence aloud with warm tone.",
+      "targetSentence": "I feel nervous right now, yet I also feel excited.",
+      "phoneticTip": "Stress \"nervous\" and \"excited\" clearly to show the contrast.",
+      "explanation": "Natural way to share mixed feelings before a big moment."
+    },
+    {
+      "id": "s62-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya merasa lega setelah ujian selesai.",
+      "prompt": "Translate into English: \"Saya merasa lega setelah ujian selesai.\"",
+      "targetSentence": "I feel relieved after the exam ends.",
+      "options": [
+        "I feel relieved after the exam ends.",
+        "We feel tired on Saturday morning.",
+        "I feel bored before the movie starts.",
+        "She feels stressed during every break."
+      ],
+      "correctOption": "I feel relieved after the exam ends.",
+      "explanation": "\"Merasa lega\" = \"feel relieved\"."
+    },
+    {
+      "id": "s62-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"He feels happy and relaxed on Sunday.\"",
+      "targetSentence": "Dia merasa bahagia dan santai pada hari Minggu.",
+      "options": [
+        "Dia merasa gugup sebelum berbicara di depan kelas.",
+        "Saya merasa bosan menunggu bus di halte.",
+        "Kami merasa sangat lelah setelah bekerja lembur.",
+        "Dia merasa bahagia dan santai pada hari Minggu."
+      ],
+      "correctOption": "Dia merasa bahagia dan santai pada hari Minggu.",
+      "explanation": "\"Happy and relaxed\" = \"bahagia dan santai\"."
+    },
+    {
+      "id": "s62-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each feeling adjective with its Indonesian meaning.",
+      "targetSentence": "Matched four everyday feeling adjectives.",
+      "pairs": [
+        {
+          "left": "tired",
+          "right": "lelah"
+        },
+        {
+          "left": "nervous",
+          "right": "gugup"
+        },
+        {
+          "left": "bored",
+          "right": "bosan"
+        },
+        {
+          "left": "relieved",
+          "right": "lega"
+        }
+      ],
+      "explanation": "Core adjectives for expressing emotions clearly."
+    },
+    {
+      "id": "s62-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this friendly check-in before a speech in order.",
+      "targetSentence": "Tari: How do you feel before your talk? Budi: I feel a little nervous, honestly. Tari: Take a deep breath—you will feel relieved soon!",
+      "dialogueLines": [
+        {
+          "speaker": "Budi",
+          "text": "I feel a little nervous, honestly."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Take a deep breath—you will feel relieved soon!"
+        },
+        {
+          "speaker": "Tari",
+          "text": "How do you feel before your talk?"
+        }
+      ],
+      "correctOrder": [
+        "Tari: How do you feel before your talk?",
+        "Budi: I feel a little nervous, honestly.",
+        "Tari: Take a deep breath—you will feel relieved soon!"
+      ],
+      "explanation": "Ask about feelings -> answer honestly -> offer encouragement."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s62-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 61,
+      "prompt": "[Review from Stage 61] Complete: \"My right knee ___ after climbing those stairs.\"",
+      "targetSentence": "My right knee hurts after climbing those stairs.",
+      "options": [
+        "feel",
+        "hurts",
+        "hurt",
+        "have"
+      ],
+      "correctOption": "hurts",
+      "explanation": "Reviews Stage 61 singular body part + \"hurts\"."
+    },
+    {
+      "id": "s62-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 5,
+      "prompt": "[Review from Stage 5] Complete: \"No, I'm ___ stressed about the trip.\"",
+      "targetSentence": "No, I'm not stressed about the trip.",
+      "options": [
+        "no",
+        "isn't",
+        "not",
+        "aren't"
+      ],
+      "correctOption": "not",
+      "explanation": "Reviews Stage 5 negative \"I'm not\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

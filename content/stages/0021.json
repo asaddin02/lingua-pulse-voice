@@ -1,0 +1,307 @@
+{
+  "stageId": 21,
+  "stageNumber": 21,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Telling Exact Clock Time",
+  "focusTag": "clock_time",
+  "grammarFocus": "\"What time is it?\" (o'clock, half past)",
+  "vocabTheme": "Hours, minutes, AM/PM, noon, midnight",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"What time is it?\" (o'clock, half past)",
+    "grammarSummary": "Ask \"What time is it?\" and answer with \"It's...\" plus o'clock (exact hour), half past (30 minutes after), quarter past (15 minutes after), or quarter to (15 minutes before).",
+    "grammarFormula": "What time is it? -> It's [hour] o'clock / half past / quarter to / [H:MM] a.m./p.m.",
+    "grammarExamples": [
+      "What time is it? It's eight o'clock in the morning.",
+      "Our lunch break starts at half past twelve.",
+      "The last bus leaves at a quarter to eleven p.m."
+    ],
+    "indonesianNote": "Perhatikan perbedaan besar: dalam bahasa Indonesia \"setengah delapan\" berarti 07.30, sedangkan dalam bahasa Inggris \"half past seven\" berarti 07.30 (30 menit lewat pukul tujuh, bukan sebelum delapan).",
+    "vocab": [
+      {
+        "word": "noon",
+        "pos": "noun",
+        "ipa": "/nuːn/",
+        "meaningEn": "Twelve o'clock in the middle of the day",
+        "glossId": "tengah hari",
+        "example": "Let's meet for lunch right at noon."
+      },
+      {
+        "word": "midnight",
+        "pos": "noun",
+        "ipa": "/ˈmɪdnaɪt/",
+        "meaningEn": "Twelve o'clock in the middle of the night",
+        "glossId": "tengah malam",
+        "example": "The pharmacy closes at midnight every night."
+      },
+      {
+        "word": "half past",
+        "pos": "phrase",
+        "ipa": "/hæf pæst/",
+        "meaningEn": "Thirty minutes after the stated hour",
+        "glossId": "lewat tiga puluh menit",
+        "example": "My morning train arrives at half past seven."
+      },
+      {
+        "word": "quarter to",
+        "pos": "phrase",
+        "ipa": "/ˈkwɔːrtər tuː/",
+        "meaningEn": "Fifteen minutes before the next hour",
+        "glossId": "kurang lima belas menit",
+        "example": "It's a quarter to nine, so let's hurry."
+      },
+      {
+        "word": "minute",
+        "pos": "noun",
+        "ipa": "/ˈmɪnɪt/",
+        "meaningEn": "A unit of time equal to sixty seconds",
+        "glossId": "menit",
+        "example": "The bakery is only five minutes away."
+      },
+      {
+        "word": "hour",
+        "pos": "noun",
+        "ipa": "/ˈaʊər/",
+        "meaningEn": "A period of sixty minutes",
+        "glossId": "jam",
+        "example": "Our English class lasts one full hour."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s21-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for the current time.",
+      "targetSentence": "Excuse me, what time is it now?",
+      "wordTiles": [
+        "excuse",
+        "me",
+        "what",
+        "time",
+        "is",
+        "it",
+        "now",
+        "are",
+        "when"
+      ],
+      "hint": "Start with \"Excuse me\" then \"what time is it\".",
+      "explanation": "Use \"What time is it?\" with singular \"is it\"."
+    },
+    {
+      "id": "s21-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence stating an exact morning hour.",
+      "targetSentence": "It's nine o'clock in the morning.",
+      "wordTiles": [
+        "it's",
+        "nine",
+        "o'clock",
+        "in",
+        "the",
+        "morning",
+        "at",
+        "are"
+      ],
+      "hint": "Use \"It's\" followed by the number and \"o'clock\".",
+      "explanation": "Say \"o'clock\" only for exact hours with zero minutes."
+    },
+    {
+      "id": "s21-ex03",
+      "type": "word_bank",
+      "prompt": "Put this lunch schedule sentence in order.",
+      "targetSentence": "We eat lunch at half past twelve.",
+      "wordTiles": [
+        "we",
+        "eat",
+        "lunch",
+        "at",
+        "half",
+        "past",
+        "twelve",
+        "to",
+        "on"
+      ],
+      "hint": "12:30 is \"half past twelve\".",
+      "explanation": "\"Half past\" means thirty minutes after the hour."
+    },
+    {
+      "id": "s21-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the time for 6:45: \"The clinic closes at a ___ seven.\"",
+      "targetSentence": "The clinic closes at a quarter to seven.",
+      "options": [
+        "o'clock",
+        "half past",
+        "quarter to",
+        "quarter past"
+      ],
+      "correctOption": "quarter to",
+      "explanation": "6:45 is 15 minutes before seven, which is \"a quarter to seven\"."
+    },
+    {
+      "id": "s21-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Twelve o'clock at night is called ___.\"",
+      "targetSentence": "Twelve o'clock at night is called midnight.",
+      "options": [
+        "midnight",
+        "morning",
+        "minute",
+        "noon"
+      ],
+      "correctOption": "midnight",
+      "explanation": "12:00 a.m. is midnight; 12:00 p.m. is noon."
+    },
+    {
+      "id": "s21-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that tells the time correctly.",
+      "flawedSentence": "It is seven thirty o'clock right now.",
+      "targetSentence": "It is seven thirty right now.",
+      "options": [
+        "It is seven thirty o'clock right now.",
+        "It is seven thirty right now.",
+        "It are seven thirty right now.",
+        "Time is seven thirty o'clock now."
+      ],
+      "correctOption": "It is seven thirty right now.",
+      "explanation": "Never add \"o'clock\" when minutes are included."
+    },
+    {
+      "id": "s21-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact departure time.",
+      "targetSentence": "The airport shuttle leaves at quarter past ten.",
+      "hint": "Listen for \"quarter past ten\".",
+      "explanation": "10:15 is spoken as \"quarter past ten\" or \"ten fifteen\"."
+    },
+    {
+      "id": "s21-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this schedule update aloud clearly.",
+      "targetSentence": "Our meeting begins at noon and lasts one hour.",
+      "phoneticTip": "The \"h\" in \"hour\" is silent (/ˈaʊər/), so say \"one hour\" smoothly.",
+      "explanation": "Remember that \"hour\" begins with a vowel sound, not /h/."
+    },
+    {
+      "id": "s21-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sekarang pukul setengah delapan pagi.",
+      "prompt": "Translate into English: \"Sekarang pukul setengah delapan pagi.\"",
+      "targetSentence": "It is half past seven in the morning.",
+      "options": [
+        "It is half past seven in the morning.",
+        "It is half past eight in the morning.",
+        "It is seven o'clock at midnight.",
+        "It is quarter to eight in the evening."
+      ],
+      "correctOption": "It is half past seven in the morning.",
+      "explanation": "\"Setengah delapan\" berarti 07.30, yaitu \"half past seven\" (bukan half past eight)."
+    },
+    {
+      "id": "s21-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The movie starts at ten minutes past eight.\"",
+      "targetSentence": "Filmnya mulai pukul delapan lewat sepuluh menit.",
+      "options": [
+        "Filmnya selesai pukul sepuluh kurang delapan menit.",
+        "Filmnya mulai tepat tengah malam nanti.",
+        "Filmnya berlangsung selama delapan jam.",
+        "Filmnya mulai pukul delapan lewat sepuluh menit."
+      ],
+      "correctOption": "Filmnya mulai pukul delapan lewat sepuluh menit.",
+      "explanation": "\"Ten minutes past eight\" berarti 08.10 (pukul delapan lewat sepuluh menit)."
+    },
+    {
+      "id": "s21-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each English time expression with its Indonesian meaning.",
+      "targetSentence": "Matched four essential clock time expressions.",
+      "pairs": [
+        {
+          "left": "noon",
+          "right": "tengah hari"
+        },
+        {
+          "left": "midnight",
+          "right": "tengah malam"
+        },
+        {
+          "left": "minute",
+          "right": "menit"
+        },
+        {
+          "left": "hour",
+          "right": "jam"
+        }
+      ],
+      "explanation": "Core vocabulary for telling and discussing clock time."
+    },
+    {
+      "id": "s21-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this bus stop time check into natural order.",
+      "targetSentence": "Hana: Excuse me, what time is it? Omar: It's a quarter to four. Hana: Great, the next bus comes in five minutes.",
+      "dialogueLines": [
+        {
+          "speaker": "Omar",
+          "text": "It's a quarter to four."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Great, the next bus comes in five minutes."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Excuse me, what time is it?"
+        }
+      ],
+      "correctOrder": [
+        "Hana: Excuse me, what time is it?",
+        "Omar: It's a quarter to four.",
+        "Hana: Great, the next bus comes in five minutes."
+      ],
+      "explanation": "Ask the time -> give the clock time -> respond with the next step."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s21-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 6,
+      "prompt": "[Review from Stage 6] Complete: \"My little brother is ___ years old.\"",
+      "targetSentence": "My little brother is twelve years old.",
+      "options": [
+        "twelfth",
+        "twenty-one",
+        "twelve",
+        "o'clock"
+      ],
+      "correctOption": "twelve",
+      "explanation": "Reviews Stage 6 cardinal numbers for telling age."
+    },
+    {
+      "id": "s21-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 16,
+      "prompt": "[Review from Stage 16] Complete: \"The bus arrives in ___ hour.\"",
+      "targetSentence": "The bus arrives in an hour.",
+      "options": [
+        "an",
+        "these",
+        "many",
+        "a"
+      ],
+      "correctOption": "an",
+      "explanation": "Reviews Stage 16: \"hour\" has a silent h, so it starts with a vowel sound and takes \"an\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

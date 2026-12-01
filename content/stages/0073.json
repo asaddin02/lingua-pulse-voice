@@ -1,0 +1,268 @@
+{
+  "stageId": 73,
+  "stageNumber": 73,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Connected Rhythm in Short Sentences",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Basic sentence stress on content words",
+  "vocabTheme": "Everyday conversational statements",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Basic sentence stress on content words",
+    "grammarSummary": "In English rhythm, stress important content words (nouns, main verbs, adjectives) and say short function words (to, a, of, for) quickly and lightly.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "I THINK we should LEAVE at THREE.",
+      "Please PASS me a CUP of hot TEA.",
+      "They WORKED all DAY on the NEW plan."
+    ],
+    "indonesianNote": "Berbeda dengan bahasa Indonesia yang ritmenya relatif rata tiap suku kata, bahasa Inggris menekankan kata isi (kata benda, kata kerja utama, kata sifat) dan mempercepat kata bantu seperti \"a\", \"to\", \"of\", dan \"for\".",
+    "vocab": [
+      {
+        "word": "rhythm",
+        "pos": "noun",
+        "ipa": "/ˈrɪðəm/",
+        "meaningEn": "The steady pattern of strong and weak beats in speech",
+        "glossId": "irama",
+        "example": "Good rhythm makes short English sentences easy to follow."
+      },
+      {
+        "word": "stress",
+        "pos": "noun",
+        "ipa": "/strɛs/",
+        "meaningEn": "Extra loudness and length placed on an important word",
+        "glossId": "tekanan kata",
+        "example": "Put clear stress on the main verb and noun."
+      },
+      {
+        "word": "content word",
+        "pos": "noun",
+        "ipa": "/ˈkɑːntɛnt wɜːrd/",
+        "meaningEn": "A key word like a noun, verb, or adjective",
+        "glossId": "kata bermakna utama",
+        "example": "Every content word carries strong rhythm in a phrase."
+      },
+      {
+        "word": "syllable",
+        "pos": "noun",
+        "ipa": "/ˈsɪləbəl/",
+        "meaningEn": "One single beat or vowel sound inside a word",
+        "glossId": "suku kata",
+        "example": "Keep the unstressed syllable short and soft."
+      },
+      {
+        "word": "pause",
+        "pos": "noun",
+        "ipa": "/pɔːz/",
+        "meaningEn": "A brief stop between groups of spoken words",
+        "glossId": "jeda",
+        "example": "Take a short pause before starting a new idea."
+      },
+      {
+        "word": "smooth",
+        "pos": "adjective",
+        "ipa": "/smuːð/",
+        "meaningEn": "Flowing easily without choppy stops between words",
+        "glossId": "lancar",
+        "example": "Linking words together creates a smooth speaking flow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s73-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this sentence, stressing \"cup\", \"hot\", and \"tea\".",
+      "targetSentence": "I want a cup of hot tea right now.",
+      "phoneticTip": "Say \"a\" and \"of\" quickly (/əv/) while holding \"cup\", \"hot\", and \"tea\".",
+      "explanation": "Reducing small function words lets key nouns stand out clearly."
+    },
+    {
+      "id": "s73-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice steady rhythm on \"think\", \"leave\", and \"three\".",
+      "targetSentence": "I think we should leave at three today.",
+      "phoneticTip": "Make \"we\", \"should\", and \"at\" light so the three beats land evenly.",
+      "explanation": "English speakers time their beats on stressed content words."
+    },
+    {
+      "id": "s73-ex03",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence smoothly, linking \"sit\" and \"in\" together.",
+      "targetSentence": "Please sit in the window seat near the back.",
+      "phoneticTip": "Link \"sit in\" as /sɪtɪn/ and stress \"sit\", \"window\", \"seat\", and \"back\".",
+      "explanation": "Consonant-to-vowel linking creates natural conversational flow."
+    },
+    {
+      "id": "s73-ex04",
+      "type": "speak_phrase",
+      "prompt": "Read aloud with clear stress on \"share\" and \"very\".",
+      "targetSentence": "They always share a very full lunch table.",
+      "phoneticTip": "Stress \"AL-ways\", \"SHARE\", \"VE-ry\", and \"FULL\" with falling pitch at the end.",
+      "explanation": "Falling pitch on the final noun signals a complete statement."
+    },
+    {
+      "id": "s73-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice clear rhythm on this morning travel line.",
+      "targetSentence": "Turn right at the green light along the road.",
+      "phoneticTip": "Beat evenly on \"right\", \"green\", \"light\", and \"road\"; keep \"at the\" fast.",
+      "explanation": "Clear stress on direction keywords helps listeners follow routes effortlessly."
+    },
+    {
+      "id": "s73-ex06",
+      "type": "speak_phrase",
+      "prompt": "Shadow this closing statement with natural rhythm.",
+      "targetSentence": "We worked all day and packed our bags early.",
+      "phoneticTip": "Say \"worked\" as one syllable (/wɜːrkt/) and stress \"day\", \"packed\", and \"early\".",
+      "explanation": "Accurate syllable count keeps your speaking tempo crisp."
+    },
+    {
+      "id": "s73-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʌ/ vs /ɑː/).",
+      "targetSentence": "cup",
+      "options": [
+        "cup",
+        "cop"
+      ],
+      "correctOption": "cup",
+      "minimalPair": {
+        "targetWord": "cup",
+        "contrastWord": "cop",
+        "targetIpa": "/kʌp/",
+        "contrastIpa": "/kɑːp/",
+        "phonemeContrast": "/ʌ/ vs /ɑː/"
+      },
+      "phoneticTip": "Keep your mouth relaxed and centered for /ʌ/ in \"cup\".",
+      "explanation": "\"Cup\" uses central /ʌ/, whereas \"cop\" opens the jaw wide for /ɑː/."
+    },
+    {
+      "id": "s73-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʊ/ vs /uː/).",
+      "targetSentence": "full",
+      "options": [
+        "fool",
+        "full"
+      ],
+      "correctOption": "full",
+      "minimalPair": {
+        "targetWord": "full",
+        "contrastWord": "fool",
+        "targetIpa": "/fʊl/",
+        "contrastIpa": "/fuːl/",
+        "phonemeContrast": "/ʊ/ vs /uː/"
+      },
+      "phoneticTip": "Relax your lips for short /ʊ/ in \"full\" instead of rounding tightly for /uː/.",
+      "explanation": "Vowel length and lip tension clearly separate \"full\" from \"fool\"."
+    },
+    {
+      "id": "s73-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence you hear.",
+      "targetSentence": "Let's share a warm cup of coffee before we leave.",
+      "hint": "Listen for the reduced \"a\" and \"of\" between the stressed words.",
+      "explanation": "Everyday rhythm highlights \"share\", \"warm\", \"cup\", \"coffee\", and \"leave\"."
+    },
+    {
+      "id": "s73-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact travel reminder.",
+      "targetSentence": "Keep your passport safe inside your front bag.",
+      "hint": "Listen for \"safe\" and \"front bag\".",
+      "explanation": "Content words carry the full meaning even when function words move fast."
+    },
+    {
+      "id": "s73-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick café seat exchange.",
+      "targetSentence": "Mia: Is that window seat free right now? Alex: Yes, please sit down and enjoy your cup. Mia: Thank you, have a great day!",
+      "dialogueLines": [
+        {
+          "speaker": "Mia",
+          "text": "Thank you, have a great day!"
+        },
+        {
+          "speaker": "Mia",
+          "text": "Is that window seat free right now?"
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yes, please sit down and enjoy your cup."
+        }
+      ],
+      "correctOrder": [
+        "Mia: Is that window seat free right now?",
+        "Alex: Yes, please sit down and enjoy your cup.",
+        "Mia: Thank you, have a great day!"
+      ],
+      "explanation": "Ask about the seat -> offer it politely -> thank and wish a great day."
+    },
+    {
+      "id": "s73-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick departure reminder.",
+      "targetSentence": "Tom: What time do we leave for the ferry? Sara: I think our bus comes at three. Tom: Great, I will pack my bag now.",
+      "dialogueLines": [
+        {
+          "speaker": "Sara",
+          "text": "I think our bus comes at three."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Great, I will pack my bag now."
+        },
+        {
+          "speaker": "Tom",
+          "text": "What time do we leave for the ferry?"
+        }
+      ],
+      "correctOrder": [
+        "Tom: What time do we leave for the ferry?",
+        "Sara: I think our bus comes at three.",
+        "Tom: Great, I will pack my bag now."
+      ],
+      "explanation": "Ask departure time -> give estimate -> confirm getting ready."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s73-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 72,
+      "prompt": "[Review from Stage 72] Complete: \"My cousin ___ to become a pastry chef.\"",
+      "targetSentence": "My cousin wants to become a pastry chef.",
+      "options": [
+        "wanted",
+        "wants",
+        "wanting",
+        "want"
+      ],
+      "correctOption": "wants",
+      "explanation": "Reviews Stage 72 third-person singular \"wants to\"."
+    },
+    {
+      "id": "s73-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 2,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Nama saya Budi, senang bertemu denganmu.",
+      "prompt": "[Review from Stage 2] Translate: \"Nama saya Budi, senang bertemu denganmu.\"",
+      "targetSentence": "My name is Budi, nice to meet you.",
+      "options": [
+        "I am from Budi, nice to meet you.",
+        "My name are Budi, nice to meet you.",
+        "Your name is Budi, see you later.",
+        "My name is Budi, nice to meet you."
+      ],
+      "correctOption": "My name is Budi, nice to meet you.",
+      "explanation": "Reviews Stage 2 name introduction and polite greeting."
+    }
+  ],
+  "contentStatus": "authored"
+}

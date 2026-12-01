@@ -1,0 +1,323 @@
+{
+  "stageId": 252,
+  "stageNumber": 252,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Flagging Blockers Without Sounding Defensive",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Objective framing & passive where tactful",
+  "vocabTheme": "Dependencies, bandwidth, ETA, risk",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Objective framing & passive where tactful",
+    "grammarSummary": "When escalating a delay, focus on the dependency or process rather than blaming individuals. Pair tactful passive constructions with hedging (\"We might want to...\") and objective deductions (\"might have\", \"could have\") to keep collaboration constructive.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "The vendor API key has not been provisioned yet, so our ETA might slip by a day.",
+      "What matters most is flagging this dependency early before the release window locks.",
+      "We might want to shift two lower-priority tasks so backend has enough bandwidth."
+    ],
+    "indonesianNote": "Saat melaporkan kendala, hindari menyalahkan orang tertentu (misalnya \"Tim X telat\"). Gunakan kalimat pasif yang objektif atau soroti dampaknya pada jadwal (ETA) agar nada bicara tetap kolaboratif dan profesional.",
+    "vocab": [
+      {
+        "word": "dependency",
+        "pos": "noun",
+        "ipa": "/dɪˈpɛndənsi/",
+        "meaningEn": "A task or system that another team must finish first",
+        "glossId": "ketergantungan antar-tugas",
+        "example": "Legal sign-off is our final external dependency before launch."
+      },
+      {
+        "word": "bandwidth",
+        "pos": "noun",
+        "ipa": "/ˈbændwɪdθ/",
+        "meaningEn": "Available time and energy a person or team has for work",
+        "glossId": "kapasitas kerja",
+        "example": "Our design team lacks the bandwidth to take on another rush request."
+      },
+      {
+        "word": "ETA",
+        "pos": "noun",
+        "ipa": "/ˌiːtiːˈeɪ/",
+        "meaningEn": "Estimated time of arrival or expected completion time",
+        "glossId": "perkiraan waktu selesai",
+        "example": "Could you share an updated ETA once the database indexing finishes?"
+      },
+      {
+        "word": "escalate",
+        "pos": "verb",
+        "ipa": "/ˈɛskəleɪt/",
+        "meaningEn": "To raise an unresolved risk to senior leads for faster support",
+        "glossId": "mengeskalasi masalah",
+        "example": "If the vendor stays silent past noon, we will escalate the ticket."
+      },
+      {
+        "word": "slippage",
+        "pos": "noun",
+        "ipa": "/ˈslɪpɪdʒ/",
+        "meaningEn": "A delay beyond the originally planned delivery date",
+        "glossId": "kemunduran jadwal",
+        "example": "Flagging the bottleneck on Tuesday prevented a week of slippage."
+      },
+      {
+        "word": "mitigate",
+        "pos": "verb",
+        "ipa": "/ˈmɪtɪɡeɪt/",
+        "meaningEn": "To reduce the severity or likelihood of a project risk",
+        "glossId": "mengurangi risiko",
+        "example": "Adding a fallback cache will mitigate the risk of partner timeouts."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s252-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to flag a schedule risk objectively.",
+      "targetSentence": "We might want to revise our ETA until the security review clears.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "revise",
+        "our",
+        "eta",
+        "until",
+        "the",
+        "security",
+        "review",
+        "clears",
+        "revising",
+        "must"
+      ],
+      "hint": "Start with \"We might want to\" to keep the tone calm.",
+      "explanation": "Softening a schedule adjustment with \"We might want to\" invites joint problem-solving."
+    },
+    {
+      "id": "s252-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence that keeps the focus on protecting the release date.",
+      "targetSentence": "What matters most is surfacing this dependency before Friday afternoon.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "surfacing",
+        "this",
+        "dependency",
+        "before",
+        "friday",
+        "afternoon",
+        "surfaced",
+        "that"
+      ],
+      "hint": "Use \"What matters most is\" + gerund.",
+      "explanation": "Focusing on timing rather than fault keeps blocker discussions non-defensive."
+    },
+    {
+      "id": "s252-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to describe progress despite limited team capacity.",
+      "targetSentence": "Despite having tight bandwidth this week, our team mitigated the data risk.",
+      "wordTiles": [
+        "despite",
+        "having",
+        "tight",
+        "bandwidth",
+        "this",
+        "week",
+        "our",
+        "team",
+        "mitigated",
+        "the",
+        "data",
+        "risk",
+        "although",
+        "had"
+      ],
+      "hint": "Begin with \"Despite having\".",
+      "explanation": "\"Despite + -ing\" acknowledges capacity limits without sounding like an excuse."
+    },
+    {
+      "id": "s252-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the tactful deduction: \"The partner webhook ___ been updated without notice overnight.\"",
+      "targetSentence": "The partner webhook might have been updated without notice overnight.",
+      "options": [
+        "might have",
+        "should had",
+        "must being",
+        "might has"
+      ],
+      "correctOption": "might have",
+      "explanation": "\"Might have been + past participle\" offers a neutral hypothesis without accusing anyone."
+    },
+    {
+      "id": "s252-ex05",
+      "type": "fill_blank",
+      "prompt": "Select the most constructive option: \"We ___ flagged the missing spec earlier if the ticket had linked the doc.\"",
+      "targetSentence": "We could have flagged the missing spec earlier if the ticket had linked the doc.",
+      "options": [
+        "will have",
+        "could had",
+        "could have",
+        "can have"
+      ],
+      "correctOption": "could have",
+      "explanation": "\"Could have + past participle\" points out a process gap constructively."
+    },
+    {
+      "id": "s252-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that corrects the passive and framing error.",
+      "flawedSentence": "The firewall rule has not approve yet, so we might have a delay.",
+      "targetSentence": "The firewall rule has not been approved yet, so we might have a delay.",
+      "options": [
+        "The firewall rule has not being approved yet, so we might have a delay.",
+        "The firewall rule has not been approved yet, so we might have a delay.",
+        "The firewall rule did not been approved yet, so we might have a delay.",
+        "The firewall rule is not approve yet, so we might have a delay."
+      ],
+      "correctOption": "The firewall rule has not been approved yet, so we might have a delay.",
+      "explanation": "Present perfect passive requires \"has/have not been + past participle\"."
+    },
+    {
+      "id": "s252-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this non-defensive escalation update.",
+      "targetSentence": "In spite of our best effort, the vendor sandbox is still down and needs escalation.",
+      "hint": "Listen for \"In spite of\" and \"needs escalation\".",
+      "explanation": "Neutral status framing makes it easy for managers to step in and help."
+    },
+    {
+      "id": "s252-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this tactful bandwidth update aloud with a calm, steady tone.",
+      "targetSentence": "I would rather you hear about this slippage today than on launch morning.",
+      "phoneticTip": "Stress \"rather\", \"today\", and \"launch\" to convey transparency, not panic.",
+      "explanation": "\"I would rather you...\" frames early bad news as responsible ownership."
+    },
+    {
+      "id": "s252-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sebaiknya kita eskalasi ketergantungan vendor ini hari ini agar perkiraan waktu selesai tidak mundur lagi.",
+      "prompt": "Translate into English: \"Sebaiknya kita eskalasi ketergantungan vendor ini hari ini agar perkiraan waktu selesai tidak mundur lagi.\"",
+      "targetSentence": "We might want to escalate this vendor dependency today so our ETA does not slip further.",
+      "options": [
+        "Despite escalating the vendor ticket, our ETA was approved yesterday.",
+        "We must blame the vendor today because their bandwidth is already full.",
+        "We might want to escalate this vendor dependency today so our ETA does not slip further.",
+        "What matters most is waiting until next week to check the vendor dependency."
+      ],
+      "correctOption": "We might want to escalate this vendor dependency today so our ETA does not slip further.",
+      "explanation": "\"Sebaiknya kita...\" translates smoothly as \"We might want to...\" in B2 workplace English."
+    },
+    {
+      "id": "s252-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The compliance check has not been finalized yet, which puts our Thursday release at risk.\"",
+      "targetSentence": "Pemeriksaan kepatuhan belum difinalisasi, sehingga rilis hari Kamis kita berisiko tertunda.",
+      "options": [
+        "Pemeriksaan kepatuhan belum difinalisasi, sehingga rilis hari Kamis kita berisiko tertunda.",
+        "Pemeriksaan kepatuhan sudah selesai sejak hari Kamis tanpa risiko apa pun.",
+        "Rilis hari Kamis dipercepat karena pemeriksaan kepatuhan tidak lagi diperlukan.",
+        "Tim kepatuhan menolak rilis hari Kamis karena kapasitas mereka sudah penuh."
+      ],
+      "correctOption": "Pemeriksaan kepatuhan belum difinalisasi, sehingga rilis hari Kamis kita berisiko tertunda.",
+      "explanation": "Kalimat pasif \"has not been finalized\" menjaga fokus tetap pada proses, bukan menyalahkan individu."
+    },
+    {
+      "id": "s252-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each risk-management term with its Indonesian meaning.",
+      "targetSentence": "Matched four blocker-escalation terms.",
+      "pairs": [
+        {
+          "left": "dependency",
+          "right": "ketergantungan antar-tugas"
+        },
+        {
+          "left": "bandwidth",
+          "right": "kapasitas kerja"
+        },
+        {
+          "left": "slippage",
+          "right": "kemunduran jadwal"
+        },
+        {
+          "left": "mitigate",
+          "right": "mengurangi risiko"
+        }
+      ],
+      "explanation": "Core vocabulary for raising risks objectively."
+    },
+    {
+      "id": "s252-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this calm escalation conversation between an engineer and a PM.",
+      "targetSentence": "Dina: Quick heads-up—the SSO metadata has not been delivered by IT yet. Liam: Thanks for flagging that early; how does it affect our Tuesday ETA? Dina: Despite finishing our code changes, we might want to push the rollout to Wednesday unless IT responds by noon.",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "Despite finishing our code changes, we might want to push the rollout to Wednesday unless IT responds by noon."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Thanks for flagging that early; how does it affect our Tuesday ETA?"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Quick heads-up—the SSO metadata has not been delivered by IT yet."
+        }
+      ],
+      "correctOrder": [
+        "Dina: Quick heads-up—the SSO metadata has not been delivered by IT yet.",
+        "Liam: Thanks for flagging that early; how does it affect our Tuesday ETA?",
+        "Dina: Despite finishing our code changes, we might want to push the rollout to Wednesday unless IT responds by noon."
+      ],
+      "explanation": "Lead with the objective fact, answer the impact question, then propose a realistic contingency."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s252-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 251,
+      "prompt": "[Review from Stage 251] Complete the standup line: \"___ hitting a CI timeout, I have updated the PR.\"",
+      "targetSentence": "Despite hitting a CI timeout, I have updated the PR.",
+      "options": [
+        "Whereas",
+        "Although",
+        "Even though",
+        "Despite"
+      ],
+      "correctOption": "Despite",
+      "explanation": "Reviews Stage 251: \"Despite\" is followed directly by a gerund (\"hitting\")."
+    },
+    {
+      "id": "s252-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 247,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Dokumen spesifikasi yang dikirim kemarin sedang ditinjau oleh tim keamanan.",
+      "prompt": "[Review from Stage 247] Translate: \"Dokumen spesifikasi yang dikirim kemarin sedang ditinjau oleh tim keamanan.\"",
+      "targetSentence": "The spec document that was sent yesterday is being reviewed by the security team.",
+      "options": [
+        "The spec document that was sent yesterday is being reviewed by the security team.",
+        "The spec document who was sent yesterday has reviewed the team.",
+        "The spec document which sending yesterday reviewed the security team.",
+        "The security team that was sent yesterday is reviewing the spec."
+      ],
+      "correctOption": "The spec document that was sent yesterday is being reviewed by the security team.",
+      "explanation": "Reviews Stage 247 relative clauses combined with passive voice."
+    }
+  ],
+  "contentStatus": "authored"
+}

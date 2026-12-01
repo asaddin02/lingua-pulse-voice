@@ -1,0 +1,317 @@
+{
+  "stageId": 166,
+  "stageNumber": 166,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Expressing Balanced Opinions",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Gerunds as subjects (\"Working remotely...\")",
+  "vocabTheme": "Remote work, commute, flexibility",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Gerunds as Subjects in Balanced Opinions",
+    "grammarSummary": "Turn a verb into a noun subject by adding -ing (Working, Commuting, Managing), then balance your view with connectors like \"but\", \"and\", or \"because\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "Working remotely saves two hours daily, but it can blur personal boundaries.",
+      "Skipping the morning commute reduces stress and gives parents more family time.",
+      "Setting clear office hours helps remote teams because everyone knows when to unplug."
+    ],
+    "indonesianNote": "Saat menjadikan kata kerja sebagai subjek kalimat dalam bahasa Inggris, gunakan bentuk verb-ing (gerund), misalnya \"Working from home is flexible\", bukan \"Work from home is flexible\". Kata kerja setelah subjek gerund selalu berbentuk tunggal (is/saves/helps).",
+    "vocab": [
+      {
+        "word": "commute",
+        "pos": "noun",
+        "ipa": "/kəˈmjuːt/",
+        "meaningEn": "A regular daily journey between home and workplace",
+        "glossId": "perjalanan pulang-pergi kerja",
+        "example": "Cutting out a long commute leaves extra energy for evening exercise."
+      },
+      {
+        "word": "flexibility",
+        "pos": "noun",
+        "ipa": "/ˌflɛksəˈbɪləti/",
+        "meaningEn": "The freedom to adjust schedules or working arrangements",
+        "glossId": "fleksibilitas",
+        "example": "Having schedule flexibility lets caregivers handle school pickups smoothly."
+      },
+      {
+        "word": "remotely",
+        "pos": "adverb",
+        "ipa": "/rɪˈmoʊtli/",
+        "meaningEn": "From a location outside the main company office",
+        "glossId": "dari jarak jauh",
+        "example": "Working remotely appeals to designers who need quiet blocks of focus."
+      },
+      {
+        "word": "boundary",
+        "pos": "noun",
+        "ipa": "/ˈbaʊndəri/",
+        "meaningEn": "A clear limit separating work time from personal life",
+        "glossId": "batasan",
+        "example": "Closing your laptop at six builds a healthy boundary at home."
+      },
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Severe mental exhaustion caused by prolonged work stress",
+        "glossId": "kelelahan kerja berat",
+        "example": "Answering late messages every night eventually leads to burnout."
+      },
+      {
+        "word": "hybrid",
+        "pos": "adjective",
+        "ipa": "/ˈhaɪbrɪd/",
+        "meaningEn": "Combining in-office days with working from home",
+        "glossId": "hibrida",
+        "example": "Choosing a hybrid schedule gives employees both teamwork and quiet focus."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s166-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to express a balanced view on remote work.",
+      "targetSentence": "Working remotely saves money, but it sometimes feels isolating.",
+      "wordTiles": [
+        "working",
+        "remotely",
+        "saves",
+        "money",
+        "but",
+        "it",
+        "sometimes",
+        "feels",
+        "isolating",
+        "work",
+        "save"
+      ],
+      "hint": "Start with the gerund \"Working\" and use singular verb \"saves\".",
+      "explanation": "A gerund subject (\"Working remotely\") takes a singular verb (\"saves\")."
+    },
+    {
+      "id": "s166-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence explaining why avoiding rush hour helps workers.",
+      "targetSentence": "Avoiding rush hour reduces stress and improves daily focus.",
+      "wordTiles": [
+        "avoiding",
+        "rush",
+        "hour",
+        "reduces",
+        "stress",
+        "and",
+        "improves",
+        "daily",
+        "focus",
+        "avoid",
+        "reduce"
+      ],
+      "hint": "Use \"Avoiding\" as the subject before \"reduces\".",
+      "explanation": "Gerund phrases act as singular nouns, so both verbs take -s (\"reduces\", \"improves\")."
+    },
+    {
+      "id": "s166-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order to weigh a hybrid office model.",
+      "targetSentence": "Sharing one office weekly keeps teams close because trust grows faster.",
+      "wordTiles": [
+        "sharing",
+        "one",
+        "office",
+        "weekly",
+        "keeps",
+        "teams",
+        "close",
+        "because",
+        "trust",
+        "grows",
+        "faster",
+        "share",
+        "keep"
+      ],
+      "hint": "Begin with \"Sharing\" and pair it with \"keeps\".",
+      "explanation": "\"Sharing one office weekly\" is a singular gerund subject followed by \"keeps\"."
+    },
+    {
+      "id": "s166-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the correct gerund subject: \"___ flexible hours helps parents balance work and family.\"",
+      "targetSentence": "Having flexible hours helps parents balance work and family.",
+      "options": [
+        "Has",
+        "Had",
+        "Having",
+        "Have"
+      ],
+      "correctOption": "Having",
+      "explanation": "Use the -ing gerund form (\"Having\") when an action serves as the sentence subject."
+    },
+    {
+      "id": "s166-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the balanced opinion: \"Commuting by train ___ tiring, but it lets me read.\"",
+      "targetSentence": "Commuting by train is tiring, but it lets me read.",
+      "options": [
+        "is",
+        "were",
+        "are",
+        "be"
+      ],
+      "correctOption": "is",
+      "explanation": "A gerund subject (\"Commuting by train\") always takes the singular verb \"is\"."
+    },
+    {
+      "id": "s166-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the subject-verb error.",
+      "flawedSentence": "Work from home give people flexibility, so many prefer it.",
+      "targetSentence": "Working from home gives people flexibility, so many prefer it.",
+      "options": [
+        "Worked from home gives people flexibility, so many prefer it.",
+        "Working from home give people flexibility, so many prefer it.",
+        "Work from home gives people flexibility, so many prefer it.",
+        "Working from home gives people flexibility, so many prefer it."
+      ],
+      "correctOption": "Working from home gives people flexibility, so many prefer it.",
+      "explanation": "Use the gerund \"Working\" as the subject and singular \"gives\" as the verb."
+    },
+    {
+      "id": "s166-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the balanced opinion about remote boundaries.",
+      "targetSentence": "Setting clear boundaries prevents burnout and protects your evenings.",
+      "hint": "Starts with the gerund \"Setting\".",
+      "explanation": "Gerund subjects neatly summarize habits and their consequences."
+    },
+    {
+      "id": "s166-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this balanced opinion aloud with steady pacing.",
+      "targetSentence": "Managing your own schedule feels liberating, but staying disciplined takes effort.",
+      "phoneticTip": "Pause briefly after \"liberating\" before contrasting with \"but staying disciplined\".",
+      "explanation": "Pairing two gerund subjects highlights both sides of an issue cleanly."
+    },
+    {
+      "id": "s166-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bekerja dari jarak jauh menghemat waktu, tetapi pertemuan langsung tetap penting.",
+      "prompt": "Translate into English: \"Bekerja dari jarak jauh menghemat waktu, tetapi pertemuan langsung tetap penting.\"",
+      "targetSentence": "Working remotely saves time, but in-person meetings still matter.",
+      "options": [
+        "To working remotely saves time, so meetings stay optional.",
+        "Working remotely saves time, but in-person meetings still matter.",
+        "Working at office wastes time, and remote calls are banned.",
+        "Work remotely saving time, because meetings never matter."
+      ],
+      "correctOption": "Working remotely saves time, but in-person meetings still matter.",
+      "explanation": "\"Bekerja dari jarak jauh\" as a subject translates naturally to \"Working remotely\"."
+    },
+    {
+      "id": "s166-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Choosing a hybrid week gives teams both focus and connection.\"",
+      "targetSentence": "Memilih jadwal kerja hibrida memberi tim fokus sekaligus kedekatan.",
+      "options": [
+        "Memilih jadwal kerja hibrida memberi tim fokus sekaligus kedekatan.",
+        "Menghindari kantor setiap hari membuat tim kehilangan semua jadwal.",
+        "Membuat rapat singkat hanya cocok untuk karyawan baru saja.",
+        "Bekerja lembur di rumah selalu meningkatkan biaya transportasi."
+      ],
+      "correctOption": "Memilih jadwal kerja hibrida memberi tim fokus sekaligus kedekatan.",
+      "explanation": "\"Choosing a hybrid week\" translates naturally as \"Memilih jadwal kerja hibrida\"."
+    },
+    {
+      "id": "s166-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each remote-work term with its Indonesian meaning.",
+      "targetSentence": "Matched four remote-work vocabulary terms.",
+      "pairs": [
+        {
+          "left": "commute",
+          "right": "perjalanan pulang-pergi kerja"
+        },
+        {
+          "left": "boundary",
+          "right": "batasan"
+        },
+        {
+          "left": "burnout",
+          "right": "kelelahan kerja berat"
+        },
+        {
+          "left": "remotely",
+          "right": "dari jarak jauh"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for discussing modern work arrangements."
+    },
+    {
+      "id": "s166-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this coffee-break conversation about hybrid work in logical order.",
+      "targetSentence": "Rina: Do you enjoy working from home full time? Bima: Saving the long commute is great, but I miss quick chats. Rina: That is why I prefer a hybrid schedule two days a week.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "That is why I prefer a hybrid schedule two days a week."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Do you enjoy working from home full time?"
+        },
+        {
+          "speaker": "Bima",
+          "text": "Saving the long commute is great, but I miss quick chats."
+        }
+      ],
+      "correctOrder": [
+        "Rina: Do you enjoy working from home full time?",
+        "Bima: Saving the long commute is great, but I miss quick chats.",
+        "Rina: That is why I prefer a hybrid schedule two days a week."
+      ],
+      "explanation": "Question about remote work -> balanced response -> personal preference follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s166-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 151,
+      "prompt": "[Review from Stage 151] Complete the comparison: \"Rent downtown is ___ expensive for most interns.\"",
+      "targetSentence": "Rent downtown is too expensive for most interns.",
+      "options": [
+        "much",
+        "enough",
+        "many",
+        "too"
+      ],
+      "correctOption": "too",
+      "explanation": "Reviews Stage 151: use \"too\" before an adjective to show an excessive degree."
+    },
+    {
+      "id": "s166-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 154,
+      "prompt": "[Review from Stage 154] Pick the sentence with correct future prediction word order.",
+      "flawedSentence": "More companies probably will offer flexible shifts next year.",
+      "targetSentence": "More companies will probably offer flexible shifts next year.",
+      "options": [
+        "More companies probably will offering flexible shifts next year.",
+        "More companies are probably will offer flexible shifts next year.",
+        "More companies will probably offer flexible shifts next year.",
+        "More companies will offer probably flexible shifts next year."
+      ],
+      "correctOption": "More companies will probably offer flexible shifts next year.",
+      "explanation": "Reviews Stage 154: place \"probably\" after \"will\" in affirmative predictions."
+    }
+  ],
+  "contentStatus": "authored"
+}

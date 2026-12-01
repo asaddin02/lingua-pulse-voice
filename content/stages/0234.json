@@ -1,0 +1,314 @@
+{
+  "stageId": 234,
+  "stageNumber": 234,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Summarizing an Article in 30 Seconds",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Main idea + supporting detail framing",
+  "vocabTheme": "Headlines, key points, takeaways",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Main idea + supporting detail framing",
+    "grammarSummary": "Open a 30-second summary with the core headline in one clear clause, add one concrete supporting detail, and close with the main takeaway or implication.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "The article argues that urban tree cover lowers street temperatures by up to four degrees.",
+      "If cities planted more native trees, residents would spend less on summer cooling.",
+      "Could you tell me what the writer's main takeaway was at the end?"
+    ],
+    "indonesianNote": "Saat meringkas artikel dalam 30 detik, hindari menceritakan ulang semua paragraf. Fokus pada tiga bagian: gagasan utama (main idea), satu bukti pendukung (supporting detail), dan kesimpulan praktis (takeaway).",
+    "vocab": [
+      {
+        "word": "headline",
+        "pos": "noun",
+        "ipa": "/ˈhɛdlaɪn/",
+        "meaningEn": "The main title printed at the top of a news article",
+        "glossId": "judul berita utama",
+        "example": "The headline caught my eye, though the full report was more balanced."
+      },
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaningEn": "The most important point to remember from a text",
+        "glossId": "poin penting utama",
+        "example": "My key takeaway is that small daily habits beat rare bursts of effort."
+      },
+      {
+        "word": "highlight",
+        "pos": "verb",
+        "ipa": "/ˈhaɪlaɪt/",
+        "meaningEn": "To draw special attention to an important fact",
+        "glossId": "menyoroti",
+        "example": "The study highlights how flexible hours reduce commuter stress."
+      },
+      {
+        "word": "evidence",
+        "pos": "noun",
+        "ipa": "/ˈɛvɪdəns/",
+        "meaningEn": "Facts or data that prove a claim is true",
+        "glossId": "bukti pendukung",
+        "example": "The author backed her claim with survey evidence from ten cities."
+      },
+      {
+        "word": "overview",
+        "pos": "noun",
+        "ipa": "/ˈoʊvərvjuː/",
+        "meaningEn": "A brief general description without minor details",
+        "glossId": "gambaran singkat",
+        "example": "Give me a quick overview before we read the full briefing."
+      },
+      {
+        "word": "conclude",
+        "pos": "verb",
+        "ipa": "/kənˈkluːd/",
+        "meaningEn": "To reach a final judgment after reviewing the facts",
+        "glossId": "menyimpulkan",
+        "example": "The researchers concluded that public transit expansion pays off quickly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s234-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask for an article's main takeaway.",
+      "targetSentence": "Could you tell me what the main takeaway is?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "what",
+        "the",
+        "main",
+        "takeaway",
+        "is",
+        "was",
+        "does"
+      ],
+      "hint": "Keep statement word order after \"what\".",
+      "explanation": "Indirect question: \"Could you tell me what the main takeaway is?\""
+    },
+    {
+      "id": "s234-ex02",
+      "type": "word_bank",
+      "prompt": "Build a conditional sentence summarizing a policy implication.",
+      "targetSentence": "If schools started later, teenagers would sleep better.",
+      "wordTiles": [
+        "if",
+        "schools",
+        "started",
+        "later",
+        "teenagers",
+        "would",
+        "sleep",
+        "better",
+        "start",
+        "will"
+      ],
+      "hint": "Use \"If + past simple, ... would + base verb\".",
+      "explanation": "Summarizing cause-and-effect findings often uses the second conditional."
+    },
+    {
+      "id": "s234-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to ask where the supporting data came from.",
+      "targetSentence": "Do you know where the author found that evidence?",
+      "wordTiles": [
+        "do",
+        "you",
+        "know",
+        "where",
+        "the",
+        "author",
+        "found",
+        "that",
+        "evidence",
+        "did",
+        "find"
+      ],
+      "hint": "Do not add \"did\" after \"where\" in an indirect question.",
+      "explanation": "\"Do you know where the author found...\" uses normal statement order."
+    },
+    {
+      "id": "s234-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the summary opener: \"In short, the article ___ how solar microgrids cut rural energy costs.\"",
+      "targetSentence": "In short, the article highlights how solar microgrids cut rural energy costs.",
+      "options": [
+        "highlights",
+        "highlighted to",
+        "highlighting",
+        "highlight"
+      ],
+      "correctOption": "highlights",
+      "explanation": "Use present simple \"highlights\" to report an article's main point."
+    },
+    {
+      "id": "s234-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the takeaway: \"If commuters switched to rail, traffic emissions ___ drop sharply.\"",
+      "targetSentence": "If commuters switched to rail, traffic emissions would drop sharply.",
+      "options": [
+        "did",
+        "would",
+        "will",
+        "have"
+      ],
+      "correctOption": "would",
+      "explanation": "Pair past simple \"switched\" with \"would drop\" in a second conditional summary."
+    },
+    {
+      "id": "s234-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the indirect question word order.",
+      "flawedSentence": "Could you tell me why did the writer conclude that remote teams thrive?",
+      "targetSentence": "Could you tell me why the writer concluded that remote teams thrive?",
+      "options": [
+        "Could you tell me why was the writer conclude that remote teams thrive?",
+        "Could you tell me why does the writer concluded that remote teams thrive?",
+        "Could you tell me why the writer concluded that remote teams thrive?",
+        "Could you tell me did the writer conclude that remote teams thrive?"
+      ],
+      "correctOption": "Could you tell me why the writer concluded that remote teams thrive?",
+      "explanation": "Remove \"did\" and use past simple \"concluded\" in indirect questions."
+    },
+    {
+      "id": "s234-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact 30-second summary sentence.",
+      "targetSentence": "The main point is that shorter meetings boost team focus.",
+      "hint": "Starts with \"The main point is that...\".",
+      "explanation": "A crisp framing phrase signals the core message immediately."
+    },
+    {
+      "id": "s234-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise summary takeaway aloud with clear pacing.",
+      "targetSentence": "If you only read the headline, you would miss the key evidence inside.",
+      "phoneticTip": "Pause briefly after \"headline\" and stress \"miss\" and \"evidence\".",
+      "explanation": "A short pause between clauses makes spoken summaries much easier to follow."
+    },
+    {
+      "id": "s234-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Secara singkat, artikel ini menyoroti pentingnya transportasi publik yang terjangkau.",
+      "prompt": "Translate into English: \"Secara singkat, artikel ini menyoroti pentingnya transportasi publik yang terjangkau.\"",
+      "targetSentence": "In short, this article highlights the value of affordable public transit.",
+      "options": [
+        "In short, this article highlights the value of affordable public transit.",
+        "In short, this article ignored the price of public transit.",
+        "To conclude, the transport highlighted an article about prices.",
+        "Briefly, this headline is highlighting affordable private cars."
+      ],
+      "correctOption": "In short, this article highlights the value of affordable public transit.",
+      "explanation": "\"Secara singkat\" = In short; \"menyoroti\" = highlights."
+    },
+    {
+      "id": "s234-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The author concludes with three practical takeaways for small businesses.\"",
+      "targetSentence": "Penulis menutup artikel dengan tiga poin penting praktis bagi usaha kecil.",
+      "options": [
+        "Pembaca menyimpulkan tiga judul berita yang berbeda.",
+        "Artikel ini menghapus tiga saran penting bagi pembaca baru.",
+        "Penulis menutup artikel dengan tiga poin penting praktis bagi usaha kecil.",
+        "Penulis membuka berita dengan tiga masalah besar untuk perusahaan."
+      ],
+      "correctOption": "Penulis menutup artikel dengan tiga poin penting praktis bagi usaha kecil.",
+      "explanation": "\"Concludes with three practical takeaways\" diterjemahkan alami sebagai \"menutup artikel dengan tiga poin penting praktis\"."
+    },
+    {
+      "id": "s234-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each summary term with its Indonesian meaning.",
+      "targetSentence": "Matched four article-summary terms.",
+      "pairs": [
+        {
+          "left": "headline",
+          "right": "judul berita utama"
+        },
+        {
+          "left": "takeaway",
+          "right": "poin penting utama"
+        },
+        {
+          "left": "evidence",
+          "right": "bukti pendukung"
+        },
+        {
+          "left": "overview",
+          "right": "gambaran singkat"
+        }
+      ],
+      "explanation": "Essential terms for summarizing news and reports concisely."
+    },
+    {
+      "id": "s234-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this coffee-break news recap.",
+      "targetSentence": "Tari: Did you read that climate report this morning? Arif: Yes, the main takeaway is that battery storage costs fell sharply. Tari: That would really speed up clean energy adoption.",
+      "dialogueLines": [
+        {
+          "speaker": "Tari",
+          "text": "That would really speed up clean energy adoption."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Yes, the main takeaway is that battery storage costs fell sharply."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Did you read that climate report this morning?"
+        }
+      ],
+      "correctOrder": [
+        "Tari: Did you read that climate report this morning?",
+        "Arif: Yes, the main takeaway is that battery storage costs fell sharply.",
+        "Tari: That would really speed up clean energy adoption."
+      ],
+      "explanation": "Ask about the article -> deliver one-sentence takeaway -> note the implication."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s234-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 232,
+      "prompt": "[Review from Stage 232] Complete: \"Every printed copy ___ checked for color accuracy.\"",
+      "targetSentence": "Every printed copy is checked for color accuracy.",
+      "options": [
+        "be",
+        "are",
+        "were",
+        "is"
+      ],
+      "correctOption": "is",
+      "explanation": "Reviews Stage 232 singular present simple passive."
+    },
+    {
+      "id": "s234-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 95,
+      "prompt": "[Review from Stage 95] Choose the polite way to report a wrong restaurant dish.",
+      "flawedSentence": "Excuse me, I actually ordering the grilled fish without nuts.",
+      "targetSentence": "Excuse me, I actually ordered the grilled fish without nuts.",
+      "options": [
+        "Excuse me, I actually orders the grilled fish without nuts.",
+        "Excuse me, I actually ordered the grilled fish without nuts.",
+        "Excuse me, I was actually order the grilled fish without nuts.",
+        "Excuse me, I am actually order the grilled fish without nuts."
+      ],
+      "correctOption": "Excuse me, I actually ordered the grilled fish without nuts.",
+      "explanation": "Reviews Stage 95 polite restaurant correction using past simple \"ordered\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

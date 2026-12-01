@@ -1,0 +1,317 @@
+{
+  "stageId": 336,
+  "stageNumber": 336,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Framing Multi-Year Strategic Vision",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Negative inversion (\"Not only did we..., Rarely have...\")",
+  "vocabTheme": "Moat, positioning, horizon, thesis",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Negative inversion (\"Not only did we..., Rarely have...\")",
+    "grammarSummary": "Place restrictive or negative adverbs like \"Not only\", \"Rarely\", or \"Seldom\" at the start of a sentence and invert the auxiliary and subject to command attention when presenting long-term strategy.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only did we expand our regional moat, but we also halved customer churn.",
+      "Rarely have enterprise buyers demanded such rapid consolidation across cloud platforms.",
+      "Seldom does a five-year thesis survive without disciplined quarterly recalibration."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris tingkat eksekutif (C1), inversi negatif seperti \"Not only did we...\" atau \"Rarely have we...\" memindahkan kata bantu ke depan subjek untuk menekankan bobot strategis, serupa dengan penekanan \"Bukan hanya..., melainkan juga...\" dalam pidato resmi bahasa Indonesia.",
+    "vocab": [
+      {
+        "word": "moat",
+        "pos": "noun",
+        "ipa": "/moʊt/",
+        "meaningEn": "A durable competitive advantage that protects market share",
+        "glossId": "keunggulan kompetitif yang sulit ditiru",
+        "example": "Proprietary logistics data gives the firm a defensible moat."
+      },
+      {
+        "word": "positioning",
+        "pos": "noun",
+        "ipa": "/pəˈzɪʃənɪŋ/",
+        "meaningEn": "How a company differentiates itself in buyers' minds",
+        "glossId": "penempatan posisi merek di pasar",
+        "example": "Clear positioning helped us win enterprise contracts without discounting."
+      },
+      {
+        "word": "horizon",
+        "pos": "noun",
+        "ipa": "/həˈraɪzən/",
+        "meaningEn": "The planned timeframe over which a strategy unfolds",
+        "glossId": "cakrawala waktu perencanaan",
+        "example": "Our capital roadmap spans a three-year investment horizon."
+      },
+      {
+        "word": "thesis",
+        "pos": "noun",
+        "ipa": "/ˈθiːsɪs/",
+        "meaningEn": "The core strategic belief guiding major business bets",
+        "glossId": "tesis strategis utama",
+        "example": "Our investment thesis rests on Southeast Asian SME digitization."
+      },
+      {
+        "word": "trajectory",
+        "pos": "noun",
+        "ipa": "/trəˈdʒɛktəri/",
+        "meaningEn": "The expected path of growth or market evolution",
+        "glossId": "arah pertumbuhan",
+        "example": "Switching to annual billing shifted our revenue trajectory upward."
+      },
+      {
+        "word": "compounding",
+        "pos": "adjective",
+        "ipa": "/kəmˈpaʊndɪŋ/",
+        "meaningEn": "Growing progressively stronger as gains build upon earlier gains",
+        "glossId": "berlipat ganda secara bertahap",
+        "example": "Network effects create compounding returns over a five-year span."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s336-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to open a strategic update with negative inversion.",
+      "targetSentence": "Not only did we widen our moat, we also doubled retention.",
+      "wordTiles": [
+        "not",
+        "only",
+        "did",
+        "we",
+        "widen",
+        "our",
+        "moat",
+        "we",
+        "also",
+        "doubled",
+        "retention",
+        "have",
+        "widened"
+      ],
+      "hint": "After \"Not only\", invert \"did\" before the subject \"we\".",
+      "explanation": "Negative inversion requires auxiliary \"did\" before \"we\" followed by the bare infinitive \"widen\"."
+    },
+    {
+      "id": "s336-ex02",
+      "type": "word_bank",
+      "prompt": "Build an executive statement emphasizing a rare market window.",
+      "targetSentence": "Rarely have institutional investors backed such an ambitious horizon.",
+      "wordTiles": [
+        "rarely",
+        "have",
+        "institutional",
+        "investors",
+        "backed",
+        "such",
+        "an",
+        "ambitious",
+        "horizon",
+        "did",
+        "backing"
+      ],
+      "hint": "Place \"have\" immediately after \"Rarely\".",
+      "explanation": "Fronting \"Rarely\" triggers auxiliary-subject inversion: \"Rarely have institutional investors backed...\"."
+    },
+    {
+      "id": "s336-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express a strict strategic condition.",
+      "targetSentence": "Seldom does a fragile positioning survive prolonged price competition.",
+      "wordTiles": [
+        "seldom",
+        "does",
+        "a",
+        "fragile",
+        "positioning",
+        "survive",
+        "prolonged",
+        "price",
+        "competition",
+        "do",
+        "survives"
+      ],
+      "hint": "Use singular auxiliary \"does\" with bare infinitive \"survive\".",
+      "explanation": "After \"Seldom does\", the main verb returns to its base form \"survive\"."
+    },
+    {
+      "id": "s336-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the boardroom vision statement: \"Little ___ our rivals anticipate how rapidly our platform would scale.\"",
+      "targetSentence": "Little did our rivals anticipate how rapidly our platform would scale.",
+      "options": [
+        "had",
+        "have",
+        "were",
+        "did"
+      ],
+      "correctOption": "did",
+      "explanation": "\"Little did + subject + bare infinitive\" is a classic C1 inversion highlighting an unexpected outcome."
+    },
+    {
+      "id": "s336-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the thesis caveat: \"Provided that our core thesis ___ intact, we will expand into Jakarta next year.\"",
+      "targetSentence": "Provided that our core thesis holds intact, we will expand into Jakarta next year.",
+      "options": [
+        "holding",
+        "holds",
+        "held",
+        "will hold"
+      ],
+      "correctOption": "holds",
+      "explanation": "In conditional clauses introduced by \"Provided that\", use the present simple \"holds\" to refer to future conditions."
+    },
+    {
+      "id": "s336-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that corrects the negative inversion error.",
+      "flawedSentence": "Not only our thesis attracted tier-one partners, but it also lifted margins.",
+      "targetSentence": "Not only did our thesis attract tier-one partners, but it also lifted margins.",
+      "options": [
+        "Not only did our thesis attract tier-one partners, but it also lifted margins.",
+        "Not only has our thesis attract tier-one partners, but it also lifted margins.",
+        "Not only did our thesis attracted tier-one partners, but it also lifted margins.",
+        "Not only our thesis did attract tier-one partners, but it also lifted margins."
+      ],
+      "correctOption": "Not only did our thesis attract tier-one partners, but it also lifted margins.",
+      "explanation": "Fronted \"Not only\" requires auxiliary \"did\" before the subject and base verb \"attract\"."
+    },
+    {
+      "id": "s336-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and transcribe this strategic outlook statement.",
+      "targetSentence": "It is imperative that leadership protect our compounding moat over the next horizon.",
+      "hint": "Notice the mandative subjunctive bare infinitive \"protect\".",
+      "explanation": "After \"It is imperative that\", use the bare infinitive \"protect\" without -s."
+    },
+    {
+      "id": "s336-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this inverted vision statement with measured boardroom authority.",
+      "targetSentence": "Rarely has a regional expansion altered our growth trajectory so decisively.",
+      "phoneticTip": "Pause briefly after \"Rarely\" and stress \"altered\" and \"decisively\".",
+      "explanation": "Vocal emphasis on the fronted adverb amplifies executive gravitas."
+    },
+    {
+      "id": "s336-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bukan hanya kami mempertajam posisi pasar, melainkan kami juga memperkuat tesis jangka panjang.",
+      "prompt": "Choose the most accurate C1 English rendering: \"Bukan hanya kami mempertajam posisi pasar, melainkan kami juga memperkuat tesis jangka panjang.\"",
+      "targetSentence": "Not only did we sharpen our market positioning, but we also reinforced our long-term thesis.",
+      "options": [
+        "Only if we sharpen our market positioning will we abandon our long-term thesis.",
+        "Not only we sharpened our market positioning, and we reinforced our long-term thesis.",
+        "Rarely did we sharpen our market positioning, so we weakened our long-term thesis.",
+        "Not only did we sharpen our market positioning, but we also reinforced our long-term thesis."
+      ],
+      "correctOption": "Not only did we sharpen our market positioning, but we also reinforced our long-term thesis.",
+      "explanation": "\"Bukan hanya..., melainkan juga...\" maps cleanly to C1 \"Not only did we..., but we also...\"."
+    },
+    {
+      "id": "s336-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural executive Indonesian: \"Seldom does a multi-year thesis succeed without disciplined execution.\"",
+      "targetSentence": "Jarang sekali tesis multi-tahun berhasil tanpa eksekusi yang disiplin.",
+      "options": [
+        "Tidak pernah ada tesis yang membutuhkan eksekusi disiplin jangka panjang.",
+        "Sering kali tesis multi-tahun gagal meskipun eksekusinya sangat disiplin.",
+        "Jarang sekali tesis multi-tahun berhasil tanpa eksekusi yang disiplin.",
+        "Tesis tahunan selalu berhasil bila tim menunda eksekusi lapangan."
+      ],
+      "correctOption": "Jarang sekali tesis multi-tahun berhasil tanpa eksekusi yang disiplin.",
+      "explanation": "\"Seldom does...\" translates naturally to emphatic \"Jarang sekali...\" in formal Indonesian."
+    },
+    {
+      "id": "s336-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each C1 strategic term with its accurate Indonesian meaning.",
+      "targetSentence": "Matched four strategic vision terms with Indonesian equivalents.",
+      "pairs": [
+        {
+          "left": "moat",
+          "right": "keunggulan kompetitif yang sulit ditiru"
+        },
+        {
+          "left": "horizon",
+          "right": "cakrawala waktu perencanaan"
+        },
+        {
+          "left": "thesis",
+          "right": "tesis strategis utama"
+        },
+        {
+          "left": "trajectory",
+          "right": "arah pertumbuhan"
+        }
+      ],
+      "explanation": "Mastering exact strategic vocabulary ensures precision in executive briefings."
+    },
+    {
+      "id": "s336-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this boardroom strategy exchange in logical sequence.",
+      "targetSentence": "Chair: How confident are you in our three-year horizon? CEO: Not only did we validate the core thesis, we also secured two anchor clients. Chair: Provided that retention stays above ninety percent, the board backs this trajectory.",
+      "dialogueLines": [
+        {
+          "speaker": "Chair",
+          "text": "Provided that retention stays above ninety percent, the board backs this trajectory."
+        },
+        {
+          "speaker": "Chair",
+          "text": "How confident are you in our three-year horizon?"
+        },
+        {
+          "speaker": "CEO",
+          "text": "Not only did we validate the core thesis, we also secured two anchor clients."
+        }
+      ],
+      "correctOrder": [
+        "Chair: How confident are you in our three-year horizon?",
+        "CEO: Not only did we validate the core thesis, we also secured two anchor clients.",
+        "Chair: Provided that retention stays above ninety percent, the board backs this trajectory."
+      ],
+      "explanation": "The exchange flows from board inquiry to inverted proof points, ending with conditional approval."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s336-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 271,
+      "prompt": "[Review from Stage 271] Complete the cleft sentence: \"What enterprise buyers ___ most is predictable onboarding.\"",
+      "targetSentence": "What enterprise buyers value most is predictable onboarding.",
+      "options": [
+        "valued to",
+        "value",
+        "are value",
+        "valuing"
+      ],
+      "correctOption": "value",
+      "explanation": "Reviews B2 wh-cleft emphasis (\"What + subject + verb + is...\")."
+    },
+    {
+      "id": "s336-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 266,
+      "prompt": "[Review from Stage 266] Choose the sentence with accurate conditional trade-off grammar.",
+      "flawedSentence": "If we will add custom billing now, our launch date slips by three weeks.",
+      "targetSentence": "If we add custom billing now, our launch date will slip by three weeks.",
+      "options": [
+        "If we added custom billing now, our launch date slips by three weeks.",
+        "If we adding custom billing now, our launch date will slip by three weeks.",
+        "If we add custom billing now, our launch date will slip by three weeks.",
+        "If we will add custom billing now, our launch date slipped by three weeks."
+      ],
+      "correctOption": "If we add custom billing now, our launch date will slip by three weeks.",
+      "explanation": "Reviews first-conditional trade-offs: present simple in the if-clause, \"will\" in the result clause."
+    }
+  ],
+  "contentStatus": "authored"
+}

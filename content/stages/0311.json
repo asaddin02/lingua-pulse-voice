@@ -1,0 +1,326 @@
+{
+  "stageId": 311,
+  "stageNumber": 311,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Mixed Conditionals for Past-to-Present Impact",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "If + past perfect, would + base verb",
+  "vocabTheme": "Tech debt, hiring, strategy choices",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "If + past perfect, would + base verb",
+    "grammarSummary": "Connect past strategic choices directly to today's business reality using mixed conditionals (If + past perfect / Had we..., would + base verb now) alongside B2+ hedging, past deduction, and cleft emphasis.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "If we had hired a dedicated QA lead last year, we wouldn't be fighting regression bugs today.",
+      "What matters most is tracing how last year's shortcuts still slow down our current roadmap.",
+      "Despite paying a steep onboarding cost in Q1, we now ship twice as reliably every sprint."
+    ],
+    "indonesianNote": "Gunakan mixed conditional (\"If + had + V3, ... would + V1 now\") untuk menghubungkan keputusan masa lalu dengan dampaknya hari ini. Pola ini sangat berguna dalam tinjauan strategi, perekrutan, dan evaluasi utang teknis.",
+    "vocab": [
+      {
+        "word": "hindsight",
+        "pos": "noun",
+        "ipa": "/ˈhaɪndsaɪt/",
+        "meaningEn": "Clearer understanding of a decision only after seeing its outcome",
+        "glossId": "pemahaman setelah kejadian",
+        "example": "With hindsight, delaying our API refactor doubled this year's maintenance cost."
+      },
+      {
+        "word": "compounding",
+        "pos": "adjective",
+        "ipa": "/kəmˈpaʊndɪŋ/",
+        "meaningEn": "Growing steadily larger over time as earlier effects stack up",
+        "glossId": "berlipat ganda bertahap",
+        "example": "Unresolved test flakiness creates a compounding drag on every release."
+      },
+      {
+        "word": "headcount",
+        "pos": "noun",
+        "ipa": "/ˈhɛdkaʊnt/",
+        "meaningEn": "Approved number of employees budgeted for a team or department",
+        "glossId": "kuota jumlah personel",
+        "example": "Had we approved security headcount earlier, our enterprise queue would be empty today."
+      },
+      {
+        "word": "pivot",
+        "pos": "noun",
+        "ipa": "/ˈpɪvət/",
+        "meaningEn": "Deliberate strategic shift in product direction or target market",
+        "glossId": "perubahan arah strategi",
+        "example": "Our early pivot toward self-serve analytics saved us from enterprise churn."
+      },
+      {
+        "word": "legacy",
+        "pos": "adjective",
+        "ipa": "/ˈlɛɡəsi/",
+        "meaningEn": "Older software or process still running despite newer replacements",
+        "glossId": "sistem warisan lama",
+        "example": "Maintaining three legacy billing scripts consumes two engineers every sprint."
+      },
+      {
+        "word": "runway",
+        "pos": "noun",
+        "ipa": "/ˈrʌnweɪ/",
+        "meaningEn": "Remaining time or cash reserves before a startup needs new funding",
+        "glossId": "napas operasional dana",
+        "example": "Trimming cloud waste last winter gave us eight extra months of runway today."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s311-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to highlight a strategic lesson with cleft emphasis.",
+      "targetSentence": "What matters most is fixing compounding tech debt before hiring additional headcount.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "fixing",
+        "compounding",
+        "tech",
+        "debt",
+        "before",
+        "hiring",
+        "additional",
+        "headcount",
+        "which",
+        "fixed"
+      ],
+      "hint": "Start with \"What matters most is fixing...\".",
+      "explanation": "Adding engineers onto a fragile codebase rarely speeds up delivery until debt is cleared."
+    },
+    {
+      "id": "s311-ex02",
+      "type": "word_bank",
+      "prompt": "Build a hedged strategy recommendation for retiring old systems.",
+      "targetSentence": "We might want to retire that legacy billing job before Q4 traffic doubles.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "retire",
+        "that",
+        "legacy",
+        "billing",
+        "job",
+        "before",
+        "q4",
+        "traffic",
+        "doubles",
+        "must",
+        "retiring"
+      ],
+      "hint": "Open with \"We might want to retire...\".",
+      "explanation": "Proactive hedging connects past tech debt to upcoming seasonal load."
+    },
+    {
+      "id": "s311-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to show how a past pivot pays off today.",
+      "targetSentence": "Despite taking a painful pivot last spring, our retention metrics look far healthier now.",
+      "wordTiles": [
+        "despite",
+        "taking",
+        "a",
+        "painful",
+        "pivot",
+        "last",
+        "spring",
+        "our",
+        "retention",
+        "metrics",
+        "look",
+        "far",
+        "healthier",
+        "now",
+        "although",
+        "took"
+      ],
+      "hint": "Start with \"Despite taking...\".",
+      "explanation": "Contrasts short-term past pain with present strategic strength."
+    },
+    {
+      "id": "s311-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the mixed conditional linking past hiring to today's capacity: \"If we had opened senior headcount in January, we ___ be stretched so thin today.\"",
+      "targetSentence": "If we had opened senior headcount in January, we wouldn't be stretched so thin today.",
+      "options": [
+        "won't",
+        "didn't",
+        "wouldn't",
+        "hadn't"
+      ],
+      "correctOption": "wouldn't",
+      "explanation": "Past condition (\"had opened\") + present result (\"wouldn't be ... today\") is the classic mixed conditional."
+    },
+    {
+      "id": "s311-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the strategic deduction: \"The founders ___ spotted that pricing flaw early, because our current margins are remarkably strong.\"",
+      "targetSentence": "The founders must have spotted that pricing flaw early, because our current margins are remarkably strong.",
+      "options": [
+        "could had",
+        "should to",
+        "must have",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have spotted\" infers a smart past decision from today's visible results."
+    },
+    {
+      "id": "s311-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mixed conditional tense error.",
+      "flawedSentence": "If we refactored the monolith two years ago, we wouldn't be fighting daily deploy freezes now.",
+      "targetSentence": "If we had refactored the monolith two years ago, we wouldn't be fighting daily deploy freezes now.",
+      "options": [
+        "If we would have refactored the monolith two years ago, we wouldn't be fighting daily deploy freezes now.",
+        "If we had refactored the monolith two years ago, we wouldn't be fighting daily deploy freezes now.",
+        "If we have refactored the monolith two years ago, we wouldn't be fighting daily deploy freezes now.",
+        "If we refactor the monolith two years ago, we wouldn't be fighting daily deploy freezes now."
+      ],
+      "correctOption": "If we had refactored the monolith two years ago, we wouldn't be fighting daily deploy freezes now.",
+      "explanation": "An unreal past condition requires past perfect (\"had refactored\"), not simple past."
+    },
+    {
+      "id": "s311-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact strategy reflection.",
+      "targetSentence": "Had we conserved cloud spend last winter, we would have six extra months of runway today.",
+      "hint": "Listen for \"Had we conserved\" and \"runway today\".",
+      "explanation": "Inverted mixed conditional (\"Had we + V3, we would + base verb today\") sounds crisp in board reviews."
+    },
+    {
+      "id": "s311-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this candid hindsight observation aloud with steady poise.",
+      "targetSentence": "In spite of our fast early growth, we might have delayed modularizing our legacy checkout too long.",
+      "phoneticTip": "Stress \"fast early growth\", \"modularizing\", and \"too long\" cleanly.",
+      "explanation": "Pairs honest retrospective diagnosis with constructive framing."
+    },
+    {
+      "id": "s311-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Seandainya kami menulis pengujian otomatis sejak tahun lalu, tim tidak akan terjebak perbaikan darurat hari ini.",
+      "prompt": "Translate into English: \"Seandainya kami menulis pengujian otomatis sejak tahun lalu, tim tidak akan terjebak perbaikan darurat hari ini.\"",
+      "targetSentence": "If we had written automated tests last year, the team wouldn't be stuck doing emergency patches today.",
+      "options": [
+        "If we write automated tests today, the team never wrote emergency patches last year.",
+        "Had we written automated tests today, the team will stop doing patches last year.",
+        "Although we wrote automated tests last year, we still enjoy doing emergency patches today.",
+        "If we had written automated tests last year, the team wouldn't be stuck doing emergency patches today."
+      ],
+      "correctOption": "If we had written automated tests last year, the team wouldn't be stuck doing emergency patches today.",
+      "explanation": "Pola \"Seandainya kami [masa lalu], tim tidak akan [hari ini]\" tepat diterjemahkan dengan mixed conditional \"If we had written..., wouldn't be stuck... today\"."
+    },
+    {
+      "id": "s311-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"We could have avoided today's onboarding bottleneck if we had simplified our permission model last year.\"",
+      "targetSentence": "Kita sebenarnya bisa menghindari hambatan adaptasi hari ini seandainya kita menyederhanakan model izin akses tahun lalu.",
+      "options": [
+        "Kita sebenarnya bisa menghindari hambatan adaptasi hari ini seandainya kita menyederhanakan model izin akses tahun lalu.",
+        "Hambatan adaptasi hari ini hanya bisa diselesaikan dengan menambah lebih banyak izin akses.",
+        "Kita tidak perlu menyederhanakan model izin akses sampai tahun depan.",
+        "Model izin akses tahun lalu sudah cukup sederhana sehingga tidak ada hambatan hari ini."
+      ],
+      "correctOption": "Kita sebenarnya bisa menghindari hambatan adaptasi hari ini seandainya kita menyederhanakan model izin akses tahun lalu.",
+      "explanation": "\"Could have avoided today's... if we had simplified...\" diterjemahkan alami dengan \"sebenarnya bisa menghindari... seandainya kita menyederhanakan...\"."
+    },
+    {
+      "id": "s311-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each strategy term with its Indonesian meaning.",
+      "targetSentence": "Matched four strategic hindsight vocabulary items.",
+      "pairs": [
+        {
+          "left": "hindsight",
+          "right": "pemahaman setelah kejadian"
+        },
+        {
+          "left": "headcount",
+          "right": "kuota jumlah personel"
+        },
+        {
+          "left": "pivot",
+          "right": "perubahan arah strategi"
+        },
+        {
+          "left": "runway",
+          "right": "napas operasional dana"
+        }
+      ],
+      "explanation": "Core B2+ vocabulary for executive strategy and post-quarter reviews."
+    },
+    {
+      "id": "s311-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this quarterly strategy retrospective into logical order.",
+      "targetSentence": "VP Eng: Why are our release cycles taking twice as long this quarter? Staff Eng: With hindsight, if we had replaced our legacy test runner last fall, builds would still finish in ten minutes today. VP Eng: Good point—let's ring-fence two sprints now so that compounding drag doesn't hurt Q4 too.",
+      "dialogueLines": [
+        {
+          "speaker": "VP Eng",
+          "text": "Good point—let's ring-fence two sprints now so that compounding drag doesn't hurt Q4 too."
+        },
+        {
+          "speaker": "VP Eng",
+          "text": "Why are our release cycles taking twice as long this quarter?"
+        },
+        {
+          "speaker": "Staff Eng",
+          "text": "With hindsight, if we had replaced our legacy test runner last fall, builds would still finish in ten minutes today."
+        }
+      ],
+      "correctOrder": [
+        "VP Eng: Why are our release cycles taking twice as long this quarter?",
+        "Staff Eng: With hindsight, if we had replaced our legacy test runner last fall, builds would still finish in ten minutes today.",
+        "VP Eng: Good point—let's ring-fence two sprints now so that compounding drag doesn't hurt Q4 too."
+      ],
+      "explanation": "Diagnose present slowdown -> trace root cause via mixed conditional -> invest in fixing it now."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s311-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 310,
+      "prompt": "[Review from Stage 310] Choose the right incident scope term: \"Feature flags kept the ___ to three percent of enterprise tenants.\"",
+      "targetSentence": "Feature flags kept the blast radius to three percent of enterprise tenants.",
+      "options": [
+        "career ladder",
+        "blind spot",
+        "blast radius",
+        "audit trail"
+      ],
+      "correctOption": "blast radius",
+      "explanation": "Reviews Stage 310 crisis communications vocabulary."
+    },
+    {
+      "id": "s311-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 300,
+      "prompt": "[Review from Stage 300] Complete the strategic balance term: \"Every latency optimization involves a clear cost or complexity ___.\"",
+      "targetSentence": "Every latency optimization involves a clear cost or complexity trade-off.",
+      "options": [
+        "sign-on bonus",
+        "trade-off",
+        "cadence",
+        "shoutout"
+      ],
+      "correctOption": "trade-off",
+      "explanation": "Reviews Stage 300 architectural trade-off vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

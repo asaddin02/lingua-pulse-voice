@@ -1,0 +1,309 @@
+{
+  "stageId": 46,
+  "stageNumber": 46,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Public Transit Basics",
+  "focusTag": "transport_by_on",
+  "grammarFocus": "By bus / by train / on foot",
+  "vocabTheme": "Ticket, platform, bus stop, fare",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "By bus / by train / on foot",
+    "grammarSummary": "Use \"by\" + vehicle with NO article (\"by bus\", \"by train\", \"by subway\") to say how you travel, and use \"on foot\" when you walk.",
+    "grammarFormula": "by + bus/train/subway/taxi | on foot | drop me off at [place]",
+    "grammarExamples": [
+      "I commute to the office by train every morning.",
+      "She goes to the local market on foot.",
+      "Which platform does the airport express leave from?"
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, kendaraan umum memakai \"by\" tanpa \"the\" atau \"a\" (\"by bus\", bukan \"by the bus\"), sedangkan berjalan kaki selalu memakai \"on foot\" (bukan \"by foot\").",
+    "vocab": [
+      {
+        "word": "ticket",
+        "pos": "noun",
+        "ipa": "/ˈtɪkɪt/",
+        "meaningEn": "A pass or card that lets you ride a bus or train",
+        "glossId": "tiket",
+        "example": "Buy a return ticket at the blue machine."
+      },
+      {
+        "word": "platform",
+        "pos": "noun",
+        "ipa": "/ˈplætfɔːrm/",
+        "meaningEn": "The raised walkway where passengers board a train",
+        "glossId": "peron",
+        "example": "Our morning train leaves from platform four."
+      },
+      {
+        "word": "bus stop",
+        "pos": "noun",
+        "ipa": "/bʌs stɑːp/",
+        "meaningEn": "A marked street spot where buses pick up riders",
+        "glossId": "halte bus",
+        "example": "Wait at the bus stop across from the bank."
+      },
+      {
+        "word": "fare",
+        "pos": "noun",
+        "ipa": "/fɛər/",
+        "meaningEn": "The price you pay for a bus or train ride",
+        "glossId": "tarif perjalanan",
+        "example": "How much is the single bus fare downtown?"
+      },
+      {
+        "word": "on foot",
+        "pos": "phrase",
+        "ipa": "/ɑːn fʊt/",
+        "meaningEn": "Traveling by walking instead of taking a vehicle",
+        "glossId": "berjalan kaki",
+        "example": "We prefer exploring the old neighborhood on foot."
+      },
+      {
+        "word": "station",
+        "pos": "noun",
+        "ipa": "/ˈsteɪʃən/",
+        "meaningEn": "A main stop where trains or subways arrive and depart",
+        "glossId": "stasiun",
+        "example": "Meet me outside the north station gate at nine."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s46-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your daily commute.",
+      "targetSentence": "I go to work by train every morning.",
+      "wordTiles": [
+        "i",
+        "go",
+        "to",
+        "work",
+        "by",
+        "train",
+        "every",
+        "morning",
+        "on",
+        "a"
+      ],
+      "hint": "Use \"by train\" with no article.",
+      "explanation": "Use \"by\" directly before \"train\" without \"a\" or \"the\"."
+    },
+    {
+      "id": "s46-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about walking to a nearby shop.",
+      "targetSentence": "My sister goes to school on foot.",
+      "wordTiles": [
+        "my",
+        "sister",
+        "goes",
+        "to",
+        "school",
+        "on",
+        "foot",
+        "by",
+        "feet"
+      ],
+      "hint": "Always say \"on foot\", not \"by foot\".",
+      "explanation": "\"On foot\" is the fixed English expression for walking."
+    },
+    {
+      "id": "s46-ex03",
+      "type": "word_bank",
+      "prompt": "Put this train platform question in order.",
+      "targetSentence": "Which platform does the city train use?",
+      "wordTiles": [
+        "which",
+        "platform",
+        "does",
+        "the",
+        "city",
+        "train",
+        "use",
+        "do",
+        "uses"
+      ],
+      "hint": "Pair singular \"the city train\" with \"does\".",
+      "explanation": "After \"does\", use the base verb \"use\"."
+    },
+    {
+      "id": "s46-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"We usually travel downtown ___ bus.\"",
+      "targetSentence": "We usually travel downtown by bus.",
+      "options": [
+        "by",
+        "on",
+        "with",
+        "at"
+      ],
+      "correctOption": "by",
+      "explanation": "Use \"by\" + vehicle (\"by bus\", \"by train\", \"by subway\")."
+    },
+    {
+      "id": "s46-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"How much is the single subway ___ to Central Station?\"",
+      "targetSentence": "How much is the single subway fare to Central Station?",
+      "options": [
+        "foot",
+        "platform",
+        "street",
+        "fare"
+      ],
+      "correctOption": "fare",
+      "explanation": "\"Fare\" is the cost of a public transit trip."
+    },
+    {
+      "id": "s46-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the transport preposition mistake.",
+      "flawedSentence": "He prefers going to the park by foot.",
+      "targetSentence": "He prefers going to the park on foot.",
+      "options": [
+        "He prefers going to the park by a foot.",
+        "He prefers going to the park on foot.",
+        "He prefers going to the park with foot.",
+        "He prefers going to the park in foot."
+      ],
+      "correctOption": "He prefers going to the park on foot.",
+      "explanation": "English uses \"on foot\" (never \"by foot\") for walking."
+    },
+    {
+      "id": "s46-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact transit announcement.",
+      "targetSentence": "The express train arrives at platform six.",
+      "hint": "Listen for \"platform six\".",
+      "explanation": "Train announcements always pair \"platform\" with the track number."
+    },
+    {
+      "id": "s46-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask about buying a bus ticket aloud clearly.",
+      "targetSentence": "Where can I buy a ticket near the bus stop?",
+      "phoneticTip": "Stress \"buy\", \"ticket\", and \"bus stop\".",
+      "explanation": "A practical question whenever you use a new transit line."
+    },
+    {
+      "id": "s46-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya pergi ke stasiun naik bus, lalu pulang berjalan kaki.",
+      "prompt": "Translate into English: \"Saya pergi ke stasiun naik bus, lalu pulang berjalan kaki.\"",
+      "targetSentence": "I go to the station by bus, then return on foot.",
+      "options": [
+        "She goes to the bus stop by bike every Sunday.",
+        "I buy a ticket by train, then wait at platform two.",
+        "I go to the station by bus, then return on foot.",
+        "I go to the station on bus, then return by foot."
+      ],
+      "correctOption": "I go to the station by bus, then return on foot.",
+      "explanation": "\"Naik bus\" = by bus; \"berjalan kaki\" = on foot."
+    },
+    {
+      "id": "s46-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Our train leaves from platform three in five minutes.\"",
+      "targetSentence": "Kereta kita berangkat dari peron tiga dalam lima menit.",
+      "options": [
+        "Berapa tarif perjalanan ke pusat kota naik kereta?",
+        "Halte bus ini sangat ramai pada pagi hari.",
+        "Tiket pulang-pergi bisa dibeli di dekat pintu masuk.",
+        "Kereta kita berangkat dari peron tiga dalam lima menit."
+      ],
+      "correctOption": "Kereta kita berangkat dari peron tiga dalam lima menit.",
+      "explanation": "\"Platform three\" diterjemahkan menjadi \"peron tiga\", dan \"in five minutes\" menjadi \"dalam lima menit\"."
+    },
+    {
+      "id": "s46-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each public transit word with its Indonesian meaning.",
+      "targetSentence": "Matched four core public transit words.",
+      "pairs": [
+        {
+          "left": "platform",
+          "right": "peron"
+        },
+        {
+          "left": "bus stop",
+          "right": "halte bus"
+        },
+        {
+          "left": "fare",
+          "right": "tarif perjalanan"
+        },
+        {
+          "left": "on foot",
+          "right": "berjalan kaki"
+        }
+      ],
+      "explanation": "Core vocabulary for riding buses, subways, and trains."
+    },
+    {
+      "id": "s46-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this ticket counter conversation in natural order.",
+      "targetSentence": "Traveler: One ticket to Harbor Station, please. Clerk: That fare is three dollars at platform two. Traveler: Thanks, I will head to platform two now.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "That fare is three dollars at platform two."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "Thanks, I will head to platform two now."
+        },
+        {
+          "speaker": "Traveler",
+          "text": "One ticket to Harbor Station, please."
+        }
+      ],
+      "correctOrder": [
+        "Traveler: One ticket to Harbor Station, please.",
+        "Clerk: That fare is three dollars at platform two.",
+        "Traveler: Thanks, I will head to platform two now."
+      ],
+      "explanation": "Request ticket -> hear fare and platform -> thank and go."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s46-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 41,
+      "prompt": "[Review from Stage 41] Complete: \"___ a quiet park behind the station.\"",
+      "targetSentence": "There is a quiet park behind the station.",
+      "options": [
+        "Are there",
+        "They are",
+        "There is",
+        "There are"
+      ],
+      "correctOption": "There is",
+      "explanation": "Reviews Stage 41 singular \"There is\"."
+    },
+    {
+      "id": "s46-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete: \"How ___ is a return bus ticket?\"",
+      "targetSentence": "How much is a return bus ticket?",
+      "options": [
+        "much",
+        "many",
+        "old",
+        "far"
+      ],
+      "correctOption": "much",
+      "explanation": "Reviews Stage 7 price question \"How much is...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

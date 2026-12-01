@@ -1,0 +1,321 @@
+{
+  "stageId": 251,
+  "stageNumber": 251,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Running a Crisp Daily Standup",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Concise status framing (present perfect + plan)",
+  "vocabTheme": "Blockers, tickets, PRs, handoffs",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Concise status framing (present perfect + plan)",
+    "grammarSummary": "In daily standups, pair present perfect achievements with concrete next steps, and use B2 framing structures like \"What matters most is...\", \"We might want to...\", and \"Despite + -ing\" to highlight priorities and blockers concisely.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Despite hitting a staging hiccup yesterday, I have merged the auth ticket and will verify it before noon.",
+      "What matters most is getting the checkout PR reviewed before our QA handoff.",
+      "We might want to pair for ten minutes after standup to clear that API blocker."
+    ],
+    "indonesianNote": "Saat daily standup, hindari bercerita terlalu panjang. Gunakan present perfect untuk hasil yang sudah selesai, lalu tekankan prioritas utama dengan \"What matters most is...\" atau saran halus dengan \"We might want to...\".",
+    "vocab": [
+      {
+        "word": "blocker",
+        "pos": "noun",
+        "ipa": "/ˈblɑːkər/",
+        "meaningEn": "An obstacle that stops a task from moving forward",
+        "glossId": "hambatan utama",
+        "example": "Missing sandbox credentials became a blocker for the billing integration."
+      },
+      {
+        "word": "pull request",
+        "pos": "noun",
+        "ipa": "/pʊl rɪˈkwɛst/",
+        "meaningEn": "A formal request to merge code changes into a shared branch",
+        "glossId": "permintaan penggabungan kode",
+        "example": "I opened a pull request for the search filter fix before breakfast."
+      },
+      {
+        "word": "handoff",
+        "pos": "noun",
+        "ipa": "/ˈhændɔːf/",
+        "meaningEn": "The transfer of a finished task to the next team or owner",
+        "glossId": "serah terima tugas",
+        "example": "Our design handoff included annotated specs for every mobile screen."
+      },
+      {
+        "word": "ticket",
+        "pos": "noun",
+        "ipa": "/ˈtɪkɪt/",
+        "meaningEn": "A tracked work item or bug entry in a project board",
+        "glossId": "tiket tugas",
+        "example": "She closed three frontend tickets ahead of the sprint review."
+      },
+      {
+        "word": "merge",
+        "pos": "verb",
+        "ipa": "/mɜːrdʒ/",
+        "meaningEn": "To combine approved code changes into the main branch",
+        "glossId": "menggabungkan kode",
+        "example": "Once CI passes, we can merge the hotfix into production."
+      },
+      {
+        "word": "unblock",
+        "pos": "verb",
+        "ipa": "/ʌnˈblɑːk/",
+        "meaningEn": "To remove an obstacle so a teammate can resume work",
+        "glossId": "membuka hambatan",
+        "example": "A quick schema update from backend will unblock the mobile release."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s251-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state your top standup priority.",
+      "targetSentence": "What matters most is unblocking the payment ticket before lunch.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "unblocking",
+        "the",
+        "payment",
+        "ticket",
+        "before",
+        "lunch",
+        "blocked",
+        "which"
+      ],
+      "hint": "Start with the cleft phrase \"What matters most is...\".",
+      "explanation": "Cleft emphasis spotlights the single highest-priority standup goal."
+    },
+    {
+      "id": "s251-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite standup suggestion for resolving a review delay.",
+      "targetSentence": "We might want to split this pull request for a faster handoff.",
+      "wordTiles": [
+        "we",
+        "might",
+        "want",
+        "to",
+        "split",
+        "this",
+        "pull",
+        "request",
+        "for",
+        "a",
+        "faster",
+        "handoff",
+        "must",
+        "splitting"
+      ],
+      "hint": "Use \"We might want to\" + base verb.",
+      "explanation": "\"We might want to\" offers a constructive process suggestion without sounding bossy."
+    },
+    {
+      "id": "s251-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report progress despite an earlier snag.",
+      "targetSentence": "Despite hitting a build error, I have merged both authentication tickets.",
+      "wordTiles": [
+        "despite",
+        "hitting",
+        "a",
+        "build",
+        "error",
+        "i",
+        "have",
+        "merged",
+        "both",
+        "authentication",
+        "tickets",
+        "although",
+        "merging"
+      ],
+      "hint": "Follow \"Despite\" with the gerund \"hitting\".",
+      "explanation": "\"Despite + -ing\" pairs smoothly with present perfect to show progress over obstacles."
+    },
+    {
+      "id": "s251-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the standup update: \"The staging deploy ___ stalled because the secret key expired.\"",
+      "targetSentence": "The staging deploy must have stalled because the secret key expired.",
+      "options": [
+        "must have",
+        "should had",
+        "can have",
+        "must has"
+      ],
+      "correctOption": "must have",
+      "explanation": "\"Must have + past participle\" expresses a strong logical deduction about a past failure."
+    },
+    {
+      "id": "s251-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the best phrase: \"___ waiting on QA feedback, I started drafting the migration script.\"",
+      "targetSentence": "In spite of waiting on QA feedback, I started drafting the migration script.",
+      "options": [
+        "Even though of",
+        "Because of",
+        "Despite of",
+        "In spite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of\" takes a gerund or noun phrase; \"despite\" never takes \"of\"."
+    },
+    {
+      "id": "s251-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the grammar error in this standup note.",
+      "flawedSentence": "Despite we lost two hours to flaky tests, the handoff is ready.",
+      "targetSentence": "Despite losing two hours to flaky tests, the handoff is ready.",
+      "options": [
+        "Despite of losing two hours to flaky tests, the handoff is ready.",
+        "Despite we losing two hours to flaky tests, the handoff is ready.",
+        "Despite losing two hours to flaky tests, the handoff is ready.",
+        "In spite losing two hours to flaky tests, the handoff is ready."
+      ],
+      "correctOption": "Despite losing two hours to flaky tests, the handoff is ready.",
+      "explanation": "\"Despite\" must be followed by a noun phrase or gerund (\"losing\"), not a full subject-verb clause."
+    },
+    {
+      "id": "s251-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this crisp standup status update.",
+      "targetSentence": "I might have missed a comment on your PR, so I will review it right after standup.",
+      "hint": "Listen for \"might have missed\" and \"right after standup\".",
+      "explanation": "Owned, concise follow-ups keep daily standups under fifteen minutes."
+    },
+    {
+      "id": "s251-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise standup update clearly and calmly.",
+      "targetSentence": "What helps most today is getting sign-off on the analytics ticket before three.",
+      "phoneticTip": "Stress \"most\", \"sign-off\", and \"three\" with a steady downward finish.",
+      "explanation": "Front-loading \"What helps most\" signals an actionable ask to your teammates."
+    },
+    {
+      "id": "s251-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Yang paling penting hari ini adalah menyelesaikan hambatan pada tiket pembayaran sebelum serah terima ke QA.",
+      "prompt": "Translate into English: \"Yang paling penting hari ini adalah menyelesaikan hambatan pada tiket pembayaran sebelum serah terima ke QA.\"",
+      "targetSentence": "What matters most today is clearing the payment ticket blocker before the QA handoff.",
+      "options": [
+        "What mattered yesterday was closing the QA board after the payment handoff.",
+        "What matters most today is clearing the payment ticket blocker before the QA handoff.",
+        "Despite the QA handoff, the payment ticket has not been opened yet.",
+        "We might have cleared the payment ticket during the design review."
+      ],
+      "correctOption": "What matters most today is clearing the payment ticket blocker before the QA handoff.",
+      "explanation": "\"Yang paling penting\" maps naturally to \"What matters most\", paired with \"clearing the blocker\"."
+    },
+    {
+      "id": "s251-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"We might want to take this blocker offline so the rest of the team can wrap up.\"",
+      "targetSentence": "Sebaiknya kita bahas hambatan ini setelah rapat agar anggota tim lain bisa segera menyelesaikan standup.",
+      "options": [
+        "Sebaiknya kita bahas hambatan ini setelah rapat agar anggota tim lain bisa segera menyelesaikan standup.",
+        "Meskipun ada hambatan, kita tidak perlu membicarakannya lagi minggu ini.",
+        "Tim lain sudah selesai membahas hambatan ini sejak kemarin sore.",
+        "Kita harus menutup semua tiket hari ini sebelum rapat pagi dimulai."
+      ],
+      "correctOption": "Sebaiknya kita bahas hambatan ini setelah rapat agar anggota tim lain bisa segera menyelesaikan standup.",
+      "explanation": "\"Take this offline\" berarti memindahkan diskusi rinci ke luar rapat utama."
+    },
+    {
+      "id": "s251-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each standup term with its Indonesian meaning.",
+      "targetSentence": "Matched four core standup terms.",
+      "pairs": [
+        {
+          "left": "blocker",
+          "right": "hambatan utama"
+        },
+        {
+          "left": "handoff",
+          "right": "serah terima tugas"
+        },
+        {
+          "left": "pull request",
+          "right": "permintaan penggabungan kode"
+        },
+        {
+          "left": "unblock",
+          "right": "membuka hambatan"
+        }
+      ],
+      "explanation": "Essential vocabulary for concise engineering standups."
+    },
+    {
+      "id": "s251-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short daily standup exchange in logical order.",
+      "targetSentence": "Raka: Yesterday I finished the invoice export, and today I am tackling the retry queue. Maya: Any blockers holding up your handoff to QA? Raka: One small one—we might want to double-check the webhook token right after this call.",
+      "dialogueLines": [
+        {
+          "speaker": "Raka",
+          "text": "One small one—we might want to double-check the webhook token right after this call."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Yesterday I finished the invoice export, and today I am tackling the retry queue."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Any blockers holding up your handoff to QA?"
+        }
+      ],
+      "correctOrder": [
+        "Raka: Yesterday I finished the invoice export, and today I am tackling the retry queue.",
+        "Maya: Any blockers holding up your handoff to QA?",
+        "Raka: One small one—we might want to double-check the webhook token right after this call."
+      ],
+      "explanation": "A crisp standup flows from status update -> blocker check -> concrete offline follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s251-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 244,
+      "prompt": "[Review from Stage 244] Choose the most concise wording: \"To keep the summary brief, let's ___ the key risk first.\"",
+      "targetSentence": "To keep the summary brief, let's highlight the key risk first.",
+      "options": [
+        "make a long mention of",
+        "highlight",
+        "talk around and explain",
+        "repeat again about"
+      ],
+      "correctOption": "highlight",
+      "explanation": "Reviews Stage 244 concise phrasing by replacing wordy filler with a single strong verb."
+    },
+    {
+      "id": "s251-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 246,
+      "prompt": "[Review from Stage 246] Choose the grammatically correct conditional sentence.",
+      "flawedSentence": "If we would have tested the script earlier, the deploy worked.",
+      "targetSentence": "If we had tested the script earlier, the deploy would have worked.",
+      "options": [
+        "If we would test the script earlier, the deploy had worked.",
+        "If we tested the script earlier, the deploy would have worked.",
+        "If we had tested the script earlier, the deploy will work.",
+        "If we had tested the script earlier, the deploy would have worked."
+      ],
+      "correctOption": "If we had tested the script earlier, the deploy would have worked.",
+      "explanation": "Reviews Stage 246 third conditional: If + past perfect, would have + past participle."
+    }
+  ],
+  "contentStatus": "authored"
+}

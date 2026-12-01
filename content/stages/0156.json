@@ -1,0 +1,313 @@
+{
+  "stageId": 156,
+  "stageNumber": 156,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Planning a 3-Day Road Trip",
+  "focusTag": "going_to_future",
+  "grammarFocus": "Going to, comparatives & suggestions",
+  "vocabTheme": "Route, stops, budget, lodging",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Going to, comparatives & suggestions",
+    "grammarSummary": "Combine \"be going to\" for road-trip plans, comparatives (-er / more ... than) to weigh routes and lodging, and \"Would you like to...?\" to invite travel companions.",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "We are going to take the coastal route because it is more scenic than the highway.",
+      "Are you going to book a small guesthouse for this weekend?",
+      "Would you like to stop at the waterfall lookout tomorrow morning?"
+    ],
+    "indonesianNote": "Gunakan \"be going to + kata kerja dasar\" untuk rencana perjalanan yang sudah diputuskan, lalu padukan dengan perbandingan (shorter, cheaper, more scenic) saat memilih rute dan penginapan.",
+    "vocab": [
+      {
+        "word": "route",
+        "pos": "noun",
+        "ipa": "/ruːt/",
+        "meaningEn": "The chosen road or path from one place to another",
+        "glossId": "rute",
+        "example": "The mountain route takes longer, but the views are stunning."
+      },
+      {
+        "word": "lodging",
+        "pos": "noun",
+        "ipa": "/ˈlɑːdʒɪŋ/",
+        "meaningEn": "A temporary place to sleep during a trip",
+        "glossId": "penginapan",
+        "example": "We booked budget-friendly lodging near the beach."
+      },
+      {
+        "word": "budget",
+        "pos": "noun",
+        "ipa": "/ˈbʌdʒɪt/",
+        "meaningEn": "The planned amount of money set aside for spending",
+        "glossId": "anggaran",
+        "example": "Splitting fuel costs keeps our road trip within budget."
+      },
+      {
+        "word": "scenic",
+        "pos": "adjective",
+        "ipa": "/ˈsiːnɪk/",
+        "meaningEn": "Offering beautiful natural views along the way",
+        "glossId": "indah pemandangannya",
+        "example": "Let's take the scenic road beside the rice terraces."
+      },
+      {
+        "word": "rest stop",
+        "pos": "noun",
+        "ipa": "/rɛst stɑːp/",
+        "meaningEn": "A roadside area where drivers pause for food and fuel",
+        "glossId": "tempat istirahat",
+        "example": "We are going to stretch our legs at the next rest stop."
+      },
+      {
+        "word": "split",
+        "pos": "verb",
+        "ipa": "/splɪt/",
+        "meaningEn": "To divide costs or driving duties fairly among people",
+        "glossId": "membagi",
+        "example": "Let's split the toll fees and gas bill equally."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s156-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state your departure plan.",
+      "targetSentence": "We are going to leave early tomorrow morning.",
+      "wordTiles": [
+        "we",
+        "are",
+        "going",
+        "to",
+        "leave",
+        "early",
+        "tomorrow",
+        "morning",
+        "is",
+        "leaving"
+      ],
+      "hint": "Use \"are going to\" + base verb \"leave\".",
+      "explanation": "Plural \"we\" takes \"are going to\" for decided travel plans."
+    },
+    {
+      "id": "s156-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite invitation for a roadside stop.",
+      "targetSentence": "Would you like to visit the lighthouse this weekend?",
+      "wordTiles": [
+        "would",
+        "you",
+        "like",
+        "to",
+        "visit",
+        "the",
+        "lighthouse",
+        "this",
+        "weekend",
+        "visiting",
+        "do"
+      ],
+      "hint": "Follow \"Would you like to\" with the base verb \"visit\".",
+      "explanation": "\"Would you like to + base verb\" invites a companion politely."
+    },
+    {
+      "id": "s156-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to explain your lodging choice.",
+      "targetSentence": "They are going to book cheaper lodging near town.",
+      "wordTiles": [
+        "they",
+        "are",
+        "going",
+        "to",
+        "book",
+        "cheaper",
+        "lodging",
+        "near",
+        "town",
+        "booking",
+        "is"
+      ],
+      "hint": "Combine \"are going to book\" with comparative \"cheaper\".",
+      "explanation": "Shows both future intention and budget comparison."
+    },
+    {
+      "id": "s156-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the plan: \"She ___ going to drive the first two hours.\"",
+      "targetSentence": "She is going to drive the first two hours.",
+      "options": [
+        "will",
+        "are",
+        "am",
+        "is"
+      ],
+      "correctOption": "is",
+      "explanation": "Singular \"she\" takes \"is going to\"."
+    },
+    {
+      "id": "s156-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the suggestion: \"I ___ to stop at a scenic cafe for lunch.\"",
+      "targetSentence": "I want to stop at a scenic cafe for lunch.",
+      "options": [
+        "wanting",
+        "want",
+        "wanted",
+        "wants"
+      ],
+      "correctOption": "want",
+      "explanation": "\"I want to + base verb\" states a clear preference while planning."
+    },
+    {
+      "id": "s156-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the future plan error.",
+      "flawedSentence": "We are going to splitting the fuel budget tonight.",
+      "targetSentence": "We are going to split the fuel budget tonight.",
+      "options": [
+        "We going to split the fuel budget tonight.",
+        "We are going split the fuel budget tonight.",
+        "We are going to split the fuel budget tonight.",
+        "We is going to split the fuel budget tonight."
+      ],
+      "correctOption": "We are going to split the fuel budget tonight.",
+      "explanation": "Always use the base verb \"split\" after \"going to\"."
+    },
+    {
+      "id": "s156-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact road-trip plan.",
+      "targetSentence": "We are going to take the coastal route next week.",
+      "hint": "Listen for \"are going to take\" and \"coastal route\".",
+      "explanation": "Combines \"be going to\" with a future time marker (\"next week\")."
+    },
+    {
+      "id": "s156-ex08",
+      "type": "speak_phrase",
+      "prompt": "Share this weekend route suggestion aloud smoothly.",
+      "targetSentence": "This weekend, I'm going to pack snacks so we save budget.",
+      "phoneticTip": "Link \"going to\" smoothly and stress \"pack snacks\" and \"budget\".",
+      "explanation": "Natural phrasing for dividing trip responsibilities."
+    },
+    {
+      "id": "s156-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Apakah kamu ingin berhenti di tempat istirahat sebelum matahari terbenam?",
+      "prompt": "Translate into English: \"Apakah kamu ingin berhenti di tempat istirahat sebelum matahari terbenam?\"",
+      "targetSentence": "Would you like to stop at the rest stop before sunset?",
+      "options": [
+        "Did you stop at the rest stop yesterday evening?",
+        "Would you like to stop at the rest stop before sunset?",
+        "We are not going to drive before sunrise tomorrow.",
+        "The highway is much faster than the coastal road."
+      ],
+      "correctOption": "Would you like to stop at the rest stop before sunset?",
+      "explanation": "\"Apakah kamu ingin berhenti\" = Would you like to stop; \"tempat istirahat\" = rest stop."
+    },
+    {
+      "id": "s156-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"The mountain route is slower, so we are going to leave at six.\"",
+      "targetSentence": "Rute pegunungan lebih lambat, jadi kami akan berangkat pukul enam.",
+      "options": [
+        "Rute pegunungan lebih lambat, jadi kami akan berangkat pukul enam.",
+        "Rute tol lebih pendek, sehingga kami bisa bangun siang.",
+        "Penginapan di pantai lebih mahal, jadi kami membatalkan liburan.",
+        "Anggaran perjalanan kami cukup besar untuk menyewa mobil baru."
+      ],
+      "correctOption": "Rute pegunungan lebih lambat, jadi kami akan berangkat pukul enam.",
+      "explanation": "\"Slower\" = lebih lambat; \"are going to leave\" = akan berangkat."
+    },
+    {
+      "id": "s156-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each road-trip planning word with its Indonesian meaning.",
+      "targetSentence": "Matched four road-trip planning words.",
+      "pairs": [
+        {
+          "left": "route",
+          "right": "rute"
+        },
+        {
+          "left": "lodging",
+          "right": "penginapan"
+        },
+        {
+          "left": "rest stop",
+          "right": "tempat istirahat"
+        },
+        {
+          "left": "split",
+          "right": "membagi"
+        }
+      ],
+      "explanation": "Essential words for planning group road trips."
+    },
+    {
+      "id": "s156-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this road-trip planning chat into natural order.",
+      "targetSentence": "Gita: Which route are we going to take on Friday? Evan: Let's take the coastal road—it's slower, but much more scenic. Gita: Great idea! I want to stop for fresh seafood along the way.",
+      "dialogueLines": [
+        {
+          "speaker": "Gita",
+          "text": "Great idea! I want to stop for fresh seafood along the way."
+        },
+        {
+          "speaker": "Gita",
+          "text": "Which route are we going to take on Friday?"
+        },
+        {
+          "speaker": "Evan",
+          "text": "Let's take the coastal road—it's slower, but much more scenic."
+        }
+      ],
+      "correctOrder": [
+        "Gita: Which route are we going to take on Friday?",
+        "Evan: Let's take the coastal road—it's slower, but much more scenic.",
+        "Gita: Great idea! I want to stop for fresh seafood along the way."
+      ],
+      "explanation": "Ask about the planned route -> compare and suggest -> agree and add a stop."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s156-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 151,
+      "prompt": "[Review from Stage 151] Complete: \"The guesthouse is ___ spacious than the small motel.\"",
+      "targetSentence": "The guesthouse is more spacious than the small motel.",
+      "options": [
+        "most",
+        "too",
+        "more",
+        "very"
+      ],
+      "correctOption": "more",
+      "explanation": "Use \"more + adjective + than\" for multi-syllable adjectives."
+    },
+    {
+      "id": "s156-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 145,
+      "prompt": "[Review from Stage 145] Complete: \"___ we book our hotel rooms before prices rise?\"",
+      "targetSentence": "Shall we book our hotel rooms before prices rise?",
+      "options": [
+        "Have",
+        "Did",
+        "Are",
+        "Shall"
+      ],
+      "correctOption": "Shall",
+      "explanation": "\"Shall we + base verb\" makes a polite group suggestion."
+    }
+  ],
+  "contentStatus": "authored"
+}

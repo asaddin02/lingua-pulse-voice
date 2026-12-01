@@ -1,0 +1,311 @@
+{
+  "stageId": 32,
+  "stageNumber": 32,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Fruits, Vegetables & Snacks",
+  "focusTag": "articles_a_an",
+  "grammarFocus": "Some & a/an with basic foods",
+  "vocabTheme": "Apples, bananas, carrots, nuts",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Some & a/an with basic foods",
+    "grammarSummary": "Use \"a\" or \"an\" for one countable fruit or snack (a banana, an apple) and \"some\" for plural snacks or uncountable foods (some carrots, some nuts).",
+    "grammarFormula": "a + consonant sound | an + vowel sound (a, e, i, o, u)",
+    "grammarExamples": [
+      "I always pack an apple and a banana for work.",
+      "Would you like some nuts or a fresh carrot?",
+      "She bought an orange and some grapes at the market."
+    ],
+    "indonesianNote": "Dalam bahasa Inggris, buah atau camilan tunggal yang bisa dihitung wajib memakai \"a\" (sebelum bunyi konsonan) atau \"an\" (sebelum bunyi vokal), sedangkan bentuk jamak atau makanan yang tidak dihitung satu per satu memakai \"some\" (beberapa/sedikit).",
+    "vocab": [
+      {
+        "word": "apple",
+        "pos": "noun",
+        "ipa": "/ˈæpəl/",
+        "meaningEn": "A crisp round fruit with red or green skin",
+        "glossId": "apel",
+        "example": "I eat an apple before my afternoon class."
+      },
+      {
+        "word": "banana",
+        "pos": "noun",
+        "ipa": "/bəˈnænə/",
+        "meaningEn": "A soft sweet yellow fruit with a thick peel",
+        "glossId": "pisang",
+        "example": "He sliced a ripe banana onto his cereal."
+      },
+      {
+        "word": "carrot",
+        "pos": "noun",
+        "ipa": "/ˈkærət/",
+        "meaningEn": "A long crunchy orange root vegetable",
+        "glossId": "wortel",
+        "example": "Chop a carrot and add it to the soup."
+      },
+      {
+        "word": "nuts",
+        "pos": "noun",
+        "ipa": "/nʌts/",
+        "meaningEn": "Dry crunchy seeds eaten as a quick snack",
+        "glossId": "kacang-kacangan",
+        "example": "I keep some roasted nuts in my desk drawer."
+      },
+      {
+        "word": "orange",
+        "pos": "noun",
+        "ipa": "/ˈɔːrɪndʒ/",
+        "meaningEn": "A juicy round citrus fruit with bright peel",
+        "glossId": "jeruk",
+        "example": "My sister peeled an orange after lunch."
+      },
+      {
+        "word": "snack",
+        "pos": "noun",
+        "ipa": "/snæk/",
+        "meaningEn": "A small portion of food eaten between meals",
+        "glossId": "camilan",
+        "example": "We need a healthy snack for the train ride."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s32-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe your afternoon snack.",
+      "targetSentence": "I eat an apple and some nuts.",
+      "wordTiles": [
+        "i",
+        "eat",
+        "an",
+        "apple",
+        "and",
+        "some",
+        "nuts",
+        "a",
+        "is"
+      ],
+      "hint": "Use \"an\" before \"apple\" and \"some\" before plural \"nuts\".",
+      "explanation": "\"Apple\" starts with a vowel sound, so it takes \"an\", while plural \"nuts\" takes \"some\"."
+    },
+    {
+      "id": "s32-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about packing fruit for school.",
+      "targetSentence": "She put a banana in her lunch bag.",
+      "wordTiles": [
+        "she",
+        "put",
+        "a",
+        "banana",
+        "in",
+        "her",
+        "lunch",
+        "bag",
+        "an",
+        "some"
+      ],
+      "hint": "\"Banana\" starts with a consonant sound.",
+      "explanation": "Use \"a\" before singular countable nouns starting with a consonant sound."
+    },
+    {
+      "id": "s32-ex03",
+      "type": "word_bank",
+      "prompt": "Put the market shopping request in order.",
+      "targetSentence": "Can we buy an orange and some carrots?",
+      "wordTiles": [
+        "can",
+        "we",
+        "buy",
+        "an",
+        "orange",
+        "and",
+        "some",
+        "carrots",
+        "a",
+        "are"
+      ],
+      "hint": "Start with \"Can we buy\".",
+      "explanation": "\"Orange\" begins with a vowel sound (an), while plural \"carrots\" takes \"some\"."
+    },
+    {
+      "id": "s32-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"I grabbed ___ egg and some fruit for breakfast.\"",
+      "targetSentence": "I grabbed an egg and some fruit for breakfast.",
+      "options": [
+        "a",
+        "an",
+        "many",
+        "some"
+      ],
+      "correctOption": "an",
+      "explanation": "\"Egg\" is singular and starts with a vowel sound, so use \"an\"."
+    },
+    {
+      "id": "s32-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the offer: \"Would you like ___ carrot or a slice of melon?\"",
+      "targetSentence": "Would you like a carrot or a slice of melon?",
+      "options": [
+        "any",
+        "an",
+        "these",
+        "a"
+      ],
+      "correctOption": "a",
+      "explanation": "\"Carrot\" is a singular noun beginning with a consonant /k/ sound, so it takes \"a\"."
+    },
+    {
+      "id": "s32-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the article mistake.",
+      "flawedSentence": "He always brings a orange as a morning snack.",
+      "targetSentence": "He always brings an orange as a morning snack.",
+      "options": [
+        "He always brings a orange as an morning snack.",
+        "He always brings some orange as an morning snack.",
+        "He always brings an orange as a morning snack.",
+        "He always brings an oranges as a morning snack."
+      ],
+      "correctOption": "He always brings an orange as a morning snack.",
+      "explanation": "Use \"an\" before vowel-initial \"orange\" and \"a\" before consonant-initial \"morning\"."
+    },
+    {
+      "id": "s32-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about snacks.",
+      "targetSentence": "There is a fresh peach beside some almonds.",
+      "hint": "Listen for \"a fresh peach\" and \"some almonds\".",
+      "explanation": "Singular \"peach\" takes \"a\"; plural \"almonds\" takes \"some\"."
+    },
+    {
+      "id": "s32-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this snack preference aloud with natural rhythm.",
+      "targetSentence": "I want a sweet banana and some grapes today.",
+      "phoneticTip": "Link \"want a\" smoothly and stress \"sweet\" and \"grapes\".",
+      "explanation": "Practicing \"a\" vs. \"some\" in natural phrases builds spoken accuracy."
+    },
+    {
+      "id": "s32-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Saya membawa sebutir apel dan beberapa kacang.",
+      "prompt": "Translate into English: \"Saya membawa sebutir apel dan beberapa kacang.\"",
+      "targetSentence": "I brought an apple and some nuts.",
+      "options": [
+        "She brought an apple and some grapes.",
+        "I bought an orange and some carrots.",
+        "I brought an apple and some nuts.",
+        "I brought a apple and a nuts."
+      ],
+      "correctOption": "I brought an apple and some nuts.",
+      "explanation": "\"Sebutir apel\" = an apple; \"beberapa kacang\" = some nuts."
+    },
+    {
+      "id": "s32-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Let's share a banana and some fresh grapes.\"",
+      "targetSentence": "Ayo berbagi sebuah pisang dan beberapa anggur segar.",
+      "options": [
+        "Saya makan pisang goreng dan kacang panggang.",
+        "Tolong ambilkan jeruk manis di meja dapur.",
+        "Ayo membeli sebuah apel dan beberapa wortel rebus.",
+        "Ayo berbagi sebuah pisang dan beberapa anggur segar."
+      ],
+      "correctOption": "Ayo berbagi sebuah pisang dan beberapa anggur segar.",
+      "explanation": "\"Let's share\" diterjemahkan menjadi \"Ayo berbagi\", dan \"some fresh grapes\" menjadi \"beberapa anggur segar\"."
+    },
+    {
+      "id": "s32-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each fruit or snack word with its Indonesian meaning.",
+      "targetSentence": "Matched four core fruit and snack words.",
+      "pairs": [
+        {
+          "left": "apple",
+          "right": "apel"
+        },
+        {
+          "left": "carrot",
+          "right": "wortel"
+        },
+        {
+          "left": "nuts",
+          "right": "kacang-kacangan"
+        },
+        {
+          "left": "snack",
+          "right": "camilan"
+        }
+      ],
+      "explanation": "Core A1 vocabulary for fruits, vegetables, and everyday snacks."
+    },
+    {
+      "id": "s32-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this kitchen snack conversation in natural order.",
+      "targetSentence": "Rina: Are you hungry before dinner? Dito: Yes, I would love a quick snack. Rina: Grab an apple or some roasted nuts.",
+      "dialogueLines": [
+        {
+          "speaker": "Rina",
+          "text": "Grab an apple or some roasted nuts."
+        },
+        {
+          "speaker": "Dito",
+          "text": "Yes, I would love a quick snack."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Are you hungry before dinner?"
+        }
+      ],
+      "correctOrder": [
+        "Rina: Are you hungry before dinner?",
+        "Dito: Yes, I would love a quick snack.",
+        "Rina: Grab an apple or some roasted nuts."
+      ],
+      "explanation": "Ask if they are hungry -> accept -> suggest an apple or some nuts."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s32-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 16,
+      "prompt": "[Review from Stage 16] Choose the right article: \"Do you have ___ umbrella in your bag?\"",
+      "targetSentence": "Do you have an umbrella in your bag?",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "some"
+      ],
+      "correctOption": "an",
+      "explanation": "Reviews Stage 16 \"an\" before vowel-initial \"umbrella\"."
+    },
+    {
+      "id": "s32-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 14,
+      "prompt": "[Review from Stage 14] Pick the sentence with correct adjective order.",
+      "flawedSentence": "My cousin is a friend funny.",
+      "targetSentence": "My cousin is a funny friend.",
+      "options": [
+        "My cousin is a funny friend.",
+        "My cousin are a funny friend.",
+        "My cousin is a friend funny.",
+        "My cousin funny is a friend."
+      ],
+      "correctOption": "My cousin is a funny friend.",
+      "explanation": "Reviews Stage 14 adjective + noun word order."
+    }
+  ],
+  "contentStatus": "authored"
+}

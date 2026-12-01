@@ -1,0 +1,198 @@
+{
+  "stageId": 350,
+  "stageNumber": 350,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Closing an Enterprise B2B Pilot",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Success criteria & conversion triggers",
+  "vocabTheme": "Champion, procurement, rollout, KPI",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Success criteria & conversion triggers",
+    "grammarSummary": "Convert a paid enterprise pilot into a full annual rollout by agreeing on objective KPI conversion triggers upfront using \"Provided that...\", \"It is imperative that...\", and \"Were the pilot to...\".",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that the pilot hits ninety-five percent automation accuracy, the agreement converts automatically into a full rollout.",
+      "It is imperative that our executive champion co-sign the pilot KPI scorecard before kickoff.",
+      "Had we launched an open-ended free trial, procurement would never have prioritized security review."
+    ],
+    "indonesianNote": "Agar uji coba (pilot) korporasi tidak berhenti tanpa kejelasan, pastikan kriteria keberhasilan (KPI) dan pemicu konversi ke kontrak penuh disepakati sejak awal memakai \"Provided that...\" dan \"It is imperative that...\".",
+    "vocab": [
+      {
+        "word": "champion",
+        "pos": "noun",
+        "ipa": "/ˈtʃæmpiən/",
+        "meaningEn": "An influential internal buyer advocating for your solution across teams",
+        "glossId": "pendukung utama di pihak klien",
+        "example": "Our internal champion secured CFO attendance for the pilot readout."
+      },
+      {
+        "word": "conversion trigger",
+        "pos": "noun",
+        "ipa": "/kənˈvɜːrʒən ˈtrɪɡər/",
+        "meaningEn": "A pre-agreed metric that automatically transitions a pilot into full rollout",
+        "glossId": "pemicu konversi kontrak otomatis",
+        "example": "Writing a clear conversion trigger eliminated two months of post-pilot delay."
+      },
+      {
+        "word": "rollout",
+        "pos": "noun",
+        "ipa": "/ˈroʊlaʊt/",
+        "meaningEn": "Structured company-wide deployment following a successful initial phase",
+        "glossId": "peluncuran bertahap menyeluruh",
+        "example": "Phase-two rollout will onboard six hundred regional operators."
+      },
+      {
+        "word": "KPI",
+        "pos": "noun",
+        "ipa": "/ˌkeɪ piː ˈaɪ/",
+        "meaningEn": "Key Performance Indicator used to measure pilot success objectively",
+        "glossId": "indikator kinerja utama",
+        "example": "Both teams tracked three weekly KPI benchmarks throughout the pilot."
+      },
+      {
+        "word": "opt-out",
+        "pos": "noun",
+        "ipa": "/ˈɑːpt aʊt/",
+        "meaningEn": "A defined clause allowing exit only if agreed pilot criteria fail",
+        "glossId": "klausul pembatalan bersyarat",
+        "example": "An objective opt-out clause reassures cautious enterprise procurement teams."
+      },
+      {
+        "word": "procurement",
+        "pos": "noun",
+        "ipa": "/prəˈkjʊərmənt/",
+        "meaningEn": "The corporate purchasing department overseeing vendor vetting and contracts",
+        "glossId": "divisi pengadaan korporasi",
+        "example": "Involving procurement during week one keeps pilot conversion on schedule."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s350-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are finalizing a 60-day B2B pilot agreement with a logistics enterprise. Their VP of Operations asks for an unpaid, open-ended trial first.",
+      "npcLine": "Can we just run a free sixty-day trial and talk about annual pricing once my team sees how it feels?",
+      "prompt": "Decline an unmeasured free trial and anchor on a structured conversion trigger.",
+      "targetSentence": "Provided that we define three measurable KPI benchmarks upfront, we can credit the entire pilot fee toward full rollout.",
+      "options": [
+        "Provided that your operations leads are satisfied with the workflow after sixty days, we can negotiate a fair fee then.",
+        "We can authorize a sixty-day unpaid evaluation first, then align on annual enterprise pricing once your leads review it.",
+        "Our commercial policy does not permit unpaid pilots under any circumstances, so we require an annual commitment upfront.",
+        "Provided that we define three measurable KPI benchmarks upfront, we can credit the entire pilot fee toward full rollout."
+      ],
+      "correctOption": "Provided that we define three measurable KPI benchmarks upfront, we can credit the entire pilot fee toward full rollout.",
+      "explanation": "Crediting a paid pilot fee toward rollout aligns incentives without giving away engineering support."
+    },
+    {
+      "id": "s350-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your internal champion agrees to the paid pilot but warns that IT security and procurement usually wait until after the pilot ends.",
+      "npcLine": "Procurement typically refuses to review full enterprise paper until the pilot readout is completely finished.",
+      "prompt": "Use the mandative subjunctive to avoid a post-pilot bottleneck.",
+      "targetSentence": "It is imperative that procurement review the master agreement in parallel so conversion triggers smoothly on day sixty.",
+      "options": [
+        "If procurement prefers waiting until the pilot readout concludes, we can simply pause deployment for six weeks afterward.",
+        "It is imperative that procurement review the master agreement in parallel so conversion triggers smoothly on day sixty.",
+        "It is imperative that procurement reviews the master agreement in parallel so conversion triggers cleanly on day sixty.",
+        "It is imperative that your executive sponsor waive standard procurement redlines so conversion does not stall on day sixty."
+      ],
+      "correctOption": "It is imperative that procurement review the master agreement in parallel so conversion triggers smoothly on day sixty.",
+      "explanation": "Parallel legal review prevents post-pilot momentum loss while using correct subjunctive \"review\"."
+    },
+    {
+      "id": "s350-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The Procurement Director joins the call and worries about automatic conversion if adoption lags.",
+      "npcLine": "Our CFO is hesitant to sign an auto-converting pilot in case warehouse managers resist the new workflow.",
+      "prompt": "Reassure procurement using an inverted conditional and a clean opt-out.",
+      "targetSentence": "Were the pilot to miss any agreed KPI threshold, your team would retain a penalty-free opt-out window.",
+      "options": [
+        "Were the pilot to miss any agreed KPI threshold, your team would retain a penalty-free opt-out window.",
+        "Were the pilot missing any agreed KPI threshold, your team would still transition onto a reduced annual tier.",
+        "If your CFO remains concerned about conversion risk, we could extend the unpaid evaluation window by another quarter.",
+        "Warehouse teams naturally take several months to adjust to new tools, so early adoption metrics rarely reflect full value."
+      ],
+      "correctOption": "Were the pilot to miss any agreed KPI threshold, your team would retain a penalty-free opt-out window.",
+      "explanation": "Tying an objective opt-out to missed KPIs removes CFO anxiety while keeping conversion automatic on success."
+    },
+    {
+      "id": "s350-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP of Operations asks what resources your company will dedicate during the sixty-day pilot.",
+      "npcLine": "If we commit our regional leads to this pilot, what level of hands-on rollout support will your team provide?",
+      "prompt": "Highlight your commitment with negative inversion.",
+      "targetSentence": "Not only will we assign a dedicated solutions architect, we will also host weekly KPI reviews with your champion.",
+      "options": [
+        "Your regional leads will handle initial configuration independently, with our standard support desk available on ticket SLA.",
+        "Not only we will assign a dedicated solutions architect, we will also host weekly KPI reviews with your champion.",
+        "Not only will we assign a dedicated solutions architect, we will also host weekly KPI reviews with your champion.",
+        "Seldom do enterprise pilots require dedicated engineering bandwidth once our onboarding portal and playbooks are provisioned."
+      ],
+      "correctOption": "Not only will we assign a dedicated solutions architect, we will also host weekly KPI reviews with your champion.",
+      "explanation": "Negative inversion signals high-touch partnership worthy of a paid pilot."
+    },
+    {
+      "id": "s350-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Both sides are aligned on KPIs, fee credit, and parallel procurement review. Your champion asks for the final step before Monday's kickoff.",
+      "npcLine": "We have everything we need from operations—what is the one blocker left before we launch Monday?",
+      "prompt": "Close cleanly with a precise governance requirement.",
+      "targetSentence": "It is essential that both sponsors sign the joint KPI scorecard today so engineering can provision your sandbox.",
+      "options": [
+        "It is essential that both sponsors signs the joint KPI scorecard today so engineering can provision your sandbox.",
+        "It is essential that both sponsors sign the joint KPI scorecard today so engineering can provision your sandbox.",
+        "Had we waited for procurement to finish every clause, we would still be stuck in review instead of launching Monday.",
+        "We can provision the sandbox Monday morning on good faith and finalize the written KPI thresholds during week two."
+      ],
+      "correctOption": "It is essential that both sponsors sign the joint KPI scorecard today so engineering can provision your sandbox.",
+      "explanation": "Uses mandative subjunctive (\"sign\") to tie kickoff directly to written alignment."
+    },
+    {
+      "id": "s350-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing pilot-kickoff statement aloud with executive warmth.",
+      "targetSentence": "Seldom does a pilot launch with such clear KPI alignment—we look forward to earning your full rollout.",
+      "phoneticTip": "Stress \"Seldom\", \"KPI alignment\", and finish warmly on \"full rollout\".",
+      "explanation": "Ends the negotiation on mutual accountability and confidence."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s350-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 349,
+      "prompt": "[Review from Stage 349] Complete the redline boundary: \"It is imperative that our liability cap ___ tied to annual fees.\"",
+      "targetSentence": "It is imperative that our liability cap remain tied to annual fees.",
+      "options": [
+        "remain",
+        "remains",
+        "remaining",
+        "remained"
+      ],
+      "correctOption": "remain",
+      "explanation": "Reviews Stage 349 mandative subjunctive with bare infinitive \"remain\"."
+    },
+    {
+      "id": "s350-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 347,
+      "prompt": "[Review from Stage 347] Complete the reciprocal trade: \"___ that you approve a joint case study, we will waive setup fees.\"",
+      "targetSentence": "Provided that you approve a joint case study, we will waive setup fees.",
+      "options": [
+        "Provide",
+        "Provides",
+        "Providing to",
+        "Provided"
+      ],
+      "correctOption": "Provided",
+      "explanation": "Reviews Stage 347 conditional bargaining with \"Provided that\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

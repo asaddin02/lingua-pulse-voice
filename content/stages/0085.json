@@ -1,0 +1,199 @@
+{
+  "stageId": 85,
+  "stageNumber": 85,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Sharing Your Weekend Story",
+  "focusTag": "past_simple",
+  "grammarFocus": "Past simple negatives & Did questions",
+  "vocabTheme": "Concerts, hikes, family dinners",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Past simple negatives & Did questions",
+    "grammarSummary": "Use \"Did + subject + base verb?\" for past questions and \"didn't + base verb\" for negatives. Never keep the past tense ending on the main verb after \"did\" or \"didn't\".",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "Did you enjoy the outdoor jazz concert?",
+      "No, I didn't go hiking because the trail was muddy.",
+      "What time did your family dinner finish?"
+    ],
+    "indonesianNote": "Setelah \"did\" atau \"didn't\", kata kerja utama HARUS kembali ke bentuk dasar (base verb): katakan \"I didn't go\" dan \"Did you eat?\", bukan \"I didn't went\" atau \"Did you ate?\".",
+    "vocab": [
+      {
+        "word": "concert",
+        "pos": "noun",
+        "ipa": "/ˈkɑːnsərt/",
+        "meaningEn": "A live musical performance for an audience",
+        "glossId": "konser",
+        "example": "Did you get tickets for the Saturday acoustic concert?"
+      },
+      {
+        "word": "hike",
+        "pos": "noun",
+        "ipa": "/haɪk/",
+        "meaningEn": "A long walk in nature or the hills",
+        "glossId": "pendakian santai",
+        "example": "We skipped the mountain hike because of heavy rain."
+      },
+      {
+        "word": "family dinner",
+        "pos": "noun",
+        "ipa": "/ˈfæməli ˈdɪnər/",
+        "meaningEn": "An evening meal shared with relatives",
+        "glossId": "makan malam keluarga",
+        "example": "Our Sunday family dinner lasted until ten o'clock."
+      },
+      {
+        "word": "rainy",
+        "pos": "adjective",
+        "ipa": "/ˈreɪni/",
+        "meaningEn": "Having a lot of rain",
+        "glossId": "hujan",
+        "example": "Saturday stayed rainy, so we stayed indoors."
+      },
+      {
+        "word": "relax",
+        "pos": "verb",
+        "ipa": "/rɪˈlæks/",
+        "meaningEn": "To rest and enjoy calm free time",
+        "glossId": "bersantai",
+        "example": "I didn't travel far; I just wanted to relax."
+      },
+      {
+        "word": "miss",
+        "pos": "verb",
+        "ipa": "/mɪs/",
+        "meaningEn": "To arrive too late for an event or ride",
+        "glossId": "ketinggalan",
+        "example": "Luckily, we didn't miss the opening song."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s85-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "It is Monday morning in the office pantry. Your teammate pours coffee and asks about your weekend.",
+      "npcLine": "Hey! Did you end up going on that waterfall hike on Saturday?",
+      "prompt": "Explain politely that you did not go because of the rain.",
+      "targetSentence": "No, I didn't go on the hike because it rained all morning.",
+      "options": [
+        "No, I didn't go on the hike because it rained all morning.",
+        "No, I didn't went on the hike because it rained all morning.",
+        "I no go hike on Saturday morning.",
+        "Yes, I didn't go on the hike and it was sunny."
+      ],
+      "correctOption": "No, I didn't go on the hike because it rained all morning.",
+      "explanation": "Use \"didn't + base verb\" (didn't go), never \"didn't went\"."
+    },
+    {
+      "id": "s85-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your teammate asks what you did instead on Saturday night.",
+      "npcLine": "That's too bad! What did you do instead on Saturday evening?",
+      "prompt": "Tell them you went to a small jazz concert with your cousin.",
+      "targetSentence": "I went to a small jazz concert with my cousin downtown.",
+      "options": [
+        "I did went to a small jazz concert with my cousin.",
+        "Did I went to a jazz concert with my cousin?",
+        "I go to a small jazz concert yesterday evening.",
+        "I went to a small jazz concert with my cousin downtown."
+      ],
+      "correctOption": "I went to a small jazz concert with my cousin downtown.",
+      "explanation": "Affirmative past simple uses the irregular past verb \"went\" directly."
+    },
+    {
+      "id": "s85-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your teammate looks interested and asks if the venue was hard to reach.",
+      "npcLine": "Nice! Did you have any trouble finding parking near the hall?",
+      "prompt": "Explain that you took the train instead of driving.",
+      "targetSentence": "We didn't drive there—we took the train and walked two blocks.",
+      "options": [
+        "We didn't drive there—we took the train and walked two blocks.",
+        "We wasn't drive there—we take the train.",
+        "We didn't drove there—we took the train and walked two blocks.",
+        "No, we drove there and didn't took the train."
+      ],
+      "correctOption": "We didn't drive there—we took the train and walked two blocks.",
+      "explanation": "Pair \"didn't\" with the base verb \"drive\", then use past verbs \"took\" and \"walked\"."
+    },
+    {
+      "id": "s85-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your teammate mentions they hosted a big family lunch on Sunday.",
+      "npcLine": "My whole family came over on Sunday! Did you see your parents too?",
+      "prompt": "Say yes and mention your family dinner.",
+      "targetSentence": "Yes, I had a warm family dinner at my parents' house on Sunday.",
+      "options": [
+        "Yes, I didn't had dinner at my parents' house on Sunday.",
+        "Yes, I had a warm family dinner at my parents' house on Sunday.",
+        "Yes, I have a warm family dinner last Sunday.",
+        "No, I did saw my parents for dinner on Sunday."
+      ],
+      "correctOption": "Yes, I had a warm family dinner at my parents' house on Sunday.",
+      "explanation": "Use \"had\" as the past simple of \"have\"."
+    },
+    {
+      "id": "s85-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You want to keep the friendly chat going and ask about your teammate's Sunday.",
+      "npcLine": "My mom made way too much food, as usual!",
+      "prompt": "Ask a natural follow-up question using \"Did\".",
+      "targetSentence": "Did you get any time to relax before Monday?",
+      "options": [
+        "Were you get any time to relax before Monday?",
+        "Did you got any time to relax before Monday?",
+        "Did you get any time to relax before Monday?",
+        "Do you got any time to relax yesterday?"
+      ],
+      "correctOption": "Did you get any time to relax before Monday?",
+      "explanation": "Always use base verb \"get\" after \"Did you\"."
+    },
+    {
+      "id": "s85-turn06",
+      "type": "speak_phrase",
+      "prompt": "Wrap up the coffee chat aloud before heading to your desk.",
+      "targetSentence": "I didn't stay up late, so I feel ready for this week.",
+      "phoneticTip": "Keep \"didn't\" crisp (/ˈdɪdənt/) and stress \"late\" and \"ready\".",
+      "explanation": "Natural closing line combining past simple negative with present feeling."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s85-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 84,
+      "prompt": "[Review from Stage 84] Complete: \"We ___ fresh pastries at the station bakery.\"",
+      "targetSentence": "We bought fresh pastries at the station bakery.",
+      "options": [
+        "buying",
+        "buyed",
+        "buy",
+        "bought"
+      ],
+      "correctOption": "bought",
+      "explanation": "Reviews irregular past verb \"bought\" from Stage 84."
+    },
+    {
+      "id": "s85-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 82,
+      "prompt": "[Review from Stage 82] Pick the sentence with correct past simple grammar.",
+      "flawedSentence": "They watch a great film at home last Friday.",
+      "targetSentence": "They watched a great film at home last Friday.",
+      "options": [
+        "They watched a great film at home last Friday.",
+        "They watch a great film at home last Friday.",
+        "They did watched a great film at home last Friday.",
+        "They watching a great film at home last Friday."
+      ],
+      "correctOption": "They watched a great film at home last Friday.",
+      "explanation": "Reviews regular past simple -ed from Stage 82."
+    }
+  ],
+  "contentStatus": "authored"
+}

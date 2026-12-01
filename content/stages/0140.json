@@ -1,0 +1,198 @@
+{
+  "stageId": 140,
+  "stageNumber": 140,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "City Errands Marathon",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Bank, post office & pharmacy tasks",
+  "vocabTheme": "Forms, queues, polite questions",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Bank, post office & pharmacy tasks",
+    "grammarSummary": "Navigate busy errands smoothly by opening with \"Excuse me\", asking politely with \"Could I...\" or \"Could you...\", and thanking staff at each counter.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, is this the queue for foreign currency exchange?",
+      "Could you tell me which form I need to pick up a registered letter, please?",
+      "Thank you—could I also pick up my allergy prescription while I'm here?"
+    ],
+    "indonesianNote": "Saat mengurus banyak urusan di bank, kantor pos, dan apotek, awali pertanyaan dengan \"Excuse me\" dan gunakan \"Could I / Could you ... please?\" agar petugas langsung paham dan membantu dengan cepat.",
+    "vocab": [
+      {
+        "word": "errand",
+        "pos": "noun",
+        "ipa": "/ˈɛrənd/",
+        "meaningEn": "A short practical trip to finish a daily task in town",
+        "glossId": "urusan harian",
+        "example": "I have three quick errands to run downtown before noon."
+      },
+      {
+        "word": "queue",
+        "pos": "noun",
+        "ipa": "/kjuː/",
+        "meaningEn": "A line of people waiting their turn at a counter",
+        "glossId": "antrean",
+        "example": "Excuse me, is this the queue for counter number four?"
+      },
+      {
+        "word": "prescription",
+        "pos": "noun",
+        "ipa": "/prɪˈskrɪpʃən/",
+        "meaningEn": "A doctor's written order for specific pharmacy medicine",
+        "glossId": "resep dokter",
+        "example": "Could I drop off this prescription and pick it up in twenty minutes?"
+      },
+      {
+        "word": "counter",
+        "pos": "noun",
+        "ipa": "/ˈkaʊntər/",
+        "meaningEn": "A service desk where clerks assist customers",
+        "glossId": "loket layanan",
+        "example": "Please take a ticket and wait for the next free counter."
+      },
+      {
+        "word": "slip",
+        "pos": "noun",
+        "ipa": "/slɪp/",
+        "meaningEn": "A small paper form or notice for a deposit or pickup",
+        "glossId": "lembar formulir",
+        "example": "I brought the delivery slip the postman left in my mailbox."
+      },
+      {
+        "word": "pharmacist",
+        "pos": "noun",
+        "ipa": "/ˈfɑːrməsɪst/",
+        "meaningEn": "A licensed specialist who prepares and explains medicine",
+        "glossId": "apoteker",
+        "example": "Ask the pharmacist whether you should take these tablets with food."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s140-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "Stop 1: You enter a busy bank branch to deposit cash and notice two different lines near the ticket machine.",
+      "npcLine": "Hi there! Are you waiting for teller service or new accounts?",
+      "prompt": "Politely ask which queue is for cash deposits.",
+      "targetSentence": "Excuse me, could you tell me which queue is for cash deposits, please?",
+      "options": [
+        "Excuse me, could you tell me which queue is for cash deposits, please?",
+        "Tell me where the cash deposit line is so I don't waste time here.",
+        "I'm here to open a new savings account—which desk should I go to?",
+        "Excuse me, could you telling me which queue is for cash deposits, please?"
+      ],
+      "correctOption": "Excuse me, could you tell me which queue is for cash deposits, please?",
+      "explanation": "\"Excuse me, could you tell me... please?\" is polite and clear in a crowded lobby."
+    },
+    {
+      "id": "s140-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "You reach the bank teller's window with your deposit slip and cash.",
+      "npcLine": "Good morning! How can I help you at counter three?",
+      "prompt": "Politely ask to deposit cash into your savings account and request a stamped receipt.",
+      "targetSentence": "Good morning—can I deposit this cash and get a receipt, please?",
+      "options": [
+        "Put this cash into my account right now and stamp my receipt.",
+        "Good morning—can I deposit this cash and get a receipt, please?",
+        "Good morning—can I withdraw some cash from my savings account, please?",
+        "Good morning—can I depositing this cash and getting a receipt, please?"
+      ],
+      "correctOption": "Good morning—can I deposit this cash and get a receipt, please?",
+      "explanation": "Use \"can I + base verb + please\" to state two simple counter requests cleanly."
+    },
+    {
+      "id": "s140-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Stop 2: You walk next door to the post office to collect a registered parcel using a delivery notice slip.",
+      "npcLine": "Next in line! Are you mailing a box or picking up a parcel?",
+      "prompt": "Explain politely that you have a pickup slip and ask if you need to show your ID.",
+      "targetSentence": "I'm picking up a parcel—could I hand you this slip and my ID, please?",
+      "options": [
+        "I'd like to mail this box overseas—how much is express postage?",
+        "I'm picking up a parcel—could I handing you this slip and my ID, please?",
+        "Give me my registered parcel right now—I brought the delivery slip.",
+        "I'm picking up a parcel—could I hand you this slip and my ID, please?"
+      ],
+      "correctOption": "I'm picking up a parcel—could I hand you this slip and my ID, please?",
+      "explanation": "Clear, polite phrasing speeds up parcel verification."
+    },
+    {
+      "id": "s140-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Stop 3: You arrive at the neighborhood pharmacy with a doctor's prescription for throat lozenges and allergy tablets.",
+      "npcLine": "Welcome to City Pharmacy! Do you have a prescription to fill today?",
+      "prompt": "Politely hand over the prescription and ask how long the wait will be.",
+      "targetSentence": "Yes, please—could you tell me how long this prescription will take?",
+      "options": [
+        "Yes, fill this prescription quickly because I don't have much time.",
+        "No thanks, I'm just looking for over-the-counter vitamin C tablets today.",
+        "Yes, please—could you tell me how long this prescription will take?",
+        "Yes, please—could you told me how long this prescription will take?"
+      ],
+      "correctOption": "Yes, please—could you tell me how long this prescription will take?",
+      "explanation": "Indirect question \"could you tell me how long...\" sounds courteous and natural."
+    },
+    {
+      "id": "s140-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The pharmacist hands you the labeled medicine bag and asks if you have any questions about the dosage.",
+      "npcLine": "Here is your medicine! Do you have any questions before you head out?",
+      "prompt": "Ask politely whether you should take the tablets after meals.",
+      "targetSentence": "Thank you—could you confirm if I should take these after meals, please?",
+      "options": [
+        "Thank you—could you confirm if I should take these after meals, please?",
+        "Thank you—could you tell me if I can pay for this by bank transfer?",
+        "No questions at all, thank you—I'll just read the label at home.",
+        "Thank you—could you confirming if I should taking these after meals, please?"
+      ],
+      "correctOption": "Thank you—could you confirm if I should take these after meals, please?",
+      "explanation": "\"Thank you—could you confirm...\" politely checks important safety details."
+    },
+    {
+      "id": "s140-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this grateful closing line aloud as you finish your final errand.",
+      "targetSentence": "Thanks so much for explaining everything clearly—have a great rest of your day!",
+      "phoneticTip": "Stress \"clearly\" and \"great\" with a warm, friendly tone.",
+      "explanation": "Wrapping up errands with specific thanks sounds natural and sincere."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s140-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 139,
+      "prompt": "[Review from Stage 139] Complete the phrasal verb: \"I need to ___ my parcel at the post office.\"",
+      "targetSentence": "I need to pick up my parcel at the post office.",
+      "options": [
+        "give up",
+        "pick up",
+        "turn on",
+        "get up"
+      ],
+      "correctOption": "pick up",
+      "explanation": "Reviews \"pick up\" meaning to collect a package or item."
+    },
+    {
+      "id": "s140-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 131,
+      "prompt": "[Review from Stage 131] Complete the requirement: \"You ___ sign the slip before taking the parcel.\"",
+      "targetSentence": "You have to sign the slip before taking the parcel.",
+      "options": [
+        "has to",
+        "shouldn't",
+        "have to",
+        "must to"
+      ],
+      "correctOption": "have to",
+      "explanation": "Reviews \"have to + base verb\" for required counter procedures."
+    }
+  ],
+  "contentStatus": "authored"
+}

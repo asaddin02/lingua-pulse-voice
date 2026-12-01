@@ -1,0 +1,318 @@
+{
+  "stageId": 154,
+  "stageNumber": 154,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Future Predictions",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Will, might & probably",
+  "vocabTheme": "Remote work, electric cars, AI",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Will, might & probably",
+    "grammarSummary": "Express certainty levels about the future with \"will\" (confident), \"will probably\" (likely), and \"might\" (possible), connecting reasons with \"because\", \"so\", and \"but\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "More teams will probably work remotely because video tools keep improving.",
+      "Electric cars might become cheaper soon, so more drivers will buy them.",
+      "AI tools will save office time, but humans still check them carefully."
+    ],
+    "indonesianNote": "Letakkan \"probably\" SETELAH \"will\" (will probably work), tetapi SEBELUM \"won't\" (probably won't disappear). Gunakan \"might\" untuk kemungkinan yang belum pasti (sekitar 50%).",
+    "vocab": [
+      {
+        "word": "remote work",
+        "pos": "noun",
+        "ipa": "/rɪˈmoʊt wɜːrk/",
+        "meaningEn": "Doing your job from home instead of an office",
+        "glossId": "kerja jarak jauh",
+        "example": "Remote work saves commuters two hours every day."
+      },
+      {
+        "word": "electric car",
+        "pos": "noun",
+        "ipa": "/ɪˈlɛktrɪk kɑːr/",
+        "meaningEn": "A vehicle powered by a rechargeable battery",
+        "glossId": "mobil listrik",
+        "example": "Our neighbor bought an electric car and charges it overnight."
+      },
+      {
+        "word": "probably",
+        "pos": "adverb",
+        "ipa": "/ˈprɑːbəbli/",
+        "meaningEn": "Very likely to happen, though not completely certain",
+        "glossId": "kemungkinan besar",
+        "example": "Solar panels will probably power more homes next decade."
+      },
+      {
+        "word": "battery",
+        "pos": "noun",
+        "ipa": "/ˈbætəri/",
+        "meaningEn": "A device that stores electrical energy for power",
+        "glossId": "baterai",
+        "example": "A stronger battery lets drivers travel much farther."
+      },
+      {
+        "word": "predict",
+        "pos": "verb",
+        "ipa": "/prɪˈdɪkt/",
+        "meaningEn": "To say what you think will happen in the future",
+        "glossId": "memprediksi",
+        "example": "Experts predict faster train links between major cities."
+      },
+      {
+        "word": "assistant",
+        "pos": "noun",
+        "ipa": "/əˈsɪstənt/",
+        "meaningEn": "A person or smart tool that helps with daily tasks",
+        "glossId": "asisten",
+        "example": "A voice assistant might schedule meetings and remind us."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s154-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to make a likely prediction about remote work.",
+      "targetSentence": "Many offices will probably keep remote work and flexible hours.",
+      "wordTiles": [
+        "many",
+        "offices",
+        "will",
+        "probably",
+        "keep",
+        "remote",
+        "work",
+        "and",
+        "flexible",
+        "hours",
+        "keeping",
+        "to"
+      ],
+      "hint": "Put \"probably\" right after \"will\".",
+      "explanation": "\"Will probably + base verb\" expresses a strong, realistic prediction."
+    },
+    {
+      "id": "s154-ex02",
+      "type": "word_bank",
+      "prompt": "Build a possible prediction about electric vehicles.",
+      "targetSentence": "Electric cars might get cheaper, so more people will buy them.",
+      "wordTiles": [
+        "electric",
+        "cars",
+        "might",
+        "get",
+        "cheaper",
+        "so",
+        "more",
+        "people",
+        "will",
+        "buy",
+        "them",
+        "it",
+        "got"
+      ],
+      "hint": "Use \"might get\" for a possibility and \"them\" for electric cars.",
+      "explanation": "Modal \"might\" takes the base verb \"get\" without \"to\"."
+    },
+    {
+      "id": "s154-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to share a balanced prediction about AI tools.",
+      "targetSentence": "Smart tools will help writers, but people still guide them.",
+      "wordTiles": [
+        "smart",
+        "tools",
+        "will",
+        "help",
+        "writers",
+        "but",
+        "people",
+        "still",
+        "guide",
+        "them",
+        "helping",
+        "it"
+      ],
+      "hint": "Use \"but\" to introduce the contrasting idea.",
+      "explanation": "\"Will + base verb\" states a confident forecast, balanced by \"but\"."
+    },
+    {
+      "id": "s154-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the prediction: \"New batteries ___ charge in ten minutes because tech improves fast.\"",
+      "targetSentence": "New batteries might charge in ten minutes because tech improves fast.",
+      "options": [
+        "mighted",
+        "might",
+        "might to",
+        "mights"
+      ],
+      "correctOption": "might",
+      "explanation": "Modal \"might\" never adds -s, -ed, or \"to\"."
+    },
+    {
+      "id": "s154-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the natural word order: \"Paper tickets ___ disappear completely in five years.\"",
+      "targetSentence": "Paper tickets probably won't disappear completely in five years.",
+      "options": [
+        "won't probably",
+        "probably won't",
+        "probably not will",
+        "will not probably"
+      ],
+      "correctOption": "probably won't",
+      "explanation": "In negative predictions, \"probably\" goes BEFORE \"won't\"."
+    },
+    {
+      "id": "s154-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the modal verb error.",
+      "flawedSentence": "An AI assistant mights organize your inbox and calendar.",
+      "targetSentence": "An AI assistant might organize your inbox and calendar.",
+      "options": [
+        "An AI assistant might organize your inbox and calendar.",
+        "An AI assistant might to organize your inbox and calendar.",
+        "An AI assistant might organizing your inbox and calendar.",
+        "An AI assistant will organizes your inbox and calendar."
+      ],
+      "correctOption": "An AI assistant might organize your inbox and calendar.",
+      "explanation": "Modal verbs like \"might\" and \"will\" stay unchanged for all subjects."
+    },
+    {
+      "id": "s154-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact future prediction.",
+      "targetSentence": "Cities will add more bike lanes because traffic keeps growing.",
+      "hint": "Listen for \"will add\" and \"because traffic keeps growing\".",
+      "explanation": "Supporting a prediction with \"because\" makes your opinion persuasive."
+    },
+    {
+      "id": "s154-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this thoughtful prediction aloud with steady pacing.",
+      "targetSentence": "Remote work will probably stay popular, but teams still meet in person.",
+      "phoneticTip": "Stress \"probably\" and \"in person\" to highlight the contrast.",
+      "explanation": "Contrasting \"will probably\" with \"but\" sounds natural in A2+ discussions."
+    },
+    {
+      "id": "s154-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Mobil listrik kemungkinan besar akan menggantikan banyak taksi kota.",
+      "prompt": "Translate into English: \"Mobil listrik kemungkinan besar akan menggantikan banyak taksi kota.\"",
+      "targetSentence": "Electric cars will probably replace many city taxis.",
+      "options": [
+        "City buses might disappear before next Monday.",
+        "Electric cars replaced all city taxis last year.",
+        "Electric cars will probably replace many city taxis.",
+        "Electric cars probably won't replace any city taxis."
+      ],
+      "correctOption": "Electric cars will probably replace many city taxis.",
+      "explanation": "\"Kemungkinan besar akan\" = will probably."
+    },
+    {
+      "id": "s154-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"A smart assistant might translate live calls, so travel feels easier.\"",
+      "targetSentence": "Asisten pintar mungkin menerjemahkan panggilan langsung, sehingga perjalanan terasa lebih mudah.",
+      "options": [
+        "Mobil listrik selalu membutuhkan baterai besar agar melaju cepat.",
+        "Asisten kantor pasti membatalkan rapat hari ini karena hujan deras.",
+        "Kerja jarak jauh membuat semua orang pindah ke pinggiran kota.",
+        "Asisten pintar mungkin menerjemahkan panggilan langsung, sehingga perjalanan terasa lebih mudah."
+      ],
+      "correctOption": "Asisten pintar mungkin menerjemahkan panggilan langsung, sehingga perjalanan terasa lebih mudah.",
+      "explanation": "\"Might\" = mungkin; \"so\" = sehingga."
+    },
+    {
+      "id": "s154-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each future-tech word with its Indonesian meaning.",
+      "targetSentence": "Matched four future-tech words.",
+      "pairs": [
+        {
+          "left": "remote work",
+          "right": "kerja jarak jauh"
+        },
+        {
+          "left": "electric car",
+          "right": "mobil listrik"
+        },
+        {
+          "left": "probably",
+          "right": "kemungkinan besar"
+        },
+        {
+          "left": "predict",
+          "right": "memprediksi"
+        }
+      ],
+      "explanation": "Key vocabulary for discussing future work and technology."
+    },
+    {
+      "id": "s154-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this conversation about future commutes into natural order.",
+      "targetSentence": "Tari: Do you think we will all drive electric cars soon? Leo: Probably, because charging stations are spreading fast and batteries cost less. Tari: True, I might even rent one on my next trip!",
+      "dialogueLines": [
+        {
+          "speaker": "Tari",
+          "text": "True, I might even rent one on my next trip!"
+        },
+        {
+          "speaker": "Tari",
+          "text": "Do you think we will all drive electric cars soon?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "Probably, because charging stations are spreading fast and batteries cost less."
+        }
+      ],
+      "correctOrder": [
+        "Tari: Do you think we will all drive electric cars soon?",
+        "Leo: Probably, because charging stations are spreading fast and batteries cost less.",
+        "Tari: True, I might even rent one on my next trip!"
+      ],
+      "explanation": "Ask for a prediction -> answer with \"Probably, because...\" -> share a personal \"might\" plan."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s154-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 151,
+      "prompt": "[Review from Stage 151] Complete: \"Electric buses are much ___ than old diesel buses.\"",
+      "targetSentence": "Electric buses are much quieter than old diesel buses.",
+      "options": [
+        "quietest",
+        "more quiet",
+        "quiet",
+        "quieter"
+      ],
+      "correctOption": "quieter",
+      "explanation": "Use \"quieter than\" to compare two things."
+    },
+    {
+      "id": "s154-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 147,
+      "prompt": "[Review from Stage 147] Complete: \"You ___ need an umbrella because the sky is clear.\"",
+      "targetSentence": "You won't need an umbrella because the sky is clear.",
+      "options": [
+        "won't",
+        "will",
+        "don't",
+        "aren't"
+      ],
+      "correctOption": "won't",
+      "explanation": "Use \"won't + base verb\" for negative future predictions."
+    }
+  ],
+  "contentStatus": "authored"
+}

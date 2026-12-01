@@ -1,0 +1,314 @@
+{
+  "stageId": 242,
+  "stageNumber": 242,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Debating Remote vs. Office Work",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Balanced arguments & softeners",
+  "vocabTheme": "Collaboration, focus, commute",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Balanced arguments & softeners",
+    "grammarSummary": "Present fair, nuanced workplace opinions by acknowledging the other side first (\"While remote work saves commute time...\") and softening claims with \"tend to\", \"might\", or conditionals.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "While working from home boosts deep focus, spontaneous collaboration can feel harder.",
+      "If companies offered two anchor office days, teams would enjoy both flexibility and connection.",
+      "I see your point, though new hires might learn faster beside senior teammates."
+    ],
+    "indonesianNote": "Dalam debat profesional berbahasa Inggris, akui dulu sisi positif pendapat lawan bicara (\"While...\", \"I see your point, though...\") sebelum menyampaikan argumen Anda agar terdengar objektif dan dewasa.",
+    "vocab": [
+      {
+        "word": "hybrid",
+        "pos": "adjective",
+        "ipa": "/ˈhaɪbrɪd/",
+        "meaningEn": "Combining remote workdays with scheduled in-office days",
+        "glossId": "hibrida",
+        "example": "A hybrid policy gives parents flexibility while keeping weekly team rituals."
+      },
+      {
+        "word": "collaboration",
+        "pos": "noun",
+        "ipa": "/kəˌlæbəˈreɪʃən/",
+        "meaningEn": "Working closely with colleagues to solve shared problems",
+        "glossId": "kolaborasi",
+        "example": "Quick whiteboard sessions make creative collaboration feel effortless."
+      },
+      {
+        "word": "isolation",
+        "pos": "noun",
+        "ipa": "/ˌaɪsəˈleɪʃən/",
+        "meaningEn": "Feeling cut off from teammates and social contact",
+        "glossId": "rasa terisolasi",
+        "example": "Long stretches of solo remote work can sometimes cause isolation."
+      },
+      {
+        "word": "distraction",
+        "pos": "noun",
+        "ipa": "/dɪˈstrækʃən/",
+        "meaningEn": "Something that interrupts your concentration at work",
+        "glossId": "gangguan fokus",
+        "example": "Open-plan offices often bring noise and constant distraction."
+      },
+      {
+        "word": "autonomy",
+        "pos": "noun",
+        "ipa": "/ɔːˈtɑːnəmi/",
+        "meaningEn": "The freedom to organize your own schedule and tasks",
+        "glossId": "kemandirian kerja",
+        "example": "Greater autonomy tends to lift morale across experienced teams."
+      },
+      {
+        "word": "burnout",
+        "pos": "noun",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "meaningEn": "Deep exhaustion caused by long-term overwork",
+        "glossId": "kelelahan kerja berat",
+        "example": "Clear offline hours help prevent remote burnout."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s242-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to propose a balanced hybrid compromise.",
+      "targetSentence": "If we tried hybrid schedules, morale would improve quickly.",
+      "wordTiles": [
+        "if",
+        "we",
+        "tried",
+        "hybrid",
+        "schedules",
+        "morale",
+        "would",
+        "improve",
+        "quickly",
+        "try",
+        "improving"
+      ],
+      "hint": "Use \"If we tried..., morale would improve...\".",
+      "explanation": "Second conditional presents a workplace policy idea constructively."
+    },
+    {
+      "id": "s242-ex02",
+      "type": "word_bank",
+      "prompt": "Build an indirect question inviting a colleague's perspective.",
+      "targetSentence": "Could you tell me why you prefer working onsite?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "why",
+        "you",
+        "prefer",
+        "working",
+        "onsite",
+        "do",
+        "work"
+      ],
+      "hint": "Keep statement word order after \"why\" and use \"prefer + -ing\".",
+      "explanation": "Curious indirect questions keep workplace debates respectful."
+    },
+    {
+      "id": "s242-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to weigh commute time against office energy.",
+      "targetSentence": "If I commuted daily, I would lose two hours.",
+      "wordTiles": [
+        "if",
+        "i",
+        "commuted",
+        "daily",
+        "i",
+        "would",
+        "lose",
+        "two",
+        "hours",
+        "commute",
+        "lost"
+      ],
+      "hint": "Pair past simple \"commuted\" with \"would lose\".",
+      "explanation": "Concrete trade-offs make debate points much more persuasive."
+    },
+    {
+      "id": "s242-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the balanced softener: \"I see your point, ___ remote teams sometimes struggle with isolation.\"",
+      "targetSentence": "I see your point, though remote teams sometimes struggle with isolation.",
+      "options": [
+        "during",
+        "because",
+        "though",
+        "unless"
+      ],
+      "correctOption": "though",
+      "explanation": "\"Though\" introduces a polite counterpoint right after acknowledging the other view."
+    },
+    {
+      "id": "s242-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional tradeoff: \"If every meeting stayed optional, employees ___ face fewer distractions.\"",
+      "targetSentence": "If every meeting stayed optional, employees would face fewer distractions.",
+      "options": [
+        "have",
+        "were",
+        "would",
+        "will"
+      ],
+      "correctOption": "would",
+      "explanation": "Match past simple \"stayed\" with \"would face\"."
+    },
+    {
+      "id": "s242-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the softener verb form.",
+      "flawedSentence": "If teams had quieter mornings, people would tended to finish deep work faster.",
+      "targetSentence": "If teams had quieter mornings, people would tend to finish deep work faster.",
+      "options": [
+        "If teams have quieter mornings, people would tended finishing deep work faster.",
+        "If teams had quieter mornings, people would tending to finish deep work faster.",
+        "If teams had quieter mornings, people will tended to finish deep work faster.",
+        "If teams had quieter mornings, people would tend to finish deep work faster."
+      ],
+      "correctOption": "If teams had quieter mornings, people would tend to finish deep work faster.",
+      "explanation": "Modal \"would\" is always followed by the base verb \"tend\"."
+    },
+    {
+      "id": "s242-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact balanced workplace argument.",
+      "targetSentence": "While home offices cut distractions, in-person chats spark faster collaboration.",
+      "hint": "Opens with \"While home offices cut distractions,\".",
+      "explanation": "A \"While X, Y\" frame shows both sides cleanly in one sentence."
+    },
+    {
+      "id": "s242-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this diplomatic counterpoint aloud with a calm, measured tone.",
+      "targetSentence": "That's fair, although I would argue that clear boundaries matter more than location.",
+      "phoneticTip": "Soften \"That's fair\" with a gentle pause before \"although\" and stress \"boundaries\".",
+      "explanation": "Diplomatic softeners (\"That's fair, although...\") keep debates constructive."
+    },
+    {
+      "id": "s242-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Meskipun kerja jarak jauh memberi kemandirian lebih, kerja hibrida menjaga kolaborasi tim.",
+      "prompt": "Translate into English: \"Meskipun kerja jarak jauh memberi kemandirian lebih, kerja hibrida menjaga kolaborasi tim.\"",
+      "targetSentence": "While remote work offers greater autonomy, hybrid work protects team collaboration.",
+      "options": [
+        "While office work ends collaboration, hybrid work increases long commutes.",
+        "While remote work offers greater autonomy, hybrid work protects team collaboration.",
+        "Because remote work removes autonomy, everyone must stay in the office.",
+        "Remote work offers less autonomy unless offices close permanently."
+      ],
+      "correctOption": "While remote work offers greater autonomy, hybrid work protects team collaboration.",
+      "explanation": "\"Meskipun\" maps naturally to \"While\" in balanced contrast sentences."
+    },
+    {
+      "id": "s242-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Without clear offline hours, remote workers risk burnout over time.\"",
+      "targetSentence": "Tanpa jam istirahat luring yang jelas, pekerja jarak jauh berisiko mengalami kelelahan kerja berat seiring waktu.",
+      "options": [
+        "Tanpa jam istirahat luring yang jelas, pekerja jarak jauh berisiko mengalami kelelahan kerja berat seiring waktu.",
+        "Jam istirahat luring membuat kolaborasi jarak jauh berhenti total.",
+        "Pekerja kantor tidak pernah mengalami gangguan fokus selama jam kerja.",
+        "Dengan jam kerja tambahan, pekerja jarak jauh selalu terhindar dari kelelahan."
+      ],
+      "correctOption": "Tanpa jam istirahat luring yang jelas, pekerja jarak jauh berisiko mengalami kelelahan kerja berat seiring waktu.",
+      "explanation": "\"Risk burnout\" diterjemahkan secara alami sebagai \"berisiko mengalami kelelahan kerja berat\"."
+    },
+    {
+      "id": "s242-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each workplace debate term with its Indonesian meaning.",
+      "targetSentence": "Matched four workplace debate terms.",
+      "pairs": [
+        {
+          "left": "hybrid",
+          "right": "hibrida"
+        },
+        {
+          "left": "distraction",
+          "right": "gangguan fokus"
+        },
+        {
+          "left": "autonomy",
+          "right": "kemandirian kerja"
+        },
+        {
+          "left": "burnout",
+          "right": "kelelahan kerja berat"
+        }
+      ],
+      "explanation": "Core vocabulary for nuanced discussions on modern work policies."
+    },
+    {
+      "id": "s242-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this respectful office-policy discussion.",
+      "targetSentence": "Dimas: Do you think full-time office attendance boosts productivity? Clara: I see why people value quick hallway chats, though deep coding needs quiet days at home. Dimas: That makes sense—a two-day hybrid rhythm would give us the best of both worlds.",
+      "dialogueLines": [
+        {
+          "speaker": "Dimas",
+          "text": "That makes sense—a two-day hybrid rhythm would give us the best of both worlds."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Do you think full-time office attendance boosts productivity?"
+        },
+        {
+          "speaker": "Clara",
+          "text": "I see why people value quick hallway chats, though deep coding needs quiet days at home."
+        }
+      ],
+      "correctOrder": [
+        "Dimas: Do you think full-time office attendance boosts productivity?",
+        "Clara: I see why people value quick hallway chats, though deep coding needs quiet days at home.",
+        "Dimas: That makes sense—a two-day hybrid rhythm would give us the best of both worlds."
+      ],
+      "explanation": "Open question -> balanced acknowledgement + counterpoint -> shared hybrid proposal."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s242-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 241,
+      "prompt": "[Review from Stage 241] Complete: \"With steady ___, she overcame her fear of technical interviews.\"",
+      "targetSentence": "With steady persistence, she overcame her fear of technical interviews.",
+      "options": [
+        "persistence",
+        "isolation",
+        "setback",
+        "burnout"
+      ],
+      "correctOption": "persistence",
+      "explanation": "Reviews Stage 241 learning-journey vocabulary."
+    },
+    {
+      "id": "s242-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 236,
+      "prompt": "[Review from Stage 236] Complete the closing: \"To ___ up, flexible schedules benefit both parents and commuters.\"",
+      "targetSentence": "To wrap up, flexible schedules benefit both parents and commuters.",
+      "options": [
+        "bring",
+        "wrap",
+        "close",
+        "end"
+      ],
+      "correctOption": "wrap",
+      "explanation": "Reviews Stage 236 presentation signposting."
+    }
+  ],
+  "contentStatus": "authored"
+}

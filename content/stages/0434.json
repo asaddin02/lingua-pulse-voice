@@ -1,0 +1,320 @@
+{
+  "stageId": 434,
+  "stageNumber": 434,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Reading Between the Lines (Subtext)",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Decoding indirect refusals & polite criticism",
+  "vocabTheme": "British/American workplace subtext",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Decoding indirect refusals & polite criticism",
+    "grammarSummary": "In British and American workplaces, direct \"no\" often wears velvet gloves: \"Let's park this for Q3\" signals polite shelving, \"With the greatest respect\" introduces firm disagreement, and \"I'm not entirely convinced\" means \"rework this before moving forward\".",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, when a VP says \"let's revisit this next quarter\", the proposal is effectively shelved.",
+      "Notwithstanding her polite \"interesting angle\", I am not entirely convinced the client wants to proceed.",
+      "Be that as it may, reading indirect refusals accurately saves weeks of wasted follow-up."
+    ],
+    "indonesianNote": "Di lingkungan kerja Inggris dan Amerika, penolakan jarang diucapkan blak-blakan. Ungkapan seperti \"let's park this for now\" (mari kita simpan dulu) atau \"not entirely convinced\" hampir selalu bermakna penolakan halus atau permintaan revisi serius.",
+    "vocab": [
+      {
+        "word": "indirect refusal",
+        "pos": "noun phrase",
+        "ipa": "/ˌɪndəˈrɛkt rɪˈfjuːzəl/",
+        "meaningEn": "Declining a proposal politely without saying an explicit \"no\"",
+        "glossId": "penolakan halus secara tidak langsung",
+        "example": "Recognizing an indirect refusal spares both sides an awkward follow-up."
+      },
+      {
+        "word": "hedge",
+        "pos": "verb",
+        "ipa": "/hɛdʒ/",
+        "meaningEn": "To soften a critique or claim with cautious qualifying words",
+        "glossId": "memperhalus pernyataan dengan hati-hati",
+        "example": "Senior partners often hedge tough feedback to keep meetings constructive."
+      },
+      {
+        "word": "shelve",
+        "pos": "verb",
+        "ipa": "/ʃɛlv/",
+        "meaningEn": "To quietly postpone or set aside a plan indefinitely",
+        "glossId": "menangguhkan rencana tanpa batas waktu",
+        "example": "Management quietly shelved the rebrand after lukewarm customer testing."
+      },
+      {
+        "word": "backhanded",
+        "pos": "adjective",
+        "ipa": "/ˌbækˈhændɪd/",
+        "meaningEn": "Seemingly complimentary on the surface yet critical underneath",
+        "glossId": "pujian bersayap bernada sindiran",
+        "example": "Calling the deck \"surprisingly readable for finance\" sounded faintly backhanded."
+      },
+      {
+        "word": "nuance",
+        "pos": "noun",
+        "ipa": "/ˈnuːɑːns/",
+        "meaningEn": "A subtle shade of meaning, tone, or pragmatic intent",
+        "glossId": "nuansa makna halus",
+        "example": "Missing a tiny tonal nuance in an email can misread an entire negotiation."
+      },
+      {
+        "word": "brush off",
+        "pos": "phrasal verb",
+        "ipa": "/brʌʃ ɔːf/",
+        "meaningEn": "To dismiss a request or concern lightly without engaging it",
+        "glossId": "menepis secara halus atau acuh",
+        "example": "She politely brushed off the vendor's rushed discount offer."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s434-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to decode a classic polite workplace refusal.",
+      "targetSentence": "Suffice it to say, parking an idea usually means shelving it.",
+      "wordTiles": [
+        "suffice",
+        "it",
+        "to",
+        "say",
+        "parking",
+        "an",
+        "idea",
+        "usually",
+        "means",
+        "shelving",
+        "it",
+        "approving",
+        "enough"
+      ],
+      "hint": "Start with \"Suffice it to say\" and end with \"shelving it\".",
+      "explanation": "Translates corporate euphemism (\"parking\") into its real pragmatic outcome (\"shelving\")."
+    },
+    {
+      "id": "s434-ex02",
+      "type": "word_bank",
+      "prompt": "Order the tiles to express skepticism about a politely hedged reply.",
+      "targetSentence": "Notwithstanding his warm email, I am not entirely convinced he agrees.",
+      "wordTiles": [
+        "notwithstanding",
+        "his",
+        "warm",
+        "email",
+        "i",
+        "am",
+        "not",
+        "entirely",
+        "convinced",
+        "he",
+        "agrees",
+        "despite",
+        "fully"
+      ],
+      "hint": "Begin with \"Notwithstanding\" and follow with \"not entirely convinced\".",
+      "explanation": "Separates surface politeness from genuine buy-in."
+    },
+    {
+      "id": "s434-ex03",
+      "type": "word_bank",
+      "prompt": "Build an inverted concession about diplomatic hedging.",
+      "targetSentence": "Try as managers might to hedge, attentive staff catch the subtext.",
+      "wordTiles": [
+        "try",
+        "as",
+        "managers",
+        "might",
+        "to",
+        "hedge",
+        "attentive",
+        "staff",
+        "catch",
+        "the",
+        "subtext",
+        "miss",
+        "may"
+      ],
+      "hint": "Open with \"Try as managers might to hedge\".",
+      "explanation": "Highlights how pragmatic fluency reads through softened phrasing."
+    },
+    {
+      "id": "s434-ex04",
+      "type": "fill_blank",
+      "prompt": "Choose the right adjective for a disguised insult: \"Be that as it may, calling his speech 'refreshingly brief' felt rather ___.\"",
+      "targetSentence": "Be that as it may, calling his speech 'refreshingly brief' felt rather backhanded.",
+      "options": [
+        "colloquial",
+        "staunch",
+        "backhanded",
+        "ardent"
+      ],
+      "correctOption": "backhanded",
+      "explanation": "A \"backhanded\" compliment hides criticism inside polite wording."
+    },
+    {
+      "id": "s434-ex05",
+      "type": "fill_blank",
+      "prompt": "Select the phrasal verb for casually dismissing a pitch: \"The director smiled politely, albeit she still ___ off the rushed proposal.\"",
+      "targetSentence": "The director smiled politely, albeit she still brushed off the rushed proposal.",
+      "options": [
+        "fleshed",
+        "chalked",
+        "ironed",
+        "brushed"
+      ],
+      "correctOption": "brushed",
+      "explanation": "\"Brush off\" describes a light, polite dismissal without open confrontation."
+    },
+    {
+      "id": "s434-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that interprets British workplace subtext accurately.",
+      "flawedSentence": "When a British partner writes \"with the greatest respect\", it hardly signals disagreement and means full endorsement.",
+      "targetSentence": "When a British partner writes \"with the greatest respect\", it hardly signals endorsement and usually precedes firm disagreement.",
+      "options": [
+        "When a British partner writes \"with the greatest respect\", it hardly signals endorsement and usually precedes firm disagreement.",
+        "When a British partner writes \"with the greatest respect\", it hardly signals disagreement and means full endorsement.",
+        "When a British partner writes \"with the greatest respect\", it always guarantees immediate budget approval.",
+        "When a British partner writes \"with the greatest respect\", it means they have forgotten the email thread."
+      ],
+      "correctOption": "When a British partner writes \"with the greatest respect\", it hardly signals endorsement and usually precedes firm disagreement.",
+      "explanation": "\"With the greatest respect\" is a classic British polite preface to sharp pushback."
+    },
+    {
+      "id": "s434-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type this insight on workplace subtext.",
+      "targetSentence": "Be that as it may, an indirect refusal still deserves a graceful, low-ego response.",
+      "hint": "Notice \"indirect refusal\" and \"low-ego response\".",
+      "explanation": "Emphasizes responding with C2 poise once you decode polite rejection."
+    },
+    {
+      "id": "s434-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this tactful clarification question with warm, non-defensive curiosity.",
+      "targetSentence": "I hear your hesitation—would it help if we shelved phase two and tested a smaller pilot?",
+      "phoneticTip": "Keep your tone open and collaborative, rising gently on \"smaller pilot\".",
+      "explanation": "Turns decoded subtext into constructive problem-solving."
+    },
+    {
+      "id": "s434-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Terlepas dari nada emailnya yang sopan, saya belum sepenuhnya yakin mereka berniat memperpanjang kontrak.",
+      "prompt": "Translate into sharp C2 English: \"Terlepas dari nada emailnya yang sopan, saya belum sepenuhnya yakin mereka berniat memperpanjang kontrak.\"",
+      "targetSentence": "Notwithstanding the polite tone of their email, I am not entirely convinced they intend to renew the contract.",
+      "options": [
+        "Notwithstanding their rude email, I am entirely convinced they have already signed the renewal.",
+        "Notwithstanding the polite tone of their email, I am not entirely convinced they intend to renew the contract.",
+        "Suffice it to say, polite emails always confirm multi-year contract renewals.",
+        "Because their email sounded polite, we can guarantee they will renew the contract tomorrow."
+      ],
+      "correctOption": "Notwithstanding the polite tone of their email, I am not entirely convinced they intend to renew the contract.",
+      "explanation": "Memadukan \"Notwithstanding\" dengan litotes \"not entirely convinced\" untuk membaca makna tersirat email."
+    },
+    {
+      "id": "s434-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Suffice it to say, missing a subtle nuance in client feedback can easily derail a renewal.\"",
+      "targetSentence": "Cukup dikatakan bahwa melewatkan nuansa halus dalam masukan klien dapat dengan mudah menggagalkan perpanjangan kerja sama.",
+      "options": [
+        "Perpanjangan kerja sama biasanya berjalan otomatis meskipun klien menyampaikan keberatan.",
+        "Masukan klien selalu disampaikan secara sangat lugas sehingga tidak memerlukan kepekaan nada.",
+        "Cukup dikatakan bahwa melewatkan nuansa halus dalam masukan klien dapat dengan mudah menggagalkan perpanjangan kerja sama.",
+        "Nuansa halus dalam komunikasi hanya penting saat menulis karya sastra, bukan bisnis."
+      ],
+      "correctOption": "Cukup dikatakan bahwa melewatkan nuansa halus dalam masukan klien dapat dengan mudah menggagalkan perpanjangan kerja sama.",
+      "explanation": "Menerjemahkan \"subtle nuance\" (nuansa halus) dan \"derail a renewal\" (menggagalkan perpanjangan) secara alami."
+    },
+    {
+      "id": "s434-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each workplace-subtext term with its Indonesian equivalent.",
+      "targetSentence": "Matched four C2 terms for decoding workplace subtext.",
+      "pairs": [
+        {
+          "left": "indirect refusal",
+          "right": "penolakan halus secara tidak langsung"
+        },
+        {
+          "left": "shelve",
+          "right": "menangguhkan rencana tanpa batas waktu"
+        },
+        {
+          "left": "backhanded",
+          "right": "pujian bersayap bernada sindiran"
+        },
+        {
+          "left": "brush off",
+          "right": "menepis secara halus atau acuh"
+        }
+      ],
+      "explanation": "Builds sharp pragmatic literacy for international teams."
+    },
+    {
+      "id": "s434-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Arrange this post-meeting debrief on decoding client subtext.",
+      "targetSentence": "Yuki: Great news—the London director said our pricing model was \"certainly food for thought\"! Sam: Hold on, in British executive subtext that phrasing is hardly a green light; it usually means they want major changes. Yuki: Good catch—let me follow up gently and ask which tier felt out of line.",
+      "dialogueLines": [
+        {
+          "speaker": "Yuki",
+          "text": "Good catch—let me follow up gently and ask which tier felt out of line."
+        },
+        {
+          "speaker": "Yuki",
+          "text": "Great news—the London director said our pricing model was \"certainly food for thought\"!"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Hold on, in British executive subtext that phrasing is hardly a green light; it usually means they want major changes."
+        }
+      ],
+      "correctOrder": [
+        "Yuki: Great news—the London director said our pricing model was \"certainly food for thought\"!",
+        "Sam: Hold on, in British executive subtext that phrasing is hardly a green light; it usually means they want major changes.",
+        "Yuki: Good catch—let me follow up gently and ask which tier felt out of line."
+      ],
+      "explanation": "Literal optimism -> cross-cultural subtext decode -> smart follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s434-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 431,
+      "prompt": "[Review from Stage 431] Complete the humor term: \"Light ___ helps leaders stay approachable during tough reviews.\"",
+      "targetSentence": "Light self-deprecation helps leaders stay approachable during tough reviews.",
+      "options": [
+        "self-deprecation",
+        "aspiration",
+        "jargon",
+        "polysemy"
+      ],
+      "correctOption": "self-deprecation",
+      "explanation": "Reviews \"self-deprecation\" from Stage 431."
+    },
+    {
+      "id": "s434-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 426,
+      "prompt": "[Review from Stage 426] Complete the phrasal verb: \"Let us ___ in on the single onboarding step causing drop-off.\"",
+      "targetSentence": "Let us zero in on the single onboarding step causing drop-off.",
+      "options": [
+        "chalk",
+        "zero",
+        "pan",
+        "iron"
+      ],
+      "correctOption": "zero",
+      "explanation": "Reviews \"zero in on\" from Stage 426."
+    }
+  ],
+  "contentStatus": "authored"
+}

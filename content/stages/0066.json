@@ -1,0 +1,312 @@
+{
+  "stageId": 66,
+  "stageNumber": 66,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Simple Invitations & Replies",
+  "focusTag": "going_to_future",
+  "grammarFocus": "\"Would you like to...?\" & accepting",
+  "vocabTheme": "Dinner, party, movie, free time",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Would you like to...?\" & accepting",
+    "grammarSummary": "Use \"Would you like to + base verb?\" to invite someone politely, and reply with \"I'd love to!\" or \"Sorry, I'm busy tonight.\"",
+    "grammarFormula": "Subject + am/is/are + going to + base verb | Would you like to + base verb?",
+    "grammarExamples": [
+      "Would you like to have dinner with us tonight?",
+      "Yes, I'd love to watch a movie this weekend!",
+      "We are going to host a small party tomorrow."
+    ],
+    "indonesianNote": "\"Would you like to...?\" jauh lebih sopan daripada \"Do you want to...?\" saat mengundang teman atau rekan kerja. Untuk menerima dengan hangat, jawab \"Yes, I'd love to!\" (Ya, dengan senang hati!).",
+    "vocab": [
+      {
+        "word": "dinner",
+        "pos": "noun",
+        "ipa": "/ˈdɪnər/",
+        "meaningEn": "The main evening meal shared with family or friends",
+        "glossId": "makan malam",
+        "example": "Let's meet for dinner around seven tonight."
+      },
+      {
+        "word": "party",
+        "pos": "noun",
+        "ipa": "/ˈpɑːrti/",
+        "meaningEn": "A social gathering to celebrate with food and music",
+        "glossId": "pesta",
+        "example": "Are you coming to Maya's birthday party on Saturday?"
+      },
+      {
+        "word": "movie",
+        "pos": "noun",
+        "ipa": "/ˈmuːvi/",
+        "meaningEn": "A film shown in a cinema or on screen",
+        "glossId": "film",
+        "example": "We watched a funny movie after work."
+      },
+      {
+        "word": "free time",
+        "pos": "noun",
+        "ipa": "/friː taɪm/",
+        "meaningEn": "Hours when you do not have work or study",
+        "glossId": "waktu luang",
+        "example": "Do you have any free time this weekend?"
+      },
+      {
+        "word": "invite",
+        "pos": "verb",
+        "ipa": "/ɪnˈvaɪt/",
+        "meaningEn": "To ask someone politely to join an event",
+        "glossId": "mengundang",
+        "example": "I want to invite our neighbors to the picnic."
+      },
+      {
+        "word": "busy",
+        "pos": "adjective",
+        "ipa": "/ˈbɪzi/",
+        "meaningEn": "Having many tasks and no spare time",
+        "glossId": "sibuk",
+        "example": "Sorry, I am busy tomorrow evening."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s66-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to invite a friend to dinner.",
+      "targetSentence": "Would you like to grab dinner tonight?",
+      "wordTiles": [
+        "would",
+        "you",
+        "like",
+        "to",
+        "grab",
+        "dinner",
+        "tonight",
+        "likes",
+        "yesterday"
+      ],
+      "hint": "Start with \"Would you like to\".",
+      "explanation": "Use the base verb \"grab\" right after \"Would you like to\"."
+    },
+    {
+      "id": "s66-ex02",
+      "type": "word_bank",
+      "prompt": "Put this movie invitation into the right order.",
+      "targetSentence": "Would you like to see a movie tomorrow?",
+      "wordTiles": [
+        "would",
+        "you",
+        "like",
+        "to",
+        "see",
+        "a",
+        "movie",
+        "tomorrow",
+        "seeing",
+        "an"
+      ],
+      "hint": "Keep \"Would you like to\" together at the start.",
+      "explanation": "\"Would you like to see a movie\" is a classic, polite invitation."
+    },
+    {
+      "id": "s66-ex03",
+      "type": "word_bank",
+      "prompt": "Build a sentence about a weekend party plan.",
+      "targetSentence": "We are going to throw a party this weekend.",
+      "wordTiles": [
+        "we",
+        "are",
+        "going",
+        "to",
+        "throw",
+        "a",
+        "party",
+        "this",
+        "weekend",
+        "is",
+        "throwing"
+      ],
+      "hint": "Follow \"We are going to\" with the base verb \"throw\".",
+      "explanation": "\"Be going to + base verb\" shares a definite upcoming plan."
+    },
+    {
+      "id": "s66-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the invitation: \"Would you like ___ join us for lunch?\"",
+      "targetSentence": "Would you like to join us for lunch?",
+      "options": [
+        "with",
+        "for",
+        "at",
+        "to"
+      ],
+      "correctOption": "to",
+      "explanation": "Always place \"to\" before a verb after \"Would you like\"."
+    },
+    {
+      "id": "s66-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the plan: \"Do you ___ to visit the art fair next week?\"",
+      "targetSentence": "Do you want to visit the art fair next week?",
+      "options": [
+        "wants",
+        "want",
+        "wanting",
+        "wanted"
+      ],
+      "correctOption": "want",
+      "explanation": "After \"Do you\", always use the base verb \"want\"."
+    },
+    {
+      "id": "s66-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence with correct invitation grammar.",
+      "flawedSentence": "Would you like going to the party tonight?",
+      "targetSentence": "Would you like to go to the party tonight?",
+      "options": [
+        "Would you like goes to the party tonight?",
+        "Would you liking to go to the party tonight?",
+        "Would you like to go to the party tonight?",
+        "Would you to like go to the party tonight?"
+      ],
+      "correctOption": "Would you like to go to the party tonight?",
+      "explanation": "Use \"Would you like to + base verb\", not \"-ing\"."
+    },
+    {
+      "id": "s66-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact invitation.",
+      "targetSentence": "Would you like to meet for coffee this weekend?",
+      "hint": "Listen for \"Would you like to\" and \"this weekend\".",
+      "explanation": "Polite way to suggest a casual weekend catch-up."
+    },
+    {
+      "id": "s66-ex08",
+      "type": "speak_phrase",
+      "prompt": "Accept the invitation warmly aloud.",
+      "targetSentence": "Yes, I would love to join you for dinner tonight!",
+      "phoneticTip": "Lift your pitch on \"love\" to sound genuinely enthusiastic.",
+      "explanation": "Warm intonation makes accepting an invitation feel friendly."
+    },
+    {
+      "id": "s66-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Maukah kamu menonton film bersama besok malam?",
+      "prompt": "Translate into English: \"Maukah kamu menonton film bersama besok malam?\"",
+      "targetSentence": "Would you like to watch a movie together tomorrow night?",
+      "options": [
+        "Would you like to watch a movie together tomorrow night?",
+        "Did you watch a movie alone yesterday morning?",
+        "I am going to make a movie next year.",
+        "Can you buy a movie ticket for your brother?"
+      ],
+      "correctOption": "Would you like to watch a movie together tomorrow night?",
+      "explanation": "\"Maukah kamu\" = Would you like to; \"besok malam\" = tomorrow night."
+    },
+    {
+      "id": "s66-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Sorry, I am busy tonight, maybe next week!\"",
+      "targetSentence": "Maaf, saya sibuk malam ini, mungkin minggu depan!",
+      "options": [
+        "Tentu, saya punya banyak waktu luang malam ini!",
+        "Maaf, pestanya sudah selesai minggu lalu!",
+        "Maaf, saya sibuk malam ini, mungkin minggu depan!",
+        "Saya akan memasak makan malam besok pagi!"
+      ],
+      "correctOption": "Maaf, saya sibuk malam ini, mungkin minggu depan!",
+      "explanation": "\"Busy tonight\" = sibuk malam ini; \"maybe next week\" = mungkin minggu depan."
+    },
+    {
+      "id": "s66-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each invitation word with its Indonesian meaning.",
+      "targetSentence": "Matched four invitation vocabulary words.",
+      "pairs": [
+        {
+          "left": "dinner",
+          "right": "makan malam"
+        },
+        {
+          "left": "free time",
+          "right": "waktu luang"
+        },
+        {
+          "left": "invite",
+          "right": "mengundang"
+        },
+        {
+          "left": "busy",
+          "right": "sibuk"
+        }
+      ],
+      "explanation": "Core A1+ words for making and answering plans."
+    },
+    {
+      "id": "s66-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this polite invitation chat into natural order.",
+      "targetSentence": "Raka: Do you have free time tomorrow evening? Nina: Yes, I am free after six. Raka: Would you like to come to my dinner party?",
+      "dialogueLines": [
+        {
+          "speaker": "Raka",
+          "text": "Would you like to come to my dinner party?"
+        },
+        {
+          "speaker": "Raka",
+          "text": "Do you have free time tomorrow evening?"
+        },
+        {
+          "speaker": "Nina",
+          "text": "Yes, I am free after six."
+        }
+      ],
+      "correctOrder": [
+        "Raka: Do you have free time tomorrow evening?",
+        "Nina: Yes, I am free after six.",
+        "Raka: Would you like to come to my dinner party?"
+      ],
+      "explanation": "Check availability first, hear the reply, then extend the invitation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s66-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Complete: \"That is ___ sister in the blue coat.\"",
+      "targetSentence": "That is my sister in the blue coat.",
+      "options": [
+        "me",
+        "mine",
+        "I",
+        "my"
+      ],
+      "correctOption": "my",
+      "explanation": "Reviews Stage 11 possessive adjectives before nouns."
+    },
+    {
+      "id": "s66-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 65,
+      "prompt": "[Review from Stage 65] Choose the natural sick-day sentence.",
+      "flawedSentence": "I am a fever, so I stay home.",
+      "targetSentence": "I have a fever, so I will stay home.",
+      "options": [
+        "I am a fever, so I will stay home.",
+        "I have a fever, so I will stay home.",
+        "I having a fever, so I will stay home.",
+        "I has a fever, so I will stay home."
+      ],
+      "correctOption": "I have a fever, so I will stay home.",
+      "explanation": "Reviews Stage 65 \"I have a fever\" phrasing."
+    }
+  ],
+  "contentStatus": "authored"
+}

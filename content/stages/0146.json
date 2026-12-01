@@ -1,0 +1,316 @@
+{
+  "stageId": 146,
+  "stageNumber": 146,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Talking About Pets & Nature",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Zero conditional (If you..., it...)",
+  "vocabTheme": "Dogs, cats, parks, recycling, plants",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Zero conditional (If you..., it...)",
+    "grammarSummary": "Use the zero conditional (If + present simple, present simple) to state facts, habits, and nature rules, linking ideas smoothly with object pronouns (it, them) and conjunctions (and, but, because, so).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "If you water indoor plants regularly, they grow healthy and green.",
+      "If a dog gets daily walks in the park, it stays calm at home.",
+      "We sort plastic bottles and recycle them because landfills fill up fast."
+    ],
+    "indonesianNote": "Zero conditional memakai present simple di kedua klausa untuk fakta umum atau kebiasaan alam. Gunakan kata ganti objek \"it\" (tunggal) atau \"them\" (jamak) agar tidak mengulang kata benda.",
+    "vocab": [
+      {
+        "word": "recycle",
+        "pos": "verb",
+        "ipa": "/ˌriːˈsaɪkəl/",
+        "meaningEn": "To process used materials so they can be used again",
+        "glossId": "mendaur ulang",
+        "example": "We wash glass jars and recycle them every weekend."
+      },
+      {
+        "word": "leash",
+        "pos": "noun",
+        "ipa": "/liːʃ/",
+        "meaningEn": "A strap attached to a dog's collar during walks",
+        "glossId": "tali anjing",
+        "example": "Please keep your dog on a leash inside the city park."
+      },
+      {
+        "word": "soil",
+        "pos": "noun",
+        "ipa": "/sɔɪl/",
+        "meaningEn": "The dark earth in which plants grow",
+        "glossId": "tanah",
+        "example": "Check the soil with your finger before watering the fern."
+      },
+      {
+        "word": "shade",
+        "pos": "noun",
+        "ipa": "/ʃeɪd/",
+        "meaningEn": "A cool area protected from direct sunlight",
+        "glossId": "tempat teduh",
+        "example": "Cats love napping in the shade under big trees."
+      },
+      {
+        "word": "seed",
+        "pos": "noun",
+        "ipa": "/siːd/",
+        "meaningEn": "A small grain from which a new plant grows",
+        "glossId": "biji",
+        "example": "If you plant a sunflower seed, it sprouts in one week."
+      },
+      {
+        "word": "bark",
+        "pos": "verb",
+        "ipa": "/bɑːrk/",
+        "meaningEn": "To make the loud short sound of a dog",
+        "glossId": "menggonggong",
+        "example": "Our puppy barks whenever the delivery scooter stops outside."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s146-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to state a simple plant-care fact.",
+      "targetSentence": "If you water plants daily, they grow strong and green.",
+      "wordTiles": [
+        "if",
+        "you",
+        "water",
+        "plants",
+        "daily",
+        "they",
+        "grow",
+        "strong",
+        "and",
+        "green",
+        "will",
+        "grew"
+      ],
+      "hint": "Use present simple verbs in both halves of the sentence.",
+      "explanation": "Zero conditional pairs present simple \"water\" with present simple \"grow\" for general truths."
+    },
+    {
+      "id": "s146-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about caring for a pet cat.",
+      "targetSentence": "If you brush a cat gently, it purrs and relaxes.",
+      "wordTiles": [
+        "if",
+        "you",
+        "brush",
+        "a",
+        "cat",
+        "gently",
+        "it",
+        "purrs",
+        "and",
+        "relaxes",
+        "them",
+        "purr"
+      ],
+      "hint": "Singular \"it\" takes -s/-es verbs.",
+      "explanation": "With \"it\", add -s to \"purrs\" and -es to \"relaxes\"."
+    },
+    {
+      "id": "s146-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to explain a recycling habit.",
+      "targetSentence": "We rinse plastic bottles and recycle them every Sunday.",
+      "wordTiles": [
+        "we",
+        "rinse",
+        "plastic",
+        "bottles",
+        "and",
+        "recycle",
+        "them",
+        "every",
+        "sunday",
+        "it",
+        "rinsed"
+      ],
+      "hint": "Use \"them\" to refer back to plural \"bottles\".",
+      "explanation": "Object pronoun \"them\" replaces plural nouns like \"plastic bottles\"."
+    },
+    {
+      "id": "s146-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the nature rule: \"If the soil gets dry, the leaves ___ yellow.\"",
+      "targetSentence": "If the soil gets dry, the leaves turn yellow.",
+      "options": [
+        "turning",
+        "turn",
+        "turns",
+        "turned"
+      ],
+      "correctOption": "turn",
+      "explanation": "Plural \"the leaves\" takes the base present simple form \"turn\"."
+    },
+    {
+      "id": "s146-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right pronoun: \"Dogs love parks, so I walk ___ before work.\"",
+      "targetSentence": "Dogs love parks, so I walk them before work.",
+      "options": [
+        "they",
+        "him",
+        "it",
+        "them"
+      ],
+      "correctOption": "them",
+      "explanation": "Use object pronoun \"them\" after a verb to refer to plural \"dogs\"."
+    },
+    {
+      "id": "s146-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the zero conditional verb error.",
+      "flawedSentence": "If you leaves trash in the park, it harms wildlife.",
+      "targetSentence": "If you leave trash in the park, it harms wildlife.",
+      "options": [
+        "If you leave trash in the park, it harms wildlife.",
+        "If you leaving trash in the park, it harms wildlife.",
+        "If you leave trash in the park, it harm wildlife.",
+        "If you left trash in the park, it harming wildlife."
+      ],
+      "correctOption": "If you leave trash in the park, it harms wildlife.",
+      "explanation": "\"You\" takes base verb \"leave\", while singular \"it\" takes \"harms\"."
+    },
+    {
+      "id": "s146-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "When dogs hear the leash, they run to the door.",
+      "hint": "Notice \"when\" works just like \"if\" for regular habits.",
+      "explanation": "Zero conditional also uses \"when\" for predictable everyday reactions."
+    },
+    {
+      "id": "s146-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this eco-friendly tip aloud with clear rhythm.",
+      "targetSentence": "If you bring a cloth bag, you save plastic and help nature.",
+      "phoneticTip": "Pause lightly after \"bag\" and stress \"save\" and \"nature\".",
+      "explanation": "A brief pause at the comma makes conditional sentences easy to follow."
+    },
+    {
+      "id": "s146-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Jika kamu memberi makan burung liar, mereka datang setiap pagi.",
+      "prompt": "Translate into English: \"Jika kamu memberi makan burung liar, mereka datang setiap pagi.\"",
+      "targetSentence": "If you feed wild birds, they come every morning.",
+      "options": [
+        "When you feed wild birds, they are sleeping.",
+        "If you feed wild birds, they come every morning.",
+        "If you feeding wild birds, it comes every morning.",
+        "If you fed wild birds, they came yesterday."
+      ],
+      "correctOption": "If you feed wild birds, they come every morning.",
+      "explanation": "Both clauses use present simple (\"feed\" and \"come\") for a recurring truth."
+    },
+    {
+      "id": "s146-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Cats sleep in the shade because the sun feels too hot.\"",
+      "targetSentence": "Kucing tidur di tempat teduh karena matahari terasa terlalu panas.",
+      "options": [
+        "Kucing tidur di tempat teduh karena matahari terasa terlalu panas.",
+        "Kucing bermain di bawah matahari karena udara terasa dingin.",
+        "Kucing berlari di taman karena hujan turun sangat deras.",
+        "Anjing tidur di rumah karena jalanan sangat berisik."
+      ],
+      "correctOption": "Kucing tidur di tempat teduh karena matahari terasa terlalu panas.",
+      "explanation": "\"In the shade\" = di tempat teduh, dan \"because\" = karena."
+    },
+    {
+      "id": "s146-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each pet and nature word with its Indonesian meaning.",
+      "targetSentence": "Matched four pet and nature words.",
+      "pairs": [
+        {
+          "left": "recycle",
+          "right": "mendaur ulang"
+        },
+        {
+          "left": "leash",
+          "right": "tali anjing"
+        },
+        {
+          "left": "soil",
+          "right": "tanah"
+        },
+        {
+          "left": "shade",
+          "right": "tempat teduh"
+        }
+      ],
+      "explanation": "Everyday vocabulary for pets, gardening, and nature care."
+    },
+    {
+      "id": "s146-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this park conversation about gardening into natural order.",
+      "targetSentence": "Tia: Why do your balcony herbs look so fresh? Rafi: If you check the soil each morning, they never dry out. Tia: Good tip, I will try it with my basil!",
+      "dialogueLines": [
+        {
+          "speaker": "Tia",
+          "text": "Good tip, I will try it with my basil!"
+        },
+        {
+          "speaker": "Rafi",
+          "text": "If you check the soil each morning, they never dry out."
+        },
+        {
+          "speaker": "Tia",
+          "text": "Why do your balcony herbs look so fresh?"
+        }
+      ],
+      "correctOrder": [
+        "Tia: Why do your balcony herbs look so fresh?",
+        "Rafi: If you check the soil each morning, they never dry out.",
+        "Tia: Good tip, I will try it with my basil!"
+      ],
+      "explanation": "Question about the herbs -> zero conditional care tip -> appreciative reply."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s146-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 145,
+      "prompt": "[Review from Stage 145] Complete the suggestion: \"How about ___ the early showtime?\"",
+      "targetSentence": "How about booking the early showtime?",
+      "options": [
+        "book",
+        "to book",
+        "booking",
+        "booked"
+      ],
+      "correctOption": "booking",
+      "explanation": "Use verb-ing after \"How about\"."
+    },
+    {
+      "id": "s146-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 60,
+      "prompt": "[Review from Stage 60] Choose the right connector: \"We stayed indoors ___ it rained heavily.\"",
+      "targetSentence": "We stayed indoors because it rained heavily.",
+      "options": [
+        "or",
+        "so",
+        "but",
+        "because"
+      ],
+      "correctOption": "because",
+      "explanation": "\"Because\" introduces the reason for staying indoors."
+    }
+  ],
+  "contentStatus": "authored"
+}

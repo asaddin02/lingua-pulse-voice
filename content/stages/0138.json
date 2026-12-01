@@ -1,0 +1,266 @@
+{
+  "stageId": 138,
+  "stageNumber": 138,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Linking Words in Everyday Speech",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Consonant-to-vowel linking (pick it up)",
+  "vocabTheme": "Phrasal verbs & casual speech",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Consonant-to-vowel linking (pick it up)",
+    "grammarSummary": "When a word ends in a consonant sound and the next word starts with a vowel sound, connect them smoothly without a choppy stop: \"pick it up\" sounds like \"pi-ki-tup\".",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Pick it up -> pi-ki-tup (link /k/ to /ɪ/ and /t/ to /ʌ/).",
+      "Turn it off -> tur-ni-toff (smooth consonant-to-vowel flow).",
+      "Check it out -> che-ki-tout (one connected rhythm group)."
+    ],
+    "indonesianNote": "Penutur asli bahasa Inggris jarang memutus bunyi di antara kata kerja dan kata ganti pendek. Sambungkan konsonan akhir ke vokal awal kata berikutnya, misalnya \"pick it up\" terdengar menyatu menjadi \"pi-ki-tup\".",
+    "vocab": [
+      {
+        "word": "linking",
+        "pos": "noun",
+        "ipa": "/ˈlɪŋkɪŋ/",
+        "meaningEn": "Connecting the final sound of one word to the next smoothly",
+        "glossId": "penyambungan bunyi",
+        "example": "Smooth linking makes everyday phrasal verbs sound much more natural."
+      },
+      {
+        "word": "pick up",
+        "pos": "phrasal verb",
+        "ipa": "/pɪk ʌp/",
+        "meaningEn": "To lift something or collect a person or parcel",
+        "glossId": "mengambil",
+        "example": "Could you pick it up from the front desk before six?"
+      },
+      {
+        "word": "turn off",
+        "pos": "phrasal verb",
+        "ipa": "/tɜːrn ɔːf/",
+        "meaningEn": "To switch off a light, fan, or electronic device",
+        "glossId": "mematikan alat",
+        "example": "Please turn it off when you leave the conference room."
+      },
+      {
+        "word": "put on",
+        "pos": "phrasal verb",
+        "ipa": "/pʊt ɑːn/",
+        "meaningEn": "To place clothing, shoes, or glasses onto your body",
+        "glossId": "mengenakan",
+        "example": "Put on a light jacket because the evening breeze feels cool."
+      },
+      {
+        "word": "check out",
+        "pos": "phrasal verb",
+        "ipa": "/tʃɛk aʊt/",
+        "meaningEn": "To look at something interesting or leave a hotel",
+        "glossId": "melihat-lihat",
+        "example": "You should check out the bakery right across from the station."
+      },
+      {
+        "word": "rhythm",
+        "pos": "noun",
+        "ipa": "/ˈrɪðəm/",
+        "meaningEn": "The natural pattern of stressed and unstressed beats in speech",
+        "glossId": "irama bicara",
+        "example": "Practicing short linked phrases improves your spoken rhythm quickly."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s138-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this linked phrasal verb smoothly as one rhythm unit.",
+      "targetSentence": "Please pick it up and pack it back inside the bag! ↘",
+      "phoneticTip": "Link \"pick-it-up\" (/pɪkɪtʌp/) and \"pack-it\" (/pækɪt/) without choppy pauses.",
+      "explanation": "Consonant-to-vowel linking keeps short pronouns flowing naturally."
+    },
+    {
+      "id": "s138-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice linking consonant + vowel in \"turn it off\".",
+      "targetSentence": "Remember to turn off the light before you leave the room.",
+      "phoneticTip": "Connect \"turn-off\" smoothly and stretch long /iː/ in \"leave\".",
+      "explanation": "Linking \"turn\" into \"off\" avoids an unnatural break between words."
+    },
+    {
+      "id": "s138-ex03",
+      "type": "speak_phrase",
+      "prompt": "Shadow this casual suggestion with smooth linking.",
+      "targetSentence": "Let's check it out right after we finish our cup of tea.",
+      "phoneticTip": "Blend \"check-it-out\" and \"cup-of\" into steady rhythm beats.",
+      "explanation": "Unstressed words like \"it\" and \"of\" link tightly to neighboring consonants."
+    },
+    {
+      "id": "s138-ex04",
+      "type": "speak_phrase",
+      "prompt": "Practice linking \"put on\" and \"sit in\" smoothly.",
+      "targetSentence": "Put on your coat and sit in the front seat right now.",
+      "phoneticTip": "Link \"put-on\" and \"sit-in\"; contrast short /ɪ/ in \"sit\" with long /iː/ in \"seat\".",
+      "explanation": "Smooth linking works alongside clear vowel length contrasts."
+    },
+    {
+      "id": "s138-ex05",
+      "type": "speak_phrase",
+      "prompt": "Read this everyday workplace phrase with connected rhythm.",
+      "targetSentence": "They worked it out and sent it back on the same day.",
+      "phoneticTip": "Say \"worked\" as one syllable /wɜːrkt/ and link /t/ directly into \"it\".",
+      "explanation": "Linking past -ed /t/ into \"it\" keeps your speech crisp and natural."
+    },
+    {
+      "id": "s138-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice linking \"think about it\" as a single flowing phrase.",
+      "targetSentence": "Think about it tonight and share your honest answer tomorrow.",
+      "phoneticTip": "Flow \"thin-ka-bou-tit\" smoothly while keeping /θ/ soft at the start.",
+      "explanation": "Connected speech makes common phrases much easier to say at natural speed."
+    },
+    {
+      "id": "s138-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "right",
+        "light"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Curl your tongue back without touching the ridge for /r/ in \"right\".",
+      "explanation": "\"Right\" starts with bunched /r/, whereas \"light\" starts with tongue-tip /l/."
+    },
+    {
+      "id": "s138-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/ʌ/ vs /ɑː/).",
+      "targetSentence": "cup",
+      "options": [
+        "cop",
+        "cup"
+      ],
+      "correctOption": "cup",
+      "minimalPair": {
+        "targetWord": "cup",
+        "contrastWord": "cop",
+        "targetIpa": "/kʌp/",
+        "contrastIpa": "/kɑːp/",
+        "phonemeContrast": "/ʌ/ vs /ɑː/"
+      },
+      "phoneticTip": "Keep your mouth relaxed for central /ʌ/ in \"cup\" versus open /ɑː/ in \"cop\".",
+      "explanation": "\"Cup\" uses central /ʌ/, contrasting with open /ɑː/ in \"cop\"."
+    },
+    {
+      "id": "s138-ex09",
+      "type": "listen_type",
+      "prompt": "Listen to the linked phrase and type the exact words.",
+      "targetSentence": "Can you pick up a full bottle of water on your way back?",
+      "hint": "Listen for \"pick up\" linked together and \"way back\".",
+      "explanation": "Recognizing linked phrasal verbs improves real-world listening comprehension."
+    },
+    {
+      "id": "s138-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the linked reminder.",
+      "targetSentence": "Please save it in a safe folder before you shut it down.",
+      "hint": "Listen for \"save it in\" and \"shut it down\".",
+      "explanation": "Pronouns like \"it\" often blend directly into the verb before them."
+    },
+    {
+      "id": "s138-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick conversation about picking up a package.",
+      "targetSentence": "Hana: Did our parcel arrive at the front desk yet? Arif: Yes, I will go pick it up right after this call. Hana: Thanks, just leave it on the kitchen counter!",
+      "dialogueLines": [
+        {
+          "speaker": "Arif",
+          "text": "Yes, I will go pick it up right after this call."
+        },
+        {
+          "speaker": "Hana",
+          "text": "Thanks, just leave it on the kitchen counter!"
+        },
+        {
+          "speaker": "Hana",
+          "text": "Did our parcel arrive at the front desk yet?"
+        }
+      ],
+      "correctOrder": [
+        "Hana: Did our parcel arrive at the front desk yet?",
+        "Arif: Yes, I will go pick it up right after this call.",
+        "Hana: Thanks, just leave it on the kitchen counter!"
+      ],
+      "explanation": "Ask about arrival -> offer to pick it up -> thank and give drop-off spot."
+    },
+    {
+      "id": "s138-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this brief evening exchange before leaving the office.",
+      "targetSentence": "Maya: Is the projector still running in room three? Sam: Good catch, let me go turn it off right now. Maya: Great, I will wait for you by the elevator.",
+      "dialogueLines": [
+        {
+          "speaker": "Maya",
+          "text": "Great, I will wait for you by the elevator."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Is the projector still running in room three?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Good catch, let me go turn it off right now."
+        }
+      ],
+      "correctOrder": [
+        "Maya: Is the projector still running in room three?",
+        "Sam: Good catch, let me go turn it off right now.",
+        "Maya: Great, I will wait for you by the elevator."
+      ],
+      "explanation": "Notice open device -> offer to turn it off -> coordinate exit."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s138-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 137,
+      "prompt": "[Review from Stage 137] Complete the spontaneous offer: \"Your bag looks heavy—I ___ carry it for you.\"",
+      "targetSentence": "Your bag looks heavy—I will carry it for you.",
+      "options": [
+        "going to",
+        "was",
+        "am going",
+        "will"
+      ],
+      "correctOption": "will",
+      "explanation": "Reviews \"will\" for spontaneous offers made on the spot."
+    },
+    {
+      "id": "s138-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 136,
+      "prompt": "[Review from Stage 136] Complete the preference: \"I prefer a shorter trim ___ it dries quickly.\"",
+      "targetSentence": "I prefer a shorter trim because it dries quickly.",
+      "options": [
+        "because",
+        "but",
+        "or",
+        "them"
+      ],
+      "correctOption": "because",
+      "explanation": "Reviews giving a reason with \"because\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,310 @@
+{
+  "stageId": 16,
+  "stageNumber": 16,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Everyday Desk & Bag Items",
+  "focusTag": "articles_a_an",
+  "grammarFocus": "Indefinite articles (a vs. an)",
+  "vocabTheme": "Keys, wallet, umbrella, charger, pen",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Indefinite articles (a vs. an)",
+    "grammarSummary": "Use \"a\" before singular nouns that begin with a consonant sound, and \"an\" before singular nouns that begin with a vowel sound (a, e, i, o, u).",
+    "grammarFormula": "a + consonant sound | an + vowel sound (a, e, i, o, u)",
+    "grammarExamples": [
+      "I keep a blue pen and an umbrella inside my backpack.",
+      "She carries a leather wallet and an extra phone charger.",
+      "There is an eraser right beside a notebook on my desk."
+    ],
+    "indonesianNote": "Bahasa Indonesia tidak membedakan kata sandang \"sebuah\" berdasarkan bunyi awal kata, tetapi dalam bahasa Inggris kamu wajib memakai \"an\" sebelum bunyi vokal (an umbrella, an ID card) dan \"a\" sebelum bunyi konsonan (a wallet, a key).",
+    "vocab": [
+      {
+        "word": "wallet",
+        "pos": "noun",
+        "ipa": "/ˈwɑːlɪt/",
+        "meaningEn": "A small folding case for holding cash and cards",
+        "glossId": "dompet",
+        "example": "He put a brown wallet into his front pocket."
+      },
+      {
+        "word": "umbrella",
+        "pos": "noun",
+        "ipa": "/ʌmˈbrɛlə/",
+        "meaningEn": "A folding cover that protects you from rain",
+        "glossId": "payung",
+        "example": "Take an umbrella because the sky looks dark."
+      },
+      {
+        "word": "charger",
+        "pos": "noun",
+        "ipa": "/ˈtʃɑːrdʒər/",
+        "meaningEn": "A cord and plug that powers a phone battery",
+        "glossId": "pengisi daya",
+        "example": "Do you have an extra charger for my phone?"
+      },
+      {
+        "word": "notebook",
+        "pos": "noun",
+        "ipa": "/ˈnoʊtbʊk/",
+        "meaningEn": "A small book with blank or lined pages for writing",
+        "glossId": "buku catatan",
+        "example": "I always carry a notebook to my morning class."
+      },
+      {
+        "word": "eraser",
+        "pos": "noun",
+        "ipa": "/ɪˈreɪsər/",
+        "meaningEn": "A rubber piece used to remove pencil marks",
+        "glossId": "penghapus",
+        "example": "May I borrow an eraser for a second?"
+      },
+      {
+        "word": "keychain",
+        "pos": "noun",
+        "ipa": "/ˈkiːtʃeɪn/",
+        "meaningEn": "A metal ring that holds several keys together",
+        "glossId": "gantungan kunci",
+        "example": "My house key hangs on a silver keychain."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s16-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say what is inside your bag.",
+      "targetSentence": "I have an umbrella in my bag.",
+      "wordTiles": [
+        "i",
+        "have",
+        "an",
+        "umbrella",
+        "in",
+        "my",
+        "bag",
+        "a",
+        "on"
+      ],
+      "hint": "\"Umbrella\" starts with a vowel sound, so use \"an\".",
+      "explanation": "Use \"an\" before vowel sounds like the /ʌ/ in \"umbrella\"."
+    },
+    {
+      "id": "s16-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about finding an item on the table.",
+      "targetSentence": "There is a wallet near your laptop.",
+      "wordTiles": [
+        "there",
+        "is",
+        "a",
+        "wallet",
+        "near",
+        "your",
+        "laptop",
+        "an",
+        "are"
+      ],
+      "hint": "\"Wallet\" starts with a consonant /w/ sound.",
+      "explanation": "Pair singular \"wallet\" with \"a\", not \"an\"."
+    },
+    {
+      "id": "s16-ex03",
+      "type": "word_bank",
+      "prompt": "Put the polite borrowing request in order.",
+      "targetSentence": "Can I borrow an eraser and a pen?",
+      "wordTiles": [
+        "can",
+        "i",
+        "borrow",
+        "an",
+        "eraser",
+        "and",
+        "a",
+        "pen",
+        "the",
+        "is"
+      ],
+      "hint": "Use \"an\" before \"eraser\" and \"a\" before \"pen\".",
+      "explanation": "\"Eraser\" begins with a vowel sound (/ɪ/), while \"pen\" begins with /p/."
+    },
+    {
+      "id": "s16-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"She packed ___ extra charger for the trip.\"",
+      "targetSentence": "She packed an extra charger for the trip.",
+      "options": [
+        "an",
+        "two",
+        "some",
+        "a"
+      ],
+      "correctOption": "an",
+      "explanation": "The word right after the article is \"extra\", which starts with a vowel sound /ɛ/."
+    },
+    {
+      "id": "s16-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Please leave ___ note on my desk.\"",
+      "targetSentence": "Please leave a note on my desk.",
+      "options": [
+        "an",
+        "these",
+        "a",
+        "many"
+      ],
+      "correctOption": "a",
+      "explanation": "\"Note\" starts with the consonant sound /n/, so use \"a\"."
+    },
+    {
+      "id": "s16-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the article mistake.",
+      "flawedSentence": "He found a old keychain under the chair.",
+      "targetSentence": "He found an old keychain under the chair.",
+      "options": [
+        "He found an silver keychain under the chair.",
+        "He found an old keychain under the chair.",
+        "He found a old keychain under the chair.",
+        "He found a orange keychain under the chair."
+      ],
+      "correctOption": "He found an old keychain under the chair.",
+      "explanation": "Because \"old\" starts with a vowel sound /oʊ/, change \"a\" to \"an\"."
+    },
+    {
+      "id": "s16-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence about desk supplies.",
+      "targetSentence": "Put a notebook and an ID card inside.",
+      "hint": "Listen for \"a notebook\" and \"an ID card\".",
+      "explanation": "\"ID\" starts with the vowel sound /aɪ/, so it takes \"an\"."
+    },
+    {
+      "id": "s16-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this everyday check aloud with smooth linking.",
+      "targetSentence": "I need an umbrella and a dry jacket.",
+      "phoneticTip": "Link \"an_umbrella\" smoothly as one breath unit.",
+      "explanation": "Native speakers connect the /n/ of \"an\" directly into the vowel of \"umbrella\"."
+    },
+    {
+      "id": "s16-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Ada sebuah pulpen hitam di atas meja kerjamu.",
+      "prompt": "Translate into English: \"Ada sebuah pulpen hitam di atas meja kerjamu.\"",
+      "targetSentence": "There is a black pen on your desk.",
+      "options": [
+        "It have a black pen in your bag.",
+        "There are a black pen under your desk.",
+        "There is an black pen on your desk.",
+        "There is a black pen on your desk."
+      ],
+      "correctOption": "There is a black pen on your desk.",
+      "explanation": "\"Sebuah pulpen hitam\" translates to \"a black pen\" because \"black\" starts with /b/."
+    },
+    {
+      "id": "s16-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Do you carry an umbrella every day?\"",
+      "targetSentence": "Apakah kamu membawa payung setiap hari?",
+      "options": [
+        "Apakah kamu membawa payung setiap hari?",
+        "Apakah kamu membeli dompet baru kemarin?",
+        "Di mana kamu menaruh pengisi daya itu?",
+        "Saya tidak punya payung di rumah."
+      ],
+      "correctOption": "Apakah kamu membawa payung setiap hari?",
+      "explanation": "\"Carry an umbrella every day\" secara alami berarti \"membawa payung setiap hari\"."
+    },
+    {
+      "id": "s16-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each desk or bag item with its Indonesian meaning.",
+      "targetSentence": "Matched four everyday desk and bag items.",
+      "pairs": [
+        {
+          "left": "wallet",
+          "right": "dompet"
+        },
+        {
+          "left": "umbrella",
+          "right": "payung"
+        },
+        {
+          "left": "charger",
+          "right": "pengisi daya"
+        },
+        {
+          "left": "eraser",
+          "right": "penghapus"
+        }
+      ],
+      "explanation": "Essential A1 vocabulary for items in your bag or on your desk."
+    },
+    {
+      "id": "s16-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this office desk check into natural order.",
+      "targetSentence": "Rina: Do you have a phone charger? Yoga: Yes, I keep an extra charger here. Rina: Thanks, my battery is almost dead!",
+      "dialogueLines": [
+        {
+          "speaker": "Yoga",
+          "text": "Yes, I keep an extra charger here."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Thanks, my battery is almost dead!"
+        },
+        {
+          "speaker": "Rina",
+          "text": "Do you have a phone charger?"
+        }
+      ],
+      "correctOrder": [
+        "Rina: Do you have a phone charger?",
+        "Yoga: Yes, I keep an extra charger here.",
+        "Rina: Thanks, my battery is almost dead!"
+      ],
+      "explanation": "Start with the question, answer with \"Yes\", and close with thanks."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s16-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 11,
+      "prompt": "[Review from Stage 11] Choose the right possessive: \"Sari loves ___ older sister very much.\"",
+      "targetSentence": "Sari loves her older sister very much.",
+      "options": [
+        "their",
+        "my",
+        "her",
+        "his"
+      ],
+      "correctOption": "her",
+      "explanation": "Use \"her\" for a female owner (Sari)."
+    },
+    {
+      "id": "s16-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 14,
+      "prompt": "[Review from Stage 14] Pick the sentence with correct adjective order.",
+      "flawedSentence": "Budi is a friend very kind.",
+      "targetSentence": "Budi is a very kind friend.",
+      "options": [
+        "Budi is a friend very kind.",
+        "Budi is a very kind friend.",
+        "Budi a kind friend is.",
+        "Budi is very friend kind."
+      ],
+      "correctOption": "Budi is a very kind friend.",
+      "explanation": "Adjectives come before the noun in English (\"very kind friend\")."
+    }
+  ],
+  "contentStatus": "authored"
+}

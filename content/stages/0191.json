@@ -1,0 +1,318 @@
+{
+  "stageId": 191,
+  "stageNumber": 191,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Quantifiers for Trends & Data",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Plenty of, several, hardly any, none of",
+  "vocabTheme": "Surveys, habits, screen time",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Plenty of, several, hardly any, none of",
+    "grammarSummary": "Use quantifiers like plenty of (both countable and uncountable), several (countable plural), hardly any (almost zero), and none of (zero of a specific group) to describe survey trends and daily habits accurately.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If we surveyed commuters, plenty of respondents would mention screen time.",
+      "Hardly any students used to read print newspapers every morning.",
+      "Could you tell me why none of the participants completed the final habit log?"
+    ],
+    "indonesianNote": "Gunakan \"plenty of\" untuk jumlah banyak (bisa untuk benda dapat dihitung maupun tak terhitung), \"several\" khusus untuk beberapa benda jamak, \"hardly any\" untuk hampir tidak ada, dan \"none of + the/our...\" untuk nol dari kelompok tertentu.",
+    "vocab": [
+      {
+        "word": "respondent",
+        "pos": "noun",
+        "ipa": "/rɪˈspɑːndənt/",
+        "meaningEn": "A person who answers questions in a survey",
+        "glossId": "responden survei",
+        "example": "Several respondents said they check news apps before breakfast."
+      },
+      {
+        "word": "screen time",
+        "pos": "noun",
+        "ipa": "/skriːn taɪm/",
+        "meaningEn": "Total hours spent looking at phones or computers",
+        "glossId": "waktu layar",
+        "example": "Plenty of teenagers want to cut their evening screen time."
+      },
+      {
+        "word": "survey",
+        "pos": "noun",
+        "ipa": "/ˈsɜːrveɪ/",
+        "meaningEn": "A set of questions used to collect public opinions",
+        "glossId": "survei",
+        "example": "Our campus survey gathered answers from three hundred students."
+      },
+      {
+        "word": "trend",
+        "pos": "noun",
+        "ipa": "/trɛnd/",
+        "meaningEn": "A general direction in which habits or numbers change",
+        "glossId": "tren",
+        "example": "A clear trend shows more families cooking on weeknights."
+      },
+      {
+        "word": "habit",
+        "pos": "noun",
+        "ipa": "/ˈhæbɪt/",
+        "meaningEn": "Something you do regularly without thinking much",
+        "glossId": "kebiasaan",
+        "example": "Hardly any coworkers kept their old coffee habit after moving."
+      },
+      {
+        "word": "majority",
+        "pos": "noun",
+        "ipa": "/məˈdʒɔːrəti/",
+        "meaningEn": "More than half of a group or total number",
+        "glossId": "mayoritas",
+        "example": "The majority of readers prefer short weekly summaries."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s191-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to describe a clear survey trend.",
+      "targetSentence": "If we checked today, plenty of people would track screen time.",
+      "wordTiles": [
+        "if",
+        "we",
+        "checked",
+        "today",
+        "plenty",
+        "of",
+        "people",
+        "would",
+        "track",
+        "screen",
+        "time",
+        "several",
+        "none"
+      ],
+      "hint": "\"Plenty of\" works naturally before plural nouns like \"people\".",
+      "explanation": "Use \"plenty of\" to indicate a large, noticeable amount in trend reports."
+    },
+    {
+      "id": "s191-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence using \"hardly any\" to show a tiny share.",
+      "targetSentence": "Hardly any respondents would share their private phone logs.",
+      "wordTiles": [
+        "hardly",
+        "any",
+        "respondents",
+        "would",
+        "share",
+        "their",
+        "private",
+        "phone",
+        "logs",
+        "plenty",
+        "many"
+      ],
+      "hint": "Start with \"Hardly any\" before the plural noun.",
+      "explanation": "\"Hardly any\" means almost none and pairs with affirmative verbs."
+    },
+    {
+      "id": "s191-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to report zero matches in a group.",
+      "targetSentence": "Could you tell me why none of the charts loaded?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "why",
+        "none",
+        "of",
+        "the",
+        "charts",
+        "loaded",
+        "hardly",
+        "several"
+      ],
+      "hint": "Follow \"none of\" with \"the + plural noun\".",
+      "explanation": "\"None of the charts\" refers to zero items out of a specific set."
+    },
+    {
+      "id": "s191-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the trend observation: \"___ respondents said they used to sleep before ten.\"",
+      "targetSentence": "Several respondents said they used to sleep before ten.",
+      "options": [
+        "Little",
+        "None",
+        "Much",
+        "Several"
+      ],
+      "correctOption": "Several",
+      "explanation": "\"Several\" goes directly before countable plural nouns like \"respondents\"."
+    },
+    {
+      "id": "s191-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the question: \"Do you know where ___ the survey results are stored?\"",
+      "targetSentence": "Do you know where all of the survey results are stored?",
+      "options": [
+        "all of",
+        "plenty",
+        "hardly of",
+        "several of"
+      ],
+      "correctOption": "all of",
+      "explanation": "\"All of the survey results\" takes \"of\" before \"the\"; \"plenty\" would require \"plenty of\"."
+    },
+    {
+      "id": "s191-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the quantifier error.",
+      "flawedSentence": "If you ask students, plenty people spend four hours online.",
+      "targetSentence": "If you ask students, plenty of people spend four hours online.",
+      "options": [
+        "If you ask students, plenty of people spend four hours online.",
+        "If you ask students, several of people spend four hours online.",
+        "If you ask students, none people spend four hours online.",
+        "If you ask students, plenty much people spend four hours online."
+      ],
+      "correctOption": "If you ask students, plenty of people spend four hours online.",
+      "explanation": "Always include \"of\" after \"plenty\" when placing it directly before a noun."
+    },
+    {
+      "id": "s191-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact data summary.",
+      "targetSentence": "If the survey expanded, we would see plenty of new habits.",
+      "hint": "Listen for \"plenty of new habits\".",
+      "explanation": "Combines a conditional hypothesis with \"plenty of\" for trend discussion."
+    },
+    {
+      "id": "s191-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this survey finding aloud with clear emphasis on the quantifiers.",
+      "targetSentence": "Several teams cut screen time, while hardly any managers changed their schedule.",
+      "phoneticTip": "Stress \"Several\" and \"hardly any\" to highlight the contrast.",
+      "explanation": "Clear stress on contrasting quantifiers makes spoken data presentations easier to follow."
+    },
+    {
+      "id": "s191-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Hampir tidak ada responden yang ingin membatasi waktu layar di akhir pekan.",
+      "prompt": "Translate into English: \"Hampir tidak ada responden yang ingin membatasi waktu layar di akhir pekan.\"",
+      "targetSentence": "Hardly any respondents would limit screen time on weekends.",
+      "options": [
+        "Several respondents would double screen time on weekends.",
+        "Every respondent would track screen time on weekdays.",
+        "Plenty of respondents would limit screen time on weekends.",
+        "Hardly any respondents would limit screen time on weekends."
+      ],
+      "correctOption": "Hardly any respondents would limit screen time on weekends.",
+      "explanation": "\"Hampir tidak ada\" berpadanan tepat dengan \"hardly any\"."
+    },
+    {
+      "id": "s191-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"None of our survey participants skipped the morning coffee question.\"",
+      "targetSentence": "Tidak satu pun peserta survei kami melewatkan pertanyaan kopi pagi.",
+      "options": [
+        "Sebagian besar peserta survei kami menjawab pertanyaan tidur malam.",
+        "Tidak satu pun peserta survei kami melewatkan pertanyaan kopi pagi.",
+        "Beberapa peserta survei kami mengirim formulir lewat pos.",
+        "Banyak peserta survei kami menyukai kebiasaan olahraga sore."
+      ],
+      "correctOption": "Tidak satu pun peserta survei kami melewatkan pertanyaan kopi pagi.",
+      "explanation": "\"None of our survey participants\" berarti \"tidak satu pun peserta survei kami\"."
+    },
+    {
+      "id": "s191-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each survey and data word with its Indonesian meaning.",
+      "targetSentence": "Matched four survey and trend terms.",
+      "pairs": [
+        {
+          "left": "respondent",
+          "right": "responden survei"
+        },
+        {
+          "left": "screen time",
+          "right": "waktu layar"
+        },
+        {
+          "left": "habit",
+          "right": "kebiasaan"
+        },
+        {
+          "left": "majority",
+          "right": "mayoritas"
+        }
+      ],
+      "explanation": "Core B1 vocabulary for summarizing surveys and behavioral trends."
+    },
+    {
+      "id": "s191-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this data review conversation into logical order.",
+      "targetSentence": "Siti: Could you tell me what stood out in the screen time survey? Omar: Plenty of readers silence notifications at night, yet hardly any delete social apps. Siti: That makes sense—none of my friends have deleted theirs either.",
+      "dialogueLines": [
+        {
+          "speaker": "Siti",
+          "text": "That makes sense—none of my friends have deleted theirs either."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Plenty of readers silence notifications at night, yet hardly any delete social apps."
+        },
+        {
+          "speaker": "Siti",
+          "text": "Could you tell me what stood out in the screen time survey?"
+        }
+      ],
+      "correctOrder": [
+        "Siti: Could you tell me what stood out in the screen time survey?",
+        "Omar: Plenty of readers silence notifications at night, yet hardly any delete social apps.",
+        "Siti: That makes sense—none of my friends have deleted theirs either."
+      ],
+      "explanation": "Ask for highlights -> contrast two quantifiers -> relate with \"none of\"."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s191-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 161,
+      "prompt": "[Review from Stage 161] Complete: \"There is very ___ coffee left in the thermos.\"",
+      "targetSentence": "There is very little coffee left in the thermos.",
+      "options": [
+        "many",
+        "several",
+        "little",
+        "few"
+      ],
+      "correctOption": "little",
+      "explanation": "Reviews uncountable noun quantifiers from Stage 161."
+    },
+    {
+      "id": "s191-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 190,
+      "prompt": "[Review from Stage 190] Choose the sentence with a valid non-defining relative clause.",
+      "flawedSentence": "Our annual report, that took six weeks, is now live.",
+      "targetSentence": "Our annual report, which took six weeks, is now live.",
+      "options": [
+        "Our annual report, what took six weeks, is now live.",
+        "Our annual report, where took six weeks, is now live.",
+        "Our annual report, who took six weeks, is now live.",
+        "Our annual report, which took six weeks, is now live."
+      ],
+      "correctOption": "Our annual report, which took six weeks, is now live.",
+      "explanation": "Reviews Stage 190 rule: never use \"that\" after a comma in non-defining clauses."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,311 @@
+{
+  "stageId": 151,
+  "stageNumber": 151,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Comparing Living in City vs. Suburbs",
+  "focusTag": "comparatives_superlatives",
+  "grammarFocus": "Comparatives, too & enough",
+  "vocabTheme": "Commute, noise, rent, parks",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Comparatives, too & enough",
+    "grammarSummary": "Compare city and suburban living using -er / more + adjective + than, \"too + adjective\" for excess, and \"adjective + enough\" or \"enough + noun\" for sufficiency.",
+    "grammarFormula": "adj-er / more + adj + than | the + adj-est / the most + adj",
+    "grammarExamples": [
+      "Suburban apartments are quieter and cheaper than downtown studios.",
+      "City rent is often too high, while suburban commutes feel longer than expected.",
+      "The suburb has enough green parks, and the air is much cleaner than downtown."
+    ],
+    "indonesianNote": "Perhatikan posisi \"enough\": letakkan \"enough\" SETELAH kata sifat (quiet enough), tetapi SEBELUM kata benda (enough parks). Untuk perbandingan, pakai \"-er than\" (kata pendek) atau \"more ... than\" (kata panjang).",
+    "vocab": [
+      {
+        "word": "commute",
+        "pos": "noun",
+        "ipa": "/kəˈmjuːt/",
+        "meaningEn": "The regular journey between home and work",
+        "glossId": "perjalanan kerja",
+        "example": "My daily commute by train takes forty minutes."
+      },
+      {
+        "word": "suburbs",
+        "pos": "noun",
+        "ipa": "/ˈsʌbɜːrbz/",
+        "meaningEn": "Quiet residential neighborhoods outside the city center",
+        "glossId": "pinggiran kota",
+        "example": "Many young families move to the suburbs for bigger yards."
+      },
+      {
+        "word": "rent",
+        "pos": "noun",
+        "ipa": "/rɛnt/",
+        "meaningEn": "Monthly payment made to live in a house or flat",
+        "glossId": "uang sewa",
+        "example": "Rent downtown is much higher than in outer districts."
+      },
+      {
+        "word": "noisy",
+        "pos": "adjective",
+        "ipa": "/ˈnɔɪzi/",
+        "meaningEn": "Full of loud traffic or crowd sounds",
+        "glossId": "bising",
+        "example": "That main road is too noisy to sleep with windows open."
+      },
+      {
+        "word": "spacious",
+        "pos": "adjective",
+        "ipa": "/ˈspeɪʃəs/",
+        "meaningEn": "Having plenty of open room inside",
+        "glossId": "luas",
+        "example": "Suburban houses are usually more spacious than city flats."
+      },
+      {
+        "word": "convenient",
+        "pos": "adjective",
+        "ipa": "/kənˈviːniənt/",
+        "meaningEn": "Easy to reach and useful for daily errands",
+        "glossId": "praktis",
+        "example": "Living near the metro makes grocery shopping very convenient."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s151-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to compare city and suburban rent.",
+      "targetSentence": "Downtown rent is much higher than suburban rent.",
+      "wordTiles": [
+        "downtown",
+        "rent",
+        "is",
+        "much",
+        "higher",
+        "than",
+        "suburban",
+        "rent",
+        "more",
+        "highest"
+      ],
+      "hint": "Use \"higher than\" for the short adjective \"high\".",
+      "explanation": "One-syllable adjectives add -er + \"than\" (never \"more higher\")."
+    },
+    {
+      "id": "s151-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence comparing space in houses and apartments.",
+      "targetSentence": "Suburban homes are more spacious than city studios.",
+      "wordTiles": [
+        "suburban",
+        "homes",
+        "are",
+        "more",
+        "spacious",
+        "than",
+        "city",
+        "studios",
+        "most",
+        "is"
+      ],
+      "hint": "Long adjectives take \"more + adjective + than\".",
+      "explanation": "Use \"more spacious than\" when comparing two types of homes."
+    },
+    {
+      "id": "s151-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to express a drawback using \"too\".",
+      "targetSentence": "The morning commute is too long for me.",
+      "wordTiles": [
+        "the",
+        "morning",
+        "commute",
+        "is",
+        "too",
+        "long",
+        "for",
+        "me",
+        "enough",
+        "longer"
+      ],
+      "hint": "Put \"too\" directly before the adjective \"long\".",
+      "explanation": "\"Too + adjective\" expresses that something exceeds what you want."
+    },
+    {
+      "id": "s151-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the comparison: \"Public buses are more convenient ___ driving downtown.\"",
+      "targetSentence": "Public buses are more convenient than driving downtown.",
+      "options": [
+        "than",
+        "then",
+        "that",
+        "from"
+      ],
+      "correctOption": "than",
+      "explanation": "Always pair comparatives with \"than\" (spelled with an \"a\")."
+    },
+    {
+      "id": "s151-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"This quiet neighborhood has ___ parks for children.\"",
+      "targetSentence": "This quiet neighborhood has enough parks for children.",
+      "options": [
+        "more",
+        "enough",
+        "too",
+        "very"
+      ],
+      "correctOption": "enough",
+      "explanation": "Place \"enough\" directly before a noun (\"enough parks\")."
+    },
+    {
+      "id": "s151-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the comparative error.",
+      "flawedSentence": "The suburbs are more quieter than the city center.",
+      "targetSentence": "The suburbs are quieter than the city center.",
+      "options": [
+        "The suburbs are quieter than the city center.",
+        "The suburbs are more quietest than the city center.",
+        "The suburbs are quiet than the city center.",
+        "The suburbs is quieter than the city center."
+      ],
+      "correctOption": "The suburbs are quieter than the city center.",
+      "explanation": "Avoid double comparatives like \"more quieter\"; use \"quieter than\"."
+    },
+    {
+      "id": "s151-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact comparison.",
+      "targetSentence": "City cafes stay open later than suburban shops.",
+      "hint": "Listen for \"later than\" and \"suburban shops\".",
+      "explanation": "Comparing schedules uses \"later than\" cleanly."
+    },
+    {
+      "id": "s151-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this balanced comparison aloud with clear stress.",
+      "targetSentence": "Our flat isn't as big as a house, yet it's closer than before.",
+      "phoneticTip": "Stress \"big\" and \"closer\" to highlight the trade-off.",
+      "explanation": "\"Not as + adj + as\" compares two unequal things smoothly."
+    },
+    {
+      "id": "s151-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Taman kota ini lebih bersih daripada jalan raya yang bising.",
+      "prompt": "Translate into English: \"Taman kota ini lebih bersih daripada jalan raya yang bising.\"",
+      "targetSentence": "This city park is cleaner than the noisy highway.",
+      "options": [
+        "This city park is too clean for the highway.",
+        "This noisy highway is cleaner than the city park.",
+        "This city park is the cleanest noisy highway.",
+        "This city park is cleaner than the noisy highway."
+      ],
+      "correctOption": "This city park is cleaner than the noisy highway.",
+      "explanation": "\"Lebih bersih daripada\" = cleaner than; \"bising\" = noisy."
+    },
+    {
+      "id": "s151-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Living downtown is convenient, but the traffic is too loud.\"",
+      "targetSentence": "Tinggal di pusat kota itu praktis, tetapi lalu lintasnya terlalu bising.",
+      "options": [
+        "Tinggal di pinggiran kota itu murah, tetapi tamannya terlalu kecil.",
+        "Tinggal di pusat kota itu sepi, sehingga sewanya sangat murah.",
+        "Tinggal di pusat kota itu praktis, tetapi lalu lintasnya terlalu bising.",
+        "Tinggal di apartemen itu luas, tetapi perjalanannya cukup singkat."
+      ],
+      "correctOption": "Tinggal di pusat kota itu praktis, tetapi lalu lintasnya terlalu bising.",
+      "explanation": "\"Convenient\" = praktis; \"too loud\" = terlalu bising."
+    },
+    {
+      "id": "s151-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each housing and city-life word with its Indonesian meaning.",
+      "targetSentence": "Matched four housing and city-life words.",
+      "pairs": [
+        {
+          "left": "commute",
+          "right": "perjalanan kerja"
+        },
+        {
+          "left": "suburbs",
+          "right": "pinggiran kota"
+        },
+        {
+          "left": "rent",
+          "right": "uang sewa"
+        },
+        {
+          "left": "spacious",
+          "right": "luas"
+        }
+      ],
+      "explanation": "Core vocabulary for discussing where to live."
+    },
+    {
+      "id": "s151-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this housing comparison chat into natural order.",
+      "targetSentence": "Omar: Are you happier living in the suburbs now? Hana: Yes, the rent is cheaper than my old downtown studio. Omar: That sounds great, especially with the park nearby!",
+      "dialogueLines": [
+        {
+          "speaker": "Omar",
+          "text": "That sounds great, especially with the park nearby!"
+        },
+        {
+          "speaker": "Hana",
+          "text": "Yes, the rent is cheaper than my old downtown studio."
+        },
+        {
+          "speaker": "Omar",
+          "text": "Are you happier living in the suburbs now?"
+        }
+      ],
+      "correctOrder": [
+        "Omar: Are you happier living in the suburbs now?",
+        "Hana: Yes, the rent is cheaper than my old downtown studio.",
+        "Omar: That sounds great, especially with the park nearby!"
+      ],
+      "explanation": "Ask about the move -> share the rent comparison -> positive reaction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s151-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 150,
+      "prompt": "[Review from Stage 150] Complete the request: \"Could you ___ the salad bowl, please?\"",
+      "targetSentence": "Could you pass the salad bowl, please?",
+      "options": [
+        "pass",
+        "to pass",
+        "passed",
+        "passing"
+      ],
+      "correctOption": "pass",
+      "explanation": "Use base verb \"pass\" after \"Could you\"."
+    },
+    {
+      "id": "s151-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 75,
+      "prompt": "[Review from Stage 75] Complete the superlative: \"This is the ___ park in our district.\"",
+      "targetSentence": "This is the biggest park in our district.",
+      "options": [
+        "more big",
+        "most big",
+        "bigger",
+        "biggest"
+      ],
+      "correctOption": "biggest",
+      "explanation": "Short adjective \"big\" doubles the g for superlative \"the biggest\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

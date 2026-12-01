@@ -1,0 +1,198 @@
+{
+  "stageId": 135,
+  "stageNumber": 135,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Post Office & Package Delivery",
+  "focusTag": "polite_requests",
+  "grammarFocus": "Polite requests & tracking details",
+  "vocabTheme": "Parcel, tracking number, fragile, customs",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Polite requests & tracking details",
+    "grammarSummary": "At a shipping counter, use \"Could I...\", \"Could you...\", and \"please\" to send parcels, ask for fragile stickers, and confirm tracking numbers.",
+    "grammarFormula": "Excuse me, can/could I (or could you) + base verb + please? / Thank you / Sorry",
+    "grammarExamples": [
+      "Excuse me, could I send this parcel to Singapore by express mail, please?",
+      "Could you add a fragile sticker to the box, please?",
+      "Thank you—can I get a receipt with the tracking number?"
+    ],
+    "indonesianNote": "Di kantor pos atau layanan kurir, gunakan \"Could I...\" (bolehkah saya...) dan \"Could you...\" (bisakah Anda...) ditambah \"please\" agar permintaan pengiriman paket terdengar sopan dan jelas.",
+    "vocab": [
+      {
+        "word": "parcel",
+        "pos": "noun",
+        "ipa": "/ˈpɑːrsəl/",
+        "meaningEn": "A wrapped box or package sent through the mail",
+        "glossId": "paket kiriman",
+        "example": "Could I weigh this small parcel before choosing the service?"
+      },
+      {
+        "word": "tracking number",
+        "pos": "noun",
+        "ipa": "/ˈtrækɪŋ ˈnʌmbər/",
+        "meaningEn": "A code used online to follow a package's delivery status",
+        "glossId": "nomor resi",
+        "example": "Please keep your receipt because it shows the tracking number."
+      },
+      {
+        "word": "fragile",
+        "pos": "adjective",
+        "ipa": "/ˈfrædʒəl/",
+        "meaningEn": "Easily broken or damaged if dropped or handled roughly",
+        "glossId": "mudah pecah",
+        "example": "There are ceramic mugs inside, so please mark the box fragile."
+      },
+      {
+        "word": "customs",
+        "pos": "noun",
+        "ipa": "/ˈkʌstəmz/",
+        "meaningEn": "The official office checking international packages entering a country",
+        "glossId": "bea cukai",
+        "example": "Every overseas package needs a short customs form with its value."
+      },
+      {
+        "word": "postage",
+        "pos": "noun",
+        "ipa": "/ˈpoʊstɪdʒ/",
+        "meaningEn": "The fee paid to mail a letter or package",
+        "glossId": "biaya kirim",
+        "example": "How much is the postage for standard airmail to Sydney?"
+      },
+      {
+        "word": "courier",
+        "pos": "noun",
+        "ipa": "/ˈkʊriər/",
+        "meaningEn": "A delivery service or person who transports packages quickly",
+        "glossId": "kurir",
+        "example": "The courier will pick up the signed box before four o'clock."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s135-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You step up to the post office counter holding a boxed birthday gift for your cousin in Kuala Lumpur.",
+      "npcLine": "Good afternoon! How can I help you today?",
+      "prompt": "Politely ask to send the parcel internationally and check shipping options.",
+      "targetSentence": "Excuse me, could I send this parcel to Malaysia, please?",
+      "options": [
+        "Excuse me, could I send this parcel to Malaysia, please?",
+        "Excuse me, could I sending this parcel to Malaysia, please?",
+        "Good afternoon, I'm here to pick up a parcel from Malaysia.",
+        "Take this parcel right now and ship it to Malaysia."
+      ],
+      "correctOption": "Excuse me, could I send this parcel to Malaysia, please?",
+      "explanation": "\"Excuse me, could I ... please?\" is polite, clear, and natural at service counters."
+    },
+    {
+      "id": "s135-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk places your box on the scale and asks what is inside for the customs form.",
+      "npcLine": "Sure thing! What is inside the box, and is anything breakable?",
+      "prompt": "Explain that there is a glass teapot inside and ask for a fragile label.",
+      "targetSentence": "It's a glass teapot—could you put a fragile sticker on it, please?",
+      "options": [
+        "It's just a birthday gift, so nothing inside needs special handling.",
+        "It's a glass teapot—could you putting a fragile sticker on it, please?",
+        "It's a glass teapot, so make sure you put a sticker on it now.",
+        "It's a glass teapot—could you put a fragile sticker on it, please?"
+      ],
+      "correctOption": "It's a glass teapot—could you put a fragile sticker on it, please?",
+      "explanation": "Use \"could you + base verb + please\" to request special handling."
+    },
+    {
+      "id": "s135-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk hands you a green customs slip and explains standard versus express shipping.",
+      "npcLine": "Express takes three days for twenty dollars, and standard takes a week for twelve.",
+      "prompt": "Choose express shipping and ask politely whether tracking is included.",
+      "targetSentence": "I'd like express, please—can I check if it includes a tracking number?",
+      "options": [
+        "I'd like express, please—can I checking if it includes a tracking number?",
+        "I'll take the standard option instead because I'm not in a hurry.",
+        "I'd like express, please—can I check if it includes a tracking number?",
+        "Give me express shipping, and tell me the tracking number right away."
+      ],
+      "correctOption": "I'd like express, please—can I check if it includes a tracking number?",
+      "explanation": "Combines a polite choice (\"I'd like..., please\") with a clear confirmation question."
+    },
+    {
+      "id": "s135-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "You finish filling out the customs form, but you are unsure where to write the declared value.",
+      "npcLine": "Have you finished filling out the customs slip?",
+      "prompt": "Apologize briefly and ask the clerk to show you where to write the value.",
+      "targetSentence": "Sorry, could you show me where to write the item value, please?",
+      "options": [
+        "Sorry, could you showed me where to write the item value, please?",
+        "Sorry, could you show me where to write the item value, please?",
+        "Yes, everything is filled out, so I'm ready to pay for shipping.",
+        "This form is confusing—just fill in the item value for me."
+      ],
+      "correctOption": "Sorry, could you show me where to write the item value, please?",
+      "explanation": "Using \"Sorry, could you show me...\" is a natural way to ask for quick form help."
+    },
+    {
+      "id": "s135-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The clerk scans your label and tells you the total postage is twenty dollars.",
+      "npcLine": "All set! Your total postage is twenty dollars. Would you like a printed receipt?",
+      "prompt": "Ask politely to pay by debit card and confirm you want the receipt.",
+      "targetSentence": "Yes, please—may I pay by debit card and get the receipt?",
+      "options": [
+        "Take my debit card now and hand me the printed receipt.",
+        "No thanks, I'll pay in cash and I don't need a receipt today.",
+        "Yes, please—may I paying by debit card and getting the receipt?",
+        "Yes, please—may I pay by debit card and get the receipt?"
+      ],
+      "correctOption": "Yes, please—may I pay by debit card and get the receipt?",
+      "explanation": "\"May I + base verb\" is polite and formal at a payment counter."
+    },
+    {
+      "id": "s135-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say this polite thank-you line aloud as you take your receipt.",
+      "targetSentence": "Thank you so much for your help—have a wonderful afternoon!",
+      "phoneticTip": "Keep /θ/ crisp in \"Thank\" and lift your tone warmly on \"wonderful\".",
+      "explanation": "A warm closing thank-you leaves a courteous impression at any service desk."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s135-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 131,
+      "prompt": "[Review from Stage 131] Complete the shipping rule: \"You ___ fill out a customs form for overseas parcels.\"",
+      "targetSentence": "You have to fill out a customs form for overseas parcels.",
+      "options": [
+        "have to",
+        "must to",
+        "has to",
+        "shouldn't"
+      ],
+      "correctOption": "have to",
+      "explanation": "Reviews \"have to + base verb\" for official requirements."
+    },
+    {
+      "id": "s135-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 134,
+      "prompt": "[Review from Stage 134] Complete the tag question: \"The post office queue moved fast today, ___?\"",
+      "targetSentence": "The post office queue moved fast today, didn't it?",
+      "options": [
+        "wasn't it",
+        "isn't it",
+        "doesn't it",
+        "didn't it"
+      ],
+      "correctOption": "didn't it",
+      "explanation": "Reviews past simple tag question \"didn't it?\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

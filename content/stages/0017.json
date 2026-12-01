@@ -1,0 +1,308 @@
+{
+  "stageId": 17,
+  "stageNumber": 17,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Around Your Bedroom & Living Room",
+  "focusTag": "demonstratives",
+  "grammarFocus": "Demonstratives (this, that, these, those)",
+  "vocabTheme": "Lamp, sofa, mirror, pillow, shelf",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Demonstratives (this, that, these, those)",
+    "grammarSummary": "Use \"this\" (singular) and \"these\" (plural) for objects close to you, and \"that\" (singular) and \"those\" (plural) for objects farther away.",
+    "grammarFormula": "This / That + is + singular noun | These / Those + are + plural noun",
+    "grammarExamples": [
+      "This lamp next to my bed gives warm light.",
+      "That mirror on the far wall looks very bright.",
+      "These pillows are soft, and those shelves hold my books."
+    ],
+    "indonesianNote": "Dalam bahasa Indonesia, \"ini\" dipakai untuk benda tunggal maupun jamak, begitu juga \"itu\". Dalam bahasa Inggris, kamu harus membedakan jumlahnya: \"this/that\" untuk satu benda dan \"these/those\" untuk lebih dari satu.",
+    "vocab": [
+      {
+        "word": "lamp",
+        "pos": "noun",
+        "ipa": "/læmp/",
+        "meaningEn": "A light that sits on a desk or floor",
+        "glossId": "lampu",
+        "example": "Turn on this lamp when you read at night."
+      },
+      {
+        "word": "sofa",
+        "pos": "noun",
+        "ipa": "/ˈsoʊfə/",
+        "meaningEn": "A long soft seat for two or more people",
+        "glossId": "sofa",
+        "example": "That gray sofa fits nicely in our living room."
+      },
+      {
+        "word": "mirror",
+        "pos": "noun",
+        "ipa": "/ˈmɪrər/",
+        "meaningEn": "A piece of glass that shows your reflection",
+        "glossId": "cermin",
+        "example": "That round mirror hangs above the dresser."
+      },
+      {
+        "word": "pillow",
+        "pos": "noun",
+        "ipa": "/ˈpɪloʊ/",
+        "meaningEn": "A soft cushion for resting your head in bed",
+        "glossId": "bantal",
+        "example": "These two pillows feel super soft."
+      },
+      {
+        "word": "shelf",
+        "pos": "noun",
+        "ipa": "/ʃɛlf/",
+        "meaningEn": "A flat board attached to a wall for holding things",
+        "glossId": "rak",
+        "example": "Put those magazines on the top shelf."
+      },
+      {
+        "word": "curtain",
+        "pos": "noun",
+        "ipa": "/ˈkɜːrtən/",
+        "meaningEn": "Cloth hanging over a window to block sunlight",
+        "glossId": "tirai",
+        "example": "Close those curtains before the room gets too hot."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s17-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to point out a nearby piece of furniture.",
+      "targetSentence": "This sofa is very soft and wide.",
+      "wordTiles": [
+        "this",
+        "sofa",
+        "is",
+        "very",
+        "soft",
+        "and",
+        "wide",
+        "these",
+        "are"
+      ],
+      "hint": "Use \"this\" with singular \"sofa\" and \"is\".",
+      "explanation": "\"This\" refers to one nearby object and pairs with \"is\"."
+    },
+    {
+      "id": "s17-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence pointing to items across the room.",
+      "targetSentence": "Those curtains block the bright morning sun.",
+      "wordTiles": [
+        "those",
+        "curtains",
+        "block",
+        "the",
+        "bright",
+        "morning",
+        "sun",
+        "that",
+        "blocks"
+      ],
+      "hint": "\"Curtains\" is plural and across the room, so choose \"those\".",
+      "explanation": "Use \"those\" for plural items at a distance."
+    },
+    {
+      "id": "s17-ex03",
+      "type": "word_bank",
+      "prompt": "Put this bedroom description in order.",
+      "targetSentence": "These pillows are fresh from the laundry.",
+      "wordTiles": [
+        "these",
+        "pillows",
+        "are",
+        "fresh",
+        "from",
+        "the",
+        "laundry",
+        "this",
+        "is"
+      ],
+      "hint": "\"Pillows\" is plural and close by.",
+      "explanation": "Pair plural \"these pillows\" with \"are\"."
+    },
+    {
+      "id": "s17-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"___ lamp on the far table is broken.\"",
+      "targetSentence": "That lamp on the far table is broken.",
+      "options": [
+        "These",
+        "Those",
+        "They",
+        "That"
+      ],
+      "correctOption": "That",
+      "explanation": "Use \"that\" for a single object farther away."
+    },
+    {
+      "id": "s17-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"___ wooden shelves hold all my novels.\"",
+      "targetSentence": "These wooden shelves hold all my novels.",
+      "options": [
+        "That",
+        "These",
+        "This",
+        "It"
+      ],
+      "correctOption": "These",
+      "explanation": "\"Shelves\" is plural, so choose \"these\" (not \"this\" or \"that\")."
+    },
+    {
+      "id": "s17-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the demonstrative agreement error.",
+      "flawedSentence": "This mirrors in the hallway look clean.",
+      "targetSentence": "These mirrors in the hallway look clean.",
+      "options": [
+        "These mirrors in the hallway look clean.",
+        "Those mirror in the hallway look clean.",
+        "That mirrors in the hallway look clean.",
+        "This mirrors in the hallway look clean."
+      ],
+      "correctOption": "These mirrors in the hallway look clean.",
+      "explanation": "Plural \"mirrors\" requires \"these\" or \"those\", never \"this\"."
+    },
+    {
+      "id": "s17-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact sentence.",
+      "targetSentence": "That tall mirror makes the bedroom look bigger.",
+      "hint": "Listen for \"That tall mirror\".",
+      "explanation": "\"That\" points to one specific mirror across the room."
+    },
+    {
+      "id": "s17-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this room tour sentence aloud with clear vowel contrast.",
+      "targetSentence": "This shelf is empty, but those shelves are full.",
+      "phoneticTip": "Keep \"this\" short (/ðɪs/) and lengthen the vowel in \"those\" (/ðoʊz/).",
+      "explanation": "Contrasting \"this\" and \"those\" helps listeners distinguish near singular from far plural."
+    },
+    {
+      "id": "s17-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Lampu meja ini cocok untuk kamar tidurmu.",
+      "prompt": "Translate into English: \"Lampu meja ini cocok untuk kamar tidurmu.\"",
+      "targetSentence": "This desk lamp is great for your bedroom.",
+      "options": [
+        "These desk lamp are great for your bedroom.",
+        "That desk lamps is great for your living room.",
+        "Those desk lamp is great for your bedroom.",
+        "This desk lamp is great for your bedroom."
+      ],
+      "correctOption": "This desk lamp is great for your bedroom.",
+      "explanation": "\"Lampu meja ini\" (singular, near) translates to \"This desk lamp\"."
+    },
+    {
+      "id": "s17-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Put those extra pillows on the gray sofa.\"",
+      "targetSentence": "Taruh bantal-bantal tambahan itu di atas sofa abu-abu.",
+      "options": [
+        "Sofa baru itu tidak muat di ruang tamu.",
+        "Bantal ini terlalu keras untuk tidur siang.",
+        "Taruh bantal-bantal tambahan itu di atas sofa abu-abu.",
+        "Taruh satu lampu ini di samping cermin kamar."
+      ],
+      "correctOption": "Taruh bantal-bantal tambahan itu di atas sofa abu-abu.",
+      "explanation": "\"Those extra pillows\" merujuk pada beberapa bantal yang agak jauh (bantal-bantal tambahan itu)."
+    },
+    {
+      "id": "s17-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each home furniture word with its Indonesian meaning.",
+      "targetSentence": "Matched four bedroom and living room items.",
+      "pairs": [
+        {
+          "left": "mirror",
+          "right": "cermin"
+        },
+        {
+          "left": "pillow",
+          "right": "bantal"
+        },
+        {
+          "left": "shelf",
+          "right": "rak"
+        },
+        {
+          "left": "curtain",
+          "right": "tirai"
+        }
+      ],
+      "explanation": "Common household furniture and decor nouns."
+    },
+    {
+      "id": "s17-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this apartment setup chat into natural order.",
+      "targetSentence": "Dina: Where should we put this lamp? Farhan: Place it near that corner sofa. Dina: Good idea, and those cushions match too!",
+      "dialogueLines": [
+        {
+          "speaker": "Farhan",
+          "text": "Place it near that corner sofa."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Good idea, and those cushions match too!"
+        },
+        {
+          "speaker": "Dina",
+          "text": "Where should we put this lamp?"
+        }
+      ],
+      "correctOrder": [
+        "Dina: Where should we put this lamp?",
+        "Farhan: Place it near that corner sofa.",
+        "Dina: Good idea, and those cushions match too!"
+      ],
+      "explanation": "Ask where to place the lamp, receive the suggestion, and agree."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s17-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 16,
+      "prompt": "[Review from Stage 16] Complete: \"I always keep ___ umbrella in my backpack.\"",
+      "targetSentence": "I always keep an umbrella in my backpack.",
+      "options": [
+        "an",
+        "those",
+        "a",
+        "two"
+      ],
+      "correctOption": "an",
+      "explanation": "Reviews Stage 16: use \"an\" before vowel sounds like \"umbrella\"."
+    },
+    {
+      "id": "s17-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 12,
+      "prompt": "[Review from Stage 12] Choose the right possessive form: \"That blue bicycle is ___.\"",
+      "targetSentence": "That blue bicycle is Raka's.",
+      "options": [
+        "Rakas",
+        "Raka's",
+        "Raka",
+        "Raka is"
+      ],
+      "correctOption": "Raka's",
+      "explanation": "Reviews Stage 12 possessive 's to show ownership."
+    }
+  ],
+  "contentStatus": "authored"
+}

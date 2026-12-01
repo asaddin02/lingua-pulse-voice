@@ -1,0 +1,322 @@
+{
+  "stageId": 366,
+  "stageNumber": 366,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Drafting a Transparent Crisis Statement",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Distancing & passive reporting (\"It is understood that\")",
+  "vocabTheme": "Accountability, remediation, trust",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Distancing & passive reporting (\"It is understood that\")",
+    "grammarSummary": "Draft credible crisis statements by pairing measured passive reporting with C1 accountability structures: negative inversion (Not only...), mandative subjunctive (imperative that...), and conditional guarantees (Provided that...).",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Not only have we isolated the misconfigured gateway, but an independent security audit is already underway.",
+      "It is imperative that every affected client receive verified incident logs within twenty-four hours.",
+      "Had our automated failover triggered immediately, service continuity would not have been interrupted."
+    ],
+    "indonesianNote": "Pernyataan krisis yang transparan harus memisahkan fakta terverifikasi dari spekulasi tanpa menghindar dari tanggung jawab. Gunakan subjunktif mandatif (\"imperative that affected users receive...\") dan inversi negatif untuk menegaskan langkah pemulihan nyata.",
+    "vocab": [
+      {
+        "word": "accountability",
+        "pos": "noun",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "meaningEn": "Willingness to take full ownership for an operational failure",
+        "glossId": "pertanggungjawaban penuh",
+        "example": "Clear executive accountability restores stakeholder confidence faster than excuses."
+      },
+      {
+        "word": "remediation",
+        "pos": "noun",
+        "ipa": "/rɪˌmiːdiˈeɪʃən/",
+        "meaningEn": "Concrete corrective steps taken to fix a root cause permanently",
+        "glossId": "tindakan pemulihan menyeluruh",
+        "example": "Our engineering team published a dated remediation roadmap within six hours."
+      },
+      {
+        "word": "root cause",
+        "pos": "noun phrase",
+        "ipa": "/ruːt kɔːz/",
+        "meaningEn": "The fundamental underlying flaw that triggered an operational incident",
+        "glossId": "akar penyebab insiden",
+        "example": "It is understood that a faulty database migration was the root cause."
+      },
+      {
+        "word": "containment",
+        "pos": "noun",
+        "ipa": "/kənˈteɪnmənt/",
+        "meaningEn": "Immediate actions restricting an incident from spreading further",
+        "glossId": "pembatasan dampak insiden",
+        "example": "Full containment was verified nineteen minutes after the alert fired."
+      },
+      {
+        "word": "disclosure",
+        "pos": "noun",
+        "ipa": "/dɪsˈkloʊʒər/",
+        "meaningEn": "Timely public or regulatory release of verified incident facts",
+        "glossId": "keterbukaan informasi resmi",
+        "example": "Prompt disclosure prevented misinformation from spreading among enterprise buyers."
+      },
+      {
+        "word": "outage",
+        "pos": "noun",
+        "ipa": "/ˈaʊtɪdʒ/",
+        "meaningEn": "A temporary period when a service or network becomes unavailable",
+        "glossId": "gangguan layanan sementara",
+        "example": "Service credits were issued automatically following Tuesday's regional outage."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s366-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to frame dual crisis containment and remediation.",
+      "targetSentence": "Not only have we achieved containment, but permanent remediation is underway.",
+      "wordTiles": [
+        "not",
+        "only",
+        "have",
+        "we",
+        "achieved",
+        "containment",
+        "but",
+        "permanent",
+        "remediation",
+        "is",
+        "underway",
+        "has",
+        "are"
+      ],
+      "hint": "Place \"have\" before \"we\" right after \"Not only\".",
+      "explanation": "Negative inversion communicates swift containment alongside lasting remediation."
+    },
+    {
+      "id": "s366-ex02",
+      "type": "word_bank",
+      "prompt": "Build a mandative subjunctive commitment for transparent disclosure.",
+      "targetSentence": "It is imperative that leadership publish the root cause without delay.",
+      "wordTiles": [
+        "it",
+        "is",
+        "imperative",
+        "that",
+        "leadership",
+        "publish",
+        "the",
+        "root",
+        "cause",
+        "without",
+        "delay",
+        "publishes",
+        "published"
+      ],
+      "hint": "Keep \"publish\" in base form after \"imperative that\".",
+      "explanation": "Mandative subjunctive uses bare infinitive \"publish\" for formal crisis directives."
+    },
+    {
+      "id": "s366-ex03",
+      "type": "word_bank",
+      "prompt": "Construct an inverted counterfactual acknowledging an operational gap.",
+      "targetSentence": "Had automated alerts fired sooner, the regional outage would have narrowed.",
+      "wordTiles": [
+        "had",
+        "automated",
+        "alerts",
+        "fired",
+        "sooner",
+        "the",
+        "regional",
+        "outage",
+        "would",
+        "have",
+        "narrowed",
+        "have",
+        "narrow"
+      ],
+      "hint": "Open with \"Had automated alerts fired sooner\".",
+      "explanation": "Inverted third conditional demonstrates candid post-incident accountability."
+    },
+    {
+      "id": "s366-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the executive crisis rule: \"___ does evasive corporate jargon restore public trust after a prolonged service outage.\"",
+      "targetSentence": "Seldom does evasive corporate jargon restore public trust after a prolonged service outage.",
+      "options": [
+        "Seldom",
+        "Often",
+        "Usually",
+        "Always"
+      ],
+      "correctOption": "Seldom",
+      "explanation": "Restrictive adverb \"Seldom\" triggers auxiliary-subject inversion (\"Seldom does...\")."
+    },
+    {
+      "id": "s366-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the conditional assurance: \"___ that forensic validation finishes tonight, our full disclosure will post by nine a.m.\"",
+      "targetSentence": "Provided that forensic validation finishes tonight, our full disclosure will post by nine a.m.",
+      "options": [
+        "Unless",
+        "Although",
+        "Provided",
+        "Despite"
+      ],
+      "correctOption": "Provided",
+      "explanation": "\"Provided that\" sets a transparent, verifiable condition for releasing final findings."
+    },
+    {
+      "id": "s366-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the mandative subjunctive error.",
+      "flawedSentence": "It is essential that our incident update avoids speculation while confirming verified facts.",
+      "targetSentence": "It is essential that our incident update avoid speculation while confirming verified facts.",
+      "options": [
+        "It is essential that our incident update avoiding speculation while confirming verified facts.",
+        "It is essential that our incident update avoid speculation while confirming verified facts.",
+        "It is essential for our incident update avoids speculation while confirming verified facts.",
+        "It is essential that our incident update avoided speculation while confirming verified facts."
+      ],
+      "correctOption": "It is essential that our incident update avoid speculation while confirming verified facts.",
+      "explanation": "After \"essential that\", use bare infinitive \"avoid\", not \"avoids\"."
+    },
+    {
+      "id": "s366-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact crisis accountability statement.",
+      "targetSentence": "Were a similar configuration drift to recur, our new circuit breaker would isolate traffic automatically.",
+      "hint": "Notice the inverted conditional \"Were a similar configuration drift to recur\".",
+      "explanation": "Reassures clients with a concrete preventive guardrail rather than vague promises."
+    },
+    {
+      "id": "s366-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this transparent executive statement with calm sincerity.",
+      "targetSentence": "Rarely do customers forgive silence, yet they respect swift accountability and verifiable remediation.",
+      "phoneticTip": "Pause lightly after \"silence\" and stress \"accountability\" and \"remediation\".",
+      "explanation": "Inversion sharpens the contrast between evasion and credible leadership."
+    },
+    {
+      "id": "s366-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Sangat penting bagi tim hukum dan teknik untuk menyelaraskan keterbukaan informasi resmi sebelum siaran pers diterbitkan.",
+      "prompt": "Translate into C1 crisis-communication English: \"Sangat penting bagi tim hukum dan teknik untuk menyelaraskan keterbukaan informasi resmi sebelum siaran pers diterbitkan.\"",
+      "targetSentence": "It is imperative that legal and engineering align official disclosure before the press release publishes.",
+      "options": [
+        "Legal and engineering ignored official disclosure while publishing contradictory press releases.",
+        "It is imperative that legal and engineering hides official disclosure after the press release publishes.",
+        "It is optional whether legal and engineering coordinate disclosure after journalists inquire.",
+        "It is imperative that legal and engineering align official disclosure before the press release publishes."
+      ],
+      "correctOption": "It is imperative that legal and engineering align official disclosure before the press release publishes.",
+      "explanation": "Uses mandative subjunctive \"imperative that legal and engineering align\"."
+    },
+    {
+      "id": "s366-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"It is understood that no customer payment credentials were exposed during the forty-minute outage.\"",
+      "targetSentence": "Berdasarkan pemeriksaan sementara, tidak ada kredensial pembayaran pelanggan yang terekspos selama gangguan empat puluh menit tersebut.",
+      "options": [
+        "Gangguan layanan berlangsung selama empat puluh jam dan menghapus seluruh riwayat pembayaran pelanggan.",
+        "Seluruh data kartu pembayaran pelanggan telah bocor ke publik selama gangguan layanan kemarin.",
+        "Berdasarkan pemeriksaan sementara, tidak ada kredensial pembayaran pelanggan yang terekspos selama gangguan empat puluh menit tersebut.",
+        "Kami belum memeriksa apakah kredensial pembayaran pelanggan terdampak oleh gangguan empat puluh menit ini."
+      ],
+      "correctOption": "Berdasarkan pemeriksaan sementara, tidak ada kredensial pembayaran pelanggan yang terekspos selama gangguan empat puluh menit tersebut.",
+      "explanation": "Frasa \"It is understood that\" diterjemahkan secara alami sebagai \"Berdasarkan pemeriksaan sementara\"."
+    },
+    {
+      "id": "s366-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each crisis-communication term with its Indonesian equivalent.",
+      "targetSentence": "Matched four crisis-statement terms.",
+      "pairs": [
+        {
+          "left": "accountability",
+          "right": "pertanggungjawaban penuh"
+        },
+        {
+          "left": "remediation",
+          "right": "tindakan pemulihan menyeluruh"
+        },
+        {
+          "left": "containment",
+          "right": "pembatasan dampak insiden"
+        },
+        {
+          "left": "outage",
+          "right": "gangguan layanan sementara"
+        }
+      ],
+      "explanation": "Core vocabulary for transparent executive crisis statements."
+    },
+    {
+      "id": "s366-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this crisis-room drafting review between CEO and General Counsel.",
+      "targetSentence": "Counsel: Should we state immediately that no third-party accounts were compromised? CEO: It is understood that primary databases stayed intact, yet we must wait for forensic sign-off before declaring zero exposure. Counsel: Agreed—publishing verified facts now and updating hourly will protect both accuracy and trust.",
+      "dialogueLines": [
+        {
+          "speaker": "Counsel",
+          "text": "Agreed—publishing verified facts now and updating hourly will protect both accuracy and trust."
+        },
+        {
+          "speaker": "Counsel",
+          "text": "Should we state immediately that no third-party accounts were compromised?"
+        },
+        {
+          "speaker": "CEO",
+          "text": "It is understood that primary databases stayed intact, yet we must wait for forensic sign-off before declaring zero exposure."
+        }
+      ],
+      "correctOrder": [
+        "Counsel: Should we state immediately that no third-party accounts were compromised?",
+        "CEO: It is understood that primary databases stayed intact, yet we must wait for forensic sign-off before declaring zero exposure.",
+        "Counsel: Agreed—publishing verified facts now and updating hourly will protect both accuracy and trust."
+      ],
+      "explanation": "Question on early claim -> measured passive reporting + caution -> agreement on hourly verified updates."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s366-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 289,
+      "prompt": "[Review from Stage 289] Complete the proactive client update: \"We are flagging this delay early alongside a concrete ___ plan.\"",
+      "targetSentence": "We are flagging this delay early alongside a concrete mitigation plan.",
+      "options": [
+        "speculation",
+        "hesitation",
+        "exaggeration",
+        "mitigation"
+      ],
+      "correctOption": "mitigation",
+      "explanation": "Reviews Stage 289 pairing early transparency with an immediate mitigation plan."
+    },
+    {
+      "id": "s366-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 361,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Andaikan kami mengabaikan pengujian skenario terburuk, gangguan kemarin akan meluas ke seluruh wilayah.",
+      "prompt": "[Review from Stage 361] Translate: \"Andaikan kami mengabaikan pengujian skenario terburuk, gangguan kemarin akan meluas ke seluruh wilayah.\"",
+      "targetSentence": "Had we skipped downside stress-testing, yesterday's disruption would have spread across every region.",
+      "options": [
+        "Were we skipping stress-testing yesterday, every region avoids disruption completely.",
+        "Had we skipped downside stress-testing, yesterday's disruption would have spread across every region.",
+        "Had we run stress-testing tomorrow, yesterday's disruption will stop spreading.",
+        "Because we skipped downside stress-testing, yesterday's disruption stayed completely invisible."
+      ],
+      "correctOption": "Had we skipped downside stress-testing, yesterday's disruption would have spread across every region.",
+      "explanation": "Reviews Stage 361 inverted conditional \"Had we + past participle\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

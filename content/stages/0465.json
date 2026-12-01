@@ -1,0 +1,199 @@
+{
+  "stageId": 465,
+  "stageNumber": 465,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2+",
+  "title": "Cross-Examining Claims with Precision",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Targeted clarification without hostility",
+  "vocabTheme": "Evidence, scope, definition, edge case",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Targeted clarification without hostility",
+    "grammarSummary": "In high-stakes due diligence or vendor audits, dismantle sweeping claims through calm concession (\"be that as it may\", \"notwithstanding\"), litotes (\"not entirely convinced\", \"hardly\"), and surgical scope questions.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Be that as it may, could you specify which regions that uptime figure actually covers?",
+      "I am not entirely convinced that an unverified sample proves system-wide resilience.",
+      "Notwithstanding the headline benchmark, how does the architecture handle offline edge cases?"
+    ],
+    "indonesianNote": "Saat menguji klaim vendor atau saksi ahli, hindari nada menuduh; akui dulu klaim mereka secara singkat (\"Be that as it may\"), lalu persempit definisi dan bukti dengan pertanyaan yang tenang namun tajam.",
+    "vocab": [
+      {
+        "word": "corroborate",
+        "pos": "verb",
+        "ipa": "/kəˈrɒbəreɪt/",
+        "meaningEn": "To confirm or support a claim with independent evidence",
+        "glossId": "menguatkan dengan bukti",
+        "example": "Independent audit logs must corroborate every security claim in the prospectus."
+      },
+      {
+        "word": "edge case",
+        "pos": "noun",
+        "ipa": "/ɛdʒ keɪs/",
+        "meaningEn": "An unusual boundary scenario that exposes hidden system weaknesses",
+        "glossId": "kasus batas ekstrem",
+        "example": "The model excels on clean inputs, albeit faltering on multilingual edge cases."
+      },
+      {
+        "word": "unsubstantiated",
+        "pos": "adjective",
+        "ipa": "/ˌʌnsəbˈstænʃieɪtɪd/",
+        "meaningEn": "Not backed by verifiable data or documented proof",
+        "glossId": "tanpa bukti memadai",
+        "example": "Board members rightly pushed back against unsubstantiated savings projections."
+      },
+      {
+        "word": "scope creep",
+        "pos": "noun",
+        "ipa": "/skoʊp kriːp/",
+        "meaningEn": "Uncontrolled expansion of project or claim boundaries beyond agreed limits",
+        "glossId": "pelebaran ruang lingkup",
+        "example": "Tight definitions prevent scope creep when auditing contractual service levels."
+      },
+      {
+        "word": "methodology",
+        "pos": "noun",
+        "ipa": "/ˌmɛθəˈdɒlədʒi/",
+        "meaningEn": "The systematic procedure used to gather and evaluate evidence",
+        "glossId": "metodologi pengujian",
+        "example": "Without inspecting the sampling methodology, the headline accuracy means very little."
+      },
+      {
+        "word": "stipulate",
+        "pos": "verb",
+        "ipa": "/ˈstɪpjəleɪt/",
+        "meaningEn": "To demand or specify an exact condition formally",
+        "glossId": "mensyaratkan secara tegas",
+        "example": "Our procurement policy stipulates third-party penetration testing prior to launch."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s465-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are leading a technical due-diligence panel questioning an enterprise AI vendor about their zero-downtime claim.",
+      "npcLine": "Our platform achieved 99.99% uptime across all deployments last year—practically flawless reliability.",
+      "prompt": "Probe the exact definition and scope of that figure without sounding combative.",
+      "targetSentence": "Notwithstanding that headline figure, does your calculation include scheduled maintenance and regional failovers?",
+      "options": [
+        "Achieving 99.99% uptime across all deployments is genuinely impressive, so we can mark infrastructure reliability as verified.",
+        "Enterprise vendors routinely inflate headline uptime figures during due diligence, so we generally discount self-reported SLA metrics.",
+        "That 99.99% figure looks overly polished for a distributed AI platform—can you explain what outages you conveniently left out?",
+        "Notwithstanding that headline figure, does your calculation include scheduled maintenance and regional failovers?"
+      ],
+      "correctOption": "Notwithstanding that headline figure, does your calculation include scheduled maintenance and regional failovers?",
+      "explanation": "\"Notwithstanding\" acknowledges the metric while immediately isolating definition loopholes."
+    },
+    {
+      "id": "s465-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The vendor admits scheduled maintenance was excluded and shifts to citing customer testimonials instead of raw audit logs.",
+      "npcLine": "Several Fortune 500 clients praised our resilience in recent case studies, which speaks for itself.",
+      "prompt": "Challenge the lack of verifiable evidence with calm C2 understatement.",
+      "targetSentence": "Be that as it may, curated testimonials hardly corroborate a contractual service-level commitment.",
+      "options": [
+        "Promotional customer case studies are little more than curated marketing collateral and carry zero weight in technical diligence.",
+        "Be that as it may, curated testimonials hardly corroborate a contractual service-level commitment.",
+        "Hearing that multiple Fortune 500 teams endorsed your resilience gives us enough comfort to proceed without reviewing raw audit logs.",
+        "If you intended to substantiate resilience for our panel, you really should have brought audited incident logs rather than marketing slides."
+      ],
+      "correctOption": "Be that as it may, curated testimonials hardly corroborate a contractual service-level commitment.",
+      "explanation": "\"Be that as it may\" + \"hardly corroborate\" dissects weak evidence without hostility."
+    },
+    {
+      "id": "s465-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The vendor shares a benchmark summary showing 98% accuracy on English-only test sets.",
+      "npcLine": "As you can see, our classifier hits 98% precision on our standard benchmark suite.",
+      "prompt": "Surface an operational edge case using measured skepticism.",
+      "targetSentence": "I am not entirely convinced that an English-only benchmark predicts performance on mixed-language edge cases.",
+      "options": [
+        "Presenting an English-only benchmark to a regional panel suggests your evaluation team overlooked obvious multilingual production risks.",
+        "Hitting 98% precision on your standard benchmark suite looks solid enough that we can defer multilingual evaluation until post-launch.",
+        "I am not entirely convinced that an English-only benchmark predicts performance on mixed-language edge cases.",
+        "A 98% precision score still leaves a two-percent error margin, which is unacceptably high unless the classifier reaches near-perfection."
+      ],
+      "correctOption": "I am not entirely convinced that an English-only benchmark predicts performance on mixed-language edge cases.",
+      "explanation": "Litotes (\"not entirely convinced\") exposes sample bias professionally."
+    },
+    {
+      "id": "s465-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The vendor insists their security architecture is compliant with every major framework, yet declines to share the latest penetration test.",
+      "npcLine": "Our internal security lead certified everything last quarter, so sharing the external report is really unnecessary.",
+      "prompt": "Hold firm on independent verification using a polite concessive.",
+      "targetSentence": "Internal sign-off is reassuring, albeit insufficient without an independent audit to verify the scope.",
+      "options": [
+        "Declining to share the external penetration test raises an immediate red flag that your security team may be concealing unresolved flaws.",
+        "Internal sign-off is reassuring, albeit insufficient without an independent audit to verify the scope.",
+        "Given your internal security lead's formal certification last quarter, we can waive our external penetration-test review to stay on schedule.",
+        "Internal security sign-offs rarely capture real production vulnerabilities, so we do not place much weight on self-certified frameworks."
+      ],
+      "correctOption": "Internal sign-off is reassuring, albeit insufficient without an independent audit to verify the scope.",
+      "explanation": "\"Albeit insufficient\" validates their internal process while maintaining non-negotiable standards."
+    },
+    {
+      "id": "s465-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The vendor asks whether you can sign the master agreement today and attach the compliance appendix next month.",
+      "npcLine": "Could we execute the main contract today and work out the audit appendix after kickoff?",
+      "prompt": "Decline gracefully while anchoring the sequence of commitments.",
+      "targetSentence": "Suffice it to say, we cannot execute binding terms before the verification methodology is stipulated in writing.",
+      "options": [
+        "Suffice it to say, we cannot execute binding terms before the verification methodology is stipulated in writing.",
+        "Asking our legal team to execute a binding agreement before defining the audit appendix shows a troubling disregard for enterprise governance.",
+        "We can sign the master agreement today to protect your kickoff date as long as your team commits to delivering the audit appendix next month.",
+        "Perhaps we could execute the commercial pricing schedule today and leave the operational SLA and compliance sections open until kickoff."
+      ],
+      "correctOption": "Suffice it to say, we cannot execute binding terms before the verification methodology is stipulated in writing.",
+      "explanation": "\"Suffice it to say\" delivers a decisive boundary with executive composure."
+    },
+    {
+      "id": "s465-turn06",
+      "type": "speak_phrase",
+      "prompt": "Close the cross-examination aloud with a composed, constructive wrap-up.",
+      "targetSentence": "Once your team shares the raw methodology and edge-case logs, we will gladly reconvene.",
+      "phoneticTip": "Keep a warm, steady tone on \"gladly reconvene\" to end on a collaborative note.",
+      "explanation": "Pair firm evidentiary standards with an open, professional closing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s465-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 285,
+      "prompt": "[Review from Stage 285] Paraphrase a client requirement clearly: \"So if I am hearing you right, ___ auditability matters more than raw speed.\"",
+      "targetSentence": "So if I am hearing you right, end-to-end auditability matters more than raw speed.",
+      "options": [
+        "barely",
+        "randomly",
+        "roughly",
+        "end-to-end"
+      ],
+      "correctOption": "end-to-end",
+      "explanation": "Reviews Stage 285 active-listening paraphrasing during client discovery."
+    },
+    {
+      "id": "s465-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 464,
+      "translationDirection": "en_to_id",
+      "prompt": "[Review from Stage 464] Translate into Indonesian: \"A strict auditor might well question that assumption.\"",
+      "targetSentence": "Auditor yang ketat sangat mungkin mempertanyakan asumsi tersebut.",
+      "options": [
+        "Asumsi tersebut sudah dibuktikan oleh auditor sebelumnya.",
+        "Auditor yang ketat sangat mungkin mempertanyakan asumsi tersebut.",
+        "Auditor yang ketat pasti langsung menyetujui asumsi tersebut.",
+        "Tidak ada auditor yang mau memeriksa asumsi tersebut."
+      ],
+      "correctOption": "Auditor yang ketat sangat mungkin mempertanyakan asumsi tersebut.",
+      "explanation": "Reviews Stage 464 modal nuance \"might well\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

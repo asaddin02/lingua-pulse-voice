@@ -1,0 +1,199 @@
+{
+  "stageId": 95,
+  "stageNumber": 95,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Handling a Wrong Restaurant Order",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "Polite complaints & \"I actually ordered...\"",
+  "vocabTheme": "Undercooked, wrong dish, allergy",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Polite complaints & \"I actually ordered...\"",
+    "grammarSummary": "When a dish arrives wrong or undercooked, stay calm and start with \"Excuse me, I'm sorry to bother you, but I actually ordered...\" or \"Could I have this swapped, please?\".",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "Excuse me, I actually ordered the vegetarian pasta without cheese.",
+      "I'm allergic to peanuts, so could I have a fresh plate without sauce, please?",
+      "Sorry, this chicken seems undercooked—could the kitchen warm it up?"
+    ],
+    "indonesianNote": "Kata \"actually\" sangat berguna untuk mengoreksi kesalahan pesanan dengan halus tanpa terdengar marah: \"Excuse me, I actually ordered the grilled fish, not the fried one.\"",
+    "vocab": [
+      {
+        "word": "undercooked",
+        "pos": "adjective",
+        "ipa": "/ˌʌndərˈkʊkt/",
+        "meaningEn": "Not cooked long enough to be safe or tender",
+        "glossId": "kurang matang",
+        "example": "Excuse me, the center of this burger is still undercooked."
+      },
+      {
+        "word": "allergic",
+        "pos": "adjective",
+        "ipa": "/əˈlɜːrdʒɪk/",
+        "meaningEn": "Having a bad medical reaction to certain foods",
+        "glossId": "alergi",
+        "example": "I'm allergic to shellfish, so please leave out the shrimp."
+      },
+      {
+        "word": "swap",
+        "pos": "verb",
+        "ipa": "/swɑːp/",
+        "meaningEn": "To exchange one item for another",
+        "glossId": "menukar",
+        "example": "Could you swap this soup for a garden salad?"
+      },
+      {
+        "word": "mix-up",
+        "pos": "noun",
+        "ipa": "/ˈmɪksʌp/",
+        "meaningEn": "A small mistake where two things get confused",
+        "glossId": "kekeliruan",
+        "example": "There was a quick mix-up with our table's drink order."
+      },
+      {
+        "word": "fresh",
+        "pos": "adjective",
+        "ipa": "/frɛʃ/",
+        "meaningEn": "Newly made rather than reheated or reused",
+        "glossId": "baru dibuat",
+        "example": "Could I have a fresh bowl made without nuts, please?"
+      },
+      {
+        "word": "charge",
+        "pos": "verb",
+        "ipa": "/tʃɑːrdʒ/",
+        "meaningEn": "To add an item's price to a customer's bill",
+        "glossId": "menagih biaya",
+        "example": "Don't worry, we won't charge you for the wrong drink."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s95-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are dining at a busy bistro. The server places a plate of fried noodles in front of you, but you asked for grilled fish.",
+      "npcLine": "Here you go—one spicy fried noodle platter! Enjoy your meal.",
+      "prompt": "Politely point out the wrong dish.",
+      "targetSentence": "Excuse me, I'm sorry, but I actually ordered the grilled fish.",
+      "options": [
+        "Thank you, this spicy fried noodle platter looks great tonight.",
+        "Take this away right now—you brought me the wrong food.",
+        "Excuse me, I'm sorry, but I actually ordering the grilled fish.",
+        "Excuse me, I'm sorry, but I actually ordered the grilled fish."
+      ],
+      "correctOption": "Excuse me, I'm sorry, but I actually ordered the grilled fish.",
+      "explanation": "\"Excuse me, I'm sorry, but I actually ordered...\" is calm, clear, and polite."
+    },
+    {
+      "id": "s95-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your friend notices crushed peanuts on their salad, and they have a nut allergy.",
+      "npcLine": "Oh, I'm so sorry about the mix-up! Is everything okay with your friend's salad?",
+      "prompt": "Explain the allergy clearly and ask for a fresh plate.",
+      "targetSentence": "She's allergic to peanuts, so could we have a fresh salad without nuts, please?",
+      "options": [
+        "Everything is fine with the salad, she will just eat around the peanuts.",
+        "She is allergy of peanuts, so bring us a new salad without nuts now.",
+        "She's allergic to peanuts, so could we have a fresh salad without nuts, please?",
+        "She's allergic with peanuts, so could we having a fresh salad, please?"
+      ],
+      "correctOption": "She's allergic to peanuts, so could we have a fresh salad without nuts, please?",
+      "explanation": "Use \"allergic to\" and politely request a fresh plate for safety."
+    },
+    {
+      "id": "s95-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Ten minutes later, your grilled fish arrives, but the middle is still cool and undercooked.",
+      "npcLine": "Here is your grilled fish! How does everything look now?",
+      "prompt": "Politely ask the kitchen to cook it a little longer.",
+      "targetSentence": "Sorry to bother you, but this fish is slightly undercooked—could the kitchen cook it a bit longer, please?",
+      "options": [
+        "Sorry to bother you, but this fish is undercooked—could the kitchen cooking it longer?",
+        "This fish is undercooked and awful—take it back and cancel our whole order.",
+        "Sorry to bother you, but this fish is slightly undercooked—could the kitchen cook it a bit longer, please?",
+        "Everything looks fine, thank you—could we also have some extra soy sauce, please?"
+      ],
+      "correctOption": "Sorry to bother you, but this fish is slightly undercooked—could the kitchen cook it a bit longer, please?",
+      "explanation": "Softening with \"Sorry to bother you\" and \"slightly\" gets quick, friendly help."
+    },
+    {
+      "id": "s95-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The server returns with a hot, perfectly cooked meal and offers a complimentary drink.",
+      "npcLine": "My apologies for the wait—can I bring you a free iced tea or coffee on the house?",
+      "prompt": "Accept the kind offer politely.",
+      "targetSentence": "That's very kind of you—I'd like an iced jasmine tea, please.",
+      "options": [
+        "That's very kind of you—I'd like an iced jasmine tea, please.",
+        "That's very kind of you—I am liking an iced jasmine tea, please.",
+        "You should give us a free meal instead, not just a drink.",
+        "No thanks, we are already finished and ready to pay right now."
+      ],
+      "correctOption": "That's very kind of you—I'd like an iced jasmine tea, please.",
+      "explanation": "Graciously accept with \"That's very kind of you\" + \"I'd like...\"."
+    },
+    {
+      "id": "s95-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "At the end of dinner, you check the bill and notice the wrong noodle dish is still listed.",
+      "npcLine": "Here is your bill—let me know if anything looks off.",
+      "prompt": "Politely ask them to remove the extra item from the bill.",
+      "targetSentence": "Excuse me, the fried noodles are still on the bill—could you remove that item, please?",
+      "options": [
+        "Why did you charge us for the noodles? Fix this mistake right away.",
+        "Excuse me, the fried noodles are still on the bill—could you remove that item, please?",
+        "Excuse me, the fried noodles is still on the bill—could you removing that item?",
+        "Everything on the bill looks right—could we pay by card now, please?"
+      ],
+      "correctOption": "Excuse me, the fried noodles are still on the bill—could you remove that item, please?",
+      "explanation": "State the billing issue factually and ask politely with \"could you... please?\"."
+    },
+    {
+      "id": "s95-turn06",
+      "type": "speak_phrase",
+      "prompt": "Thank the server warmly as you hand over your card.",
+      "targetSentence": "Thank you for sorting out our order so quickly—could I have the receipt, please?",
+      "phoneticTip": "Keep your tone warm and lift gently on \"please\" at the end.",
+      "explanation": "Appreciating prompt service ends a dining mix-up on a positive note."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s95-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 94,
+      "prompt": "[Review from Stage 94] Complete: \"For dessert, we ___ like to share the mango pudding.\"",
+      "targetSentence": "For dessert, we would like to share the mango pudding.",
+      "options": [
+        "do",
+        "are",
+        "have",
+        "would"
+      ],
+      "correctOption": "would",
+      "explanation": "Reviews polite \"would like\" ordering from Stage 94."
+    },
+    {
+      "id": "s95-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 91,
+      "prompt": "[Review from Stage 91] Pick the sentence with correct countable/uncountable grammar.",
+      "flawedSentence": "How much bottles of sparkling water did you order?",
+      "targetSentence": "How many bottles of sparkling water did you order?",
+      "options": [
+        "How little bottles of water did you order?",
+        "How many water did you order?",
+        "How much bottles of sparkling water did you order?",
+        "How many bottles of sparkling water did you order?"
+      ],
+      "correctOption": "How many bottles of sparkling water did you order?",
+      "explanation": "Reviews \"How many\" with plural countable \"bottles\" from Stage 91."
+    }
+  ],
+  "contentStatus": "authored"
+}

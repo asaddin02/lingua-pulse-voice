@@ -1,0 +1,374 @@
+{
+  "testId": 17,
+  "code": "TOEFL-LIST",
+  "title": "TOEFL-Style Listening Lecture & Campus Dialogue",
+  "category": "TOEFL-Style Practice",
+  "scoringScale": "Deterministic MCQ % + Estimated 0-30 Range",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [
+    {
+      "id": "t17-list-1",
+      "section": "listening",
+      "partLabel": "Lecture 1: Marine Biology (Q1)",
+      "prompt": "What is the professor mainly discussing in this part of the marine biology lecture?",
+      "scriptOrPassage": "Professor: Before 1977, marine biologists assumed that every complex food web on Earth ultimately depended on sunlight and photosynthesis. That assumption collapsed when researchers aboard the submersible Alvin discovered thriving colonies of giant tube worms, clams, and shrimp clustered around hydrothermal vents 2,500 meters below the Pacific surface. Down there, no sunlight ever penetrates. Instead, the foundation of the ecosystem is chemosynthesis—specialized bacteria oxidizing hydrogen sulfide dissolved in superheated mineral plumes to convert carbon dioxide into organic nutrients.",
+      "options": [
+        "Why hydrogen sulfide is toxic to all deep-water invertebrates",
+        "Why the submersible Alvin required reinforced titanium hulls",
+        "How deep-sea hydrothermal vent ecosystems sustain life without sunlight",
+        "How surface algae migrate to the Pacific ocean floor"
+      ],
+      "correctOption": "How deep-sea hydrothermal vent ecosystems sustain life without sunlight",
+      "explanation": "The professor introduces the 1977 discovery of hydrothermal vent ecosystems and explains how chemosynthetic bacteria replace photosynthesis as the energy base."
+    },
+    {
+      "id": "t17-list-2",
+      "section": "listening",
+      "partLabel": "Lecture 1: Marine Biology (Q2)",
+      "prompt": "How does the giant tube worm Riftia pachyptila obtain its nutrients?",
+      "scriptOrPassage": "Professor: Now take a close look at Riftia pachyptila, the two-meter-long red-plumed tube worm. As an adult, it has no mouth, no stomach, and no digestive tract whatsoever. So how does it survive? Its bright red plume absorbs dissolved hydrogen sulfide and oxygen directly from the surrounding water and transports them via specialized hemoglobin to an internal organ called the trophosome. Packed inside that trophosome are billions of symbiotic bacteria that perform chemosynthesis and pass sugars directly to the worm's tissues.",
+      "options": [
+        "Through a primitive digestive tract that processes mineral ash",
+        "By absorbing organic debris fallen from sunlit surface waters",
+        "By filtering microscopic plankton through its red gill plume",
+        "Through symbiotic bacteria housed in its internal trophosome"
+      ],
+      "correctOption": "Through symbiotic bacteria housed in its internal trophosome",
+      "explanation": "The lecture explains that Riftia lacks a digestive tract and relies on symbiotic chemosynthetic bacteria inside its trophosome."
+    },
+    {
+      "id": "t17-list-3",
+      "section": "listening",
+      "partLabel": "Lecture 1: Marine Biology (Q3)",
+      "prompt": "Why does the professor mention the lifespan of individual hydrothermal vents?",
+      "scriptOrPassage": "Professor: One puzzle that fascinated ecologists for decades is dispersal. Hydrothermal vents are geologically ephemeral—a single black smoker chimney might remain active for only twenty to fifty years before tectonic shifts seal its plumbing. When the mineral flow stops, the entire local colony perishes. Yet somehow, when a brand-new vent cracks open fifty kilometers away, tube worm larvae colonize it within months. This tells us their microscopic larvae must ride deep abyssal currents in a low-metabolism dormant state until they detect faint chemical cues from a fresh plume.",
+      "options": [
+        "To argue that tube worms have shorter lifespans than shallow-water clams",
+        "To prove that vent bacteria can survive indefinitely without mineral flow",
+        "To explain why vent species must have an effective long-distance larval dispersal strategy",
+        "To show that deep-sea tectonic plates move faster than continental plates"
+      ],
+      "correctOption": "To explain why vent species must have an effective long-distance larval dispersal strategy",
+      "explanation": "The professor highlights the short 20-to-50-year lifespan of vents to explain why larvae must travel across abyssal currents to colonize newly formed vents."
+    },
+    {
+      "id": "t17-list-4",
+      "section": "listening",
+      "partLabel": "Lecture 1: Marine Biology (Q4)",
+      "prompt": "What does the professor imply about astrobiologists' interest in hydrothermal vents?",
+      "scriptOrPassage": "Professor: And this isn't just a curiosity for oceanographers. Astrobiologists studying icy moons like Europa and Enceladus treat Earth's hydrothermal vents as our best living analog. Both moons harbor global liquid oceans trapped beneath kilometers of solid ice—meaning zero sunlight. If tidal friction heats their rocky seafloors enough to drive alkaline vents, then chemosynthesis could theoretically support microbial life there without a single photon reaching the water.",
+      "options": [
+        "They view vent chemosynthesis as a plausible model for life in dark subsurface oceans on icy moons",
+        "They think sunlight must still penetrate Europa's ice to trigger microbial growth",
+        "They believe giant tube worms have already been detected on Enceladus",
+        "They doubt tidal friction can produce sufficient heat beneath thick ice shells"
+      ],
+      "correctOption": "They view vent chemosynthesis as a plausible model for life in dark subsurface oceans on icy moons",
+      "explanation": "The professor notes that astrobiologists treat Earth's vents as a living analog because chemosynthesis does not require sunlight."
+    },
+    {
+      "id": "t17-list-5",
+      "section": "listening",
+      "partLabel": "Lecture 2: Behavioral Economics (Q5)",
+      "prompt": "According to the professor, how does hyperbolic discounting differ from standard exponential discounting?",
+      "scriptOrPassage": "Professor: In classical economics, we model patience with exponential discounting: if you prefer $100 today over $110 next week, you should also prefer $100 in fifty weeks over $110 in fifty-one weeks, because the waiting period is identical—seven days. Real human behavior violates this constantly. Ask someone to choose between $100 today and $110 next week, and many grab the $100 immediately. Shift both payouts a year into the future, and suddenly almost everyone waits the extra week for $110. That sharp spike in impatience whenever a reward is immediate is what we call hyperbolic discounting.",
+      "options": [
+        "Exponential discounting predicts that consumers ignore interest rates over long periods",
+        "People display much steeper impatience when a reward is available immediately than when both choices are in the future",
+        "Hyperbolic discounting only occurs when financial amounts exceed one thousand dollars",
+        "People consistently prefer delayed payouts regardless of how far away the reward is"
+      ],
+      "correctOption": "People display much steeper impatience when a reward is available immediately than when both choices are in the future",
+      "explanation": "Hyperbolic discounting captures present bias: people wait an extra week when both dates are distant, but grab the immediate reward when one option is available today."
+    },
+    {
+      "id": "t17-list-6",
+      "section": "listening",
+      "partLabel": "Lecture 2: Behavioral Economics (Q6)",
+      "prompt": "Why does the professor tell the story of Odysseus and the Sirens?",
+      "scriptOrPassage": "Professor: Once people recognize their own present bias, they don't just surrender to it—they build commitment devices. Think of Odysseus in Homer's epic: knowing he couldn't resist the Sirens' song once he heard it, he ordered his crew to tie him to the mast and plug their own ears with wax. In modern personal finance, a voluntary retirement account that imposes a steep early-withdrawal penalty works the exact same way. Your calm, farsighted self restricts the choices of your impulsive future self.",
+      "options": [
+        "To criticize ancient Greek attitudes toward financial risk",
+        "To argue that retirement penalties unfairly punish low-income savers",
+        "To show that willpower alone is sufficient to overcome present bias",
+        "To illustrate how a rational planner deliberately restricts future impulsive choices"
+      ],
+      "correctOption": "To illustrate how a rational planner deliberately restricts future impulsive choices",
+      "explanation": "Odysseus tying himself to the mast is a classic metaphor for a commitment device that limits future impulsive behavior."
+    },
+    {
+      "id": "t17-list-7",
+      "section": "listening",
+      "partLabel": "Lecture 2: Behavioral Economics (Q7)",
+      "prompt": "What key finding emerged from the rural Philippines savings experiment described in the lecture?",
+      "scriptOrPassage": "Professor: Let's look at a landmark field study conducted with a rural bank in the Philippines. Researchers offered randomly selected clients a special 'SEED' savings account—zero extra interest, identical liquidity rules in reverse: you could deposit freely, but you couldn't withdraw a single peso until you reached a self-chosen date or target amount. Roughly a quarter of invited clients voluntarily accepted those restrictions, and after twelve months, their average savings balances rose by over 80 percent compared to the control group.",
+      "options": [
+        "The control group saved more because they retained flexible access to cash",
+        "Higher interest rates were required before any rural clients opened the restricted accounts",
+        "Clients who voluntarily locked their funds without earning extra interest still increased their savings substantially",
+        "Most participants withdrew their funds early despite the self-imposed target dates"
+      ],
+      "correctOption": "Clients who voluntarily locked their funds without earning extra interest still increased their savings substantially",
+      "explanation": "Even with zero extra interest, participants who opted into the restricted SEED account increased their savings balances by over 80%."
+    },
+    {
+      "id": "t17-list-8",
+      "section": "listening",
+      "partLabel": "Lecture 2: Behavioral Economics (Q8)",
+      "prompt": "What caution does the professor express about designing commitment devices?",
+      "scriptOrPassage": "Professor: Now, before you conclude that rigid lock-ins solve every self-control problem, notice the trade-off. If a commitment contract is too harsh—say, freezing emergency cash with no medical exception—people either refuse to enroll in the first place or suffer real hardship when an unexpected shock hits. The most effective behavioral interventions pair a gentle friction against impulse with a transparent escape hatch for genuine emergencies.",
+      "options": [
+        "Banks lose profitability whenever clients lock their funds for twelve months",
+        "Overly rigid restrictions can deter enrollment or cause harm during unexpected emergencies",
+        "Commitment devices work better for exercise habits than for financial savings",
+        "Soft frictions are completely ineffective unless backed by legal fines"
+      ],
+      "correctOption": "Overly rigid restrictions can deter enrollment or cause harm during unexpected emergencies",
+      "explanation": "The professor warns that overly harsh lock-ins without emergency exceptions reduce uptake or cause hardship during shocks."
+    },
+    {
+      "id": "t17-list-9",
+      "section": "listening",
+      "partLabel": "Lecture 3: Art History (Q9)",
+      "prompt": "What optical feature in Vermeer's paintings led scholars to suspect he used a camera obscura?",
+      "scriptOrPassage": "Professor: Look closely at the foreground of Johannes Vermeer's 'The Milkmaid' or 'Girl with the Red Hat.' Notice those tiny, soft-edged dots of pure white and yellow paint clustered along the bread basket and the brass tacks on the chair. Historians call them pointillés. They don't look like what the naked human eye perceives when focusing on a shiny surface; instead, they closely resemble 'circles of confusion'—the defocused specular highlights projected onto a viewing screen by an early lens inside a camera obscura.",
+      "options": [
+        "Soft-edged dots of light resembling defocused highlights produced by an optical lens",
+        "Distorted human proportions caused by convex wall mirrors",
+        "Visible pencil grid lines underneath the final oil glaze",
+        "Unusually dark shadows cast from multiple conflicting light sources"
+      ],
+      "correctOption": "Soft-edged dots of light resembling defocused highlights produced by an optical lens",
+      "explanation": "The professor links Vermeer's pointillés to the defocused 'circles of confusion' created by an early camera obscura lens."
+    },
+    {
+      "id": "t17-list-10",
+      "section": "listening",
+      "partLabel": "Lecture 3: Art History (Q10)",
+      "prompt": "Why does the professor mention Antoni van Leeuwenhoek?",
+      "scriptOrPassage": "Professor: Skeptics once argued that a seventeenth-century painter in Delft wouldn't have had access to high-grade ground lenses. That objection weakened considerably when archival records confirmed that Vermeer's contemporary, neighbor, and eventual estate executor in Delft was none other than Antoni van Leeuwenhoek—the pioneering microscopist who ground some of the finest optical lenses in Europe. While no surviving letter explicitly mentions them trading lenses, the intellectual proximity is striking.",
+      "options": [
+        "To argue that seventeenth-century Dutch artists kept optical tools strictly secret",
+        "To prove that van Leeuwenhoek painted the backgrounds of Vermeer's interiors",
+        "To counter the argument that Vermeer lacked access to advanced optical lenses in Delft",
+        "To show that Vermeer left written letters describing his microscope experiments"
+      ],
+      "correctOption": "To counter the argument that Vermeer lacked access to advanced optical lenses in Delft",
+      "explanation": "Mentioning van Leeuwenhoek—Vermeer's neighbor and estate executor—addresses skepticism about whether Vermeer could have encountered precision lenses."
+    },
+    {
+      "id": "t17-list-11",
+      "section": "listening",
+      "partLabel": "Lecture 3: Art History (Q11)",
+      "prompt": "What is the professor's attitude toward the claim that Vermeer merely 'traced' projected images?",
+      "scriptOrPassage": "Professor: Still, we need to push back against the sensationalist headline that Vermeer was 'cheating' by mechanically tracing photographs before photography existed. X-ray fluorescence scans of his canvases reveal pinholes at the vanishing point—meaning he used traditional chalk-string perspective lines—and numerous compositional revisions where he shifted a pitcher or removed a chair altogether. A camera obscura couldn't dictate his luminous ultramarine layering or his quiet psychological framing. At most, it served as a compositional viewfinder, not a mechanical shortcut.",
+      "options": [
+        "Skeptical, because physical canvas evidence shows deliberate painterly revisions and traditional perspective methods",
+        "Indifferent, because modern art historians no longer study seventeenth-century pigments",
+        "Convinced that Vermeer hid his canvases to conceal mechanical tracing marks",
+        "Enthusiastic, because X-ray scans confirmed he traced every outline directly from projections"
+      ],
+      "correctOption": "Skeptical, because physical canvas evidence shows deliberate painterly revisions and traditional perspective methods",
+      "explanation": "The professor pushes back against the 'cheating/tracing' claim by citing vanishing-point pinholes, compositional revisions, and color mastery."
+    },
+    {
+      "id": "t17-list-12",
+      "section": "listening",
+      "partLabel": "Lecture 3: Art History (Q12)",
+      "prompt": "Why did Vermeer's use of natural ultramarine pigment surprise art conservators?",
+      "scriptOrPassage": "Professor: One final material detail before we wrap up. Even in shadowed areas where other Dutch masters used cheaper smalt or indigo, Vermeer laid down costly natural ultramarine ground from Afghan lapis lazuli—a pigment more expensive by weight than gold. Conservators found ultramarine mixed subtly into his whitewashed walls and gray shadows, which explains why even his muted interior rooms seem to glow with cool daylight.",
+      "options": [
+        "He applied ultramarine only to the outer wooden frames of his paintings",
+        "He manufactured synthetic ultramarine in his own Delft workshop",
+        "He avoided blue pigments entirely in his later domestic scenes",
+        "He mixed the extraordinarily expensive pigment even into muted shadows and whitewashed walls"
+      ],
+      "correctOption": "He mixed the extraordinarily expensive pigment even into muted shadows and whitewashed walls",
+      "explanation": "Conservators were surprised to find precious natural ultramarine blended subtly into gray shadows and whitewashed walls rather than reserved only for bright blue garments."
+    },
+    {
+      "id": "t17-list-13",
+      "section": "listening",
+      "partLabel": "Lecture 4: Astrophysics (Q13)",
+      "prompt": "What fundamental challenge makes direct imaging of exoplanets so difficult?",
+      "scriptOrPassage": "Professor: When students first hear we have confirmed over five thousand exoplanets, they often imagine giant telescopes snapping crisp photos of distant worlds. In reality, direct imaging accounts for only a tiny fraction of discoveries. A Sun-like star outshines an Earth-sized planet by roughly ten billion to one in visible light. Trying to photograph that planet from thirty light-years away is like standing in New York and trying to spot a firefly hovering three inches beside a stadium searchlight in Los Angeles.",
+      "options": [
+        "Exoplanets orbit too rapidly for space telescopes to maintain focus",
+        "The host star's overwhelming brightness drowns out the faint light reflected by the planet",
+        "Interstellar dust completely blocks all visible wavelengths beyond ten light-years",
+        "Most exoplanets do not reflect any light from their host stars"
+      ],
+      "correctOption": "The host star's overwhelming brightness drowns out the faint light reflected by the planet",
+      "explanation": "The professor compares the ten-billion-to-one contrast ratio to spotting a firefly next to a distant searchlight."
+    },
+    {
+      "id": "t17-list-14",
+      "section": "listening",
+      "partLabel": "Lecture 4: Astrophysics (Q14)",
+      "prompt": "What physical property of an exoplanet can astronomers determine directly from the depth of a transit dip?",
+      "scriptOrPassage": "Professor: Because direct imaging is so hard, our workhorse method has been transit photometry—used by missions like Kepler and TESS. When a planet's orbit happens to align edge-on with our line of sight, it crosses in front of its star once per orbit and blocks a tiny fraction of starlight. A Jupiter-sized planet might dim a Sun-like star by about one percent; an Earth-sized planet dims it by less than one hundredth of a percent. By measuring the exact depth of that brightness dip—provided we know the star's radius—we immediately calculate the planet's physical radius.",
+      "options": [
+        "The planet's total mass and core iron content",
+        "The planet's exact surface atmospheric pressure",
+        "The planet's physical radius relative to its host star",
+        "The planet's axial tilt and seasonal length"
+      ],
+      "correctOption": "The planet's physical radius relative to its host star",
+      "explanation": "The depth of the starlight dip during a transit directly reveals the planet's radius once the star's size is known."
+    },
+    {
+      "id": "t17-list-15",
+      "section": "listening",
+      "partLabel": "Lecture 4: Astrophysics (Q15)",
+      "prompt": "Why do astronomers combine transit photometry with the radial velocity method?",
+      "scriptOrPassage": "Professor: Now, a transit tells you how big a planet is, but not how heavy it is. For mass, we turn to the radial velocity—or Doppler wobble—method. As a planet orbits, its gravity tugs the host star slightly back and forth, shifting the star's spectral lines toward blue when it moves toward us and toward red when it recedes. Combine the radius from a transit with the mass from radial velocity, and you get the planet's bulk density—which immediately distinguishes a dense rocky world from a puffy gas giant.",
+      "options": [
+        "To confirm whether the host star is older than our Sun",
+        "To calculate the planet's bulk density and determine whether it is rocky or gaseous",
+        "To detect moons that are too small to block starlight",
+        "To measure the distance between Earth and the planetary system"
+      ],
+      "correctOption": "To calculate the planet's bulk density and determine whether it is rocky or gaseous",
+      "explanation": "Radius (from transits) plus mass (from radial velocity) yields bulk density, distinguishing rocky planets from gas giants."
+    },
+    {
+      "id": "t17-list-16",
+      "section": "listening",
+      "partLabel": "Lecture 4: Astrophysics (Q16)",
+      "prompt": "What limitation of the transit method does the professor highlight?",
+      "scriptOrPassage": "Professor: Of course, transit photometry carries a huge geometric bias. If a planetary system is tilted face-on relative to Earth, its planets never pass between us and their star, so our photometers see a completely flat light curve. Even for a random sample of Earth-like orbits around Sun-like stars, fewer than one percent happen to line up closely enough to transit. That's why Kepler had to stare continuously at over 150,000 stars simultaneously just to catch a statistically meaningful sample.",
+      "options": [
+        "It fails whenever a star has more than one orbiting planet",
+        "It requires ground-based observatories in the Southern Hemisphere",
+        "It cannot detect planets larger than Neptune around Sun-like stars",
+        "It can only detect planets whose orbital planes happen to align nearly edge-on with Earth"
+      ],
+      "correctOption": "It can only detect planets whose orbital planes happen to align nearly edge-on with Earth",
+      "explanation": "The professor explains that geometric bias restricts transit detection to the tiny fraction of orbits aligned edge-on to Earth's line of sight."
+    },
+    {
+      "id": "t17-list-17",
+      "section": "listening",
+      "partLabel": "Campus Conversation 1: Registrar's Office (Q17)",
+      "prompt": "Why does the student visit the Registrar's Office?",
+      "scriptOrPassage": "Student: Hi, I checked my online degree audit this morning, and I noticed a problem. I took an introductory macroeconomics course at my community college last summer, and it shows up on my transcript as general elective credit instead of fulfilling the Economics 102 core requirement. Registrar Staff: Let me pull up your file. Yes, I see the three credits transferred, but the system defaulted to 'ECON-TR' because the course syllabus hasn't been evaluated by our Economics department yet.",
+      "options": [
+        "A transferred summer course was listed as an elective rather than a core requirement",
+        "Her GPA was miscalculated after the spring semester",
+        "She wants to drop Economics 102 before the add-drop deadline",
+        "Her community college transcript never arrived at the university"
+      ],
+      "correctOption": "A transferred summer course was listed as an elective rather than a core requirement",
+      "explanation": "The student explains that her summer macroeconomics course appeared as general elective credit instead of satisfying Economics 102."
+    },
+    {
+      "id": "t17-list-18",
+      "section": "listening",
+      "partLabel": "Campus Conversation 1: Registrar's Office (Q18)",
+      "prompt": "What must the student submit to have the course re-evaluated?",
+      "scriptOrPassage": "Registrar Staff: To reclassify it as Economics 102, you'll need to submit a Course Equivalency Petition through the student portal. Make sure you attach the full syllabus from the semester you took it—specifically the week-by-week topic list and textbook title, not just the two-sentence catalog description. Once you upload that, the Economics undergraduate chair reviews it within ten business days.",
+      "options": [
+        "Her graded final exam and lecture notes from the summer term",
+        "A new official transcript mailed directly from the community college",
+        "A Course Equivalency Petition accompanied by the full course syllabus",
+        "A short catalog description signed by her academic advisor"
+      ],
+      "correctOption": "A Course Equivalency Petition accompanied by the full course syllabus",
+      "explanation": "The registrar specifies that the petition requires the full syllabus with weekly topics and textbook title, not just a catalog blurb."
+    },
+    {
+      "id": "t17-list-19",
+      "section": "listening",
+      "partLabel": "Campus Conversation 1: Registrar's Office (Q19)",
+      "prompt": "How can the student register for Intermediate Macroeconomics next week while the petition is pending?",
+      "scriptOrPassage": "Student: Wait—registration for fall opens next Tuesday, and Intermediate Macroeconomics requires Econ 102 as a prerequisite. If the review takes ten business days, the portal is going to block me from enrolling! Registrar Staff: Good catch. Print out your petition confirmation receipt and email it to the Economics department coordinator today. They can issue a temporary prerequisite override code so you can hold your seat while the chair finishes the formal review.",
+      "options": [
+        "Enroll in Econ 102 again and drop it once the petition is approved",
+        "Wait until the second week of fall classes to add the course manually",
+        "Ask the Registrar's Office to waive the prerequisite permanently",
+        "Email her petition confirmation receipt to the Economics coordinator for a temporary override code"
+      ],
+      "correctOption": "Email her petition confirmation receipt to the Economics coordinator for a temporary override code",
+      "explanation": "The staff member advises emailing the petition receipt to the Economics department coordinator to obtain a temporary prerequisite override."
+    },
+    {
+      "id": "t17-list-20",
+      "section": "listening",
+      "partLabel": "Campus Conversation 2: University Library (Q20)",
+      "prompt": "Why is the student unable to check out the nineteenth-century maritime logbooks?",
+      "scriptOrPassage": "Student: Excuse me, I found three nineteenth-century shipping logbooks in the online catalog for my history thesis, but there's no 'Request for Pickup' button. Are they checked out? Librarian: No, they're housed in Special Collections on the fourth floor. Because the paper is fragile and irreplaceable, Special Collections materials are non-circulating—they can only be consulted inside the supervised reading room.",
+      "options": [
+        "Undergraduate students are not permitted to view nineteenth-century manuscripts",
+        "They are fragile archival items restricted to in-room use in Special Collections",
+        "They are currently undergoing digital scanning at an off-site facility",
+        "Another graduate student has placed an extended semester hold on them"
+      ],
+      "correctOption": "They are fragile archival items restricted to in-room use in Special Collections",
+      "explanation": "The librarian explains that Special Collections materials are non-circulating due to fragility and must be read in the supervised room."
+    },
+    {
+      "id": "t17-list-21",
+      "section": "listening",
+      "partLabel": "Campus Conversation 2: University Library (Q21)",
+      "prompt": "What items is the student permitted to bring into the Special Collections reading room?",
+      "scriptOrPassage": "Librarian: Before you head up, remember our reading room rules. Backpacks, water bottles, and ink pens have to stay in the free lockers outside the glass doors. You're welcome to bring a laptop, a smartphone for non-flash photography, and loose sheets of paper with a graphite pencil—we even provide foam cradles so the spines don't crack when you open the logbooks.",
+      "options": [
+        "A laptop, a smartphone without flash, loose paper, and a graphite pencil",
+        "A small backpack, a sealed water bottle, and a ballpoint pen",
+        "Any personal belongings as long as they stay under the reading table",
+        "Only a printed notebook and a library-issued tablet"
+      ],
+      "correctOption": "A laptop, a smartphone without flash, loose paper, and a graphite pencil",
+      "explanation": "Backpacks, water bottles, and ink pens must remain in lockers, whereas laptops, non-flash phones, loose paper, and pencils are allowed."
+    },
+    {
+      "id": "t17-list-22",
+      "section": "listening",
+      "partLabel": "Campus Conversation 2: University Library (Q22)",
+      "prompt": "Why does the librarian recommend submitting the archival retrieval request today rather than tomorrow morning?",
+      "scriptOrPassage": "Student: Great, I'll come back tomorrow at nine when the reading room opens. Librarian: One quick tip—submit the online retrieval slip before four o'clock this afternoon. Our maritime boxes are stored in the climate-controlled sub-basement vault, and our archivist only runs two retrieval pulls a day, at 10 a.m. and 3 p.m. If you submit it now, the boxes will be waiting on the cart when you walk in at nine.",
+      "options": [
+        "The maritime logbooks are being moved to an exhibit hall tomorrow afternoon",
+        "The online catalog undergoes scheduled maintenance every weekday morning",
+        "Vault retrievals only run twice daily, so submitting now ensures the boxes are ready at 9 a.m.",
+        "First-time visitors must wait 24 hours after registering for a library card"
+      ],
+      "correctOption": "Vault retrievals only run twice daily, so submitting now ensures the boxes are ready at 9 a.m.",
+      "explanation": "Because the archivist only pulls boxes from the sub-basement vault at 10 a.m. and 3 p.m., submitting before 4 p.m. today avoids waiting tomorrow."
+    },
+    {
+      "id": "t17-list-23",
+      "section": "listening",
+      "partLabel": "Campus Conversation 3: Lab Advisor (Q23)",
+      "prompt": "Why does the lab advisor ask the student to postpone running the spectrometer assay until Wednesday?",
+      "scriptOrPassage": "Student: Dr. Morales, I finished prepping the twenty polymer samples—can I run them on the infrared spectrometer this afternoon? Advisor: Hold off until Wednesday morning. The facility technician is recalibrating the laser interferometer right now because last week's baseline scans drifted by two percent. If you run your batch today, we won't be able to trust the absorption peaks for your fellowship poster.",
+      "options": [
+        "The polymer samples need 48 additional hours to cure in the drying oven",
+        "The student has not yet completed the online chemical safety quiz",
+        "Another graduate student reserved the spectrometer for the entire week",
+        "The spectrometer's laser interferometer is being recalibrated after baseline drift"
+      ],
+      "correctOption": "The spectrometer's laser interferometer is being recalibrated after baseline drift",
+      "explanation": "Dr. Morales explains that baseline scans drifted by 2%, so the technician is recalibrating the interferometer."
+    },
+    {
+      "id": "t17-list-24",
+      "section": "listening",
+      "partLabel": "Campus Conversation 3: Lab Advisor (Q24)",
+      "prompt": "What does Dr. Morales suggest the student work on before Wednesday's lab run?",
+      "scriptOrPassage": "Student: That makes sense—I definitely don't want noisy data on the poster. Should I just wait until Wednesday then? Advisor: Not at all. While the instrument is down, store the samples in the desiccator cabinet so they don't absorb humidity, and draft your methods section plus the comparison table from last month's pilot run. If you email me that draft by Tuesday evening, I'll mark it up before we plug in Wednesday's new spectra.",
+      "options": [
+        "Store the samples in the desiccator and draft the methods section and pilot comparison table",
+        "Help the facility technician align the spectrometer's optical mirrors",
+        "Submit the fellowship poster abstract without including absorption spectra",
+        "Prepare twenty additional polymer samples with a different solvent"
+      ],
+      "correctOption": "Store the samples in the desiccator and draft the methods section and pilot comparison table",
+      "explanation": "Dr. Morales advises protecting the samples from humidity in the desiccator and drafting the methods section and comparison table."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

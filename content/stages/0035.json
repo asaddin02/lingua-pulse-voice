@@ -1,0 +1,198 @@
+{
+  "stageId": 35,
+  "stageNumber": 35,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Quick Cafe Counter Roleplay",
+  "focusTag": "ordering_polite",
+  "grammarFocus": "Polite ordering & paying by card/cash",
+  "vocabTheme": "Receipt, size, dine-in, takeaway",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Polite ordering & paying by card/cash",
+    "grammarSummary": "At a busy cafe counter, state your drink size, dine-in or takeaway preference, and payment method politely using \"Can I have...\", \"I'd like...\", and \"Can I pay by card?\".",
+    "grammarFormula": "Can I have [item], please? / I'd like [item] / Could you pass the [item]?",
+    "grammarExamples": [
+      "I'd like a medium cappuccino to go, please.",
+      "Can I pay by card, and could I get a receipt?",
+      "That will be for dine-in, please."
+    ],
+    "indonesianNote": "Saat membayar di kasir kafe, gunakan \"Can I pay by card?\" untuk kartu atau \"I'll pay in cash\" untuk tunai, dan sebutkan \"receipt\" (dibaca /rɪˈsiːt/, huruf p tidak dibunyikan) jika membutuhkan struk.",
+    "vocab": [
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "ipa": "/rɪˈsiːt/",
+        "meaningEn": "A printed or digital proof of payment",
+        "glossId": "struk pembayaran",
+        "example": "Could I have a paper receipt for my coffee?"
+      },
+      {
+        "word": "size",
+        "pos": "noun",
+        "ipa": "/saɪz/",
+        "meaningEn": "How small, medium, or large a drink is",
+        "glossId": "ukuran",
+        "example": "What size would you like for your iced tea?"
+      },
+      {
+        "word": "dine-in",
+        "pos": "noun",
+        "ipa": "/ˈdaɪn ɪn/",
+        "meaningEn": "Eating or drinking inside the cafe",
+        "glossId": "makan di tempat",
+        "example": "Our lunch order is for dine-in today."
+      },
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaningEn": "Food or drinks packed to carry outside",
+        "glossId": "dibawa pulang",
+        "example": "Two sandwiches for takeaway, please."
+      },
+      {
+        "word": "cash",
+        "pos": "noun",
+        "ipa": "/kæʃ/",
+        "meaningEn": "Paper bills and coins used for payment",
+        "glossId": "uang tunai",
+        "example": "Sorry, do you accept cash at this counter?"
+      },
+      {
+        "word": "counter",
+        "pos": "noun",
+        "ipa": "/ˈkaʊntər/",
+        "meaningEn": "The front desk where you order and pay",
+        "glossId": "meja kasir",
+        "example": "Please pick up your latte at the side counter."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s35-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You step up to a neighborhood coffee shop counter before your morning commute. The cashier smiles and greets you.",
+      "npcLine": "Hi there! What can I get started for you today?",
+      "prompt": "Order a drink politely and mention the size.",
+      "targetSentence": "Hi! Can I have a medium iced latte, please?",
+      "options": [
+        "Hi! Can I have a medium iced latte, please?",
+        "Hi! Can I having a medium iced latte, please?",
+        "Give me one medium iced latte right now.",
+        "Hi! I want an iced latte, no size needed."
+      ],
+      "correctOption": "Hi! Can I have a medium iced latte, please?",
+      "explanation": "\"Can I have... please?\" is polite, clear, and includes the drink size."
+    },
+    {
+      "id": "s35-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The cashier taps your drink into the screen and asks if you are staying.",
+      "npcLine": "Sure thing! Is that for dine-in or takeaway?",
+      "prompt": "Let them know you are taking it with you.",
+      "targetSentence": "Takeaway, please—I need to catch my train.",
+      "options": [
+        "Takeaway now, make it fast for my train.",
+        "Dine-in, please—I need to catch my train.",
+        "Takeaway, please—I need to catch my train.",
+        "Yes, please—I am going to the train station."
+      ],
+      "correctOption": "Takeaway, please—I need to catch my train.",
+      "explanation": "Answering \"Takeaway, please\" clearly tells the barista to use a to-go cup."
+    },
+    {
+      "id": "s35-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You spot fresh pastries in the glass display case and want to add one.",
+      "npcLine": "Would you like anything to eat with your coffee?",
+      "prompt": "Politely add a snack to your order.",
+      "targetSentence": "Yes, I'd like a cheese croissant as well, please.",
+      "options": [
+        "Yes, I liking a cheese croissant as well, please.",
+        "Yes, I'd like a cheese croissant as well, please.",
+        "Put a cheese croissant in my bag right now.",
+        "No thanks, I already ordered a medium iced latte."
+      ],
+      "correctOption": "Yes, I'd like a cheese croissant as well, please.",
+      "explanation": "\"I'd like... as well, please\" smoothly adds an extra item to an order."
+    },
+    {
+      "id": "s35-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The cashier rings up your total and waits for your payment.",
+      "npcLine": "Your total comes to seven dollars fifty. How would you like to pay?",
+      "prompt": "Ask politely if you can pay using your card.",
+      "targetSentence": "Can I pay by card, please?",
+      "options": [
+        "Can I pay in cash, please?",
+        "Can I pay by card, please?",
+        "Can I paying by card, please?",
+        "Take my card and pay it now."
+      ],
+      "correctOption": "Can I pay by card, please?",
+      "explanation": "Use \"pay by card\" (or \"pay in cash\") for payment methods."
+    },
+    {
+      "id": "s35-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your card payment goes through and the screen asks about a receipt.",
+      "npcLine": "All set! Would you like a printed receipt?",
+      "prompt": "Politely ask for the receipt for your work expenses.",
+      "targetSentence": "Yes, please, could I have the receipt?",
+      "options": [
+        "Yes, please, could I have the receipt?",
+        "No thanks, I don't need a receipt today.",
+        "Give me the printed receipt right now.",
+        "Yes, please, could I having the receipt?"
+      ],
+      "correctOption": "Yes, please, could I have the receipt?",
+      "explanation": "\"Yes, please, could I have...\" keeps the checkout polite from start to finish."
+    },
+    {
+      "id": "s35-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your friendly closing line aloud as you pick up your order.",
+      "targetSentence": "Thank you so much for the coffee—have a great day!",
+      "phoneticTip": "Stress \"Thank you\" and \"great day\" with a warm smile.",
+      "explanation": "A polite thank-you closes any cafe counter interaction naturally."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s35-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 34,
+      "prompt": "[Review from Stage 34] Complete: \"My sister ___ tomato pasta every Friday.\"",
+      "targetSentence": "My sister cooks tomato pasta every Friday.",
+      "options": [
+        "is cook",
+        "cooking",
+        "cook",
+        "cooks"
+      ],
+      "correctOption": "cooks",
+      "explanation": "Reviews Stage 34 third-person singular -s verb form."
+    },
+    {
+      "id": "s35-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 10,
+      "prompt": "[Review from Stage 10] Complete the question: \"___ this your room key?\"",
+      "targetSentence": "Is this your room key?",
+      "options": [
+        "Do",
+        "Are",
+        "Is",
+        "Am"
+      ],
+      "correctOption": "Is",
+      "explanation": "Reviews Stage 10 singular yes/no question with \"Is this...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

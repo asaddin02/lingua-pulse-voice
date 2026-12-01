@@ -1,0 +1,325 @@
+{
+  "stageId": 314,
+  "stageNumber": 314,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Participle Clauses for Concise Explanations",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Built with..., Designed to..., Having tested...",
+  "vocabTheme": "System overviews, case studies",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Built with..., Designed to..., Having tested...",
+    "grammarSummary": "Pack rich system overviews and case-study summaries into crisp B2+ sentences using past and perfect participle clauses (\"Built with...\", \"Designed to...\", \"Having tested...\"), always ensuring the main-clause subject matches the participle's implied subject.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "Designed to survive regional outages, our payment ledger replicates asynchronously across three zones.",
+      "Having tested four queueing engines, we might want to standardize on managed streams for Q4.",
+      "What matters most is keeping the main-clause subject identical to the participle's subject so explanations stay crystal clear."
+    ],
+    "indonesianNote": "Klausa partisipel seperti \"Built with...\", \"Designed to...\", dan \"Having tested...\" membuat ringkasan arsitektur dan studi kasus jauh lebih padat. Pastikan subjek di klausa utama selalu sama dengan pelaku/objek di klausa partisipel agar kalimat tidak rancu (dangling modifier).",
+    "vocab": [
+      {
+        "word": "modular",
+        "pos": "adjective",
+        "ipa": "/ˈmɑːdʒələr/",
+        "meaningEn": "Built from independent, interchangeable components for easier maintenance",
+        "glossId": "berarsitektur modular",
+        "example": "Designed as a modular pipeline, the service swaps payment gateways in minutes."
+      },
+      {
+        "word": "fault-tolerant",
+        "pos": "adjective",
+        "ipa": "/ˈfɔːlt ˌtɑːlərənt/",
+        "meaningEn": "Capable of operating smoothly even when individual components fail",
+        "glossId": "tahan terhadap kegagalan",
+        "example": "Built with fault-tolerant workers, our queue never drops verified orders."
+      },
+      {
+        "word": "case study",
+        "pos": "noun",
+        "ipa": "/keɪs ˈstʌdi/",
+        "meaningEn": "Detailed real-world analysis showing how a solution delivered results",
+        "glossId": "studi kasus nyata",
+        "example": "Published last week, our fintech case study drove forty enterprise inquiries."
+      },
+      {
+        "word": "streamlined",
+        "pos": "adjective",
+        "ipa": "/ˈstriːmlaɪnd/",
+        "meaningEn": "Simplified and optimized by removing unnecessary steps or friction",
+        "glossId": "lebih ramping dan efisien",
+        "example": "Having audited every form field, we launched a streamlined onboarding flow."
+      },
+      {
+        "word": "benchmarking",
+        "pos": "noun",
+        "ipa": "/ˈbɛntʃmɑːrkɪŋ/",
+        "meaningEn": "Measuring system performance systematically against clear baselines",
+        "glossId": "pengujian tolok ukur",
+        "example": "Backed by rigorous benchmarking, the proposal passed architecture review quickly."
+      },
+      {
+        "word": "scalable",
+        "pos": "adjective",
+        "ipa": "/ˈskeɪləbəl/",
+        "meaningEn": "Able to handle growing workloads cleanly without major redesign",
+        "glossId": "mudah diskalakan",
+        "example": "Built on stateless containers, the API remains scalable during holiday spikes."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s314-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to combine a participle clause with polite hedging.",
+      "targetSentence": "Having tested both search indexes, we might want to adopt the modular engine.",
+      "wordTiles": [
+        "having",
+        "tested",
+        "both",
+        "search",
+        "indexes",
+        "we",
+        "might",
+        "want",
+        "to",
+        "adopt",
+        "the",
+        "modular",
+        "engine",
+        "had",
+        "testing"
+      ],
+      "hint": "Start with \"Having tested...\" followed by \"we might want to...\".",
+      "explanation": "Perfect participle \"Having + past participle\" shows a completed step leading directly to a recommendation."
+    },
+    {
+      "id": "s314-ex02",
+      "type": "word_bank",
+      "prompt": "Build a concise cleft overview emphasizing architectural clarity.",
+      "targetSentence": "What matters most is keeping our fault-tolerant architecture simple enough to debug.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "is",
+        "keeping",
+        "our",
+        "fault",
+        "tolerant",
+        "architecture",
+        "simple",
+        "enough",
+        "to",
+        "debug",
+        "which",
+        "kept"
+      ],
+      "hint": "Start with \"What matters most is keeping...\".",
+      "explanation": "Concise architectural principles shine in executive case studies."
+    },
+    {
+      "id": "s314-ex03",
+      "type": "word_bank",
+      "prompt": "Order the tiles to pair a concessive clause with a system overview.",
+      "targetSentence": "Despite running on lean hardware, our streamlined gateway handles ten thousand requests.",
+      "wordTiles": [
+        "despite",
+        "running",
+        "on",
+        "lean",
+        "hardware",
+        "our",
+        "streamlined",
+        "gateway",
+        "handles",
+        "ten",
+        "thousand",
+        "requests",
+        "although",
+        "ran"
+      ],
+      "hint": "Start with \"Despite running...\".",
+      "explanation": "Compact gerund and participial phrases pack impressive density into one clean sentence."
+    },
+    {
+      "id": "s314-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the past participle opener: \"___ with zero-trust principles, the portal isolates every enterprise tenant.\"",
+      "targetSentence": "Built with zero-trust principles, the portal isolates every enterprise tenant.",
+      "options": [
+        "To built",
+        "Having build",
+        "Building",
+        "Built"
+      ],
+      "correctOption": "Built",
+      "explanation": "Passive meaning (\"Because it is built with...\") uses the past participle \"Built\" when \"the portal\" is the main subject."
+    },
+    {
+      "id": "s314-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the case-study deduction: \"Backed by clean benchmarking data, the client ___ approved our scalable tier on the spot.\"",
+      "targetSentence": "Backed by clean benchmarking data, the client must have approved our scalable tier on the spot.",
+      "options": [
+        "must has",
+        "might had",
+        "could to",
+        "must have"
+      ],
+      "correctOption": "must have",
+      "explanation": "Combines a concise past participle opener with confident B2+ past deduction."
+    },
+    {
+      "id": "s314-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the dangling participle modifier.",
+      "flawedSentence": "Having benchmarked the new cluster, checkout latency dropped by forty percent overnight.",
+      "targetSentence": "Having benchmarked the new cluster, our platform team cut checkout latency by forty percent.",
+      "options": [
+        "Having been benchmarking the cluster, latency dropped forty percent by itself.",
+        "Benchmarked the new cluster, checkout latency was cutting forty percent overnight.",
+        "Having benchmarked the new cluster, our platform team cut checkout latency by forty percent.",
+        "Having benchmarked the new cluster, checkout latency dropped by forty percent overnight."
+      ],
+      "correctOption": "Having benchmarked the new cluster, our platform team cut checkout latency by forty percent.",
+      "explanation": "Checkout latency cannot benchmark a cluster—the main-clause subject MUST be the agent who did the benchmarking (\"our platform team\")."
+    },
+    {
+      "id": "s314-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact case-study sentence.",
+      "targetSentence": "Had we not published that fault-tolerant case study, our enterprise team could have lost two renewals.",
+      "hint": "Listen for \"fault-tolerant case study\" and \"could have lost\".",
+      "explanation": "Connects crisp technical storytelling directly to enterprise revenue impact."
+    },
+    {
+      "id": "s314-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this concise system overview aloud with executive clarity.",
+      "targetSentence": "Designed to stay scalable in spite of seasonal surges, our modular API powers twelve markets.",
+      "phoneticTip": "Pause lightly after \"surges\" and stress \"scalable\", \"modular\", and \"twelve markets\".",
+      "explanation": "Opening with \"Designed to...\" immediately communicates architectural intent."
+    },
+    {
+      "id": "s314-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Setelah menguji tiga penyedia pembayaran, kami merancang gerbang modular yang tetap tahan gangguan saat trafik melonjak.",
+      "prompt": "Translate into English: \"Setelah menguji tiga penyedia pembayaran, kami merancang gerbang modular yang tetap tahan gangguan saat trafik melonjak.\"",
+      "targetSentence": "Having tested three payment providers, we designed a modular gateway that stays fault-tolerant during traffic spikes.",
+      "options": [
+        "Having tested three payment providers, we designed a modular gateway that stays fault-tolerant during traffic spikes.",
+        "Before testing any payment providers, the gateway crashed during moderate traffic.",
+        "Having designed traffic spikes, three payment providers tested our modular office.",
+        "We never tested payment providers because our legacy gateway was already fault-tolerant."
+      ],
+      "correctOption": "Having tested three payment providers, we designed a modular gateway that stays fault-tolerant during traffic spikes.",
+      "explanation": "\"Setelah menguji...\" diterjemahkan sangat ringkas dengan klausa partisipel sempurna \"Having tested...\"."
+    },
+    {
+      "id": "s314-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into natural Indonesian: \"Built with streamlined APIs, the platform might have cut partner integration time in half.\"",
+      "targetSentence": "Dibangun dengan API yang lebih ramping, platform ini mungkin telah memangkas waktu integrasi mitra hingga setengahnya.",
+      "options": [
+        "Waktu integrasi mitra baru akan diukur setelah platform selesai dibangun tahun depan.",
+        "Dibangun dengan API yang lebih ramping, platform ini mungkin telah memangkas waktu integrasi mitra hingga setengahnya.",
+        "API yang terlalu rumit membuat waktu integrasi mitra bertambah dua kali lipat.",
+        "Platform ini belum memiliki API sehingga mitra harus mengunggah berkas secara manual."
+      ],
+      "correctOption": "Dibangun dengan API yang lebih ramping, platform ini mungkin telah memangkas waktu integrasi mitra hingga setengahnya.",
+      "explanation": "\"Built with streamlined APIs\" secara alami diterjemahkan menjadi \"Dibangun dengan API yang lebih ramping\"."
+    },
+    {
+      "id": "s314-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each system-overview term with its Indonesian meaning.",
+      "targetSentence": "Matched four system overview vocabulary items.",
+      "pairs": [
+        {
+          "left": "modular",
+          "right": "berarsitektur modular"
+        },
+        {
+          "left": "fault-tolerant",
+          "right": "tahan terhadap kegagalan"
+        },
+        {
+          "left": "streamlined",
+          "right": "lebih ramping dan efisien"
+        },
+        {
+          "left": "scalable",
+          "right": "mudah diskalakan"
+        }
+      ],
+      "explanation": "Core descriptive adjectives for executive architecture briefs and case studies."
+    },
+    {
+      "id": "s314-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this executive case-study review into natural order.",
+      "targetSentence": "Editor: Your architecture case study has great numbers, yet the opening paragraph feels dense. Architect: Good catch—I'd rather you trimmed the history so we open straight with the system design. Editor: Perfect; starting with 'Built on modular workers, the ledger cut billing lag by sixty percent' hooks readers immediately.",
+      "dialogueLines": [
+        {
+          "speaker": "Editor",
+          "text": "Perfect; starting with 'Built on modular workers, the ledger cut billing lag by sixty percent' hooks readers immediately."
+        },
+        {
+          "speaker": "Editor",
+          "text": "Your architecture case study has great numbers, yet the opening paragraph feels dense."
+        },
+        {
+          "speaker": "Architect",
+          "text": "Good catch—I'd rather you trimmed the history so we open straight with the system design."
+        }
+      ],
+      "correctOrder": [
+        "Editor: Your architecture case study has great numbers, yet the opening paragraph feels dense.",
+        "Architect: Good catch—I'd rather you trimmed the history so we open straight with the system design.",
+        "Editor: Perfect; starting with 'Built on modular workers, the ledger cut billing lag by sixty percent' hooks readers immediately."
+      ],
+      "explanation": "Spot verbose opening -> align on concise focus -> rewrite with a punchy participle opener."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s314-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 312,
+      "prompt": "[Review from Stage 312] Complete the past regret structure: \"If only we ___ validated pricing before building custom workflows.\"",
+      "targetSentence": "If only we had validated pricing before building custom workflows.",
+      "options": [
+        "had",
+        "did",
+        "has",
+        "would have"
+      ],
+      "correctOption": "had",
+      "explanation": "Reviews Stage 312 \"If only + past perfect\" for past regrets."
+    },
+    {
+      "id": "s314-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 313,
+      "prompt": "[Review from Stage 313] Choose the stress-shifted adjective: \"Her ___ breakdown clarified why enterprise churn spiked in Q2.\"",
+      "targetSentence": "Her analytical breakdown clarified why enterprise churn spiked in Q2.",
+      "options": [
+        "degraded",
+        "analytical",
+        "premature",
+        "neutral"
+      ],
+      "correctOption": "analytical",
+      "explanation": "Reviews Stage 313 word-family vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

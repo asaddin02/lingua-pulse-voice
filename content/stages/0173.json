@@ -1,0 +1,266 @@
+{
+  "stageId": 173,
+  "stageNumber": 173,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Rising & Falling Intonation in Opinions",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Sounding polite rather than blunt",
+  "vocabTheme": "Feedback, suggestions, debates",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Polite Rising vs. Confident Falling Pitch Contours",
+    "grammarSummary": "Use a gentle fall-rise pitch (↘↗) on polite suggestions and soft disagreements so you sound open, and a clean falling pitch (↘) when finishing a firm recommendation.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "I think that draft works well ↗, though the intro feels long ↘.",
+      "Could we test a simpler pitch ↗ before finalizing the slide ↘?",
+      "Keeping a calm rhythm helps constructive feedback sound supportive ↘."
+    ],
+    "indonesianNote": "Intonasi datar atau turun terlalu tajam di akhir kalimat saran bisa terdengar memerintah dalam bahasa Inggris. Naikkan nada sedikit pada bagian pembuka seperti \"I think...\" atau \"Maybe we could...\" agar masukan terdengar ramah dan terbuka.",
+    "vocab": [
+      {
+        "word": "intonation",
+        "pos": "noun",
+        "ipa": "/ˌɪntəˈneɪʃən/",
+        "meaningEn": "The rise and fall of voice pitch while speaking",
+        "glossId": "intonasi",
+        "example": "Warm intonation turns critical feedback into helpful coaching."
+      },
+      {
+        "word": "blunt",
+        "pos": "adjective",
+        "ipa": "/blʌnt/",
+        "meaningEn": "Speaking too directly without softening your message",
+        "glossId": "terlalu terus terang",
+        "example": "A sharp falling tone can make an honest comment sound blunt."
+      },
+      {
+        "word": "constructive",
+        "pos": "adjective",
+        "ipa": "/kənˈstrʌktɪv/",
+        "meaningEn": "Helpful and intended to improve someone's work",
+        "glossId": "membangun",
+        "example": "Her constructive feedback helped me tighten the closing paragraph."
+      },
+      {
+        "word": "pitch",
+        "pos": "noun",
+        "ipa": "/pɪtʃ/",
+        "meaningEn": "How high or low a spoken voice sounds",
+        "glossId": "tinggi rendah nada suara",
+        "example": "Lift your pitch slightly when inviting teammates to share ideas."
+      },
+      {
+        "word": "hesitate",
+        "pos": "verb",
+        "ipa": "/ˈhɛzɪteɪt/",
+        "meaningEn": "To pause briefly before speaking or making a decision",
+        "glossId": "ragu-ragu",
+        "example": "Don't hesitate to suggest a different angle during our review."
+      },
+      {
+        "word": "emphasis",
+        "pos": "noun",
+        "ipa": "/ˈɛmfəsɪs/",
+        "meaningEn": "Extra vocal stress placed on an important word",
+        "glossId": "penekanan",
+        "example": "Shifting emphasis onto one word can completely change your meaning."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s173-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this polite suggestion with a gentle rising pitch at the comma.",
+      "targetSentence": "I think the layout looks clean ↗, though the chart needs labels ↘.",
+      "phoneticTip": "Lift your voice gently on \"clean\" to signal an upcoming suggestion, then fall calmly on \"labels\".",
+      "explanation": "A rise-then-fall contour softens criticism in peer reviews."
+    },
+    {
+      "id": "s173-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice turning a blunt order into an open suggestion using rising pitch.",
+      "targetSentence": "Maybe we could shorten the opening ↗ so listeners stay engaged ↘.",
+      "phoneticTip": "Keep \"Maybe we could\" light and warm; stress \"short-\" and \"-gaged\".",
+      "explanation": "Hedging plus a smooth pitch contour invites collaboration."
+    },
+    {
+      "id": "s173-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this polite disagreement aloud without sounding sharp.",
+      "targetSentence": "I see why you like that sound ↗, yet simpler phrasing works better ↘.",
+      "phoneticTip": "Use a friendly fall-rise on \"sound\" before gliding down on \"better\".",
+      "explanation": "Fall-rise intonation signals respect even while disagreeing."
+    },
+    {
+      "id": "s173-ex04",
+      "type": "speak_phrase",
+      "prompt": "Deliver this encouraging feedback with clear stress on the positive word.",
+      "targetSentence": "Your delivery had great rhythm ↘, and your closing felt truly right ↘.",
+      "phoneticTip": "Give clear vocal stress to \"great\" and \"right\" with a steady downward finish.",
+      "explanation": "Confident falling pitch makes praise sound sincere and grounded."
+    },
+    {
+      "id": "s173-ex05",
+      "type": "speak_phrase",
+      "prompt": "Ask this follow-up question with rising pitch to keep the debate open.",
+      "targetSentence": "Do you think we should stress the savings ↗ or the speed ↘?",
+      "phoneticTip": "Rise on \"savings\" and fall on \"speed\" for natural choice-question melody.",
+      "explanation": "Alternative questions rise on the first option and fall on the final option."
+    },
+    {
+      "id": "s173-ex06",
+      "type": "speak_phrase",
+      "prompt": "Practice softening a concern by lowering pitch gently at the end.",
+      "targetSentence": "I'm not sure that pitch fits ↗, so could we try another angle ↗?",
+      "phoneticTip": "Avoid clipping \"fits\" abruptly; glide smoothly into the polite question.",
+      "explanation": "Ending a soft question with a gentle rise encourages dialogue."
+    },
+    {
+      "id": "s173-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/ʃ/ vs /tʃ/).",
+      "targetSentence": "share",
+      "options": [
+        "share",
+        "chair"
+      ],
+      "correctOption": "share",
+      "minimalPair": {
+        "targetWord": "share",
+        "contrastWord": "chair",
+        "targetIpa": "/ʃɛər/",
+        "contrastIpa": "/tʃɛər/",
+        "phonemeContrast": "/ʃ/ vs /tʃ/"
+      },
+      "phoneticTip": "Notice the smooth, continuous airflow of /ʃ/ in \"share\" without a /t/ burst.",
+      "explanation": "\"Share\" starts with fricative /ʃ/, whereas \"chair\" begins with affricate /tʃ/."
+    },
+    {
+      "id": "s173-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and pick the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "light",
+        "right"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "For /r/ in \"right\", bunch your tongue back without touching the ridge behind your teeth.",
+      "explanation": "\"Right\" begins with /r/, contrasting with alveolar /l/ in \"light\"."
+    },
+    {
+      "id": "s173-ex09",
+      "type": "listen_type",
+      "prompt": "Listen and type this polite way to adjust a teammate's suggestion.",
+      "targetSentence": "I think your pitch sounds strong, though we could trim one slide.",
+      "hint": "Listen for \"pitch sounds strong\" and \"trim one slide\".",
+      "explanation": "Reinforces listening for balanced feedback phrases."
+    },
+    {
+      "id": "s173-ex10",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the feedback coaching line.",
+      "targetSentence": "Try softening your tone so your suggestion sounds right and helpful.",
+      "hint": "Starts with \"Try softening your tone\".",
+      "explanation": "Connects tone awareness directly to practical workplace phrasing."
+    },
+    {
+      "id": "s173-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this presentation rehearsal feedback in natural order.",
+      "targetSentence": "Tariq: Did my opening sound too blunt during the mock debate? Clara: Your points were clear, though a softer rise on maybe helps. Tariq: Got it, I will lighten my pitch on the second try.",
+      "dialogueLines": [
+        {
+          "speaker": "Tariq",
+          "text": "Got it, I will lighten my pitch on the second try."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Did my opening sound too blunt during the mock debate?"
+        },
+        {
+          "speaker": "Clara",
+          "text": "Your points were clear, though a softer rise on maybe helps."
+        }
+      ],
+      "correctOrder": [
+        "Tariq: Did my opening sound too blunt during the mock debate?",
+        "Clara: Your points were clear, though a softer rise on maybe helps.",
+        "Tariq: Got it, I will lighten my pitch on the second try."
+      ],
+      "explanation": "Self-check question -> constructive pitch advice -> adjustment."
+    },
+    {
+      "id": "s173-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick design-critique exchange.",
+      "targetSentence": "Kenji: Should we stress the price or the battery life first? Dewi: I think battery life hooks listeners right away. Kenji: Great, then I will emphasize that point with a calm pause.",
+      "dialogueLines": [
+        {
+          "speaker": "Kenji",
+          "text": "Great, then I will emphasize that point with a calm pause."
+        },
+        {
+          "speaker": "Dewi",
+          "text": "I think battery life hooks listeners right away."
+        },
+        {
+          "speaker": "Kenji",
+          "text": "Should we stress the price or the battery life first?"
+        }
+      ],
+      "correctOrder": [
+        "Kenji: Should we stress the price or the battery life first?",
+        "Dewi: I think battery life hooks listeners right away.",
+        "Kenji: Great, then I will emphasize that point with a calm pause."
+      ],
+      "explanation": "Choice question -> clear recommendation -> delivery commitment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s173-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 168,
+      "prompt": "[Review from Stage 168] Which word begins with voiced /ð/ rather than voiceless /θ/?",
+      "targetSentence": "Although it rained, they stayed until sunset.",
+      "options": [
+        "they",
+        "three",
+        "think",
+        "thank"
+      ],
+      "correctOption": "they",
+      "explanation": "Reviews Stage 168: \"they\" uses voiced /ð/ with vocal cord vibration."
+    },
+    {
+      "id": "s173-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 172,
+      "prompt": "[Review from Stage 172] Complete the wish: \"I wish I ___ speak calmly during tough Q&A sessions.\"",
+      "targetSentence": "I wish I could speak calmly during tough Q&A sessions.",
+      "options": [
+        "will",
+        "could",
+        "shall",
+        "can"
+      ],
+      "correctOption": "could",
+      "explanation": "Reviews Stage 172: use \"could\" after \"I wish\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

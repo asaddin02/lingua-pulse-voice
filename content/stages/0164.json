@@ -1,0 +1,317 @@
+{
+  "stageId": 164,
+  "stageNumber": 164,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2+",
+  "title": "Mock Casual Coffee Interview",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Full A2 conversational flow",
+  "vocabTheme": "Background, habits, plans",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Full A2 conversational flow",
+    "grammarSummary": "In a relaxed coffee chat or casual interview, blend past background, daily habits, and future goals into smooth answers using conjunctions (and, but, because, so) and pronouns (it, them, him, her).",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "I studied design in Yogyakarta, and I have worked with small brands for two years.",
+      "I usually start work at eight because mornings are quiet, so I finish early.",
+      "Next year, I want to lead bigger projects and share them with international teams."
+    ],
+    "indonesianNote": "Dalam wawancara santai sambil minum kopi, jangan hanya menjawab \"yes\" atau \"no\". Kembangkan jawaban dengan pola: fakta utama + alasan (because/so) atau contoh singkat (and/but).",
+    "vocab": [
+      {
+        "word": "background",
+        "pos": "noun",
+        "ipa": "/ˈbækɡraʊnd/",
+        "meaningEn": "Your past education, work, and life experience",
+        "glossId": "latar belakang",
+        "example": "Could you tell me a bit about your background?"
+      },
+      {
+        "word": "strength",
+        "pos": "noun",
+        "ipa": "/strɛŋθ/",
+        "meaningEn": "A useful skill or quality you are good at",
+        "glossId": "kelebihan",
+        "example": "My main strength is staying calm under tight deadlines."
+      },
+      {
+        "word": "routine",
+        "pos": "noun",
+        "ipa": "/ruːˈtiːn/",
+        "meaningEn": "The regular order of things you do each day",
+        "glossId": "rutinitas",
+        "example": "A simple morning routine helps me stay focused."
+      },
+      {
+        "word": "goal",
+        "pos": "noun",
+        "ipa": "/ɡoʊl/",
+        "meaningEn": "Something important you hope to achieve in the future",
+        "glossId": "tujuan",
+        "example": "My goal this year is speaking English confidently at work."
+      },
+      {
+        "word": "collaborate",
+        "pos": "verb",
+        "ipa": "/kəˈlæbəreɪt/",
+        "meaningEn": "To work together with other people on a task",
+        "glossId": "bekerja sama",
+        "example": "I enjoy opportunities to collaborate with friendly teammates."
+      },
+      {
+        "word": "curious",
+        "pos": "adjective",
+        "ipa": "/ˈkjʊriəs/",
+        "meaningEn": "Eager to learn new things and ask questions",
+        "glossId": "ingin tahu",
+        "example": "I stay curious and read design articles every weekend."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s164-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to introduce your work background smoothly.",
+      "targetSentence": "I studied marketing, and I enjoy solving customer problems.",
+      "wordTiles": [
+        "i",
+        "studied",
+        "marketing",
+        "and",
+        "i",
+        "enjoy",
+        "solving",
+        "customer",
+        "problems",
+        "solve",
+        "but"
+      ],
+      "hint": "Link past study and present interest with \"and\".",
+      "explanation": "Combining past simple (\"studied\") and present simple (\"enjoy\") flows naturally."
+    },
+    {
+      "id": "s164-ex02",
+      "type": "word_bank",
+      "prompt": "Build an answer explaining your daily work habit.",
+      "targetSentence": "I write my tasks early because it keeps me organized.",
+      "wordTiles": [
+        "i",
+        "write",
+        "my",
+        "tasks",
+        "early",
+        "because",
+        "it",
+        "keeps",
+        "me",
+        "organized",
+        "so",
+        "them"
+      ],
+      "hint": "Use \"because it keeps\" to explain why your habit works.",
+      "explanation": "Giving a clear reason makes interview answers feel thoughtful."
+    },
+    {
+      "id": "s164-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to share a future career goal.",
+      "targetSentence": "I want to learn data tools, so I practice them daily.",
+      "wordTiles": [
+        "i",
+        "want",
+        "to",
+        "learn",
+        "data",
+        "tools",
+        "so",
+        "i",
+        "practice",
+        "them",
+        "daily",
+        "it",
+        "learning"
+      ],
+      "hint": "Connect your goal to your action with \"so\" and \"them\".",
+      "explanation": "\"So\" shows the concrete step you are taking toward a goal."
+    },
+    {
+      "id": "s164-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the answer: \"I like working alone sometimes, ___ I also love team projects.\"",
+      "targetSentence": "I like working alone sometimes, but I also love team projects.",
+      "options": [
+        "or",
+        "because",
+        "so",
+        "but"
+      ],
+      "correctOption": "but",
+      "explanation": "Use \"but\" to show balance between two contrasting preferences."
+    },
+    {
+      "id": "s164-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"When clients send feedback, I read ___ carefully before replying.\"",
+      "targetSentence": "When clients send feedback, I read it carefully before replying.",
+      "options": [
+        "them",
+        "him",
+        "it",
+        "her"
+      ],
+      "correctOption": "it",
+      "explanation": "\"Feedback\" is uncountable, so refer back to it with singular \"it\"."
+    },
+    {
+      "id": "s164-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the conversational grammar error.",
+      "flawedSentence": "I enjoy to collaborate with engineers because they teach me a lot.",
+      "targetSentence": "I enjoy collaborating with engineers because they teach me a lot.",
+      "options": [
+        "I enjoys collaborating with engineers because they teach me a lot.",
+        "I enjoy collaborate with engineers because they teach me a lot.",
+        "I enjoy collaborated with engineers because they teach me a lot.",
+        "I enjoy collaborating with engineers because they teach me a lot."
+      ],
+      "correctOption": "I enjoy collaborating with engineers because they teach me a lot.",
+      "explanation": "Always follow \"enjoy\" with a gerund (\"collaborating\")."
+    },
+    {
+      "id": "s164-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact interview response.",
+      "targetSentence": "My biggest strength is listening well and keeping notes clear.",
+      "hint": "Listen for \"strength\", \"listening well\", and \"keeping notes clear\".",
+      "explanation": "Parallel -ing phrases make answers sound polished and confident."
+    },
+    {
+      "id": "s164-ex08",
+      "type": "speak_phrase",
+      "prompt": "Deliver this natural closing question at the end of a coffee chat.",
+      "targetSentence": "I'm really curious about your team—what do you enjoy most about working here?",
+      "phoneticTip": "Pause lightly at the dash and lift your tone warmly on \"enjoy most\".",
+      "explanation": "Asking a genuine question turns an interview into a two-way conversation."
+    },
+    {
+      "id": "s164-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Tujuan saya tahun ini adalah bergabung dengan tim yang ramah dan belajar hal baru.",
+      "prompt": "Translate into English: \"Tujuan saya tahun ini adalah bergabung dengan tim yang ramah dan belajar hal baru.\"",
+      "targetSentence": "My goal this year is to join a friendly team and learn new things.",
+      "options": [
+        "My goal this year is to join a friendly team and learn new things.",
+        "I left my friendly team because I wanted a quieter office.",
+        "My routine last year was waking up late and skipping meetings.",
+        "Her background is in teaching, so she travels every weekend."
+      ],
+      "correctOption": "My goal this year is to join a friendly team and learn new things.",
+      "explanation": "\"Tujuan saya tahun ini\" = My goal this year; \"tim yang ramah\" = a friendly team."
+    },
+    {
+      "id": "s164-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"I stayed curious about design, so I took two online courses last summer.\"",
+      "targetSentence": "Saya tetap ingin tahu tentang desain, jadi saya mengambil dua kursus daring musim panas lalu.",
+      "options": [
+        "Saya berhenti belajar desain karena jadwal kerja terlalu padat tahun lalu.",
+        "Saya tetap ingin tahu tentang desain, jadi saya mengambil dua kursus daring musim panas lalu.",
+        "Latar belakang saya adalah akuntansi, tetapi saya menyukai fotografi.",
+        "Kami akan memulai proyek desain baru bersama klien bulan depan."
+      ],
+      "correctOption": "Saya tetap ingin tahu tentang desain, jadi saya mengambil dua kursus daring musim panas lalu.",
+      "explanation": "\"Stayed curious\" = tetap ingin tahu; \"last summer\" = musim panas lalu."
+    },
+    {
+      "id": "s164-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each coffee-interview word with its Indonesian meaning.",
+      "targetSentence": "Matched four coffee-interview words.",
+      "pairs": [
+        {
+          "left": "background",
+          "right": "latar belakang"
+        },
+        {
+          "left": "strength",
+          "right": "kelebihan"
+        },
+        {
+          "left": "collaborate",
+          "right": "bekerja sama"
+        },
+        {
+          "left": "curious",
+          "right": "ingin tahu"
+        }
+      ],
+      "explanation": "Essential words for casual career chats and interviews."
+    },
+    {
+      "id": "s164-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this casual coffee interview exchange into natural order.",
+      "targetSentence": "Host: Thanks for meeting! Tell me a little about your background. Guest: I started in customer support, and I moved into product writing last year. Host: That's a great mix—you probably understand users very well!",
+      "dialogueLines": [
+        {
+          "speaker": "Host",
+          "text": "That's a great mix—you probably understand users very well!"
+        },
+        {
+          "speaker": "Host",
+          "text": "Thanks for meeting! Tell me a little about your background."
+        },
+        {
+          "speaker": "Guest",
+          "text": "I started in customer support, and I moved into product writing last year."
+        }
+      ],
+      "correctOrder": [
+        "Host: Thanks for meeting! Tell me a little about your background.",
+        "Guest: I started in customer support, and I moved into product writing last year.",
+        "Host: That's a great mix—you probably understand users very well!"
+      ],
+      "explanation": "Warm opening -> concise background summary -> appreciative follow-up."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s164-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 162,
+      "prompt": "[Review from Stage 162] Complete: \"I have worked in this studio ___ 2024.\"",
+      "targetSentence": "I have worked in this studio since 2024.",
+      "options": [
+        "since",
+        "yet",
+        "for",
+        "ago"
+      ],
+      "correctOption": "since",
+      "explanation": "Use \"since\" with a specific starting year."
+    },
+    {
+      "id": "s164-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 151,
+      "prompt": "[Review from Stage 151] Complete: \"A coffee chat feels ___ relaxed than a formal panel.\"",
+      "targetSentence": "A coffee chat feels more relaxed than a formal panel.",
+      "options": [
+        "too",
+        "enough",
+        "more",
+        "most"
+      ],
+      "correctOption": "more",
+      "explanation": "Use \"more + adjective + than\" for longer adjectives like \"relaxed\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

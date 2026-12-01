@@ -1,0 +1,314 @@
+{
+  "stageId": 119,
+  "stageNumber": 119,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Following a Recipe Step by Step",
+  "focusTag": "conjunctions_pronouns",
+  "grammarFocus": "Imperatives + sequencers (first, next, finally)",
+  "vocabTheme": "Chop, simmer, stir, bake, season",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Imperatives + sequencers (first, next, finally)",
+    "grammarSummary": "Give clear cooking steps using base-verb imperatives (Chop, Stir, Bake) guided by sequencers (First, Next, Then, Finally), and connect details smoothly with \"and\", \"so\", \"because\", and \"it/them\".",
+    "grammarFormula": "Clause + and / but / because + clause | verb + him/her/it/them",
+    "grammarExamples": [
+      "First, chop the onions finely and heat them in olive oil.",
+      "Next, stir the soup gently so it does not stick to the pot.",
+      "Finally, season the sauce with herbs and serve it warm."
+    ],
+    "indonesianNote": "Dalam resep bahasa Inggris, gunakan kata kerja dasar tanpa subjek (\"Chop\", \"Simmer\", \"Stir\") disertai penanda urutan (\"First\", \"Next\", \"Finally\") serta kata ganti objek \"it\" atau \"them\" untuk bahan masakan.",
+    "vocab": [
+      {
+        "word": "chop",
+        "pos": "verb",
+        "ipa": "/tʃɑːp/",
+        "meaningEn": "To cut food into small even pieces with a knife",
+        "glossId": "mencincang",
+        "example": "First, chop the garlic and carrots into small cubes."
+      },
+      {
+        "word": "simmer",
+        "pos": "verb",
+        "ipa": "/ˈsɪmər/",
+        "meaningEn": "To cook liquid gently just below a full boil",
+        "glossId": "merebus pelan",
+        "example": "Cover the pot and let the broth simmer for ten minutes."
+      },
+      {
+        "word": "stir",
+        "pos": "verb",
+        "ipa": "/stɜːr/",
+        "meaningEn": "To mix food in a pot using a spoon",
+        "glossId": "mengaduk",
+        "example": "Stir the curry often so it cooks evenly."
+      },
+      {
+        "word": "bake",
+        "pos": "verb",
+        "ipa": "/beɪk/",
+        "meaningEn": "To cook bread, cakes, or dishes inside a hot oven",
+        "glossId": "memanggang di oven",
+        "example": "Bake the banana bread for thirty minutes until golden."
+      },
+      {
+        "word": "season",
+        "pos": "verb",
+        "ipa": "/ˈsiːzən/",
+        "meaningEn": "To add salt, pepper, or spices for better flavor",
+        "glossId": "membumbui",
+        "example": "Finally, season the soup with black pepper and lime."
+      },
+      {
+        "word": "pan",
+        "pos": "noun",
+        "ipa": "/pæn/",
+        "meaningEn": "A flat metal cooking dish with a long handle",
+        "glossId": "wajan datar",
+        "example": "Warm a spoonful of oil in a wide pan."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s119-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to write the first step of a soup recipe.",
+      "targetSentence": "First, chop the tomatoes and put them in the pot.",
+      "wordTiles": [
+        "first",
+        "chop",
+        "the",
+        "tomatoes",
+        "and",
+        "put",
+        "them",
+        "in",
+        "the",
+        "pot",
+        "it",
+        "chops"
+      ],
+      "hint": "Use \"them\" for plural \"tomatoes\".",
+      "explanation": "Imperatives start with the base verb (\"chop\", \"put\"), and plural \"tomatoes\" takes \"them\"."
+    },
+    {
+      "id": "s119-ex02",
+      "type": "word_bank",
+      "prompt": "Build the next step explaining why you stir the sauce.",
+      "targetSentence": "Next, stir the sauce gently so it never burns.",
+      "wordTiles": [
+        "next",
+        "stir",
+        "the",
+        "sauce",
+        "gently",
+        "so",
+        "it",
+        "never",
+        "burns",
+        "them",
+        "stirs"
+      ],
+      "hint": "Connect the purpose with \"so it\".",
+      "explanation": "\"So\" explains the helpful result of stirring gently."
+    },
+    {
+      "id": "s119-ex03",
+      "type": "word_bank",
+      "prompt": "Put the words in order for the final seasoning step.",
+      "targetSentence": "Finally, season the broth and serve it hot.",
+      "wordTiles": [
+        "finally",
+        "season",
+        "the",
+        "broth",
+        "and",
+        "serve",
+        "it",
+        "hot",
+        "served",
+        "them"
+      ],
+      "hint": "Start with \"Finally, season\".",
+      "explanation": "\"Finally\" signals the last step in a recipe sequence."
+    },
+    {
+      "id": "s119-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the recipe step: \"Then, ___ the vegetables slowly until they turn soft.\"",
+      "targetSentence": "Then, simmer the vegetables slowly until they turn soft.",
+      "options": [
+        "simmers",
+        "simmering",
+        "simmer",
+        "simmered"
+      ],
+      "correctOption": "simmer",
+      "explanation": "Cooking instructions use the base verb imperative \"simmer\"."
+    },
+    {
+      "id": "s119-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the baking step: \"Place the muffins inside the oven and bake ___ for twenty minutes.\"",
+      "targetSentence": "Place the muffins inside the oven and bake them for twenty minutes.",
+      "options": [
+        "her",
+        "them",
+        "him",
+        "it"
+      ],
+      "correctOption": "them",
+      "explanation": "Plural \"muffins\" takes the object pronoun \"them\"."
+    },
+    {
+      "id": "s119-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the recipe imperative error.",
+      "flawedSentence": "Next, chopping the fresh herbs and add them to the pan.",
+      "targetSentence": "Next, chop the fresh herbs and add them to the pan.",
+      "options": [
+        "Next, chops the fresh herbs and add them to the pan.",
+        "Next, chop the fresh herbs and adding it to the pan.",
+        "Next, chopped the fresh herbs and add them to the pan.",
+        "Next, chop the fresh herbs and add them to the pan."
+      ],
+      "correctOption": "Next, chop the fresh herbs and add them to the pan.",
+      "explanation": "Use base verb imperatives \"chop\" and \"add\" in step-by-step instructions."
+    },
+    {
+      "id": "s119-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact cooking instruction.",
+      "targetSentence": "Lower the heat and let the soup simmer for ten minutes.",
+      "hint": "Listen for \"simmer\".",
+      "explanation": "\"Let the soup simmer\" is a classic gentle-cooking instruction."
+    },
+    {
+      "id": "s119-ex08",
+      "type": "speak_phrase",
+      "prompt": "Read this baking step aloud clearly.",
+      "targetSentence": "First, preheat the oven because the batter needs even heat.",
+      "phoneticTip": "Pause briefly after \"First\" and stress \"preheat\" and \"even\".",
+      "explanation": "Pausing after sequencers like \"First\" makes spoken recipes easy to follow."
+    },
+    {
+      "id": "s119-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Pertama, cincang bawang putih lalu aduk di dalam wajan.",
+      "prompt": "Translate into English: \"Pertama, cincang bawang putih lalu aduk di dalam wajan.\"",
+      "targetSentence": "First, chop the garlic and stir it in the pan.",
+      "options": [
+        "First, chop the garlic and stir it in the pan.",
+        "Next, wash the dishes after dinner is done.",
+        "Finally, bake the bread for forty minutes.",
+        "Season the soup with salt before boiling water."
+      ],
+      "correctOption": "First, chop the garlic and stir it in the pan.",
+      "explanation": "\"Cincang\" = \"chop\" dan \"aduk\" = \"stir\"."
+    },
+    {
+      "id": "s119-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Finally, season the noodles with pepper and serve them warm.\"",
+      "targetSentence": "Terakhir, bumbui mi dengan lada dan sajikan selagi hangat.",
+      "options": [
+        "Pertama, panggang kue di oven sampai kecokelatan.",
+        "Terakhir, bumbui mi dengan lada dan sajikan selagi hangat.",
+        "Selanjutnya, rebus kuah pelan selama lima belas menit.",
+        "Aduk sayuran di wajan datar agar tidak gosong."
+      ],
+      "correctOption": "Terakhir, bumbui mi dengan lada dan sajikan selagi hangat.",
+      "explanation": "\"Finally, season...\" berarti \"Terakhir, bumbui...\"."
+    },
+    {
+      "id": "s119-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each cooking verb with its Indonesian meaning.",
+      "targetSentence": "Matched four cooking recipe verbs.",
+      "pairs": [
+        {
+          "left": "chop",
+          "right": "mencincang"
+        },
+        {
+          "left": "simmer",
+          "right": "merebus pelan"
+        },
+        {
+          "left": "stir",
+          "right": "mengaduk"
+        },
+        {
+          "left": "season",
+          "right": "membumbui"
+        }
+      ],
+      "explanation": "Core kitchen verbs for following English recipes."
+    },
+    {
+      "id": "s119-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this kitchen chat while making tomato soup.",
+      "targetSentence": "Chef: First, chop the onions and cook them in the pan. Helper: Done! What should I do next? Chef: Next, add the broth and let it simmer for fifteen minutes.",
+      "dialogueLines": [
+        {
+          "speaker": "Helper",
+          "text": "Done! What should I do next?"
+        },
+        {
+          "speaker": "Chef",
+          "text": "Next, add the broth and let it simmer for fifteen minutes."
+        },
+        {
+          "speaker": "Chef",
+          "text": "First, chop the onions and cook them in the pan."
+        }
+      ],
+      "correctOrder": [
+        "Chef: First, chop the onions and cook them in the pan.",
+        "Helper: Done! What should I do next?",
+        "Chef: Next, add the broth and let it simmer for fifteen minutes."
+      ],
+      "explanation": "First step -> confirm completion -> next sequenced instruction."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s119-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 114,
+      "prompt": "[Review from Stage 114] Complete: \"Slice the ginger ___ so you don't cut your finger.\"",
+      "targetSentence": "Slice the ginger carefully so you don't cut your finger.",
+      "options": [
+        "careful",
+        "care",
+        "carefully",
+        "caring"
+      ],
+      "correctOption": "carefully",
+      "explanation": "Reviews adverbs of manner from Stage 114."
+    },
+    {
+      "id": "s119-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 40,
+      "prompt": "[Review from Stage 40] Complete: \"Could you ___ the black pepper, please?\"",
+      "targetSentence": "Could you pass the black pepper, please?",
+      "options": [
+        "passing",
+        "passes",
+        "passed",
+        "pass"
+      ],
+      "correctOption": "pass",
+      "explanation": "Reviews polite table requests with \"Could you + base verb\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

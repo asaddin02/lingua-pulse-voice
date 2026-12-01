@@ -1,0 +1,190 @@
+{
+  "stageId": 440,
+  "stageNumber": 440,
+  "unitNumber": 6,
+  "cefrLevel": "C2",
+  "cefrPlus": "C2",
+  "title": "Live Podcast Guest Appearance",
+  "focusTag": "mastery_c2",
+  "grammarFocus": "Rapid-fire banter, anecdotes & wit",
+  "vocabTheme": "Tech, creativity, philosophy",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Rapid-fire banter, anecdotes & wit",
+    "grammarSummary": "Being a standout guest on a flagship live podcast combines every Unit 6A skill: crisp idioms, dry understatement, effortless register shifts between tech and philosophy, and snappy callbacks that keep both host and audience leaning forward.",
+    "grammarFormula": "Notwithstanding + NP | Be that as it may | Try as [subj] might | Suffice it to say | not entirely convinced",
+    "grammarExamples": [
+      "Suffice it to say, teaching a neural network to write poetry is hardly the same as living a heartbreak.",
+      "I'm not entirely convinced faster tools automatically produce wiser art—sometimes friction is the whole point.",
+      "Notwithstanding the rapid-fire format, let's leave room for one slightly philosophical detour."
+    ],
+    "indonesianNote": "Sebagai tamu utama podcast siaran langsung tingkat C2, padukan seluruh keterampilan Unit 6A: idiom luwes, humor kering, pergeseran ragam bahasa antara teknologi dan filsafat, serta balasan spontan yang ringkas dan memikat.",
+    "vocab": [
+      {
+        "word": "rapid-fire",
+        "pos": "adjective",
+        "ipa": "/ˌræpɪdˈfaɪər/",
+        "meaningEn": "Delivered in swift, energetic succession with no long pauses",
+        "glossId": "cepat bertubi-tubi penuh energi",
+        "example": "She sailed through the host's rapid-fire closing round without missing a beat."
+      },
+      {
+        "word": "counterintuitive",
+        "pos": "adjective",
+        "ipa": "/ˌkaʊntərɪnˈtuːɪtɪv/",
+        "meaningEn": "Contrary to common expectation yet strikingly true upon reflection",
+        "glossId": "berlawanan dengan dugaan umum namun tepat",
+        "example": "His most counterintuitive insight was that constraints actually accelerate creativity."
+      },
+      {
+        "word": "zeitgeist",
+        "pos": "noun",
+        "ipa": "/ˈzaɪtɡaɪst/",
+        "meaningEn": "The defining cultural mood and intellectual spirit of an era",
+        "glossId": "semangat dan arus budaya zaman",
+        "example": "The documentary captured the anxious yet hopeful zeitgeist of the AI decade."
+      },
+      {
+        "word": "friction",
+        "pos": "noun",
+        "ipa": "/ˈfrɪkʃən/",
+        "meaningEn": "Productive resistance or effort that deepens craft and reflection",
+        "glossId": "gesekan produktif yang mengasah karya",
+        "example": "Removing every trace of creative friction can leave work feeling strangely hollow."
+      },
+      {
+        "word": "epiphany",
+        "pos": "noun",
+        "ipa": "/ɪˈpɪfəni/",
+        "meaningEn": "A sudden, illuminating flash of clarity or insight",
+        "glossId": "pencerahan mendadak yang jernih",
+        "example": "Her creative epiphany arrived halfway through a quiet ferry ride without Wi-Fi."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s440-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are live on a flagship tech-and-culture podcast in London, and the host opens with a playful challenge about AI and creativity.",
+      "npcLine": "Welcome to the show! Let's jump straight in—has generative tech basically retired human originality?",
+      "prompt": "Respond with crisp, understated C2 wit that reframes the premise.",
+      "targetSentence": "I'm not entirely convinced a machine that remixes yesterday's archives is about to retire human curiosity.",
+      "options": [
+        "Generative models are advancing so rapidly that traditional human-led creative fields will likely be automated within a decade.",
+        "Artificial intelligence is a nuanced technological shift that presents both compelling efficiencies and legitimate creative concerns.",
+        "Statistical software simply lacks genuine emotional depth, so it cannot contribute anything meaningful to serious creative work.",
+        "I'm not entirely convinced a machine that remixes yesterday's archives is about to retire human curiosity."
+      ],
+      "correctOption": "I'm not entirely convinced a machine that remixes yesterday's archives is about to retire human curiosity.",
+      "explanation": "Opens the live appearance with calm litotes (\"not entirely convinced\") and sharp imagery."
+    },
+    {
+      "id": "s440-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host laughs and pivots to a counterintuitive claim from your latest essay on creative friction.",
+      "npcLine": "In your essay you actually praised creative friction—aren't Silicon Valley founders allergic to that word?",
+      "prompt": "Deliver a witty concession with vivid, memorable phrasing.",
+      "targetSentence": "Suffice it to say, removing every grain of friction makes work effortless, albeit oddly forgettable.",
+      "options": [
+        "In fairness, removing workflow friction usually produces better creative outcomes by freeing makers to iterate much faster.",
+        "Suffice it to say, removing every grain of friction makes work effortless, albeit oddly forgettable.",
+        "In classical mechanics, friction denotes the resistive force opposing relative motion between two contacting physical surfaces.",
+        "Silicon Valley product leaders often misunderstand human creativity because they optimize strictly for frictionless conversion funnels."
+      ],
+      "correctOption": "Suffice it to say, removing every grain of friction makes work effortless, albeit oddly forgettable.",
+      "explanation": "Compresses a philosophical point into a quotable aphorism using \"Suffice it to say\" and \"albeit\"."
+    },
+    {
+      "id": "s440-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host launches the rapid-fire round and asks about an experiment that famously flopped.",
+      "npcLine": "Rapid-fire question: name one wild creative bet of yours that completely failed to pan out.",
+      "prompt": "Share a snappy, self-deprecating anecdote without losing momentum.",
+      "targetSentence": "Try as I might to turn a quiet philosophy newsletter into a midnight comedy livestream, my two viewers politely logged off.",
+      "options": [
+        "Try as I might to turn a quiet philosophy newsletter into a midnight comedy livestream, my two viewers politely logged off.",
+        "My late-night livestream struggled primarily because the platform's recommendation algorithm buried long-form cultural formats.",
+        "Fortunately, I have avoided major public flops by validating every creative concept thoroughly through audience research beforehand.",
+        "To answer that properly, let me walk listeners through the twelve-month production budget and conversion funnel of that venture."
+      ],
+      "correctOption": "Try as I might to turn a quiet philosophy newsletter into a midnight comedy livestream, my two viewers politely logged off.",
+      "explanation": "Delivers deadpan self-deprecation in one brisk, radio-ready breath."
+    },
+    {
+      "id": "s440-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The host asks how you stay grounded amid the breathless hype of the tech zeitgeist.",
+      "npcLine": "Everyone online shouts that the world changes every Tuesday—how do you keep your head?",
+      "prompt": "Answer with composed C2 perspective and an idiomatic touch.",
+      "targetSentence": "Be that as it may, most weekly hype waves fade by Friday, whereas craft and taste rarely cut corners.",
+      "options": [
+        "In fairness, the current pace of Tuesday product launches genuinely represents a structural shift across every creative sector.",
+        "Staying informed simply requires building a disciplined morning routine to scan dozens of industry newsletters before breakfast.",
+        "Be that as it may, most weekly hype waves fade by Friday, whereas craft and taste rarely cut corners.",
+        "I handle it by stepping off digital platforms entirely and restricting my daily reading to printed quarterly journals."
+      ],
+      "correctOption": "Be that as it may, most weekly hype waves fade by Friday, whereas craft and taste rarely cut corners.",
+      "explanation": "Balances dry humor with enduring philosophical poise."
+    },
+    {
+      "id": "s440-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "With thirty seconds left on air, the host asks for your closing epiphany on living creatively in an automated age.",
+      "npcLine": "Thirty seconds on the clock—what's your final thought for our listeners heading into the weekend?",
+      "prompt": "Close the broadcast with an eloquent, resonant callback.",
+      "targetSentence": "Notwithstanding shiny algorithms and nonstop noise, protect a quiet hour each week to think an unhurried thought of your own.",
+      "options": [
+        "Notwithstanding shiny algorithms and nonstop noise, protect a quiet hour each week to think an unhurried thought of your own.",
+        "Before we sign off, listeners can dive deeper into these themes by subscribing to my weekly newsletter and podcast feed.",
+        "Thank you again for a stimulating conversation today; I wish all your listeners a focused and productive weekend ahead.",
+        "Ultimately, automated tools are neither inherently beneficial nor harmful—their cultural impact depends on how thoughtfully we use them."
+      ],
+      "correctOption": "Notwithstanding shiny algorithms and nonstop noise, protect a quiet hour each week to think an unhurried thought of your own.",
+      "explanation": "Lands a lyrical, memorable sign-off that elevates the entire episode."
+    },
+    {
+      "id": "s440-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this witty live-broadcast sign-off with warmth and relaxed poise.",
+      "targetSentence": "If a machine ever learns to laugh at its own mistakes, I will gladly surrender the microphone—until then, we are hardly out of work.",
+      "phoneticTip": "Pause cleanly at the dash and let a warm smile carry \"hardly out of work\".",
+      "explanation": "Synthesizes Unit 6A mastery: wit, cadence, understatement, and effortless command."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s440-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 439,
+      "prompt": "[Review from Stage 439] Choose the right adjective: \"Shoving a sales brochure into someone's hand at dinner feels painfully ___.\"",
+      "targetSentence": "Shoving a sales brochure into someone's hand at dinner feels painfully transactional.",
+      "options": [
+        "vivid",
+        "good-natured",
+        "gracious",
+        "transactional"
+      ],
+      "correctOption": "transactional",
+      "explanation": "Reviews \"transactional\" from Stage 439."
+    },
+    {
+      "id": "s440-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 436,
+      "prompt": "[Review from Stage 436] Complete the digital culture verb: \"Strong mentors share playbooks openly instead of ___ basic skills.\"",
+      "targetSentence": "Strong mentors share playbooks openly instead of gatekeeping basic skills.",
+      "options": [
+        "telegraphing",
+        "gatekeeping",
+        "defusing",
+        "shelving"
+      ],
+      "correctOption": "gatekeeping",
+      "explanation": "Reviews \"gatekeeping\" from Stage 436."
+    }
+  ],
+  "contentStatus": "authored"
+}

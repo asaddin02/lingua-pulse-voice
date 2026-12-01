@@ -1,0 +1,198 @@
+{
+  "stageId": 10,
+  "stageNumber": 10,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1",
+  "title": "Check-In Desk Basics",
+  "focusTag": "be_yes_no_questions",
+  "grammarFocus": "Yes/No questions with \"Are you / Is it\"",
+  "vocabTheme": "ID cards, forms, spelling surnames",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Yes/No questions with \"Are you / Is it\"",
+    "grammarSummary": "To ask a Yes/No question with \"to be\", put \"Am / Is / Are\" before the subject, and reply with a short answer like \"Yes, I am\" or \"No, it isn't\".",
+    "grammarFormula": "Am / Is / Are + subject + complement? -> Yes, [subj] am/is/are. / No, [subj] am not/isn't/aren't.",
+    "grammarExamples": [
+      "Are you here for the morning conference? — Yes, I am.",
+      "Is your passport in your bag? — Yes, it is.",
+      "Is breakfast included? — No, it isn't, sorry."
+    ],
+    "indonesianNote": "Dalam jawaban singkat positif, jangan menyingkat \"to be\" (benar: \"Yes, I am\", bukan \"Yes, I'm\"). Untuk jawaban negatif, kontraksi justru alami (\"No, it isn't\").",
+    "vocab": [
+      {
+        "word": "reception",
+        "pos": "noun",
+        "ipa": "/rɪˈsɛpʃən/",
+        "meaningEn": "The front desk where guests check in",
+        "glossId": "meja resepsionis",
+        "example": "Leave your room key at reception when checking out."
+      },
+      {
+        "word": "booking",
+        "pos": "noun",
+        "ipa": "/ˈbʊkɪŋ/",
+        "meaningEn": "A room or seat saved for you in advance",
+        "glossId": "pesanan kamar",
+        "example": "My booking is under the name Pratama."
+      },
+      {
+        "word": "passport",
+        "pos": "noun",
+        "ipa": "/ˈpæspɔːrt/",
+        "meaningEn": "An official travel book showing your identity",
+        "glossId": "paspor",
+        "example": "Please show your passport at the check-in desk."
+      },
+      {
+        "word": "included",
+        "pos": "adjective",
+        "ipa": "/ɪnˈkluːdɪd/",
+        "meaningEn": "Part of the price with no extra fee",
+        "glossId": "sudah termasuk",
+        "example": "Is morning coffee included with the room?"
+      },
+      {
+        "word": "form",
+        "pos": "noun",
+        "ipa": "/fɔːrm/",
+        "meaningEn": "A paper or screen with blank spaces to fill in",
+        "glossId": "formulir",
+        "example": "Fill out this short registration form, please."
+      },
+      {
+        "word": "floor",
+        "pos": "noun",
+        "ipa": "/flɔːr/",
+        "meaningEn": "One level of a building",
+        "glossId": "lantai",
+        "example": "Your quiet room is on the third floor."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s10-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You arrive at a hotel check-in desk after a long flight. The receptionist greets you.",
+      "npcLine": "Good afternoon! Are you checking in under the name Wijaya?",
+      "prompt": "Confirm your reservation politely with a short answer.",
+      "targetSentence": "Yes, I am. Here is my passport and booking code.",
+      "options": [
+        "Yes, I am. Here is my passport and booking code.",
+        "Yes, I do. Here is my passport and booking code.",
+        "That's me. Give me the room key right now.",
+        "Yes, I'm. Here is my passport and booking code."
+      ],
+      "correctOption": "Yes, I am. Here is my passport and booking code.",
+      "explanation": "Never contract a positive short answer—always say \"Yes, I am\" (not \"Yes, I'm\")."
+    },
+    {
+      "id": "s10-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The receptionist checks your registration form.",
+      "npcLine": "Is this email address still current for your receipt?",
+      "prompt": "Confirm that the email on the form is correct.",
+      "targetSentence": "Yes, it is—please send the receipt there.",
+      "options": [
+        "No, it is current—please send the receipt.",
+        "Yes, they are—please send the receipt there.",
+        "Yes, it is—please send the receipt there.",
+        "Yes, it's—please send the receipt there."
+      ],
+      "correctOption": "Yes, it is—please send the receipt there.",
+      "explanation": "Singular \"email address\" pairs with \"Yes, it is\"."
+    },
+    {
+      "id": "s10-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You want to know whether breakfast comes with your room rate.",
+      "npcLine": "Everything is almost set. Do you have any questions before I hand over your key?",
+      "prompt": "Ask politely if breakfast is included.",
+      "targetSentence": "Excuse me, is breakfast included with my room?",
+      "options": [
+        "Excuse me, is breakfast included with my room?",
+        "Excuse me, are breakfast included with my room?",
+        "Excuse me, does breakfast included with my room?",
+        "Tell me if breakfast is free with my room."
+      ],
+      "correctOption": "Excuse me, is breakfast included with my room?",
+      "explanation": "Invert \"is\" before the singular uncountable noun \"breakfast\"."
+    },
+    {
+      "id": "s10-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The receptionist hands you two keycards and mentions the elevator.",
+      "npcLine": "Breakfast is from six-thirty to ten. Are your bags still outside in the taxi?",
+      "prompt": "Let them know your bags are already right beside you.",
+      "targetSentence": "No, they aren't—they are right here beside me.",
+      "options": [
+        "No, they don't—my bags are right here beside me.",
+        "No, it isn't—they are right here beside me.",
+        "Yes, they aren't—they are right here beside me.",
+        "No, they aren't—they are right here beside me."
+      ],
+      "correctOption": "No, they aren't—they are right here beside me.",
+      "explanation": "Plural \"your bags\" takes \"No, they aren't\"."
+    },
+    {
+      "id": "s10-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You need to confirm which floor your room is on before heading to the elevator.",
+      "npcLine": "Here are your keys for room 408. Enjoy your stay!",
+      "prompt": "Ask politely to confirm whether room 408 is on the fourth floor.",
+      "targetSentence": "Thank you! Is room 408 on the fourth floor?",
+      "options": [
+        "Thank you! Does room 408 on the fourth floor?",
+        "Thank you! Is room 408 on the fourth floor?",
+        "Thanks! Tell me which floor room 408 is on.",
+        "Thank you! Are room 408 on the fourth floor?"
+      ],
+      "correctOption": "Thank you! Is room 408 on the fourth floor?",
+      "explanation": "\"Is room 408...?\" uses proper Yes/No question inversion."
+    },
+    {
+      "id": "s10-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your polite check-in question aloud with rising pitch.",
+      "targetSentence": "Excuse me, is the elevator on the left?",
+      "phoneticTip": "Let your pitch rise gently on \"left\" for a natural Yes/No question.",
+      "explanation": "Yes/No questions usually end with rising intonation."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s10-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 9,
+      "prompt": "[Review from Stage 9] Complete: \"___ me, where is the nearest elevator?\"",
+      "targetSentence": "Excuse me, where is the nearest elevator?",
+      "options": [
+        "Thanks",
+        "Excuse",
+        "Welcome",
+        "Sorry"
+      ],
+      "correctOption": "Excuse",
+      "explanation": "Reviews \"Excuse me\" from Stage 9."
+    },
+    {
+      "id": "s10-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 7,
+      "prompt": "[Review from Stage 7] Complete: \"Those sunglasses ___ eighty dollars.\"",
+      "targetSentence": "Those sunglasses are eighty dollars.",
+      "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "correctOption": "are",
+      "explanation": "Reviews plural agreement from Stage 7."
+    }
+  ],
+  "contentStatus": "authored"
+}

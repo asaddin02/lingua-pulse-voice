@@ -1,0 +1,60 @@
+LinguaPulse
+Copyright (c) 2026 LinguaPulse Contributors
+
+LinguaPulse application source code is licensed under the MIT License (see LICENSE).
+This repository also includes or references third-party lexical datasets and optional
+open-source speech/audio components subject to their own licenses and attribution terms.
+
+================================================================================
+1. BUNDLED LEXICAL DATASETS & WORDLISTS
+================================================================================
+
+CEFR-J Wordlist Version 1.5
+- File: content/wordlists/cefrj-vocabulary-profile-1.5.csv
+- Compiled by: Yukio Tono, Tono Laboratory, Tokyo University of Foreign Studies (TUFS)
+- Distribution: Open Language Profiles (openlanguageprofiles/olp-en-cefrj)
+- Terms: Free for research and commercial use with attribution/citation (not CC BY-SA).
+  Used in LinguaPulse with attribution for CEFR level calibration and vocabulary validation.
+
+Octanove Labs C1/C2 Vocabulary Profile Version 1.0
+- File: content/wordlists/octanove-vocabulary-profile-c1c2-1.0.csv
+- Created by: Octanove Labs
+- License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+- Note: Any derivative works of this C1/C2 vocabulary profile remain subject to
+  CC BY-SA 4.0 share-alike terms.
+
+================================================================================
+2. OPTIONAL SPEECH ENGINE & AUDIO PIPELINE REFERENCES
+================================================================================
+
+The following third-party open-source projects are referenced or supported as optional
+speech/audio tiers (not required for the core zero-setup Web Speech API experience):
+
+- Hugging Face Transformers.js (Apache-2.0)
+  Optional offline browser-side Whisper ASR inference.
+
+- Kokoro-82M (Apache-2.0)
+  Optional local neural Text-to-Speech (TTS) engine in services/speech-engine/.
+
+- Piper (MIT)
+  Optional lightweight local neural TTS engine reference.
+
+- Montreal Forced Aligner (MIT)
+  Optional forced phoneme alignment reference for pronunciation analysis.
+
+- Kaldi / Kaldi-GOP (Apache-2.0)
+  Optional Goodness of Pronunciation (GOP) phoneme-level scoring reference.
+
+- Pipecat (BSD-2-Clause)
+  Optional real-time local voice tutor orchestration framework.
+
+================================================================================
+3. TRADEMARKS & NON-AFFILIATION
+================================================================================
+
+All third-party product names, exam brands, and trademarks referenced in descriptive
+documentation or practice-bank labels (including Duolingo, ELSA Speak, IELTS, TOEFL,
+TOEIC, Cambridge Assessment English, Pearson PTE, and Oxford University Press) remain
+the property of their respective owners. LinguaPulse is an independent open-source
+project with no affiliation, endorsement, or sponsorship from any of these organizations.

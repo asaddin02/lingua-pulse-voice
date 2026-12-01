@@ -1,0 +1,310 @@
+{
+  "stageId": 82,
+  "stageNumber": 82,
+  "unitNumber": 2,
+  "cefrLevel": "A2",
+  "cefrPlus": "A2",
+  "title": "Regular Past Tense Actions",
+  "focusTag": "past_simple",
+  "grammarFocus": "Past simple regular verbs (-ed)",
+  "vocabTheme": "Worked, walked, watched, cooked",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Past simple regular verbs (-ed)",
+    "grammarSummary": "Add -ed to most regular verbs to talk about finished actions in the past. Verbs ending in -e take -d (baked), and consonant + y changes to -ied (studied).",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "She worked from a small cafe near the river.",
+      "We walked through the old quarter before sunset.",
+      "He cooked spicy noodle soup for his roommates."
+    ],
+    "indonesianNote": "Kata kerja beraturan dalam bentuk lampau selalu sama untuk semua subjek (I/you/he/she/we/they worked). Jangan tambahkan -s pada orang ketiga tunggal di bentuk lampau.",
+    "vocab": [
+      {
+        "word": "worked",
+        "pos": "verb",
+        "ipa": "/wɜːrkt/",
+        "meaningEn": "Past tense of work; did a job or task",
+        "glossId": "bekerja",
+        "example": "Rina worked until seven to finish her slides."
+      },
+      {
+        "word": "walked",
+        "pos": "verb",
+        "ipa": "/wɔːkt/",
+        "meaningEn": "Past tense of walk; moved on foot",
+        "glossId": "berjalan kaki",
+        "example": "We walked along the beach after breakfast."
+      },
+      {
+        "word": "watched",
+        "pos": "verb",
+        "ipa": "/wɑːtʃt/",
+        "meaningEn": "Past tense of watch; looked at a show or event",
+        "glossId": "menonton",
+        "example": "They watched a local documentary on Friday evening."
+      },
+      {
+        "word": "cooked",
+        "pos": "verb",
+        "ipa": "/kʊkt/",
+        "meaningEn": "Past tense of cook; prepared food with heat",
+        "glossId": "memasak",
+        "example": "My father cooked grilled fish for the family."
+      },
+      {
+        "word": "cleaned",
+        "pos": "verb",
+        "ipa": "/kliːnd/",
+        "meaningEn": "Past tense of clean; removed dirt or mess",
+        "glossId": "membersihkan",
+        "example": "I cleaned the kitchen counter before bed."
+      },
+      {
+        "word": "visited",
+        "pos": "verb",
+        "ipa": "/ˈvɪzɪtɪd/",
+        "meaningEn": "Past tense of visit; went to see someone or a place",
+        "glossId": "mengunjungi",
+        "example": "We visited our grandparents in Bandung last month."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s82-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to say what you did in the kitchen.",
+      "targetSentence": "I cooked fried rice for my sister.",
+      "wordTiles": [
+        "i",
+        "cooked",
+        "fried",
+        "rice",
+        "for",
+        "my",
+        "sister",
+        "cook",
+        "cooking"
+      ],
+      "hint": "Use the -ed form for a completed past action.",
+      "explanation": "\"Cooked\" is the regular past simple form of \"cook\"."
+    },
+    {
+      "id": "s82-ex02",
+      "type": "word_bank",
+      "prompt": "Build a sentence about an evening activity.",
+      "targetSentence": "We watched a great comedy movie together.",
+      "wordTiles": [
+        "we",
+        "watched",
+        "a",
+        "great",
+        "comedy",
+        "movie",
+        "together",
+        "watch",
+        "watches"
+      ],
+      "hint": "Place \"watched\" right after \"We\".",
+      "explanation": "Regular past verbs add -ed without changing for plural subjects."
+    },
+    {
+      "id": "s82-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to describe a weekend errand.",
+      "targetSentence": "Tono cleaned his bicycle in the backyard.",
+      "wordTiles": [
+        "tono",
+        "cleaned",
+        "his",
+        "bicycle",
+        "in",
+        "the",
+        "backyard",
+        "clean",
+        "cleans"
+      ],
+      "hint": "Use \"cleaned\" for a finished task.",
+      "explanation": "\"Cleaned\" ends in a /d/ sound and works for any subject."
+    },
+    {
+      "id": "s82-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"Maya ___ twenty minutes to the train station this morning.\"",
+      "targetSentence": "Maya walked twenty minutes to the train station this morning.",
+      "options": [
+        "walk",
+        "walks",
+        "walked",
+        "walking"
+      ],
+      "correctOption": "walked",
+      "explanation": "\"This morning\" refers to a completed past action, so use \"walked\"."
+    },
+    {
+      "id": "s82-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence: \"My parents ___ a small museum near the harbor.\"",
+      "targetSentence": "My parents visited a small museum near the harbor.",
+      "options": [
+        "visit",
+        "visited",
+        "visits",
+        "visiting"
+      ],
+      "correctOption": "visited",
+      "explanation": "Add -ed to \"visit\" to describe a past trip."
+    },
+    {
+      "id": "s82-ex06",
+      "type": "error_spotter",
+      "prompt": "Choose the sentence that fixes the past tense spelling.",
+      "flawedSentence": "She studyed Spanish before her trip to Madrid.",
+      "targetSentence": "She studied Spanish before her trip to Madrid.",
+      "options": [
+        "She studies Spanish before her trip to Madrid.",
+        "She study Spanish before her trip to Madrid.",
+        "She studied Spanish before her trip to Madrid.",
+        "She studyed Spanish before her trip to Madrid."
+      ],
+      "correctOption": "She studied Spanish before her trip to Madrid.",
+      "explanation": "Verbs ending in consonant + y change -y to -ied (studied)."
+    },
+    {
+      "id": "s82-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type the exact sentence about work.",
+      "targetSentence": "He worked late and finished the report.",
+      "hint": "Both verbs end in -ed.",
+      "explanation": "Chain two finished past actions with \"and\"."
+    },
+    {
+      "id": "s82-ex08",
+      "type": "speak_phrase",
+      "prompt": "Say this sentence aloud with crisp -ed endings.",
+      "targetSentence": "I called my aunt and talked for half an hour.",
+      "phoneticTip": "Pronounce \"called\" with /d/ and \"talked\" with /t/ without adding extra syllables.",
+      "explanation": "Keeping -ed endings crisp helps listeners hear that the action is in the past."
+    },
+    {
+      "id": "s82-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kami berjalan kaki ke taman kota kemarin sore.",
+      "prompt": "Translate into English: \"Kami berjalan kaki ke taman kota kemarin sore.\"",
+      "targetSentence": "We walked to the city park yesterday afternoon.",
+      "options": [
+        "We watched the city park tomorrow afternoon.",
+        "We walk to the city park yesterday afternoon.",
+        "They worked at the city park yesterday morning.",
+        "We walked to the city park yesterday afternoon."
+      ],
+      "correctOption": "We walked to the city park yesterday afternoon.",
+      "explanation": "\"Berjalan kaki\" (past) = walked; \"kemarin sore\" = yesterday afternoon."
+    },
+    {
+      "id": "s82-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"She baked banana bread for her neighbors.\"",
+      "targetSentence": "Dia memanggang roti pisang untuk tetangganya.",
+      "options": [
+        "Dia memanggang roti pisang untuk tetangganya.",
+        "Mereka memasak sup ayam untuk keluarganya.",
+        "Dia membeli roti pisang dari tetangganya.",
+        "Dia memakan roti pisang bersama temannya."
+      ],
+      "correctOption": "Dia memanggang roti pisang untuk tetangganya.",
+      "explanation": "\"Baked\" = memanggang (kue/roti); \"neighbors\" = tetangga."
+    },
+    {
+      "id": "s82-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each regular past verb with its Indonesian meaning.",
+      "targetSentence": "Matched four regular past tense verbs.",
+      "pairs": [
+        {
+          "left": "worked",
+          "right": "bekerja"
+        },
+        {
+          "left": "watched",
+          "right": "menonton"
+        },
+        {
+          "left": "cleaned",
+          "right": "membersihkan"
+        },
+        {
+          "left": "visited",
+          "right": "mengunjungi"
+        }
+      ],
+      "explanation": "High-frequency regular past actions."
+    },
+    {
+      "id": "s82-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this short Sunday evening conversation in order.",
+      "targetSentence": "Dina: What kept you busy today? Bima: I cleaned the living room and cooked curry. Dina: That sounds like a productive Sunday!",
+      "dialogueLines": [
+        {
+          "speaker": "Dina",
+          "text": "That sounds like a productive Sunday!"
+        },
+        {
+          "speaker": "Dina",
+          "text": "What kept you busy today?"
+        },
+        {
+          "speaker": "Bima",
+          "text": "I cleaned the living room and cooked curry."
+        }
+      ],
+      "correctOrder": [
+        "Dina: What kept you busy today?",
+        "Bima: I cleaned the living room and cooked curry.",
+        "Dina: That sounds like a productive Sunday!"
+      ],
+      "explanation": "Start with the question, share two regular past actions, then react."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s82-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 81,
+      "prompt": "[Review from Stage 81] Complete: \"The night market ___ packed with tourists yesterday.\"",
+      "targetSentence": "The night market was packed with tourists yesterday.",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "were"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews singular past simple \"was\" from Stage 81."
+    },
+    {
+      "id": "s82-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 81,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Apakah kamu lelah tadi malam?",
+      "prompt": "[Review from Stage 81] Translate: \"Apakah kamu lelah tadi malam?\"",
+      "targetSentence": "Were you tired last night?",
+      "options": [
+        "Was you tired last night?",
+        "Are you tired last night?",
+        "Did you tired last night?",
+        "Were you tired last night?"
+      ],
+      "correctOption": "Were you tired last night?",
+      "explanation": "Reviews past simple questions with \"Were you\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

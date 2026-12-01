@@ -1,0 +1,316 @@
+{
+  "stageId": 192,
+  "stageNumber": 192,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Making Polite Indirect Questions",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "\"Could you tell me where the... is?\"",
+  "vocabTheme": "Hotels, offices, inquiries",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "\"Could you tell me where the... is?\"",
+    "grammarSummary": "Soften direct questions at hotels and offices by starting with \"Could you tell me...\" or \"Do you know...\" followed by normal statement word order (subject before verb)—and use \"if\" or \"whether\" for yes/no questions.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Could you tell me where the conference lounge is?",
+      "Do you know when the airport shuttle leaves tomorrow morning?",
+      "Could you tell me if late checkout is still available?"
+    ],
+    "indonesianNote": "Setelah pembuka sopan seperti \"Could you tell me\" atau \"Do you know\", susunan kalimat kembali normal (subjek dulu baru kata kerja), jadi katakan \"where the lobby is\", bukan \"where is the lobby\".",
+    "vocab": [
+      {
+        "word": "inquiry",
+        "pos": "noun",
+        "ipa": "/ɪnˈkwaɪəri/",
+        "meaningEn": "A polite request for information about a service",
+        "glossId": "pertanyaan resmi",
+        "example": "The reception desk handled my booking inquiry right away."
+      },
+      {
+        "word": "reception",
+        "pos": "noun",
+        "ipa": "/rɪˈsɛpʃən/",
+        "meaningEn": "The front desk area where visitors check in",
+        "glossId": "meja resepsionis",
+        "example": "Leave your visitor badge at reception before heading out."
+      },
+      {
+        "word": "checkout",
+        "pos": "noun",
+        "ipa": "/ˈtʃɛkaʊt/",
+        "meaningEn": "The time or process of leaving a hotel room",
+        "glossId": "waktu keluar hotel",
+        "example": "Could you tell me if noon checkout is included?"
+      },
+      {
+        "word": "shuttle",
+        "pos": "noun",
+        "ipa": "/ˈʃʌtəl/",
+        "meaningEn": "A vehicle that runs regularly between two nearby places",
+        "glossId": "bus antar-jemput",
+        "example": "The hotel shuttle departs every thirty minutes from Gate B."
+      },
+      {
+        "word": "badge",
+        "pos": "noun",
+        "ipa": "/bædʒ/",
+        "meaningEn": "A small card worn to identify a guest or employee",
+        "glossId": "kartu tanda pengenal",
+        "example": "Security printed a temporary badge for our afternoon meeting."
+      },
+      {
+        "word": "elevator",
+        "pos": "noun",
+        "ipa": "/ˈɛləveɪtər/",
+        "meaningEn": "A moving cabin that carries people between floors",
+        "glossId": "lift",
+        "example": "Take the glass elevator up to the twelfth floor."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s192-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to ask politely for the elevator.",
+      "targetSentence": "Could you tell me where the main elevator is?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "where",
+        "the",
+        "main",
+        "elevator",
+        "is",
+        "does",
+        "are"
+      ],
+      "hint": "Put \"is\" at the very end after \"the main elevator\".",
+      "explanation": "Indirect questions keep subject + verb order (\"the main elevator is\")."
+    },
+    {
+      "id": "s192-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite indirect yes/no question for a hotel desk.",
+      "targetSentence": "Could you tell me if breakfast starts at six?",
+      "wordTiles": [
+        "could",
+        "you",
+        "tell",
+        "me",
+        "if",
+        "breakfast",
+        "starts",
+        "at",
+        "six",
+        "does",
+        "start"
+      ],
+      "hint": "Use \"if\" and drop the auxiliary \"does\".",
+      "explanation": "Indirect yes/no questions use \"if\" + statement verb form (\"breakfast starts\")."
+    },
+    {
+      "id": "s192-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to ask about the airport shuttle.",
+      "targetSentence": "Do you know when the next airport shuttle arrives?",
+      "wordTiles": [
+        "do",
+        "you",
+        "know",
+        "when",
+        "the",
+        "next",
+        "airport",
+        "shuttle",
+        "arrives",
+        "does",
+        "arrive"
+      ],
+      "hint": "No \"does\" is needed inside the embedded clause.",
+      "explanation": "\"When the next airport shuttle arrives\" follows statement order."
+    },
+    {
+      "id": "s192-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the polite office inquiry: \"Could you tell me where ___?\"",
+      "targetSentence": "Could you tell me where the visitor badges are?",
+      "options": [
+        "do the visitor badges",
+        "are the visitor badges",
+        "the visitor badges are",
+        "is the visitor badges"
+      ],
+      "correctOption": "the visitor badges are",
+      "explanation": "Place the plural subject \"the visitor badges\" before \"are\"."
+    },
+    {
+      "id": "s192-ex05",
+      "type": "fill_blank",
+      "prompt": "Complete the hotel inquiry: \"Do you know ___ the gym stays open past ten?\"",
+      "targetSentence": "Do you know if the gym stays open past ten?",
+      "options": [
+        "if",
+        "does",
+        "what",
+        "that"
+      ],
+      "correctOption": "if",
+      "explanation": "Use \"if\" (or \"whether\") to turn a yes/no question into an indirect question."
+    },
+    {
+      "id": "s192-ex06",
+      "type": "error_spotter",
+      "prompt": "Select the sentence that fixes the indirect question word order.",
+      "flawedSentence": "Could you tell me what time does the reception close?",
+      "targetSentence": "Could you tell me what time the reception closes?",
+      "options": [
+        "Could you tell me what time did the reception closes?",
+        "Could you tell me what time the reception closes?",
+        "Could you tell me what time closes the reception?",
+        "Could you tell me what time is the reception close?"
+      ],
+      "correctOption": "Could you tell me what time the reception closes?",
+      "explanation": "Remove \"does\" and conjugate \"closes\" after the subject \"the reception\"."
+    },
+    {
+      "id": "s192-ex07",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the polite inquiry you hear.",
+      "targetSentence": "Could you tell me if I can leave my suitcase at reception?",
+      "hint": "Listen for \"if I can leave\".",
+      "explanation": "Polite hotel request using \"Could you tell me if...\"."
+    },
+    {
+      "id": "s192-ex08",
+      "type": "speak_phrase",
+      "prompt": "Ask this office desk question aloud in a polite, calm voice.",
+      "targetSentence": "Excuse me, do you know where the human resources office is?",
+      "phoneticTip": "Keep \"do you know\" smooth and let your voice settle gently on \"is\".",
+      "explanation": "Combining \"Excuse me\" with an indirect question sounds courteous in any office."
+    },
+    {
+      "id": "s192-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Bisakah Anda memberi tahu saya apakah waktu keluar hotel bisa diperpanjang?",
+      "prompt": "Translate into English: \"Bisakah Anda memberi tahu saya apakah waktu keluar hotel bisa diperpanjang?\"",
+      "targetSentence": "Could you tell me if checkout can be extended?",
+      "options": [
+        "Could you tell me can checkout be extended?",
+        "Could you tell me if checkout can be extended?",
+        "Tell me quickly if checkout is extending now.",
+        "Do you know where checkout can be extended?"
+      ],
+      "correctOption": "Could you tell me if checkout can be extended?",
+      "explanation": "Gunakan \"Could you tell me if + subjek + kata kerja\" untuk pertanyaan ya/tidak secara sopan."
+    },
+    {
+      "id": "s192-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Do you know where I should return my visitor badge?\"",
+      "targetSentence": "Apakah Anda tahu di mana saya harus mengembalikan kartu tanda pengenal tamu saya?",
+      "options": [
+        "Apakah Anda tahu siapa yang mengirim pertanyaan resmi kemarin?",
+        "Apakah Anda tahu kapan bus antar-jemput bandara akan tiba?",
+        "Bisakah Anda menunjukkan di mana lift utama gedung ini berada?",
+        "Apakah Anda tahu di mana saya harus mengembalikan kartu tanda pengenal tamu saya?"
+      ],
+      "correctOption": "Apakah Anda tahu di mana saya harus mengembalikan kartu tanda pengenal tamu saya?",
+      "explanation": "\"Return my visitor badge\" diterjemahkan secara alami sebagai \"mengembalikan kartu tanda pengenal tamu saya\"."
+    },
+    {
+      "id": "s192-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each hotel and office inquiry word with its Indonesian meaning.",
+      "targetSentence": "Matched four hotel and office inquiry terms.",
+      "pairs": [
+        {
+          "left": "inquiry",
+          "right": "pertanyaan resmi"
+        },
+        {
+          "left": "checkout",
+          "right": "waktu keluar hotel"
+        },
+        {
+          "left": "shuttle",
+          "right": "bus antar-jemput"
+        },
+        {
+          "left": "badge",
+          "right": "kartu tanda pengenal"
+        }
+      ],
+      "explanation": "Essential B1 vocabulary for front desks, hotels, and corporate offices."
+    },
+    {
+      "id": "s192-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hotel front desk inquiry into natural order.",
+      "targetSentence": "Guest: Good evening, could you tell me where the business center is? Clerk: Certainly, it is on the second floor right beside the elevator. Guest: Thank you, and do you know if the printer works past midnight?",
+      "dialogueLines": [
+        {
+          "speaker": "Guest",
+          "text": "Thank you, and do you know if the printer works past midnight?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Good evening, could you tell me where the business center is?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Certainly, it is on the second floor right beside the elevator."
+        }
+      ],
+      "correctOrder": [
+        "Guest: Good evening, could you tell me where the business center is?",
+        "Clerk: Certainly, it is on the second floor right beside the elevator.",
+        "Guest: Thank you, and do you know if the printer works past midnight?"
+      ],
+      "explanation": "Polite opening inquiry -> helpful location answer -> follow-up indirect question."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s192-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 191,
+      "prompt": "[Review from Stage 191] Complete: \"___ of the hotel rooms on the top floor were booked.\"",
+      "targetSentence": "None of the hotel rooms on the top floor were booked.",
+      "options": [
+        "None",
+        "Much",
+        "Hardly",
+        "Plenty"
+      ],
+      "correctOption": "None",
+      "explanation": "Reviews Stage 191 quantifier \"none of the + plural noun\"."
+    },
+    {
+      "id": "s192-rev2",
+      "type": "translation_mcq",
+      "isReview": true,
+      "reviewFromStage": 159,
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Kita sebaiknya menghubungi resepsionis sebelum pukul delapan.",
+      "prompt": "[Review from Stage 159] Translate: \"Kita sebaiknya menghubungi resepsionis sebelum pukul delapan.\"",
+      "targetSentence": "We should contact reception before eight o'clock.",
+      "options": [
+        "We might forget reception after eight o'clock.",
+        "We had to contact reception yesterday evening.",
+        "We should contact reception before eight o'clock.",
+        "We must not contact reception before eight o'clock."
+      ],
+      "correctOption": "We should contact reception before eight o'clock.",
+      "explanation": "Reviews Stage 159 advice modal \"should\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

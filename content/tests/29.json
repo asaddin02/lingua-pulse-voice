@@ -1,0 +1,350 @@
+{
+  "testId": 29,
+  "code": "CAM-UOE",
+  "title": "Cambridge-Style Use of English Practice",
+  "category": "Cambridge-Style Practice",
+  "scoringScale": "Deterministic MCQ % + Estimated Scale",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "listeningItems": [],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t29-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "Part 1: Multiple-Choice Cloze (Collocations)",
+      "prompt": "Recent excavations along the northern coast of Peru have ___ fresh light on how pre-Columbian communities engineered drought-resistant irrigation canals.",
+      "options": [
+        "shed",
+        "poured",
+        "flashed",
+        "spread"
+      ],
+      "correctOption": "shed",
+      "explanation": "The fixed English collocation is 'shed light on', meaning to clarify or reveal new information about a subject."
+    },
+    {
+      "id": "t29-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "Part 1: Multiple-Choice Cloze (Collocations)",
+      "prompt": "Although the municipal rail proposal passed its preliminary vote, several treasury analysts still ___ serious doubts about its long-term ridership forecasts.",
+      "options": [
+        "anchor",
+        "shelter",
+        "harbour",
+        "nest"
+      ],
+      "correctOption": "harbour",
+      "explanation": "'Harbour doubts' (also spelled 'harbor') is the standard C1–C2 collocation for privately holding persistent reservations."
+    },
+    {
+      "id": "t29-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "Part 1: Multiple-Choice Cloze (Fixed Phrases)",
+      "prompt": "Critics warned that chasing viral engagement metrics should not come ___ the expense of investigative journalism and factual verification.",
+      "options": [
+        "by",
+        "with",
+        "for",
+        "at"
+      ],
+      "correctOption": "at",
+      "explanation": "The idiomatic prepositional phrase 'at the expense of' means sacrificing one valuable thing in order to gain another."
+    },
+    {
+      "id": "t29-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "Part 1: Multiple-Choice Cloze (Lexical Precision)",
+      "prompt": "Having spent two decades documenting coral bleaching, Dr. Halvorsen became a ___ advocate for establishing no-take marine reserves.",
+      "options": [
+        "steep",
+        "staunch",
+        "rigid",
+        "dense"
+      ],
+      "correctOption": "staunch",
+      "explanation": "'Staunch advocate' is an idiomatic C1 collocation meaning a loyal, committed, and unwavering supporter."
+    },
+    {
+      "id": "t29-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "Part 1: Multiple-Choice Cloze (Phrasal Verbs)",
+      "prompt": "Economists concluded that the recurring bottlenecks in semiconductor packaging ___ from an over-concentration of substrate suppliers in a single corridor.",
+      "options": [
+        "stemmed",
+        "leaked",
+        "branched",
+        "drifted"
+      ],
+      "correctOption": "stemmed",
+      "explanation": "'Stem from' means to originate in or be caused by an underlying factor."
+    },
+    {
+      "id": "t29-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "Part 1: Multiple-Choice Cloze (Collocations)",
+      "prompt": "Biologics shipped across tropical latitudes are subject to ___ cold-chain regulations to prevent molecular degradation in transit.",
+      "options": [
+        "brittle",
+        "strained",
+        "stringent",
+        "stark"
+      ],
+      "correctOption": "stringent",
+      "explanation": "'Stringent regulations' is the natural high-register collocation for strict, rigorously enforced rules."
+    },
+    {
+      "id": "t29-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "Part 2: Open Cloze (Inversion)",
+      "prompt": "Complete the gap with a single grammatical word: \"Little ___ the botanists realise that the alpine moss specimen had been considered extinct since 1894.\"",
+      "options": [
+        "were",
+        "did",
+        "would",
+        "had"
+      ],
+      "correctOption": "did",
+      "explanation": "When a negative or restrictive adverbial such as 'Little' opens a clause, past-simple subject-auxiliary inversion requires 'did' before the base verb 'realise'."
+    },
+    {
+      "id": "t29-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "Part 2: Open Cloze (Prepositional Relatives)",
+      "prompt": "Complete the gap with a single grammatical word: \"The foundation published a transparent rubric detailing the basis ___ which community heritage grants are awarded.\"",
+      "options": [
+        "on",
+        "at",
+        "with",
+        "from"
+      ],
+      "correctOption": "on",
+      "explanation": "The noun 'basis' pairs with the preposition 'on' ('on the basis of' -> 'the basis on which')."
+    },
+    {
+      "id": "t29-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "Part 2: Open Cloze (Concessive Clauses)",
+      "prompt": "Complete the gap with a single grammatical word: \"Much ___ I admire her tenacity during the negotiations, I cannot endorse a clause that waives warranty liability.\"",
+      "options": [
+        "so",
+        "like",
+        "than",
+        "as"
+      ],
+      "correctOption": "as",
+      "explanation": "'Much as + subject + verb' is a formal concessive structure meaning 'even though I greatly...'."
+    },
+    {
+      "id": "t29-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "Part 2: Open Cloze (Correlative Inversion)",
+      "prompt": "Complete the gap with a single grammatical word: \"No sooner had the coastal ferry secured its mooring lines ___ a sudden squall swept across the harbour.\"",
+      "options": [
+        "that",
+        "then",
+        "than",
+        "when"
+      ],
+      "correctOption": "than",
+      "explanation": "The comparative correlative 'No sooner ... than' always pairs with 'than', whereas 'Hardly/Scarcely' pairs with 'when'."
+    },
+    {
+      "id": "t29-gv-11",
+      "section": "grammar_vocab",
+      "partLabel": "Part 2: Open Cloze (Inverted Conditionals)",
+      "prompt": "Complete the gap with a single grammatical word: \"___ it not for the backup lithium bank, the archival vault would have lost humidity regulation during the blackout.\"",
+      "options": [
+        "Had",
+        "Were",
+        "Could",
+        "Should"
+      ],
+      "correctOption": "Were",
+      "explanation": "'Were it not for + noun phrase' is the formal inverted second/mixed conditional equivalent of 'If it were not for...'."
+    },
+    {
+      "id": "t29-gv-12",
+      "section": "grammar_vocab",
+      "partLabel": "Part 2: Open Cloze (Time Relatives)",
+      "prompt": "Complete the gap with a single grammatical word: \"Structural glazing in the west gallery will conclude in October, ___ which time the permanent textile collection will reopen.\"",
+      "options": [
+        "for",
+        "until",
+        "since",
+        "by"
+      ],
+      "correctOption": "by",
+      "explanation": "'By which time' means 'at or before that point in time' and smoothly introduces a non-defining relative time clause."
+    },
+    {
+      "id": "t29-gv-13",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3: Word Formation",
+      "prompt": "Form the correct word from the root in capitals (PRECEDE): \"Following the documentary broadcast, the national film archive experienced an ___ surge in public digitization requests.\"",
+      "options": [
+        "unprecedented",
+        "precedential",
+        "nonpreceded",
+        "unpreceding"
+      ],
+      "correctOption": "unprecedented",
+      "explanation": "'Unprecedented' (from PRECEDE) means never done, known, or experienced before."
+    },
+    {
+      "id": "t29-gv-14",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3: Word Formation",
+      "prompt": "Form the correct word from the root in capitals (SUBSTANCE): \"After reviewing the audit logs, the licensing board found no ___ evidence to justify suspending the operator.\"",
+      "options": [
+        "substantially",
+        "substantiation",
+        "substantial",
+        "substantiate"
+      ],
+      "correctOption": "substantial",
+      "explanation": "An adjective is needed to modify 'evidence'; 'substantial' means considerable or having real weight."
+    },
+    {
+      "id": "t29-gv-15",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3: Word Formation",
+      "prompt": "Form the correct word from the root in capitals (RECONCILE): \"Competing fiscal priorities over transit subsidies created seemingly ___ differences between the two regional councils.\"",
+      "options": [
+        "unreconciling",
+        "disreconciled",
+        "irreconciliatory",
+        "irreconcilable"
+      ],
+      "correctOption": "irreconcilable",
+      "explanation": "'Irreconcilable' uses the negative prefix 'ir-' and suffix '-able' to describe differences too opposed to be resolved."
+    },
+    {
+      "id": "t29-gv-16",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3: Word Formation",
+      "prompt": "Form the correct word from the root in capitals (SHORT): \"Hydrologists warned that hydroelectric output would dip sharply after a second consecutive winter ___ of mountain snowpack.\"",
+      "options": [
+        "shortage",
+        "shortly",
+        "shortening",
+        "shortness"
+      ],
+      "correctOption": "shortage",
+      "explanation": "'Shortage' is the noun indicating an insufficient supply or deficit of a resource."
+    },
+    {
+      "id": "t29-gv-17",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3: Word Formation",
+      "prompt": "Form the correct word from the root in capitals (PERCEIVE): \"Survey data indicates a ___ shift in how suburban commuters weigh punctuality against ticket cost.\"",
+      "options": [
+        "perception",
+        "perceptible",
+        "perceiving",
+        "perceptibly"
+      ],
+      "correctOption": "perceptible",
+      "explanation": "'Perceptible' is the adjective meaning noticeable or able to be detected in the data."
+    },
+    {
+      "id": "t29-gv-18",
+      "section": "grammar_vocab",
+      "partLabel": "Part 3: Word Formation",
+      "prompt": "Form the correct word from the root in capitals (WITHDRAW): \"Following the safety inspectorate's preliminary report, the manufacturer announced the immediate ___ of two lithium-cell batches.\"",
+      "options": [
+        "withdrawing",
+        "withdrawn",
+        "withdrawal",
+        "withdrawment"
+      ],
+      "correctOption": "withdrawal",
+      "explanation": "'Withdrawal' is the standard nominalized form of 'withdraw' used for removing products from circulation."
+    },
+    {
+      "id": "t29-gv-19",
+      "section": "grammar_vocab",
+      "partLabel": "Part 4: Key Word Transformation",
+      "prompt": "Choose the transformation that keeps the same meaning using the key word LIKELIHOOD.\nOriginal: \"It is very unlikely that the coastal highway will reopen before Tuesday.\"",
+      "options": [
+        "There is small likelihood for the coastal highway to reopen before Tuesday.",
+        "The coastal highway is little likelihood of reopening before Tuesday.",
+        "It has little likelihood that the coastal highway will reopen before Tuesday.",
+        "There is little likelihood of the coastal highway reopening before Tuesday."
+      ],
+      "correctOption": "There is little likelihood of the coastal highway reopening before Tuesday.",
+      "explanation": "'There is little likelihood of + [noun/possessive] + -ing' is the idiomatic C1–C2 nominalized structure."
+    },
+    {
+      "id": "t29-gv-20",
+      "section": "grammar_vocab",
+      "partLabel": "Part 4: Key Word Transformation",
+      "prompt": "Choose the transformation that keeps the same meaning using the key word REGRETTED.\nOriginal: \"Clara wished she had negotiated the software licensing terms before signing.\"",
+      "options": [
+        "Clara regretted not having negotiated the software licensing terms before signing.",
+        "Clara regretted that she did not have negotiate the software licensing terms.",
+        "Clara regretted to not negotiate the software licensing terms before signing.",
+        "Clara regretted not to have negotiated the software licensing terms before signing."
+      ],
+      "correctOption": "Clara regretted not having negotiated the software licensing terms before signing.",
+      "explanation": "'Regret + (not) + gerund/perfect gerund' expresses remorse about a past action or omission; 'regret to + infinitive' is only for announcing bad news."
+    },
+    {
+      "id": "t29-gv-21",
+      "section": "grammar_vocab",
+      "partLabel": "Part 4: Key Word Transformation",
+      "prompt": "Choose the transformation that keeps the same meaning using the key word POINT.\nOriginal: \"There is no reason to appeal the zoning ruling now that construction is finished.\"",
+      "options": [
+        "There is not any point of appealing the zoning ruling now that construction is finished.",
+        "There is no point in appealing the zoning ruling now that construction is finished.",
+        "There is no point to appeal the zoning ruling now that construction is finished.",
+        "It makes no point appealing the zoning ruling now that construction is finished."
+      ],
+      "correctOption": "There is no point in appealing the zoning ruling now that construction is finished.",
+      "explanation": "The fixed expression is 'there is no point (in) + -ing'."
+    },
+    {
+      "id": "t29-gv-22",
+      "section": "grammar_vocab",
+      "partLabel": "Part 4: Key Word Transformation",
+      "prompt": "Choose the transformation that keeps the same meaning using the key word ACCOUNT.\nOriginal: \"Visitors must never touch the limestone reliefs under any circumstances.\"",
+      "options": [
+        "In no account should visitors have touched the limestone reliefs.",
+        "By no account must visitors touch the limestone reliefs.",
+        "On no account must visitors touch the limestone reliefs.",
+        "On no account visitors must touch the limestone reliefs."
+      ],
+      "correctOption": "On no account must visitors touch the limestone reliefs.",
+      "explanation": "'On no account' is a negative fronted adverbial that requires auxiliary-subject inversion ('must visitors')."
+    },
+    {
+      "id": "t29-gv-23",
+      "section": "grammar_vocab",
+      "partLabel": "Part 4: Key Word Transformation",
+      "prompt": "Choose the transformation that keeps the same meaning using the key word TAKEN.\nOriginal: \"The sudden resignation of the chief curator surprised everyone on the board.\"",
+      "options": [
+        "Everyone on the board was taken over by the chief curator's sudden resignation.",
+        "Everyone on the board was taken aback by the chief curator's sudden resignation.",
+        "Everyone on the board was taken away by the chief curator's sudden resignation.",
+        "Everyone on the board was taken in by the chief curator's sudden resignation."
+      ],
+      "correctOption": "Everyone on the board was taken aback by the chief curator's sudden resignation.",
+      "explanation": "'Be taken aback (by)' is an idiomatic passive phrasal verb meaning to be startled or surprised."
+    },
+    {
+      "id": "t29-gv-24",
+      "section": "grammar_vocab",
+      "partLabel": "Part 4: Key Word Transformation",
+      "prompt": "Choose the transformation that keeps the same meaning using the key word PREVENTED.\nOriginal: \"Dense sea fog meant the research vessel could not reach the outer reef.\"",
+      "options": [
+        "Dense sea fog prevented the research vessel of reaching the outer reef.",
+        "Dense sea fog prevented that the research vessel reached the outer reef.",
+        "Dense sea fog prevented the research vessel to reach the outer reef.",
+        "Dense sea fog prevented the research vessel from reaching the outer reef."
+      ],
+      "correctOption": "Dense sea fog prevented the research vessel from reaching the outer reef.",
+      "explanation": "'Prevent' takes the pattern 'prevent + object + from + -ing'."
+    }
+  ],
+  "speakingPrompts": [],
+  "writingPrompts": []
+}

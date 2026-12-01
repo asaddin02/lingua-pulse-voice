@@ -1,0 +1,198 @@
+{
+  "stageId": 235,
+  "stageNumber": 235,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Mystery Scenario Deduction Game",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Modals of deduction & reasoning",
+  "vocabTheme": "Clues, timeline, suspects",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Modals of deduction & reasoning",
+    "grammarSummary": "Combine modals of deduction (must have, might have, can't have) with conditional reasoning (if... would...) to test clues, verify timelines, and narrow down suspects logically.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "If the side window had stayed locked, the intruder would have needed a keycard.",
+      "She can't have taken the painting because she was on camera at eight.",
+      "Could you tell me when the museum alarm was last tested?"
+    ],
+    "indonesianNote": "Gunakan \"must have + Verb 3\" saat yakin sekali sesuatu terjadi, \"might have + Verb 3\" untuk kemungkinan, dan \"can't have + Verb 3\" saat bukti membuktikan sesuatu mustahil terjadi.",
+    "vocab": [
+      {
+        "word": "clue",
+        "pos": "noun",
+        "ipa": "/kluː/",
+        "meaningEn": "A piece of evidence that helps solve a mystery",
+        "glossId": "petunjuk",
+        "example": "A muddy footprint near the archive door gave us our strongest clue."
+      },
+      {
+        "word": "timeline",
+        "pos": "noun",
+        "ipa": "/ˈtaɪmlaɪn/",
+        "meaningEn": "The chronological order in which events happened",
+        "glossId": "linimasa kejadian",
+        "example": "Let's check the security timeline before questioning anyone else."
+      },
+      {
+        "word": "suspect",
+        "pos": "noun",
+        "ipa": "/ˈsʌspɛkt/",
+        "meaningEn": "A person believed to be possibly responsible for an incident",
+        "glossId": "tersangka",
+        "example": "Only one suspect had access to the curator's office after six."
+      },
+      {
+        "word": "alibi",
+        "pos": "noun",
+        "ipa": "/ˈælɪbaɪ/",
+        "meaningEn": "Proof that someone was elsewhere when an event occurred",
+        "glossId": "bukti berada di tempat lain",
+        "example": "His train ticket and cafe receipt confirmed his alibi."
+      },
+      {
+        "word": "deduce",
+        "pos": "verb",
+        "ipa": "/dɪˈdjuːs/",
+        "meaningEn": "To reach a logical conclusion from available facts",
+        "glossId": "menyimpulkan secara logis",
+        "example": "From the wet umbrella, we can deduce someone entered during the rainstorm."
+      },
+      {
+        "word": "motive",
+        "pos": "noun",
+        "ipa": "/ˈmoʊtɪv/",
+        "meaningEn": "A reason why someone might do something secret or wrong",
+        "glossId": "motif",
+        "example": "Without a clear motive, the investigator paused the accusation."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s235-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are playing a detective board game at a community club. A rare compass vanished from a locked gallery room between 7:00 and 7:30 PM.",
+      "npcLine": "Look at the door lock—there are zero scratches on it. What does that tell us?",
+      "prompt": "Deduce logically that the culprit must have used a key or code.",
+      "targetSentence": "If someone broke in forcefully, there would be scratches, so they must have had a key.",
+      "options": [
+        "They can't have used a key because there are zero scratches.",
+        "Someone might breaking in forcefully even without leaving any clue.",
+        "If someone breaks in forcefully, there must having scratches on the lock.",
+        "If someone broke in forcefully, there would be scratches, so they must have had a key."
+      ],
+      "correctOption": "If someone broke in forcefully, there would be scratches, so they must have had a key.",
+      "explanation": "Combining a conditional check with \"must have had\" forms a tight logical deduction."
+    },
+    {
+      "id": "s235-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Your teammate suspects the night guard, but the badge log shows the guard scanned in at the basement at 7:15 PM.",
+      "npcLine": "Could the night guard be the one who unlocked the third-floor display?",
+      "prompt": "Rule out the guard using the timeline evidence.",
+      "targetSentence": "He can't have unlocked it at seven-fifteen if his badge scanned in the basement.",
+      "options": [
+        "He can't unlock it at seven-fifteen if his badge scanned in the basement earlier.",
+        "He can't have unlocked it at seven-fifteen if his badge scanned in the basement.",
+        "He mustn't have unlocked it at seven-fifteen if his badge scanned in the basement.",
+        "He might have unlocked it at seven-fifteen even though his badge scanned in the basement."
+      ],
+      "correctOption": "He can't have unlocked it at seven-fifteen if his badge scanned in the basement.",
+      "explanation": "\"Can't have + past participle\" expresses logical impossibility based on solid evidence."
+    },
+    {
+      "id": "s235-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You inspect the guestbook and notice a smudged ink stain next to the restorer's signature.",
+      "npcLine": "Wait—why is the restorer's signature smeared on the sign-out sheet?",
+      "prompt": "Offer a cautious hypothesis using \"might have\" and an indirect question.",
+      "targetSentence": "She might have rushed out; could you tell me when the delivery van left?",
+      "options": [
+        "She might have rushed out; could you tell me when the delivery van left?",
+        "She can't have rushed out because her signature looks completely neat on the sign-out sheet.",
+        "She must have rushed out; could you tell me when did the delivery van left?",
+        "She might rushed out; could you tell me when did the delivery van leave?"
+      ],
+      "correctOption": "She might have rushed out; could you tell me when the delivery van left?",
+      "explanation": "\"Might have rushed\" signals a possibility, and \"when the delivery van left\" keeps indirect question order."
+    },
+    {
+      "id": "s235-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The security clerk mentions that the hallway light flickered off for two minutes right before the compass disappeared.",
+      "npcLine": "The power cut lasted only two minutes. Was that a coincidence?",
+      "prompt": "Connect the power cut to an insider's knowledge of the building.",
+      "targetSentence": "If an outsider tripped the breaker, they wouldn't have known which switch controlled that hall.",
+      "options": [
+        "If an outsider tripped the breaker, they didn't know which switch had controlled that hall.",
+        "If an outsider would trip the breaker, they wouldn't have known which switch controlled that hall.",
+        "If an outsider tripped the breaker, they wouldn't have known which switch controlled that hall.",
+        "An outsider must have known which switch controlled that hall since the power cut was brief."
+      ],
+      "correctOption": "If an outsider tripped the breaker, they wouldn't have known which switch controlled that hall.",
+      "explanation": "Conditional reasoning shows why the clue points toward someone familiar with the building."
+    },
+    {
+      "id": "s235-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You now have three clues: a spare key, knowledge of the breaker box, and a missing velvet pouch found in the assistant curator's locker.",
+      "npcLine": "We're ready to present our final theory to the game host. Who took the compass?",
+      "prompt": "State your final deduction clearly by tying the clues together.",
+      "targetSentence": "It must have been the assistant curator—nobody else would have known the breaker code.",
+      "options": [
+        "It might have been the night guard—even though his badge scanned in the basement at seven-fifteen.",
+        "It can't have been the assistant curator—he was the only person who knew the breaker code.",
+        "It must be the assistant curator—nobody else would have known the breaker code last night.",
+        "It must have been the assistant curator—nobody else would have known the breaker code."
+      ],
+      "correctOption": "It must have been the assistant curator—nobody else would have known the breaker code.",
+      "explanation": "\"Must have been\" expresses near certainty backed by converging clues."
+    },
+    {
+      "id": "s235-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your final detective summary aloud with confident emphasis.",
+      "targetSentence": "If we hadn't checked the timeline, we would have missed the key clue completely.",
+      "phoneticTip": "Stress \"timeline\", \"missed\", and \"key clue\" with a firm falling tone.",
+      "explanation": "Clear stress on evidence words makes reasoning sound sharp and persuasive."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s235-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 234,
+      "prompt": "[Review from Stage 234] Complete: \"The main ___ from the report is that earlier alerts save lives.\"",
+      "targetSentence": "The main takeaway from the report is that earlier alerts save lives.",
+      "options": [
+        "headline",
+        "takeaway",
+        "shift",
+        "suspect"
+      ],
+      "correctOption": "takeaway",
+      "explanation": "Reviews Stage 234 summary vocabulary (\"takeaway\")."
+    },
+    {
+      "id": "s235-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 155,
+      "prompt": "[Review from Stage 155] Complete the support inquiry: \"Could you check my ___ ID and send a replacement?\"",
+      "targetSentence": "Could you check my order ID and send a replacement?",
+      "options": [
+        "commute",
+        "island",
+        "order",
+        "motive"
+      ],
+      "correctOption": "order",
+      "explanation": "Reviews Stage 155 phone support vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

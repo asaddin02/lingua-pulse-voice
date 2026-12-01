@@ -1,0 +1,199 @@
+{
+  "stageId": 315,
+  "stageNumber": 315,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2+",
+  "title": "Emphatic \"Do/Does/Did\" in Persuasion",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "\"We DO need to address latency first\"",
+  "vocabTheme": "Prioritization, conviction, nuance",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "\"We DO need to address latency first\"",
+    "grammarSummary": "Place stressed auxiliary do, does, or did before a base verb to reinforce conviction, counter mild doubt, or concede a point before pivoting to your top priority.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most is reliability, so we do need to address checkout latency before shipping new themes.",
+      "Despite facing tight Q3 deadlines, the backend team did manage to cut p99 response times in half.",
+      "We might want to pause the redesign because the caching layer does affect every enterprise account."
+    ],
+    "indonesianNote": "Dalam diskusi kerja berbahasa Inggris, menambahkan \"do/does/did\" yang ditekan sebelum kata kerja dasar (misalnya \"We DO need to...\") memberi penekanan tegas tanpa terdengar agresif, sangat efektif saat menyanggah keraguan atau menegaskan prioritas utama.",
+    "vocab": [
+      {
+        "word": "latency",
+        "pos": "noun",
+        "ipa": "/ˈleɪtənsi/",
+        "meaningEn": "The delay before a system responds to a request",
+        "glossId": "jeda respons",
+        "example": "High API latency frustrates mobile shoppers during flash sales."
+      },
+      {
+        "word": "conviction",
+        "pos": "noun",
+        "ipa": "/kənˈvɪkʃən/",
+        "meaningEn": "A firm belief expressed clearly and calmly",
+        "glossId": "keyakinan kuat",
+        "example": "She spoke with quiet conviction when defending the infrastructure budget."
+      },
+      {
+        "word": "prioritize",
+        "pos": "verb",
+        "ipa": "/praɪˈɔːrətaɪz/",
+        "meaningEn": "To treat one task as more urgent than others",
+        "glossId": "memprioritaskan",
+        "example": "We must prioritize database stability over cosmetic dashboard tweaks."
+      },
+      {
+        "word": "nuance",
+        "pos": "noun",
+        "ipa": "/ˈnjuːɑːns/",
+        "meaningEn": "A subtle distinction in meaning or perspective",
+        "glossId": "nuansa halus",
+        "example": "Her summary captured the nuance between regional and global churn."
+      },
+      {
+        "word": "bottleneck",
+        "pos": "noun",
+        "ipa": "/ˈbɑːtəlnɛk/",
+        "meaningEn": "A narrow point that slows down an entire workflow",
+        "glossId": "hambatan utama",
+        "example": "Manual QA sign-off became our biggest release bottleneck this quarter."
+      },
+      {
+        "word": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪdɔːf/",
+        "meaningEn": "A balance achieved between two competing goals",
+        "glossId": "kompromi pilihan",
+        "example": "Every architecture decision involves a trade-off between speed and flexibility."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s315-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are in a sprint prioritization review with the VP of Product, who wants to push a new analytics widget ahead of backend performance fixes.",
+      "npcLine": "The sales team is asking for the new analytics widget. Can we postpone the latency work until next month?",
+      "prompt": "Acknowledge the sales request while using emphatic \"do\" to stress why latency comes first.",
+      "targetSentence": "What matters most is retention, so we do need to address checkout latency first.",
+      "options": [
+        "Engineering cannot take on new dashboard requests until the entire backend performance backlog is cleared first.",
+        "We do addressing checkout latency first because enterprise renewal data clearly outweighs new analytics widgets.",
+        "Since sales committed to the analytics widget for Q3, we could defer checkout latency until the following sprint.",
+        "What matters most is retention, so we do need to address checkout latency first."
+      ],
+      "correctOption": "What matters most is retention, so we do need to address checkout latency first.",
+      "explanation": "Combining \"What matters most is...\" with emphatic \"we do need to\" conveys calm conviction grounded in business retention."
+    },
+    {
+      "id": "s315-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP questions whether engineering actually benchmarked the checkout delay after last week's patch.",
+      "npcLine": "Are you sure the slowdown is still happening? I thought last week's hotfix cleared it up.",
+      "prompt": "Counter the assumption diplomatically using emphatic \"did\" and a past modal of deduction.",
+      "targetSentence": "We did run load tests yesterday, and the hotfix must have missed a hidden query bottleneck.",
+      "options": [
+        "The hotfix must have cleared the main slowdown, though we have not yet rerun the full checkout benchmark suite.",
+        "We did ran load tests yesterday, and the hotfix must have missed a hidden query bottleneck in production.",
+        "We did run load tests yesterday, and the hotfix must have missed a hidden query bottleneck.",
+        "Last week's hotfix must missing the query bottleneck, since checkout p95 latency stayed elevated in our morning report."
+      ],
+      "correctOption": "We did run load tests yesterday, and the hotfix must have missed a hidden query bottleneck.",
+      "explanation": "Emphatic \"did\" pairs with the base verb \"run\" to confirm completed due diligence, while \"must have missed\" expresses a logical deduction."
+    },
+    {
+      "id": "s315-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "A regional sales director chimes in, arguing that enterprise prospects care more about visual polish than a two-second delay.",
+      "npcLine": "Honestly, enterprise buyers rarely complain about a two-second wait during demos.",
+      "prompt": "Acknowledge the demo nuance while emphasizing the real production impact with \"does\".",
+      "targetSentence": "Despite looking minor in demos, a two-second delay does hurt conversion once teams scale daily usage.",
+      "options": [
+        "Despite it looks minor in demos, a two-second delay does hurting conversion once teams scale daily usage.",
+        "In spite of the demo feedback, our engineering team has already committed to prioritizing backend stability over visual polish.",
+        "Despite looking minor in demos, a two-second delay does hurt conversion once teams scale daily usage.",
+        "Enterprise prospects rarely evaluate production latency accurately during demos, so their feedback should not guide sprint order."
+      ],
+      "correctOption": "Despite looking minor in demos, a two-second delay does hurt conversion once teams scale daily usage.",
+      "explanation": "\"Despite + -ing\" concedes the demo observation smoothly, and \"does hurt\" highlights the real production impact."
+    },
+    {
+      "id": "s315-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP asks if there is a middle ground that protects both the launch timeline and system responsiveness.",
+      "npcLine": "If we dedicate one sprint to latency, how do we keep our Q3 commitment to the analytics launch?",
+      "prompt": "Propose a phased trade-off using hedged persuasion and emphatic \"do\".",
+      "targetSentence": "We might want to ship a lightweight beta first, since we do have capacity to split the rollout.",
+      "options": [
+        "We do having enough sprint capacity to deliver both the full analytics launch and the latency fix by Friday.",
+        "We might wanting to ship a lightweight analytics beta first while dedicating half the sprint to checkout latency.",
+        "To protect system responsiveness, we should inform enterprise clients that the Q3 analytics launch will shift to Q4.",
+        "We might want to ship a lightweight beta first, since we do have capacity to split the rollout."
+      ],
+      "correctOption": "We might want to ship a lightweight beta first, since we do have capacity to split the rollout.",
+      "explanation": "\"We might want to...\" softens the proposal while \"we do have capacity\" reassures stakeholders with concrete confidence."
+    },
+    {
+      "id": "s315-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The engineering manager asks whether the team missed an earlier warning sign during the Q2 load review.",
+      "npcLine": "Looking back, could we have caught this database bottleneck before the summer campaign?",
+      "prompt": "Reflect constructively using a past modal and emphatic \"did\" without blaming individuals.",
+      "targetSentence": "We could have flagged the index earlier, though the monitoring alert did trigger only after traffic tripled.",
+      "options": [
+        "We could have flagged the index earlier, though the monitoring alert did trigger only after traffic tripled.",
+        "Traffic patterns during summer campaigns are inherently unpredictable, so earlier load reviews rarely catch these spikes.",
+        "We could flagged the missing index earlier, though the monitoring alert only fired once summer traffic tripled.",
+        "The monitoring alert did triggered before the campaign, yet the team was focused on other release blockers."
+      ],
+      "correctOption": "We could have flagged the index earlier, though the monitoring alert did trigger only after traffic tripled.",
+      "explanation": "\"Could have flagged\" acknowledges a past opportunity objectively, while \"did trigger\" clarifies the exact factual sequence."
+    },
+    {
+      "id": "s315-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing alignment statement aloud with calm, persuasive stress on \"do\".",
+      "targetSentence": "What matters most is keeping enterprise accounts fast, and we do have a clear plan to deliver both.",
+      "phoneticTip": "Pause briefly after \"fast\" and put clear upward-then-downward stress on \"DO\".",
+      "explanation": "Stressing \"do\" while keeping the rest of the clause steady projects executive poise rather than urgency panic."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s315-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 254,
+      "prompt": "[Review from Stage 254] Choose the correct contrast connector: \"___ the higher hosting cost, multi-region failover cuts downtime drastically.\"",
+      "targetSentence": "Despite the higher hosting cost, multi-region failover cuts downtime drastically.",
+      "options": [
+        "Whereas",
+        "Despite",
+        "Even though",
+        "Although"
+      ],
+      "correctOption": "Despite",
+      "explanation": "\"Despite\" is followed by a noun phrase (\"the higher hosting cost\"), whereas \"although\" and \"even though\" require a full clause."
+    },
+    {
+      "id": "s315-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 267,
+      "prompt": "[Review from Stage 267] Select the diplomatic refusal that offers a constructive alternative.",
+      "flawedSentence": "We cannot finish Friday, so just wait until whenever we are done.",
+      "targetSentence": "We won't be able to hit Friday, though we can ship the core MVP by Tuesday.",
+      "options": [
+        "We are refusing Friday and offering no revised date for the MVP.",
+        "We won't hitting Friday because the deadline makes zero sense.",
+        "Friday is impossible, so please ask another team to take over.",
+        "We won't be able to hit Friday, though we can ship the core MVP by Tuesday."
+      ],
+      "correctOption": "We won't be able to hit Friday, though we can ship the core MVP by Tuesday.",
+      "explanation": "Constructive pushback states the constraint clearly and immediately proposes a realistic alternative."
+    }
+  ],
+  "contentStatus": "authored"
+}

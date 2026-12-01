@@ -1,0 +1,496 @@
+{
+  "testId": 31,
+  "code": "PTE-SPK",
+  "title": "PTE-Style Academic Practice (Simplified)",
+  "category": "PTE, DET & Global Practice",
+  "scoringScale": "Estimated 10-90 Range (Not Official)",
+  "disclaimer": "Estimated - not an official score. All items are original practice material. Listening, reading, and grammar MCQs are scored deterministically offline; optional speaking/writing rubric estimates require a Gemini API key.",
+  "simplifiedFormatNote": "Simplified Practice Version: Proprietary PTE automated acoustic scoring is not used. MCQ sections are graded deterministically; speaking/writing estimates are optional AI rubric ranges.",
+  "listeningItems": [
+    {
+      "id": "t31-list-1",
+      "section": "listening",
+      "partLabel": "PTE Listening: Highlight Correct Summary 1",
+      "prompt": "Listen to the lecture excerpt and select the summary that best represents the speaker's main point.",
+      "scriptOrPassage": "Geothermal district heating networks pump naturally warmed water from deep sedimentary aquifers through insulated municipal pipes before returning cooled water back underground. Unlike wind or solar generation, geothermal output does not fluctuate with cloud cover or seasonal wind lulls. Although upfront drilling costs are substantial, cities such as Reykjavik and parts of Paris have demonstrated that closed-loop geothermal systems deliver decades of low-emission winter heating with minimal surface land use.",
+      "options": [
+        "Cities using geothermal aquifers must continuously extract fresh groundwater without returning cooled water underground.",
+        "Reykjavik and Paris abandoned geothermal heating because insulated municipal pipes lost too much heat.",
+        "Closed-loop geothermal heating requires high initial drilling investment but provides steady, low-emission municipal heat with little surface footprint.",
+        "Geothermal district networks are cheaper to install than solar panels but stop operating during winter wind lulls."
+      ],
+      "correctOption": "Closed-loop geothermal heating requires high initial drilling investment but provides steady, low-emission municipal heat with little surface footprint.",
+      "explanation": "The lecture highlights high upfront drilling costs offset by steady, non-fluctuating, low-emission heat and minimal surface land use."
+    },
+    {
+      "id": "t31-list-2",
+      "section": "listening",
+      "partLabel": "PTE Listening: Highlight Correct Summary 2",
+      "prompt": "Listen to the lecture excerpt and select the summary that best represents the speaker's main point.",
+      "scriptOrPassage": "Behavioral studies of hospital hand-hygiene compliance found that placing reminder posters beside sinks had only a fleeting impact over three weeks. By contrast, relocating alcohol-gel dispensers directly into the clinician's natural walking line beside patient bedrails raised compliance by nearly thirty percent. Researchers concluded that modifying the physical environment to reduce friction outperforms repeated informational campaigns.",
+      "options": [
+        "Hospital researchers found that physical layout changes had no measurable effect on clinical habits.",
+        "Informational posters beside hospital sinks raised hand-hygiene compliance by thirty percent over three weeks.",
+        "Clinicians ignored alcohol-gel dispensers near bedrails until hospitals launched weekly educational seminars.",
+        "Positioning sanitizers along clinicians' natural path boosted compliance far more durably than reminder posters, showing environmental design beats repetition."
+      ],
+      "correctOption": "Positioning sanitizers along clinicians' natural path boosted compliance far more durably than reminder posters, showing environmental design beats repetition.",
+      "explanation": "The speaker contrasts fleeting poster effects with a ~30% compliance gain from reducing physical friction via dispenser placement."
+    },
+    {
+      "id": "t31-list-3",
+      "section": "listening",
+      "partLabel": "PTE Listening: Highlight Correct Summary 3",
+      "prompt": "Listen to the lecture excerpt and select the summary that best represents the speaker's main point.",
+      "scriptOrPassage": "Early economic models of urban congestion assumed that adding extra highway lanes would permanently shorten commute times. Empirical traffic audits across metropolitan regions later revealed the opposite phenomenon, termed induced demand: newly widened corridors temporarily speed up travel, which encourages suburban development and prompts transit riders to switch to cars, filling the added capacity within five to seven years.",
+      "options": [
+        "Adding highway lanes permanently cuts metropolitan commute times by encouraging drivers to switch to public rail.",
+        "Traffic audits showed that widened highways remain uncongested for at least twenty years.",
+        "Widening highways rarely eases congestion permanently because faster initial speeds attract more drivers and development until traffic fills the new lanes.",
+        "Induced demand proves that suburban development slows down whenever cities expand arterial roads."
+      ],
+      "correctOption": "Widening highways rarely eases congestion permanently because faster initial speeds attract more drivers and development until traffic fills the new lanes.",
+      "explanation": "Induced demand explains why extra highway capacity refills within five to seven years as more people drive and settle along the corridor."
+    },
+    {
+      "id": "t31-list-4",
+      "section": "listening",
+      "partLabel": "PTE Listening: Highlight Correct Summary 4",
+      "prompt": "Listen to the lecture excerpt and select the summary that best represents the speaker's main point.",
+      "scriptOrPassage": "Marine biologists tracking humpback whale migrations noticed that distinct regional songs spread eastward across the South Pacific over just two breeding seasons. Rather than evolving solely through random genetic drift, humpback vocalizations appear to propagate through cultural transmission, with males adopting novel phrases heard from neighbouring populations during shared feeding or transit encounters.",
+      "options": [
+        "Humpback whale songs spread rapidly across Pacific populations through social learning rather than purely genetic change.",
+        "South Pacific whales only change their songs when ocean temperatures shift during breeding seasons.",
+        "Whale vocalizations remain genetically fixed and never travel between neighbouring ocean regions.",
+        "Marine biologists discovered that humpback songs travel westward from Europe to the Pacific."
+      ],
+      "correctOption": "Humpback whale songs spread rapidly across Pacific populations through social learning rather than purely genetic change.",
+      "explanation": "The excerpt explains that regional songs propagate eastward via cultural transmission rather than random genetic drift."
+    },
+    {
+      "id": "t31-list-5",
+      "section": "listening",
+      "partLabel": "PTE Listening: Highlight Correct Summary 5",
+      "prompt": "Listen to the lecture excerpt and select the summary that best represents the speaker's main point.",
+      "scriptOrPassage": "When museums digitize fragile parchment manuscripts, conventional white-light photography often fails to reveal faded iron-gall ink scraped away centuries ago. Multispectral imaging solves this by photographing each folio under narrow bands of ultraviolet and infrared light. Because underlying chemical traces absorb different wavelengths than modern parchment, software can reconstruct erased medieval texts without physically touching the page.",
+      "options": [
+        "Conventional white-light photography is the safest method for recovering scraped iron-gall ink.",
+        "Multispectral imaging uses ultraviolet and infrared wavelengths to reveal erased manuscript ink non-invasively.",
+        "Infrared imaging damages fragile manuscripts by heating the underlying ink layer.",
+        "Museum conservators must chemically wash medieval parchment before ultraviolet cameras can read it."
+      ],
+      "correctOption": "Multispectral imaging uses ultraviolet and infrared wavelengths to reveal erased manuscript ink non-invasively.",
+      "explanation": "The lecture explains how narrow UV and IR light bands allow software to reconstruct faded texts without touching the folio."
+    },
+    {
+      "id": "t31-list-6",
+      "section": "listening",
+      "partLabel": "PTE Listening: Highlight Correct Summary 6",
+      "prompt": "Listen to the lecture excerpt and select the summary that best represents the speaker's main point.",
+      "scriptOrPassage": "Permeable concrete pavements are engineered with interconnected air voids that allow heavy rainwater to drain straight into a crushed-stone reservoir beneath the street. In dense city centres where traditional asphalt channels storm runoff rapidly into overwhelmed sewers, permeable parking bays and sidewalks reduce peak flash-flood volume while filtering motor oils and heavy metals through sub-surface gravel layers.",
+      "options": [
+        "Permeable concrete blocks rainwater from reaching the soil beneath city sidewalks.",
+        "Porous pavements absorb storm runoff into gravel reservoirs, easing urban flash flooding and filtering surface pollutants.",
+        "Traditional asphalt filters heavy metals more effectively than crushed-stone drainage beds.",
+        "Urban planners avoid porous pavements because they increase peak sewer overflow during storms."
+      ],
+      "correctOption": "Porous pavements absorb storm runoff into gravel reservoirs, easing urban flash flooding and filtering surface pollutants.",
+      "explanation": "Interconnected voids channel rainwater into sub-surface gravel, lowering peak flood volume and filtering pollutants."
+    },
+    {
+      "id": "t31-list-7",
+      "section": "listening",
+      "partLabel": "PTE Listening: Fill in the Blanks 1",
+      "prompt": "Choose the exact academic word that completes the lecture transcript gap.",
+      "scriptOrPassage": "During sleep deprivation trials, participants who received fewer than five hours of rest displayed a marked decline in working-memory ___ when asked to switch rapidly between arithmetic rules.",
+      "options": [
+        "resemblance",
+        "redemption",
+        "relaxation",
+        "retention"
+      ],
+      "correctOption": "retention",
+      "explanation": "'Working-memory retention' is the precise cognitive psychology collocation for holding information active during task switching."
+    },
+    {
+      "id": "t31-list-8",
+      "section": "listening",
+      "partLabel": "PTE Listening: Fill in the Blanks 2",
+      "prompt": "Choose the exact academic word that completes the lecture transcript gap.",
+      "scriptOrPassage": "To verify whether the bronze coin belonged to the third century, metallurgists conducted an isotopic analysis to trace the geographic ___ of its copper ore.",
+      "options": [
+        "prominence",
+        "prevalence",
+        "provenance",
+        "providence"
+      ],
+      "correctOption": "provenance",
+      "explanation": "'Provenance' denotes the place of origin or documented history of an archaeological artefact or raw material."
+    },
+    {
+      "id": "t31-list-9",
+      "section": "listening",
+      "partLabel": "PTE Listening: Fill in the Blanks 3",
+      "prompt": "Choose the exact academic word that completes the lecture transcript gap.",
+      "scriptOrPassage": "Central banks publish forward guidance not merely to summarize past inflation figures, but to ___ market expectations about future interest-rate paths.",
+      "options": [
+        "anchor",
+        "scatter",
+        "obscure",
+        "postpone"
+      ],
+      "correctOption": "anchor",
+      "explanation": "'Anchor expectations' is the standard macroeconomic term for stabilizing market forecasts around a policy target."
+    },
+    {
+      "id": "t31-list-10",
+      "section": "listening",
+      "partLabel": "PTE Listening: Select Missing Word 1",
+      "prompt": "Choose the phrase that logically completes the end of the university seminar recording.",
+      "scriptOrPassage": "When we compare early twentieth-century shipping ledgers with satellite glacier records, both datasets point to the same seasonal anomaly: fjord ice began breaking up two weeks earlier after 1995. Rather than relying on a single measurement instrument, combining historical archives with modern remote sensing gives climatologists a much more ___.",
+      "options": [
+        "expensive cargo manifest",
+        "temporary navigation delay",
+        "isolated weather forecast",
+        "reliable long-term baseline"
+      ],
+      "correctOption": "reliable long-term baseline",
+      "explanation": "Cross-checking historical records against satellite data strengthens the reliability of a long-term climate baseline."
+    },
+    {
+      "id": "t31-list-11",
+      "section": "listening",
+      "partLabel": "PTE Listening: Select Missing Word 2",
+      "prompt": "Choose the phrase that logically completes the end of the engineering briefing.",
+      "scriptOrPassage": "Composite aircraft wings flex noticeably during turbulent ascent, which initially alarms first-time passengers peering out the window. Structurally, however, that controlled elasticity is intentional: by bending smoothly instead of resisting gusts rigidly, the carbon-fibre spar absorbs aerodynamic stress and prevents ___.",
+      "options": [
+        "unscheduled fuel savings",
+        "premature structural fatigue",
+        "accurate altitude readings",
+        "excessive cabin ventilation"
+      ],
+      "correctOption": "premature structural fatigue",
+      "explanation": "Controlled flexibility dissipates aerodynamic stress so the wing spar does not suffer premature structural fatigue."
+    },
+    {
+      "id": "t31-list-12",
+      "section": "listening",
+      "partLabel": "PTE Listening: Select Missing Word 3",
+      "prompt": "Choose the phrase that logically completes the end of the sociology lecture.",
+      "scriptOrPassage": "Public libraries in mid-sized towns have quietly expanded far beyond lending printed books. By offering free broadband workspaces, job-application clinics, and tool-lending shelves, they now function as vital social infrastructure that reduces ___.",
+      "options": [
+        "civic isolation and digital inequality",
+        "access to neighbourhood meeting rooms",
+        "the lifespan of printed reference volumes",
+        "demand for municipal broadband networks"
+      ],
+      "correctOption": "civic isolation and digital inequality",
+      "explanation": "Providing free workspaces, broadband, and clinics directly mitigates social isolation and the digital divide."
+    }
+  ],
+  "readingItems": [],
+  "grammarVocabItems": [
+    {
+      "id": "t31-gv-1",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 1",
+      "prompt": "Select the best word to complete the academic sentence: \"Satellite altimetry has enabled oceanographers to ___ subtle shifts in deep-ocean current velocity with millimetre precision.\"",
+      "options": [
+        "qualify",
+        "pacify",
+        "quantify",
+        "ratify"
+      ],
+      "correctOption": "quantify",
+      "explanation": "'Quantify' means to measure or express numerically, matching 'with millimetre precision'."
+    },
+    {
+      "id": "t31-gv-2",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 2",
+      "prompt": "Select the best word to complete the academic sentence: \"The longitudinal study controlled for household income ___ isolate the specific effect of early bilingual schooling.\"",
+      "options": [
+        "in order to",
+        "so that",
+        "owing to",
+        "in spite of"
+      ],
+      "correctOption": "in order to",
+      "explanation": "'In order to' is followed by the base infinitive 'isolate' to express research purpose."
+    },
+    {
+      "id": "t31-gv-3",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 3",
+      "prompt": "Select the best word to complete the academic sentence: \"Because volcanic ash clouds scatter sunlight across the upper stratosphere, major eruptions can temporarily ___ global surface temperatures.\"",
+      "options": [
+        "impress",
+        "repress",
+        "oppress",
+        "depress"
+      ],
+      "correctOption": "depress",
+      "explanation": "In scientific prose, 'depress temperatures' means to lower or reduce them."
+    },
+    {
+      "id": "t31-gv-4",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 4",
+      "prompt": "Select the best word to complete the academic sentence: \"While the prototype battery achieved impressive energy density in laboratory trials, its commercial ___ remains constrained by cobalt supply chains.\"",
+      "options": [
+        "verbosity",
+        "visibility",
+        "viability",
+        "velocity"
+      ],
+      "correctOption": "viability",
+      "explanation": "'Commercial viability' is the standard collocation for whether a technology can succeed practically and economically at scale."
+    },
+    {
+      "id": "t31-gv-5",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 5",
+      "prompt": "Select the best word to complete the academic sentence: \"Peer reviewers noted that the correlation between screen brightness and eye strain was statistically significant, ___ modest in magnitude.\"",
+      "options": [
+        "whereas",
+        "albeit",
+        "unless",
+        "thereby"
+      ],
+      "correctOption": "albeit",
+      "explanation": "'Albeit' concisely introduces a concessive adjective phrase ('albeit modest in magnitude') without requiring a finite verb."
+    },
+    {
+      "id": "t31-gv-6",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 6",
+      "prompt": "Select the best word to complete the academic sentence: \"Archaeobotanical pollen cores ___ previous assumptions that bronze-age settlers cleared the valley solely through slash-and-burn farming.\"",
+      "options": [
+        "recline",
+        "refute",
+        "refuse",
+        "recede"
+      ],
+      "correctOption": "refute",
+      "explanation": "'Refute assumptions' means to disprove or overturn prior hypotheses using empirical evidence."
+    },
+    {
+      "id": "t31-gv-7",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 7",
+      "prompt": "Select the best word to complete the academic sentence: \"The ethics committee stipulated that all interview transcripts be ___ before the dataset is archived in the university repository.\"",
+      "options": [
+        "antagonized",
+        "acclimatized",
+        "anonymized",
+        "anatomized"
+      ],
+      "correctOption": "anonymized",
+      "explanation": "'Anonymized' means stripped of personally identifying information to protect participant privacy."
+    },
+    {
+      "id": "t31-gv-8",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 8",
+      "prompt": "Select the best word to complete the academic sentence: \"Urban heat islands are most pronounced after sunset, ___ concrete plazas slowly release solar energy absorbed during the afternoon.\"",
+      "options": [
+        "whose",
+        "which",
+        "whom",
+        "when"
+      ],
+      "correctOption": "when",
+      "explanation": "The relative adverb 'when' introduces a non-defining clause referring back to the time 'after sunset'."
+    },
+    {
+      "id": "t31-gv-9",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 9",
+      "prompt": "Select the best word to complete the academic sentence: \"By standardizing clinical intake codes across twelve regional hospitals, administrators were able to ___ duplicate laboratory orders by forty percent.\"",
+      "options": [
+        "curtail",
+        "contend",
+        "confer",
+        "compile"
+      ],
+      "correctOption": "curtail",
+      "explanation": "'Curtail' means to cut back or reduce the extent of something."
+    },
+    {
+      "id": "t31-gv-10",
+      "section": "grammar_vocab",
+      "partLabel": "PTE Reading & Writing: Fill in the Blanks 10",
+      "prompt": "Select the best word to complete the academic sentence: \"The economist argued that productivity gains from automation rarely materialize overnight; ___, firms must first redesign workflows and retrain staff.\"",
+      "options": [
+        "nevertheless",
+        "rather",
+        "meanwhile",
+        "likewise"
+      ],
+      "correctOption": "rather",
+      "explanation": "'Rather' introduces a corrective explanation following a negative statement ('rarely materialize overnight')."
+    }
+  ],
+  "speakingPrompts": [
+    {
+      "id": "t31-spk-1",
+      "partLabel": "PTE Read Aloud 1",
+      "prompt": "Read the following academic passage aloud clearly and naturally at a steady pace: \"Circadian biology demonstrates that brief exposure to natural morning daylight synchronizes the human suprachiasmatic nucleus far more reliably than overhead indoor lighting. When shift workers encounter bright blue-spectrum screens late at night, melatonin secretion is delayed, fragmenting restorative slow-wave sleep and impairing next-day alertness.\"",
+      "bulletPoints": [
+        "Maintain steady phrasing across clause boundaries",
+        "Stress key content words such as 'synchronizes', 'melatonin', and 'fragmenting'",
+        "Keep consonant clusters clear without rushing"
+      ],
+      "prepSeconds": 35,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-2",
+      "partLabel": "PTE Read Aloud 2",
+      "prompt": "Read the following academic passage aloud clearly and naturally at a steady pace: \"Coastal mangrove forests act as living breakwaters that dissipate up to seventy percent of incoming storm-surge wave energy. Beyond shielding low-lying towns from erosion, their tangled underwater roots create sheltered nurseries for juvenile reef fish and store carbon at rates exceeding most terrestrial rainforests.\"",
+      "bulletPoints": [
+        "Pause briefly after 'erosion' and 'breakwaters'",
+        "Articulate numbers and scientific terms cleanly",
+        "Use natural falling intonation at sentence endings"
+      ],
+      "prepSeconds": 35,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-3",
+      "partLabel": "PTE Read Aloud 3",
+      "prompt": "Read the following academic passage aloud clearly and naturally at a steady pace: \"Although decentralized ledger protocols were originally designed for peer-to-peer payments, logistics consortia increasingly evaluate them for verifying pharmaceutical custody. Recording every refrigerated handoff on an immutable timeline helps customs inspectors flag temperature excursions before compromised vaccines reach regional clinics.\"",
+      "bulletPoints": [
+        "Group phrases logically around 'Although...' and 'Recording every...'",
+        "Pronounce 'pharmaceutical', 'immutable', and 'excursions' accurately",
+        "Avoid monotone delivery"
+      ],
+      "prepSeconds": 35,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-4",
+      "partLabel": "PTE Repeat Sentence 1",
+      "prompt": "Read or listen to the sentence once, then repeat it verbatim with natural rhythm: \"All undergraduate chemistry lab notebooks must be submitted to the faculty drop-box before five o'clock on Friday.\"",
+      "bulletPoints": [
+        "Preserve exact word order and tense",
+        "Match natural sentence stress on 'lab notebooks' and 'Friday'"
+      ],
+      "prepSeconds": 0,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t31-spk-5",
+      "partLabel": "PTE Repeat Sentence 2",
+      "prompt": "Read or listen to the sentence once, then repeat it verbatim with natural rhythm: \"Preliminary survey results indicate a steady rise in postgraduate applications across renewable energy engineering.\"",
+      "bulletPoints": [
+        "Keep every syllable of 'preliminary' and 'postgraduate' clear",
+        "Deliver smoothly in one breath group or two natural chunks"
+      ],
+      "prepSeconds": 0,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t31-spk-6",
+      "partLabel": "PTE Repeat Sentence 3",
+      "prompt": "Read or listen to the sentence once, then repeat it verbatim with natural rhythm: \"The symposium keynote has been relocated from the north lecture theatre to the main auditorium due to high registration.\"",
+      "bulletPoints": [
+        "Retain passive voice ('has been relocated')",
+        "Keep pace steady without hesitation"
+      ],
+      "prepSeconds": 0,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t31-spk-7",
+      "partLabel": "PTE Describe Image 1 (Bar Chart)",
+      "prompt": "Describe the key trends and comparisons shown in this chart in 40 seconds.\nChart Title: Share of Renewable Electricity Generation by Region (2015 vs. 2025)\n- Nordic Region: 68% (2015) -> 84% (2025)\n- Western Europe: 31% (2015) -> 56% (2025)\n- East Asia: 22% (2015) -> 41% (2025)\n- North America: 19% (2015) -> 37% (2025)",
+      "bulletPoints": [
+        "State what the chart measures and the time span",
+        "Highlight the highest region and fastest percentage-point gain",
+        "Conclude with an overall trend summary"
+      ],
+      "prepSeconds": 25,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-8",
+      "partLabel": "PTE Describe Image 2 (Process Diagram)",
+      "prompt": "Describe the stages shown in this technical diagram in 40 seconds.\nDiagram Title: Four-Stage Seawater Reverse-Osmosis Desalination Plant\n1. Intake Screening: Coastal seawater passes through fine mesh screens to remove marine debris.\n2. Pre-Treatment Filtration: Sand and ultrafiltration cartridges remove suspended silt and algae.\n3. High-Pressure Reverse Osmosis: Pumps force water through semi-permeable membranes, separating freshwater (45% recovery) from concentrated brine (55%).\n4. Remineralization & Distribution: Calcium and magnesium are added for drinking stability before water enters municipal mains.",
+      "bulletPoints": [
+        "Introduce the overall purpose of the process",
+        "Walk through stages 1 to 4 using sequence markers",
+        "Note the 45% freshwater vs. 55% brine split"
+      ],
+      "prepSeconds": 25,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-9",
+      "partLabel": "PTE Describe Image 3 (Line Graph)",
+      "prompt": "Describe the main trends in this line graph in 40 seconds.\nGraph Title: Annual University Library Circulation (2018–2024, in thousands of loans)\n- Print Books: 420k (2018) -> 380k (2020) -> 290k (2022) -> 245k (2024)\n- E-Books: 185k (2018) -> 395k (2020) -> 510k (2022) -> 620k (2024)\n- Crossover Point: E-books overtook print books in early 2020.",
+      "bulletPoints": [
+        "Identify both series and the 2018–2024 timeframe",
+        "Call out the 2020 crossover point",
+        "Compare the 2024 ending figures"
+      ],
+      "prepSeconds": 25,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-10",
+      "partLabel": "PTE Re-tell Lecture 1 (Forest Ecology)",
+      "prompt": "Read or listen to the lecture excerpt below, then re-tell the main points in your own words in 40 seconds.\nLecture Excerpt: \"For much of the twentieth century, foresters viewed neighbouring trees primarily as rivals competing for sunlight and soil nitrogen. Isotope-tracing experiments in Douglas fir forests challenged that picture by uncovering vast underground mycorrhizal fungal networks linking tree roots together. Through these threadlike filaments, older canopy trees transfer surplus carbon sugars to shaded seedlings in exchange for phosphorus gathered by the fungi. While competition still exists, ecologists now recognize forest floors as cooperative nutrient-exchange markets that bolster resilience during drought.\"",
+      "bulletPoints": [
+        "Mention the shift from pure competition to underground fungal networks",
+        "Explain the nutrient exchange between older trees, seedlings, and fungi",
+        "State the conclusion about drought resilience"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-11",
+      "partLabel": "PTE Re-tell Lecture 2 (Instructional Design)",
+      "prompt": "Read or listen to the lecture excerpt below, then re-tell the main points in your own words in 40 seconds.\nLecture Excerpt: \"Cognitive load theory divides mental effort during learning into three components: intrinsic load, which reflects the natural complexity of a topic; extraneous load, caused by cluttered slides or split attention; and germane load, the productive effort that builds lasting schemas. When instructors cram dense text paragraphs next to animated charts, learners burn their limited working memory decoding the layout rather than mastering the concept. Simplifying visual slides frees cognitive capacity for deeper problem solving.\"",
+      "bulletPoints": [
+        "Name the three types of cognitive load",
+        "Explain how cluttered slides waste working memory",
+        "Summarize the practical takeaway for instructors"
+      ],
+      "prepSeconds": 10,
+      "speakSeconds": 40
+    },
+    {
+      "id": "t31-spk-12",
+      "partLabel": "PTE Answer Short Question 1",
+      "prompt": "Answer the following question with a single word or short phrase: \"What scientific instrument is used to measure atmospheric pressure?\"",
+      "bulletPoints": [
+        "Give a concise 1–3 word answer (Expected: barometer)"
+      ],
+      "prepSeconds": 0,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t31-spk-13",
+      "partLabel": "PTE Answer Short Question 2",
+      "prompt": "Answer the following question with a single word or short phrase: \"What is the medical specialty that focuses on diagnosing and treating conditions of the skin?\"",
+      "bulletPoints": [
+        "Give a concise 1–3 word answer (Expected: dermatology)"
+      ],
+      "prepSeconds": 0,
+      "speakSeconds": 15
+    },
+    {
+      "id": "t31-spk-14",
+      "partLabel": "PTE Answer Short Question 3",
+      "prompt": "Answer the following question with a single word or short phrase: \"In a formal debate or essay, what do you call an argument presented to oppose or weaken an earlier claim?\"",
+      "bulletPoints": [
+        "Give a concise 1–3 word answer (Expected: counterargument / rebuttal)"
+      ],
+      "prepSeconds": 0,
+      "speakSeconds": 15
+    }
+  ],
+  "writingPrompts": []
+}

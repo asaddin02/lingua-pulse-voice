@@ -1,0 +1,198 @@
+{
+  "stageId": 260,
+  "stageNumber": 260,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Live Incident Triage Bridge Call",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Urgent clear status updates & delegation",
+  "vocabTheme": "Severity, mitigation, ETA, comms",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Urgent clear status updates & delegation",
+    "grammarSummary": "On a live SEV-1 incident bridge, speak in short, unambiguous sentences: state severity and customer impact, delegate one owner per track (mitigation vs. comms), and use B2 framing (\"What matters most is...\", \"must have\", \"Despite + -ing\") to stay composed under pressure.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "What matters most right now is restoring checkout traffic before digging into the root cause.",
+      "The rate limiter must have misclassified our mobile app header after the edge update.",
+      "We might want to post a status-page update every fifteen minutes until mitigation holds."
+    ],
+    "indonesianNote": "Saat panggilan darurat insiden (incident bridge), ketenangan dan kejelasan lebih penting daripada penjelasan panjang. Tentukan prioritas utama (\"What matters most...\"), bagi peran pemulihan dan komunikasi pelanggan, lalu sebutkan ETA secara realistis.",
+    "vocab": [
+      {
+        "word": "severity",
+        "pos": "noun",
+        "ipa": "/səˈvɛrəti/",
+        "meaningEn": "The urgency tier of an outage based on customer impact",
+        "glossId": "tingkat keparahan insiden",
+        "example": "Because payments failed globally, we upgraded the incident to severity one."
+      },
+      {
+        "word": "mitigation",
+        "pos": "noun",
+        "ipa": "/ˌmɪtɪˈɡeɪʃən/",
+        "meaningEn": "An immediate action that stops customer harm before a full fix",
+        "glossId": "langkah pemulihan cepat",
+        "example": "Routing traffic to the secondary region served as our fastest mitigation."
+      },
+      {
+        "word": "comms",
+        "pos": "noun",
+        "ipa": "/kɑːmz/",
+        "meaningEn": "Internal and customer-facing status updates during an incident",
+        "glossId": "komunikasi status insiden",
+        "example": "Rina is handling external comms on the status page while we roll back."
+      },
+      {
+        "word": "incident commander",
+        "pos": "noun",
+        "ipa": "/ˈɪnsɪdənt kəˈmændər/",
+        "meaningEn": "The single coordinator who delegates tasks on a live bridge",
+        "glossId": "koordinator penanganan insiden",
+        "example": "As incident commander, he kept the bridge focused on mitigation."
+      },
+      {
+        "word": "status page",
+        "pos": "noun",
+        "ipa": "/ˈsteɪtəs peɪdʒ/",
+        "meaningEn": "A public webpage displaying real-time service health and updates",
+        "glossId": "halaman status layanan",
+        "example": "Customers checked the status page for our next fifteen-minute ETA."
+      },
+      {
+        "word": "failover",
+        "pos": "noun",
+        "ipa": "/ˈfeɪloʊvər/",
+        "meaningEn": "Switching live traffic automatically or manually to a backup system",
+        "glossId": "pengalihan ke sistem cadangan",
+        "example": "Triggering a regional failover brought error rates back to normal."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s260-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are acting as incident commander on a live SEV-1 bridge. Checkout errors just hit 40%, and two engineers are debating why the bug happened.",
+      "npcLine": "Wait—I think the Redis eviction policy changed last Tuesday, or maybe it's the new SDK!",
+      "prompt": "Steer the bridge immediately toward customer mitigation.",
+      "targetSentence": "What matters most right now is stopping customer impact—let's roll back first and investigate afterward.",
+      "options": [
+        "What matters most right now is stopping customer impact—let's roll back first and investigate afterward.",
+        "We might want to gather full diagnostic traces from both clusters before deciding whether to roll back.",
+        "Before we roll back, we need engineering to confirm which service introduced the regression so we fix it once.",
+        "Let's spend fifteen minutes comparing Tuesday's Redis commits and the SDK diff before touching production."
+      ],
+      "correctOption": "What matters most right now is stopping customer impact—let's roll back first and investigate afterward.",
+      "explanation": "In a live SEV-1, mitigation always comes before deep root-cause forensics."
+    },
+    {
+      "id": "s260-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Customer Support joins the bridge asking what to post on the public status page.",
+      "npcLine": "Enterprise clients are flooding chat—should we tell them everything will be fixed in five minutes?",
+      "prompt": "Guide comms with a realistic, transparent update cadence.",
+      "targetSentence": "We might want to avoid a hard five-minute ETA and instead promise a status update in fifteen minutes.",
+      "options": [
+        "We should probably hold off on updating the public status page until engineering confirms the exact root cause.",
+        "Let's tell enterprise clients we expect full recovery within five minutes so support queues calm down quickly.",
+        "We might want to avoid a hard five-minute ETA and instead promise a status update in fifteen minutes.",
+        "Tell support to let clients know our upstream infrastructure is unstable and we will update them once resolved."
+      ],
+      "correctOption": "We might want to avoid a hard five-minute ETA and instead promise a status update in fifteen minutes.",
+      "explanation": "Committing to an update cadence builds trust without overpromising an uncertain fix time."
+    },
+    {
+      "id": "s260-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The on-call SRE reports that reverting the edge config cut errors in half, and points to a spike in blocked requests.",
+      "npcLine": "Rolling back the edge rule dropped 500 errors from 40% to 8% immediately.",
+      "prompt": "Acknowledge the evidence with a sharp, calm deduction.",
+      "targetSentence": "That edge rule must have blocked valid checkout tokens right after it propagated.",
+      "options": [
+        "That edge rule must have blocked valid checkout tokens right after it propagated.",
+        "That edge rule must be blocking valid checkout tokens whenever traffic peaks in the next release.",
+        "It is unlikely that a single edge rule could explain the remaining eight percent of checkout failures.",
+        "We should probably patch the edge rule in place now rather than investigating the remaining eight percent."
+      ],
+      "correctOption": "That edge rule must have blocked valid checkout tokens right after it propagated.",
+      "explanation": "\"Must have blocked\" captures the clear correlation confirmed by the rollback."
+    },
+    {
+      "id": "s260-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Error rates are still hovering at 8% in the Singapore region while the US region is clean.",
+      "npcLine": "US traffic is completely green, but Singapore is still throwing intermittent timeouts.",
+      "prompt": "Delegate a regional failover cleanly and confirm progress.",
+      "targetSentence": "Despite stabilizing US traffic, we should trigger Singapore failover now—Farhan, can you own that track?",
+      "options": [
+        "Although Singapore is still timing out, we ought to wait for a full root-cause trace before triggering failover.",
+        "Despite stabilizing US traffic, we should trigger Singapore failover now—Farhan, can you own that track?",
+        "Since US checkout traffic has recovered, maybe someone from the regional team can check Singapore after the call.",
+        "In spite of US traffic is green now, we should monitor Singapore passively for another twenty minutes first."
+      ],
+      "correctOption": "Despite stabilizing US traffic, we should trigger Singapore failover now—Farhan, can you own that track?",
+      "explanation": "Naming a single owner (\"Farhan, can you own that track?\") prevents bystander confusion on a bridge."
+    },
+    {
+      "id": "s260-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Five minutes later, failover completes and global checkout error rates drop below 0.1%.",
+      "npcLine": "Error rates are back to 0.05% globally—can we mark the incident resolved right now?",
+      "prompt": "Set a prudent monitoring window before declaring full resolution.",
+      "targetSentence": "I would rather you keep the status page in monitoring mode for twenty minutes before closing the bridge.",
+      "options": [
+        "I would rather you keeping the status page in monitoring mode until tomorrow morning's standup review.",
+        "We might want to leave the incident open indefinitely until engineering finishes writing the full post-mortem.",
+        "Since global error rates are already below one percent, let's mark the incident resolved and close the bridge now.",
+        "I would rather you keep the status page in monitoring mode for twenty minutes before closing the bridge."
+      ],
+      "correctOption": "I would rather you keep the status page in monitoring mode for twenty minutes before closing the bridge.",
+      "explanation": "A brief monitoring soak verifies stability before signaling all-clear to customers."
+    },
+    {
+      "id": "s260-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver the final bridge wrap-up aloud with calm executive authority.",
+      "targetSentence": "Despite a tough SEV-1 hour, mitigation is holding steady, comms are updated, and we will hold a blameless post-mortem tomorrow.",
+      "phoneticTip": "Pause cleanly at each clause and land firmly on \"tomorrow\".",
+      "explanation": "A crisp incident close confirms stability, comms alignment, and follow-up accountability."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s260-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 259,
+      "prompt": "[Review from Stage 259] Complete the debugging deduction: \"The unclosed listener ___ caused that slow memory leak.\"",
+      "targetSentence": "The unclosed listener must have caused that slow memory leak.",
+      "options": [
+        "must has",
+        "could had",
+        "must have",
+        "might causing"
+      ],
+      "correctOption": "must have",
+      "explanation": "Reviews Stage 259 past modals of deduction."
+    },
+    {
+      "id": "s260-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 255,
+      "prompt": "[Review from Stage 255] Choose the right term: \"Our ___ focused on alerting gaps rather than blaming anyone.\"",
+      "targetSentence": "Our post-mortem focused on alerting gaps rather than blaming anyone.",
+      "options": [
+        "schema",
+        "nitpick",
+        "bandwidth",
+        "post-mortem"
+      ],
+      "correctOption": "post-mortem",
+      "explanation": "Reviews Stage 255 blameless incident review terminology."
+    }
+  ],
+  "contentStatus": "authored"
+}

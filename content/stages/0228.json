@@ -1,0 +1,266 @@
+{
+  "stageId": 228,
+  "stageNumber": 228,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1+",
+  "title": "Contrastive Stress for Clarification",
+  "focusTag": "phonics_speaking",
+  "grammarFocus": "Stressing corrected words (\"I said TUESDAY\")",
+  "vocabTheme": "Dates, prices, names, details",
+  "stageType": "speaking_drill",
+  "tips": {
+    "grammarTitle": "Stressing corrected words (\"I said TUESDAY\")",
+    "grammarSummary": "In English, you correct a misunderstood date, price, or name by raising pitch, volume, and vowel length specifically on the corrected word (\"No, I booked THREE seats, not two\") while keeping surrounding words lighter.",
+    "grammarFormula": "Focus on target phoneme articulation, syllable stress, and rising/falling pitch contour",
+    "grammarExamples": [
+      "Sorry, I said TUESDAY morning, not Thursday morning.",
+      "Actually, the ticket costs FIFTY dollars, not fifteen.",
+      "Put higher pitch and stress on the exact word you want to correct."
+    ],
+    "indonesianNote": "Saat meluruskan tanggal, harga, atau nama yang salah dengar, bahasa Inggris mengandalkan tekanan kontras (contrastive stress): naikkan nada dan panjangkan vokal tepat pada kata yang dikoreksi agar lawan bicara langsung menangkap perbedaannya.",
+    "vocab": [
+      {
+        "word": "emphasis",
+        "pos": "noun",
+        "ipa": "/ˈɛmfəsɪs/",
+        "meaningEn": "Extra vocal weight placed on a word to highlight importance",
+        "glossId": "penekanan kata",
+        "example": "Putting clear emphasis on the date prevented a booking mix-up."
+      },
+      {
+        "word": "correction",
+        "pos": "noun",
+        "ipa": "/kəˈrɛkʃən/",
+        "meaningEn": "A clear update replacing an inaccurate figure or detail",
+        "glossId": "ralat informasi",
+        "example": "A polite correction saved us from printing the wrong room number."
+      },
+      {
+        "word": "contour",
+        "pos": "noun",
+        "ipa": "/ˈkɑːntʊər/",
+        "meaningEn": "The rising and falling shape of pitch across a spoken phrase",
+        "glossId": "kontur intonasi",
+        "example": "A sharp pitch contour signals exactly which number changed."
+      },
+      {
+        "word": "mishear",
+        "pos": "verb",
+        "ipa": "/ˌmɪsˈhɪər/",
+        "meaningEn": "To hear someone's spoken word or number inaccurately",
+        "glossId": "salah dengar",
+        "example": "Noisy cafes make it easy to mishear thirteen and thirty."
+      },
+      {
+        "word": "confirm",
+        "pos": "verb",
+        "ipa": "/kənˈfɜːrm/",
+        "meaningEn": "To verify that a date, price, or name is completely accurate",
+        "glossId": "memastikan ulang",
+        "example": "Always confirm the gate number before walking to the lounge."
+      },
+      {
+        "word": "distinction",
+        "pos": "noun",
+        "ipa": "/dɪˈstɪŋkʃən/",
+        "meaningEn": "A clear contrast separating two easily confused details",
+        "glossId": "perbedaan jelas",
+        "example": "Stressing the first syllable creates a clear distinction between fifty and fifteen."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s228-ex01",
+      "type": "speak_phrase",
+      "prompt": "Shadow this date correction, lifting your pitch sharply on TUESDAY.",
+      "targetSentence": "Sorry, I said TUESDAY morning—not Thursday—for the right day.",
+      "phoneticTip": "Hit \"TUES\" louder and higher in pitch, then drop slightly on \"morning\".",
+      "explanation": "Contrastive stress immediately redirects the listener's attention to the corrected weekday."
+    },
+    {
+      "id": "s228-ex02",
+      "type": "speak_phrase",
+      "prompt": "Practice contrastive stress to clarify a misheard quantity.",
+      "targetSentence": "Actually, we reserved THREE window seats, not two, for the flight.",
+      "phoneticTip": "Hold /θ/ cleanly on \"THREE\" and raise pitch to contrast it with \"two\".",
+      "explanation": "Highlights the corrected number without sounding impatient."
+    },
+    {
+      "id": "s228-ex03",
+      "type": "speak_phrase",
+      "prompt": "Read this price clarification aloud with clear syllable contrast.",
+      "targetSentence": "The total is FIFTY dollars—stress the first syllable so it sounds clear.",
+      "phoneticTip": "Compare FIF-ty (stress on 1st syllable) against fif-TEEN (stress on 2nd syllable).",
+      "explanation": "Syllable stress prevents the classic fifteen/fifty confusion over the phone."
+    },
+    {
+      "id": "s228-ex04",
+      "type": "speak_phrase",
+      "prompt": "Correct a colleague's name politely using warm contrastive pitch.",
+      "targetSentence": "No, ask NINA at the front desk, not Mina from billing.",
+      "phoneticTip": "Lift your pitch on \"NINA\" while keeping \"at the front desk\" relaxed.",
+      "explanation": "Contrastive stress resolves similar-sounding names smoothly."
+    },
+    {
+      "id": "s228-ex05",
+      "type": "speak_phrase",
+      "prompt": "Practice correcting an address detail with crisp rhythm.",
+      "targetSentence": "Turn RIGHT at the green light, not left, to reach our road.",
+      "phoneticTip": "Stress \"RIGHT\" and \"left\" clearly while keeping /r/ distinct from /l/.",
+      "explanation": "Combines contrastive stress with /r/ vs /l/ articulation for clear directions."
+    },
+    {
+      "id": "s228-ex06",
+      "type": "speak_phrase",
+      "prompt": "Deliver this polite meeting-time clarification aloud.",
+      "targetSentence": "They wanted NINE fifteen, not nine fifty, so let us save that slot.",
+      "phoneticTip": "Contrast fif-TEEN (rising on second syllable) against FIF-ty (falling after first).",
+      "explanation": "Drills exact time clarification using both pitch contour and syllable stress."
+    },
+    {
+      "id": "s228-ex07",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen closely and choose the word you hear (/θ/ vs /t/).",
+      "targetSentence": "three",
+      "options": [
+        "tree",
+        "three"
+      ],
+      "correctOption": "three",
+      "minimalPair": {
+        "targetWord": "three",
+        "contrastWord": "tree",
+        "targetIpa": "/θriː/",
+        "contrastIpa": "/triː/",
+        "phonemeContrast": "/θ/ vs /t/"
+      },
+      "phoneticTip": "Place your tongue tip gently between your teeth for /θ/ in \"three\".",
+      "explanation": "Clear /θ/ keeps numbers like \"three\" and \"thirteen\" unmistakable on phone calls."
+    },
+    {
+      "id": "s228-ex08",
+      "type": "minimal_pair_listening",
+      "prompt": "Listen carefully and pick the word you hear (/r/ vs /l/).",
+      "targetSentence": "right",
+      "options": [
+        "right",
+        "light"
+      ],
+      "correctOption": "right",
+      "minimalPair": {
+        "targetWord": "right",
+        "contrastWord": "light",
+        "targetIpa": "/raɪt/",
+        "contrastIpa": "/laɪt/",
+        "phonemeContrast": "/r/ vs /l/"
+      },
+      "phoneticTip": "Curl your tongue back without touching the roof for /r/ in \"right\".",
+      "explanation": "Separating /r/ and /l/ prevents costly misunderstandings in directions and details."
+    },
+    {
+      "id": "s228-ex09",
+      "type": "listen_type",
+      "prompt": "Listen carefully and type the exact date clarification.",
+      "targetSentence": "Sorry, the workshop is on TUESDAY, not Thursday, at three.",
+      "hint": "Listen for the stressed day name and time.",
+      "explanation": "Dictation check for contrastive clarification phrases."
+    },
+    {
+      "id": "s228-ex10",
+      "type": "listen_type",
+      "prompt": "Listen and type the pronunciation tip you hear.",
+      "targetSentence": "Lift your pitch on the corrected word so the contrast sounds unmistakable.",
+      "hint": "Listen for \"pitch\", \"corrected word\", and \"unmistakable\".",
+      "explanation": "Reinforces the acoustic cue behind English contrastive stress."
+    },
+    {
+      "id": "s228-ex11",
+      "type": "reorder_dialogue",
+      "prompt": "Put this hotel booking clarification into natural order.",
+      "targetSentence": "Clerk: So that is a room for three nights starting Friday? Guest: Actually, we booked FOUR nights starting Friday, not three. Clerk: Got it—let me update that right away and confirm your total.",
+      "dialogueLines": [
+        {
+          "speaker": "Clerk",
+          "text": "Got it—let me update that right away and confirm your total."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "So that is a room for three nights starting Friday?"
+        },
+        {
+          "speaker": "Guest",
+          "text": "Actually, we booked FOUR nights starting Friday, not three."
+        }
+      ],
+      "correctOrder": [
+        "Clerk: So that is a room for three nights starting Friday?",
+        "Guest: Actually, we booked FOUR nights starting Friday, not three.",
+        "Clerk: Got it—let me update that right away and confirm your total."
+      ],
+      "explanation": "Misheard detail -> polite contrastive correction -> confirmation."
+    },
+    {
+      "id": "s228-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Order this quick invoice verification call.",
+      "targetSentence": "Vendor: Did you say invoice number fifteen or fifty on the email? Buyer: I said FIFTEEN—one, five—with the stress on the second syllable. Vendor: Thanks for confirming; I see invoice fifteen right here.",
+      "dialogueLines": [
+        {
+          "speaker": "Vendor",
+          "text": "Thanks for confirming; I see invoice fifteen right here."
+        },
+        {
+          "speaker": "Buyer",
+          "text": "I said FIFTEEN—one, five—with the stress on the second syllable."
+        },
+        {
+          "speaker": "Vendor",
+          "text": "Did you say invoice number fifteen or fifty on the email?"
+        }
+      ],
+      "correctOrder": [
+        "Vendor: Did you say invoice number fifteen or fifty on the email?",
+        "Buyer: I said FIFTEEN—one, five—with the stress on the second syllable.",
+        "Vendor: Thanks for confirming; I see invoice fifteen right here."
+      ],
+      "explanation": "Clarification question -> contrastive stress + digit check -> resolved."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s228-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 223,
+      "prompt": "[Review from Stage 223] Complete the linking rule: \"A gentle /w/ glide connects words like 'go' and '___' smoothly.\"",
+      "targetSentence": "A gentle /w/ glide connects words like 'go' and 'on' smoothly.",
+      "options": [
+        "fast",
+        "back",
+        "on",
+        "now"
+      ],
+      "correctOption": "on",
+      "explanation": "Reviews Stage 223 vowel-to-vowel /w/ linking."
+    },
+    {
+      "id": "s228-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 227,
+      "prompt": "[Review from Stage 227] Complete the trend line: \"Monthly traffic increased ___ after the spring campaign launched.\"",
+      "targetSentence": "Monthly traffic increased sharply after the spring campaign launched.",
+      "options": [
+        "sharpness",
+        "sharp",
+        "sharpen",
+        "sharply"
+      ],
+      "correctOption": "sharply",
+      "explanation": "Reviews Stage 227 trend verb + adverb pairing."
+    }
+  ],
+  "contentStatus": "authored"
+}

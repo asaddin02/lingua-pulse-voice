@@ -1,0 +1,198 @@
+{
+  "stageId": 340,
+  "stageNumber": 340,
+  "unitNumber": 5,
+  "cefrLevel": "C1",
+  "cefrPlus": "C1",
+  "title": "Aligning Competing Executive Priorities",
+  "focusTag": "executive_c1",
+  "grammarFocus": "Synthesizing tension into shared objectives",
+  "vocabTheme": "Capital allocation, trade-offs, synergy",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Synthesizing tension into shared objectives",
+    "grammarSummary": "When mediating between competing C-suite budgets, combine conditional bargaining (\"Provided that...\"), mandative subjunctive (\"It is imperative that...\"), and inverted conditionals (\"Were we to...\") to turn zero-sum turf battles into unified capital allocation.",
+    "grammarFormula": "Not only / Seldom + aux + subject + verb | imperative that + bare inf | Provided that...",
+    "grammarExamples": [
+      "Provided that product hits its Q2 adoption milestone, we will unlock phase-two marketing capital.",
+      "It is imperative that both engineering and sales share a single payback metric.",
+      "Were we to split capital evenly across all five bets, none would achieve scale."
+    ],
+    "indonesianNote": "Dalam simulasi rapat eksekutif ini, hindari memilih satu pihak secara emosional. Gabungkan syarat terukur (\"Provided that...\") dan prinsip bersama (\"It is imperative that...\") untuk menyatukan prioritas yang saling bersaing.",
+    "vocab": [
+      {
+        "word": "capital allocation",
+        "pos": "noun",
+        "ipa": "/ˈkæpɪtəl ˌæləˈkeɪʃən/",
+        "meaningEn": "Distributing financial resources across competing strategic initiatives",
+        "glossId": "alokasi modal strategis",
+        "example": "Disciplined capital allocation separates enduring winners from overextended rivals."
+      },
+      {
+        "word": "trade-off",
+        "pos": "noun",
+        "ipa": "/ˈtreɪd ɔːf/",
+        "meaningEn": "A balanced compromise where gaining one benefit sacrifices another",
+        "glossId": "kompromi timbal balik",
+        "example": "Every quarterly roadmap requires transparent trade-offs between speed and margin."
+      },
+      {
+        "word": "synergy",
+        "pos": "noun",
+        "ipa": "/ˈsɪnərdʒi/",
+        "meaningEn": "Combined value created when two teams reinforce each other",
+        "glossId": "sinergi lintas fungsi",
+        "example": "Shared customer telemetry unlocks genuine synergy between product and sales."
+      },
+      {
+        "word": "payback period",
+        "pos": "noun",
+        "ipa": "/ˈpeɪbæk ˈpɪriəd/",
+        "meaningEn": "The time needed for an investment to recover its cost",
+        "glossId": "masa pengembalian investasi",
+        "example": "Enterprise deals now deliver a fourteen-month payback period."
+      },
+      {
+        "word": "sequenced",
+        "pos": "adjective",
+        "ipa": "/ˈsiːkwənst/",
+        "meaningEn": "Ordered deliberately into dependent stages over time",
+        "glossId": "bertahap secara terencana",
+        "example": "A sequenced funding model lowers downside exposure while preserving speed."
+      },
+      {
+        "word": "mandate",
+        "pos": "noun",
+        "ipa": "/ˈmændeɪt/",
+        "meaningEn": "Formal executive authority to pursue a defined objective",
+        "glossId": "mandat resmi",
+        "example": "Both divisions share a unified mandate to lift net retention."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s340-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are chairing an executive offsite. The VP of Sales demands an immediate $2M hiring surge while the CTO insists that platform reliability must come first.",
+      "npcLine": "If we don't hire ten enterprise reps this quarter, we'll miss our annual bookings target by a wide margin.",
+      "prompt": "Acknowledge the revenue urgency while setting a disciplined C1 condition.",
+      "targetSentence": "Provided that core uptime stabilizes above ninety-nine point nine percent, we will fund the first five reps immediately.",
+      "options": [
+        "Provided that core uptime stabilizes above ninety-nine point nine percent, we will fund the first five reps immediately.",
+        "Given the bookings urgency, let's approve all ten reps immediately and ask engineering to stabilize uptime in parallel.",
+        "We cannot approve any sales headcount expansion this quarter until engineering completes the entire reliability roadmap first.",
+        "Provided that sales agrees to revise its annual bookings target downward, engineering can dedicate Q3 fully to reliability."
+      ],
+      "correctOption": "Provided that core uptime stabilizes above ninety-nine point nine percent, we will fund the first five reps immediately.",
+      "explanation": "\"Provided that...\" links hiring directly to platform readiness instead of rejecting either side."
+    },
+    {
+      "id": "s340-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CTO pushes back, warning that splitting engineering focus across new features and reliability will stall both.",
+      "npcLine": "My team cannot rebuild our payment pipeline while simultaneously shipping custom features for every enterprise prospect.",
+      "prompt": "Validate the trade-off using an inverted conditional.",
+      "targetSentence": "Were we to dilute engineering across custom requests now, neither reliability nor enterprise retention would improve.",
+      "options": [
+        "If engineering cannot support key enterprise feature requests this quarter, sales will inevitably miss its bookings plan.",
+        "Were we to dilute engineering across custom requests now, neither reliability nor enterprise retention would improve.",
+        "To protect platform architecture, we should implement a blanket freeze on all custom enterprise requests through year-end.",
+        "Were engineering to reprioritize sprint velocity slightly, the team could absorb both custom deals and pipeline stability."
+      ],
+      "correctOption": "Were we to dilute engineering across custom requests now, neither reliability nor enterprise retention would improve.",
+      "explanation": "\"Were we to...\" frames the trade-off objectively so both leaders see the shared risk."
+    },
+    {
+      "id": "s340-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "The CFO enters the debate, concerned that the combined budget request exceeds Q3 cash reserves.",
+      "npcLine": "Both plans sound compelling, yet our capital allocation envelope simply cannot absorb both requests simultaneously.",
+      "prompt": "Use the mandative subjunctive to establish a shared decision criterion.",
+      "targetSentence": "It is imperative that every incremental dollar meet our twelve-month payback period before approval.",
+      "options": [
+        "It is imperative that finance identifies additional bridge capital before we scale back either department's Q3 plan.",
+        "It is imperative that sales explains how immediate enterprise bookings will offset the twelve-month payback constraint.",
+        "To keep allocation equitable across functions, finance should trim both the sales and engineering requests by fifty percent.",
+        "It is imperative that every incremental dollar meet our twelve-month payback period before approval."
+      ],
+      "correctOption": "It is imperative that every incremental dollar meet our twelve-month payback period before approval.",
+      "explanation": "Anchoring on a single financial hurdle depersonalizes capital allocation."
+    },
+    {
+      "id": "s340-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The VP of Marketing asks how demand generation fits into the sequenced rollout.",
+      "npcLine": "Should marketing pause regional campaigns while engineering completes the reliability sprint?",
+      "prompt": "Use negative inversion to highlight how marketing can create cross-functional synergy.",
+      "targetSentence": "Not only should marketing maintain high-intent enterprise campaigns, it should also spotlight our upcoming reliability upgrades.",
+      "options": [
+        "Not only marketing should pause regional campaigns during the sprint, it should also defer Q3 lead targets to Q4.",
+        "Marketing should keep its regional campaign calendar running independently so pipeline momentum stays insulated from engineering.",
+        "Not only should marketing maintain high-intent enterprise campaigns, it should also spotlight our upcoming reliability upgrades.",
+        "Seldom do enterprise campaigns convert effectively during infrastructure sprints, so pausing paid spend is the safest option."
+      ],
+      "correctOption": "Not only should marketing maintain high-intent enterprise campaigns, it should also spotlight our upcoming reliability upgrades.",
+      "explanation": "\"Not only should...\" reframes the sprint as a commercial asset rather than a pause."
+    },
+    {
+      "id": "s340-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are ready to lock in the unified Q3 operating plan with all three executives.",
+      "npcLine": "So to confirm, are we agreeing to a sequenced release tied to joint milestones rather than fixed departmental budgets?",
+      "prompt": "Confirm the unified mandate with C1 precision.",
+      "targetSentence": "Exactly—it is essential that each division sign off on the sequenced milestones before we brief the board.",
+      "options": [
+        "Exactly—it is essential that each division sign off on the sequenced milestones before we brief the board.",
+        "Exactly—once leadership aligns on the broad direction, each division can tailor its own milestone definitions as Q3 unfolds.",
+        "Had we kept fixed departmental budgets intact, each executive could have managed their own milestones without joint reviews.",
+        "Exactly—it is essential that each division signs off on the sequenced milestones before we brief the board next week."
+      ],
+      "correctOption": "Exactly—it is essential that each division sign off on the sequenced milestones before we brief the board.",
+      "explanation": "Uses correct mandative subjunctive (\"sign off\") to lock executive accountability."
+    },
+    {
+      "id": "s340-turn06",
+      "type": "speak_phrase",
+      "prompt": "Deliver your closing alignment statement aloud to conclude the executive offsite.",
+      "targetSentence": "Seldom have our trade-offs been clearer, and provided that we honor this sequence, every division wins.",
+      "phoneticTip": "Pause cleanly at the comma and emphasize \"Seldom\", \"sequence\", and \"wins\".",
+      "explanation": "Blends negative inversion and conditional unity into a memorable closing."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s340-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 339,
+      "prompt": "[Review from Stage 339] Complete the C-suite pushback: \"It is imperative that leadership ___ our fiduciary duty above speed.\"",
+      "targetSentence": "It is imperative that leadership place our fiduciary duty above speed.",
+      "options": [
+        "placing",
+        "places",
+        "placed",
+        "place"
+      ],
+      "correctOption": "place",
+      "explanation": "Reviews Stage 339 mandative subjunctive bare infinitive."
+    },
+    {
+      "id": "s340-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 336,
+      "prompt": "[Review from Stage 336] Complete the inverted opening: \"Little ___ our competitors realize how quickly our moat would compound.\"",
+      "targetSentence": "Little did our competitors realize how quickly our moat would compound.",
+      "options": [
+        "are",
+        "did",
+        "have",
+        "were"
+      ],
+      "correctOption": "did",
+      "explanation": "Reviews Stage 336 negative inversion \"Little did...\"."
+    }
+  ],
+  "contentStatus": "authored"
+}

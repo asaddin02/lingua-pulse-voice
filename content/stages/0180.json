@@ -1,0 +1,198 @@
+{
+  "stageId": 180,
+  "stageNumber": 180,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Reporting a Lost Bag & Insurance Claim",
+  "focusTag": "past_simple",
+  "grammarFocus": "Reported speech (statements & time shifts)",
+  "vocabTheme": "Airlines, receipts, item values",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Reported Speech with Backshift and Time Shifts",
+    "grammarSummary": "When reporting what an airline clerk or insurer told you earlier, shift present verbs back one tense (is -> was, have -> had, will -> would) and adjust time words (today -> that day, tomorrow -> the next day).",
+    "grammarFormula": "Subject + was/were OR past verb | Did + subject + base verb?",
+    "grammarExamples": [
+      "The baggage clerk said my suitcase was still in Singapore.",
+      "She told me the courier had left the warehouse that morning.",
+      "The agent explained that the reimbursement arrived within ten days."
+    ],
+    "indonesianNote": "Dalam reported speech (kalimat tidak langsung), kata kerja bergeser ke bentuk lampau (backshift): \"Your bag is on the next flight\" menjadi \"She said my bag was on the next flight\", dan \"tomorrow\" berubah menjadi \"the next day\".",
+    "vocab": [
+      {
+        "word": "claim",
+        "pos": "noun",
+        "ipa": "/kleɪm/",
+        "meaningEn": "A formal request asking an insurer to repay a loss",
+        "glossId": "klaim asuransi",
+        "example": "I filed a baggage claim as soon as the carousel stopped."
+      },
+      {
+        "word": "reimbursement",
+        "pos": "noun",
+        "ipa": "/ˌriːɪmˈbɜːrsmənt/",
+        "meaningEn": "Money paid back to cover approved emergency expenses",
+        "glossId": "penggantian biaya",
+        "example": "Keep every clothing receipt so your reimbursement gets approved smoothly."
+      },
+      {
+        "word": "reference code",
+        "pos": "noun",
+        "ipa": "/ˈrɛfərəns koʊd/",
+        "meaningEn": "A unique tracking number assigned to a report or booking",
+        "glossId": "kode referensi",
+        "example": "The desk clerk wrote my baggage reference code on the boarding stub."
+      },
+      {
+        "word": "itemized",
+        "pos": "adjective",
+        "ipa": "/ˈaɪtəmaɪzd/",
+        "meaningEn": "Listed separately with each individual item and its price",
+        "glossId": "dirinci per barang",
+        "example": "The insurer requested an itemized receipt for my winter coat."
+      },
+      {
+        "word": "policy",
+        "pos": "noun",
+        "ipa": "/ˈpɑːləsi/",
+        "meaningEn": "A written insurance contract stating coverage limits and rules",
+        "glossId": "polis asuransi",
+        "example": "My travel policy covers essential toiletries after a six-hour delay."
+      },
+      {
+        "word": "carousel",
+        "pos": "noun",
+        "ipa": "/ˌkærəˈsɛl/",
+        "meaningEn": "The moving conveyor belt where passengers collect checked bags",
+        "glossId": "ban berjalan bagasi",
+        "example": "We waited beside Carousel 4 until the airport staff turned it off."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s180-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You are calling your travel insurer after your checked suitcase failed to appear at the airport. The claims officer asks what the airline desk told you.",
+      "npcLine": "Thanks for calling TravelCare. What did the baggage desk tell you when you reported the missing suitcase?",
+      "prompt": "Report the clerk's statement with proper tense backshift.",
+      "targetSentence": "The clerk said my suitcase was still in transit and had missed the connection.",
+      "options": [
+        "The clerk asked whether my suitcase was still in transit after the flight landed.",
+        "The clerk said my suitcase is still in transit and has missed the connection yesterday.",
+        "The clerk told that my suitcase was still in transit and missed the connection.",
+        "The clerk said my suitcase was still in transit and had missed the connection."
+      ],
+      "correctOption": "The clerk said my suitcase was still in transit and had missed the connection.",
+      "explanation": "Shifts \"is still in transit\" to \"was still in transit\" and \"missed\" to \"had missed\"."
+    },
+    {
+      "id": "s180-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "The claims officer wants to confirm when the airline promised to deliver the delayed bag to your hotel.",
+      "npcLine": "Did the airline staff give you an estimated delivery window for your hotel?",
+      "prompt": "Report the airline's delivery timeline accurately.",
+      "targetSentence": "She told me the courier was bringing it to my hotel the following morning.",
+      "options": [
+        "She told me the courier had brought it to my hotel before my flight even arrived.",
+        "She said me the courier will bring it to my hotel the following morning.",
+        "She told me the courier was bringing it to my hotel the following morning.",
+        "She told to me the courier was bringing it to my hotel tomorrow morning."
+      ],
+      "correctOption": "She told me the courier was bringing it to my hotel the following morning.",
+      "explanation": "Uses \"told me\" (no \"to\") and shifts \"tomorrow morning\" to \"the following morning\"."
+    },
+    {
+      "id": "s180-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "You had to buy clean clothes and basic toiletries while waiting. The officer asks about your receipts and item values.",
+      "npcLine": "What did the airport representative say about emergency purchases while you waited?",
+      "prompt": "Report the allowance rule clearly.",
+      "targetSentence": "He explained that I had a daily allowance and needed itemized receipts for everything I bought.",
+      "options": [
+        "He explained me that I had a daily allowance, though simple bank alerts would be enough.",
+        "He explained that I had a daily allowance and needed itemized receipts for everything I bought.",
+        "He explained that I have a daily allowance and need itemized receipts for everything I buy.",
+        "He told that I had a daily allowance and needed itemized receipts for everything I bought."
+      ],
+      "correctOption": "He explained that I had a daily allowance and needed itemized receipts for everything I bought.",
+      "explanation": "Backshifts \"have\" -> \"had\" and \"need\" -> \"needed\" cleanly."
+    },
+    {
+      "id": "s180-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "The officer asks whether the airline already gave you an official delay report and tracking code.",
+      "npcLine": "Did the ground supervisor confirm that your property irregularity report was logged in their system?",
+      "prompt": "Confirm what the supervisor verified.",
+      "targetSentence": "Yes, she confirmed that my reference code was active and emailed me a signed copy.",
+      "options": [
+        "Yes, she confirmed that my reference code was active and emailed me a signed copy.",
+        "Yes, she confirmed that my reference code is active and emails me a signed copy.",
+        "Yes, she told that my reference code was active and she would email a copy later.",
+        "Yes, she said me the report was logged, though she could not find my reference code."
+      ],
+      "correctOption": "Yes, she confirmed that my reference code was active and emailed me a signed copy.",
+      "explanation": "Reports the supervisor's confirmation using past simple \"confirmed\", \"was\", and \"emailed\"."
+    },
+    {
+      "id": "s180-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "The officer asks about the total value of the essentials you purchased so they can open your reimbursement file.",
+      "npcLine": "Could you tell me what you bought and how much the store receipt came to?",
+      "prompt": "Give a clear, itemized summary of your purchases.",
+      "targetSentence": "I bought two shirts and basic toiletries, and the itemized total was eighty-four dollars.",
+      "options": [
+        "I bought two shirts and basic toiletries, and the itemized total was eighty-four dollars.",
+        "I was buying two shirts and basic toiletries, and the store receipt came to around eighty dollars.",
+        "I bought a few essentials near the hotel, though I have not checked the final amount yet.",
+        "I have bought two shirts and basic toiletries yesterday, and the total is eighty-four dollars."
+      ],
+      "correctOption": "I bought two shirts and basic toiletries, and the itemized total was eighty-four dollars.",
+      "explanation": "Gives exact past-simple details (\"bought\", \"was\") required for a real claim."
+    },
+    {
+      "id": "s180-turn06",
+      "type": "speak_phrase",
+      "prompt": "Close the insurance call aloud by confirming your document upload.",
+      "targetSentence": "I uploaded the airline report and every receipt, and the portal confirmed they arrived safely.",
+      "phoneticTip": "Stress \"uploaded\", \"every receipt\", and \"arrived safely\" clearly.",
+      "explanation": "Clear past-simple wrap-up confirms every required claim document is submitted."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s180-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 179,
+      "prompt": "[Review from Stage 179] Complete the travel scene: \"I ___ waiting by Carousel 4 when the belt suddenly stopped.\"",
+      "targetSentence": "I was waiting by Carousel 4 when the belt suddenly stopped.",
+      "options": [
+        "had",
+        "were",
+        "was",
+        "am"
+      ],
+      "correctOption": "was",
+      "explanation": "Reviews Stage 179 past continuous background action."
+    },
+    {
+      "id": "s180-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 155,
+      "prompt": "[Review from Stage 155] Complete the support request: \"Could you send a ___ since the original item was damaged?\"",
+      "targetSentence": "Could you send a replacement since the original item was damaged?",
+      "options": [
+        "departure",
+        "carousel",
+        "layover",
+        "replacement"
+      ],
+      "correctOption": "replacement",
+      "explanation": "Reviews Stage 155 customer-service resolution vocabulary."
+    }
+  ],
+  "contentStatus": "authored"
+}

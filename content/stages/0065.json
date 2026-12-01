@@ -1,0 +1,199 @@
+{
+  "stageId": 65,
+  "stageNumber": 65,
+  "unitNumber": 1,
+  "cefrLevel": "A1",
+  "cefrPlus": "A1+",
+  "title": "Calling in Sick to Work/School",
+  "focusTag": "health_feelings",
+  "grammarFocus": "\"I have a fever, so I can't come in\"",
+  "vocabTheme": "Rest, doctor, fever, cough",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "\"I have a fever, so I can't come in\"",
+    "grammarSummary": "When calling in sick, state your symptom with \"I have a...\" or \"I feel...\", then connect the result using \"so I can't come in today.\"",
+    "grammarFormula": "My [body part] hurts / I have a [fever/headache] / I feel [adj] / Could you help me...?",
+    "grammarExamples": [
+      "I have a high fever, so I can't come in today.",
+      "My throat hurts and I have a bad cough.",
+      "I feel very tired, so I need to see a doctor."
+    ],
+    "indonesianNote": "Saat izin sakit ke kantor atau sekolah, gunakan \"so\" (sehingga/jadi) untuk menghubungkan gejala dengan keputusan tidak masuk: \"I have a fever, so I can't come in today.\"",
+    "vocab": [
+      {
+        "word": "fever",
+        "pos": "noun",
+        "ipa": "/ˈfiːvər/",
+        "meaningEn": "A high body temperature caused by illness",
+        "glossId": "demam",
+        "example": "She stayed home because she had a fever."
+      },
+      {
+        "word": "cough",
+        "pos": "noun",
+        "ipa": "/kɔːf/",
+        "meaningEn": "Air pushed loudly from your throat when sick",
+        "glossId": "batuk",
+        "example": "Warm honey tea helps soothe a dry cough."
+      },
+      {
+        "word": "doctor",
+        "pos": "noun",
+        "ipa": "/ˈdɑːktər/",
+        "meaningEn": "A trained person who treats sick people",
+        "glossId": "dokter",
+        "example": "I have an appointment with my doctor at ten."
+      },
+      {
+        "word": "rest",
+        "pos": "verb",
+        "ipa": "/rɛst/",
+        "meaningEn": "To relax or sleep to recover your strength",
+        "glossId": "beristirahat",
+        "example": "Please drink water and rest all afternoon."
+      },
+      {
+        "word": "sore throat",
+        "pos": "noun",
+        "ipa": "/sɔːr θroʊt/",
+        "meaningEn": "Pain or scratchiness inside your throat",
+        "glossId": "sakit tenggorokan",
+        "example": "My sore throat makes it hard to talk."
+      },
+      {
+        "word": "sick",
+        "pos": "adjective",
+        "ipa": "/sɪk/",
+        "meaningEn": "Not feeling well because of an illness",
+        "glossId": "sakit",
+        "example": "He feels sick today and needs to stay home."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s65-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "It is 7:30 a.m. You woke up feeling unwell and call your team manager, Ms. Lin, before work starts.",
+      "npcLine": "Good morning! This is Ms. Lin. Is everything okay?",
+      "prompt": "Tell her clearly that you have a fever and cannot come in.",
+      "targetSentence": "Good morning, Ms. Lin. I have a fever, so I can't come in.",
+      "options": [
+        "Good morning, Ms. Lin. I am fever, so I can't coming in.",
+        "Good morning, Ms. Lin. I have a fever, so I can't come in.",
+        "Good morning, Ms. Lin. I had a fever last week, so I'm late.",
+        "I am not coming to the office today—see you next week."
+      ],
+      "correctOption": "Good morning, Ms. Lin. I have a fever, so I can't come in.",
+      "explanation": "Use \"I have a fever\" (not \"I am fever\") + \"so I can't come in\"."
+    },
+    {
+      "id": "s65-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Ms. Lin sounds concerned and asks about your other symptoms.",
+      "npcLine": "Oh no, I am sorry to hear that. Do you have any other symptoms?",
+      "prompt": "Describe your cough and sore throat clearly.",
+      "targetSentence": "Yes, I have a bad cough and a sore throat.",
+      "options": [
+        "Yes, I am a bad cough and a sore throat.",
+        "Yes, my throat hurt and I am cough a lot.",
+        "No, I don't have any symptoms except feeling tired.",
+        "Yes, I have a bad cough and a sore throat."
+      ],
+      "correctOption": "Yes, I have a bad cough and a sore throat.",
+      "explanation": "Pair \"have a\" with symptoms like \"a bad cough\" and \"a sore throat\"."
+    },
+    {
+      "id": "s65-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "She asks whether you plan to get medical advice today.",
+      "npcLine": "That sounds rough. Are you going to see a doctor?",
+      "prompt": "Confirm your morning clinic visit and say you feel tired.",
+      "targetSentence": "I feel very tired, so I am seeing a doctor at ten.",
+      "options": [
+        "I feel very tired, so I am seeing a doctor at ten.",
+        "No, I feel much better now, so I don't need a clinic.",
+        "I feeling very tired, so I see a doctor yesterday.",
+        "I feel very tiring, so I am go to a doctor at ten."
+      ],
+      "correctOption": "I feel very tired, so I am seeing a doctor at ten.",
+      "explanation": "\"I feel very tired\" + \"so I am seeing a doctor\" clearly explains your plan."
+    },
+    {
+      "id": "s65-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Ms. Lin asks about the morning team meeting on your calendar.",
+      "npcLine": "What about the 11 a.m. update? Should I ask Tariq to cover it?",
+      "prompt": "Thank her and politely ask for help handing off your notes.",
+      "targetSentence": "Yes, please. Could you help me share my notes with him?",
+      "options": [
+        "Yes, please. Could you help me share my notes with him?",
+        "No thanks, I will join the eleven o'clock meeting from home.",
+        "Yes, please. Could you helping me share my notes with him?",
+        "Tell Tariq to run the update himself without my notes."
+      ],
+      "correctOption": "Yes, please. Could you help me share my notes with him?",
+      "explanation": "\"Could you help me + base verb\" is polite and practical when coordinating coverage."
+    },
+    {
+      "id": "s65-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Ms. Lin wishes you a quick recovery and asks when you will update her.",
+      "npcLine": "Of course, don't worry about work. Just get some rest today.",
+      "prompt": "Thank her and promise to send an update tomorrow morning.",
+      "targetSentence": "Thank you so much. I will rest and text you tomorrow.",
+      "options": [
+        "Thank you so much. I will resting and texting you tomorrow.",
+        "Okay, I will finish the project report later this afternoon.",
+        "Thanks, I already texted you my update yesterday morning.",
+        "Thank you so much. I will rest and text you tomorrow."
+      ],
+      "correctOption": "Thank you so much. I will rest and text you tomorrow.",
+      "explanation": "A warm thank-you plus a clear follow-up time closes a sick call professionally."
+    },
+    {
+      "id": "s65-turn06",
+      "type": "speak_phrase",
+      "prompt": "Now say your polite closing line aloud before hanging up.",
+      "targetSentence": "My head still hurts, so I will rest and message you later.",
+      "phoneticTip": "Keep \"hurts\" clear with final /ts/ and pause gently at \"so\".",
+      "explanation": "Clear pronunciation of \"hurts\" and \"rest\" makes your message easy to catch over the phone."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s65-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 64,
+      "prompt": "[Review from Stage 64] Complete: \"Please ___ me find the nearest pharmacy.\"",
+      "targetSentence": "Please help me find the nearest pharmacy.",
+      "options": [
+        "helped",
+        "help",
+        "helps",
+        "helping"
+      ],
+      "correctOption": "help",
+      "explanation": "Reviews Stage 64 base-verb imperatives after \"Please\"."
+    },
+    {
+      "id": "s65-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 10,
+      "prompt": "[Review from Stage 10] Choose the correct Yes/No question.",
+      "flawedSentence": "Is you feeling okay today?",
+      "targetSentence": "Are you feeling okay today?",
+      "options": [
+        "Be you feeling okay today?",
+        "Am you feeling okay today?",
+        "Are you feeling okay today?",
+        "Is you feel okay today?"
+      ],
+      "correctOption": "Are you feeling okay today?",
+      "explanation": "Reviews Stage 10 \"Are you...\" question form."
+    }
+  ],
+  "contentStatus": "authored"
+}

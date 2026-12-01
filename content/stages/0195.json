@@ -1,0 +1,191 @@
+{
+  "stageId": 195,
+  "stageNumber": 195,
+  "unitNumber": 3,
+  "cefrLevel": "B1",
+  "cefrPlus": "B1",
+  "title": "Networking Coffee Chat",
+  "focusTag": "conditionals_b1",
+  "grammarFocus": "Indirect questions + ongoing projects",
+  "vocabTheme": "Career path, interests, referrals",
+  "stageType": "boss_roleplay",
+  "tips": {
+    "grammarTitle": "Indirect questions + ongoing projects",
+    "grammarSummary": "In a networking coffee chat, combine polite indirect questions (\"Could you tell me how...\") with present perfect continuous to share your ongoing projects and ask thoughtfully about career paths or referrals.",
+    "grammarFormula": "If + past simple, would + verb | Could you tell me + wh-word + subject + verb?",
+    "grammarExamples": [
+      "Could you tell me how you transitioned into product research?",
+      "If an opening came up on your team, I would love to learn more.",
+      "I have been building a portfolio site while exploring UX roles."
+    ],
+    "indonesianNote": "Saat mengobrol santai untuk memperluas jejaring profesional, gunakan pertanyaan tidak langsung agar tidak terasa seperti interogasi, dan hindari meminta rekomendasi kerja secara langsung di awal percakapan.",
+    "vocab": [
+      {
+        "word": "referral",
+        "pos": "noun",
+        "ipa": "/rɪˈfɜːrəl/",
+        "meaningEn": "A personal recommendation for a job or opportunity",
+        "glossId": "rekomendasi kerja",
+        "example": "A warm referral from a peer can help your application stand out."
+      },
+      {
+        "word": "career path",
+        "pos": "noun",
+        "ipa": "/kəˈrɪər pæθ/",
+        "meaningEn": "The sequence of roles and growth in your working life",
+        "glossId": "jalur karier",
+        "example": "Could you tell me what shaped your career path in fintech?"
+      },
+      {
+        "word": "transition",
+        "pos": "verb",
+        "ipa": "/trænˈzɪʃən/",
+        "meaningEn": "To move gradually from one role or field to another",
+        "glossId": "beralih peran",
+        "example": "She transitioned from teaching into corporate training last year."
+      },
+      {
+        "word": "portfolio",
+        "pos": "noun",
+        "ipa": "/pɔːrtˈfoʊlioʊ/",
+        "meaningEn": "A curated collection of your best past work samples",
+        "glossId": "portofolio karya",
+        "example": "I have been updating my design portfolio with two case studies."
+      },
+      {
+        "word": "background",
+        "pos": "noun",
+        "ipa": "/ˈbækɡraʊnd/",
+        "meaningEn": "Your past education, training, and work experience",
+        "glossId": "latar belakang",
+        "example": "Her engineering background helps her communicate clearly with developers."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s195-turn01",
+      "type": "dialogue_choice",
+      "scenarioContext": "You meet Elena, a senior product analyst, at a quiet coffee shop near her office for a twenty-minute informational chat.",
+      "npcLine": "Thanks for reaching out! Tell me a little about what you have been working on lately.",
+      "prompt": "Share your current project warmly and connect it to your career goal.",
+      "targetSentence": "I have been building a data portfolio because I would like to move into analytics.",
+      "options": [
+        "I am building a data portfolio since six months because I want moving into analytics.",
+        "I built a data portfolio last year, so I was wondering if your team is hiring this week.",
+        "I have been building a data portfolio because I would like to move into analytics.",
+        "I have been reading about analytics lately, though I have not started any hands-on work yet."
+      ],
+      "correctOption": "I have been building a data portfolio because I would like to move into analytics.",
+      "explanation": "Pairs an ongoing project (\"have been building\") with a polite career goal (\"would like to\")."
+    },
+    {
+      "id": "s195-turn02",
+      "type": "dialogue_choice",
+      "scenarioContext": "Elena seems interested in your background and pauses so you can ask your first question.",
+      "npcLine": "That sounds like a smart start. What made you curious about our field?",
+      "prompt": "Ask politely about her career path using an indirect question.",
+      "targetSentence": "Could you tell me how your own career path led you to product analytics?",
+      "options": [
+        "Could you tell me how your own career path led you to product analytics?",
+        "Could you tell me how did your own career path lead you to product analytics?",
+        "Do you know how much your product analytics team usually earns at this company?",
+        "Could you tell me why are you still working in product analytics after three years?"
+      ],
+      "correctOption": "Could you tell me how your own career path led you to product analytics?",
+      "explanation": "Uses polite indirect word order without \"did\" to invite her story."
+    },
+    {
+      "id": "s195-turn03",
+      "type": "dialogue_choice",
+      "scenarioContext": "Elena explains that she switched from operations into analytics three years ago.",
+      "npcLine": "I started in operations, then learned SQL on weekends before switching teams.",
+      "prompt": "Ask what skills would matter most if you were preparing for a similar transition.",
+      "targetSentence": "If you were starting over today, which skills would you focus on first?",
+      "options": [
+        "If you would start over today, which skills will you focus on first?",
+        "If you started over today, which skills did you focus on first?",
+        "If you were starting over today, would you skip operations and apply directly to analytics?",
+        "If you were starting over today, which skills would you focus on first?"
+      ],
+      "correctOption": "If you were starting over today, which skills would you focus on first?",
+      "explanation": "Second conditional (\"If you were..., which skills would you...\") invites thoughtful mentoring advice."
+    },
+    {
+      "id": "s195-turn04",
+      "type": "dialogue_choice",
+      "scenarioContext": "Elena suggests focusing on clear storytelling with charts rather than just code.",
+      "npcLine": "Honestly, explaining why a metric changed matters just as much as writing queries.",
+      "prompt": "Ask tactfully if she knows of any open communities or referrals worth exploring.",
+      "targetSentence": "Do you know if there are local study groups I would benefit from joining?",
+      "options": [
+        "Do you know if your team could submit a referral for me before next Friday?",
+        "Do you know if there are local study groups I would benefit from joining?",
+        "Could you tell me where can I find a local study group for data analytics?",
+        "Do you know are there any local study groups I would benefit from joining?"
+      ],
+      "correctOption": "Do you know if there are local study groups I would benefit from joining?",
+      "explanation": "Low-pressure indirect question shows genuine curiosity rather than pushiness."
+    },
+    {
+      "id": "s195-turn05",
+      "type": "dialogue_choice",
+      "scenarioContext": "Elena offers to look over your portfolio link once you publish your second case study.",
+      "npcLine": "Feel free to email me your portfolio next month—I can also keep you posted on openings.",
+      "prompt": "Thank her warmly and confirm how you will follow up.",
+      "targetSentence": "I would really appreciate your feedback, and I will send the link once it is ready.",
+      "options": [
+        "I would really appreciate your feedback, and I will send the link once it is ready.",
+        "I would really appreciate your feedback, and I will send the link once it will be ready.",
+        "That sounds great, though I might wait until next year before sharing my portfolio link.",
+        "I really appreciate your feedback, so I will follow up every few days about open roles."
+      ],
+      "correctOption": "I would really appreciate your feedback, and I will send the link once it is ready.",
+      "explanation": "Gracious, concrete follow-up keeps the professional relationship warm."
+    },
+    {
+      "id": "s195-turn06",
+      "type": "speak_phrase",
+      "prompt": "Say your polite wrap-up line aloud before standing up from the table.",
+      "targetSentence": "Thank you for making time today—I would love to stay in touch as my projects grow.",
+      "phoneticTip": "Stress \"Thank you\", \"time\", and \"stay in touch\" with a warm smile in your voice.",
+      "explanation": "Ends a networking coffee chat cleanly and leaves the door open for future contact."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s195-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 194,
+      "prompt": "[Review from Stage 194] Complete: \"I suggest ___ two thoughtful questions before every coffee chat.\"",
+      "targetSentence": "I suggest preparing two thoughtful questions before every coffee chat.",
+      "options": [
+        "to prepare",
+        "prepared",
+        "prepare",
+        "preparing"
+      ],
+      "correctOption": "preparing",
+      "explanation": "Reviews Stage 194 pattern \"suggest + verb-ing\"."
+    },
+    {
+      "id": "s195-rev2",
+      "type": "error_spotter",
+      "isReview": true,
+      "reviewFromStage": 192,
+      "prompt": "[Review from Stage 192] Pick the sentence with correct indirect question grammar.",
+      "flawedSentence": "Could you tell me when does the meetup start?",
+      "targetSentence": "Could you tell me when the meetup starts?",
+      "options": [
+        "Could you tell me when did the meetup starts?",
+        "Could you tell me when the meetup starts?",
+        "Could you tell me when is the meetup start?",
+        "Could you tell me when starts the meetup?"
+      ],
+      "correctOption": "Could you tell me when the meetup starts?",
+      "explanation": "Reviews Stage 192 indirect question statement order."
+    }
+  ],
+  "contentStatus": "authored"
+}

@@ -1,0 +1,324 @@
+{
+  "stageId": 262,
+  "stageNumber": 262,
+  "unitNumber": 4,
+  "cefrLevel": "B2",
+  "cefrPlus": "B2",
+  "title": "Interrupting & Jumping In Politely",
+  "focusTag": "workplace_b2",
+  "grammarFocus": "Discourse markers (\"If I could jump in...\")",
+  "vocabTheme": "Cross-functional syncs, remote calls",
+  "stageType": "lesson",
+  "tips": {
+    "grammarTitle": "Discourse markers (\"If I could jump in...\")",
+    "grammarSummary": "In fast-moving remote calls, enter the conversation smoothly using softeners like \"If I could jump in for a second...\" or \"Before we move on...\". Pair them with B2 framing (\"What matters most is...\", \"We might want to...\", \"might have\") so your point lands constructively without cutting others off abruptly.",
+    "grammarFormula": "What matters most is... | We might want to... | must/might have + past participle | Despite + -ing",
+    "grammarExamples": [
+      "If I could jump in quickly, we might want to check legal's view before locking that copy.",
+      "Sorry to cut in—what matters most here is ensuring mobile parity before launch.",
+      "Despite the slight audio lag, I think we might have missed one billing edge case."
+    ],
+    "indonesianNote": "Di rapat daring internasional, diam terlalu lama membuat idemu terlewat, tetapi memotong langsung terasa kasar. Gunakan pembuka halus seperti \"If I could jump in for a second...\" atau \"Quick point to add on that...\" lalu sampaikan inti pesanmu dengan ringkas.",
+    "vocab": [
+      {
+        "word": "jump in",
+        "pos": "verb",
+        "ipa": "/dʒʌmp ɪn/",
+        "meaningEn": "To enter an ongoing discussion briefly with a relevant point",
+        "glossId": "masuk menyela dengan sopan",
+        "example": "Feel free to jump in if I miss any regional constraints."
+      },
+      {
+        "word": "cross-functional",
+        "pos": "adjective",
+        "ipa": "/ˌkrɔːsˈfʌŋkʃənəl/",
+        "meaningEn": "Involving people from multiple departments such as engineering and design",
+        "glossId": "lintas fungsi tim",
+        "example": "Our weekly cross-functional sync aligns product, QA, and marketing."
+      },
+      {
+        "word": "build on",
+        "pos": "verb",
+        "ipa": "/bɪld ɑːn/",
+        "meaningEn": "To expand constructively on a teammate's previous comment",
+        "glossId": "melanjutkan gagasan rekan",
+        "example": "To build on Maya's point, regional pricing also affects tax invoices."
+      },
+      {
+        "word": "floor",
+        "pos": "noun",
+        "ipa": "/flɔːr/",
+        "meaningEn": "The right or turn to speak during a formal meeting",
+        "glossId": "giliran berbicara",
+        "example": "Thanks for letting me jump in—I will hand the floor back to you."
+      },
+      {
+        "word": "sync",
+        "pos": "noun",
+        "ipa": "/sɪŋk/",
+        "meaningEn": "A short alignment meeting to share context and decisions",
+        "glossId": "rapat penyelarasan singkat",
+        "example": "Let's cover the API contract in Tuesday's fifteen-minute sync."
+      },
+      {
+        "word": "chime in",
+        "pos": "verb",
+        "ipa": "/tʃaɪm ɪn/",
+        "meaningEn": "To contribute a brief remark or confirmation during a group call",
+        "glossId": "ikut menimpali singkat",
+        "example": "Security chimed in right before we finalized the OAuth flow."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "s262-ex01",
+      "type": "word_bank",
+      "prompt": "Arrange the tiles to jump in politely with a constructive suggestion.",
+      "targetSentence": "If I could jump in, we might want to verify legal sign-off.",
+      "wordTiles": [
+        "if",
+        "i",
+        "could",
+        "jump",
+        "in",
+        "we",
+        "might",
+        "want",
+        "to",
+        "verify",
+        "legal",
+        "sign",
+        "off",
+        "jumping",
+        "must"
+      ],
+      "hint": "Split \"sign-off\" into \"sign\" and \"off\" after \"legal\".",
+      "explanation": "Combining \"If I could jump in\" with \"we might want to\" keeps interruptions gracious."
+    },
+    {
+      "id": "s262-ex02",
+      "type": "word_bank",
+      "prompt": "Build a polite interjection that highlights the core priority.",
+      "targetSentence": "What matters most here is keeping our cross functional sync on track.",
+      "wordTiles": [
+        "what",
+        "matters",
+        "most",
+        "here",
+        "is",
+        "keeping",
+        "our",
+        "cross",
+        "functional",
+        "sync",
+        "on",
+        "track",
+        "kept",
+        "that"
+      ],
+      "hint": "Start with \"What matters most here is\".",
+      "explanation": "A crisp priority anchor justifies why you are stepping into the discussion."
+    },
+    {
+      "id": "s262-ex03",
+      "type": "word_bank",
+      "prompt": "Order the words to excuse an accidental overlap on a remote call.",
+      "targetSentence": "Despite the Zoom lag, I might have spoken over your last point.",
+      "wordTiles": [
+        "despite",
+        "the",
+        "zoom",
+        "lag",
+        "i",
+        "might",
+        "have",
+        "spoken",
+        "over",
+        "your",
+        "last",
+        "point",
+        "speaking",
+        "although"
+      ],
+      "hint": "Begin with \"Despite the Zoom lag\".",
+      "explanation": "Acknowledging remote audio lag immediately restores warmth when two people speak at once."
+    },
+    {
+      "id": "s262-ex04",
+      "type": "fill_blank",
+      "prompt": "Complete the respectful interjection: \"Before we move on, we ___ missed one regional tax constraint.\"",
+      "targetSentence": "Before we move on, we might have missed one regional tax constraint.",
+      "options": [
+        "might have",
+        "could missing",
+        "must had",
+        "might has"
+      ],
+      "correctOption": "might have",
+      "explanation": "Using \"we might have missed\" shares responsibility instead of sounding accusatory."
+    },
+    {
+      "id": "s262-ex05",
+      "type": "fill_blank",
+      "prompt": "Choose the right phrase: \"___ being short on time, could I chime in with one data point from support?\"",
+      "targetSentence": "In spite of being short on time, could I chime in with one data point from support?",
+      "options": [
+        "Whereas",
+        "Despite of",
+        "Although",
+        "In spite of"
+      ],
+      "correctOption": "In spite of",
+      "explanation": "\"In spite of + gerund\" shows respect for the clock before adding a concise point."
+    },
+    {
+      "id": "s262-ex06",
+      "type": "error_spotter",
+      "prompt": "Pick the sentence that fixes the polite interruption grammar.",
+      "flawedSentence": "If I could jumping in quickly, I would rather you heard the QA view first.",
+      "targetSentence": "If I could jump in quickly, I would rather you heard the QA view first.",
+      "options": [
+        "If I could to jump in quickly, I would rather you heard the QA view first.",
+        "If I could jump in quickly, I would rather you heard the QA view first.",
+        "If I could jump in quickly, I would rather you hearing the QA view first.",
+        "If I could jumped in quickly, I would rather you heard the QA view first."
+      ],
+      "correctOption": "If I could jump in quickly, I would rather you heard the QA view first.",
+      "explanation": "Modal \"could\" takes the base verb \"jump\", and \"would rather you + past simple\" stays polite."
+    },
+    {
+      "id": "s262-ex07",
+      "type": "listen_type",
+      "prompt": "Listen and type this polite hand-back after chiming in.",
+      "targetSentence": "To build on your point, we might want to loop in design—back over to you.",
+      "hint": "Listen for \"To build on your point\" and \"back over to you\".",
+      "explanation": "Handing the floor back explicitly shows respect for the original speaker."
+    },
+    {
+      "id": "s262-ex08",
+      "type": "speak_phrase",
+      "prompt": "Practice entering a busy remote call with calm, assured energy.",
+      "targetSentence": "Sorry to jump in—my mic must have lagged, and I wanted to flag one billing risk.",
+      "phoneticTip": "Keep \"Sorry to jump in\" light and crisp, then steady your pace on \"billing risk\".",
+      "explanation": "Brief, confident framing prevents awkward stalls on multi-party calls."
+    },
+    {
+      "id": "s262-ex09",
+      "type": "translation_mcq",
+      "translationDirection": "id_to_en",
+      "indonesianGloss": "Permisi, boleh saya menyela sebentar untuk melanjutkan gagasan tadi sebelum kita berpindah topik?",
+      "prompt": "Translate into English: \"Permisi, boleh saya menyela sebentar untuk melanjutkan gagasan tadi sebelum kita berpindah topik?\"",
+      "targetSentence": "If I could jump in for a second to build on that point before we move on?",
+      "options": [
+        "Despite moving on already, I will not share any points in this sync.",
+        "Stop talking right now so I can change the topic completely.",
+        "If I could jump in for a second to build on that point before we move on?",
+        "What matters most is ending the call before anyone builds on that idea."
+      ],
+      "correctOption": "If I could jump in for a second to build on that point before we move on?",
+      "explanation": "\"Melanjutkan gagasan tadi\" diterjemahkan sangat alami sebagai \"build on that point\"."
+    },
+    {
+      "id": "s262-ex10",
+      "type": "translation_mcq",
+      "translationDirection": "en_to_id",
+      "prompt": "Translate into Indonesian: \"Thanks for letting me chime in—I will hand the floor back to product now.\"",
+      "targetSentence": "Terima kasih sudah memberi saya kesempatan menimpali—saya kembalikan giliran berbicara ke tim produk sekarang.",
+      "options": [
+        "Terima kasih sudah memberi saya kesempatan menimpali—saya kembalikan giliran berbicara ke tim produk sekarang.",
+        "Tim produk tidak boleh berbicara lagi sampai saya selesai menjelaskan semuanya.",
+        "Tolong serahkan seluruh tugas tim produk kepada saya setelah rapat selesai.",
+        "Saya tidak jadi menimpali karena rapat penyelarasan ini sudah berakhir."
+      ],
+      "correctOption": "Terima kasih sudah memberi saya kesempatan menimpali—saya kembalikan giliran berbicara ke tim produk sekarang.",
+      "explanation": "\"Hand the floor back\" berarti mengembalikan giliran berbicara kepada pembicara sebelumnya."
+    },
+    {
+      "id": "s262-ex11",
+      "type": "match_pairs",
+      "prompt": "Match each remote-meeting phrase with its Indonesian meaning.",
+      "targetSentence": "Matched four remote-meeting phrases.",
+      "pairs": [
+        {
+          "left": "jump in",
+          "right": "masuk menyela dengan sopan"
+        },
+        {
+          "left": "build on",
+          "right": "melanjutkan gagasan rekan"
+        },
+        {
+          "left": "cross-functional",
+          "right": "lintas fungsi tim"
+        },
+        {
+          "left": "chime in",
+          "right": "ikut menimpali singkat"
+        }
+      ],
+      "explanation": "Key expressions for contributing smoothly in international calls."
+    },
+    {
+      "id": "s262-ex12",
+      "type": "reorder_dialogue",
+      "prompt": "Put this polite Zoom interruption exchange in natural order.",
+      "targetSentence": "Sam: So we will ship the new pricing banner globally on Monday morning. Aisha: Sorry to jump in quickly—we might want to check whether EU VAT copy is approved first. Sam: Great catch, Aisha—let me confirm with legal right after this sync.",
+      "dialogueLines": [
+        {
+          "speaker": "Sam",
+          "text": "Great catch, Aisha—let me confirm with legal right after this sync."
+        },
+        {
+          "speaker": "Sam",
+          "text": "So we will ship the new pricing banner globally on Monday morning."
+        },
+        {
+          "speaker": "Aisha",
+          "text": "Sorry to jump in quickly—we might want to check whether EU VAT copy is approved first."
+        }
+      ],
+      "correctOrder": [
+        "Sam: So we will ship the new pricing banner globally on Monday morning.",
+        "Aisha: Sorry to jump in quickly—we might want to check whether EU VAT copy is approved first.",
+        "Sam: Great catch, Aisha—let me confirm with legal right after this sync."
+      ],
+      "explanation": "Proposal -> polite interjection with specific risk -> grateful acknowledgment."
+    }
+  ],
+  "reviewExercises": [
+    {
+      "id": "s262-rev1",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 261,
+      "prompt": "[Review from Stage 261] Complete the agenda preview: \"Today we ___ covering Q3 retention and launch milestones.\"",
+      "targetSentence": "Today we will be covering Q3 retention and launch milestones.",
+      "options": [
+        "are be",
+        "will been",
+        "would being",
+        "will be"
+      ],
+      "correctOption": "will be",
+      "explanation": "Reviews Stage 261 future continuous for opening meetings."
+    },
+    {
+      "id": "s262-rev2",
+      "type": "fill_blank",
+      "isReview": true,
+      "reviewFromStage": 257,
+      "prompt": "[Review from Stage 257] Choose the right word: \"Thanks for the ___ feedback; it caught a major blind spot.\"",
+      "targetSentence": "Thanks for the candid feedback; it caught a major blind spot.",
+      "options": [
+        "blameless",
+        "candid",
+        "crowded",
+        "intermittent"
+      ],
+      "correctOption": "candid",
+      "explanation": "Reviews Stage 257 vocabulary for receiving honest critique."
+    }
+  ],
+  "contentStatus": "authored"
+}
