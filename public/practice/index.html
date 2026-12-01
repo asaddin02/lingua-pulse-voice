@@ -1,0 +1,15 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123d39"><title>Latihan bicara · LinguaPulse</title><link rel="stylesheet" href="./practice.css"><script type="module" src="./practice.js"></script></head>
+<body><main><header><b>LinguaPulse</b><span>Latihan bicara</span></header>
+<section class="sheet"><nav><label for="phrase">Pilih latihan</label><select id="phrase" disabled></select></nav>
+<div class="card">
+<p id="level"></p><h1 id="target" lang="en">Memuat latihan…</h1>
+<details id="translation"><summary>Lihat arti bahasa Indonesia</summary><p id="meaning"></p><small>Terjemahan otomatis</small></details>
+<div class="actions"><button id="normal" disabled>Dengar contoh</button><button id="slow" disabled>Putar pelan</button></div>
+</div>
+<div class="response"><h2>Giliran kamu</h2><p id="privacy"></p><button id="record" class="record" disabled>Rekam suara saya</button>
+<div id="replay" hidden><label for="mine">Rekaman saya</label><audio id="mine" controls></audio><p id="acoustic"></p></div>
+<p role="status" id="status"></p>
+<section id="result" hidden><h3>Yang terdengar</h3><p lang="en" id="heard"></p><p id="tip"></p><button id="word" hidden></button></section></div>
+<footer><button id="prev" disabled>Sebelumnya</button><span id="count"></span><button id="next" disabled>Berikutnya</button></footer></section>
+<p class="links"><a href="https://github.com/asaddin02/lingua-pulse-voice">Kode di GitHub</a> · <a href="https://codespaces.new/asaddin02/lingua-pulse-voice">Aplikasi lengkap di Codespaces</a></p>
+</main></body></html>

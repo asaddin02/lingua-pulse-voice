@@ -26,7 +26,7 @@ jobs:
           curl -fsSL --retry 3 "$base" -o "$RUNNER_TEMP/voice.onnx"
           curl -fsSL --retry 3 "$base.json" -o "$RUNNER_TEMP/voice.onnx.json"
           python scripts/prepare-voice.py
-      - run: cp -r voice/. dist-voice/
+      - run: cp -r public/practice/. dist-voice/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist-voice

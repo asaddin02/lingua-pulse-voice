@@ -31,6 +31,9 @@ jobs:
       - name: TypeScript typecheck
         run: npx tsc --noEmit
 
+      - name: Check speaking feedback
+        run: node --test tests/voice/*.test.mjs
+
       - name: Run unit tests
         run: npm test
 
@@ -44,3 +47,21 @@ jobs:
         env:
           GEMINI_API_KEY: ""
         run: npm run build
+
+      - name: Smoke test server transcription and SQLite over HTTP
+        env:
+          WHISPER_MODEL: tiny.en
+          WHISPER_DEVICE: cpu
+          WHISPER_COMPUTE_TYPE: int8
+          PRACTICE_WHISPER_URL: http://127.0.0.1:8100
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python3 -m venv "$HOME/.linguapulse-speech"
+          "$HOME/.linguapulse-speech/bin/pip" install fastapi uvicorn python-multipart numpy faster-whisper 'pydantic>=2'
+          bash .devcontainer/start.sh
+          curl -fsS --retry 20 --retry-connrefused --retry-delay 1 localhost:8100/openapi.json >/dev/null
+          curl -fsS --retry 20 --retry-connrefused --retry-delay 1 localhost:3000/api/stages | jq -e '.stages | length == 500'
+          curl -fsS localhost:3000/api/practice-transcript | jq -e '.enabled'
+          espeak-ng -v en-us -s 135 -w /tmp/test.wav "Hello, I am ready to start today."
+          curl -fsS -F file=@/tmp/test.wav localhost:3000/api/practice-transcript | jq -e '.text | test("ready|today|start"; "i")'

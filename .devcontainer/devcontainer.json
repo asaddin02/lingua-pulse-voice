@@ -1,0 +1,15 @@
+{
+  "name": "LinguaPulse Voice",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "remoteEnv": {
+    "ONNXRUNTIME_NODE_INSTALL_CUDA": "skip",
+    "PRACTICE_WHISPER_URL": "http://127.0.0.1:8100",
+    "WHISPER_MODEL": "tiny.en",
+    "WHISPER_DEVICE": "cpu",
+    "WHISPER_COMPUTE_TYPE": "int8"
+  },
+  "forwardPorts": [3000],
+  "portsAttributes": {"3000": {"label": "LinguaPulse", "onAutoForward": "openPreview"}},
+  "postCreateCommand": "bash .devcontainer/install.sh",
+  "postStartCommand": "bash .devcontainer/start.sh"
+}

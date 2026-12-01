@@ -195,6 +195,7 @@ export default function LearningPathPage() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+          <a href="/practice/index.html" className="rounded-2xl px-4 py-2.5 font-bold text-brand-greenDark bg-brand-green/15">Latihan bicara</a>
           <Link
             href="/tests/1"
             className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-brand-purple text-white font-extrabold text-xs sm:text-sm border-b-4 border-brand-purpleDark hover:brightness-105 active:border-b-0 active:translate-y-0.5 transition"

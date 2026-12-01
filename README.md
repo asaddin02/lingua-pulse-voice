@@ -1,3 +1,11 @@
+# LinguaPulse Voice
+
+[Buka latihan bicara](https://asaddin02.github.io/lingua-pulse-voice/) untuk berlatih dengan 1.000 kalimat dari kurikulum. Klik **Lihat arti**, dengarkan contoh normal atau pelan, lalu rekam dan putar ulang suaramu. Koreksi kata mengikuti transkrip. Petunjuk volume dan jeda menggunakan audio rekaman. Pada GitHub Pages, transkripsi memerlukan pengenal suara browser dan dapat memakai layanan penyedia browser. Jika tidak tersedia, perekaman dan pemutaran ulang tetap tersedia.
+
+GitHub Actions menyiapkan audio MP3 dengan Piper memakai suara [LJ Speech](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/medium) dan terjemahan mesin dari [paket Argos Inggris–Indonesia](https://github.com/argosopentech/argospm-index). Browser mengambil audio ketika diperlukan. Rekaman pengguna tidak dipublikasikan ke repositori.
+
+[Aplikasi lengkap di Codespaces](https://codespaces.new/asaddin02/lingua-pulse-voice) menyediakan kurikulum, progres SQLite, dan Whisper CPU untuk latihan berbicara di menu **Latihan bicara**. Biarkan port 3000 tetap privat. Setelah instalasi, buka port 3000 di tab browser untuk mengizinkan mikrofon. Hentikan Codespace setelah digunakan agar waktu komputasi berhenti. Penyimpanan memakai kuota selama Codespace masih ada. [Kuota GitHub Codespaces](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces)
+
 # LinguaPulse
 
 > **Release Status:** **Public Beta (`v2.0-beta`)** — Core offline curriculum, deterministic grading, exam practice banks, and automated quality audits are complete and verified. See [AUDIT.md](AUDIT.md) for full verification outputs and [SECURITY.md](SECURITY.md) for runtime upgrade notes.

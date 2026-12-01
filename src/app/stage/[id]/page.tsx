@@ -154,6 +154,20 @@ export default function StagePage() {
 
   const currentEx = exercises[idx] ?? null;
 
+  const practiceFrame = useRef<HTMLIFrameElement>(null);
+  useEffect(() => {
+    if (currentEx?.type !== 'speak_phrase' || gradeResult) return;
+    const receive = (event: MessageEvent) => {
+      if (event.origin !== window.location.origin || event.source !== practiceFrame.current?.contentWindow) return;
+      const data = event.data;
+      if (data?.type === 'linguapulse-transcript' && data.id === currentEx.id && typeof data.text === 'string') {
+        setTranscript(data.text.slice(0, 2000));
+      }
+    };
+    window.addEventListener('message', receive);
+    return () => window.removeEventListener('message', receive);
+  }, [currentEx, gradeResult]);
+
   // Reset per-exercise state when index changes
   useEffect(() => {
     setSelectedOption('');
@@ -839,6 +853,14 @@ export default function StagePage() {
             </div>
           )}
 
+          {currentEx.type === 'speak_phrase' && !gradeResult && /^s\d+-/.test(currentEx.id) && (
+            <details key={currentEx.id} className="rounded-2xl border p-3">
+              <summary className="cursor-pointer font-bold">Latihan dengan terjemahan, suara contoh, dan koreksi</summary>
+              <iframe ref={practiceFrame} title="Latihan bicara" loading="lazy" allow="microphone"
+                src={'/practice/index.html?embed=1#'+encodeURIComponent(currentEx.id)}
+                className="w-full h-[560px] border-0 mt-3" />
+            </details>
+          )}
           {/* 6. SPEAK PHRASE (Free Local Match Check + Optional AI Coach) */}
           {currentEx.type === 'speak_phrase' && (
             <div className="space-y-3">
