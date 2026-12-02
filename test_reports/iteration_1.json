@@ -1,0 +1,40 @@
+{
+  "summary": "Frontend-only visual overhaul review of LinguaPulse Voice (Next.js). Walked key flows: Home winding path, lesson exercises at /stage/1 (word-bank correct + wrong answers for 6+ exercises, next-exercise advance, hearts depletion with out-of-hearts-banner, correct option highlighted, feedback copy 'Tepat' / 'Belum tepat, ini bedanya' with 'Jawabanmu' + 'Yang tepat' + 'Kenapa'). Verified /review, /profile, /quests (gem purchase 150\u2192100 works), /phonemes (drill starts with think/sink), /tests (36 cards) + /tests/32 (submit shows exam-report-card), /live (typed message triggers API-key error), /practice/index.html. Dark mode works and persists. Responsive at 390/768/1440 \u2013 no horizontal overflow; bottom tab bar on mobile; icon rail at 768; drawer via menu-toggle.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "Modal (Panduan level / Cek level saya on /)", "issue": "Modal cannot be dismissed by pressing Escape or clicking the backdrop overlay. There is a close (X) button in the header, but the standard dismissal patterns both fail. This blocks the user (and the task's 'the modals can be closed' expectation) until they find the X. Also makes subsequent buttons unclickable while modal open.", "selector": "div.fixed.inset-0.z-50 (plain div-based modal, not a <dialog>)", "priority": "MEDIUM"},
+      {"component": "/live Tutor percakapan", "issue": "When sending a typed message with no Gemini key, the UI prints the raw error code 'NEEDS_API_KEY' as the chat error bubble instead of a friendly Indonesian message like 'Butuh kunci Gemini untuk membalas'. Task explicitly expects a friendly error.", "selector": "error block in .live chat log", "priority": "MEDIUM"},
+      {"component": "Home winding path search", "issue": "Typing 'hello' into lesson-search-input shows 0 result nodes in DOM (no [data-testid^=lesson-search-result] elements render). Task expects 'a result list across levels'. Clearing works. Possibly fine if search renders matching stage nodes in-place rather than a result list, but no dedicated testids exist to confirm \u2013 worth verifying.", "selector": "[data-testid=lesson-search-input]", "priority": "MEDIUM"},
+      {"component": "Add profile form on /profile", "issue": "The new-profile name <input> has placeholder 'New profile name...' but no data-testid; only add-profile-btn is tagged. Add data-testid=new-profile-name-input so the task's 'name input + add-profile-btn' flow is reachable deterministically.", "selector": "input[placeholder='New profile name...']", "priority": "LOW"},
+      {"component": "/phonemes Minimal-pair drill", "issue": "After 'Start Listening Drill' the two answer choices (think / sink) have no data-testid (e.g. drill-choice-0). Task expects answers to be chosen; selectors must rely on text.", "selector": "drill answer buttons", "priority": "LOW"},
+      {"component": "/tests/32 MCQ inputs", "issue": "Multiple-choice options are rendered without <input type=radio> and without data-testid on the option buttons (no exam-option-* found, 0 radios). Hard to test offline MCQs programmatically. submit-exam-offline-btn + exam-report-card are fine.", "selector": "MCQ option containers on /tests/[id]", "priority": "LOW"},
+      {"component": "Home chapter navigation testids", "issue": "Briefing names them 'chapter-prev' / 'chapter-next'; actual testids are 'chapter-prev-btn' / 'chapter-next-btn'. Not a bug, just a naming mismatch \u2013 either update docs or aliases.", "selector": "[data-testid=chapter-prev-btn], [data-testid=chapter-next-btn]", "priority": "LOW"}
+    ],
+    "integration_issues": [],
+    "design_issues": [
+      {"screen": "Home (/) \u2013 dark mode", "issues": ["Speaking card ('Latihan bicara') still uses the light coral/peach gradient background on the dark theme, which creates a jarring light block among otherwise dark cards. The 'Mulai bicara' button inherits the same light coral surface and reduces contrast vs the rest of dark UI."]}
+    ]
+  },
+  "test_report_links": ["/app/test_reports/iteration_1.json"],
+  "action_items": [
+    "Make the 'Panduan level' / 'Cek level saya' modals (and any other custom .fixed.inset-0 modals) dismissable with Escape and backdrop click. Add role=dialog, aria-modal, and a focus trap. Alternatively wire the existing header X close via onKeyDown on the root and an onClick on the backdrop.",
+    "On /live, translate raw server codes (NEEDS_API_KEY, etc.) to a friendly Indonesian error line in the chat stream (e.g. 'Butuh kunci Gemini untuk membalas. Tambahkan di Pengaturan > Tutor AI.').",
+    "Verify lesson-search-input on the home winding path actually highlights/filters stage nodes across levels (or renders a result list) when typing; currently no matching DOM changes are visible.",
+    "Dark-theme pass on the home speaking card and a few other coral/peach surfaces \u2013 use the dark palette instead of the light tint on .dark.",
+    "Add data-testid to: new-profile name input, phoneme drill answer buttons, and MCQ option buttons on /tests/[id] to match the briefing's testability contract."
+  ],
+  "critical_code_review_comments": [
+    "/app/src/app/stage/[id]/page.tsx is 1250 lines \u2013 split exercises (word_bank, fill_blank, match_pairs, reorder_dialogue, listen_type, speak_phrase, translation_mcq, error_spotter, dialogue_choice) into component files for maintainability.",
+    "Modals in /app/src/app/page.tsx use a custom .fixed.inset-0 wrapper without role=dialog / Escape handling / backdrop click \u2013 either adopt the native <dialog> pattern used by SettingsModal or reuse a shared ModalShell with proper a11y.",
+    "The /live error channel exposes raw backend error codes to users; centralise a mapping of error.code -> localized user message."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (not tested per request)", "frontend": "~90% \u2013 all routes load, dark mode works, exercise + grading + hearts + gems + exam + live + practice studios all functional; a handful of modal-close/error-copy/testid/dark-coral issues remain"},
+  "test_credentials": "None (no auth).",
+  "seed_data_creation": "None. Bought 1 heart-refill from Gem Shop (150\u219250 gems spent) on the live profile 'Learner' as part of flow testing. No TEST_ profiles created. Nothing else modified.",
+  "retest_needed": true,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Preview URL: https://ea12f21d-5ab5-4247-9c6c-a9d6273f081d.preview.emergentagent.com. No auth. Profile 1 'Learner' starts fresh. Useful testids inventory on home: nav-*, tab-*, level-tab-A1..C2, lesson-search-input, chapter-prev-btn/chapter-next-btn, level-guide-btn, placement-btn, continue-card/continue-learning-btn, stage-link-1..8, shortcut-review/phonemes/live/tests, speaking-card/start-speaking-btn, choose-voice-btn, daily-goal-card, hearts-stat/gems-stat/streak-stat, theme-toggle, open-settings, menu-toggle, profile-switcher. On /stage/[id]: start-lesson-btn, toggle-indonesian-btn, grammar-examples, exercise-prompt, check-answer-btn, next-exercise-btn, grade-feedback, out-of-hearts-banner. On /live: live-mic-button/live-mic-state/live-send-btn/live-controls. On /tests/[id]: submit-exam-offline-btn, exam-report-card (no option-level testids). To enable unlimited hearts in automation, set localStorage key lingua_pulse_settings_v2 to {\"unlimitedHearts\":true}.",
+  "rca of the issue": "Panduan/Cek-level modals: /app/src/app/page.tsx renders a custom div.fixed.inset-0.z-50 overlay with no document-level keydown handler for Escape and no onClick on the backdrop wrapper to trigger onClose. Only the header X button closes the modal. Fix: add either a useEffect listening to keydown=Escape or wrap with Radix/HeadlessUI Dialog, and add onClick={onClose} on the backdrop while stop-propagating from the inner card. NEEDS_API_KEY: /live chat stream pipes error.code directly into the UI; needs a mapCodeToUserMessage() in /app/src/app/live/page.tsx (or wherever setMessages is called on error) to render localized copy."
+}

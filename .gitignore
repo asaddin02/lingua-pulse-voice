@@ -39,3 +39,8 @@ tsconfig.tsbuildinfo
 test-results/
 playwright-report/
 /dist-pages/
+
+# preview runner artifacts
+/frontend/node_modules/
+/frontend/yarn.lock
+__pycache__/

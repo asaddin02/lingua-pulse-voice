@@ -72,6 +72,7 @@ export default function PlacementModal({
   }, [isOpen, targetUnitNumber, settings, activeProfileId]);
 
   if (!isOpen || !targetUnitNumber) return null;
+  const onKey = (e: React.KeyboardEvent) => e.key === 'Escape' && onClose();
 
   const handleSubmitAnswer = async () => {
     if (!sessionState || !question || !selected) return;
@@ -143,8 +144,13 @@ export default function PlacementModal({
   const maxQ = sessionState?.maxQuestions ?? 12;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-      <div className="w-full max-w-xl rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#06241cb3] backdrop-blur-sm p-4"
+      data-testid="placement-modal"
+      onKeyDown={onKey}
+      onClick={(e) => e.target === e.currentTarget && !sessionState && onClose()}
+    >
+      <div role="dialog" aria-modal="true" aria-label="Cek level" tabIndex={-1} ref={(el) => { if (el && !el.contains(document.activeElement)) el.focus(); }} className="outline-none w-full max-w-xl rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800">
           <div>
             <span className="text-xs font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400">

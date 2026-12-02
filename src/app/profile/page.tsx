@@ -292,6 +292,7 @@ export default function ProfilePage() {
           <input
             type="text"
             aria-label="Nama profil baru"
+            data-testid="new-profile-name-input"
             value={newName}
             onChange={(e) => setNewName(e.target.value)}
             placeholder="New profile name..."

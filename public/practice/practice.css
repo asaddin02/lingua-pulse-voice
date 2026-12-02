@@ -375,7 +375,7 @@ body[data-state='recording'] .meter {
   border-radius: 16px;
   border-left: 5px solid var(--primary);
   background: var(--soft);
-  animation: rise 240ms var(--ease) both;
+  animation: rise 240ms var(--ease) backwards;
 }
 #result h3 {
   font-size: 0.74rem;

@@ -659,8 +659,12 @@ export default function LiveCoachPage() {
 
         {error && (
           <div role="alert" className="feedback retry !flex items-center justify-between gap-3 text-sm font-semibold">
-            <span>{error}</span>
-            {error.includes('MISSING_API_KEY') && (
+            <span data-testid="live-error">
+              {/API_KEY/.test(error)
+                ? 'Tutor AI memerlukan kunci Gemini. Tambahkan di Pengaturan → Tutor AI. Pelajaran, latihan bicara, dan ujian tetap bisa dipakai tanpa kunci.'
+                : error}
+            </span>
+            {/API_KEY/.test(error) && (
               <button
                 type="button"
                 onClick={openSettings}

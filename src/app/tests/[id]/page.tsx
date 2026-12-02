@@ -306,10 +306,11 @@ export default function TestRunnerPage() {
             <p className="text-sm font-extrabold">{task.prompt}</p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              {(task.options || []).map((opt) => (
+              {(task.options || []).map((opt, optIndex) => (
                 <button
                   key={opt}
                   type="button"
+                  data-testid={`exam-option-${task.id}-${optIndex}`}
                   onClick={() =>
                     setResponses((prev) => ({
                       ...prev,

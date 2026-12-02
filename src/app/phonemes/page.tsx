@@ -153,6 +153,7 @@ export default function PhonemesPage() {
                     <button
                       key={side}
                       type="button"
+                      data-testid={`drill-choice-${side}`}
                       disabled={Boolean(drillChoice)}
                       onClick={() => submitChoice(side)}
                       className={`p-4 rounded-2xl border-2 text-left transition ${
