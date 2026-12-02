@@ -1,7 +1,16 @@
 'use client';
 
 import React, { useEffect, useState, useCallback } from 'react';
-import { Download, Upload, UserPlus, Trophy, Crown, Brain, CheckCircle2 } from 'lucide-react';
+import { Download, Upload, UserPlus, Trophy, Crown, Brain, CheckCircle2, Flame, Footprints, GraduationCap, Mic, Zap } from 'lucide-react';
+
+const ACH_ICON: Record<string, React.ElementType> = {
+  streak: Flame,
+  stages: Footprints,
+  exams: GraduationCap,
+  skills: Mic,
+  xp: Zap,
+  mastery: Crown,
+};
 import { buildApiHeaders } from '@/lib/settings';
 import { useApp } from '@/components/AppContext';
 
@@ -33,7 +42,7 @@ interface ProfileAnalytics {
 }
 
 export default function ProfilePage() {
-  const { settings, profiles, activeProfileId, switchProfile, refreshProfiles, refreshStats } = useApp();
+  const { stats, settings, profiles, activeProfileId, switchProfile, refreshProfiles, refreshStats } = useApp();
   const [data, setData] = useState<ProfileAnalytics | null>(null);
   const [newName, setNewName] = useState('');
   const [newAvatar, setNewAvatar] = useState('🦊');
@@ -115,63 +124,163 @@ export default function ProfilePage() {
 
   const unlockedCount = data?.achievements.filter((a) => a.unlocked).length ?? 0;
 
+  const pct = data && data.totalStages ? Math.round((data.totalCompleted / data.totalStages) * 100) : 0;
+
   return (
-    <div className="max-w-5xl mx-auto px-4 py-6 space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <span className="text-xs font-black uppercase tracking-wider text-indigo-500">
-            Multi-Profile Local Storage • JSON Backup
+    <div className="lp-page !max-w-5xl space-y-7" data-testid="profile-page">
+      <section className="rounded-3xl bg-pulse text-brand-ink p-6 sm:p-8 grid gap-6 md:grid-cols-[1fr_auto] md:items-end" style={{ color: '#04342A' }}>
+        <div className="flex items-center gap-4 min-w-0">
+          <span className="w-16 h-16 shrink-0 grid place-items-center rounded-full bg-white/50 text-3xl font-extrabold" aria-hidden="true">
+            {data?.profile?.avatar || (data?.profile?.name || 'L').slice(0, 1)}
           </span>
-          <h1 className="text-2xl font-black mt-0.5">
-            {data?.profile?.avatar} {data?.profile?.name || 'Learner'} — Progress &amp; Achievements
-          </h1>
+          <div className="min-w-0">
+            <p className="text-sm font-bold opacity-80">Progres belajar</p>
+            <h1 className="text-3xl font-extrabold tracking-tight truncate" data-testid="profile-name">
+              {data?.profile?.name || 'Learner'}
+            </h1>
+            <p className="font-semibold mt-0.5">
+              Level {stats?.detectedCefr ?? '–'} · {stats?.xp ?? 0} XP · {stats?.streakDays ?? 0} hari beruntun
+            </p>
+          </div>
         </div>
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={handleExport}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-blue text-white text-xs font-black"
-          >
-            <Download className="w-3.5 h-3.5" /> Export JSON
-          </button>
-          <label className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-black cursor-pointer">
-            <Upload className="w-3.5 h-3.5" /> Import JSON
-            <input type="file" accept="application/json" onChange={handleImportFile} className="hidden" />
-          </label>
+        <div className="md:w-72">
+          <div className="flex justify-between text-sm font-bold">
+            <span>Seluruh kurikulum</span>
+            <span data-testid="total-progress">
+              {data ? `${data.totalCompleted} / ${data.totalStages}` : '…'}
+            </span>
+          </div>
+          <div className="h-2.5 mt-2 rounded-full bg-black/15 overflow-hidden">
+            <div className="h-full rounded-full bg-[#04342A] transition-[width] duration-700" style={{ width: `${pct}%` }} />
+          </div>
         </div>
-      </div>
+      </section>
 
       {statusMsg && (
-        <div className="p-3 rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold">
-          {statusMsg}
+        <div role="status" className="feedback" data-testid="profile-status">
+          <p className="font-semibold">{statusMsg}</p>
         </div>
       )}
 
-      {/* Profile Switcher + Create New Profile */}
-      <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 space-y-4">
-        <h2 className="text-sm font-black uppercase tracking-wider text-slate-500">Learner Profiles</h2>
-        <div className="flex flex-wrap gap-2">
+      {data && (
+        <div className="grid gap-5 lg:grid-cols-[1.5fr_1fr]">
+          <section className="lesson-card p-5 sm:p-6" aria-labelledby="levels-title">
+            <h2 id="levels-title" className="text-lg font-extrabold tracking-tight mb-4">Progres per level</h2>
+            <div className="grid gap-4">
+              {data.unitProgress.map((u) => (
+                <div key={u.unitNumber} className="grid grid-cols-[3rem_1fr_auto] items-center gap-x-3" data-testid={`level-row-${u.cefrLevel}`}>
+                  <span className="text-lg font-extrabold text-brand-green dark:text-emerald-300">{u.cefrLevel}</span>
+                  <div className="min-w-0">
+                    <p className="text-sm font-semibold truncate">{u.unitTitle}</p>
+                    <div className="lesson-progress !h-2 mt-1.5">
+                      <i style={{ width: `${u.total ? (u.completed / u.total) * 100 : 0}%` }} />
+                    </div>
+                  </div>
+                  <span className="text-sm font-bold tabular-nums text-slate-600 dark:text-slate-300">
+                    {u.completed}/{u.total}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="grid grid-cols-2 lg:grid-cols-1 gap-3 content-start" aria-label="Ringkasan">
+            {[
+              { icon: Crown, tone: 'text-amber-600 dark:text-amber-300', label: 'Mahkota', value: String(data.totalCrowns) },
+              { icon: Brain, tone: 'text-brand-purple dark:text-violet-300', label: 'Kartu siap diulang', value: `${data.srsStats.dueCount} dari ${data.srsStats.totalCards}` },
+              { icon: Trophy, tone: 'text-brand-green dark:text-emerald-300', label: 'Pencapaian', value: `${unlockedCount} dari ${data.achievements.length}` },
+              { icon: Flame, tone: 'text-brand-orange', label: 'Rekor beruntun', value: `${stats?.longestStreak ?? 0} hari` },
+            ].map(({ icon: Icon, tone, label, value }) => (
+              <div key={label} className="lesson-card px-4 py-3.5 flex items-center gap-3">
+                <Icon className={`w-6 h-6 shrink-0 ${tone}`} aria-hidden="true" />
+                <div>
+                  <p className="text-lg font-extrabold leading-tight">{value}</p>
+                  <p className="text-sm text-slate-500 dark:text-slate-400">{label}</p>
+                </div>
+              </div>
+            ))}
+          </section>
+        </div>
+      )}
+
+      {data && (
+        <section aria-labelledby="ach-title" className="space-y-4">
+          <div className="flex flex-wrap items-end justify-between gap-2">
+            <h2 id="ach-title" className="text-xl font-extrabold tracking-tight">Pencapaian</h2>
+            <p className="text-sm text-slate-500 dark:text-slate-400">
+              {unlockedCount} dari {data.achievements.length} terbuka
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1">
+            {data.achievements.map((ach) => {
+              const Icon = ACH_ICON[ach.category] || Trophy;
+              return (
+                <div key={ach.id} className="flex items-center gap-3 py-2.5 border-b border-slate-200 dark:border-slate-800">
+                  <span
+                    className={`w-11 h-11 shrink-0 grid place-items-center rounded-full ${
+                      ach.unlocked
+                        ? 'bg-pulse text-brand-ink'
+                        : 'bg-slate-100 text-slate-400 dark:bg-slate-800 dark:text-slate-500 dark:text-slate-400'
+                    }`}
+                  >
+                    <Icon className="w-5 h-5" aria-hidden="true" />
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className={`text-sm font-bold flex items-center gap-1 ${ach.unlocked ? '' : 'text-slate-600 dark:text-slate-300'}`}>
+                      {ach.title}
+                      {ach.unlocked && <CheckCircle2 className="w-4 h-4 text-brand-emerald shrink-0" aria-label="terbuka" />}
+                    </p>
+                    <p className="text-[0.8rem] text-slate-500 dark:text-slate-400 leading-snug">{ach.description}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      <section className="lesson-card p-5 sm:p-6 space-y-5" aria-labelledby="account-title">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 id="account-title" className="text-lg font-extrabold tracking-tight">Profil &amp; cadangan</h2>
+            <p className="text-sm text-slate-500 dark:text-slate-400">Progres tersimpan di perangkat ini. Ekspor untuk memindahkannya.</p>
+          </div>
+          <div className="flex items-center gap-2">
+            <button type="button" onClick={handleExport} className="quiet-button" data-testid="export-json-btn">
+              <Download className="w-4 h-4" aria-hidden="true" /> Export JSON
+            </button>
+            <label className="quiet-button cursor-pointer focus-within:ring-2 focus-within:ring-brand-green" data-testid="import-json-label">
+              <Upload className="w-4 h-4" aria-hidden="true" /> Import JSON
+              <input type="file" accept="application/json" onChange={handleImportFile} className="sr-only" />
+            </label>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Pilih profil">
           {profiles.map((p) => (
             <button
               key={p.id}
               type="button"
+              aria-pressed={p.id === activeProfileId}
               onClick={() => switchProfile(p.id)}
-              className={`px-3.5 py-2 rounded-xl border-2 text-xs font-extrabold transition ${
+              className={`inline-flex items-center gap-2 pl-1.5 pr-4 py-1.5 rounded-full border-2 text-sm font-bold ${
                 p.id === activeProfileId
-                  ? 'border-brand-green bg-brand-green/10 text-brand-green'
-                  : 'border-slate-200 dark:border-slate-800'
+                  ? 'border-brand-green bg-brand-mint text-brand-ink dark:bg-slate-800 dark:text-emerald-200'
+                  : 'border-slate-200 dark:border-slate-700 hover:border-brand-emerald'
               }`}
             >
-              {p.avatar} {p.name} • {p.xp} XP
+              <span className="w-8 h-8 grid place-items-center rounded-full bg-pulse-sun text-base" aria-hidden="true">{p.avatar}</span>
+              {p.name}
+              <span className="font-medium text-slate-500 dark:text-slate-400">{p.xp} XP</span>
             </button>
           ))}
         </div>
 
-        <form onSubmit={handleCreateProfile} className="flex flex-wrap items-center gap-2 pt-1">
+        <form onSubmit={handleCreateProfile} className="flex flex-wrap items-center gap-2">
           <select
             value={newAvatar}
             onChange={(e) => setNewAvatar(e.target.value)}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-2.5 py-2 text-sm"
+            className="lesson-input !w-auto !min-h-[46px] !py-1"
             aria-label="Choose avatar"
           >
             {['🌱', '🦊', '🦉', '🚀', '🎓', '🌟'].map((a) => (
@@ -182,83 +291,17 @@ export default function ProfilePage() {
           </select>
           <input
             type="text"
+            aria-label="Nama profil baru"
             value={newName}
             onChange={(e) => setNewName(e.target.value)}
             placeholder="New profile name..."
-            className="flex-1 min-w-[180px] rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-xs font-bold"
+            className="lesson-input !min-h-[46px] flex-1 !w-auto min-w-[180px]"
           />
-          <button
-            type="submit"
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-green text-white text-xs font-black"
-          >
-            <UserPlus className="w-3.5 h-3.5" /> Add Profile
+          <button type="submit" className="button button-primary" data-testid="add-profile-btn">
+            <UserPlus className="w-4 h-4" aria-hidden="true" /> Add Profile
           </button>
         </form>
-      </div>
-
-      {/* Summary Metrics */}
-      {data && (
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-            <p className="text-xs font-bold text-slate-500">Stages Completed</p>
-            <p className="text-2xl font-black mt-1">
-              {data.totalCompleted} / {data.totalStages}
-            </p>
-          </div>
-          <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-            <p className="text-xs font-bold text-slate-500 flex items-center gap-1">
-              <Crown className="w-3.5 h-3.5 text-amber-500" /> Total Crowns
-            </p>
-            <p className="text-2xl font-black mt-1">{data.totalCrowns}</p>
-          </div>
-          <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-            <p className="text-xs font-bold text-slate-500 flex items-center gap-1">
-              <Brain className="w-3.5 h-3.5 text-brand-purple" /> SM-2 Cards Due
-            </p>
-            <p className="text-2xl font-black mt-1">
-              {data.srsStats.dueCount} / {data.srsStats.totalCards}
-            </p>
-          </div>
-          <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-            <p className="text-xs font-bold text-slate-500 flex items-center gap-1">
-              <Trophy className="w-3.5 h-3.5 text-emerald-500" /> Achievements
-            </p>
-            <p className="text-2xl font-black mt-1">
-              {unlockedCount} / {data.achievements.length}
-            </p>
-          </div>
-        </div>
-      )}
-
-      {/* 34 Achievements Grid */}
-      {data && (
-        <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
-          <h2 className="text-lg font-black">
-            Achievements ({unlockedCount} / {data.achievements.length} Unlocked)
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-            {data.achievements.map((ach) => (
-              <div
-                key={ach.id}
-                className={`p-3.5 rounded-2xl border flex items-start gap-3 ${
-                  ach.unlocked
-                    ? 'border-emerald-500/40 bg-emerald-500/10'
-                    : 'border-slate-200 dark:border-slate-800 opacity-65'
-                }`}
-              >
-                <span className="text-2xl">{ach.icon}</span>
-                <div className="min-w-0 flex-1">
-                  <p className="text-xs font-black flex items-center gap-1">
-                    {ach.title}
-                    {ach.unlocked && <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0" />}
-                  </p>
-                  <p className="text-[11px] text-slate-500 mt-0.5">{ach.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
+      </section>
     </div>
   );
 }

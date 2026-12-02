@@ -18,6 +18,7 @@ function voiceSettings() {
     localSpeechUrl:saved.localSpeechUrl || 'http://127.0.0.1:8100' };
 }
 const settings = voiceSettings();
+document.documentElement.classList.toggle('dark', settings.theme === 'dark');
 ui.tempo.textContent = 'Tempo ' + settings.speechRate.toLocaleString('id-ID') + '×';
 const item = () => phrases[index];
 const say = message => { ui.status.textContent = message; };
@@ -30,6 +31,8 @@ function buttons() {
   ui.record.disabled = !navigator.mediaDevices?.getUserMedia || !window.MediaRecorder ||
     (busy && session.recorder?.state !== 'recording');
   ui.record.textContent = session?.recorder?.state === 'recording' ? 'Selesai merekam' : 'Rekam suara saya';
+  // Presentation only: lets the stylesheet show the real capture state.
+  document.body.dataset.state = !session ? 'ready' : session.recorder?.state === 'recording' ? 'recording' : session.recorder ? 'processing' : 'waiting';
 }
 function stopPlayback() {
   stopVoice();

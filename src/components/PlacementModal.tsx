@@ -147,7 +147,7 @@ export default function PlacementModal({
       <div className="w-full max-w-xl rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
         <div className="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-slate-800">
           <div>
-            <span className="text-[11px] font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+            <span className="text-xs font-black uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
               Offline Adaptive Staircase • 66-Item CEFR Bank
             </span>
             <h2 className="text-lg font-black">Test Out: Unit {targetUnitNumber} ({targetUnitTitle})</h2>
@@ -168,7 +168,7 @@ export default function PlacementModal({
           )}
 
           {loading && !question && !finalResult && (
-            <div className="py-12 flex flex-col items-center gap-3 text-slate-500">
+            <div className="py-12 flex flex-col items-center gap-3 text-slate-500 dark:text-slate-400">
               <Loader2 className="w-7 h-7 animate-spin text-brand-blue" />
               <p className="text-sm font-bold">Loading adaptive placement bank...</p>
             </div>
@@ -176,7 +176,7 @@ export default function PlacementModal({
 
           {question && !finalResult && (
             <div className="space-y-4">
-              <div className="flex items-center justify-between text-xs font-bold text-slate-500">
+              <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
                 <span>
                   Question {answeredCount + 1} of {maxQ}
                 </span>

@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState, useCallback } from 'react';
 import { BookMarked, Brain, CheckCircle2, Volume2, RotateCcw } from 'lucide-react';
+import Link from 'next/link';
 import { buildApiHeaders } from '@/lib/settings';
 import { playPhraseAudio } from '@/lib/audio-player';
 import { useApp } from '@/components/AppContext';
@@ -76,7 +77,7 @@ export default function ReviewPage() {
       });
       if (res.ok) {
         const data = await res.json();
-        setSessionDoneMsg(`Scheduled next review in ${data.nextIntervalDays} day(s) (+${data.xpEarned} XP).`);
+        setSessionDoneMsg(`Tersimpan. Kartu ini muncul lagi dalam ${data.nextIntervalDays} hari (+${data.xpEarned} XP).`);
         setShowAnswer(false);
         await loadData();
         await refreshStats();
@@ -96,161 +97,184 @@ export default function ReviewPage() {
     await refreshStats();
   };
 
+  const open = mistakes.filter((m) => !m.mastered);
+  const mastered = mistakes.length - open.length;
+
   return (
-    <div className="max-w-4xl mx-auto px-4 py-6 space-y-6">
-      <div>
-        <span className="text-xs font-black uppercase tracking-wider text-amber-500">
-          SM-2 Spaced Repetition • Offline Ready
-        </span>
-        <h1 className="text-2xl font-black mt-0.5">Mistake Vault &amp; Due Reviews</h1>
-        <p className="text-sm text-slate-500 font-semibold mt-1">
-          {dueCards.length} card(s) due now out of {totalCards} tracked SM-2 items.
+    <div className="lp-page !max-w-4xl space-y-7" data-testid="review-page">
+      <header className="home-greet !mb-0">
+        <p className="eyebrow">Ulangi &amp; ingat</p>
+        <h1>
+          Setiap salah adalah <em>bahan latihan</em>
+        </h1>
+        <p data-testid="review-summary">
+          {dueCards.length > 0
+            ? `${dueCards.length} kartu siap diulang hari ini dari ${totalCards} yang kamu kumpulkan.`
+            : totalCards > 0
+              ? `Semua ${totalCards} kartumu sudah diulang. Kartu berikutnya muncul sesuai jadwal.`
+              : 'Jawaban yang keliru di pelajaran akan muncul di sini untuk dilatih lagi.'}
         </p>
-      </div>
+      </header>
 
       {sessionDoneMsg && (
-        <div className="p-3 rounded-2xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold">
-          {sessionDoneMsg}
+        <div role="status" className="feedback" data-testid="review-status">
+          <p className="font-semibold">{sessionDoneMsg}</p>
         </div>
       )}
 
-      {/* Active SM-2 Review Card */}
-      <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
-        <div className="flex items-center justify-between">
-          <h2 className="text-base font-black flex items-center gap-2">
-            <Brain className="w-5 h-5 text-brand-purple" /> SM-2 Due Review Session
+      <section className="lesson-card overflow-hidden" aria-labelledby="due-title">
+        <div className="flex items-center justify-between gap-3 px-5 sm:px-7 py-4 bg-pulse-mint dark:bg-none dark:bg-slate-800">
+          <h2 id="due-title" className="font-extrabold flex items-center gap-2">
+            <Brain className="w-5 h-5 text-brand-green dark:text-emerald-300" aria-hidden="true" /> Sesi ulang hari ini
           </h2>
-          <span className="text-xs font-bold text-slate-500">{dueCards.length} remaining</span>
+          <span className="text-sm font-bold text-slate-600 dark:text-slate-300" data-testid="due-count">
+            {dueCards.length} tersisa
+          </span>
         </div>
 
-        {currentCard ? (
-          <div className="space-y-4">
-            <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2">
-              <div className="flex items-center justify-between text-[11px] font-bold text-slate-500 uppercase">
-                <span>
-                  {currentCard.category} {currentCard.stageId ? `• Stage ${currentCard.stageId}` : ''}
-                </span>
-                <span>
-                  Reps: {currentCard.repetitions} • Ease: {currentCard.easeFactor.toFixed(2)}
-                </span>
+        <div className="p-5 sm:p-7">
+          {currentCard ? (
+            <div className="space-y-5" key={currentCard.id}>
+              <div className="space-y-2">
+                <p className="text-sm font-semibold text-slate-500 dark:text-slate-400">
+                  {currentCard.category}
+                  {currentCard.stageId ? ` · Tahap ${currentCard.stageId}` : ''} · diulang {currentCard.repetitions}×
+                </p>
+                <p className="lesson-prompt" data-testid="review-prompt">{currentCard.prompt}</p>
               </div>
-              <p className="text-base font-extrabold">{currentCard.prompt}</p>
-            </div>
 
-            {!showAnswer ? (
-              <button
-                type="button"
-                onClick={() => setShowAnswer(true)}
-                className="w-full py-3 rounded-2xl bg-brand-blue text-white font-black text-sm"
-              >
-                Reveal Answer
-              </button>
-            ) : (
-              <div className="space-y-4">
-                <div className="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 space-y-1.5">
-                  <div className="flex items-center justify-between">
-                    <p className="font-black text-emerald-700 dark:text-emerald-300">
-                      {currentCard.expectedAnswer}
-                    </p>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        playPhraseAudio(currentCard.expectedAnswer, {
-                          rate: settings.speechRate,
-                          accent: settings.tutorAccent,
-                        })
-                      }
-                      className="p-2 rounded-xl bg-emerald-500/15 text-emerald-600"
-                      aria-label="Play answer audio"
-                    >
-                      <Volume2 className="w-4 h-4" />
-                    </button>
-                  </div>
-                  {currentCard.explanation && (
-                    <p className="text-xs text-slate-600 dark:text-slate-300">{currentCard.explanation}</p>
-                  )}
-                </div>
-
-                <div className="grid grid-cols-4 gap-2">
-                  <button
-                    type="button"
-                    onClick={() => rateCard(1)}
-                    className="py-2.5 rounded-xl bg-rose-500/15 text-rose-600 dark:text-rose-400 font-black text-xs"
-                  >
-                    Again (1d)
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => rateCard(3)}
-                    className="py-2.5 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 font-black text-xs"
-                  >
-                    Hard
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => rateCard(4)}
-                    className="py-2.5 rounded-xl bg-brand-blue/15 text-brand-blue font-black text-xs"
-                  >
-                    Good
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => rateCard(5)}
-                    className="py-2.5 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-black text-xs"
-                  >
-                    Easy
-                  </button>
-                </div>
-              </div>
-            )}
-          </div>
-        ) : (
-          <div className="py-8 text-center space-y-2 text-slate-500">
-            <CheckCircle2 className="w-10 h-10 mx-auto text-emerald-500" />
-            <p className="font-bold text-sm">All caught up! Complete stages to populate your SM-2 queue.</p>
-          </div>
-        )}
-      </div>
-
-      {/* Logged Mistakes List */}
-      <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-3">
-        <h2 className="text-base font-black flex items-center gap-2">
-          <BookMarked className="w-5 h-5 text-amber-500" /> Logged Mistakes ({mistakes.length})
-        </h2>
-        {mistakes.length === 0 ? (
-          <p className="text-xs text-slate-500 font-semibold">No mistakes logged yet.</p>
-        ) : (
-          <div className="space-y-2">
-            {mistakes.map((m) => (
-              <div
-                key={m.id}
-                className="p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 flex items-start justify-between gap-3"
-              >
-                <div className="space-y-0.5 text-xs">
-                  <span className="uppercase font-black text-[10px] text-slate-400">
-                    {m.source} • {m.category}
-                  </span>
-                  <p className="text-rose-500 line-through font-semibold">{m.originalText}</p>
-                  <p className="text-emerald-600 dark:text-emerald-400 font-black">{m.expectedOrCorrected}</p>
-                  <p className="text-slate-500">{m.explanation}</p>
-                </div>
+              {!showAnswer ? (
                 <button
                   type="button"
-                  onClick={() => toggleMastered(m.id, !m.mastered)}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-black shrink-0 inline-flex items-center gap-1 ${
-                    m.mastered
-                      ? 'bg-emerald-500/15 text-emerald-600'
-                      : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
-                  }`}
+                  data-testid="reveal-answer-btn"
+                  onClick={() => setShowAnswer(true)}
+                  className="button button-primary w-full"
                 >
-                  {m.mastered ? <CheckCircle2 className="w-3.5 h-3.5" /> : <RotateCcw className="w-3.5 h-3.5" />}
-                  {m.mastered ? 'Mastered' : 'Mark Mastered'}
+                  Lihat jawaban
                 </button>
-              </div>
+              ) : (
+                <div className="space-y-5">
+                  <div className="feedback" data-testid="review-answer">
+                    <div className="flex items-center justify-between gap-3">
+                      <p className="!text-lg font-extrabold" lang="en">
+                        {currentCard.expectedAnswer}
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          playPhraseAudio(currentCard.expectedAnswer, {
+                            rate: settings.speechRate,
+                            accent: settings.tutorAccent,
+                          })
+                        }
+                        className="w-10 h-10 shrink-0 grid place-items-center rounded-full bg-brand-green text-white"
+                        aria-label="Play answer audio"
+                      >
+                        <Volume2 className="w-4 h-4" aria-hidden="true" />
+                      </button>
+                    </div>
+                    {currentCard.explanation && (
+                      <p>
+                        <b>Kenapa: </b>
+                        {currentCard.explanation}
+                      </p>
+                    )}
+                  </div>
+
+                  <div>
+                    <p className="text-sm font-bold mb-2">Seberapa mudah kamu mengingatnya?</p>
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                      {[
+                        { q: 1, label: 'Lupa', note: 'ulang besok', tone: 'border-rose-300 hover:bg-rose-50 dark:border-rose-800 dark:hover:bg-rose-900/40' },
+                        { q: 3, label: 'Sulit', note: 'segera lagi', tone: 'border-amber-300 hover:bg-amber-50 dark:border-amber-700 dark:hover:bg-amber-900/30' },
+                        { q: 4, label: 'Bisa', note: 'jarak normal', tone: 'border-cyan-300 hover:bg-cyan-50 dark:border-cyan-800 dark:hover:bg-cyan-900/30' },
+                        { q: 5, label: 'Mudah', note: 'jarak panjang', tone: 'border-emerald-300 hover:bg-emerald-50 dark:border-emerald-700 dark:hover:bg-emerald-900/30' },
+                      ].map((r) => (
+                        <button
+                          key={r.q}
+                          type="button"
+                          data-testid={`rate-${r.q}-btn`}
+                          onClick={() => rateCard(r.q)}
+                          className={`py-2.5 rounded-2xl border-2 font-extrabold text-sm ${r.tone}`}
+                        >
+                          {r.label}
+                          <span className="block text-xs font-medium text-slate-500 dark:text-slate-400">{r.note}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          ) : (
+            <div className="py-6 text-center space-y-2" data-testid="review-empty">
+              <CheckCircle2 className="w-10 h-10 mx-auto text-brand-emerald" aria-hidden="true" />
+              <p className="font-bold">Tidak ada yang perlu diulang sekarang.</p>
+              <p className="text-sm text-slate-500 dark:text-slate-400">
+                Selesaikan pelajaran untuk menambah kartu latihan.
+              </p>
+              <Link href="/" className="button button-ghost mt-2">
+                Kembali belajar
+              </Link>
+            </div>
+          )}
+        </div>
+      </section>
+
+      <section aria-labelledby="mistakes-title" className="space-y-3">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <h2 id="mistakes-title" className="text-xl font-extrabold tracking-tight flex items-center gap-2">
+            <BookMarked className="w-5 h-5 text-brand-coral" aria-hidden="true" /> Catatan perbaikan
+          </h2>
+          <p className="text-sm text-slate-500 dark:text-slate-400" data-testid="mistake-counts">
+            {open.length} perlu dilatih · {mastered} sudah paham
+          </p>
+        </div>
+        {mistakes.length === 0 ? (
+          <p className="text-sm text-slate-500 dark:text-slate-400">Belum ada catatan. Jawaban yang keliru akan tersimpan otomatis.</p>
+        ) : (
+          <div className="grid gap-3">
+            {mistakes.map((m) => (
+              <article
+                key={m.id}
+                className={`lesson-card p-4 sm:p-5 grid gap-3 sm:grid-cols-[1fr_auto] sm:items-start ${m.mastered ? 'opacity-70' : ''}`}
+              >
+                <div className="min-w-0 space-y-2">
+                  <p className="text-xs font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">
+                    {m.source} · {m.category}
+                  </p>
+                  <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[0.95rem]">
+                    <dt className="text-slate-500 dark:text-slate-400">Jawabanmu</dt>
+                    <dd lang="en" className="font-semibold text-rose-700 dark:text-rose-300">{m.originalText}</dd>
+                    <dt className="text-slate-500 dark:text-slate-400">Yang tepat</dt>
+                    <dd lang="en" className="font-extrabold text-brand-green dark:text-emerald-300">{m.expectedOrCorrected}</dd>
+                  </dl>
+                  {m.explanation && <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{m.explanation}</p>}
+                </div>
+                <div className="flex gap-2">
+                  <button
+                    type="button"
+                    onClick={() => playPhraseAudio(m.expectedOrCorrected, { rate: settings.speechRate, accent: settings.tutorAccent })}
+                    className="icon-button border border-slate-200 dark:border-slate-700"
+                    aria-label={`Dengarkan: ${m.expectedOrCorrected}`}
+                  >
+                    <Volume2 className="w-4 h-4" aria-hidden="true" />
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={m.mastered}
+                    onClick={() => toggleMastered(m.id, !m.mastered)}
+                    className="quiet-button"
+                  >
+                    {m.mastered ? <CheckCircle2 className="w-4 h-4 text-brand-emerald" aria-hidden="true" /> : <RotateCcw className="w-4 h-4" aria-hidden="true" />}
+                    {m.mastered ? 'Sudah paham' : 'Tandai paham'}
+                  </button>
+                </div>
+              </article>
             ))}
           </div>
         )}
-      </div>
+      </section>
     </div>
   );
 }

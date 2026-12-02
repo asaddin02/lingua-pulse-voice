@@ -25,7 +25,7 @@ export default function UnitGuidebookModal({ guidebook, onClose }: UnitGuidebook
               <h2 className="text-lg font-black">
                 Unit {guidebook.unitNumber} Guidebook: {guidebook.unitTitle}
               </h2>
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-slate-500 dark:text-slate-400">
                 CEFR {guidebook.cefrLevel} • Stages {guidebook.stageRange[0]}–{guidebook.stageRange[1]}
               </p>
             </div>

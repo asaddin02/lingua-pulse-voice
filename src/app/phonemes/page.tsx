@@ -77,18 +77,21 @@ export default function PhonemesPage() {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-6 space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <span className="text-xs font-black uppercase tracking-wider text-cyan-500">
-            Offline Phoneme Lab • {allPairs.length} Minimal Pairs ({PHONEME_MODULES.length} Groups)
-          </span>
-          <h1 className="text-2xl font-black mt-0.5">Phoneme &amp; Minimal-Pair Discrimination</h1>
-        </div>
+    <div className="lp-page !max-w-5xl space-y-6" data-testid="phonemes-page">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <header className="home-greet !mb-0">
+          <p className="eyebrow">
+            Studio pelafalan · {allPairs.length} pasangan bunyi dalam {PHONEME_MODULES.length} kelompok
+          </p>
+          <h1>
+            Latih telinga untuk <em>bunyi yang mirip</em>
+          </h1>
+        </header>
         <button
           type="button"
           onClick={startDrill}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-cyan-600 text-white font-black text-sm hover:bg-cyan-500 transition"
+          data-testid="start-drill-btn"
+          className="button button-primary"
         >
           <Shuffle className="w-4 h-4" /> Start Listening Drill ({activeMod.symbol})
         </button>
@@ -104,10 +107,11 @@ export default function PhonemesPage() {
               setSelectedModId(mod.id);
               setDrillActive(false);
             }}
-            className={`px-3.5 py-2 rounded-xl text-xs font-extrabold border-2 transition ${
+            aria-pressed={selectedModId === mod.id}
+            className={`px-3.5 py-2 rounded-full text-sm font-bold border-2 ${
               selectedModId === mod.id
-                ? 'border-cyan-500 bg-cyan-500/15 text-cyan-600 dark:text-cyan-300'
-                : 'border-slate-200 dark:border-slate-800 hover:border-slate-400'
+                ? 'border-brand-green bg-brand-mint text-brand-ink dark:bg-slate-800 dark:text-emerald-200'
+                : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-brand-emerald'
             }`}
           >
             {mod.symbol} • {mod.name}
@@ -120,7 +124,7 @@ export default function PhonemesPage() {
         <div className="rounded-3xl bg-white dark:bg-slate-900 border-2 border-cyan-500/40 p-6 space-y-4">
           {!drillDone ? (
             <>
-              <div className="flex items-center justify-between text-xs font-bold text-slate-500">
+              <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
                 <span>
                   Minimal-Pair Discrimination • Question {drillIdx + 1} of {drillPool.length}
                 </span>
@@ -134,7 +138,7 @@ export default function PhonemesPage() {
                 >
                   <Volume2 className="w-4 h-4" /> Replay Sound
                 </button>
-                <span className="text-xs text-slate-500 font-semibold">
+                <span className="text-xs text-slate-500 dark:text-slate-400 font-semibold">
                   Which word did you hear?
                 </span>
               </div>
@@ -162,7 +166,7 @@ export default function PhonemesPage() {
                       }`}
                     >
                       <p className="text-lg font-black">{word}</p>
-                      <p className="text-xs font-mono text-slate-500">{ipa}</p>
+                      <p className="text-xs font-mono text-slate-500 dark:text-slate-400">{ipa}</p>
                     </button>
                   );
                 })}
@@ -197,7 +201,7 @@ export default function PhonemesPage() {
               <h3 className="text-xl font-black">
                 Drill Complete: {drillScore} / {drillPool.length}
               </h3>
-              <p className="text-xs text-slate-500 font-semibold">
+              <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold">
                 XP and Ear Trainer quest progress updated locally.
               </p>
               <button
@@ -220,7 +224,7 @@ export default function PhonemesPage() {
               <AudioWaveform className="w-5 h-5 text-cyan-500" />
               {activeMod.symbol} — {activeMod.name}
             </h2>
-            <p className="text-xs font-bold text-slate-500 mt-0.5">Difficulty: {activeMod.difficulty}</p>
+            <p className="text-xs font-bold text-slate-500 dark:text-slate-400 mt-0.5">Difficulty: {activeMod.difficulty}</p>
           </div>
           {!hasAiKey && (
             <button
@@ -245,7 +249,7 @@ export default function PhonemesPage() {
         </div>
 
         <div className="space-y-2.5">
-          <h3 className="text-xs font-black uppercase tracking-wider text-slate-500">
+          <h3 className="text-xs font-black uppercase tracking-wider text-slate-500 dark:text-slate-400">
             Minimal Pairs ({activeMod.minimalPairs.length})
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -261,7 +265,7 @@ export default function PhonemesPage() {
                     className="flex-1 flex items-center justify-between px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500"
                   >
                     <span className="font-black text-sm">{pair.a}</span>
-                    <span className="text-xs font-mono text-slate-500">{pair.ipaA}</span>
+                    <span className="text-xs font-mono text-slate-500 dark:text-slate-400">{pair.ipaA}</span>
                   </button>
                   <span className="text-xs font-black text-slate-400">vs</span>
                   <button
@@ -270,10 +274,10 @@ export default function PhonemesPage() {
                     className="flex-1 flex items-center justify-between px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-cyan-500"
                   >
                     <span className="font-black text-sm">{pair.b}</span>
-                    <span className="text-xs font-mono text-slate-500">{pair.ipaB}</span>
+                    <span className="text-xs font-mono text-slate-500 dark:text-slate-400">{pair.ipaB}</span>
                   </button>
                 </div>
-                <div className="text-xs text-slate-500 space-y-0.5">
+                <div className="text-xs text-slate-500 dark:text-slate-400 space-y-0.5">
                   <p>• {pair.exampleA}</p>
                   <p>• {pair.exampleB}</p>
                 </div>

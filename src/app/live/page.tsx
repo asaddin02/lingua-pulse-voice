@@ -347,15 +347,17 @@ export default function LiveCoachPage() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+    <div className="lp-page grid grid-cols-1 lg:grid-cols-12 gap-6" data-testid="live-page">
       <div className="lg:col-span-8 space-y-5">
         {/* Header & Mode Selector */}
         <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h1 className="text-xl font-black flex items-center gap-2">
-                <AudioWaveform className="w-5 h-5 text-brand-blue" />
-                Multimodal AI Live Tutor (True Audio Hearing)
+              <p className="eyebrow flex items-center gap-2">
+                <AudioWaveform className="w-4 h-4" aria-hidden="true" /> Tutor percakapan
+              </p>
+              <h1 className="text-2xl font-extrabold tracking-tight mt-1">
+                Ngobrol bahasa Inggris dengan tutor AI
               </h1>
           {!hasAiKey && (
             <div className="mt-3 p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-xs font-bold text-amber-700 dark:text-amber-300 flex flex-wrap items-center justify-between gap-2">
@@ -368,7 +370,7 @@ export default function LiveCoachPage() {
               </button>
             </div>
           )}
-              <p className="text-xs text-slate-500 dark:text-slate-400">
+              <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
                 AI literally listens to your raw voice to coach intonation, pitch contour, word stress, rhythm & fluency.
               </p>
             </div>
@@ -378,7 +380,7 @@ export default function LiveCoachPage() {
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold border transition ${
                 handsFree
                   ? 'bg-brand-green/15 border-brand-green text-brand-green'
-                  : 'border-slate-200 dark:border-slate-700 text-slate-500'
+                  : 'border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400'
               }`}
             >
               <Radio className="w-3.5 h-3.5" />
@@ -429,7 +431,7 @@ export default function LiveCoachPage() {
           {mode === 'Pronunciation Shadowing Drill' && (
             <div className="p-4 rounded-2xl bg-brand-blue/10 border border-brand-blue/30 flex items-center justify-between gap-3">
               <div>
-                <p className="text-[11px] font-black uppercase text-brand-blue">Target Shadowing Phrase</p>
+                <p className="text-xs font-black uppercase text-brand-blue">Target Shadowing Phrase</p>
                 <p className="text-sm font-bold mt-0.5">{SHADOW_PHRASES[shadowPhraseIdx]}</p>
               </div>
               <div className="flex items-center gap-2 shrink-0">
@@ -479,7 +481,7 @@ export default function LiveCoachPage() {
                   }`}
                 >
                   <div className="flex items-center justify-between gap-3 mb-1">
-                    <span className="text-[10px] font-black uppercase opacity-75">
+                    <span className="text-xs font-black uppercase opacity-75">
                       {msg.role === 'user'
                         ? msg.heardNativeAudio
                           ? 'You • Native Audio Heard'
@@ -522,7 +524,7 @@ export default function LiveCoachPage() {
                         key={s.k}
                         className="p-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-center"
                       >
-                        <p className="text-[10px] text-slate-500 font-bold truncate">{s.k}</p>
+                        <p className="text-xs text-slate-500 dark:text-slate-400 font-bold truncate">{s.k}</p>
                         <p className={`text-sm font-black ${s.v >= 80 ? 'text-brand-green' : s.v >= 65 ? 'text-amber-500' : 'text-brand-red'}`}>
                           {s.v}%
                         </p>
@@ -533,13 +535,13 @@ export default function LiveCoachPage() {
                   {/* Intonation & Stress Human-Tutor Notes */}
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     <div className="p-3 rounded-xl bg-brand-blue/10 border border-brand-blue/20">
-                      <p className="text-[10px] font-black uppercase text-brand-blue">Intonation & Pitch</p>
+                      <p className="text-xs font-black uppercase text-brand-blue">Intonation & Pitch</p>
                       <p className="mt-0.5 text-slate-700 dark:text-slate-200">
                         {msg.feedback.pronunciation_analysis.intonation_note}
                       </p>
                     </div>
                     <div className="p-3 rounded-xl bg-brand-purple/10 border border-brand-purple/20">
-                      <p className="text-[10px] font-black uppercase text-brand-purple">Word Stress & Rhythm</p>
+                      <p className="text-xs font-black uppercase text-brand-purple">Word Stress & Rhythm</p>
                       <p className="mt-0.5 text-slate-700 dark:text-slate-200">
                         {msg.feedback.pronunciation_analysis.stress_rhythm_note}
                       </p>
@@ -584,7 +586,7 @@ export default function LiveCoachPage() {
                           <span className="font-bold text-brand-green">
                             {msg.feedback.grammar_correction.corrected_phrase}
                           </span>
-                          <p className="text-slate-500 mt-0.5">{msg.feedback.grammar_correction.explanation}</p>
+                          <p className="text-slate-500 dark:text-slate-400 mt-0.5">{msg.feedback.grammar_correction.explanation}</p>
                         </>
                       ) : (
                         <span className="text-brand-green font-semibold">
@@ -598,11 +600,11 @@ export default function LiveCoachPage() {
                   <div className="p-3.5 rounded-xl bg-brand-green/10 border border-brand-green/25 space-y-2.5">
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                       <div>
-                        <p className="text-[10px] font-black uppercase text-brand-green">Native Upgrade</p>
+                        <p className="text-xs font-black uppercase text-brand-green">Native Upgrade</p>
                         <p className="font-bold text-slate-900 dark:text-white mt-0.5">
                           &ldquo;{msg.feedback.native_upgrade.natural_phrase}&rdquo;
                         </p>
-                        <p className="text-slate-500 mt-0.5">{msg.feedback.native_upgrade.why_it_sounds_native}</p>
+                        <p className="text-slate-500 dark:text-slate-400 mt-0.5">{msg.feedback.native_upgrade.why_it_sounds_native}</p>
                       </div>
                       <div className="flex items-center gap-2 shrink-0">
                         <button
@@ -638,7 +640,7 @@ export default function LiveCoachPage() {
                         <span className="font-extrabold text-brand-green">
                           Shadow Match: {shadowResults[msg.id].overall_score}% (Intonation {shadowResults[msg.id].intonation_score}%)
                         </span>
-                        <span className="text-slate-500">{shadowResults[msg.id].intonation_feedback}</span>
+                        <span className="text-slate-500 dark:text-slate-400">{shadowResults[msg.id].intonation_feedback}</span>
                       </div>
                     )}
                   </div>
@@ -656,7 +658,7 @@ export default function LiveCoachPage() {
         </div>
 
         {error && (
-          <div className="p-3.5 rounded-2xl bg-red-500/10 border border-red-500/30 text-red-500 text-xs flex items-center justify-between gap-3">
+          <div role="alert" className="feedback retry !flex items-center justify-between gap-3 text-sm font-semibold">
             <span>{error}</span>
             {error.includes('MISSING_API_KEY') && (
               <button
@@ -671,67 +673,75 @@ export default function LiveCoachPage() {
         )}
 
         {/* Waveform Visualizer & Controls */}
-        <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
-          <div className="h-12 flex items-center justify-center gap-1.5">
-            {audioLevels.map((lvl, i) => (
-              <div
-                key={i}
-                className={`w-1.5 rounded-full transition-all duration-75 ${
-                  isListening ? 'bg-brand-blue' : 'bg-slate-300 dark:bg-slate-700'
-                }`}
-                style={{ height: `${Math.max(15, lvl)}%` }}
-              />
-            ))}
-          </div>
-
-          {whisperStatus && (
-            <div className="flex items-center justify-center gap-2 text-xs font-bold text-brand-blue">
-              <Loader2 className="w-3.5 h-3.5 animate-spin" />
-              <span>{whisperStatus}</span>
+        <div className="lesson-card p-5 space-y-4" data-testid="live-controls">
+          <div className="speak-stage !py-6">
+            <div className="h-12 flex items-center justify-center gap-1.5" aria-hidden="true">
+              {audioLevels.map((lvl, i) => (
+                <div
+                  key={i}
+                  className={`w-1.5 rounded-full transition-all duration-75 ${
+                    isListening ? 'bg-brand-coral' : 'bg-slate-300 dark:bg-slate-600'
+                  }`}
+                  style={{ height: `${Math.max(15, lvl)}%` }}
+                />
+              ))}
             </div>
-          )}
-
-          {interimText && !whisperStatus && (
-            <p className="text-center text-sm font-semibold text-brand-blue italic">&ldquo;{interimText}&rdquo;</p>
-          )}
-
-          <div className="flex items-center gap-3">
             <button
               type="button"
               disabled={analyzing}
+              data-testid="live-mic-button"
+              data-state={analyzing ? 'processing' : isListening ? 'recording' : 'ready'}
+              aria-label={isListening ? 'Berhenti merekam dan kirim' : 'Mulai merekam'}
               onClick={isListening ? stopMic : startMic}
-              className={`w-14 h-14 rounded-2xl flex items-center justify-center text-white shrink-0 transition ${
-                isListening
-                  ? 'bg-brand-red border-b-4 border-brand-redDark animate-pulse'
-                  : 'bg-brand-blue border-b-4 border-brand-blueDark hover:brightness-105'
-              }`}
+              className="mic-button"
             >
-              {isListening ? <MicOff className="w-6 h-6" /> : <Mic className="w-6 h-6" />}
+              {analyzing ? (
+                <Loader2 className="w-9 h-9 animate-spin" aria-hidden="true" />
+              ) : isListening ? (
+                <MicOff className="w-9 h-9" aria-hidden="true" />
+              ) : (
+                <Mic className="w-10 h-10" aria-hidden="true" />
+              )}
             </button>
-
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                sendTurn(manualText, null);
-              }}
-              className="flex-1 flex items-center gap-2"
-            >
-              <input
-                type="text"
-                value={manualText}
-                onChange={(e) => setManualText(e.target.value)}
-                placeholder="Speak with mic for true audio grading, or type here..."
-                className="flex-1 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-blue"
-              />
-              <button
-                type="submit"
-                disabled={!manualText.trim() || analyzing}
-                className="p-3.5 rounded-2xl bg-brand-green text-white border-b-4 border-brand-greenDark disabled:opacity-40"
-              >
-                <Send className="w-4 h-4" />
-              </button>
-            </form>
+            <p className="mic-state" role="status" data-testid="live-mic-state">
+              {whisperStatus
+                ? whisperStatus
+                : analyzing
+                  ? 'Tutor sedang mendengarkan rekamanmu…'
+                  : isListening
+                    ? 'Merekam. Tekan lagi untuk mengirim.'
+                    : 'Tekan mikrofon untuk mulai bicara.'}
+            </p>
+            {interimText && !whisperStatus && (
+              <p className="font-display italic text-xl" lang="en">&ldquo;{interimText}&rdquo;</p>
+            )}
           </div>
+
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              sendTurn(manualText, null);
+            }}
+            className="flex items-center gap-2"
+          >
+            <input
+              type="text"
+              aria-label="Ketik pesan untuk tutor"
+              value={manualText}
+              onChange={(e) => setManualText(e.target.value)}
+              placeholder="Speak with mic for true audio grading, or type here..."
+              className="lesson-input flex-1"
+            />
+            <button
+              type="submit"
+              aria-label="Kirim pesan"
+              data-testid="live-send-btn"
+              disabled={!manualText.trim() || analyzing}
+              className="w-[52px] h-[52px] shrink-0 grid place-items-center rounded-full bg-brand-green text-white disabled:opacity-40"
+            >
+              <Send className="w-5 h-5" aria-hidden="true" />
+            </button>
+          </form>
         </div>
       </div>
 
@@ -742,7 +752,7 @@ export default function LiveCoachPage() {
             <Sparkles className="w-4 h-4 text-brand-blue" />
             How Multimodal Audio AI Works
           </h2>
-          <p className="text-xs text-slate-500 leading-relaxed">
+          <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
             When you tap the mic, LinguaPulse records your real <code className="px-1 rounded bg-slate-100 dark:bg-slate-800">audio/webm</code> voice blob and sends it directly to Gemini 2.5 Flash alongside live preview text—so your tutor hears your real pitch rise/fall, stress, and hesitations.
           </p>
         </div>
@@ -753,7 +763,7 @@ export default function LiveCoachPage() {
             Recent Live Sessions
           </h2>
           {pastSessions.length === 0 ? (
-            <p className="text-xs text-slate-500">No recorded sessions yet.</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400">No recorded sessions yet.</p>
           ) : (
             <div className="space-y-2.5">
               {pastSessions.map((s) => (
@@ -763,7 +773,7 @@ export default function LiveCoachPage() {
                 >
                   <div className="min-w-0">
                     <p className="text-xs font-extrabold truncate">{s.scenarioTitle}</p>
-                    <p className="text-[10px] text-slate-400">{new Date(s.createdAt).toLocaleDateString()}</p>
+                    <p className="text-xs text-slate-400">{new Date(s.createdAt).toLocaleDateString()}</p>
                   </div>
                   <span className="px-2 py-0.5 rounded-lg bg-brand-blue/15 text-brand-blue font-black text-xs shrink-0">
                     {s.avgFluencyScore}%

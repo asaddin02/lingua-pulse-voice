@@ -82,22 +82,22 @@ export default function StandardizedTestsPage() {
   }
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-6 space-y-6">
+    <div className="lp-page space-y-6" data-testid="tests-page">
       {/* Hero Banner */}
-      <div className="exam-masthead rounded-2xl bg-[#31463c] p-6 text-white shadow-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="exam-masthead rounded-3xl bg-pulse p-6 sm:p-8 text-[#04342A] flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1.5">
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-white/20 text-xs font-black">
+          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/40 text-xs font-extrabold">
             <Sparkles className="w-3.5 h-3.5" /> 36 BANK LATIHAN
           </div>
           <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
             Persiapan ujian bahasa Inggris
           </h1>
-          <p className="text-sm opacity-90 max-w-2xl">
+          <p className="font-medium max-w-2xl">
             Pilih jenis ujian, kerjakan soal, dan lihat perkiraan levelmu. Penilaian pilihan ganda tersedia tanpa kunci API.
           </p>
         </div>
-        <div className="p-4 rounded-2xl bg-black/20 backdrop-blur-sm border border-white/20 shrink-0 text-center min-w-[190px]">
-          <p className="text-[11px] font-bold uppercase opacity-80">Perkiraan levelmu</p>
+        <div className="p-4 rounded-2xl bg-white/45 shrink-0 text-center min-w-[190px]">
+          <p className="text-xs font-bold uppercase opacity-80">Perkiraan levelmu</p>
           <p className="text-3xl font-black">{stats?.detectedCefr ?? 'A1'}</p>
           <p className="text-xs opacity-90">
             IELTS ~{(stats?.estimatedIeltsBand ?? 4.0).toFixed(1)} • TOEFL ~{stats?.estimatedToeflScore ?? 35}
@@ -113,10 +113,11 @@ export default function StandardizedTestsPage() {
               key={c}
               type="button"
               onClick={() => setCategory(c)}
-              className={`px-3.5 py-2 rounded-xl text-xs font-extrabold border-2 transition ${
+              aria-pressed={category === c}
+              className={`px-3.5 py-2 rounded-full text-sm font-bold border-2 ${
                 category === c
-                  ? 'border-brand-purple bg-brand-purple/15 text-brand-purple'
-                  : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300'
+                  ? 'border-brand-green bg-brand-mint text-brand-ink dark:bg-slate-800 dark:text-emerald-200'
+                  : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-brand-emerald'
               }`}
             >
               {c}
@@ -147,10 +148,10 @@ export default function StandardizedTestsPage() {
             >
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="px-2.5 py-0.5 rounded-lg text-[10px] font-black uppercase bg-brand-purple/15 text-brand-purple">
+                  <span className="px-2.5 py-0.5 rounded-lg text-xs font-black uppercase bg-brand-purple/15 text-brand-purple">
                     {test.code}
                   </span>
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold text-slate-500">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-500 dark:text-slate-400">
                     <Clock className="w-3.5 h-3.5" /> {test.durationMinutes} min
                   </span>
                 </div>
@@ -164,7 +165,7 @@ export default function StandardizedTestsPage() {
                   {test.targetSkills.map((sk) => (
                     <span
                       key={sk}
-                      className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-[10px] font-bold text-slate-600 dark:text-slate-300"
+                      className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300"
                     >
                       {sk}
                     </span>
@@ -173,7 +174,7 @@ export default function StandardizedTestsPage() {
               </div>
 
               <div className="space-y-2.5 pt-2 border-t border-slate-100 dark:border-slate-800">
-                <div className="flex items-center justify-between text-[11px]">
+                <div className="flex items-center justify-between text-xs">
                   <span className="font-bold text-slate-400">{test.scoringScale}</span>
                   {lastAttempt && (
                     <span className="font-black text-brand-green flex items-center gap-1">
@@ -208,7 +209,7 @@ export default function StandardizedTestsPage() {
                 <div key={a.id} className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
                   <p className="text-xs font-extrabold truncate">{t?.title || `Test #${a.testId}`}</p>
                   <p className="text-sm font-black text-brand-purple mt-1">{a.scoreLabel}</p>
-                  <p className="text-[10px] text-slate-400 mt-0.5">
+                  <p className="text-xs text-slate-400 mt-0.5">
                     CEFR {a.detectedCefr} • {new Date(a.createdAt).toLocaleDateString()}
                   </p>
                 </div>

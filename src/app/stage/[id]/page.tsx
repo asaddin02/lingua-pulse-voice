@@ -19,6 +19,8 @@ import {
   Loader2,
   ArrowUp,
   ArrowDown,
+  ArrowRight,
+  Lightbulb,
 } from 'lucide-react';
 import { StageExercise, StageTipsCard, AudioSpeechAnalysis } from '@/lib/types';
 import { gradeExercise, GradeResult } from '@/lib/grading';
@@ -51,6 +53,19 @@ interface StageDetail {
   exercises: StageExercise[] | null;
   contentStatus?: 'authored' | 'draft';
 }
+
+const TYPE_LABEL: Record<string, string> = {
+  word_bank: 'Susun kalimat',
+  fill_blank: 'Lengkapi kalimat',
+  match_pairs: 'Pasangkan',
+  error_spotter: 'Temukan kesalahan',
+  listen_type: 'Dengar & ketik',
+  speak_phrase: 'Ucapkan',
+  translation_mcq: 'Terjemahan',
+  reorder_dialogue: 'Urutkan dialog',
+  minimal_pair_listening: 'Bedakan bunyi',
+  dialogue_choice: 'Pilih respons',
+};
 
 export default function StagePage() {
   const params = useParams();
@@ -451,6 +466,16 @@ export default function StagePage() {
     setDialogueOrder(copy);
   };
 
+  useEffect(() => {
+    const right = resultsLog.filter((r) => r.correct).length;
+    if (phase !== 'completed' || !resultsLog.length || right / resultsLog.length < 0.8) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    import('canvas-confetti').then(({ default: confetti }) =>
+      confetti({ particleCount: 70, disableForReducedMotion: true, spread: 70, origin: { y: 0.35 }, colors: ['#13B889', '#39C6CB', '#FFD166', '#FF8378'] }),
+    ).catch(() => undefined);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
+
   if (loading) {
     return (
       <div className="max-w-3xl mx-auto p-6 flex items-center justify-center min-h-[50vh]">
@@ -470,6 +495,9 @@ export default function StagePage() {
     );
   }
 
+  const micState = whisperTranscribing ? 'processing' : listening ? 'recording' : 'ready';
+  const missed = resultsLog.filter((r) => !r.correct);
+  const correctCount = resultsLog.length - missed.length;
   const progressPct = exercises.length > 0 ? Math.round(((idx + (gradeResult ? 1 : 0)) / exercises.length) * 100) : 0;
 
   return (
@@ -489,7 +517,7 @@ export default function StagePage() {
               <span className="px-2 py-0.5 rounded-md bg-brand-green/15 text-brand-green text-xs font-black">
                 {stage.cefrPlus}
               </span>
-              <span className="text-xs font-bold text-slate-500">
+              <span className="text-xs font-bold text-slate-500 dark:text-slate-400">
                 Stage {stage.stageNumber} / 500 • Unit {stage.unitNumber}
               </span>
               {isLegendaryMode && (
@@ -530,108 +558,139 @@ export default function StagePage() {
 
       {/* Phase 1: Static Tips Card */}
       {phase === 'tips' && stage.tips && (
-        <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-5 shadow-sm">
+        <div className="lesson-card p-5 sm:p-8 space-y-7">
           <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2 text-brand-blue font-black text-sm uppercase tracking-wider">
-              <BookOpen className="w-4 h-4" /> Bekal sebelum latihan
+            <div className="eyebrow flex items-center gap-2">
+              <BookOpen className="w-4 h-4" aria-hidden="true" /> Bekal sebelum latihan
             </div>
             <button
               type="button"
+              aria-pressed={showIndonesian}
+              data-testid="toggle-indonesian-btn"
               onClick={() => setShowIndonesian((v) => !v)}
-              className="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-xs font-bold"
+              className="quiet-button"
             >
               Arti Indonesia · {showIndonesian ? 'ON' : 'OFF'}
             </button>
           </div>
 
-          <div className="space-y-2">
-            <h2 className="text-lg font-black">{stage.tips.grammarTitle}</h2>
-            <p className="text-sm text-slate-600 dark:text-slate-300">{stage.tips.grammarSummary}</p>
+          <section className="grammar-sheet" aria-labelledby="grammar-title">
+            <h2 id="grammar-title">{stage.tips.grammarTitle}</h2>
+            <p>{stage.tips.grammarSummary}</p>
             {stage.tips.grammarFormula && (
-              <div className="px-3.5 py-2 rounded-xl bg-brand-blue/10 text-brand-blue text-xs font-mono font-bold">
-                Pola · {stage.tips.grammarFormula}
+              <div className="formula">
+                <span>Pola</span>
+                <code>{stage.tips.grammarFormula}</code>
               </div>
             )}
-            {showIndonesian && stage.tips.indonesianNote && (
-              <p className="text-xs text-emerald-700 dark:text-emerald-300 bg-emerald-500/10 px-3.5 py-2 rounded-xl font-semibold">
-                {stage.tips.indonesianNote}
-              </p>
+            {stage.tips.grammarExamples?.length > 0 && (
+              <ul className="grid gap-2" data-testid="grammar-examples">
+                {stage.tips.grammarExamples.map((example) => (
+                  <li key={example} className="flex items-center gap-3">
+                    <button
+                      type="button"
+                      onClick={() => handlePlayAudio(example)}
+                      aria-label={`Dengarkan: ${example}`}
+                      className="w-9 h-9 shrink-0 grid place-items-center rounded-full bg-brand-mint text-brand-green dark:bg-slate-800 dark:text-emerald-300 hover:scale-105"
+                    >
+                      <Volume2 className="w-4 h-4" aria-hidden="true" />
+                    </button>
+                    <span lang="en" className="font-display italic text-xl leading-snug">{example}</span>
+                  </li>
+                ))}
+              </ul>
             )}
-          </div>
+            {showIndonesian && stage.tips.indonesianNote && (
+              <div className="id-note">
+                <Lightbulb className="w-4 h-4" aria-hidden="true" />
+                <span>{stage.tips.indonesianNote}</span>
+              </div>
+            )}
+          </section>
 
-          <div className="flex justify-end pt-2">
-            <button
-              type="button"
-              data-testid="start-lesson-btn"
-              onClick={() => setPhase('playing')}
-              className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-0.5 transition"
-            >
-              Mulai {exercises.length} soal
-            </button>
-          </div>
-          <details className="lesson-vocab">
-            <summary>Lihat kosakata ({stage.tips.vocab.length} kata)</summary>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <details className="lesson-vocab" open>
+            <summary>Kosakata pelajaran ini ({stage.tips.vocab.length} kata)</summary>
+            <div className="vocab-grid">
               {stage.tips.vocab.map((v) => (
-                <div
-                  key={v.word}
-                  className="p-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950/60"
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="font-black text-sm">{v.word}</span>
-                    {showIndonesian && (
-                      <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">
-                        ID: {v.glossId}
+                <div key={v.word} className="vocab-card">
+                  <div>
+                    <b lang="en">{v.word}</b>
+                    {(v.ipa || v.pos) && (
+                      <span className="ml-2 text-sm text-slate-500 dark:text-slate-400">
+                        {v.ipa} {v.pos && <i>{v.pos}</i>}
                       </span>
                     )}
                   </div>
-                  <p className="text-xs text-slate-500 mt-1">{v.example}</p>
+                  <button type="button" onClick={() => handlePlayAudio(v.word)} aria-label={`Dengarkan ${v.word}`}>
+                    <Volume2 className="w-4 h-4" aria-hidden="true" />
+                  </button>
+                  {showIndonesian && <span className="gloss">{v.glossId}</span>}
+                  <p className="ex" lang="en">{v.example}</p>
                 </div>
               ))}
             </div>
           </details>
 
-
+          <div className="flex justify-end">
+            <button
+              type="button"
+              data-testid="start-lesson-btn"
+              onClick={() => setPhase('playing')}
+              className="button button-primary w-full sm:w-auto"
+            >
+              Mulai {exercises.length} soal
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </button>
+          </div>
         </div>
       )}
 
       {/* Phase 2: Interactive Exercise Loop */}
       {phase === 'playing' && currentEx && (
-        <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 space-y-5 shadow-sm">
-          <div className="space-y-2">
-            <div className="flex items-center justify-between text-xs font-bold text-slate-500">
+        <div key={idx} className="lesson-card p-5 sm:p-7 space-y-5">
+          <div className="space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-sm font-bold text-slate-500 dark:text-slate-400">
               <span>
-                Exercise {idx + 1} of {exercises.length} •{' '}
-                <span className="uppercase">{currentEx.type.replace(/_/g, ' ')}</span>
+                Soal {idx + 1} dari {exercises.length} ·{' '}
+                <span className="text-brand-green dark:text-emerald-300">
+                  {TYPE_LABEL[currentEx.type] || currentEx.type.replace(/_/g, ' ')}
+                </span>
               </span>
               {currentEx.isReview && (
-                <span className="px-2 py-0.5 rounded-md bg-brand-purple/15 text-brand-purple font-black">
+                <span className="px-2 py-0.5 rounded-md bg-brand-purple/15 text-brand-purple dark:text-violet-300 font-extrabold text-xs">
                   Spaced Review (Stage {currentEx.reviewFromStage})
                 </span>
               )}
             </div>
-            <div className="h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
-              <div
-                className="h-full bg-brand-green transition-all duration-300"
-                style={{ width: `${progressPct}%` }}
-              />
+            <div
+              className="lesson-progress"
+              role="progressbar"
+              aria-label="Kemajuan pelajaran"
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-valuenow={progressPct}
+            >
+              <i style={{ width: `${progressPct}%` }} />
             </div>
           </div>
 
-          <p className="text-base font-extrabold" data-testid="exercise-prompt">
+          <p className="lesson-prompt" data-testid="exercise-prompt">
             {currentEx.prompt}
           </p>
 
           {!isLegendaryMode && currentEx.hint && (
-            <p className="text-xs text-slate-500 font-semibold">Hint: {currentEx.hint}</p>
+            <p className="flex gap-2 text-sm text-slate-600 dark:text-slate-300 font-medium">
+              <Lightbulb className="w-4 h-4 mt-0.5 shrink-0 text-amber-600 dark:text-amber-300" aria-hidden="true" />
+              <span>Hint: {currentEx.hint}</span>
+            </p>
           )}
 
           {/* 1. WORD BANK */}
           {currentEx.type === 'word_bank' && (
             <div className="space-y-4">
-              <div className="min-h-[56px] p-3 rounded-2xl border-2 border-dashed border-slate-300 dark:border-slate-700 flex flex-wrap gap-2">
+              <div className="min-h-[68px] p-3 rounded-2xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950/50 flex flex-wrap gap-2" aria-label="Kalimatmu">
                 {selectedTiles.length === 0 && (
-                  <span className="text-xs text-slate-400 font-semibold self-center">
+                  <span className="text-sm text-slate-500 dark:text-slate-400 font-medium self-center">
                     Tap word tiles below in order...
                   </span>
                 )}
@@ -641,7 +700,7 @@ export default function StagePage() {
                     type="button"
                     disabled={Boolean(gradeResult)}
                     onClick={() => setSelectedTiles((prev) => prev.filter((_, j) => j !== i))}
-                    className="px-3 py-1.5 rounded-xl bg-brand-blue text-white text-sm font-bold"
+                    className="tile placed"
                   >
                     {tile}
                   </button>
@@ -658,7 +717,7 @@ export default function StagePage() {
                       type="button"
                       disabled={disabled}
                       onClick={() => setSelectedTiles((prev) => [...prev, tile])}
-                      className="px-3.5 py-2 rounded-xl border-2 border-slate-200 dark:border-slate-700 text-sm font-bold hover:border-brand-blue disabled:opacity-40"
+                      className="tile"
                     >
                       {tile}
                     </button>
@@ -683,7 +742,7 @@ export default function StagePage() {
               {currentEx.type === 'dialogue_choice' && (currentEx.scenarioContext || currentEx.npcLine) && (
                 <div className="p-4 rounded-2xl bg-brand-purple/10 border border-brand-purple/25 space-y-1.5">
                   {currentEx.scenarioContext && (
-                    <p className="text-[11px] font-black uppercase tracking-wider text-brand-purple">
+                    <p className="text-xs font-black uppercase tracking-wider text-brand-purple">
                       Scenario: {currentEx.scenarioContext}
                     </p>
                   )}
@@ -705,28 +764,39 @@ export default function StagePage() {
               {currentEx.type === 'minimal_pair_listening' && (
                 <button
                   type="button"
+                  data-testid="play-target-word-btn"
                   onClick={() => handlePlayAudio(currentEx.targetSentence)}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-brand-blue text-white font-bold text-sm"
+                  className="listen-button"
                 >
-                  <Volume2 className="w-4 h-4" /> Play Target Word
+                  <span><Volume2 className="w-5 h-5" aria-hidden="true" /></span> Play Target Word
                 </button>
               )}
-              <div className="space-y-2">
-                {(currentEx.options || []).map((opt) => (
-                  <button
-                    key={opt}
-                    type="button"
-                    disabled={Boolean(gradeResult)}
-                    onClick={() => setSelectedOption(opt)}
-                    className={`w-full text-left px-4 py-3 rounded-2xl border-2 text-sm font-bold transition ${
-                      selectedOption === opt
-                        ? 'border-brand-blue bg-brand-blue/10 text-brand-blue'
-                        : 'border-slate-200 dark:border-slate-700 hover:border-slate-400'
-                    }`}
-                  >
-                    {opt}
-                  </button>
-                ))}
+              <div className="space-y-2.5">
+                {(currentEx.options || []).map((opt, optIndex) => {
+                  const picked = selectedOption === opt;
+                  const state = gradeResult
+                    ? opt === currentEx.correctOption || (picked && gradeResult.correct)
+                      ? 'right'
+                      : picked
+                        ? 'wrong'
+                        : ''
+                    : picked
+                      ? 'picked'
+                      : '';
+                  return (
+                    <button
+                      key={opt}
+                      type="button"
+                      aria-pressed={picked}
+                      disabled={Boolean(gradeResult)}
+                      onClick={() => setSelectedOption(opt)}
+                      className={`choice ${state}`}
+                    >
+                      <span className="key" aria-hidden="true">{String.fromCharCode(65 + optIndex)}</span>
+                      {opt}
+                    </button>
+                  );
+                })}
               </div>
             </div>
           )}
@@ -744,9 +814,9 @@ export default function StagePage() {
                         type="button"
                         disabled={Boolean(gradeResult) || isMatched}
                         onClick={() => setSelectedLeft(p.left)}
-                        className={`w-full px-3 py-2.5 rounded-xl border-2 text-xs font-bold text-left ${
+                        className={`w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 text-sm font-bold text-left ${
                           isMatched
-                            ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-600'
+                            ? 'border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
                             : selectedLeft === p.left
                               ? 'border-brand-blue bg-brand-blue/10 text-brand-blue'
                               : 'border-slate-200 dark:border-slate-700'
@@ -772,9 +842,9 @@ export default function StagePage() {
                             setMatchedPairs((prev) => [...prev, { left: selectedLeft, right: p.right }]);
                             setSelectedLeft(null);
                           }}
-                          className={`w-full px-3 py-2.5 rounded-xl border-2 text-xs font-bold text-left ${
+                          className={`w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-2 text-sm font-bold text-left ${
                             isMatched
-                              ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-600'
+                              ? 'border-emerald-500/50 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
                               : 'border-slate-200 dark:border-slate-700 hover:border-brand-blue'
                           }`}
                         >
@@ -788,7 +858,7 @@ export default function StagePage() {
                 <button
                   type="button"
                   onClick={() => setMatchedPairs([])}
-                  className="text-xs font-bold text-slate-500 hover:text-slate-700 inline-flex items-center gap-1"
+                  className="text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-slate-700 inline-flex items-center gap-1"
                 >
                   <RotateCcw className="w-3 h-3" /> Reset pairs
                 </button>
@@ -835,130 +905,134 @@ export default function StagePage() {
 
           {/* 5. LISTEN & TYPE */}
           {currentEx.type === 'listen_type' && (
-            <div className="space-y-3">
+            <div className="space-y-4">
               <button
                 type="button"
+                data-testid="listen-sentence-btn"
                 onClick={() => handlePlayAudio(currentEx.targetSentence)}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-brand-blue text-white font-bold text-sm"
+                className="listen-button"
               >
-                <Volume2 className="w-4 h-4" /> Listen to Sentence
+                <span><Volume2 className="w-5 h-5" aria-hidden="true" /></span> Listen to Sentence
               </button>
               <input
                 type="text"
+                aria-label="Ketik kalimat yang kamu dengar"
                 disabled={Boolean(gradeResult)}
                 value={typedText}
                 onChange={(e) => setTypedText(e.target.value)}
                 placeholder="Type what you hear..."
-                className="w-full rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-4 py-3 text-sm font-semibold"
+                className="lesson-input"
               />
             </div>
           )}
 
           {currentEx.type === 'speak_phrase' && !gradeResult && /^s\d+-/.test(currentEx.id) && (
-            <details key={currentEx.id} className="rounded-2xl border p-3">
+            <details key={currentEx.id} className="rounded-2xl border border-slate-200 dark:border-slate-700 p-3">
               <summary className="cursor-pointer font-bold">Latihan dengan terjemahan, suara contoh, dan koreksi</summary>
               <iframe ref={practiceFrame} title="Latihan bicara" loading="lazy" allow="microphone"
                 src={(process.env.NEXT_PUBLIC_APP_BASE_PATH || '')+'/practice/index.html?embed=1#'+encodeURIComponent(currentEx.id)}
-                className="w-full h-[560px] border-0 mt-3" />
+                className="w-full h-[640px] border-0 mt-3 rounded-xl" />
             </details>
           )}
           {/* 6. SPEAK PHRASE (Free Local Match Check + Optional AI Coach) */}
           {currentEx.type === 'speak_phrase' && (
-            <div className="space-y-3">
-              <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2">
-                <p className="text-base font-black">&ldquo;{currentEx.targetSentence}&rdquo;</p>
+            <div className="space-y-4">
+              <div className="speak-stage" data-testid="speak-stage">
+                <p className="speak-target" lang="en">&ldquo;{currentEx.targetSentence}&rdquo;</p>
                 {currentEx.indonesianGloss && showIndonesian && !isLegendaryMode && (
-                  <details><summary className="cursor-pointer text-xs font-bold">Lihat arti bahasa Indonesia</summary>
-                    <p className="pt-1 text-sm">{currentEx.indonesianGloss}</p>
+                  <details className="text-sm"><summary className="cursor-pointer font-bold text-brand-green dark:text-emerald-300">Lihat arti bahasa Indonesia</summary>
+                    <p className="pt-1">{currentEx.indonesianGloss}</p>
                   </details>
                 )}
                 {currentEx.phoneticTip && !isLegendaryMode && (
-                  <p className="text-xs text-slate-500 font-semibold">{currentEx.phoneticTip}</p>
+                  <p className="text-sm text-slate-600 dark:text-slate-300 font-medium max-w-md">{currentEx.phoneticTip}</p>
                 )}
-                <div className="flex flex-wrap gap-2 pt-1">
+                <button
+                  type="button"
+                  data-testid="mic-button"
+                  data-state={micState}
+                  disabled={Boolean(gradeResult) || whisperTranscribing}
+                  onClick={startLocalSpeechCheck}
+                  className="mic-button mt-2"
+                  aria-label={
+                    whisperTranscribing
+                      ? 'Transcribing...'
+                      : listening
+                        ? settings.sttEngine !== 'web_speech' ? 'Stop & Transcribe' : 'Listening...'
+                        : settings.sttEngine !== 'web_speech' ? 'Rekam dengan Whisper' : 'Speak (Free Local Match Check)'
+                  }
+                >
+                  {whisperTranscribing ? (
+                    <Loader2 className="w-9 h-9 animate-spin" aria-hidden="true" />
+                  ) : listening ? (
+                    <Square className="w-8 h-8" fill="currentColor" aria-hidden="true" />
+                  ) : (
+                    <Mic className="w-10 h-10" aria-hidden="true" />
+                  )}
+                </button>
+                {micState === 'recording' && (
+                  <div className="wave-bars live" aria-hidden="true">
+                    {[40, 75, 55, 95, 60, 85, 45, 70, 50].map((h, i) => (
+                      <span key={i} style={{ '--h': `${h}%`, '--d': `${i * 0.08}s` } as React.CSSProperties} />
+                    ))}
+                  </div>
+                )}
+                <p className="mic-state" role="status" data-testid="mic-state">
+                  {whisperTranscribing
+                    ? whisperStatus || 'Mengubah ucapan menjadi teks…'
+                    : listening
+                      ? settings.sttEngine !== 'web_speech'
+                        ? 'Merekam. Tekan lagi setelah selesai bicara.'
+                        : 'Mendengarkan… ucapkan kalimatnya.'
+                      : transcript
+                        ? 'Transkrip siap. Periksa atau rekam ulang.'
+                        : 'Tekan mikrofon, lalu ucapkan kalimatnya.'}
+                </p>
+                <div className="flex flex-wrap justify-center gap-2">
                   <button
                     type="button"
+                    data-testid="hear-model-btn"
                     onClick={() => handlePlayAudio(currentEx.targetSentence)}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-bold"
+                    className="quiet-button"
                   >
-                    <Volume2 className="w-3.5 h-3.5" /> Hear Model
-                  </button>
-                  <button
-                    type="button"
-                    disabled={Boolean(gradeResult) || whisperTranscribing}
-                    onClick={startLocalSpeechCheck}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-white text-xs font-black disabled:opacity-50 ${
-                      listening && settings.sttEngine !== 'web_speech'
-                        ? 'bg-rose-500 animate-pulse'
-                        : 'bg-brand-green'
-                    }`}
-                  >
-                    {whisperTranscribing ? (
-                      <>
-                        <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                        Transcribing...
-                      </>
-                    ) : listening ? (
-                      <>
-                        <Square className="w-3.5 h-3.5" />
-                        {settings.sttEngine !== 'web_speech' ? 'Stop & Transcribe' : 'Listening...'}
-                      </>
-                    ) : (
-                      <>
-                        <Mic className="w-3.5 h-3.5" />
-                        {settings.sttEngine !== 'web_speech'
-                          ? 'Rekam dengan Whisper'
-                          : 'Speak (Free Local Match Check)'}
-                      </>
-                    )}
+                    <Volume2 className="w-4 h-4" aria-hidden="true" /> Hear Model
                   </button>
                   <button
                     type="button"
                     disabled={aiCoachLoading}
+                    data-testid="ai-coach-btn"
                     onClick={handleAiCoachFeedback}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-300 text-xs font-bold"
+                    className="quiet-button"
                   >
-                    <Sparkles className="w-3.5 h-3.5" />
+                    <Sparkles className="w-4 h-4 text-amber-600 dark:text-amber-300" aria-hidden="true" />
                     {aiCoachLoading ? 'Analyzing...' : 'Get AI coach feedback'}
                     {!hasAiKey && (
-                      <span className="ml-1 px-1.5 py-0.5 rounded bg-amber-500/20 text-[10px] font-black">
-                        Needs API key
-                      </span>
+                      <span className="text-xs font-bold text-slate-500 dark:text-slate-400">· Needs API key</span>
                     )}
                   </button>
                 </div>
               </div>
 
-              {whisperStatus && (
-                <div className="flex items-center gap-2 p-2.5 rounded-xl bg-brand-blue/10 text-brand-blue text-xs font-bold">
-                  <Loader2 className="w-3.5 h-3.5 animate-spin shrink-0" />
-                  <span>{whisperStatus}</span>
-                </div>
-              )}
-
               <div>
-                <label className="text-xs font-bold text-slate-500 block mb-1">
+                <label htmlFor="speak-transcript" className="text-sm font-bold text-slate-600 dark:text-slate-300 block mb-1.5">
                   Local Transcript (Match Check — not an acoustic pronunciation score):
                 </label>
                 <input
+                  id="speak-transcript"
                   type="text"
                   disabled={Boolean(gradeResult)}
                   value={transcript}
                   onChange={(e) => setTranscript(e.target.value)}
                   placeholder="Spoken transcript appears here (or type to test Match Check)..."
-                  className="w-full rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-4 py-2.5 text-sm font-semibold"
+                  className="lesson-input"
                 />
               </div>
 
               {aiCoachError && (
-                <div className="p-3 rounded-xl bg-amber-500/10 text-amber-700 dark:text-amber-300 text-xs font-bold flex items-center justify-between gap-2">
-                  <span>{aiCoachError}</span>
+                <div role="alert" className="feedback retry sm:flex sm:items-center sm:justify-between" data-testid="speech-error">
+                  <p className="font-semibold">{aiCoachError}</p>
                   {!hasAiKey && (
-                    <button
-                      type="button"
-                      onClick={openSettings}
-                      className="px-2.5 py-1 rounded-lg bg-amber-500 text-white text-[11px] font-black shrink-0"
-                    >
+                    <button type="button" onClick={openSettings} className="quiet-button shrink-0">
                       Add Key
                     </button>
                   )}
@@ -966,8 +1040,8 @@ export default function StagePage() {
               )}
 
               {aiCoachResult && (
-                <div className="p-3.5 rounded-2xl bg-brand-purple/10 border border-brand-purple/20 text-xs space-y-1">
-                  <p className="font-black text-brand-purple">
+                <div className="p-4 rounded-2xl bg-brand-purple/10 border border-brand-purple/25 text-sm space-y-1.5" data-testid="ai-coach-result">
+                  <p className="font-extrabold text-brand-purple dark:text-violet-300">
                     AI Coach Acoustic Feedback — Pronunciation {aiCoachResult.pronunciation_score}/100 • Intonation{' '}
                     {aiCoachResult.intonation_score}/100
                   </p>
@@ -982,32 +1056,38 @@ export default function StagePage() {
           {gradeResult && (
             <div
               data-testid="grade-feedback"
-              className={`p-4 rounded-2xl border space-y-2 ${
-                gradeResult.correct
-                  ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
-                  : 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300'
-              }`}
+              role="status"
+              className={`feedback ${gradeResult.correct ? '' : 'retry'}`}
             >
-              <div className="flex items-center gap-2 font-black text-sm">
+              <div className="feedback-title">
                 {gradeResult.correct ? (
-                  <CheckCircle2 className="w-5 h-5" />
+                  <CheckCircle2 className="w-5 h-5" aria-hidden="true" />
                 ) : (
-                  <XCircle className="w-5 h-5" />
+                  <Lightbulb className="w-5 h-5" aria-hidden="true" />
                 )}
-                <span>{gradeResult.label}</span>
+                <span>{gradeResult.correct ? 'Tepat' : 'Belum tepat, ini bedanya'}</span>
+                <span className="ml-auto text-xs font-bold opacity-80">{gradeResult.label}</span>
               </div>
-              <p className="text-xs font-semibold">{gradeResult.feedback}</p>
+              {!gradeResult.correct && (
+                <dl>
+                  <dt>Jawabanmu</dt>
+                  <dd lang="en">{gradeResult.userDisplay}</dd>
+                  <dt>Yang tepat</dt>
+                  <dd lang="en">{gradeResult.expectedDisplay}</dd>
+                </dl>
+              )}
+              {gradeResult.correct && <p className="font-semibold">{gradeResult.feedback}</p>}
               {gradeResult.wordDiff && gradeResult.wordDiff.length > 0 && (
-                <div className="flex flex-wrap gap-1.5 pt-1">
+                <div className="flex flex-wrap gap-1.5" aria-label="Kecocokan kata dengan transkrip">
                   {gradeResult.wordDiff.map((w, i) => (
                     <span
                       key={`${w.targetWord}-${i}`}
-                      className={`px-2 py-0.5 rounded-md text-xs font-bold ${
+                      className={`px-2 py-0.5 rounded-md text-sm font-bold ${
                         w.status === 'correct'
-                          ? 'bg-emerald-500/20 text-emerald-700 dark:text-emerald-300'
+                          ? 'bg-emerald-500/20 text-emerald-800 dark:text-emerald-200'
                           : w.status === 'close'
-                            ? 'bg-amber-500/20 text-amber-700 dark:text-amber-300'
-                            : 'bg-rose-500/20 text-rose-700 dark:text-rose-300'
+                            ? 'bg-amber-500/25 text-amber-800 dark:text-amber-200'
+                            : 'bg-rose-500/20 text-rose-800 dark:text-rose-200'
                       }`}
                     >
                       {w.targetWord}
@@ -1015,7 +1095,12 @@ export default function StagePage() {
                   ))}
                 </div>
               )}
-              <p className="text-xs opacity-85">{currentEx.explanation}</p>
+              {currentEx.explanation && (
+                <p>
+                  <b>Kenapa: </b>
+                  {currentEx.explanation}
+                </p>
+              )}
             </div>
           )}
 
@@ -1026,17 +1111,17 @@ export default function StagePage() {
                 type="button"
                 data-testid="check-answer-btn"
                 onClick={handleCheckAnswer}
-                className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm border-b-4 border-brand-greenDark active:border-b-0 active:translate-y-0.5 transition"
+                className="button button-primary w-full sm:w-auto"
               >
                 Periksa jawaban
               </button>
             ) : !settings.unlimitedHearts && (stats?.hearts ?? 5) <= 0 ? (
                 <div
                   data-testid="out-of-hearts-banner"
-                  className="flex flex-wrap items-center justify-between gap-3 w-full p-3.5 rounded-2xl bg-rose-500/15 border border-rose-500/30 text-rose-600 dark:text-rose-300 text-xs font-black"
+                  className="feedback retry w-full sm:flex sm:items-center sm:justify-between"
                 >
-                  <span>Out of hearts (0/5)! Practice in Mistake Vault or refill in Shop to continue.</span>
-                  <Link href="/quests" className="px-3 py-1.5 rounded-xl bg-rose-500 text-white">
+                  <span className="font-bold text-sm">Out of hearts (0/5)! Practice in Mistake Vault or refill in Shop to continue.</span>
+                  <Link href="/quests" className="button button-primary shrink-0">
                     Refill Hearts
                   </Link>
                 </div>
@@ -1045,9 +1130,10 @@ export default function StagePage() {
                   type="button"
                   data-testid="next-exercise-btn"
                   onClick={handleNext}
-                  className="px-6 py-3 rounded-2xl bg-brand-blue text-white font-black text-sm"
+                  className="button button-primary w-full sm:w-auto"
                 >
                   {idx + 1 < exercises.length ? 'Lanjut' : 'Selesaikan pelajaran'}
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </button>
               )}
           </div>
@@ -1056,71 +1142,105 @@ export default function StagePage() {
 
       {/* Phase 3: Stage Completed */}
       {phase === 'completed' && (
-        <div
-          data-testid="stage-complete-card"
-          className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 text-center space-y-5 shadow-sm"
-        >
-          <div className="w-16 h-16 mx-auto rounded-3xl bg-brand-green/15 text-brand-green flex items-center justify-center">
-            <CheckCircle2 className="w-10 h-10" />
-          </div>
-          <div>
-            <h2 className="text-2xl font-black">Stage {stage.stageNumber} Complete!</h2>
-            <p className="text-sm text-slate-500 font-semibold mt-1">
+        <div data-testid="stage-complete-card" className="lesson-card overflow-hidden">
+          <div className="finish-hero">
+            <div className="w-16 h-16 mx-auto mb-3 rounded-full bg-white/40 flex items-center justify-center">
+              <CheckCircle2 className="w-9 h-9" aria-hidden="true" />
+            </div>
+            <h2>Stage {stage.stageNumber} Complete!</h2>
+            <p className="font-semibold mt-1" lang="en">
               {stage.title} ({stage.cefrPlus})
             </p>
           </div>
 
-          {completionSummary && (
-            <div className="grid grid-cols-3 gap-3 max-w-md mx-auto">
-              <div className="p-3 rounded-2xl bg-amber-500/10">
-                <p className="text-xl font-black text-amber-500">+{completionSummary.earnedXp}</p>
-                <p className="text-[11px] font-bold text-slate-500">XP</p>
-              </div>
-              <div className="p-3 rounded-2xl bg-sky-500/10">
-                <p className="text-xl font-black text-brand-blue">+{completionSummary.earnedGems}</p>
-                <p className="text-[11px] font-bold text-slate-500">Gems</p>
-              </div>
-              <div className="p-3 rounded-2xl bg-emerald-500/10">
-                <p className="text-xl font-black text-brand-green">{completionSummary.crowns}/5</p>
-                <p className="text-[11px] font-bold text-slate-500">Crowns</p>
-              </div>
+          <div className="finish-stats">
+            <div>
+              <b data-testid="finish-accuracy">
+                {correctCount}/{resultsLog.length}
+              </b>
+              <span>jawaban tepat</span>
             </div>
-          )}
-
-          {extraMessage && (
-            <div className="p-3 rounded-2xl bg-amber-500/10 text-amber-700 dark:text-amber-300 text-xs font-bold max-w-lg mx-auto">
-              {extraMessage}
+            <div>
+              <b>{completionSummary ? `+${completionSummary.earnedXp}` : '–'}</b>
+              <span>XP</span>
             </div>
-          )}
+            <div>
+              <b>{completionSummary ? `+${completionSummary.earnedGems}` : '–'}</b>
+              <span>Permata</span>
+            </div>
+            <div>
+              <b>{completionSummary ? `${completionSummary.crowns}/5` : '–'}</b>
+              <span>Mahkota</span>
+            </div>
+          </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-            <button
-              type="button"
-              onClick={() => router.push(`/stage/${Math.min(500, stageId + 1)}`)}
-              className="px-6 py-3 rounded-2xl bg-brand-green text-white font-black text-sm"
-            >
-              Next Stage ({Math.min(500, stageId + 1)})
-            </button>
-            <button
-              type="button"
-              disabled={extraLoading}
-              onClick={handleAiExtraPractice}
-              className="inline-flex items-center gap-1.5 px-4 py-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-300 font-bold text-xs"
-            >
-              <Sparkles className="w-4 h-4" />
-              {extraLoading ? 'Generating...' : 'AI Extra Practice'}
-              {!hasAiKey && (
-                <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-amber-500/20 text-[10px] font-black">
-                  <Key className="w-2.5 h-2.5" /> Needs API key
-                </span>
-              )}
-            </button>
-            <Link
-              href="/"
-              className="px-4 py-3 rounded-2xl border border-slate-200 dark:border-slate-700 font-bold text-xs"
-            >
-              Back to Path
-            </Link>
+          <div className="p-5 sm:p-7 space-y-5">
+            {missed.length > 0 ? (
+              <section aria-labelledby="missed-title" className="space-y-3" data-testid="missed-recap">
+                <h3 id="missed-title" className="font-extrabold">
+                  {missed.length} hal untuk dikuatkan lagi
+                </h3>
+                <p className="text-sm text-slate-500 dark:text-slate-400">
+                  Jawaban ini tersimpan di Ulangi &amp; ingat, jadi kamu bisa melatihnya lagi nanti.
+                </p>
+                {missed.map((m) => (
+                  <div key={m.id} className="feedback retry">
+                    <p className="font-bold">{m.prompt}</p>
+                    <dl>
+                      <dt>Jawabanmu</dt>
+                      <dd lang="en">{m.userAnswer}</dd>
+                      <dt>Yang tepat</dt>
+                      <dd lang="en">{m.expectedAnswer}</dd>
+                    </dl>
+                    {m.explanation && <p>{m.explanation}</p>}
+                  </div>
+                ))}
+                <Link href="/review" className="text-link" data-testid="go-review-link">
+                  <RotateCcw className="w-4 h-4" aria-hidden="true" /> Latih di Ulangi &amp; ingat
+                </Link>
+              </section>
+            ) : (
+              resultsLog.length > 0 && (
+                <p className="text-center font-semibold text-brand-green dark:text-emerald-300">
+                  Semua jawaban tepat. Kerja yang rapi.
+                </p>
+              )
+            )}
+
+            {extraMessage && (
+              <div role="status" className="p-3 rounded-2xl bg-amber-500/10 text-amber-700 dark:text-amber-300 text-sm font-semibold">
+                {extraMessage}
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                data-testid="next-stage-btn"
+                onClick={() => router.push(`/stage/${Math.min(500, stageId + 1)}`)}
+                className="button button-primary"
+              >
+                Next Stage ({Math.min(500, stageId + 1)})
+              </button>
+              <Link href="/" className="button button-ghost" data-testid="back-to-path-link">
+                Back to Path
+              </Link>
+              <button
+                type="button"
+                disabled={extraLoading}
+                data-testid="ai-extra-practice-btn"
+                onClick={handleAiExtraPractice}
+                className="text-link"
+              >
+                <Sparkles className="w-4 h-4" aria-hidden="true" />
+                {extraLoading ? 'Generating...' : 'AI Extra Practice'}
+                {!hasAiKey && (
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-500 dark:text-slate-400">
+                    <Key className="w-3 h-3" aria-hidden="true" /> Needs API key
+                  </span>
+                )}
+              </button>
+            </div>
           </div>
         </div>
       )}

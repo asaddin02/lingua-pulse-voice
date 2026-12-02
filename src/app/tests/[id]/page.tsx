@@ -149,7 +149,7 @@ export default function TestRunnerPage() {
               {data.test.category} • {data.test.code}
             </span>
             <h1 className="text-xl font-black">{data.test.title}</h1>
-            <p className="text-xs text-slate-500 font-semibold">{data.test.scoringScale}</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold">{data.test.scoringScale}</p>
           </div>
         </div>
         {data.bankMeta && (
@@ -216,7 +216,7 @@ export default function TestRunnerPage() {
           </h2>
           <table className="w-full text-xs text-left border-collapse">
             <thead>
-              <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500">
+              <tr className="border-b border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400">
                 <th className="py-1.5 pr-3">Raw MCQ %</th>
                 <th className="py-1.5 pr-3">CEFR+</th>
                 <th className="py-1.5 pr-3">Est. IELTS</th>
@@ -344,7 +344,7 @@ export default function TestRunnerPage() {
               <span className="text-xs font-black uppercase text-brand-purple">{task.partLabel}</span>
               <p className="text-sm font-extrabold">{task.prompt}</p>
               {task.bulletPoints && task.bulletPoints.length > 0 && (
-                <ul className="list-disc pl-5 text-xs text-slate-500 space-y-0.5">
+                <ul className="list-disc pl-5 text-xs text-slate-500 dark:text-slate-400 space-y-0.5">
                   {task.bulletPoints.map((b) => (
                     <li key={b}>{b}</li>
                   ))}
@@ -407,7 +407,7 @@ export default function TestRunnerPage() {
           <Sparkles className="w-4 h-4" />
           Grade Speaking/Writing with AI Rubric
           {!hasAiKey && (
-            <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-amber-500/20 text-[10px]">
+            <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-amber-500/20 text-xs">
               <Key className="w-2.5 h-2.5" /> Needs API key
             </span>
           )}
@@ -429,7 +429,7 @@ export default function TestRunnerPage() {
               MCQ: {report.mcq_correct}/{report.mcq_total} ({report.mcq_percentage}%)
             </span>
           </div>
-          <p className="text-xs text-slate-500 font-semibold">{report.disclaimer}</p>
+          <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold">{report.disclaimer}</p>
           <p className="text-sm font-bold">{report.overall_summary}</p>
 
           <div className="space-y-2 pt-2">

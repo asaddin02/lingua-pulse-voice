@@ -1,0 +1,7 @@
+{
+  "name": "linguapulse-preview-runner",
+  "private": true,
+  "scripts": {
+    "start": "cd .. && PATH=/root/node20/bin:$PATH npx next dev -H 0.0.0.0 -p 3000"
+  }
+}

@@ -3,8 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#123d39" />
+    <meta name="theme-color" content="#13B889" />
     <title>Latihan bicara · LinguaPulse</title>
+    <link rel="icon" href="../icon.svg" />
     <link rel="stylesheet" href="../fonts/studio.css" />
     <link rel="stylesheet" href="./practice.css" />
     <script type="module" src="./practice.js"></script>
@@ -13,12 +14,12 @@
     <main>
       <header>
         <a href="../" class="back"
-          ><img src="../icon.svg" alt="" />linguapulse</a
-        ><a href="../">Ruang belajar</a>
+          ><img src="../icon.svg" alt="" />lingua<span>pulse</span></a
+        ><a href="../" class="home-link">Ruang belajar</a>
       </header>
       <div class="introduction">
-        <p>STUDIO SUARA</p>
-        <h2>Latihan <em>bicara.</em></h2>
+        <p>Studio suara</p>
+        <h2>Latihan <em>bicara</em></h2>
         <span
           >Dengarkan satu kalimat, rekam versimu, lalu bandingkan
           pengucapannya.</span
@@ -47,20 +48,25 @@
           <p>
             Baca kalimat di atas dengan suara biasa. Tekan lagi untuk selesai.
           </p>
-          <p id="privacy"></p>
-          <button id="record" class="record" disabled>Rekam suara saya</button>
+          <div class="recorder">
+            <button id="record" class="record" disabled>Rekam suara saya</button>
+            <div class="meter" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <p role="status" id="status"></p>
+          </div>
           <div id="replay" hidden>
             <label for="mine">Rekaman saya</label
             ><audio id="mine" controls></audio>
             <p id="acoustic"></p>
           </div>
-          <p role="status" id="status"></p>
           <section id="result" hidden>
-            <h3>Yang terdengar</h3>
+            <h3>Yang terdengar (transkrip)</h3>
             <p lang="en" id="heard"></p>
             <p id="tip"></p>
             <button id="word" hidden></button>
           </section>
+          <p id="privacy"></p>
         </div>
         <footer>
           <button id="prev" disabled>Sebelumnya</button><span id="count"></span

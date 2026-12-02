@@ -105,7 +105,7 @@ export default function TopGamificationBar() {
             className="hidden lg:flex flex-col w-28 gap-1"
             title={`Daily Goal: ${todayXp}/${dailyGoal} XP`}
           >
-            <div className="flex justify-between text-[10px] font-bold text-slate-500 dark:text-slate-400">
+            <div className="flex justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
               <span>Daily</span>
               <span>
                 {todayXp}/{dailyGoal}
@@ -137,7 +137,7 @@ export default function TopGamificationBar() {
           <button
             type="button"
             onClick={toggleTheme}
-            className="p-2 rounded-xl text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+            className="p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
             aria-label="Toggle theme"
           >
             {settings.theme === 'dark' ? (
@@ -151,7 +151,7 @@ export default function TopGamificationBar() {
           <button
             type="button"
             onClick={openSettings}
-            className="p-2 rounded-xl text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+            className="p-2 rounded-xl text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
             aria-label="Open settings"
           >
             <Settings className="w-4 h-4" />
